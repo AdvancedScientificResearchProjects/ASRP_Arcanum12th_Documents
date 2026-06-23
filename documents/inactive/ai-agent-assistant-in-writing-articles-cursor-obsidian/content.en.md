@@ -1,3 +1,0 @@
-# ИИ-агент помощник в написании статей: как я построил систему на Cursor + Obsidian
-
-Start writing your translation here...
