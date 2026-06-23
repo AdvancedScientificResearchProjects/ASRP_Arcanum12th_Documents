@@ -32,7 +32,7 @@ The very existence of [***mitogenetic radiation***](https://en.wikipedia.org/wik
 
 *"Electromagnetic Fields in the Biosphere" edited by Doctor of Physical and Mathematical Sciences N.V. Krasnogorskaya , Section 3 - "Setting up a study of the connection between sensorily disconnected bio-objects" Chapter IV - "Some theoretical aspects of the problem", Volume I , pages from 367 to 369 . USSR Academy of Sciences , Scientific Council on Biosphere Issues , USSR Ministry of Health , All-Union Scientific Medical-Technical Society .*
 
-\t ![](images/electromagnetic-fields-in-the-biosphere-edited-by-doctor-of-physical-and-mathema-9/original.jpeg) ![](images/electromagnetic-fields-in-the-biosphere-edited-by-doctor-of-physical-and-mathema-10/original.jpeg) ![](images/electromagnetic-fields-in-the-biosphere-edited-by-doctor-of-physical-and-mathema-11/original.jpeg)
+	 ![](images/electromagnetic-fields-in-the-biosphere-edited-by-doctor-of-physical-and-mathema-9/original.jpeg) ![](images/electromagnetic-fields-in-the-biosphere-edited-by-doctor-of-physical-and-mathema-10/original.jpeg) ![](images/electromagnetic-fields-in-the-biosphere-edited-by-doctor-of-physical-and-mathema-11/original.jpeg)
 
 *"Electromagnetic fields in the biosphere" edited by Doctor of Physical and Mathematical Sciences N.V. Krasnogorskaya , Section 3 - "Setting up a study of the connection between sensorily disconnected bioobjects" Chapter IV - "Some theoretical aspects of the problem", Volume I , pages from 370 to 372 . USSR Academy of Sciences , Scientific Council on Biosphere Issues , USSR Ministry of Health , All-Union Scientific Medical-Technical Society .*
 

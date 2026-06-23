@@ -4,17 +4,38 @@ An introductory lesson on communication protocols as the ‘language’ enabling
 
 ## Article Card
 
-- **Status:** active
-- **Source type:** lesson
-- **Source index:** 54
-- **Published:** 2025-08-10T07:25:06.805Z
-- **Available translations:** [ru](content.ru.md)
-- **Images archived:** 0
+| Field | Value |
+| --- | --- |
+| Status | `active` |
+| Topic | [Electronics & Operating Systems](../../../topics/electronics-and-systems.md) |
+| Source type | `lesson` |
+| Source index | `54` |
+| Source document ID | `6f845460-aa65-4565-94d3-040aa1cf502d` |
+| Published | `2025-08-10T07:25:06.805Z` |
+| Updated | `2025-08-10T08:07:37.491Z` |
+| Languages | `ru` |
+| Image metadata records | 0 |
+| Local image binaries | 0 |
+
+## Available Translations
+
+- [Russian](content.ru.md)
+
+## Titles
+
+- `en`: Communication Protocols: The Language of Electronic Devices
+- `ru`: Протоколы связи: язык электронных устройств
 
 ## Files
 
-- [RU full article](content.ru.md)
+- [Structured metadata](metadata.yaml)
 
-## Source Metadata
+## Hub Navigation
 
-Structured source fields are preserved in [metadata.yaml](metadata.yaml).
+- [Documents index](../../README.md)
+- [Active materials](../README.md)
+- [Topic index](../../../topics/README.md)
+
+## Notes
+
+This card is a navigation and metadata summary. The full article body is stored in the `content.<lang>.md` files listed above. Only English and Russian source content is migrated into this hub.

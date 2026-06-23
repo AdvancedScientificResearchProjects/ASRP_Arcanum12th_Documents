@@ -4,18 +4,39 @@ This article examines hypothetical mechanisms through which crystalline structur
 
 ## Article Card
 
-- **Status:** active
-- **Source type:** article
-- **Source index:** 79
-- **Published:** 2026-01-11T08:45:05.431Z
-- **Available translations:** [en](content.en.md), [ru](content.ru.md)
-- **Images archived:** 0
+| Field | Value |
+| --- | --- |
+| Status | `active` |
+| Topic | [ASRP Research & Biomedicine](../../../topics/asrp-research.md) |
+| Source type | `article` |
+| Source index | `79` |
+| Source document ID | `50b2d30e-e679-4e97-a818-29f36c7033a3` |
+| Published | `2026-01-11T08:45:05.431Z` |
+| Updated | `2026-01-12T14:54:27.487Z` |
+| Languages | `en`, `ru` |
+| Image metadata records | 0 |
+| Local image binaries | 0 |
+
+## Available Translations
+
+- [English](content.en.md)
+- [Russian](content.ru.md)
+
+## Titles
+
+- `en`: The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis. Part I
+- `ru`: Связь кристаллических структур с биологическими системами: гипотеза Овсянниковой–Банченко. Часть I
 
 ## Files
 
-- [EN full article](content.en.md)
-- [RU full article](content.ru.md)
+- [Structured metadata](metadata.yaml)
 
-## Source Metadata
+## Hub Navigation
 
-Structured source fields are preserved in [metadata.yaml](metadata.yaml).
+- [Documents index](../../README.md)
+- [Active materials](../README.md)
+- [Topic index](../../../topics/README.md)
+
+## Notes
+
+This card is a navigation and metadata summary. The full article body is stored in the `content.<lang>.md` files listed above. Only English and Russian source content is migrated into this hub.

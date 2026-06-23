@@ -4,18 +4,38 @@
 
 ## Article Card
 
-- **Status:** inactive
-- **Source type:** article
-- **Source index:** 89
-- **Published:** not specified
-- **Available translations:** [ru](content.ru.md)
-- **Images archived:** 1
+| Field | Value |
+| --- | --- |
+| Status | `inactive` |
+| Topic | [AI & Software Engineering](../../../topics/ai-and-software.md) |
+| Source type | `article` |
+| Source index | `89` |
+| Source document ID | `3b3631fd-d767-4be8-a0c6-a80cb23d7b1b` |
+| Published | `not specified` |
+| Updated | `2026-02-04T17:17:39.003Z` |
+| Languages | `ru` |
+| Image metadata records | 1 |
+| Local image binaries | 1 |
+
+## Available Translations
+
+- [Russian](content.ru.md)
+
+## Titles
+
+- `ru`: ИИ-агент помощник в написании статей: как я построил систему на Cursor + Obsidian
 
 ## Files
 
-- [RU full article](content.ru.md)
+- [Structured metadata](metadata.yaml)
 - [Image archive](images/)
 
-## Source Metadata
+## Hub Navigation
 
-Structured source fields are preserved in [metadata.yaml](metadata.yaml).
+- [Documents index](../../README.md)
+- [Inactive materials](../README.md)
+- [Topic index](../../../topics/README.md)
+
+## Notes
+
+This card is a navigation and metadata summary. The full article body is stored in the `content.<lang>.md` files listed above. Only English and Russian source content is migrated into this hub.

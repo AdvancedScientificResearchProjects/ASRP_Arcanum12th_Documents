@@ -4,19 +4,40 @@ Time as Medicine — an article about a promising direction in biomedical resear
 
 ## Article Card
 
-- **Status:** active
-- **Source type:** article
-- **Source index:** 82
-- **Published:** not specified
-- **Available translations:** [en](content.en.md), [ru](content.ru.md)
-- **Images archived:** 16
+| Field | Value |
+| --- | --- |
+| Status | `active` |
+| Topic | [ASRP Research & Biomedicine](../../../topics/asrp-research.md) |
+| Source type | `article` |
+| Source index | `82` |
+| Source document ID | `a83800c4-ff14-4beb-adb8-6fba07112bc8` |
+| Published | `not specified` |
+| Updated | `2026-02-25T11:58:38.827Z` |
+| Languages | `en`, `ru` |
+| Image metadata records | 8 |
+| Local image binaries | 0 |
+
+## Available Translations
+
+- [English](content.en.md)
+- [Russian](content.ru.md)
+
+## Titles
+
+- `en`: Time as Medicine: Prospective ASRP Research in Biomedicine
+- `ru`: Время как лекарство: перспективные исследования ASRP в биомедицине
 
 ## Files
 
-- [EN full article](content.en.md)
-- [RU full article](content.ru.md)
+- [Structured metadata](metadata.yaml)
 - [Image archive](images/)
 
-## Source Metadata
+## Hub Navigation
 
-Structured source fields are preserved in [metadata.yaml](metadata.yaml).
+- [Documents index](../../README.md)
+- [Active materials](../README.md)
+- [Topic index](../../../topics/README.md)
+
+## Notes
+
+This card is a navigation and metadata summary. The full article body is stored in the `content.<lang>.md` files listed above. Only English and Russian source content is migrated into this hub.
