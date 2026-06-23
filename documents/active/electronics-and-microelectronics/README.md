@@ -4,17 +4,38 @@ An article about working with a breadboard, basic electronic components, the NE5
 
 ## Article Card
 
-- **Status:** active
-- **Source type:** document
-- **Source index:** 52
-- **Published:** not specified
-- **Available translations:** [ru](content.ru.md)
-- **Images archived:** 0
+| Field | Value |
+| --- | --- |
+| Status | `active` |
+| Topic | [Electronics & Operating Systems](../../../topics/electronics-and-systems.md) |
+| Source type | `unknown` |
+| Source index | `52` |
+| Source document ID | `031d27c6-b063-479b-a3f0-90ed7139b030` |
+| Published | `not specified` |
+| Updated | `2025-08-07T13:06:05.970Z` |
+| Languages | `ru` |
+| Image metadata records | 0 |
+| Local image binaries | 0 |
+
+## Available Translations
+
+- [Russian](content.ru.md)
+
+## Titles
+
+- `en`: Electronics and Microelectronics
+- `ru`: Электроника и Микроэлектроника
 
 ## Files
 
-- [RU full article](content.ru.md)
+- [Structured metadata](metadata.yaml)
 
-## Source Metadata
+## Hub Navigation
 
-Structured source fields are preserved in [metadata.yaml](metadata.yaml).
+- [Documents index](../../README.md)
+- [Active materials](../README.md)
+- [Topic index](../../../topics/README.md)
+
+## Notes
+
+This card is a navigation and metadata summary. The full article body is stored in the `content.<lang>.md` files listed above. Only English and Russian source content is migrated into this hub.

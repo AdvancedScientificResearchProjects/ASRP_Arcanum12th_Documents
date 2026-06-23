@@ -4,18 +4,39 @@ The article attempts a scientific justification of the reality of the so-called 
 
 ## Article Card
 
-- **Status:** active
-- **Source type:** lesson
-- **Source index:** 58
-- **Published:** 2025-09-29T13:53:36.671Z
-- **Available translations:** [en](content.en.md), [ru](content.ru.md)
-- **Images archived:** 0
+| Field | Value |
+| --- | --- |
+| Status | `active` |
+| Topic | [ASRP Research & Biomedicine](../../../topics/asrp-research.md) |
+| Source type | `lesson` |
+| Source index | `58` |
+| Source document ID | `1f6bc78b-54c5-4e58-83ea-08b88344426f` |
+| Published | `2025-09-29T13:53:36.671Z` |
+| Updated | `2025-09-28T17:00:34.846Z` |
+| Languages | `en`, `ru` |
+| Image metadata records | 0 |
+| Local image binaries | 0 |
+
+## Available Translations
+
+- [English](content.en.md)
+- [Russian](content.ru.md)
+
+## Titles
+
+- `en`: Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives
+- `ru`: Кристаллы и их возможное взаимодействие с так называемыми энергетическими центрами (чакрами) человека: попытка научного обоснования и перспективы
 
 ## Files
 
-- [EN full article](content.en.md)
-- [RU full article](content.ru.md)
+- [Structured metadata](metadata.yaml)
 
-## Source Metadata
+## Hub Navigation
 
-Structured source fields are preserved in [metadata.yaml](metadata.yaml).
+- [Documents index](../../README.md)
+- [Active materials](../README.md)
+- [Topic index](../../../topics/README.md)
+
+## Notes
+
+This card is a navigation and metadata summary. The full article body is stored in the `content.<lang>.md` files listed above. Only English and Russian source content is migrated into this hub.

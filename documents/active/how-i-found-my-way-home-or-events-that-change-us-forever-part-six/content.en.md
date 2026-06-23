@@ -84,8 +84,6 @@ The prosaic explanation did not satisfy independent researchers: they believe th
 
 Despite the secret activities in [***Area 51***](https://en.wikipedia.org/wiki/Area_51), ***for a long time no one could even think***, ***that it could be somehow related**to representatives of higher or*** [***extraterrestrial civilizations***](https://en.wikipedia.org/wiki/Extraterrestrial_life)***and their technologies****,****as well as ancient highly advanced civilizations of planet Earth***. Everything changed with [***Robert Scott Lazar (Bob Lazar)***](https://en.wikipedia.org/wiki/Bob_Lazar), who in ***May*** and ***November 1989*** appeared on the program of journalist [***George Knapp***](https://en.wikipedia.org/wiki/George_Knapp_%28television_journalist%29) on [***Las Vegas channel KLAS-TV***](https://en.wikipedia.org/wiki/KLAS-TV).
 
-<https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F1069603819&amp;show_artwork=true>
-
 *Podcast Lord Denis Banchenko , interview with psychologist Yulia Khimyak about higher and extraterrestrial civilizations part one.*
 
 Horizontal Rule

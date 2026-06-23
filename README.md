@@ -1,8 +1,31 @@
 # Arcanum12th Documents Hub
 
-This repository is a searchable Markdown archive of free public materials from the Arcanum12th school.
+A Markdown knowledge hub for free public materials from the Arcanum12th school and related ASRP publications.
 
-The goal is to keep every article in a stable, readable, and indexable format: one folder per article, structured YAML metadata, and Markdown content for every available language version.
+This repository is designed for search, reading, citation, and future indexing. Every migrated article lives in its own folder with a short README card, structured YAML metadata, clean Markdown content, and per-image metadata.
+
+## Hub Snapshot
+
+| Metric | Count |
+| --- | ---: |
+| Migrated articles | 85 |
+| Active source records | 66 |
+| Inactive source records | 19 |
+| Deleted source records | 0 |
+| Articles with English and Russian | 51 |
+| Russian-only articles | 25 |
+| English-only articles | 9 |
+| Image metadata records | 881 |
+| Local image binaries | 220 |
+| Missing-source image placeholders | 661 |
+
+## Start Here
+
+- [Documents Index](documents/README.md) - complete article catalog.
+- [Active Materials](documents/active/README.md) - currently active source records.
+- [Inactive Materials](documents/inactive/README.md) - archived or inactive source records.
+- [Topic Index](topics/README.md) - thematic entry points across all documents.
+- [Raw Export Data](data/raw/README.md) - original JSON export used for traceability.
 
 ## Repository Layout
 
@@ -11,91 +34,67 @@ The goal is to keep every article in a stable, readable, and indexable format: o
 ├── README.md
 ├── data/
 │   └── raw/
-│       ├── documents_*.json
-│       └── documents_content_*.json
-└── documents/
-    ├── active/
-    ├── inactive/
-    └── deleted/
+│       ├── README.md
+│       ├── documents_202606231336.json
+│       └── documents_content_202606231336.json
+├── documents/
+│   ├── README.md
+│   ├── active/
+│   ├── inactive/
+│   └── deleted/
+└── topics/
+    ├── README.md
+    └── *.md
 ```
 
-Article folders use English slugs when an English title exists:
+Article folders follow this shape:
 
 ```text
-documents/inactive/the-great-pyramid-of-giza/
-├── README.md
-├── metadata.yaml
-├── content.en.md
-├── content.ru.md
+documents/active/example-article/
+├── README.md          # article card and navigation
+├── metadata.yaml      # structured source metadata
+├── content.en.md      # full English article when available
+├── content.ru.md      # full Russian article when available
 └── images/
     └── image-slug/
-        ├── original.png
+        ├── original.*
         └── metadata.yaml
 ```
 
-## File Roles
+## Hub Rules
 
-`README.md` inside an article folder is the human-facing card for that article. It contains the title, status, source record ID, publication metadata, short description, available languages, and links to the content files.
+- Repository navigation, structure, and operational notes are in English.
+- Article bodies are preserved only for `en` and `ru` source content.
+- Placeholder, test, and raw records without meaningful article content are skipped.
+- `content.<lang>.md` files contain the full article body as Markdown, not copied HTML.
+- Article `README.md` files are cards: abstract, metadata, links, and navigation, not full article copies.
+- Images are stored next to the article that uses them whenever a source binary is available.
+- Missing image binaries are represented with `metadata.yaml` records instead of broken Markdown images.
 
-`metadata.yaml` is the structured record used for search, later indexing, and validation.
+## Search Examples
 
-`content.<lang>.md` contains the article body converted from the source HTML into clean Markdown. Raw HTML should not be copied into content files.
-
-- `en` - English
-- `ru` - Russian
-
-`images/<image-slug>/` contains locally archived images used by the article. Each image folder keeps the original binary file and a `metadata.yaml` file with source URL, original source path, caption, alt text, dimensions, content type, checksum, and occurrence information.
-
-## Status Buckets
-
-`documents/active/` contains records where the source JSON has `active: true`.
-
-`documents/inactive/` contains records where the source JSON has `active: false` and the record is not marked as deleted.
-
-`documents/deleted/` contains records where the source JSON has a real `deletedAt` value.
-
-The legacy placeholder value `1969-12-31T23:00:00.000Z` is treated as "not deleted".
-
-## Source Data
-
-The raw export is kept under `data/raw/` for traceability. Article folders are built from:
-
-- `documents_202606231336.json` - article-level metadata
-- `documents_content_202606231336.json` - HTML content by article and language
-
-The migration is intentionally manual: each article is read, converted, and checked article-by-article instead of using a bulk repository generator.
-
-## Content Rules
-
-- Preserve the original article meaning.
-- Migrate only `ru` and `en` article bodies.
-- Skip raw placeholder records and records without meaningful article content.
-- Keep public image and video links when they are present in the source content.
-- Download article images into the article's `images/` folder and point Markdown image links to local files.
-- Store article bodies as clean Markdown, not copied HTML.
-- Do not add private, paid, or personal materials unless there is explicit permission.
-- Keep uncertain source fields as raw metadata instead of guessing.
-- Use English for repository structure, operational notes, and indexes.
-- Keep article text in Russian or English, matching the available source content.
-
-## Search
-
-Search all migrated article content:
+Search all article bodies and cards:
 
 ```bash
-rg "neurointerface" documents/
-```
-
-Search metadata only:
-
-```bash
-rg "source_document_id|active|published_at|languages" documents/ -g "metadata.yaml"
+rg "neurointerface" documents/ topics/
 ```
 
 Find all English article bodies:
 
 ```bash
 rg --files documents/ -g "content.en.md"
+```
+
+Search structured metadata:
+
+```bash
+rg "source_document_id|published_at|languages" documents/ -g "metadata.yaml"
+```
+
+Find missing image sources:
+
+```bash
+rg "status: missing-source" documents/ -g "metadata.yaml"
 ```
 
 ## Public References

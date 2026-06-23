@@ -4,18 +4,39 @@ Modern autopilot systems in the automotive and other industries place high deman
 
 ## Article Card
 
-- **Status:** active
-- **Source type:** lesson
-- **Source index:** 57
-- **Published:** 2025-09-24T13:53:36.383Z
-- **Available translations:** [en](content.en.md), [ru](content.ru.md)
-- **Images archived:** 0
+| Field | Value |
+| --- | --- |
+| Status | `active` |
+| Topic | [Electronics & Operating Systems](../../../topics/electronics-and-systems.md) |
+| Source type | `lesson` |
+| Source index | `57` |
+| Source document ID | `30edb554-56be-4994-8184-8a400aa4bba1` |
+| Published | `2025-09-24T13:53:36.383Z` |
+| Updated | `2025-09-19T13:54:13.119Z` |
+| Languages | `en`, `ru` |
+| Image metadata records | 0 |
+| Local image binaries | 0 |
+
+## Available Translations
+
+- [English](content.en.md)
+- [Russian](content.ru.md)
+
+## Titles
+
+- `en`: Profiling Autopilot Systems on QNX with Intel SEAPI: QNX – Remarkable Present or Brilliant Future?
+- `ru`: Профилирование систем автоматического пилотирования на QNX с помощью Intel SEAPI: QNX невероятное настоящее или блестящее будущее
 
 ## Files
 
-- [EN full article](content.en.md)
-- [RU full article](content.ru.md)
+- [Structured metadata](metadata.yaml)
 
-## Source Metadata
+## Hub Navigation
 
-Structured source fields are preserved in [metadata.yaml](metadata.yaml).
+- [Documents index](../../README.md)
+- [Active materials](../README.md)
+- [Topic index](../../../topics/README.md)
+
+## Notes
+
+This card is a navigation and metadata summary. The full article body is stored in the `content.<lang>.md` files listed above. Only English and Russian source content is migrated into this hub.

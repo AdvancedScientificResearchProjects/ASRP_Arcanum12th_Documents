@@ -150,4 +150,4 @@ The duration of the course ***"The Art of Dreaming - the First Gates"*** is six 
 
 *© Photo by the author of this article - Lord Banchenko Denis Yurievich .*
 
-[\#denisbanchenko](https://www.facebook.com/hashtag/denisbanchenko?__eep__=6&amp;__cft__%5B0%5D=AZXdTcIaeojV-DYQ1m-8zPY2dWqiEcIr6M6vZ2sOz3FLVDLuZ43tg48-_HXdGFAU-G65mhJ2K0jel2V1zFvSc-_1fYXG_gP6qgQMy3lTYgEa92e7YhXsLdkVED0mBZqIeQsAEEXDd6_x88bXxNxtIETomzzeI0LH3FpK5j5mbQ71maiTCk9gbOgUuLX_u-2O2UQ&amp;__tn__=*NK-y-R)
+[\#denisbanchenko](https://www.facebook.com/hashtag/denisbanchenko?__eep__=6&__cft__%5B0%5D=AZXdTcIaeojV-DYQ1m-8zPY2dWqiEcIr6M6vZ2sOz3FLVDLuZ43tg48-_HXdGFAU-G65mhJ2K0jel2V1zFvSc-_1fYXG_gP6qgQMy3lTYgEa92e7YhXsLdkVED0mBZqIeQsAEEXDd6_x88bXxNxtIETomzzeI0LH3FpK5j5mbQ71maiTCk9gbOgUuLX_u-2O2UQ&__tn__=*NK-y-R)

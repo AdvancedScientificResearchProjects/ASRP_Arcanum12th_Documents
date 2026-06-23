@@ -1,4 +1,3 @@
-"
 ### **Introduction**
 
 Modern science has achieved significant progress in describing anatomical, biochemical, and electrophysiological processes in living systems. However, as research deepens, the limitations of reductionist models—primarily oriented toward local, linear, and easily observable processes—become increasingly evident. This is particularly apparent in relation to states and phenomena associated with consciousness, integrative regulation of the organism, and boundary modes of functioning in living systems.
@@ -24,5 +23,3 @@ In this work, a hypothesis is advanced that access to certain states of consciou
 Existing models of living systems are largely oriented toward linear cause–effect relationships, localized structures, and averaged measures of activity. Within such approaches, complex, weak, and nonlinear processes—including distributed regulation, phase synchronization, critical regimes of functioning, and subjective correlates—either remain outside the focus of investigation or are interpreted as noise. At the same time, accumulating evidence points to the necessity of transitioning from a purely anatomical description toward a model in which biological structures and fields are treated as elements of a unified, interconnected conglomerate that generates the holistic state of the “organism–environment–consciousness” system.
 
 Accordingly, the present work proceeds from the need to develop and apply new research approaches capable of accounting for the nonlinear nature of living systems, treating individual variability as an informative parameter rather than a confounding factor, and analyzing the organism as an integrated system in which biological processes and field interactions are not opposed to one another but form a single dynamic medium. As a result, the research focus shifts from the search for universal anatomical correspondences toward the analysis of functional nodes, states, and modes of interaction within a unified biophysical and perceptual continuum.
-
-"

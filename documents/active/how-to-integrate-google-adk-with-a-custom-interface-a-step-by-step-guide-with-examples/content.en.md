@@ -1,7 +1,5 @@
-"
-
 **Hello everyone!**
-My name is [**Mykhailo Kapustin**](\"https://www.linkedin.com/in/mykhailo-kapustin-55885612a/\"). I’m a developer with 10 years of experience, Сo-founder and CTO of the research project *Advanced Scientific Research Projects*.
+My name is [**Mykhailo Kapustin**](https://www.linkedin.com/in/mykhailo-kapustin-55885612a/). I’m a developer with 10 years of experience, Сo-founder and CTO of the research project *Advanced Scientific Research Projects*.
 
 Recently, I was tasked with building a custom interactive agent with a custom UI **that could be integrated into our project’s existing infrastructure**. I started researching, had discussions with other engineers — including **Grigory Nosyrev** (Senior Software Engineer at Workato) — and realized something important: there is very little documentation or public guidance on how to integrate **Google’s Agent Development Kit (ADK)** into real-world interfaces.
 
@@ -15,24 +13,31 @@ Despite being relatively new and having some technical limitations, ADK is rapid
 
 Google ADK is a surprisingly well-designed technology. The interfaces are simple, the documentation is concise, and most basic use cases require very little code. Even if you don’t have much programming experience, you can still build your first agent.
 
-Here’s an example of a minimal agent using the official [adk-python](\"https://github.com/google/adk-python\") package:
+Here’s an example of a minimal agent using the official [adk-python](https://github.com/google/adk-python) package:
 
 ```
-from google.adk.agents import Agent \nfrom google.adk.tools import google_search
+from google.adk.agents import Agent
+from google.adk.tools import google_search
 ```
 ```
-root_agent = Agent( \n   name=\"search_assistant\", \n   model=\"gemini-2.0-flash\", # Or your preferred Gemini model \n   instruction=\"You are a helpful assistant. Answer user questions using Google Search when needed.\",    \n   description=\"An assistant that can search the web.\",\n   tools=[google_search] \n)
+root_agent = Agent(
+   name="search_assistant",
+   model="gemini-2.0-flash", # Or your preferred Gemini model
+   instruction="You are a helpful assistant. Answer user questions using Google Search when needed.",
+   description="An assistant that can search the web.",
+   tools=[google_search]
+)
 ```
 
 You define the instructions, connect a tool (like `google_search`), and that’s it — the agent is ready to chat with you and search for information via Google Search.
 
-> *If you’d like to start with something more advanced, I recommend checking out the official* `adk-samples`[*repository*](\"https://github.com/google/adk-samples\")*, where you’ll find working templates, including agents with function calls, reasoning chains, internal state, and built-in tests.*
+> *If you’d like to start with something more advanced, I recommend checking out the official* `adk-samples`[*repository*](https://github.com/google/adk-samples)*, where you’ll find working templates, including agents with function calls, reasoning chains, internal state, and built-in tests.*
 
 📎 To launch the agent, simply run the command: `adk web`
 
 This will start a **ready-to-use web interface** where you can immediately interact with the agent — just like in a full-featured chat.
 
-[\"https://arcanum12th.education/storage/documents/41bdec31-c5bc-4b78-8cf7-58b317e52b86/He1500AgjqSqSZbYHcCMp.png\](images/he1500agjqsqszbyhccmp/metadata.yaml)
+[image](images/he1500agjqsqszbyhccmp/metadata.yaml)
 
 Everything runs locally — no additional code or infrastructure setup required.
 
@@ -40,7 +45,7 @@ Everything runs locally — no additional code or infrastructure setup requi
 
 When you send the first message via the “Type a message…” input in the `adk web` interface, Google ADK automatically creates a unique session for the ongoing dialogue. From that point on, everything that happens between you and the LLM is stored in the context of this session.
 
-[\"https://arcanum12th.education/storage//documents/41bdec31-c5bc-4b78-8cf7-58b317e52b86/ffIjUs3695a8I4fnKwuab.png\](images/ffijus3695a8i4fnkwuab/metadata.yaml)
+[image](images/ffijus3695a8i4fnkwuab/metadata.yaml)
 
 Inside each session, the agent maintains its **own internal state**, which includes:
 
@@ -71,12 +76,15 @@ adk api_server
 After that, a local FastAPI interface is launched on port `8000`:
 
 ```
-INFO:     Started server process [18018]\nINFO:     Waiting for application startup.\nINFO:     Application startup complete.\nINFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started server process [18018]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
 ```
 
 And you can access the Google ADK API documentation at: `http://127.0.0.1:8000/docs`
 
-[\"https://arcanum12th.education/storage/documents/41bdec31-c5bc-4b78-8cf7-58b317e52b86/NsBrYrhwCopYcgByHVqW_.png\](images/nsbryrhwcopycgbyhvqw/metadata.yaml)
+[image](images/nsbryrhwcopycgbyhvqw/metadata.yaml)
 
 📎 Here, you’ll find the complete FastAPI documentation with all available endpoints, including:
 
@@ -98,27 +106,34 @@ Google offers three official deployment options — each requiring you to pa
 - **Cloud Run** — a lightweight way to run containers in the cloud;
 - **Custom Infrastructure** — self-managed deployment using Docker, GKE, or on-premise solutions.
 
-[\"https://arcanum12th.education/storage/documents/41bdec31-c5bc-4b78-8cf7-58b317e52b86/VK4Wyo5TjNUhSjOLQXKqt.png\](images/vk4wyo5tjnuhsjolqxkqt/metadata.yaml)
+[image](images/vk4wyo5tjnuhsjolqxkqt/metadata.yaml)
 
 Of the three options, I chose **Vertex AI Agent Engine** — a fully managed platform built specifically for deploying LLM agents in production. It allows you to focus on logic without worrying about infrastructure, networking, load balancing, or authentication.
 
 The deployment process is extremely straightforward. Once you’ve created your agent:
 
 ```
-app = reasoning_engines.AdkApp(\n    agent=root_agent,\n    enable_tracing=True,\n)
+app = reasoning_engines.AdkApp(
+    agent=root_agent,
+    enable_tracing=True,
+)
 ```
 
 You can deploy it with a single command:
 
 ```
-remote_app = agent_engines.create(\n    agent_engine=app,\n    requirements=[\"google-cloud-aiplatform[adk,agent_engines]\"],\n    extra_packages=[\"./path_to_folder_with_agent\"],\n)
+remote_app = agent_engines.create(
+    agent_engine=app,
+    requirements=["google-cloud-aiplatform[adk,agent_engines]"],
+    extra_packages=["./path_to_folder_with_agent"],
+)
 ```
 
 And that’s it. Agent Engine automatically creates the container, launches the server, and provides an endpoint you can connect to from your frontend or access via REST API.
 
 Compared to Cloud Run or especially Custom Infrastructure, Agent Engine minimizes engineering overhead, speeds up development, and allows your team to focus on testing and iteration. And if needed — you can always extend it with your own layers of authentication, logging, or analytics.
 
-📄 Deployment documentation: [https://google.github.io/adk-docs/deploy](\"https://google.github.io/adk-docs/deploy\").
+📄 Deployment documentation: [https://google.github.io/adk-docs/deploy](https://google.github.io/adk-docs/deploy).
 
 ### After Deployment: Getting to Know the Agent Engine API
 
@@ -137,14 +152,14 @@ You’ll have access to essential methods for managing sessions and interacting 
 
 **Agent Interaction Methods:**
 
-- `stream_query` — the primary method for interactive communication with the agent (via [SSE](\"https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/use/overview#rest_1\"))
+- `stream_query` — the primary method for interactive communication with the agent (via [SSE](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/use/overview#rest_1))
 - `async_stream_query` — similar method with asynchronous support
 - `streaming_agent_run_with_events` — an advanced endpoint that returns step-by-step events (e.g., reasoning, function calls, and artifacts)
 
 📌 It’s important to understand: all dialog logic now relies on this API. This means you can build your own UI, backend, or microservice using these exact endpoints.
 
 🔗 Official Agent Engine API documentation:
-[https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/use/overview](\"https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/use/overview\")
+[https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/use/overview](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/use/overview)
 
 ### Integrating with Production: How to Connect Your Model to a Product
 
@@ -175,7 +190,7 @@ All of these approaches are valid, especially if you have the experience and res
 5. The backend fetches the session state using `session_id`.
 6. The final result is sent to the frontend.
 
-[\"https://arcanum12th.education/storage/documents/41bdec31-c5bc-4b78-8cf7-58b317e52b86/x4qHLudb47oCumppO03p6.png\](images/x4qhludb47ocumppo03p6/metadata.yaml)
+[image](images/x4qhludb47ocumppo03p6/metadata.yaml)
 
 The only caveat is **streaming**: you’ll need to proxy `stream_query` through WebSocket (or SSE) so that the response arrives in real time.
 
@@ -186,18 +201,25 @@ Now we have everything needed to build a production-ready integration: the agent
 To update the state during a conversation, ADK provides a **callback mechanism** — functions that are triggered automatically after a response is generated or a tool is executed.
 
 **Callback documentation:**
-📚 [https://google.github.io/adk-docs/callbacks/](\"https://google.github.io/adk-docs/callbacks/\")
+📚 [https://google.github.io/adk-docs/callbacks/](https://google.github.io/adk-docs/callbacks/)
 
 Here’s a basic example: the `memorize_list` function adds a value to a list under a specific key in the state.
 
 ```
-def memorize_list(key: str, value: str, tool_context: ToolContext) -> dict:\n    mem_dict = tool_context.state\n    if key not in mem_dict:\n        mem_dict[key] = []\n    if value not in mem_dict[key]:\n        mem_dict[key].append(value)\n    return {\"status\": f'Stored \"{key}\": \"{value}\"'}
+def memorize_list(key: str, value: str, tool_context: ToolContext) -> dict:
+    mem_dict = tool_context.state
+    if key not in mem_dict:
+        mem_dict[key] = []
+    if value not in mem_dict[key]:
+        mem_dict[key].append(value)
+    return {"status": f'Stored "{key}": "{value}"'}
 ```
 
 Now let’s connect this function to the agent using `after_model_callback`, so that data is saved after each LLM response:
 
 ```
-def save_to_state(callback_context: CallbackContext, llm_response: LlmResponse) -> Optional[LlmResponse]:\n    memorize_list(\"progress\", llm_response.content.parts[0].text, callback_context)
+def save_to_state(callback_context: CallbackContext, llm_response: LlmResponse) -> Optional[LlmResponse]:
+    memorize_list("progress", llm_response.content.parts[0].text, callback_context)
 ```
 
 This callback will be automatically triggered after each response is generated, allowing the agent to update its internal state without any involvement from the frontend or backend. Thanks to this approach, the agent becomes “memory-aware”: it knows which step the user is on, what has already been completed, and what to do next.
@@ -228,12 +250,38 @@ We’ll use the `query` mode to initialize a session with a predefined state:
 #### Example request:
 
 ```
-{\n  \"classMethod\": \"create_session\",\n  \"input\": {\n    \"user_id\": \"user_id\",\n    \"state\": {\n       \"user\": {\n            \"gender\": \"man\",\n            \"city\": \"Berlin\"\n        }\n      /* state structure here */\n    }\n  }\n}
+{
+  "classMethod": "create_session",
+  "input": {
+    "user_id": "user_id",
+    "state": {
+       "user": {
+            "gender": "man",
+            "city": "Berlin"
+        }
+      /* state structure here */
+    }
+  }
+}
 ```
 #### Example response:
 
 ```
-{\n  \"output\": {\n    \"state\": {\n       \"user\": {\n            \"gender\": \"man\",\n            \"city\": \"Berlin\"\n        }\n    },\n    \"lastUpdateTime\": 1753711142.2750449,\n    \"userId\": \"user_id\",\n    \"appName\": \"app_name\",\n    \"id\": \"2971967285494808576\",\n    \"events\": []\n  }\n}
+{
+  "output": {
+    "state": {
+       "user": {
+            "gender": "man",
+            "city": "Berlin"
+        }
+    },
+    "lastUpdateTime": 1753711142.2750449,
+    "userId": "user_id",
+    "appName": "app_name",
+    "id": "2971967285494808576",
+    "events": []
+  }
+}
 ```
 
 Here, the `id` field represents the session ID.
@@ -242,12 +290,39 @@ Once the session is created, we can send a message using the `streamQuery` mode.
 **Example request:**
 
 ```
-{\n  \"user_id\": \"user_id\",\n  \"session_id\": \"sessionId\",\n  \"message\": \"What's the weather like in Berlin today?\"\n}
+{
+  "user_id": "user_id",
+  "session_id": "sessionId",
+  "message": "What's the weather like in Berlin today?"
+}
 ```
 #### Example response:
 
 ```
-{\n  \"content\": {\n    \"parts\": [\n      {\n        \"text\": \"{LLM response to your message}\"\n      }\n    ],\n    \"role\": \"model\"\n  },\n  \"usage_metadata\": {\n    \"candidates_token_count\": 74,\n    \"prompt_token_count\": 2990,\n    \"total_token_count\": 3064\n  },\n  \"invocation_id\": \"e-d4bf65a1-b728-4c4d-9ead-bd1358e29275\",\n  \"author\": \"your_llm_name\",\n  \"actions\": {\n    \"state_delta\": {},\n    \"artifact_delta\": {},\n    \"requested_auth_configs\": {}\n  },\n  \"id\": \"78b41809-90ad-427b-a8df-bc9ce8167c6a\",\n  \"timestamp\": 1753711240.486078\n}
+{
+  "content": {
+    "parts": [
+      {
+        "text": "{LLM response to your message}"
+      }
+    ],
+    "role": "model"
+  },
+  "usage_metadata": {
+    "candidates_token_count": 74,
+    "prompt_token_count": 2990,
+    "total_token_count": 3064
+  },
+  "invocation_id": "e-d4bf65a1-b728-4c4d-9ead-bd1358e29275",
+  "author": "your_llm_name",
+  "actions": {
+    "state_delta": {},
+    "artifact_delta": {},
+    "requested_auth_configs": {}
+  },
+  "id": "78b41809-90ad-427b-a8df-bc9ce8167c6a",
+  "timestamp": 1753711240.486078
+}
 ```
 
 After this interaction, you can query the session state again using `query` mode to inspect what’s happening inside the LLM and how it’s evolving over time.
@@ -255,20 +330,67 @@ After this interaction, you can query the session state again using `query` mode
 **Example request:**
 
 ```
-{\n    \"classMethod\": \"get_session\",\n    \"input\": {\n      \"session_id\": \"{sessionId}\",\n      \"user_id\": \"{userId}\",\n    }\n}
+{
+    "classMethod": "get_session",
+    "input": {
+      "session_id": "{sessionId}",
+      "user_id": "{userId}",
+    }
+}
 ```
 
 **Example response:**
 
 ```
-{\n  \"events\": [\n    {\n      \"content\": [\n        {\n            \"parts\": [\n              {\n                \"text\": \"{LLM response to your message}\"\n              }\n            ],\n            \"role\": \"model\"\n        }    \n      ],\n      \"groundingMetadata\": null,\n      \"errorCode\": null,\n      \"invocationId\": 'e-eb9b81ac-d901-4117-a79e-4766e7eb955a',\n      \"timestamp\": 1753708785.467739,\n      \"errorMessage\": null,\n      \"longRunningToolIds\": null,\n      \"branch\": null,\n      \"author\": \"user\",\n      \"interrupted\": null,\n      \"turnComplete\": null,\n      \"usageMetadata\": null,\n      \"customMetadata\": null,\n      \"actions\": [Object],\n      \"partial\": null,\n      \"id\": \"2337804162965700608\"\n    }\n  ],\n  \"appName\": \"app_name\",\n  \"userId\": 'bec12377-b51e-4172-b7f3-d287012490f6',\n  \"id\": '8160114056225619968',\n  \"state\": {\n     \"user\": {\n            \"gender\": \"man\",\n            \"city\": \"Berlin\"\n      },\n      \"current_question\": \"What's the weather like in Berlin today?\"\n  },\n  \"lastUpdateTime\": 1753711273.97866\n}
+{
+  "events": [
+    {
+      "content": [
+        {
+            "parts": [
+              {
+                "text": "{LLM response to your message}"
+              }
+            ],
+            "role": "model"
+        }
+      ],
+      "groundingMetadata": null,
+      "errorCode": null,
+      "invocationId": 'e-eb9b81ac-d901-4117-a79e-4766e7eb955a',
+      "timestamp": 1753708785.467739,
+      "errorMessage": null,
+      "longRunningToolIds": null,
+      "branch": null,
+      "author": "user",
+      "interrupted": null,
+      "turnComplete": null,
+      "usageMetadata": null,
+      "customMetadata": null,
+      "actions": [Object],
+      "partial": null,
+      "id": "2337804162965700608"
+    }
+  ],
+  "appName": "app_name",
+  "userId": 'bec12377-b51e-4172-b7f3-d287012490f6',
+  "id": '8160114056225619968',
+  "state": {
+     "user": {
+            "gender": "man",
+            "city": "Berlin"
+      },
+      "current_question": "What's the weather like in Berlin today?"
+  },
+  "lastUpdateTime": 1753711273.97866
+}
 ```
 
 Now, we have everything we need:
 we can send messages to the agent, update the session `state` with each interaction, and retrieve the latest `state` at any moment. This opens the door to building memory-aware agents that track progress and context dynamically.
 
 📄 Official documentation:
-[https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/use/overview](\"https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/use/overview\")
+[https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/use/overview](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/use/overview)
 
 ### Conclusion
 
@@ -285,5 +407,3 @@ You can experiment freely, connect your analytics, switch models, adapt response
 
 The LLM interface isn’t the final destination.
 It’s the beginning of a new branch in your product’s architecture.
-
-"

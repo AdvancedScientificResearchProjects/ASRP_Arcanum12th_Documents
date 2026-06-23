@@ -434,7 +434,7 @@ LM Studio occupies a unique position in the local LLM landscape:
 - Ollama for CLI automation and community model library
 - Open WebUI for web-based collaborative deployments
 
-**Want to learn from my mistakes?** Check out **[10 Lessons from My LM Studio Journey](./10-lessons-lm-studio-journey.md)** — where I share the practical takeaways from weeks of testing.
+**Want to learn from my mistakes?** Check out **10 Lessons from My LM Studio Journey** — where I share the practical takeaways from weeks of testing.
 
 **What's next:** In the next article of this series, I'll explore **OpenHands and OpenCode** — open-source environments optimized for running smaller models (7B-13B) with reduced context windows for faster iteration.
 

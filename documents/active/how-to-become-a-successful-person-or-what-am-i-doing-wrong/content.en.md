@@ -244,4 +244,4 @@ You can also try to master the ***Tarot System*** by reading my book, the link t
 
 *© Photo by the author of this article Lord Banchenko Denis Yurievich .*
 
-[\#denisbanchenko](https://www.facebook.com/hashtag/denisbanchenko?__eep__=6&amp;__cft__%5B0%5D=AZUBPj46y_K2J8fDd-2OiwF0Wja1WbsfxS9DBIr-HWTt7K9rMeXkPSzjq4idxUeTNlI7FBUHuBKGECY_tZGHDHUyS8kKHcM-J03Gd3hCh40s2cJWa5XNFRa7J5cfHeRlF30rS9QDwJhV9rwECdwuXGpkYtd_ZOsEKuwH8OPkU2apKfiaVpEfVhKVh0-J3D1XFnQ&amp;__tn__=*NK-y-R)
+[\#denisbanchenko](https://www.facebook.com/hashtag/denisbanchenko?__eep__=6&__cft__%5B0%5D=AZUBPj46y_K2J8fDd-2OiwF0Wja1WbsfxS9DBIr-HWTt7K9rMeXkPSzjq4idxUeTNlI7FBUHuBKGECY_tZGHDHUyS8kKHcM-J03Gd3hCh40s2cJWa5XNFRa7J5cfHeRlF30rS9QDwJhV9rwECdwuXGpkYtd_ZOsEKuwH8OPkU2apKfiaVpEfVhKVh0-J3D1XFnQ&__tn__=*NK-y-R)
