@@ -2,35 +2,31 @@
 
 AI agents, local LLMs, developer tools, NLP pipelines, automation, and applied software systems.
 
-| Metric | Count |
-| --- | ---: |
-| Articles | 23 |
-| Image metadata records | 45 |
+Articles in this topic: 19.
 
-## Articles
+| Index | Article | Languages | Type | Images |
+| --- | --- | --- | --- | ---: |
+| 5 | [Why would an eagle need binoculars if it won't even look at a hummingbird, or how official science has approached…](../documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/README.md) | `en`, `ru` | `article` | 17 |
+| 28 | [Eleven or all twelve dimensions of your consciousness—fragment of the course 'The Art of Lucid Dreaming—The First...](../documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/README.md) | `en`, `ru` | `lesson` | 110 |
+| 35 | [You Have the Right](../documents/you-have-the-right/README.md) | `ru` | `article` | 8 |
+| 41 | [Totem or “Magical Animal of Power”](../documents/totem-or-magical-animal-of-power/README.md) | `en`, `ru` | `lesson` | 18 |
+| 54 | [Communication Protocols: The Language of Electronic Devices](../documents/communication-protocols-the-language-of-electronic-devices/README.md) | `ru` | `lesson` | 0 |
+| 55 | [Understanding the I²C Bus: Principles, Wiring, and Communication Basics](../documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/README.md) | `ru` | `lesson` | 0 |
+| 56 | [RS Latch Explained: How the Simplest Memory Element Works](../documents/rs-latch-explained-how-the-simplest-memory-element-works/README.md) | `ru` | `lesson` | 0 |
+| 57 | [Profiling Autopilot Systems on QNX with Intel SEAPI: QNX – Remarkable Present or Brilliant Future?](../documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/README.md) | `en`, `ru` | `lesson` | 0 |
+| 59 | [How to Integrate Google ADK with a Custom Interface: A Step-by-Step Guide with Examples](../documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/README.md) | `en`, `ru` | `lesson` | 5 |
+| 60 | [Docling in Working with Texts, Languages, and Knowledge](../documents/docling-in-working-with-texts-languages-and-knowledge/README.md) | `en`, `ru` | `lesson` | 1 |
+| 61 | [My Personal Exam: How I Built an MVP LLM Agent on Google ADK](../documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/README.md) | `en`, `ru` | `article` | 4 |
+| 62 | [Building a Resume Matcher with tRPC, NLP, and Vertex AI](../documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/README.md) | `en`, `ru` | `article` | 0 |
+| 63 | [Google ADK and “Startup Technical Guide: AI Agents”: how Google is redefining the way AI agents are built](../documents/google-adk-and-startup-technical-guide-ai-agents/README.md) | `en`, `ru` | `unknown` | 6 |
+| 64 | [Building an App Store Review Analysis Pipeline with Python NLP & Data Visualization](../documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/README.md) | `en`, `ru` | `lesson` | 7 |
+| 65 | [Biologically harmonized neurointerfaces: from invasive electrodes to autologous organoids](../documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/README.md) | `en`, `ru` | `article` | 1 |
+| 66 | [Voice AI systems based on Jambonz: from telephony to human-machine dialogue](../documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/README.md) | `en`, `ru` | `article` | 5 |
+| 67 | [Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам](../documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/README.md) | `ru` | `article` | 6 |
+| 102 | [How to Run LLMs Locally with LM Studio: Complete Guide 2026](../documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/README.md) | `en` | `article` | 5 |
+| 103 | [Как запускать LLM локально с LM Studio: Полное руководство 2026](../documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/README.md) | `en`, `ru` | `article` | 5 |
 
-| Status | Index | Article | Languages | Type | Images |
-| --- | --- | --- | --- | --- | --- |
-| active | 59 | [How to Integrate Google ADK with a Custom Interface: A Step-by-Step Guide with Examples](../documents/active/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/README.md) | `en`, `ru` | `lesson` | 5 |
-| active | 60 | [Docling in Working with Texts, Languages, and Knowledge](../documents/active/docling-in-working-with-texts-languages-and-knowledge/README.md) | `en`, `ru` | `lesson` | 1 |
-| active | 61 | [My Personal Exam: How I Built an MVP LLM Agent on Google ADK](../documents/active/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/README.md) | `en`, `ru` | `article` | 4 |
-| active | 62 | [Building a Resume Matcher with tRPC, NLP, and Vertex AI](../documents/active/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/README.md) | `en`, `ru` | `article` | 0 |
-| active | 63 | [Google ADK and “Startup Technical Guide: AI Agents”: how Google is redefining the way AI agents are built](../documents/active/google-adk-and-startup-technical-guide-ai-agents/README.md) | `en`, `ru` | `unknown` | 6 |
-| active | 64 | [Building an App Store Review Analysis Pipeline with Python NLP & Data Visualization](../documents/active/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/README.md) | `en`, `ru` | `lesson` | 7 |
-| active | 66 | [Voice AI systems based on Jambonz: from telephony to human-machine dialogue](../documents/active/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/README.md) | `en`, `ru` | `article` | 5 |
-| active | 67 | [Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам](../documents/active/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/README.md) | `ru` | `article` | 6 |
-| active | 102 | [How to Run LLMs Locally with LM Studio: Complete Guide 2026](../documents/active/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/README.md) | `en` | `article` | 5 |
-| active | 103 | [Как запускать LLM локально с LM Studio: Полное руководство 2026](../documents/active/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/README.md) | `en`, `ru` | `article` | 5 |
-| inactive | 84 | [Локальные LLM и OpenRouter: Единый API для работы с моделями](../documents/inactive/lokalnye-llm-i-openrouter-edinyy-api-dlya-raboty-s-modelyami/README.md) | `en` | `article` | 0 |
-| inactive | 85 | [Локальные LLM и OpenRouter: Единый API для работы с моделями](../documents/inactive/lokalnye-llm-i-openrouter-edinyy-api-dlya-raboty-s-modelyami-2/README.md) | `en` | `article` | 0 |
-| inactive | 86 | [Локальные LLM и OpenRouter: Единый API для работы с моделями](../documents/inactive/lokalnye-llm-i-openrouter-edinyy-api-dlya-raboty-s-modelyami-3/README.md) | `en` | `article` | 0 |
-| inactive | 87 | [Локальные LLM и OpenRouter: Единый API для работы с моделями](../documents/inactive/lokalnye-llm-i-openrouter-edinyy-api-dlya-raboty-s-modelyami-4/README.md) | `en` | `article` | 0 |
-| inactive | 88 | [Локальные LLM и OpenRouter: Единый API для работы с моделями](../documents/inactive/lokalnye-llm-i-openrouter-edinyy-api-dlya-raboty-s-modelyami-5/README.md) | `ru` | `article` | 0 |
-| inactive | 89 | [ИИ-агент помощник в написании статей: как я построил систему на Cursor + Obsidian](../documents/inactive/ii-agent-pomoschnik-v-napisanii-statey-kak-ya-postroil-sistemu-na-cursor-obsidian/README.md) | `ru` | `article` | 1 |
-| inactive | 90 | [Cursor CLI и как меняется разработка с появлением ИИ](../documents/inactive/cursor-cli-i-kak-menyaetsya-razrabotka-s-poyavleniem-ii/README.md) | `en` | `article` | 0 |
-| inactive | 91 | [Cursor CLI и как меняется разработка с появлением ИИ](../documents/inactive/cursor-cli-i-kak-menyaetsya-razrabotka-s-poyavleniem-ii-2/README.md) | `en`, `ru` | `article` | 0 |
-| inactive | 92 | [Obsidian для управления знаниями: как организовать персональную базу знаний](../documents/inactive/obsidian-dlya-upravleniya-znaniyami-kak-organizovat-personalnuyu-bazu-znaniy/README.md) | `ru` | `article` | 0 |
-| inactive | 93 | [IT-AI-org: Фреймворк для оркестрации мульти-агентной разработки](../documents/inactive/it-ai-org-freymvork-dlya-orkestratsii-multi-agentnoy-razrabotki/README.md) | `en` | `article` | 0 |
-| inactive | 94 | [ИИ агент для создания отчетов в PDF: автоматизация генерации красивых документов](../documents/inactive/ii-agent-dlya-sozdaniya-otchetov-v-pdf-avtomatizatsiya-generatsii-krasivyh-dokumentov/README.md) | `en` | `article` | 0 |
-| inactive | 95 | [Алгоритм автоматической обработки заказов и загрузки в Business Central](../documents/inactive/algoritm-avtomaticheskoy-obrabotki-zakazov-i-zagruzki-v-business-central/README.md) | `en` | `article` | 0 |
-| inactive | 96 | [ИИ-агент помощник в написании статей: как я построил систему на Cursor + Obsidian](../documents/inactive/ai-agent-assistant-in-writing-articles-cursor-obsidian/README.md) | `en`, `ru` | `article` | 0 |
+## Navigation
+
+- [Topic index](README.md)
+- [Documents index](../documents/README.md)
