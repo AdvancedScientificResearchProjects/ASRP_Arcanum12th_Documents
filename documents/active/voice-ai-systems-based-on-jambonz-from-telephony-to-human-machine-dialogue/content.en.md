@@ -1,10 +1,8 @@
-"
-
 Telephony has long ceased to be just voice communication. Today it has become a digital infrastructure where calls can be analyzed, managed programmatically, and connected to artificial intelligence. This turns a regular conversation into a dialogue between a person and a system — alive, personalized, and data-driven.
 
 I graduated **from the Odesa National Academy of Telecommunications named after A. S. Popov**, where I studied signal physics, frequencies, and switching principles. Back then, it seemed like pure engineering — calculations, schematics, and laboratory instruments. But today, the same principles underlie **Voice AI systems**, where voice turns into a stream of data, and the logic of communication — into code.
 
-[\"\](images/dhtgbd1tmoe79f903lqbc/metadata.yaml)
+["\](images/dhtgbd1tmoe79f903lqbc/metadata.yaml)
 
 In the photo: the building of the Odesa National Academy of Telecommunications
 
@@ -16,7 +14,7 @@ I admit that in the future there will be systems of digital telepathy that trans
 But the essence of communication will not change: it will still be based on **the transmission of meanings and routing of signals between minds**.
 Telephony already performs this role today — only instead of neural impulses, it works with **voice, protocols, and code**.
 
-[\"\](images/ag1bsvwmsnpljydm3dvlk/metadata.yaml)
+["\](images/ag1bsvwmsnpljydm3dvlk/metadata.yaml)
 
 Alexander Stepanovich Popov — the inventor of radio and one of the founders of modern communication. In the background — the diagram and the first radio receiver demonstrated **May 7, 1895**.
 
@@ -83,7 +81,7 @@ The user hears the AI's response.
 
 This sequence reflects the entire path of the voice call — from the call initiator to the processing and response from the AI. Below is a diagram showing how these components connect with each other at the protocol and data stream levels:
 
-[\"\](images/xbsv3-4bcimyimbfxekz5/metadata.yaml)
+["\](images/xbsv3-4bcimyimbfxekz5/metadata.yaml)
 
 **Figure 1.** The voice call stream from the subscriber to the AI response via SIP, Jambonz, and the backend system.
 
@@ -97,11 +95,11 @@ Interaction between Jambonz and the application occurs via **webhooks or WebSoc
 
 When I first started studying telephony, much of it resembled working with analog measuring instruments. In laboratories, we recorded signals using **millivoltmeters**, analyzed distorted waveforms, and drew switching diagrams on large sheets. Back then, cloud APIs did not exist, but the principles were the same: measure, transmit, process, interpret. Today, the same tasks are solved digitally — only instead of cables and oscilloscopes, we work with **SIP streams, webhooks, and LLM models**.
 
-[\"\](images/bb5d2tkpclxdcgg571qsw/metadata.yaml)
+["\](images/bb5d2tkpclxdcgg571qsw/metadata.yaml)
 
 Photo: laboratory millivoltmeter B3-38A, Odessa Academy of Communications
 
-[\"\](images/dkeds6ludvgkwjuuzu3r3/metadata.yaml)
+["\](images/dkeds6ludvgkwjuuzu3r3/metadata.yaml)
 
 Photo: drawings of circuit diagrams — a traditional practice of engineering signal analysis
 
@@ -164,7 +162,13 @@ Now that we have figured out how the telephony architecture works and what role 
 When a user makes a call, Jambonz receives it via SIP and calls your backend, sending **webhook** with call information: number, time, session identifier (`call_sid`) and call direction. The backend responds **with a JSON scenario** indicating what to do next. The simplest example is to greet the user and start listening to speech:
 
 ```
-\napp.post('/webhooks/call', (req, res) => {\n  res.json([\n    { verb: 'say', text: 'Hello. Describe your dream.' },\n    { verb: 'gather', input: ['speech'], actionHook: '/webhooks/gather' }\n  ]);\n});
+
+app.post('/webhooks/call', (req, res) => {
+  res.json([
+    { verb: 'say', text: 'Hello. Describe your dream.' },
+    { verb: 'gather', input: ['speech'], actionHook: '/webhooks/gather' }
+  ]);
+});
 ```
 
 - `say` — synthesizes speech via TTS;
@@ -175,7 +179,14 @@ When a user makes a call, Jambonz receives it via SIP and calls your backend, se
 When the user speaks, Jambonz sends the recognized text to your backend via  `actionHook`. You can then use any LLM model (e.g., GPT or Gemini) to generate a response:
 
 ```
-app.post('/webhooks/gather', async (req, res) => {\n  const userInput = req.body.speech.transcript;\n  const reply = await ai.generate(userInput); // Call LLM API\n  res.json([\n    { verb: 'say', text: reply },\n    { verb: 'gather', input: ['speech'], actionHook: '/webhooks/gather' }\n  ]);\n});
+app.post('/webhooks/gather', async (req, res) => {
+  const userInput = req.body.speech.transcript;
+  const reply = await ai.generate(userInput); // Call LLM API
+  res.json([
+    { verb: 'say', text: reply },
+    { verb: 'gather', input: ['speech'], actionHook: '/webhooks/gather' }
+  ]);
+});
 ```
 
 Thus,   is created**a dialog cycle** where Jambonz responds with voice, and AI manages the content of the conversation.
@@ -185,7 +196,10 @@ Thus,   is created**a dialog cycle** where Jambonz responds with voice, and AI 
 When the conversation is over, the application can return final commands:
 
 ```
-res.json([\n  { verb: 'say', text: 'Thank you for the conversation. Goodbye.' },\n  { verb: 'hangup' }\n]);
+res.json([
+  { verb: 'say', text: 'Thank you for the conversation. Goodbye.' },
+  { verb: 'hangup' }
+]);
 ```
 #### 4. Components and Protocols
 
@@ -202,5 +216,3 @@ Today we manage calls just as engineers once managed radio signals — only now 
 
 There is something symbolic in this: every communication technology — from radio to neural interfaces — solves the same problem — to be heard and to be understood.
 Jambonz shows how old principles can be translated into a new context, where *voice becomes code* and code becomes part of a live conversation.
-
-"

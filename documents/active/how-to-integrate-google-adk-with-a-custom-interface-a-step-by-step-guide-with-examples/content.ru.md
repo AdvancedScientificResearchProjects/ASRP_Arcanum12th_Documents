@@ -1,7 +1,5 @@
-"
-
 **Привет всем!**
-Меня зовут [**Михайло Капустин**](\"https://www.linkedin.com/in/mykhailo-kapustin-55885612a/\") Я разработчик с 10-летним опытом, соучредитель и технический директор исследовательского проекта *Расширенные научные исследовательские проекты*.
+Меня зовут [**Михайло Капустин**](https://www.linkedin.com/in/mykhailo-kapustin-55885612a/) Я разработчик с 10-летним опытом, соучредитель и технический директор исследовательского проекта *Расширенные научные исследовательские проекты*.
 
 Недавно мне была поставлена задача создать пользовательского интерактивного агента с пользовательским интерфейсом **который можно было бы интегрировать в существующую инфраструктуру нашего проекта** Я начал исследовать, обсуждал с другими инженерами — включая **Григория Носырева** (старший инженер-программист в Workato) — и осознал нечто важное: существует очень мало документации или публичных рекомендаций о том, как интегрировать **Набор инструментов для разработки агентов Google (ADK)** в реальные интерфейсы.
 
@@ -15,24 +13,31 @@
 
 Вот пример минимального агента, использующего официальный
 
-adk-python [пакет:](\"https://github.com/google/adk-python\") из
+adk-python [пакет:](https://github.com/google/adk-python) из
 
 ```
-google. adk. .агенты импорт Агент \nиз google.adk.инструменты импорт google_search
+google. adk. .агенты импорт Агент
+из google.adk.инструменты импорт google_search
 ```
 ```
-root_agent = Agent( \n   name=\"search_assistant\", \n   model=\"gemini-2.0-flash\", # Или ваша предпочтительная модель Gemini \n   instruction=\"Вы полезный помощник. Отвечайте на вопросы пользователей, используя Google Search, когда это необходимо.\",    \n   description=\"Помощник, который может искать в интернете.\",\n   tools=[google_search] \n)
+root_agent = Agent(
+   name="search_assistant",
+   model="gemini-2.0-flash", # Или ваша предпочтительная модель Gemini
+   instruction="Вы полезный помощник. Отвечайте на вопросы пользователей, используя Google Search, когда это необходимо.",
+   description="Помощник, который может искать в интернете.",
+   tools=[google_search]
+)
 ```
 
 Вы определяете инструкции, подключаете инструмент (например, `google_search`), и всё — агент готов общаться с вами и искать информацию через Google Search.
 
-> *Если вы хотите начать с чего-то более продвинутого, я рекомендую ознакомиться с официальным* `adk-samples`[*репозиторием*](\"https://github.com/google/adk-samples\")*, где вы найдете рабочие шаблоны, включая агентов с вызовами функций, цепочками рассуждений, внутренним состоянием и встроенными тестами.*
+> *Если вы хотите начать с чего-то более продвинутого, я рекомендую ознакомиться с официальным* `adk-samples`[*репозиторием*](https://github.com/google/adk-samples)*, где вы найдете рабочие шаблоны, включая агентов с вызовами функций, цепочками рассуждений, внутренним состоянием и встроенными тестами.*
 
 📎 Чтобы запустить агента, просто выполните команду: `adk web`
 
 Это запустит **готовый к использованию веб-интерфейс** где вы можете немедленно взаимодействовать с агентом — точно так же, как в полнофункциональном чате.
 
-[\"https://arcanum12th.education/storage/documents/41bdec31-c5bc-4b78-8cf7-58b317e52b86/He1500AgjqSqSZbYHcCMp.png\](images/he1500agjqsqszbyhccmp/metadata.yaml)
+[image](images/he1500agjqsqszbyhccmp/metadata.yaml)
 
 Все работает локально — не требуется дополнительный код или настройка инфраструктуры.
 
@@ -40,7 +45,7 @@ root_agent = Agent( \n   name=\"search_assistant\", \n   model=\"gemini-2.0-flas
 
 Когда вы отправляете первое сообщение через поле ввода “Введите сообщение…” в `adk web` интерфейсе, Google ADK автоматически создает уникальную сессию для текущего диалога. С этого момента все, что происходит между вами и LLM, хранится в контексте этой сессии.
 
-[\"https://arcanum12th.education/storage/documents/41bdec31-c5bc-4b78-8cf7-58b317e52b86/ffIjUs3695a8I4fnKwuab.png\](images/ffijus3695a8i4fnkwuab/metadata.yaml)
+[image](images/ffijus3695a8i4fnkwuab/metadata.yaml)
 
 В каждой сессии агент поддерживает свое **собственное внутреннее состояние**, которое включает:
 
@@ -71,12 +76,15 @@ adk api_server
 После этого локальный интерфейс FastAPI запускается на порту `8000`:
 
 ```
-INFO:     Запущен процесс сервера [18018]\nINFO:     Ожидание запуска приложения.\nINFO:     Запуск приложения завершен.\nINFO:     Uvicorn работает на http://127.0.0.1:8000 (Нажмите CTRL+C для выхода)
+INFO:     Запущен процесс сервера [18018]
+INFO:     Ожидание запуска приложения.
+INFO:     Запуск приложения завершен.
+INFO:     Uvicorn работает на http://127.0.0.1:8000 (Нажмите CTRL+C для выхода)
 ```
 
 И вы можете получить доступ к документации Google ADK API по адресу: `http://127.0.0.1:8000/docs`
 
-[\"https://arcanum12th.education/storage/documents/41bdec31-c5bc-4b78-8cf7-58b317e52b86/NsBrYrhwCopYcgByHVqW_.png\](images/nsbryrhwcopycgbyhvqw/metadata.yaml)
+[image](images/nsbryrhwcopycgbyhvqw/metadata.yaml)
 
 📎 Здесь вы найдете полную документацию FastAPI со всеми доступными конечными точками, включая:
 
@@ -98,27 +106,34 @@ Google предлагает три официальных варианта ра�
 - **Cloud Run** — легкий способ запускать контейнеры в облаке;
 - **Пользовательская инфраструктура** — самостоятельное развертывание с использованием Docker, GKE или локальных решений.
 
-[\"https://arcanum12th.education/storage/documents/41bdec31-c5bc-4b78-8cf7-58b317e52b86/VK4Wyo5TjNUhSjOLQXKqt.png\](images/vk4wyo5tjnuhsjolqxkqt/metadata.yaml)
+[image](images/vk4wyo5tjnuhsjolqxkqt/metadata.yaml)
 
 Из трех вариантов я выбрал **Vertex AI Agent Engine** — полностью управляемая платформа, созданная специально для развертывания LLM-агентов в производстве. Она позволяет вам сосредоточиться на логике, не беспокоясь об инфраструктуре, сетевом взаимодействии, балансировке нагрузки или аутентификации.
 
 Процесс развертывания чрезвычайно прост. Как только вы создали вашего агента:
 
 ```
-app = reasoning_engines.AdkApp(\n    агент= root_agent,\n    enable_tracing=True,\n)
+app = reasoning_engines.AdkApp(
+    агент= root_agent,
+    enable_tracing=True,
+)
 ```
 
 Вы можете развернуть его с помощью одной команды:
 
 ```
-remote_app = agent_engines.create(\n    agent_engine=app,\n    requirements=[\"google-cloud-aiplatform[adk,agent_engines]\"],\n    extra_packages=[\"./path_to_folder_with_agent\"],\n)
+remote_app = agent_engines.create(
+    agent_engine=app,
+    requirements=["google-cloud-aiplatform[adk,agent_engines]"],
+    extra_packages=["./path_to_folder_with_agent"],
+)
 ```
 
 И это всё. Agent Engine автоматически создает контейнер, запускает сервер и предоставляет конечную точку, к которой вы можете подключиться с вашего фронтенда или получить доступ через REST API.
 
 По сравнению с Cloud Run или особенно с пользовательской инфраструктурой, Agent Engine минимизирует инженерные затраты, ускоряет разработку и позволяет вашей команде сосредоточиться на тестировании и итерациях. И если потребуется — вы всегда можете расширить его своими собственными слоями аутентификации, ведения журналов или аналитики.
 
-📄 Документация по развертыванию: [https://google.github.io/adk-docs/deploy](\"https://google.github.io/adk-docs/deploy\").
+📄 Документация по развертыванию: [https://google.github.io/adk-docs/deploy](https://google.github.io/adk-docs/deploy).
 
 ### После развертывания: Знакомство с API Agent Engine API
 
@@ -137,14 +152,14 @@ remote_app = agent_engines.create(\n    agent_engine=app,\n    requirements=[\"g
 
 **Методы взаимодействия с агентом:**
 
-- `потоковый_запрос` — основной метод для интерактивного общения с агентом (через [SSE](\"https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/use/overview#rest_1\"))
+- `потоковый_запрос` — основной метод для интерактивного общения с агентом (через [SSE](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/use/overview#rest_1))
 - `асинхронный_потоковый_запрос` — аналогичный метод с поддержкой асинхронности
 - `потоковый_агент_запуск_с_событиями` — расширенная конечная точка, которая возвращает пошаговые события (например, рассуждения, вызовы функций и артефакты)
 
 📌 Важно понимать: вся логика диалога теперь зависит от этого API. Это означает, что вы можете создать свой собственный интерфейс, бэкенд или микросервис, используя эти точные конечные точки.
 
 🔗 Официальная документация API движка агента:
-[https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/use/overview](\"https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/use/overview\")
+[https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/use/overview](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/use/overview)
 
 ### Интеграция с производством: как подключить вашу модель к продукту
 
@@ -175,7 +190,7 @@ remote_app = agent_engines.create(\n    agent_engine=app,\n    requirements=[\"g
 5. Бэкенд получает состояние сессии, используя `session_id`.
 6. Окончательный результат отправляется на фронтенд.
 
-[\"https://arcanum12th.education/storage/documents/41bdec31-c5bc-4b78-8cf7-58b317e52b86/x4qHLudb47oCumppO03p6.png\](images/x4qhludb47ocumppo03p6/metadata.yaml)
+[image](images/x4qhludb47ocumppo03p6/metadata.yaml)
 
 Единственное предостережение заключается в **потоковой передаче**: вам нужно будет проксировать `stream_query` через WebSocket (или SSE), чтобы ответ поступал в реальном времени.
 
@@ -186,18 +201,25 @@ remote_app = agent_engines.create(\n    agent_engine=app,\n    requirements=[\"g
 Чтобы обновить состояние во время разговора, ADK предоставляет **механизм обратного вызова** — функции, которые автоматически срабатывают после генерации ответа или выполнения инструмента.
 
 **Документация по обратным вызовам:**
-📚 [https://google.github.io/adk-docs/callbacks/](\"https://google.github.io/adk-docs/callbacks/\")
+📚 [https://google.github.io/adk-docs/callbacks/](https://google.github.io/adk-docs/callbacks/)
 
 Вот базовый пример: функция `memorize_list` добавляет значение в список под определенным ключом в состоянии.
 
 ```
-def memorize_list(key: str, value: str, tool_context: ToolContext) -> словарь:\n    mem_dict = tool_context.state\n    если ключ не в mem_dict:\n        mem_dict[key] = []\n    если значение не в mem_dict[key]:\n        mem_dict[key].добавить(значение)\n    вернуть {\"статус\": f'Сохранено \"{key}\": \"{value}\"'}
+def memorize_list(key: str, value: str, tool_context: ToolContext) -> словарь:
+    mem_dict = tool_context.state
+    если ключ не в mem_dict:
+        mem_dict[key] = []
+    если значение не в mem_dict[key]:
+        mem_dict[key].добавить(значение)
+    вернуть {"статус": f'Сохранено "{key}": "{value}"'}
 ```
 
 Теперь давайте свяжем эту функцию с агентом, используя `after_model_callback`, чтобы данные сохранялись после каждого ответа LLM:
 
 ```
-def сохранить_в_состоянии(callback_context: CallbackContext, llm_response: LlmResponse) -> Optional[LlmResponse]:\n    запомнить_список(\"прогресс\", llm_response.content.parts[0].text, callback_context)
+def сохранить_в_состоянии(callback_context: CallbackContext, llm_response: LlmResponse) -> Optional[LlmResponse]:
+    запомнить_список("прогресс", llm_response.content.parts[0].text, callback_context)
 ```
 
 Этот обратный вызов будет автоматически вызван после генерации каждого ответа, позволяя агенту обновлять свое внутреннее состояние без какого-либо участия со стороны фронтенда или бэкенда. Благодаря этому подходу агент становится «осведомленным о памяти»: он знает, на каком этапе находится пользователь, что уже было завершено и что делать дальше.
@@ -228,12 +250,38 @@ API предоставляет два режима взаимодействия:
 #### Пример запроса:
 
 ```
-{\n  \"classMethod\": \"create_session\",\n  \"input\": {\n    \"user_id\": \"user_id\",\n    \"state\": {\n       \"user\": {\n            \"gender\": \"man\",\n            \"city\": \"Berlin\"\n        }\n      /* структура состояния здесь */\n    }\n  }\n}
+{
+  "classMethod": "create_session",
+  "input": {
+    "user_id": "user_id",
+    "state": {
+       "user": {
+            "gender": "man",
+            "city": "Berlin"
+        }
+      /* структура состояния здесь */
+    }
+  }
+}
 ```
 #### Пример ответа:
 
 ```
-{\n  \"output\": {\n    \"state\": {\n       \"user\": {\n            \"gender\": \"man\",\n            \"city\": \"Berlin\"\n        }\n    },\n    \"lastUpdateTime\": 1753711142.2750449,\n    \"userId\": \"user_id\",\n    \"appName\": \"app_name\",\n    \"id\": \"2971967285494808576\",\n    \"events\": []\n  }\n}
+{
+  "output": {
+    "state": {
+       "user": {
+            "gender": "man",
+            "city": "Berlin"
+        }
+    },
+    "lastUpdateTime": 1753711142.2750449,
+    "userId": "user_id",
+    "appName": "app_name",
+    "id": "2971967285494808576",
+    "events": []
+  }
+}
 ```
 
 Здесь `id` поле представляет идентификатор сессии.
@@ -242,12 +290,39 @@ API предоставляет два режима взаимодействия:
 **Пример запроса:**
 
 ```
-{\n  \"user_id\": \"user_id\",\n  \"session_id\": \"sessionId\",\n  \"message\": \"Какова погода в Берлине сегодня?\"\n}
+{
+  "user_id": "user_id",
+  "session_id": "sessionId",
+  "message": "Какова погода в Берлине сегодня?"
+}
 ```
 #### Пример ответа:
 
 ```
-{\n  \"content\": {\n    \"parts\": [\n      {\n        \"text\": \"{LLM ответ на ваше сообщение}\"\n      }\n    ],\n    \"роль\": \"модель\"\n  },\n  \"метаданные_использования\": {\n    \"количество_токенов_кандидатов\": 74,\n    \"количество_токенов_подсказки\": 2990,\n    \"общее_количество_токенов\": 3064\n  },\n  \"идентификатор_вызова\": \"e-d4bf65a1-b728-4c4d-9ead-bd1358e29275\",\n  \"автор\": \"ваше_имя_llm\",\n  \"действия\": {\n    \"изменение_состояния\": {},\n    \"изменение_артефакта\": {},\n    \"запрашиваемые_конфигурации_аутентификации\": {}\n  },\n  \"ид\": \"78b41809-90ad-427b-a8df-bc9ce8167c6a\",\n  \"временная_метка\": 1753711240.486078\n}
+{
+  "content": {
+    "parts": [
+      {
+        "text": "{LLM ответ на ваше сообщение}"
+      }
+    ],
+    "роль": "модель"
+  },
+  "метаданные_использования": {
+    "количество_токенов_кандидатов": 74,
+    "количество_токенов_подсказки": 2990,
+    "общее_количество_токенов": 3064
+  },
+  "идентификатор_вызова": "e-d4bf65a1-b728-4c4d-9ead-bd1358e29275",
+  "автор": "ваше_имя_llm",
+  "действия": {
+    "изменение_состояния": {},
+    "изменение_артефакта": {},
+    "запрашиваемые_конфигурации_аутентификации": {}
+  },
+  "ид": "78b41809-90ad-427b-a8df-bc9ce8167c6a",
+  "временная_метка": 1753711240.486078
+}
 ```
 
 После этого взаимодействия вы можете снова запросить состояние сессии, используя `query` режим, чтобы проверить, что происходит внутри LLM и как оно развивается со временем.
@@ -255,20 +330,67 @@ API предоставляет два режима взаимодействия:
 **Пример запроса:**
 
 ```
-{\n    \"classMethod\": \"get_session\",\n    \"input\": {\n      \"session_id\": \"{sessionId}\",\n      \"user_id\": \"{userId}\",\n    }\n}
+{
+    "classMethod": "get_session",
+    "input": {
+      "session_id": "{sessionId}",
+      "user_id": "{userId}",
+    }
+}
 ```
 
 **Пример ответа:**
 
 ```
-{\n  \"events\": [\n    {\n      \"content\": [\n        {\n            \"parts\": [\n              {\n                \"text\": \"{LLM response to your message}\"\n              }\n            ],\n            \"role\": \"model\"\n        }    \n      ],\n      \"groundingMetadata\": null,\n      \"errorCode\": null,\n      \"invocationId\": 'e-eb9b81ac-d901-4117-a79e-4766e7eb955a',\n      \"timestamp\": 1753708785.467739,\n      \"errorMessage\": ноль,\n      \"longRunningToolIds\": ноль,\n      \"branch\": ноль,\n      \"author\": \"user\",\n      \"interrupted\": ноль,\n      \"turnComplete\": ноль,\n      \"usageMetadata\": ноль,\n      \"customMetadata\": ноль,\n      \"actions\": [Object],\n      \"partial\": ноль,\n      \"id\": \"2337804162965700608\"\n    }\n  ],\n  \"appName\": \"app_name\",\n  \"userId\": 'bec12377-b51e-4172-b7f3-d287012490f6',\n  \"id\": '8160114056225619968',\n  \"состояние\": {\n     \"пользователь\": {\n            \"пол\": \"мужчина\",\n            \"город\": \"Берлин\"\n      },\n      \"текущий_вопрос\": \"Какова погода в Берлине сегодня?\"\n  },\n  \"времяПоследнегоОбновления\": 1753711273.97866\n}
+{
+  "events": [
+    {
+      "content": [
+        {
+            "parts": [
+              {
+                "text": "{LLM response to your message}"
+              }
+            ],
+            "role": "model"
+        }
+      ],
+      "groundingMetadata": null,
+      "errorCode": null,
+      "invocationId": 'e-eb9b81ac-d901-4117-a79e-4766e7eb955a',
+      "timestamp": 1753708785.467739,
+      "errorMessage": ноль,
+      "longRunningToolIds": ноль,
+      "branch": ноль,
+      "author": "user",
+      "interrupted": ноль,
+      "turnComplete": ноль,
+      "usageMetadata": ноль,
+      "customMetadata": ноль,
+      "actions": [Object],
+      "partial": ноль,
+      "id": "2337804162965700608"
+    }
+  ],
+  "appName": "app_name",
+  "userId": 'bec12377-b51e-4172-b7f3-d287012490f6',
+  "id": '8160114056225619968',
+  "состояние": {
+     "пользователь": {
+            "пол": "мужчина",
+            "город": "Берлин"
+      },
+      "текущий_вопрос": "Какова погода в Берлине сегодня?"
+  },
+  "времяПоследнегоОбновления": 1753711273.97866
+}
 ```
 
 Теперь у нас есть всё, что нам нужно:
 мы можем отправлять сообщения агенту, обновлять сессию `состояние` с каждой интеракцией и получать последнее `состояние` в любой момент. Это открывает двери для создания агентов с памятью, которые динамически отслеживают прогресс и контекст.
 
 📄 Официальная документация:
-[https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/use/overview](\"https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/use/overview\")
+[https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/use/overview](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/use/overview)
 
 ### Заключение
 
@@ -285,5 +407,3 @@ API предоставляет два режима взаимодействия:
 
 Интерфейс LLM не является конечной точкой.
 Это начало новой ветви в архитектуре вашего продукта.
-
-"

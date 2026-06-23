@@ -1,19 +1,43 @@
-# Why Would an Eagle Need Binoculars If It Won't Even Look at a Hummingbird?
+# Why would an eagle need binoculars if it won't even look at a hummingbird, or how official science has approached…
 
-Source document ID: `b13e07ed-c822-468b-a81f-1adb61514aab`
+Discover why an eagle might need binoculars and how official science explains this thought-provoking question.
 
-Status: `active`  
-Type: `article`  
-Published: `2020-11-02T09:25:06.805Z`  
-Updated: `2025-05-12T15:14:42.746Z`
+## Article Card
 
-The article uses the metaphor of an eagle, binoculars, and a hummingbird to discuss how official science approaches unusual or hard-to-observe phenomena, with references to perception, consciousness, and related research.
+| Field | Value |
+| --- | --- |
+| Status | `active` |
+| Topic | [Reference & Miscellaneous](../../../topics/reference-and-misc.md) |
+| Source type | `article` |
+| Source index | `5` |
+| Source document ID | `b13e07ed-c822-468b-a81f-1adb61514aab` |
+| Published | `2020-11-02T09:25:06.805Z` |
+| Updated | `2025-05-12T15:14:42.746Z` |
+| Languages | `en`, `ru` |
+| Image metadata records | 17 |
+| Local image binaries | 17 |
 
-## Available Languages
+## Available Translations
 
 - [English](content.en.md)
 - [Russian](content.ru.md)
 
+## Titles
+
+- `en`: Why would an eagle need binoculars if it won't even look at a hummingbird, or how official science has approached…
+- `ru`: Для чего орлу бинокль, если на колибри он и не посмотрит, или как официальная наука приблизилась к…
+
+## Files
+
+- [Structured metadata](metadata.yaml)
+- [Image archive](images/)
+
+## Hub Navigation
+
+- [Documents index](../../README.md)
+- [Active materials](../README.md)
+- [Topic index](../../../topics/README.md)
+
 ## Notes
 
-The source metadata includes localized titles and descriptions beyond English and Russian, but only English and Russian content is migrated. Embedded video iframes from the source were preserved as plain video URLs in Markdown.
+This card is a navigation and metadata summary. The full article body is stored in the `content.<lang>.md` files listed above. Only English and Russian source content is migrated into this hub.

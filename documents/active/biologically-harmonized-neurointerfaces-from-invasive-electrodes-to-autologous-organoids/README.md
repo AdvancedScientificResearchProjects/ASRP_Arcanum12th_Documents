@@ -4,19 +4,40 @@ Invasive neurointerfaces (Utah array, Neuropixels, Neuralink) demonstrate remark
 
 ## Article Card
 
-- **Status:** active
-- **Source type:** article
-- **Source index:** 65
-- **Published:** not specified
-- **Available translations:** [en](content.en.md), [ru](content.ru.md)
-- **Images archived:** 2
+| Field | Value |
+| --- | --- |
+| Status | `active` |
+| Topic | [ASRP Research & Biomedicine](../../../topics/asrp-research.md) |
+| Source type | `article` |
+| Source index | `65` |
+| Source document ID | `15e5bc9a-4be4-4d7d-87b8-90c4cd7d499c` |
+| Published | `not specified` |
+| Updated | `2025-10-16T15:47:54.311Z` |
+| Languages | `en`, `ru` |
+| Image metadata records | 1 |
+| Local image binaries | 0 |
+
+## Available Translations
+
+- [English](content.en.md)
+- [Russian](content.ru.md)
+
+## Titles
+
+- `en`: Biologically harmonized neurointerfaces: from invasive electrodes to autologous organoids
+- `ru`: Биологически согласованные нейроинтерфейсы: от инвазивных электродов к аутологичным органоидам
 
 ## Files
 
-- [EN full article](content.en.md)
-- [RU full article](content.ru.md)
+- [Structured metadata](metadata.yaml)
 - [Image archive](images/)
 
-## Source Metadata
+## Hub Navigation
 
-Structured source fields are preserved in [metadata.yaml](metadata.yaml).
+- [Documents index](../../README.md)
+- [Active materials](../README.md)
+- [Topic index](../../../topics/README.md)
+
+## Notes
+
+This card is a navigation and metadata summary. The full article body is stored in the `content.<lang>.md` files listed above. Only English and Russian source content is migrated into this hub.

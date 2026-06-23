@@ -4,17 +4,37 @@
 
 ## Article Card
 
-- **Status:** inactive
-- **Source type:** article
-- **Source index:** 95
-- **Published:** not specified
-- **Available translations:** [en](content.en.md)
-- **Images archived:** 0
+| Field | Value |
+| --- | --- |
+| Status | `inactive` |
+| Topic | [AI & Software Engineering](../../../topics/ai-and-software.md) |
+| Source type | `article` |
+| Source index | `95` |
+| Source document ID | `43f00a42-a43b-482d-a042-2a55d4d6a765` |
+| Published | `not specified` |
+| Updated | `2026-02-16T08:49:23.710Z` |
+| Languages | `en` |
+| Image metadata records | 0 |
+| Local image binaries | 0 |
+
+## Available Translations
+
+- [English](content.en.md)
+
+## Titles
+
+- `ru`: Алгоритм автоматической обработки заказов и загрузки в Business Central
 
 ## Files
 
-- [EN full article](content.en.md)
+- [Structured metadata](metadata.yaml)
 
-## Source Metadata
+## Hub Navigation
 
-Structured source fields are preserved in [metadata.yaml](metadata.yaml).
+- [Documents index](../../README.md)
+- [Inactive materials](../README.md)
+- [Topic index](../../../topics/README.md)
+
+## Notes
+
+This card is a navigation and metadata summary. The full article body is stored in the `content.<lang>.md` files listed above. Only English and Russian source content is migrated into this hub.

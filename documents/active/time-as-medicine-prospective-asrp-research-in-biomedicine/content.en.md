@@ -1,9 +1,8 @@
-"
 ## **Time as Medicine: Promising ASRP Research in Biomedicine**
 
-At the Department of Biomedical Research of the independent research group Advanced Scientific Research Projects, under the leadership of Valeria Alexandrovna Ovsyannikova, we are developing a revolution in medicine: drugs and physiotherapy, where the main active ingredient is not a molecule, but a local rhythm of time. Imagine: we take cells, blood plasma, or even radioactive agents and \"program\" them to a different rate of time than the surrounding world. This is not fiction, but our real experiments at the intersection of biophysics and systemic medicine, where we make time work for healing.
+At the Department of Biomedical Research of the independent research group Advanced Scientific Research Projects, under the leadership of Valeria Alexandrovna Ovsyannikova, we are developing a revolution in medicine: drugs and physiotherapy, where the main active ingredient is not a molecule, but a local rhythm of time. Imagine: we take cells, blood plasma, or even radioactive agents and "program" them to a different rate of time than the surrounding world. This is not fiction, but our real experiments at the intersection of biophysics and systemic medicine, where we make time work for healing.
 
-[\"https://arcanum12th.education/storage/0watny-ZkEtaJji7JmLKJ.jpeg\](images/0watny-zketajji7jmlkj/metadata.yaml)
+[image](images/0watny-zketajji7jmlkj/metadata.yaml)
 ## Our technology: Modulation of biological time as a programmable parameter
 
 Our technology is based on the concept of biological time as a parameter reflecting the rate of internal processes of a living system. We consider it not as an abstract philosophical category, but as a dynamic characteristic of metabolic, biochemical, and structural activity that can be modulated under controlled conditions.
@@ -16,7 +15,7 @@ After being introduced into the body, the carrier reaches target cells and exert
 
 The effect is temporary and limited to a therapeutic window — from hours to days. As the system gradually returns to its initial synchronization with the external environment, entropic relaxation occurs. Thus, the proposed technology represents a transition from the delivery of active molecules to the management of the temporal architecture of biological processes, where the therapeutic tool is not a chemical compound, but a regulated rate of life reactions.
 
-[\"https://arcanum12th.education/storage/Ap0kVcXyWugs2-JiQFZFB.jpeg\](images/ap0kvcxywugs2-jiqfzfb/metadata.yaml)
+[image](images/ap0kvcxywugs2-jiqfzfb/metadata.yaml)
 ## The concept of biological time modulation opens up applied areas — from regenerative medicine to new forms of physiotherapy. We are talking about a targeted change in the rate of biological processes in a local area of impact, which allows us to correct the rate of repair, metabolic density, and dynamics of cell cycles.
 
 In regenerative models, this manifests as an acceleration of recovery reactions, including DNA repair processes and remodeling of the tissue matrix. In oncological scenarios, the opposite vector is theoretically possible — a decrease in metabolic intensity and a slowdown in proliferative activity. In transplantology, the possibility of stabilizing the optimal metabolic state of tissues in critical time windows is of interest. In parallel, the direction of non-invasive field physiotherapy, focused on the synchronization of functional rhythms of organs and tissues, is developing.
@@ -31,14 +30,14 @@ Currently, a set of autologous concentrates of various compositions and function
 
 The proposed approach forms a new therapeutic direction, where the object of management is not only the molecular composition of the environment, but also the dynamic architecture of biological processes.
 
-[\"https://arcanum12th.education/storage/SdkdRsBZLWuv7m-MatcRk.jpeg\](images/sdkdrsbzlwuv7m-matcrk/metadata.yaml)
+[image](images/sdkdrsbzlwuv7m-matcrk/metadata.yaml)
 ## **We are Pioneers of Temporal Medicine**
 
 At ASRP, led by Valeriya Alexandrovna Ovsyannikova, Director of the Department of Biomedical Research, we are writing history. This is not a replacement for pharmacology, but a super-layer—temporal medicine, where desynchronization is a thing of the past. Our pilot tests are striking: tissue synchronization produces effects unattainable by chemistry. Join the future—it's already ticking our way.
 
 Imagine that instead of drug molecules, a modified rhythm of time is introduced into the patient's cells, not a substance. The independent research group Advanced Scientific Research Project (ASRP) is working on this bold idea, developing a fundamentally new class of therapeutic agents and physiotherapy methods. Their approach relies on local deviation of the course of time in biological objects—cells, tissues, or carriers such as blood plasma. This is promising research at the intersection of biophysics, systems medicine, and theoretical ideas about the nature of time, with cautious reservations about the hypothetical status of the concept.
 
-[\"https://arcanum12th.education/storage/4ac2F6kAqYm13yspQXQQx.jpeg\](images/4ac2f6kaqym13yspqxqqx/metadata.yaml)
+[image](images/4ac2f6kaqym13yspqxqqx/metadata.yaml)
 
 The heterogeneity of biological time can be considered by analogy with the heterogeneity of physiological parameters of the body. In clinical practice, normal body temperature is conventionally taken to be 36.6–37 °C, but in reality, different tissues function in different thermodynamic modes: the brain and liver show higher metabolic activity and heat release, while peripheral tissues and muscles operate under different energy conditions. These gradients reflect differences in the intensity of metabolic processes and local levels of entropy.
 
@@ -50,28 +49,28 @@ This approach is based on modern biophysics ideas about the role of entropic and
 
 Thus, the concept of heterogeneity of biological time is considered as a model for describing differences in the pace of life processes and a potential tool for explaining the mechanisms of functional discoordination in diseases.
 
-[\"https://arcanum12th.education/storage/K31EqHH3v-XSkrommlbfS.jpeg\](images/k31eqhh3v-xskrommlbfs/metadata.yaml)
+[image](images/k31eqhh3v-xskrommlbfs/metadata.yaml)
 ## **Theoretical Roots: From Kozyrev to Modern Biophysics**
 
-ASRP's ideas cautiously rely on the work of Nikolai Kozyrev, a Soviet astronomer who experimentally studied time as a physical medium in the mid-20th century. Kozyrev assumed the anisotropy of time—its unevenness under the influence of matter, entropy, and energy—and even conducted experiments with \"time radiation.\" This remains controversial in mainstream physics, but finds an echo in biophysics, where the time scales of processes (from nanoseconds of enzymatic reactions to days of tissue regeneration) determine health.
+ASRP's ideas cautiously rely on the work of Nikolai Kozyrev, a Soviet astronomer who experimentally studied time as a physical medium in the mid-20th century. Kozyrev assumed the anisotropy of time—its unevenness under the influence of matter, entropy, and energy—and even conducted experiments with "time radiation." This remains controversial in mainstream physics, but finds an echo in biophysics, where the time scales of processes (from nanoseconds of enzymatic reactions to days of tissue regeneration) determine health.
 
 Another reference is Vladimir Chernobrov's hypothesis that diseases can be associated with a desynchronization of the body's internal time—a purely speculative idea, not confirmed by consensus, but stimulating systemic medicine. ASRP emphasizes that their approach is an extrapolation to biology of ideas about gravitational-relativistic effects enhanced by hyperbolic fields.
 
-[\"https://arcanum12th.education/storage/HSIKIGKRLLYDWmOFIsEbZ.jpeg\](images/hsikigkrllydwmofisebz/metadata.yaml)
+[image](images/hsikigkrllydwmofisebz/metadata.yaml)
 ## **Applications: directing the vector towards a New Class of Drugs and Physiotherapy**
 
 With such agents, ASRP sees potential in:
 
 - **Acceleration of processes**: Tissue regeneration in wounds or neurons in Alzheimer's.
-- **Slowing degradation**: Controlling cancer cells by \"freezing\" their metabolism.
+- **Slowing degradation**: Controlling cancer cells by "freezing" their metabolism.
 - **Fixation of states**: Maintaining optimal metabolism in cryotherapy or transplantology.
 - **Compaction of reactions**: Compressing biochemical cycles for antibiotic-resistant infections.
 - **Physiotherapy**: Non-invasive field modulation for organ synchronization.
 
 This creates a class of agents impossible in classical pharmacology—comparable to the introduction of contrast agents in MRI, but with a temporary effect.
 
-[\"https://arcanum12th.education/storage/OXv8n1mPG7eS4de2Lp5VC.jpeg\](images/oxv8n1mpg7es4de2lp5vc/metadata.yaml)
+[image](images/oxv8n1mpg7es4de2lp5vc/metadata.yaml)
 
-ASRP opens the direction of \"temporal medicine\"—not a replacement for antibiotics, hormone therapy, or genetic engineering, but a new layer above them. Early-stage research requires verification in controlled trials, but the potential is revolutionary: treating desynchronizations at the level of time, where chemical approaches fail. Future deploys in clinics may revolutionize biomedicine if the hypotheses are confirmed.
+ASRP opens the direction of "temporal medicine"—not a replacement for antibiotics, hormone therapy, or genetic engineering, but a new layer above them. Early-stage research requires verification in controlled trials, but the potential is revolutionary: treating desynchronizations at the level of time, where chemical approaches fail. Future deploys in clinics may revolutionize biomedicine if the hypotheses are confirmed.
 
-[\"https://arcanum12th.education/storage/han3uMSMoU3MGM61-7rDu.jpeg\](images/han3umsmou3mgm61-7rdu/metadata.yaml)"
+[image](images/han3umsmou3mgm61-7rdu/metadata.yaml)

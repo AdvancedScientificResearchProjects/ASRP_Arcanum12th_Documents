@@ -1,20 +1,40 @@
 # TRON - Япония, 1980‑е: рождение ОС, опередившей своё время
 
-Archived public article from Arcanum12th materials.
+Archived public article from the Arcanum12th source export.
 
 ## Article Card
 
-- **Status:** active
-- **Source type:** article
-- **Source index:** 68
-- **Published:** 2025-12-15T22:03:36.671Z
-- **Available translations:** [ru](content.ru.md)
-- **Images archived:** 0
+| Field | Value |
+| --- | --- |
+| Status | `active` |
+| Topic | [Electronics & Operating Systems](../../../topics/electronics-and-systems.md) |
+| Source type | `article` |
+| Source index | `68` |
+| Source document ID | `f89e9afb-65c0-47be-a8a2-01c66b22f5f6` |
+| Published | `2025-12-15T22:03:36.671Z` |
+| Updated | `2026-03-20T11:13:01.865Z` |
+| Languages | `ru` |
+| Image metadata records | 0 |
+| Local image binaries | 0 |
+
+## Available Translations
+
+- [Russian](content.ru.md)
+
+## Titles
+
+- `ru`: TRON - Япония, 1980‑е: рождение ОС, опередившей своё время
 
 ## Files
 
-- [RU full article](content.ru.md)
+- [Structured metadata](metadata.yaml)
 
-## Source Metadata
+## Hub Navigation
 
-Structured source fields are preserved in [metadata.yaml](metadata.yaml).
+- [Documents index](../../README.md)
+- [Active materials](../README.md)
+- [Topic index](../../../topics/README.md)
+
+## Notes
+
+This card is a navigation and metadata summary. The full article body is stored in the `content.<lang>.md` files listed above. Only English and Russian source content is migrated into this hub.

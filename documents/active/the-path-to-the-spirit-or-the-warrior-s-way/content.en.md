@@ -1,8 +1,6 @@
-"
-
 *Lord Denis Banchenko*
 
-\"The most cunning trick of the devil is to convince you that he does not exist.\"
+"The most cunning trick of the devil is to convince you that he does not exist."
 
 — Charles Baudelaire (French poet 1821–1867)
 
@@ -27,4 +25,4 @@ We have studied the work of egregores, and their influence on consciousness, stu
 
 From these comics, in which We will reflect every significant event, You will learn much about the world of Magic and Mages, and about the right side, the side of Nagval. We hope this will give you understanding and arm you, prompting you to fight for your souls and your consciousness. We are well aware of what this may threaten us with and what it may lead to. We foresee that those on the right side do not wish you freedom. They want you to remain obedient fodder, and will do everything to stop us.
 
-They will involve all obsessed and inadequate people in the matter. Their communities, which will somehow be able to reach us. They will discredit us in every possible way. But We are ready for this, and soon You will see the first scene from the story, which is part of our path and may become the beginning of Your struggle for true freedom, the freedom of Your Spirit, and part of Your path, just as Carlos Castaneda's works became part of our path in their time. See you soon in the pages of artistic works on the left side and in Your dreams on the right. "
+They will involve all obsessed and inadequate people in the matter. Their communities, which will somehow be able to reach us. They will discredit us in every possible way. But We are ready for this, and soon You will see the first scene from the story, which is part of our path and may become the beginning of Your struggle for true freedom, the freedom of Your Spirit, and part of Your path, just as Carlos Castaneda's works became part of our path in their time. See you soon in the pages of artistic works on the left side and in Your dreams on the right.

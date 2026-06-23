@@ -32,7 +32,7 @@
 
 *“Электромагнитные поля в биосфере” под редакцией доктора физико-математических наук Н.В. Красногорской , Разделе 3—“Постановка исследования наличия связи между сенсорно разобщенными биообектами” глава IV—“Некоторые теоретические аспекты проблемы”, Том I , страницы с 367 по 369 . Академия наук СССР , Научный совет по проблемам биосферы , Министерство здравоохранения СССР , Всесоюзное научное медико-техническое общество .*
 
-\t ![](images/electromagnetic-fields-in-the-biosphere-edited-by-doctor-of-physical-and-mathema-9/original.jpeg) ![](images/electromagnetic-fields-in-the-biosphere-edited-by-doctor-of-physical-and-mathema-10/original.jpeg) ![](images/electromagnetic-fields-in-the-biosphere-edited-by-doctor-of-physical-and-mathema-11/original.jpeg)
+	 ![](images/electromagnetic-fields-in-the-biosphere-edited-by-doctor-of-physical-and-mathema-9/original.jpeg) ![](images/electromagnetic-fields-in-the-biosphere-edited-by-doctor-of-physical-and-mathema-10/original.jpeg) ![](images/electromagnetic-fields-in-the-biosphere-edited-by-doctor-of-physical-and-mathema-11/original.jpeg)
 
 *“Электромагнитные поля в биосфере” под редакцией доктора физико-математических наук Н.В. Красногорской , Разделе 3—“Постановка исследования наличия связи между сенсорно разобщенными биообектами” глава IV—“Некоторые теоретические аспекты проблемы”, Том I , страницы с 370 по 372 . Академия наук СССР , Научный совет по проблемам биосферы , Министерство здравоохранения СССР , Всесоюзное научное медико-техническое общество .*
 
