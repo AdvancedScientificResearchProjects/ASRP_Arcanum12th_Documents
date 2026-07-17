@@ -134,9 +134,7 @@ rg "source_document_id|published_at|languages" documents/ -g "metadata.yaml"
 .
 ├── README.md                 # This hub overview / Этот обзор хаба
 ├── metadata.yaml             # Machine-readable point of truth / Машиночитаемый источник истины
-├── .gitignore                # data/raw/ excluded (internal-only) / data/raw/ исключён (внутреннее)
-├── data/
-│   └── README.md             # Raw export is internal-only / Сырой экспорт — только внутри
+├── .gitignore                # editor/OS noise only / только шум редактора/ОС
 ├── documents/
 │   ├── README.md             # Active article catalog / Каталог активных статей
 │   └── <article-slug>/       # card + metadata + content + images / карточка + метаданные + контент + изображения
@@ -160,9 +158,9 @@ rg "source_document_id|published_at|languages" documents/ -g "metadata.yaml"
 | **RESTRICTED / ОГРАНИЧЕННЫЙ** | Core Team / Основная команда | 🔴 RED |
 | **INTERNAL / ВНУТРЕННИЙ** | Director Only / Только руководитель | ⚫ BLACK |
 
-> **EN:** This hub publishes **PUBLIC** material only — active free public articles from the Arcanum12th school. The raw internal CMS export (`data/raw/`) is **internal-only** and excluded from this repository. No student personal data (contacts, biodata, EEG/genetic/medical records) is published.
+> **EN:** This hub publishes **PUBLIC** material only — active free public articles from the Arcanum12th school. The raw internal CMS export is kept outside this repository entirely (not even a pointer folder is present). No student personal data (contacts, biodata, EEG/genetic/medical records) is published.
 >
-> **RU:** В этом хабе публикуется **только ПУБЛИЧНЫЙ** материал — активные бесплатные статьи школы Arcanum12th. Сырой экспорт внутренней CMS (`data/raw/`) — **только внутренний** и исключён из этого репозитория. Персональные данные студентов (контакты, биоданные, ЭЭГ/генетические/медицинские записи) не публикуются.
+> **RU:** В этом хабе публикуется **только ПУБЛИЧНЫЙ** материал — активные бесплатные статьи школы Arcanum12th. Сырой экспорт внутренней CMS хранится полностью вне этого репозитория (даже папки-указателя нет). Персональные данные студентов (контакты, биоданные, ЭЭГ/генетические/медицинские записи) не публикуются.
 
 ---
 
