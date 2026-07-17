@@ -2,7 +2,7 @@
 
 ## EN
 
-_Machine translation (GLM) from the Russian original._
+_Machine translation (Sonnet) from the Russian original._
 
 *Computer graphics depicting lotus flowers, symbolizing the charms of the human being, in Indian philosophy and mythology. It is on the position of the "Assemblage Point" within a certain frequency range corresponding to a chakra that one's "Caste" depends.*
 
