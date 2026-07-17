@@ -2,7 +2,7 @@
 
 ## EN
 
-_Machine translation (GLM) from the Russian original. / Перевод (машинный, GLM) с русского оригинала._
+_Machine translation (Sonnet) from the Russian original. / Перевод (машинный, Sonnet) с русского оригинала._
 
 # Know Your "Caste"
 
