@@ -1,0 +1,73 @@
+# Machine-readable point of truth for the arcanum12th-documents hub.
+# Keep in sync with README.md.
+repo:
+  name: arcanum12th-documents
+  org: AdvancedScientificResearchProjects
+  url: https://github.com/AdvancedScientificResearchProjects/arcanum12th-documents
+  role: Hub / Markdown knowledge hub for the Arcanum12th (12thArcanum) school
+  mode: hub
+  visibility_intended: public   # not flipped by this branch; owner does the final visibility gate
+
+title:
+  en: Arcanum12th Documents Hub
+  ru: Хаб документов Arcanum12th
+subtitle:
+  en: Markdown knowledge hub for the active free public materials of the Arcanum12th school and related ASRP publications
+  ru: Markdown-хаб публичных бесплатных материалов школы Arcanum12th и смежных публикаций ASRP
+
+language:
+  badge: EN/RU
+  hub_navigation: bilingual        # hub README + indexes are EN+RU
+  article_bodies: as-is            # per-article content.<lang>.md kept verbatim
+
+status:
+  badge: Active
+  quick_nav: active
+  footer: The hub is active and publishes only public Arcanum12th school materials, with the raw internal export excluded.
+  last_updated: 2026-07
+
+hub_snapshot:
+  active_articles: 65
+  articles_en_and_ru: 44
+  articles_ru_only: 20
+  articles_en_only: 1
+  image_metadata_records: 871
+  local_image_binaries: 217
+  missing_source_image_placeholders: 654
+  topics: 7
+
+patents:
+  directly_grounded: false
+  note_en: This documents hub is not directly grounded by a specific patent filing; it is a knowledge/catalog repository.
+  note_ru: Хаб документов не опирается напрямую на конкретную патентную заявку; это репозиторий знаний/каталог.
+  status_default: provisional/pending unless marked granted in the linked repository
+  portfolio:
+    - { name: FBHFS,            kz: "KZ 2025/1095.1", repo: denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent }
+    - { name: ASRP.art,         kz: "KZ 2025/0592.1 + PCT", repo: denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent }
+    - { name: ASRP.drift,       kz: "KZ 413554",      repo: denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent }
+    - { name: GFS,              kz: "KZ 2025/1096.1", repo: denisbanchenko/Kazpatent_Global_Forecasting_System_Patent }
+    - { name: Biophotonic,      kz: "KZ 2025/1097.1", repo: denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent }
+    - { name: Inspira-X,        kz: "KZ 2025/0914.1", repo: denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent }
+    - { name: Body Food System, kz: "",               repo: denisbanchenko/Kazpatent_Body_Food_System_Patent }
+
+publications_dois: []   # no verified DOIs asserted for this hub; do not invent IDs
+
+contact:
+  organization_en: Advanced Scientific Research Projects LLP
+  organization_ru: 'ТОО "Перспективные Научно-Исследовательские Разработки"'
+  country_en: Republic of Kazakhstan
+  country_ru: Республика Казахстан
+  website: https://asrp.tech
+  email: info@asrp.tech
+
+security:
+  published_tier: PUBLIC
+  excluded_internal:
+    - data/raw/        # raw internal CMS export — internal-only, gitignored on this branch
+  student_pii_published: false
+
+public_references:
+  - https://arcanum12th.education/
+  - https://arcanum12th.education/en/documents
+  - https://arcanum12th.education/en/about
+  - https://asrp.media/
