@@ -2,7 +2,7 @@
 
 ## EN
 
-_Machine translation (GLM) from the Russian original. / Перевод (машинный, GLM) с русского оригинала._
+_Machine translation (Sonnet) from the Russian original. / Перевод (машинный, Sonnet) с русского оригинала._
 
 Hello everyone! My name is **Mykhailo Kapustin**, I am Co-Founder & CTO of the transatlantic holding **ASRP** (Advanced Scientific Research Projects), an AI & Blockchain enthusiast. Work on this article was assisted by **Kyryl Zmiienko, Senior Artificial Intelligence Engineer (AI/ML), ASRP**, whose advice and technical vision played an important role in shaping the proposed solutions.
 

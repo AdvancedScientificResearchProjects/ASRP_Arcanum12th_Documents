@@ -2,7 +2,7 @@
 
 ## EN
 
-_Machine translation (GLM) from the Russian original. / Перевод (машинный, GLM) с русского оригинала._
+_Machine translation (Sonnet) from the Russian original. / Перевод (машинный, Sonnet) с русского оригинала._
 
 In the world of electronic devices, where thousands of components must interact with one another, efficient and standardized methods of communication are essential. One such key "language" for integrated devices is the **Inter-Integrated Circuit bus, or I2C (sometimes also denoted as ITC)**.
 
