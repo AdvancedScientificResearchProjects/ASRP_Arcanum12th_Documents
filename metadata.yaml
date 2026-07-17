@@ -62,8 +62,7 @@ contact:
 
 security:
   published_tier: PUBLIC
-  excluded_internal:
-    - data/raw/        # raw internal CMS export — internal-only, gitignored on this branch
+  excluded_internal: []   # raw internal CMS export lives entirely outside this repo (no pointer folder)
   student_pii_published: false
 
 public_references:
