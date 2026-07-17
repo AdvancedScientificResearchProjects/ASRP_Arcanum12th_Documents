@@ -1,0 +1,9 @@
+# Raw internal DB export — NOT part of the public surface.
+# Contains internal document UUIDs, deleted/draft records, and 367 raw article
+# bodies straight from the source CMS. Kept internally for auditability only.
+# The migrated, public-facing content lives under ../documents/ instead.
+data/raw/
+
+# macOS / editor noise
+.DS_Store
+*.swp
