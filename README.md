@@ -1,54 +1,104 @@
-# Arcanum12th Documents Hub
+# ARCANUM12TH DOCUMENTS HUB
+# ХАБ ДОКУМЕНТОВ ARCANUM12TH
 
-A Markdown knowledge hub for active free public materials from the Arcanum12th school and related ASRP publications.
+**Markdown knowledge hub for the active free public materials of the Arcanum12th (12thArcanum) school and related ASRP publications**
+**Markdown-хаб публичных бесплатных материалов школы Arcanum12th (12thArcanum) и смежных публикаций ASRP**
 
-This repository is designed for search, reading, citation, and future indexing. Every article lives in its own folder with a short README card, structured YAML metadata, clean Markdown content, and per-image metadata.
+---
 
-## Hub Snapshot
+<div align="center">
 
-| Metric | Count |
-| --- | ---: |
-| Active articles | 65 |
-| Articles with English and Russian | 44 |
-| Russian-only articles | 20 |
-| English-only articles | 1 |
-| Image metadata records | 871 |
-| Local image binaries | 217 |
-| Missing-source image placeholders | 654 |
+| Repository / Репозиторий | Status / Статус |
+|---------------------------|-----------------|
+| `arcanum12th-documents` | ACTIVE / АКТИВЕН |
 
-## Start Here
+**Organization / Организация:** Advanced Scientific Research Projects (ASRP)
 
-- [Documents Index](documents/README.md) - complete active article catalog.
-- [Topic Index](topics/README.md) - thematic entry points across all documents.
-- [Raw Export Data](data/raw/README.md) - original JSON export used for traceability.
+[![ASRP](https://img.shields.io/badge/ASRP-Research-blue)](https://github.com/AdvancedScientificResearchProjects)
+[![Language](https://img.shields.io/badge/Language-EN%2FRU-brightgreen)]()
+[![Mode](https://img.shields.io/badge/Mode-Hub-informational)]()
+[![Status](https://img.shields.io/badge/Status-Active-success)]()
 
-## Repository Layout
+**Part of Advanced Scientific Research Projects (ASRP) Ecosystem**
+**Часть Экосистемы Advanced Scientific Research Projects (ASRP)**
 
-```text
-.
-├── README.md
-├── data/
-│   └── raw/
-├── documents/
-│   ├── README.md
-│   └── <article-slug>/
-└── topics/
-    ├── README.md
-    └── *.md
-```
+</div>
 
-## Hub Rules
+---
 
-- Repository navigation, structure, and operational notes are in English.
-- The hub keeps active public source records only.
-- Article bodies are preserved only for `en` and `ru` source content.
-- Placeholder, test, inactive, deleted, and raw records without meaningful article content are skipped.
-- `content.<lang>.md` files contain the full article body as Markdown, not copied HTML.
-- Article `README.md` files are cards: abstract, metadata, links, and navigation, not full article copies.
-- Images are stored next to the article that uses them whenever a source binary is available.
-- Missing image binaries are represented with `metadata.yaml` records instead of broken Markdown images.
+<div align="center">
 
-## Search Examples
+[![💛 Support our work / Поддержать](https://img.shields.io/badge/💛%20Support%20our%20work-asrp.tech%2Fpatrons-FBBF24?style=for-the-badge)](https://asrp.tech/en/patrons)
+
+> **EN:** **If this work is valuable to you — support us.** 7 patron tiers from Principal Philanthropist to Individual Contributor.
+> **RU:** **Если эта работа вам полезна — поддержите нас.** 7 уровней меценатства — от Главного Филантропа до Индивидуального Вкладчика.
+>
+> **Support / Поддержать:** <https://asrp.tech/en/patrons>
+> **Investment inquiries / Инвестиционные запросы:** _pending — provide URL when available / в ожидании — добавляется при предоставлении_
+
+</div>
+
+---
+
+## QUICK NAVIGATION / БЫСТРАЯ НАВИГАЦИЯ
+
+| Section / Раздел | Description / Описание | Status / Статус |
+|---|---|---|
+| [Overview / Обзор](#overview--обзор) | What this hub is and how to read it / Что это за хаб и как его читать | Active / Активен |
+| [Documents Index / Индекс документов](documents/README.md) | Complete active article catalog (65 articles) / Полный каталог активных статей (65 статей) | Active / Активен |
+| [Topic Index / Индекс тем](topics/README.md) | 7 thematic entry points across all documents / 7 тематических точек входа по всем документам | Active / Активен |
+| [Hub Snapshot / Срез хаба](#hub-snapshot--срез-хаба) | Article, language and image counts / Счётчики статей, языков и изображений | Active / Активен |
+| [Structure / Структура](#structure--структура) | Repository layout / Структура репозитория | Active / Активен |
+| [Security / Безопасность](#security--безопасность) | Data classification tiers / Уровни классификации данных | Active / Активен |
+| [ASRP Ecosystem / Экосистема ASRP](#asrp-ecosystem--экосистема-asrp) | Related repos + patent portfolio / Сопутствующие репозитории + патентное портфолио | Active / Активен |
+| [Contact / Контакты](#contact--контакты) | Organization contact block / Контактный блок организации | Active / Активен |
+
+---
+
+## OVERVIEW / ОБЗОР
+
+### ENGLISH
+
+This repository is a **Markdown knowledge hub** for the active, free, public materials of the **Arcanum12th (12thArcanum) school** and related ASRP publications. It is built for **search, reading, citation, and future indexing**.
+
+Every article lives in its own folder with a short README card, structured YAML metadata, clean Markdown content (`content.<lang>.md`), and per-image metadata. The hub keeps **active public source records only** — placeholder, test, inactive, and deleted records were skipped during migration.
+
+The hub is **navigation-first**: the [Documents Index](documents/README.md) and the [Topic Index](topics/README.md) are the central entry points. Article bodies are preserved for `en` and `ru` source content; per-article bodies are otherwise kept as-is.
+
+### РУССКИЙ
+
+Этот репозиторий — **Markdown-хаб публичных бесплатных материалов** школы **Arcanum12th (12thArcanum)** и смежных публикаций ASRP. Он создан для **поиска, чтения, цитирования и будущей индексации**.
+
+Каждая статья лежит в собственной папке с краткой карточкой README, структурированными YAML-метаданными, чистым Markdown-контентом (`content.<lang>.md`) и попиксельными метаданными изображений. Хаб хранит **только активные публичные исходные записи** — записи-заглушки, тестовые, неактивные и удалённые были пропущены при миграции.
+
+Хаб **построен вокруг навигации**: [Индекс документов](documents/README.md) и [Индекс тем](topics/README.md) — центральные точки входа. Тела статей сохранены для исходного контента на `en` и `ru`; тела отдельных статей в остальном оставлены без изменений.
+
+---
+
+## DOCUMENTS INDEX / ИНДЕКС ДОКУМЕНТОВ
+
+> **EN:** The complete active article catalog — the primary navigation surface — lives in [`documents/README.md`](documents/README.md). Each row links to an article's own folder (card, metadata, content, images).
+>
+> **RU:** Полный каталог активных статей — основная навигационная поверхность — находится в [`documents/README.md`](documents/README.md). Каждая строка ведёт в папку статьи (карточка, метаданные, контент, изображения).
+
+| Entry / Вход | Scope / Охват |
+|---|---|
+| [**Documents Index / Индекс документов**](documents/README.md) | All 65 active articles with languages, type, image counts and topic / Все 65 активных статей с языками, типом, числом изображений и темой |
+| [**Topic Index / Индекс тем**](topics/README.md) | 7 curated thematic entry points / 7 курируемых тематических точек входа |
+
+### Topic entry points / Тематические точки входа
+
+| Topic / Тема | Articles / Статей |
+|---|---:|
+| [AI & Software Engineering / ИИ и программная инженерия](topics/ai-and-software.md) | 19 |
+| [Electronics & Operating Systems / Электроника и ОС](topics/electronics-and-systems.md) | 5 |
+| [ASRP Research & Biomedicine / Исследования ASRP и биомедицина](topics/asrp-research.md) | 4 |
+| [Dreaming & Consciousness / Сновидения и сознание](topics/dreaming-and-consciousness.md) | 4 |
+| [Magic, Artifacts & Esoteric Systems / Магия, артефакты и эзотерические системы](topics/magic-and-artifacts.md) | 15 |
+| [Memoir & Reflections / Мемуары и размышления](topics/memoir-and-reflections.md) | 15 |
+| [Reference & Miscellaneous / Справочники и разное](topics/reference-and-misc.md) | 3 |
+
+### Search examples / Примеры поиска
 
 ```bash
 rg "neurointerface" documents/ topics/
@@ -62,9 +112,123 @@ rg --files documents/ -g "content.en.md"
 rg "source_document_id|published_at|languages" documents/ -g "metadata.yaml"
 ```
 
-## Public References
+---
 
-- [Arcanum12th](https://arcanum12th.education/)
-- [Arcanum12th free materials](https://arcanum12th.education/en/documents)
-- [About Arcanum12th](https://arcanum12th.education/en/about)
-- [ASRP.media](https://asrp.media/)
+## HUB SNAPSHOT / СРЕЗ ХАБА
+
+| Metric / Метрика | Count / Количество |
+|---|---:|
+| Active articles / Активных статей | 65 |
+| Articles with English and Russian / Статей на EN и RU | 44 |
+| Russian-only articles / Статей только на RU | 20 |
+| English-only articles / Статей только на EN | 1 |
+| Image metadata records / Записей метаданных изображений | 871 |
+| Local image binaries / Локальных бинарников изображений | 217 |
+| Missing-source image placeholders / Заглушек без исходника | 654 |
+
+---
+
+## STRUCTURE / СТРУКТУРА
+
+```text
+.
+├── README.md                 # This hub overview / Этот обзор хаба
+├── metadata.yaml             # Machine-readable point of truth / Машиночитаемый источник истины
+├── .gitignore                # data/raw/ excluded (internal-only) / data/raw/ исключён (внутреннее)
+├── data/
+│   └── README.md             # Raw export is internal-only / Сырой экспорт — только внутри
+├── documents/
+│   ├── README.md             # Active article catalog / Каталог активных статей
+│   └── <article-slug>/       # card + metadata + content + images / карточка + метаданные + контент + изображения
+└── topics/
+    ├── README.md             # Topic index / Индекс тем
+    └── *.md                  # Per-topic entry pages / Страницы тем
+```
+
+> **EN:** Per-article folders contain `README.md` (card), `metadata.yaml`, `content.en.md` and/or `content.ru.md`, and an `images/` tree. Article bodies are kept as-is.
+>
+> **RU:** В папках статей лежат `README.md` (карточка), `metadata.yaml`, `content.en.md` и/или `content.ru.md`, и дерево `images/`. Тела статей оставлены без изменений.
+
+---
+
+## SECURITY / БЕЗОПАСНОСТЬ
+
+| Level / Уровень | Access / Доступ | Label / Метка |
+|---|---|---|
+| **PUBLIC / ПУБЛИЧНЫЙ** | Open / Открытый | 🟢 GREEN |
+| **RESEARCH / ИССЛЕДОВАТЕЛЬСКИЙ** | Team Only / Только команда | 🟡 YELLOW |
+| **RESTRICTED / ОГРАНИЧЕННЫЙ** | Core Team / Основная команда | 🔴 RED |
+| **INTERNAL / ВНУТРЕННИЙ** | Director Only / Только руководитель | ⚫ BLACK |
+
+> **EN:** This hub publishes **PUBLIC** material only — active free public articles from the Arcanum12th school. The raw internal CMS export (`data/raw/`) is **internal-only** and excluded from this repository. No student personal data (contacts, biodata, EEG/genetic/medical records) is published.
+>
+> **RU:** В этом хабе публикуется **только ПУБЛИЧНЫЙ** материал — активные бесплатные статьи школы Arcanum12th. Сырой экспорт внутренней CMS (`data/raw/`) — **только внутренний** и исключён из этого репозитория. Персональные данные студентов (контакты, биоданные, ЭЭГ/генетические/медицинские записи) не публикуются.
+
+---
+
+## ASRP ECOSYSTEM / ЭКОСИСТЕМА ASRP
+
+### Related public repositories / Сопутствующие публичные репозитории
+
+| Repository / Репозиторий | Role / Роль |
+|---|---|
+| [`AdvancedScientificResearchProjects`](https://github.com/AdvancedScientificResearchProjects) | ASRP organization root / Корневая организация ASRP |
+| [`asrp-portfolio-public`](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public) | Public engineering portfolio / Публичный инженерный портфель |
+| [`Hyperbolic_Field_Agricultural_Study`](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) | Public research study (precedent) / Публичное исследование (прецедент) |
+| [`OmniVoice-Studio`](https://github.com/AdvancedScientificResearchProjects/OmniVoice-Studio) | Public open-source voice tooling / Публичный open-source голосовой инструментарий |
+
+> **EN:** The broader ASRP ecosystem additionally includes many **private** internal repositories (school platform, courses, research hubs, `asrp.memory` verify-lab). Those are not linked here as they are not part of the public surface.
+>
+> **RU:** Более широкая экосистема ASRP дополнительно включает множество **приватных** внутренних репозиториев (платформа школы, курсы, исследовательские хабы, верификационная лаборатория `asrp.memory`). Они здесь не указаны, так как не входят в публичную поверхность.
+
+### Patent portfolio / Патентное портфолио
+
+> **EN:** This documents hub is **not directly grounded by a specific patent filing** — it is a knowledge/catalog repository for the school's published materials. It sits within the broader ASRP patent portfolio listed below for context only. No patent number is invented for this hub.
+>
+> **RU:** Этот хаб документов **не опирается напрямую на конкретную патентную заявку** — это репозиторий знаний/каталог опубликованных материалов школы. Он входит в более широкое патентное портфолио ASRP, приведённое ниже, только для контекста. Никакой номер патента для этого хаба не выдумывается.
+
+| Patent / Патент | Repository / Репозиторий |
+|---|---|
+| FBHFS KZ 2025/1095.1 | [`denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent`](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
+| ASRP.art KZ 2025/0592.1 + PCT | [`denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent`](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
+| ASRP.drift KZ 413554 | [`denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent`](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
+| GFS KZ 2025/1096.1 | [`denisbanchenko/Kazpatent_Global_Forecasting_System_Patent`](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
+| Biophotonic KZ 2025/1097.1 | [`denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent`](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
+| Inspira-X KZ 2025/0914.1 | [`denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent`](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
+| Body Food System | [`denisbanchenko/Kazpatent_Body_Food_System_Patent`](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent) |
+
+> **EN:** Patent status should be read as provisional/pending unless marked granted in the linked repository.
+> **RU:** Статус патентов следует трактовать как предварительный/на рассмотрении, если в связанном репозитории не указано иное.
+
+---
+
+## CONTACT / КОНТАКТЫ
+
+| Field / Поле | Value / Значение |
+|---|---|
+| **Organization / Организация** | ТОО «Перспективные Научно-Исследовательские Разработки» / Advanced Scientific Research Projects LLP |
+| **Country / Страна** | Republic of Kazakhstan / Республика Казахстан |
+| **Website / Сайт** | [`asrp.tech`](https://asrp.tech) |
+| **Email / Почта** | [`info@asrp.tech`](mailto:info@asrp.tech) |
+
+> **EN:** Public source references for the school materials: [Arcanum12th](https://arcanum12th.education/), [Arcanum12th free materials](https://arcanum12th.education/en/documents), [About Arcanum12th](https://arcanum12th.education/en/about), [ASRP.media](https://asrp.media/).
+>
+> **RU:** Публичные источники материалов школы: [Arcanum12th](https://arcanum12th.education/), [бесплатные материалы Arcanum12th](https://arcanum12th.education/en/documents), [о Arcanum12th](https://arcanum12th.education/en/about), [ASRP.media](https://asrp.media/).
+
+---
+
+**Last Updated / Последнее обновление:** July 2026
+**Status / Статус:** The hub is active and publishes only public Arcanum12th school materials, with the raw internal export excluded.
+
+---
+
+## NAVIGATION INDEX / НАВИГАЦИОННЫЙ ИНДЕКС
+
+- [Overview / Обзор](#overview--обзор)
+- [Documents Index / Индекс документов](documents/README.md)
+- [Topic Index / Индекс тем](topics/README.md)
+- [Hub Snapshot / Срез хаба](#hub-snapshot--срез-хаба)
+- [Structure / Структура](#structure--структура)
+- [Security / Безопасность](#security--безопасность)
+- [ASRP Ecosystem / Экосистема ASRP](#asrp-ecosystem--экосистема-asrp)
+- [Contact / Контакты](#contact--контакты)
