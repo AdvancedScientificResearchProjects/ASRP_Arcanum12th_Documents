@@ -2,7 +2,7 @@
 
 ## EN
 
-_Machine translation (GLM) from the Russian original._
+_Machine translation (Sonnet) from the Russian original._
 
 ---
 

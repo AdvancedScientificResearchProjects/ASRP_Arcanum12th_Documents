@@ -2,7 +2,7 @@
 
 ## EN
 
-_Machine translation (GLM) from the Russian original._
+_Machine translation (Sonnet) from the Russian original._
 
 ### "Assemblage Point" — an excerpt from the course "The Art of Dreaming" — "First Gates" (second lecture of the second cycle — part two) — "The place where perception gathers"
 
