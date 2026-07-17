@@ -2,7 +2,7 @@
 
 ## EN
 
-_Machine translation (GLM) from the Russian original._
+_Machine translation (Sonnet) from the Russian original._
 
 In the rapidly evolving world of electronics, where billions of devices are constantly interacting with one another, a fundamental question arises: **how do these devices understand each other**? The answer to this question is **communication protocols**.
 
