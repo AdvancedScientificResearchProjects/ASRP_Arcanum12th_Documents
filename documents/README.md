@@ -16,11 +16,11 @@ Every migrated article folder should contain:
 
 | Metric | Count |
 | --- | ---: |
-| Active articles | 65 |
-| Articles with English and Russian | 44 |
+| Active articles | 67 |
+| Articles with English and Russian | 46 |
 | Russian-only articles | 20 |
 | English-only articles | 1 |
-| Article | 42 |
+| Article | 44 |
 | Lesson | 21 |
 | Unknown | 2 |
 | Image metadata records | 871 |
@@ -31,7 +31,7 @@ Every migrated article folder should contain:
 
 | Topic | Articles |
 | --- | ---: |
-| [AI & Software Engineering](../topics/ai-and-software.md) | 19 |
+| [AI & Software Engineering](../topics/ai-and-software.md) | 21 |
 | [Electronics & Operating Systems](../topics/electronics-and-systems.md) | 5 |
 | [ASRP Research & Biomedicine](../topics/asrp-research.md) | 4 |
 | [Dreaming & Consciousness](../topics/dreaming-and-consciousness.md) | 4 |
@@ -108,3 +108,5 @@ Every migrated article folder should contain:
 | 82 | [Time as Medicine: Prospective ASRP Research in Biomedicine](time-as-medicine-prospective-asrp-research-in-biomedicine/README.md) | `en`, `ru` | `article` | 8 | [ASRP Research & Biomedicine](../topics/asrp-research.md) |
 | 102 | [How to Run LLMs Locally with LM Studio: Complete Guide 2026](how-to-run-llms-locally-with-lm-studio-complete-guide-2026/README.md) | `en` | `article` | 5 | [AI & Software Engineering](../topics/ai-and-software.md) |
 | 103 | [Как запускать LLM локально с LM Studio: Полное руководство 2026](kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/README.md) | `en`, `ru` | `article` | 5 | [AI & Software Engineering](../topics/ai-and-software.md) |
+| — | [Why Production Telephony Breaks Not on the API, But on State Reconciliation](why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/README.md) | `en`, `ru` | `article` | 0 | [AI & Software Engineering](../topics/ai-and-software.md) |
+| — | [The Voice AI Agent That Doesn't Own the Call](the-voice-ai-agent-that-doesnt-own-the-call/README.md) | `en`, `ru` | `article` | 0 | [AI & Software Engineering](../topics/ai-and-software.md) |
