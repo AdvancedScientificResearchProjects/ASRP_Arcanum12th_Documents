@@ -109,4 +109,4 @@ Every migrated article folder should contain:
 | 102 | [How to Run LLMs Locally with LM Studio: Complete Guide 2026](how-to-run-llms-locally-with-lm-studio-complete-guide-2026/README.md) | `en` | `article` | 5 | [AI & Software Engineering](../topics/ai-and-software.md) |
 | 103 | [Как запускать LLM локально с LM Studio: Полное руководство 2026](kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/README.md) | `en`, `ru` | `article` | 5 | [AI & Software Engineering](../topics/ai-and-software.md) |
 | — | [Why Production Telephony Breaks Not on the API, But on State Reconciliation](why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/README.md) | `en`, `ru` | `article` | 0 | [AI & Software Engineering](../topics/ai-and-software.md) |
-| — | [The Voice AI Agent That Doesn't Own the Call](the-voice-ai-agent-that-doesnt-own-the-call/README.md) | `en`, `ru` | `article` | 0 | [AI & Software Engineering](../topics/ai-and-software.md) |
+| — | [The Voice AI Agent That Doesn't Own the Phone Call](the-voice-ai-agent-that-doesnt-own-the-call/README.md) | `en`, `ru` | `article` | 0 | [AI & Software Engineering](../topics/ai-and-software.md) |

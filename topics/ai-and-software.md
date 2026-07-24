@@ -26,7 +26,7 @@ Articles in this topic: 21.
 | 102 | [How to Run LLMs Locally with LM Studio: Complete Guide 2026](../documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/README.md) | `en` | `article` | 5 |
 | 103 | [Как запускать LLM локально с LM Studio: Полное руководство 2026](../documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/README.md) | `en`, `ru` | `article` | 5 |
 | — | [Why Production Telephony Breaks Not on the API, But on State Reconciliation](../documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/README.md) | `en`, `ru` | `article` | 0 |
-| — | [The Voice AI Agent That Doesn't Own the Call](../documents/the-voice-ai-agent-that-doesnt-own-the-call/README.md) | `en`, `ru` | `article` | 0 |
+| — | [The Voice AI Agent That Doesn't Own the Phone Call](../documents/the-voice-ai-agent-that-doesnt-own-the-call/README.md) | `en`, `ru` | `article` | 0 |
 
 ## Navigation
 
