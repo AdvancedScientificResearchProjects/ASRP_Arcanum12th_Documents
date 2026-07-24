@@ -1,0 +1,10 @@
+image_slug: cover
+local_file: original.png
+status: local
+caption:
+  en: "Cover: two handset glyphs — one solid on the PBX, one dashed in the database mirror."
+  ru: "Обложка: две иконки трубки — сплошная на АТС, пунктирная в зеркале базы данных."
+alt_text:
+  en: "Diagram of a PBX and a backend database, connected by three convergence paths (direct writes, webhooks, a periodic reaper)."
+  ru: "Схема АТС и backend-базы данных, соединённых тремя путями сходимости состояния (прямые записи, webhooks, периодический reaper)."
+note: Added directly alongside the article, not part of the CMS image migration.
