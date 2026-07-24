@@ -25,6 +25,7 @@ Part 4 of the Production Telephony Systems series.
 ## Related
 
 - [Voice AI systems based on Jambonz](../voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/README.md)
+- [How a Call Works in Programmable Telephony](../anatomy-of-a-phone-call/README.md)
 - [Why Production Telephony Breaks Not on the API](../why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/README.md)
 
 ## Cover

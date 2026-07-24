@@ -1,0 +1,26 @@
+slug: anatomy-of-a-phone-call
+status_bucket: active
+type: article
+active: true
+source: added-directly
+note: >-
+  This entry was not migrated from the Arcanum12th CMS export like the rest of
+  this hub. It was added directly as a Kapustin2000 technical article, so it
+  has no source_document_id, course_id, or CMS timestamps.
+titles:
+  en: "How a Call Works in Programmable Telephony: Inbound, Outbound, Leg A, and Leg B"
+  ru: "Как устроен звонок в программируемой телефонии: inbound, outbound, Leg A и Leg B"
+descriptions:
+  en: "Part 2 of Production Telephony Systems: the foundation of a single call — inbound vs outbound legs, Leg A/Leg B, bridging, call-control actions, timestamps, provider identifiers, and the backend state a call record needs to hold."
+  ru: "Часть 2 серии Production Telephony Systems: основа одного звонка — inbound и outbound ноги (legs), Leg A/Leg B, бридж, действия управления звонком, метки времени, идентификаторы провайдера и состояние backend, которое должна хранить запись звонка."
+languages:
+- en
+- ru
+content_files:
+  en: content.en.md
+  ru: content.ru.md
+related_publications:
+- voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue
+- why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation
+- the-voice-ai-agent-that-doesnt-own-the-call
+license_note: Original work by Mykhailo Kapustin, added to this hub directly (not part of the CMS migration).
