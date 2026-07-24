@@ -27,9 +27,14 @@ Part 4 of the Production Telephony Systems series.
 - [Voice AI systems based on Jambonz](../voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/README.md)
 - [Why Production Telephony Breaks Not on the API](../why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/README.md)
 
+## Cover
+
+![Cover](images/cover/original.png)
+
 ## Files
 
 - [Structured metadata](metadata.yaml)
+- [Cover image metadata](images/cover/metadata.yaml)
 
 ## Hub Navigation
 

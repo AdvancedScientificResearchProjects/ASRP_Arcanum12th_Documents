@@ -1,0 +1,10 @@
+image_slug: cover
+local_file: original.png
+status: local
+caption:
+  en: "Cover: a speech bubble with a waveform (the model owns the dialogue) and a routing fork (the backend owns the decision)."
+  ru: "Обложка: речевой пузырь с волной (модель владеет диалогом) и развилка маршрутизации (backend владеет решением)."
+alt_text:
+  en: "Diagram of a voice AI model and a backend connected by four channels: audio, tool calls, lifecycle webhooks, and a data connection."
+  ru: "Схема voice AI модели и backend, соединённых четырьмя каналами: аудио, tool calls, lifecycle webhooks и data connection."
+note: Added directly alongside the article, not part of the CMS image migration.
