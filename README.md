@@ -90,7 +90,7 @@ The hub is **navigation-first**: the [Documents Index](documents/README.md) and 
 
 | Topic / Тема | Articles / Статей |
 |---|---:|
-| [AI & Software Engineering / ИИ и программная инженерия](topics/ai-and-software.md) | 19 |
+| [AI & Software Engineering / ИИ и программная инженерия](topics/ai-and-software.md) | 21 |
 | [Electronics & Operating Systems / Электроника и ОС](topics/electronics-and-systems.md) | 5 |
 | [ASRP Research & Biomedicine / Исследования ASRP и биомедицина](topics/asrp-research.md) | 4 |
 | [Dreaming & Consciousness / Сновидения и сознание](topics/dreaming-and-consciousness.md) | 4 |
@@ -118,8 +118,8 @@ rg "source_document_id|published_at|languages" documents/ -g "metadata.yaml"
 
 | Metric / Метрика | Count / Количество |
 |---|---:|
-| Active articles / Активных статей | 65 |
-| Articles with English and Russian / Статей на EN и RU | 44 |
+| Active articles / Активных статей | 67 |
+| Articles with English and Russian / Статей на EN и RU | 46 |
 | Russian-only articles / Статей только на RU | 20 |
 | English-only articles / Статей только на EN | 1 |
 | Image metadata records / Записей метаданных изображений | 871 |

@@ -1,0 +1,25 @@
+slug: why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation
+status_bucket: active
+type: article
+active: true
+source: added-directly
+note: >-
+  This entry was not migrated from the Arcanum12th CMS export like the rest of
+  this hub. It was added directly as a Kapustin2000 technical article, so it
+  has no source_document_id, course_id, or CMS timestamps.
+titles:
+  en: "Why Production Telephony Breaks Not on the API, But on State Reconciliation"
+  ru: "Почему production-телефония ломается не на API, а на согласовании состояния"
+descriptions:
+  en: "Part 3 of Production Telephony Systems: the asymmetric source-of-truth model between a cloud PBX and the backend, three convergence paths, a correlation race fixed by buffer-and-replay, and an honest story of building, reverting, and rebuilding a ring-all mechanism simpler."
+  ru: "Часть 3 серии Production Telephony Systems: асимметричная модель источника истины между облачной АТС и backend, три пути сходимости, гонка при корреляции и её решение через buffer-and-replay, и честная история о том, как ring-all механизм построили, откатили и пересобрали проще."
+languages:
+- en
+- ru
+content_files:
+  en: content.en.md
+  ru: content.ru.md
+related_publications:
+- voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue
+- the-voice-ai-agent-that-doesnt-own-the-call
+license_note: Original work by Mykhailo Kapustin, added to this hub directly (not part of the CMS migration).
