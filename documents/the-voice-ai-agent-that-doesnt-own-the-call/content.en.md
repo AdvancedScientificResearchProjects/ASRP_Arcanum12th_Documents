@@ -1,4 +1,4 @@
-# The Voice AI Agent That Doesn't Own the Call: Four Channels, Honest Constraints, and an Agent That Calls Itself
+# The Voice AI Agent That Doesn't Own the Phone Call: Four Channels, Honest Constraints, and an Agent That Calls Itself
 
 When people say "voice AI agent," they usually picture the same thing: a microphone, a bit of magic, and a model that answers back almost like a human. In a demo it looks great — ask a question, get an answer, everything works.
 

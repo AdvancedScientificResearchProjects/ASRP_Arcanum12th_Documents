@@ -25,7 +25,7 @@ Part 3 of the Production Telephony Systems series.
 ## Related
 
 - [Voice AI systems based on Jambonz](../voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/README.md)
-- [The Voice AI Agent That Doesn't Own the Call](../the-voice-ai-agent-that-doesnt-own-the-call/README.md)
+- [The Voice AI Agent That Doesn't Own the Phone Call](../the-voice-ai-agent-that-doesnt-own-the-call/README.md)
 
 ## Cover
 

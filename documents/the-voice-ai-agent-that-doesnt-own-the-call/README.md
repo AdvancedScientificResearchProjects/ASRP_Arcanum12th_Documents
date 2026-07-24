@@ -1,4 +1,4 @@
-# The Voice AI Agent That Doesn't Own the Call
+# The Voice AI Agent That Doesn't Own the Phone Call
 
 Part 4 of the Production Telephony Systems series.
 
@@ -19,8 +19,8 @@ Part 4 of the Production Telephony Systems series.
 
 ## Titles
 
-- `en`: The Voice AI Agent That Doesn't Own the Call: Four Channels, Honest Constraints, and an Agent That Calls Itself
-- `ru`: Voice AI агент, который не владеет звонком: четыре канала, честные ограничения и агент, который звонит сам себе
+- `en`: The Voice AI Agent That Doesn't Own the Phone Call: Four Channels, Honest Constraints, and an Agent That Calls Itself
+- `ru`: Voice AI агент, который не владеет телефонным звонком: четыре канала, честные ограничения и агент, который звонит сам себе
 
 ## Related
 
