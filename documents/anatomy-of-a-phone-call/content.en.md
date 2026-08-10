@@ -32,7 +32,7 @@ An inbound call is a call that enters your system:
 caller -> public phone number -> SIP trunk / carrier -> Jambonz / CPaaS -> backend
 ```
 
-For the caller, this is simply a call to the company number. For the backend, this is the moment when it needs to create a local call record: Jambonz sends a webhook to our backend saying that a call is being initiated, the backend creates a new record, for example in the `active_calls` table, and assigns it a unique `activeCallId` inside our system.
+For the caller, this is simply a call to the company number. For the backend, this is the moment when it needs to create a local call record: Jambonz sends a webhook to our backend saying that a call is being initiated, the backend creates a new record, for example in the `calls` table, and assigns it a unique `callId` inside our system.
 
 At this stage, the backend does not yet need to know who will answer. It only knows the caller, dialed number, selected phone config, and the next actions for the provider.
 
@@ -129,26 +129,26 @@ The same flow can be written more technically:
 
 ```text
 Jambonz -> Backend: call-initiate webhook
-Backend -> Backend: create activeCallId and active_calls row
+Backend -> Backend: create callId and calls row
 Backend -> Jambonz: JSON verbs: say / dial
 ```
 
 In a typical Jambonz flow, it looks roughly like this:
 
 ```ts
-app.post('/call-initiate-webhook', async (context) => {
+app.post('/voice/incoming', async (context) => {
   // Jambonz calls this webhook when the inbound call is just starting.
   const event = context.req.valid('json')
 
   // Backend creates its own local active call record.
-  const activeCallId = generateNanoId()
-  await activeCallService.createActiveCall({
-    id: activeCallId,
-    phoneNumberConfigId: numberConfig.id,
-    legACallId: event.call_sid,
-    legADirection: 'inbound',
-    legAStartTime: new Date().toISOString()
-  }, CallType.legA)
+  const callId = newCallId()
+  await callRepository.create({
+    id: callId,
+    numberConfigId: numberConfig.id,
+    inboundProviderCallId: event.call_sid,
+    inboundDirection: 'inbound',
+    inboundStartTime: new Date().toISOString()
+  })
 
   // Backend returns to Jambonz the list of verbs to execute next.
   const verbs = [
@@ -203,17 +203,17 @@ stateDiagram-v2
 For inbound Leg A:
 
 ```text
-legAStartTime = provider delivered incoming call
-legAAnswerTime = platform/application answered the inbound leg, if tracked
-legAEndTime   = caller side ended or call was completed
+inboundStartTime = provider delivered incoming call
+inboundAnswerTime = platform/application answered the inbound leg, if tracked
+inboundEndTime   = caller side ended or call was completed
 ```
 
 For outbound Leg B:
 
 ```text
-legBStartTime  = platform started dialing destination
-legBAnswerTime = destination endpoint/system answered
-legBEndTime    = destination leg ended
+outboundStartTime  = platform started dialing destination
+outboundAnswerTime = destination endpoint/system answered
+outboundEndTime    = destination leg ended
 ```
 
 Why does this matter?
@@ -240,30 +240,30 @@ Leg A and Leg B are real calls in the telephony layer. When CPaaS creates each o
 The backend should store these ids separately:
 
 ```text
-activeCallId = id inside your product
-legACallId   = provider id for inbound leg
-legBCallId   = provider id for outbound leg
+callId = id inside your product
+inboundProviderCallId   = provider id for inbound leg
+outboundProviderCallId   = provider id for outbound leg
 ```
 
-`activeCallId` is needed by the UI, database, and call history.
+`callId` is needed by the UI, database, and call history.
 
-`legACallId` and `legBCallId` are needed to address a specific call in the telephony layer:
+`inboundProviderCallId` and `outboundProviderCallId` are needed to address a specific call in the telephony layer:
 
 - hangup;
 - redirect;
 - fetch status;
 - correlate status webhook.
 
-For example, if you need to end the outbound side, the backend must know exactly `legBCallId`. If instead you store one abstract `callId`, it quickly becomes unclear what this id represents: a local record, inbound leg, or outbound leg.
+For example, if you need to end the outbound side, the backend must know exactly `outboundProviderCallId`. If instead you store one abstract `callId`, it quickly becomes unclear what this id represents: a local record, inbound leg, or outbound leg.
 
 ## Backend Model in Practice
 
 In a real product, the model often starts with one active call record. This is not a universal production schema, but a simplified form for understanding the anatomy of one ordinary call:
 
 ```ts
-type ActiveCall = {
+type CallRecord = {
   id: string
-  phoneNumberConfigId: number
+  numberConfigId: number
 
   currentStatus: 'incoming' | 'routing' | 'ringing' | 'connected' | 'completed' | 'failed'
   status: 'active' | 'completed' | 'missed' | 'failed'
@@ -272,17 +272,17 @@ type ActiveCall = {
   toPhoneNumber: string
   transferTo?: string | null
 
-  legACallId: string
-  legAStartTime: string
-  legAAnswerTime?: string | null
-  legAEndTime?: string | null
-  legADirection: 'inbound'
+  inboundProviderCallId: string
+  inboundStartTime: string
+  inboundAnswerTime?: string | null
+  inboundEndTime?: string | null
+  inboundDirection: 'inbound'
 
-  legBCallId?: string | null
-  legBStartTime?: string | null
-  legBAnswerTime?: string | null
-  legBEndTime?: string | null
-  legBDirection?: 'outbound' | null
+  outboundProviderCallId?: string | null
+  outboundStartTime?: string | null
+  outboundAnswerTime?: string | null
+  outboundEndTime?: string | null
+  outboundDirection?: 'outbound' | null
 
   createdAt: string
   updatedAt: string
@@ -300,8 +300,8 @@ type PhoneNumberConfig = {
   configuration: {
     customGreeting?: string
     recordCalls?: boolean
-    skipGreetingAtStartOfCall?: boolean
-    useAiAgent?: boolean
+    skipGreeting?: boolean
+    enableVoiceAgent?: boolean
   }
 }
 ```
@@ -310,7 +310,7 @@ This shape honestly reflects production practice: even in one table, the call ne
 
 Later this model can be expanded: who picked up the call, which queue it entered, whether IVR was completed, whether an AI agent was connected, what the completion reason was. But the basic anatomy remains the same: one local call record and separate fields for inbound/outbound legs.
 
-After completion, `active_calls` can move to `active_calls_history`, so UI and analytics can search completed calls.
+After completion, `calls` can move to `call_history`, so UI and analytics can search completed calls.
 
 ## Simple End-to-End Diagram
 
@@ -325,8 +325,8 @@ sequenceDiagram
     participant Destination
 
     Caller->>Jambonz: Dial public number
-    Jambonz->>Backend: POST /call-initiate-webhook
-    Backend->>Backend: Create active_calls row
+    Jambonz->>Backend: POST /voice/incoming
+    Backend->>Backend: Create calls row
     Backend->>Jambonz: Return JSON verbs
     Jambonz->>Caller: Say / gather / hold
     Jambonz->>Destination: Dial selected destination
@@ -335,7 +335,7 @@ sequenceDiagram
     Jambonz->>Backend: Status webhooks
     Caller->>Jambonz: Hangup
     Jambonz->>Backend: Completed event
-    Backend->>Backend: Move to active_calls_history
+    Backend->>Backend: Move to call_history
 ```
 
 In this diagram, the important part is not every detail of status events, but the separation of responsibilities. Jambonz receives the call and executes verbs. The backend creates the local record, chooses the route, and stores state. Destination is where we call with the second leg: an operator, SIP endpoint, PBX, or external number.
@@ -346,7 +346,7 @@ The user perceives a call as one continuous conversation. The backend cannot aff
 
 For the backend, a call starts as an inbound call, then may create an outbound call, and the conversation appears only after the bridge between Leg A and Leg B. Each side has its own timestamps, provider id, and lifecycle, and this is exactly what the state model needs to reflect.
 
-A practical backend model starts with a simple idea: store one local `activeCallId`, but do not mix inbound and outbound sides inside it. Even if this is one `active_calls` row in the database, it needs separate fields for Leg A and Leg B.
+A practical backend model starts with a simple idea: store one local `callId`, but do not mix inbound and outbound sides inside it. Even if this is one `calls` row in the database, it needs separate fields for Leg A and Leg B.
 
 This is the basic anatomy of a production call: inbound call, outbound call, bridge, and an honest state record. All next topics — queues, claim flow, realtime UI, supervisor view, Voice AI, and reconciliation — are built on top of this model.
 

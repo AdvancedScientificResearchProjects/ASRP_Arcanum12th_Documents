@@ -32,7 +32,7 @@ Inbound call - это звонок, который входит в вашу си
 caller -> public phone number -> SIP trunk / carrier -> Jambonz / CPaaS -> backend
 ```
 
-Для caller это просто звонок на номер компании. Для backend это момент, когда нужно создать локальную запись о звонке: Jambonz отправляет webhook на наш backend о том, что сейчас инициируется звонок, backend создает новую запись, например в таблице `active_calls`, и присваивает ей уникальный `activeCallId` внутри нашей системы.
+Для caller это просто звонок на номер компании. Для backend это момент, когда нужно создать локальную запись о звонке: Jambonz отправляет webhook на наш backend о том, что сейчас инициируется звонок, backend создает новую запись, например в таблице `calls`, и присваивает ей уникальный `callId` внутри нашей системы.
 
 На этом этапе backend еще не обязан знать, кто ответит. Он знает только caller, dialed number, выбранный phone config и следующие действия для provider.
 
@@ -128,26 +128,26 @@ Jambonz: "Done. Here are status events."
 
 ```text
 Jambonz -> Backend: call-initiate webhook
-Backend -> Backend: create activeCallId and active_calls row
+Backend -> Backend: create callId and calls row
 Backend -> Jambonz: JSON verbs: say / dial
 ```
 
 В типичном Jambonz flow это выглядит примерно так:
 
 ```ts
-app.post('/call-initiate-webhook', async (context) => {
+app.post('/voice/incoming', async (context) => {
   // Jambonz вызывает этот webhook, когда inbound call только начинается.
   const event = context.req.valid('json')
 
   // Backend создает свою локальную запись активного звонка.
-  const activeCallId = generateNanoId()
-  await activeCallService.createActiveCall({
-    id: activeCallId,
-    phoneNumberConfigId: numberConfig.id,
-    legACallId: event.call_sid,
-    legADirection: 'inbound',
-    legAStartTime: new Date().toISOString()
-  }, CallType.legA)
+  const callId = newCallId()
+  await callRepository.create({
+    id: callId,
+    numberConfigId: numberConfig.id,
+    inboundProviderCallId: event.call_sid,
+    inboundDirection: 'inbound',
+    inboundStartTime: new Date().toISOString()
+  })
 
   // Backend возвращает Jambonz список verbs, которые нужно выполнить дальше.
   const verbs = [
@@ -202,17 +202,17 @@ stateDiagram-v2
 Для inbound Leg A:
 
 ```text
-legAStartTime = provider delivered incoming call
-legAAnswerTime = platform/application answered the inbound leg, if tracked
-legAEndTime   = caller side ended or call was completed
+inboundStartTime = provider delivered incoming call
+inboundAnswerTime = platform/application answered the inbound leg, if tracked
+inboundEndTime   = caller side ended or call was completed
 ```
 
 Для outbound Leg B:
 
 ```text
-legBStartTime  = platform started dialing destination
-legBAnswerTime = destination endpoint/system answered
-legBEndTime    = destination leg ended
+outboundStartTime  = platform started dialing destination
+outboundAnswerTime = destination endpoint/system answered
+outboundEndTime    = destination leg ended
 ```
 
 Почему это важно?
@@ -239,30 +239,30 @@ Leg A и Leg B - это реальные звонки в telephony layer. Ког
 Backend должен сохранить эти ids отдельно:
 
 ```text
-activeCallId = id внутри вашего продукта
-legACallId   = provider id для inbound leg
-legBCallId   = provider id для outbound leg
+callId = id внутри вашего продукта
+inboundProviderCallId   = provider id для inbound leg
+outboundProviderCallId   = provider id для outbound leg
 ```
 
-`activeCallId` нужен UI, базе и истории звонков.
+`callId` нужен UI, базе и истории звонков.
 
-`legACallId` и `legBCallId` нужны, чтобы обращаться к конкретному звонку в telephony layer:
+`inboundProviderCallId` и `outboundProviderCallId` нужны, чтобы обращаться к конкретному звонку в telephony layer:
 
 - hangup;
 - redirect;
 - fetch status;
 - correlate status webhook.
 
-Например, если нужно завершить outbound side, backend должен знать именно `legBCallId`. Если вместо этого хранить один абстрактный `callId`, быстро становится непонятно, что это за id: локальная запись, inbound leg или outbound leg.
+Например, если нужно завершить outbound side, backend должен знать именно `outboundProviderCallId`. Если вместо этого хранить один абстрактный `callId`, быстро становится непонятно, что это за id: локальная запись, inbound leg или outbound leg.
 
 ## Backend-модель на практике
 
 В реальном продукте модель часто начинается с одной записи активного звонка. Это не универсальная production schema, а упрощенная форма для понимания anatomy одного обычного звонка:
 
 ```ts
-type ActiveCall = {
+type CallRecord = {
   id: string
-  phoneNumberConfigId: number
+  numberConfigId: number
 
   currentStatus: 'incoming' | 'routing' | 'ringing' | 'connected' | 'completed' | 'failed'
   status: 'active' | 'completed' | 'missed' | 'failed'
@@ -271,17 +271,17 @@ type ActiveCall = {
   toPhoneNumber: string
   transferTo?: string | null
 
-  legACallId: string
-  legAStartTime: string
-  legAAnswerTime?: string | null
-  legAEndTime?: string | null
-  legADirection: 'inbound'
+  inboundProviderCallId: string
+  inboundStartTime: string
+  inboundAnswerTime?: string | null
+  inboundEndTime?: string | null
+  inboundDirection: 'inbound'
 
-  legBCallId?: string | null
-  legBStartTime?: string | null
-  legBAnswerTime?: string | null
-  legBEndTime?: string | null
-  legBDirection?: 'outbound' | null
+  outboundProviderCallId?: string | null
+  outboundStartTime?: string | null
+  outboundAnswerTime?: string | null
+  outboundEndTime?: string | null
+  outboundDirection?: 'outbound' | null
 
   createdAt: string
   updatedAt: string
@@ -299,8 +299,8 @@ type PhoneNumberConfig = {
   configuration: {
     customGreeting?: string
     recordCalls?: boolean
-    skipGreetingAtStartOfCall?: boolean
-    useAiAgent?: boolean
+    skipGreeting?: boolean
+    enableVoiceAgent?: boolean
   }
 }
 ```
@@ -309,7 +309,7 @@ type PhoneNumberConfig = {
 
 Позже такую модель можно расширять: добавить, кто взял звонок, в какую очередь он попал, был ли пройден IVR, был ли подключен AI-agent, какой была причина завершения. Но базовая anatomy остается той же: одна локальная запись звонка и отдельные поля для inbound/outbound legs.
 
-После завершения `active_calls` может переехать в `active_calls_history`, чтобы UI и аналитика могли искать уже завершенные звонки.
+После завершения `calls` может переехать в `call_history`, чтобы UI и аналитика могли искать уже завершенные звонки.
 
 ## Простая end-to-end схема
 
@@ -324,8 +324,8 @@ sequenceDiagram
     participant Destination
 
     Caller->>Jambonz: Dial public number
-    Jambonz->>Backend: POST /call-initiate-webhook
-    Backend->>Backend: Create active_calls row
+    Jambonz->>Backend: POST /voice/incoming
+    Backend->>Backend: Create calls row
     Backend->>Jambonz: Return JSON verbs
     Jambonz->>Caller: Say / gather / hold
     Jambonz->>Destination: Dial selected destination
@@ -334,7 +334,7 @@ sequenceDiagram
     Jambonz->>Backend: Status webhooks
     Caller->>Jambonz: Hangup
     Jambonz->>Backend: Completed event
-    Backend->>Backend: Move to active_calls_history
+    Backend->>Backend: Move to call_history
 ```
 
 В этой схеме важна не каждая деталь status events, а разделение ответственности. Jambonz принимает звонок и выполняет verbs. Backend создает локальную запись, выбирает маршрут и хранит состояние. Destination - это то, куда мы звоним вторым leg: оператор, SIP endpoint, PBX или внешний номер.
@@ -345,7 +345,7 @@ sequenceDiagram
 
 Для backend звонок начинается как inbound call, затем может породить outbound call, а разговор появляется только после bridge между Leg A и Leg B. У каждой стороны есть свои timestamps, provider id и lifecycle, и именно это нужно отразить в модели состояния.
 
-Практичная backend-модель начинается с простой идеи: хранить один локальный `activeCallId`, но не смешивать inbound и outbound стороны внутри него. Даже если в базе это одна строка `active_calls`, внутри нее должны быть отдельные поля для Leg A и Leg B.
+Практичная backend-модель начинается с простой идеи: хранить один локальный `callId`, но не смешивать inbound и outbound стороны внутри него. Даже если в базе это одна строка `calls`, внутри нее должны быть отдельные поля для Leg A и Leg B.
 
 Это и есть базовая anatomy production-звонка: входящий звонок, исходящий звонок, bridge и честная запись состояния. Все следующие темы - queues, claim flow, realtime UI, supervisor view, Voice AI и reconciliation - строятся поверх этой модели.
 
