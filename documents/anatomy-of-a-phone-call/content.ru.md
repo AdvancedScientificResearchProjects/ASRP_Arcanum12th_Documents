@@ -140,14 +140,14 @@ app.post('/voice/incoming', async (context) => {
   const event = context.req.valid('json')
 
   // Backend создает свою локальную запись активного звонка.
-  const callId = generateNanoId()
+  const callId = newCallId()
   await callRepository.create({
     id: callId,
     numberConfigId: numberConfig.id,
-    inboundCallId: event.call_sid,
+    inboundProviderCallId: event.call_sid,
     inboundDirection: 'inbound',
     inboundStartTime: new Date().toISOString()
-  }, CallType.inbound)
+  })
 
   // Backend возвращает Jambonz список verbs, которые нужно выполнить дальше.
   const verbs = [
@@ -240,27 +240,27 @@ Backend должен сохранить эти ids отдельно:
 
 ```text
 callId = id внутри вашего продукта
-inboundCallId   = provider id для inbound leg
-outboundCallId   = provider id для outbound leg
+inboundProviderCallId   = provider id для inbound leg
+outboundProviderCallId   = provider id для outbound leg
 ```
 
 `callId` нужен UI, базе и истории звонков.
 
-`inboundCallId` и `outboundCallId` нужны, чтобы обращаться к конкретному звонку в telephony layer:
+`inboundProviderCallId` и `outboundProviderCallId` нужны, чтобы обращаться к конкретному звонку в telephony layer:
 
 - hangup;
 - redirect;
 - fetch status;
 - correlate status webhook.
 
-Например, если нужно завершить outbound side, backend должен знать именно `outboundCallId`. Если вместо этого хранить один абстрактный `callId`, быстро становится непонятно, что это за id: локальная запись, inbound leg или outbound leg.
+Например, если нужно завершить outbound side, backend должен знать именно `outboundProviderCallId`. Если вместо этого хранить один абстрактный `callId`, быстро становится непонятно, что это за id: локальная запись, inbound leg или outbound leg.
 
 ## Backend-модель на практике
 
 В реальном продукте модель часто начинается с одной записи активного звонка. Это не универсальная production schema, а упрощенная форма для понимания anatomy одного обычного звонка:
 
 ```ts
-type Call = {
+type CallRecord = {
   id: string
   numberConfigId: number
 
@@ -271,13 +271,13 @@ type Call = {
   toPhoneNumber: string
   transferTo?: string | null
 
-  inboundCallId: string
+  inboundProviderCallId: string
   inboundStartTime: string
   inboundAnswerTime?: string | null
   inboundEndTime?: string | null
   inboundDirection: 'inbound'
 
-  outboundCallId?: string | null
+  outboundProviderCallId?: string | null
   outboundStartTime?: string | null
   outboundAnswerTime?: string | null
   outboundEndTime?: string | null
@@ -300,7 +300,7 @@ type PhoneNumberConfig = {
     customGreeting?: string
     recordCalls?: boolean
     skipGreeting?: boolean
-    useAgent?: boolean
+    enableVoiceAgent?: boolean
   }
 }
 ```
