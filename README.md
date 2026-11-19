@@ -1,4 +1,7 @@
 # ARCANUM12TH DOCUMENTS HUB
+
+<!-- asrp.memory:passport -->
+> **Passport / Паспорт:** `arcanum12th-documents` · status `active` · classification `INTERNAL` · mounted in [asrp.memory](https://github.com/AdvancedScientificResearchProjects/asrp.memory) at `sources/knowledge/arcanum12th-documents` · machine-readable: [`metadata.yaml`](./metadata.yaml)
 # ХАБ ДОКУМЕНТОВ ARCANUM12TH
 
 **Markdown knowledge hub for the active free public materials of the Arcanum12th (12thArcanum) school and related ASRP publications**
