@@ -1,0 +1,72 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0604x
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three
+  sha256: null
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two
+  sha256: null
+- path: documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong
+  sha256: null
+outputs:
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-three.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-two.yaml
+  sha256: null
+- path: knowledge/findings/how-to-become-a-successful-person-or-what-am-i-doing-wrong.yaml
+  sha256: null
+counts:
+  findings_checked: 91
+  passed: 88
+  failed: 3
+  promoted_core: 26
+  sources_added: 0
+  links_removed: 0
+documents:
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three
+  findings_checked: 18
+  passed: 18
+  failed: 0
+  failed_ids: []
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'All 18 findings pass: quotes stand and, in context, state the claims; fragment quotes are completed by the same
+    line. Sources are entity links (Wikipedia pages, press links) not opened; study-text kept where the article leans on them.
+    Thesis corrected: the decoded text belongs to the second (Crabwood, CD-like) pictogram, not the Chilbolton one. Press
+    items on the death of a named public person kept: no cause is stated. Core claims on suppression are the author''s own
+    hypotheses without data (shielding noted).'
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two
+  findings_checked: 26
+  passed: 26
+  failed: 0
+  failed_ids: []
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'All 26 findings pass; two are internal-inconsistency findings that stand on both quotes. Thesis fixed: ''forgotten''
+    precursor is not stated in the text. Two findings (arecibo misattribution, signal distance) are the author''s own statements
+    attached to entity links; kept as study-text, the link is only an anchor. No links_research: the article concerns no ASRP
+    research.'
+- path: documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong
+  findings_checked: 47
+  passed: 44
+  failed: 3
+  failed_ids:
+  - f-succ-success-means-financial
+  - f-succ-applies-second-caste-only
+  - f-succ-caste-needs-mage
+  promoted_core: 8
+  sources_added: 0
+  links_removed: 0
+  notes_en: '44 of 47 pass. Failed: success-means-financial (usually vs often), applies-second-caste-only (inference from
+    ''the statement above''), caste-needs-mage (''only'' merged from another line; wrong type). Core are Caste doctrine statements:
+    claims that the document says this, not evidence for it; no data anywhere. Dropped the two failed findings from rests_on.
+    links_internal checked: all targets exist and the lines name them. links_research empty: no ASRP research is named. Article
+    promotes paid courses, a service and donations (money item).'
+notes: Strict default-reject semantic verifier; not the writer of the records.

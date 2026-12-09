@@ -1,0 +1,1124 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-hm8-telepathy-talk
+  claim_en: The author says that on 21-22 April 1998, waiting with a friend near the university main building, they discussed
+    how a person grasps meaning through channels other than words, possibly even telepathically.
+  claim_ru: Автор говорит, что 21-22 апреля 1998 года, ожидая с другом у главного корпуса университета, они обсуждали, как
+    человек схватывает смысл не через слова, а по другим каналам, возможно даже телепатически.
+  type: personal-account
+  polarity: positive
+  scope_en: Single remembered conversation; the date is given only as 'April 21-22'.
+  scope_ru: Один вспоминаемый разговор; дата дана только как «21-22 апреля».
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:5
+    quote: meaning, ideas, and information not through words, but through some other channels
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:5
+    quote: possibly even telepathically
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-skipped-letters-demo
+  claim_en: The author says his friend spoke fast, skipping letters and whole words, and the author understood him and did
+    not notice the gaps until told; the author offers this as a demonstration of the phenomenon.
+  claim_ru: Автор говорит, что друг говорил быстро, пропуская буквы и целые слова, а автор понимал его и не замечал пропусков,
+    пока тот не указал; автор подаёт это как демонстрацию явления.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:5
+    quote: spoke very quickly, intentionally skipping several letters in words
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:5
+    quote: didn't even notice the omitted letters and words until
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-time-uncertain
+  claim_en: The author admits that he does not remember how long they waited ('an hour or two days') and says he cannot recall
+    exactly.
+  claim_ru: Автор признаёт, что не помнит, как долго они ждали («час или два дня»), и говорит, что точно вспомнить не может.
+  type: personal-account
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:5
+    quote: The time is about an hour or two days, exactly can't remember
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-sighting
+  claim_en: The author says that in spring 1998 he and a friend saw in the sky an object that was clearly not a cloud, strange
+    enough that it was impossible to look away.
+  claim_ru: Автор говорит, что весной 1998 года он с другом увидел в небе объект, который определённо не был облаком и выглядел
+    настолько странно, что нельзя было отвести взгляд.
+  type: personal-account
+  polarity: positive
+  scope_en: Two witnesses, both friends; no photograph or recording is mentioned.
+  scope_ru: Два свидетеля, оба друзья; фото или записи не упомянуты.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:11
+    quote: It definitely wasn't a cloud, at first I couldn't believe my eyes
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:11
+    quote: not noticing such a thing was simply impossible
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-altitude-two-km
+  claim_en: The author says later calculations showed the object flew at about two kilometres altitude and moved in the shape
+    of a bubble; the transverse size was calculated later from the observation data.
+  claim_ru: Автор говорит, что позднейшие расчёты показали высоту полёта около двух километров, форма движущегося объекта
+    — «пузырь»; поперечный размер рассчитан позже по данным наблюдений.
+  type: observation
+  polarity: positive
+  scope_en: The calculation inputs and the transverse size are not given.
+  scope_ru: Исходные данные расчёта и поперечный размер не приведены.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:11
+    quote: the flight altitude of the object was about two kilometers
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:11
+    quote: also calculated, but later based on the data obtained during the observations
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-speed-and-turn
+  claim_en: The author says the object crossed the whole sky in about ten, maybe twenty seconds, periodically froze, made
+    a full 360-degree turn about its axis 'as if conducting a panoramic survey', then flew on.
+  claim_ru: Автор говорит, что объект пересёк всё небо за десять-двадцать секунд, периодически замирал, делал полный оборот
+    на 360 градусов вокруг оси «как будто проводил панорамную съёмку» и летел дальше.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:17
+    quote: crossing the entire sky in about ten, maybe twenty seconds
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:17
+    quote: as if conducting a panoramic survey and then continuing to fly
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-shape-l2
+  claim_en: The author describes the object as moving 'with its horns' and looking like an incomplete bagel (like the ship
+    in the film Prometheus), and says it matches class L2 of the classifier of recorded unidentified flying objects presented
+    in an earlier article.
+  claim_ru: Автор описывает объект как летящий «рогами вперёд» и похожий на неполный бублик (как корабль из фильма «Прометей»),
+    и говорит, что он соответствует классу L2 классификатора зафиксированных НЛО из одной из прежних статей.
+  type: observation
+  polarity: positive
+  scope_en: The classifier itself is not in this article; which earlier article is not named.
+  scope_ru: Сам классификатор в статье не приведён; какая именно прежняя статья, не названо.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uap-classifier-earlier-article
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:17
+    quote: it looked like an incomplete bagel
+    relation: supports
+  - source: uap-classifier-earlier-article
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:17
+    quote: we will find it under the number
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-object-labelled-pat
+  claim_en: The caption labels the place of the sighting 'a place for observing progressive aerospace transport PAT', so the
+    author calls the observed object PAT without argument for this label.
+  claim_ru: Подпись называет место наблюдения «местом наблюдения прогрессивного аэрокосмического транспорта PAT», то есть
+    автор называет наблюдаемый объект PAT без обоснования названия.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:9
+    quote: a place for observing progressive aerospace transport PAT
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The caption says only that the spot is 'a place for observing progressive aerospace transport PAT'; that the author
+      calls the observed object PAT without argument is an inference, not stated; type definition is wrong.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-calculations-next-day
+  claim_en: The author says that the next day he, the friend and an acquaintance performed in a semiconductor laboratory 'the
+    necessary calculations of the observed object's parameters'; no resulting figure other than the altitude is printed.
+  claim_ru: Автор говорит, что на следующий день он, друг и знакомый провели в полупроводниковой лаборатории «необходимые
+    расчёты параметров наблюдаемого объекта»; из результатов напечатана только высота.
+  type: personal-account
+  polarity: negative
+  scope_en: Method, inputs and outputs are not shown.
+  scope_ru: Метод, исходные данные и результаты не показаны.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:23
+    quote: performed the necessary calculations of the observed object's parameters
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-kozyrev-introduced
+  claim_en: The author says the acquaintance, at a research institute, got to know the works of N. A. Kozyrev on the nature
+    of time and introduced the author to them.
+  claim_ru: Автор говорит, что знакомый в одном научном институте познакомился с работами Н. А. Козырева о природе времени
+    и познакомил с ними автора.
+  type: personal-account
+  polarity: positive
+  scope_en: No title of a Kozyrev work is given, only a link.
+  scope_ru: Название работы Козырева не дано, только ссылка.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kozyrev-works-time
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:29
+    quote: on the nature of time and introduced me to them
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-lab-equipment
+  claim_en: The author says that in a time of general poverty the acquaintance's home had the latest computers and rare equipment
+    (oscilloscopes, frequency meters, signal generators), which the group bought or exchanged.
+  claim_ru: Автор говорит, что во времена всеобщей бедности у знакомого дома были новейшие компьютеры и редкое оборудование
+    (осциллографы, частотомеры, генераторы сигналов), которое группа покупала или обменивала.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+    quote: the latest models of computers with the rarest CD reading drive at that time
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+    quote: constantly either bought something from him or exchanged
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-army-encounter
+  claim_en: The author retells the acquaintance's story that, while on duty at a military unit high in the mountains of the
+    Zhambyl and Almaty regions, he encountered PAT and stepped toward it.
+  claim_ru: 'Автор пересказывает историю знакомого: во время службы в воинской части высоко в горах Жамбылской и Алматинской
+    областей он встретил PAT и сделал шаг к нему.'
+  type: observation
+  polarity: positive
+  scope_en: Second-hand account told to the author; no date, unit or witness.
+  scope_ru: Рассказ из вторых рук; ни даты, ни части, ни свидетеля.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: lab-acquaintance-oral-account
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+    quote: was located high in the mountains
+    relation: supports
+  - source: lab-acquaintance-oral-account
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+    quote: took a step towards the ship
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-entered-by-thought
+  claim_en: The author retells that, very close to the ship, the acquaintance felt a strong desire to enter it, and as soon
+    as he thought of it 'some mechanism worked' and he got aboard.
+  claim_ru: Автор пересказывает, что, оказавшись вплотную к кораблю, знакомый сильно захотел войти, и как только подумал об
+    этом, «сработал какой-то механизм», и он оказался на борту.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: lab-acquaintance-oral-account
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+    quote: he felt a strong desire to enter it by any means
+    relation: supports
+  - source: lab-acquaintance-oral-account
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+    quote: some mechanism worked
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-inside-description
+  claim_en: The author retells that inside the ship all forms were smooth, with no monitors or control levers, and says the
+    acquaintance described it exactly as Robert Lazar did in the previous part.
+  claim_ru: Автор пересказывает, что внутри корабля все формы были гладкими, без мониторов и рычагов, и говорит, что знакомый
+    описал его «один в один» так же, как Роберт Лазар в предыдущей части.
+  type: observation
+  polarity: positive
+  scope_en: The match to Lazar is the author's statement; the two accounts are not compared in the text.
+  scope_ru: Совпадение с Лазаром — утверждение автора; в тексте два рассказа не сопоставлены.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: lab-acquaintance-oral-account
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+    quote: All forms were smooth, no monitors or control levers, all surfaces were absolutely smooth.
+    relation: supports
+  - source: lazar-account-earlier-part
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+    quote: exactly the same, one to one, as
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-metal-soft-clay
+  claim_en: The author retells that when the acquaintance tried to break off a piece of metal from an internal node it became
+    very soft, like clay, and flowed into his hand, 'almost liquid'.
+  claim_ru: Автор пересказывает, что, когда знакомый пытался отломить кусок металла от внутреннего узла, металл стал очень
+    мягким, как глина, и перетёк ему в руку, «почти жидким».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: lab-acquaintance-oral-account
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+    quote: tried to break off a piece of metal
+    relation: supports
+  - source: lab-acquaintance-oral-account
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+    quote: it became very soft and pliable, like clay, and effortlessly flowed into his hand
+    relation: supports
+  - source: lab-acquaintance-oral-account
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+    quote: he said the metal became almost liquid
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-biometal-kept
+  claim_en: The author says the acquaintance kept a piece of this 'biometal', took it out of the military territory, wrapped
+    it in foil and buried it; the article gives no analysis of the piece.
+  claim_ru: Автор говорит, что знакомый сохранил кусок этого «биометалла», вынес его с территории части, завернул в фольгу
+    и закопал; анализа куска в статье нет.
+  type: observation
+  polarity: positive
+  scope_en: No location, test or photograph of the piece.
+  scope_ru: Ни места, ни испытания, ни фото куска.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: lab-acquaintance-oral-account
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+    quote: kept a piece of this
+    relation: supports
+  - source: lab-acquaintance-oral-account
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+    quote: wrapped it in foil and buried it
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-limit-how-ship-left
+  claim_en: The author says he does not remember exactly how the ship flew away and calls that unimportant.
+  claim_ru: Автор говорит, что точно не помнит, как корабль улетел, и считает это неважным.
+  type: personal-account
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+    quote: Now I don't remember exactly how the ship flew away
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-fear-explanation
+  claim_en: The author offers that the acquaintance, unlike himself in his own sighting, overcame fear and curiosity because
+    he was older and armed, or controlled fear better and was more intellectually developed.
+  claim_ru: Автор предполагает, что знакомый, в отличие от самого автора в его случае, преодолел страх и любопытство, потому
+    что был старше и вооружён, либо лучше владел страхом и был интеллектуально развитее.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+    quote: perhaps because he was older and armed
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+    quote: the spirit of a scientist prevailed
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-inference-vimana-research
+  claim_en: The author infers that, as with Lazar, everything indicates that ancient Vimanas found somewhere in the USSR were
+    being researched in the Kazakh SSR at that military unit.
+  claim_ru: Автор делает вывод, что, как и в случае Лазара, всё указывает на то, что в Казахской ССР в этой части исследовали
+    древние виманы, найденные где-то на территории СССР.
+  type: hypothesis
+  polarity: positive
+  scope_en: An inference from one second-hand account and the parallel to Lazar.
+  scope_ru: Вывод из одного рассказа из вторых рук и параллели с Лазаром.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: lab-acquaintance-oral-account
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+    quote: they were researching ancient
+    relation: supports
+  - source: lazar-account-earlier-part
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+    quote: Like in the case of
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Independent documents or physical evidence from the region showing that no such craft or research programme
+    existed and that the metal piece, if it exists, is ordinary; the account itself cannot be tested from the article.
+  falsifiable_by_ru: Независимые документы или физические свидетельства из региона, показывающие, что таких аппаратов и программы
+    исследований не было, а кусок металла, если он существует, обычный; по самой статье рассказ проверить нельзя.
+  alternatives_en:
+  - The acquaintance's oral story is misremembered, embellished or invented, and the 1998 object was an ordinary aircraft
+    or atmospheric phenomenon.
+  - If a secret Soviet project existed, it concerned conventional aircraft, not recovered ancient craft.
+  alternatives_ru:
+  - Устный рассказ знакомого забыт, приукрашен или выдуман, а объект 1998 года был обычным самолётом или атмосферным явлением.
+  - Если секретный советский проект и существовал, он касался обычных аппаратов, а не найденных древних.
+  assumptions_en:
+  - The acquaintance's oral account is accurate and complete.
+  - Its match with the author's earlier retelling of one other account counts as corroboration.
+  assumptions_ru:
+  - Устный рассказ знакомого точен и полон.
+  - Совпадение с прежним пересказом другого рассказа автора считается подтверждением.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-kp-2005-article
+  claim_en: The author says Komsomolskaya Pravda published on 24 August 2005 an article with the working title 'Were UFOs
+    built at the tractor plant?'.
+  claim_ru: Автор говорит, что «Комсомольская правда» 24 августа 2005 года опубликовала статью с рабочим названием «НЛО строили
+    на тракторном заводе?».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kp-2005-tractor-plant-ufo
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:39
+    quote: August 24, 2005 at 15:04
+    relation: supports
+  - source: kp-2005-tractor-plant-ufo
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:39
+    quote: published an article with the working title
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-reader-letter
+  claim_en: 'The author quotes the newspaper: a letter from a former compatriot in the USA says that in the 1980s he was chief
+    engineer at a tractor plant in Pavlodar, where, allegedly, a secret guarded workshop made pulse generators he later guessed
+    were parts of Soviet ''flying saucer'' engines; he does not know how the matter ended.'
+  claim_ru: 'Автор цитирует газету: письмо бывшего соотечественника из США говорит, что в 1980-х он был главным инженером
+    тракторного завода в Павлодаре, где, якобы, секретный охраняемый цех делал импульсные генераторы, которые он потом счёл
+    частями двигателей советских «летающих тарелок»; чем дело кончилось, он не знает.'
+  type: observation
+  polarity: positive
+  scope_en: The letter writer's own guess, 'many years later'; no document or second witness.
+  scope_ru: Догадка самого автора письма «много лет спустя»; ни документа, ни второго свидетеля.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: kp-reader-letter-tractor-plant
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:41
+    quote: in the 1980s he worked as a chief engineer at a tractor plant in Pavlodar
+    relation: supports
+  - source: kp-reader-letter-tractor-plant
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:41
+    quote: Allegedly, there was a secret, military-guarded workshop
+    relation: supports
+  - source: kp-reader-letter-tractor-plant
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:41
+    quote: these were parts of the engines of Soviet
+    relation: supports
+  - source: kp-reader-letter-tractor-plant
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:41
+    quote: does not know
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-ussr-built-discs
+  claim_en: The author states, without a source, that 'according to the available data today' the USSR actually built discoid
+    aircraft, with factories concentrated in the Kazakh SSR, and that a former German engineer, J. A. Epp, assisted mainly
+    on the control system.
+  claim_ru: Автор утверждает без источника, что «по имеющимся сегодня данным» СССР действительно строил дисковидные летательные
+    аппараты, заводы были сосредоточены в Казахской ССР, а инженер из бывшей нацистской Германии Й. А. Эпп помогал в основном
+    с системой управления.
+  type: observation
+  polarity: positive
+  scope_en: The 'available data' are not named; a Wikipedia page 'Discoid Aircraft' is linked.
+  scope_ru: «Имеющиеся данные» не названы; дана ссылка на страницу Wikipedia «Discoid Aircraft».
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: hm8-literature-implicit
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:43
+    quote: they actually built
+    relation: supports
+  - source: hm8-literature-implicit
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:43
+    quote: Factories for their production were concentrated in the
+    relation: supports
+  - source: hm8-literature-implicit
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:43
+    quote: Assisting Soviet scientists was an engineer from former
+    relation: supports
+  - source: hm8-literature-implicit
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:43
+    quote: He mainly worked on the control system of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-translator-testimony
+  claim_en: 'The author retells the testimony of a technical translator who served a team of captured German designers: he
+    says that in 1946 he passed a German exam, signed a non-disclosure agreement, kept the secret over half a century and
+    only now agreed to share memories.'
+  claim_ru: 'Автор пересказывает свидетельство технического переводчика, обслуживавшего группу пленных немецких конструкторов:
+    в 1946 году он сдал экзамен по немецкому, подписал соглашение о неразглашении, полвека хранил тайну и лишь теперь согласился
+    рассказать.'
+  type: observation
+  polarity: positive
+  scope_en: The translator is a private third person; role only. The original publication of the testimony is not named.
+  scope_ru: Переводчик частное лицо; только роль. Первоисточник свидетельства не назван.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: translator-testimony-omega-disc
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:49
+    quote: kept entrusted secret information for over half a century
+    relation: supports
+  - source: translator-testimony-omega-disc
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:49
+    quote: sign a non-disclosure agreement
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm8-translator-build-decision
+  claim_en: 'The author quotes the translator: after study of documentation at TsAGI a decision was made ''from above'' to
+    build a combat flying disc under strict secrecy, using drawings of Third Reich scientists.'
+  claim_ru: 'Автор цитирует переводчика: после изучения документации в ЦАГИ «сверху» было решено строить боевой летающий диск
+    в строжайшей тайне по чертежам учёных Третьего рейха.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: translator-testimony-omega-disc
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:55
+    quote: a decision was made from above to build a combat flying disc
+    relation: supports
+  - source: translator-testimony-omega-disc
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:55
+    quote: To build it, the drawings of the scientists of the Third Reich were used
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503

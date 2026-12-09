@@ -1,0 +1,627 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-right-rf-certificate-26-feb-2019
+  claim_en: The author says that on 26 February 2019 his patent attorney sent him a certificate of copyright registration
+    for his book and his course for the territory of the Russian Federation.
+  claim_ru: Автор говорит, что 26 февраля 2019 года его патентный поверенный прислал ему свидетельство о регистрации авторских
+    прав на его книгу и его курс на территории Российской Федерации.
+  type: observation
+  polarity: positive
+  scope_en: The certificate image is not read here; the text gives only the date and the sending.
+  scope_ru: Изображение свидетельства здесь не читалось; текст даёт лишь дату и факт отправки.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/you-have-the-right/content.ru.md:7
+    quote: '***26 февраля 2019 года***, мой личный патентный поверенный, прислал мне ***свидетельство о регистрации авторских
+      прав***'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The Copyrus register or the author's certificate shows no such document received on or about 26 February
+    2019; the record is the author's own statement and is not checked against it.
+  falsifiable_by_ru: В реестре КОПИРУС или в самом свидетельстве нет документа, полученного около 26 февраля 2019 года; запись
+    — собственное утверждение автора, с документом не сверялась.
+  alternatives_en:
+  - The document is a deposit certificate, not a registration (see open questions).
+  alternatives_ru:
+  - Документ — свидетельство о депонировании, а не о регистрации (см. открытые вопросы).
+  assumptions_en:
+  - The patent attorney sent the document as stated; the certificate image was not opened.
+  assumptions_ru:
+  - Поверенный действительно прислал документ, как сказано; изображение свидетельства не открывалось.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-right-rf-deposit-number-copyrus
+  claim_en: The article prints the certificate as a certificate of deposit of copyright in the book and course 'Short course
+    on Tarot card reading for beginners' with the Russian copyright society Copyrus, No. 019–007925, dated 26 February 2019.
+  claim_ru: Статья печатает свидетельство как свидетельство о депонировании авторских прав на книгу и курс «Краткий курс по
+    гаданию на картах Таро для начинающих» в российском авторском сообществе «КОПИРУС» № 019–007925 от 26 февраля 2019 года.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: copyrus-deposit-certificate
+    locator: documents/you-have-the-right/content.ru.md:11
+    quote: Свидетельство о депонировании авторских прав на книгу и курс — “Краткий курс по гаданию на картах Таро для начинающих”
+      в Российском авторском сообществе “КОПИРУС” за номером 019–007925 от 26 февраля 2019 года
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Copyrus has no record numbered 019–007925 for this author, title and date.
+  falsifiable_by_ru: В КОПИРУС нет записи № 019–007925 на этого автора, название и дату.
+  alternatives_en:
+  - A deposit evidences priority of authorship only; it is not a state registration.
+  alternatives_ru:
+  - Депонирование подтверждает лишь приоритет авторства, но не является государственной регистрацией.
+  assumptions_en:
+  - The caption reproduces the certificate correctly; the image was not opened.
+  assumptions_ru:
+  - Подпись верно воспроизводит свидетельство; изображение не открывалось.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-right-registration-vs-deposit-wording
+  claim_en: The text calls the same Russian document a certificate of registration of copyright in one place and a certificate
+    of deposit of copyright in another; the two are different legal acts and the article does not say which it holds.
+  claim_ru: Текст называет один и тот же российский документ в одном месте свидетельством о регистрации авторских прав, а
+    в другом — свидетельством о депонировании; это разные юридические действия, и статья не говорит, о каком идёт речь.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/you-have-the-right/content.ru.md:7
+    quote: прислал мне ***свидетельство о регистрации авторских прав***
+    relation: supports
+  - source: self
+    locator: documents/you-have-the-right/content.ru.md:11
+    quote: Свидетельство о депонировании авторских прав на книгу и курс
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim adds an inference the text does not make: that the two are ''different legal acts'' and that the article
+      ''does not say which it holds''. The text only uses ''свидетельство о регистрации'' (line 7) and ''свидетельство о депонировании''
+      (line 11); it never says they are different or the same. Legal reading is not in the quote.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-right-russian-protection-weak
+  claim_en: The author says copyright protection in Russia has always been poor, which makes the certificate a sensitive and
+    keenly felt matter for him.
+  claim_ru: Автор говорит, что с защитой авторских прав в России всегда было не очень хорошо, поэтому эта тема для него острая
+    и тонко чувствительная.
+  type: observation
+  polarity: positive
+  scope_en: Personal opinion; no law, case or statistic cited.
+  scope_ru: Личное мнение; закон, дело или статистика не названы.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/you-have-the-right/content.ru.md:7
+    quote: Так как, с защитой авторский прав, в
+    relation: supports
+  - source: self
+    locator: documents/you-have-the-right/content.ru.md:7
+    quote: '***Это особенно для меня острый и тонко чувствительный момент***'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-right-copyrus-society-description
+  claim_en: The article describes Copyrus as a Russian copyright society for collective management of rights of authors, publishers
+    and other right holders in reproduction and copying of works.
+  claim_ru: Статья описывает КОПИРУС как российское авторско-правовое общество по коллективному управлению правами авторов,
+    издателей и иных правообладателей при воспроизведении и копировании произведений.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: copyrus-org
+    locator: documents/you-have-the-right/content.ru.md:17
+    quote: Российское авторско-правовое общество по коллективному управлению правами авторов, издателей и иных правообладателей
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-right-us-registration-txu
+  claim_en: The article says a certificate registers rights in the author's name to the text and information in the course
+    and book 'Short course on Tarot card reading for beginners' (the course 'Tarot as a Science') in the US Library of Congress,
+    number TXu 2–122–428, dated 23 October 2018.
+  claim_ru: Статья говорит, что сертификат фиксирует регистрацию прав на имя автора на текст и информацию в курсе и книге
+    «Краткий курс по гаданию на картах Таро для начинающих» (курс «Таро — как наука») в Библиотеке Конгресса США, номер TXu
+    2–122–428 от 23 октября 2018 года.
+  type: observation
+  polarity: positive
+  scope_en: Certificate image and the Copyright Office record not opened.
+  scope_ru: Изображение сертификата и запись Бюро авторских прав не открывались.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: us-copyright-certificate
+    locator: documents/you-have-the-right/content.ru.md:37
+    quote: за номером TXu 2–122–428 от 23 октября 2018 года
+    relation: supports
+  - source: us-copyright-certificate
+    locator: documents/you-have-the-right/content.ru.md:33
+    quote: О чем свидетельствует сертификат о регистрации прав на текст и информацию в курсе и книге
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The US Copyright Office public catalogue has no registration TXu 2–122–428 for this author, title and
+    date.
+  falsifiable_by_ru: В публичном каталоге Бюро авторских прав США нет регистрации TXu 2–122–428 на этого автора, название
+    и дату.
+  alternatives_en:
+  - The registration covers the text as an unpublished work only, not the methods it describes.
+  alternatives_ru:
+  - Регистрация охватывает только текст как неопубликованное произведение, но не описанные в нём методы.
+  assumptions_en:
+  - The number and date are printed correctly; the certificate image was not opened.
+  assumptions_ru:
+  - Номер и дата напечатаны верно; изображение сертификата не открывалось.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-right-usco-description
+  claim_en: The article says the US Copyright Office, part of the Library of Congress, is an official US government body that
+    records copyright registrations, including the Copyright Catalog.
+  claim_ru: Статья говорит, что Бюро регистрации авторских прав США — часть Библиотеки Конгресса, официальный государственный
+    орган США, ведущий учёт регистрации авторских прав, включая Каталог авторских прав.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-usco
+    locator: documents/you-have-the-right/content.ru.md:39
+    quote: (иногда сокращенно **USCO**), часть **Библиотеки Конгресса**, является **официальным государственным органом США**
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-right-dispute-priority-facebook-medium
+  claim_en: The author says publication of articles on Facebook or Medium lets one contest in court the right to priority
+    of publication and authorship, whereas other resources are worse in this respect.
+  claim_ru: Автор говорит, что публикация статей на facebook или Medium позволяет оспаривать в суде право на первенство публикаций
+    и авторство, а с другими ресурсами дело обстоит хуже.
+  type: opinion
+  polarity: positive
+  scope_en: No court, law or case is named.
+  scope_ru: Ни суд, ни закон, ни дело не названы.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/you-have-the-right/content.ru.md:27
+    quote: позволяет оспаривать в суде, право на первенство публикаций и авторство
+    relation: supports
+  - source: self
+    locator: documents/you-have-the-right/content.ru.md:27
+    quote: то к сожалению с другими ресурсами дела обстоят хуже
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-right-technologies-protected-two-states
+  claim_en: The author claims that the course, the book and the technologies described in it are protected by the legislation
+    of the Russian Federation and the United States of America, and that students and readers can take comfort in this.
+  claim_ru: Автор утверждает, что курс, книга и описанные в ней технологии защищены законодательством Российской Федерации
+    и Соединённых Штатов Америки, и что студентам и читателям приятно это осознавать.
+  type: opinion
+  polarity: positive
+  scope_en: The article does not say what exactly the deposit and the registration cover; copyright protects expression, and
+    the text names no patent.
+  scope_ru: Статья не говорит, что именно охватывают депонирование и регистрация; авторское право защищает форму выражения,
+    патент в тексте не назван.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/you-have-the-right/content.ru.md:27
+    quote: равно как и технологии в ней описанные, защищены законодательством
+    relation: supports
+  - source: self
+    locator: documents/you-have-the-right/content.ru.md:27
+    quote: Российской Федерацией*** и ***Соединёнными Штатами Америки***
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None — an opinion; the record is wrong only if the text does not say this. A legal source or patent register
+    showing that the described technologies are not covered would contradict the claim itself.
+  falsifiable_by_ru: Нет — мнение; запись неверна, только если текст этого не говорит. Само утверждение опровергли бы правовой
+    источник или патентный реестр, показывающие, что описанные технологии не защищены.
+  alternatives_en:
+  - Copyright protects the expression (the text), not methods or technologies; no patent is named.
+  alternatives_ru:
+  - Авторское право защищает выражение (текст), а не методы и технологии; патент не назван.
+  assumptions_en:
+  - Copyright registration is taken to extend to the technologies described.
+  assumptions_ru:
+  - Предполагается, что авторская регистрация распространяется на описанные технологии.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-right-book-excerpt-and-audio
+  claim_en: The author says a text excerpt of the book and fragments of the course are available on his Facebook business
+    profile, an audio fragment is offered for people with difficulty perceiving text, and the audio book itself is still in
+    production.
+  claim_ru: Автор говорит, что текстовый отрывок книги и фрагменты курса доступны в его бизнес-профиле facebook, для людей
+    с трудностями восприятия текста есть аудиофрагмент, а сама аудиокнига ещё в производстве.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/you-have-the-right/content.ru.md:19
+    quote: С ***текстовым*** отрывком из этой книги
+    relation: supports
+  - source: self
+    locator: documents/you-have-the-right/content.ru.md:21
+    quote: отрывок книги
+    relation: supports
+  - source: self
+    locator: documents/you-have-the-right/content.ru.md:23
+    quote: сама же аудио книга находиться в производстве и надеюсь скоро будет доступна
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-right-tarot-as-science-lecture
+  claim_en: The article presents Tarot as a 'System' with a mechanism of work and as a science, and points to a video lecture
+    'Tarot as a Science' read in St Petersburg; the mechanism itself is not described here.
+  claim_ru: Статья подаёт Таро как «Систему» с механизмом работы и как науку и отсылает к видеолекции «Таро как наука», прочитанной
+    в Санкт-Петербурге; сам механизм здесь не описан.
+  type: opinion
+  polarity: positive
+  scope_en: Only a pointer; no description of the mechanism.
+  scope_ru: Только отсылка; описания механизма нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/you-have-the-right/content.ru.md:51
+    quote: Подробнее о механизме работы ***“Системы Таро”***
+    relation: supports
+  - source: self
+    locator: documents/you-have-the-right/content.ru.md:53
+    quote: Видео лекция “Таро как наука” , читана в городе Санкт-Петербург .
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Type changed from teaching to opinion: the text only presents Tarot as a science and points to a lecture; no practice
+      is taught.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-right-courses-and-book-offered
+  claim_en: 'The article offers three ways to study the Tarot System: the self-study course on Udemy, the course ''Fundamentals
+    of Extrasensory Perception'' taken in person or by live video (with a Moscow seminar fragment), and the author''s book.'
+  claim_ru: 'Статья предлагает три пути изучить Систему Таро: курс для самостоятельного изучения на Udemy, курс «Основы экстрасенсорного
+    восприятия» очно или в живой видеосвязи (с фрагментом московского семинара) и книгу автора.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/you-have-the-right/content.ru.md:55
+    quote: Сам же курс для самостоятельного изучения
+    relation: supports
+  - source: self
+    locator: documents/you-have-the-right/content.ru.md:59
+    quote: изучается очно или в режиме живой видеосвязи
+    relation: supports
+  - source: self
+    locator: documents/you-have-the-right/content.ru.md:63
+    quote: самостоятельно прочитав мою книгу
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-right-donation-request
+  claim_en: The article asks readers who liked it to support the author with a donation, saying this gives incentive to keep
+    writing, and links a page on the philosophy and meaning of donation.
+  claim_ru: Статья просит читателей, которым она понравилась, поддержать автора донатом, говоря, что это даёт стимул писать
+    дальше, и даёт ссылку на страницу о философии и смысле доната.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/you-have-the-right/content.ru.md:71
+    quote: Поддержите Автора в виде donation
+    relation: supports
+  - source: self
+    locator: documents/you-have-the-right/content.ru.md:71
+    quote: Это позволит иметь стимул к дальнейшему развитию и написанию статей
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307

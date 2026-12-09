@@ -1,0 +1,101 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-how-i-found-my-way-home-or-events-that-change-us-forever
+  path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii
+  title_en: How I found my way home or events that change us forever - Part ten Part II
+  title_ru: Как я нашёл дорогу домой, или События, которые меняют нас навсегда - часть десятая, часть II
+  genre: reference
+  topic: memoir-and-reflections
+  author_en: null
+  series:
+    id: how-i-found-my-way-home
+    part: 10
+    of: 10
+  thesis_en: The piece compiles encyclopaedic and press excerpts on UFO-disclosure and anomaly-research groups (a 1979 report
+    on CIA UFO files, CAUS and its lawsuits, Cosmopoisk) and on the Soviet 'Knowledge' publisher, with a short childhood memory;
+    the author states no explicit claim of his own.
+  thesis_ru: Материал собирает энциклопедические и газетные выдержки о группах, добивающихся раскрытия данных о НЛО, и исследователях
+    аномалий (репортаж 1979 года о делах ЦРУ, CAUS и его иски, «Космопоиск») и об издательстве «Знание», с короткой детской
+    памятью; явного собственного утверждения автор не делает.
+  rests_on:
+  - finding: f-hm10b-nyt-cia-since-1949
+    relation: supports
+  - finding: f-hm10b-nyt-group-conclusion
+    relation: supports
+  - finding: f-hm10b-caus-cia-foia
+    relation: supports
+  - finding: f-hm10b-caus-nsa-case
+    relation: supports
+  - finding: f-hm10b-cosmopoisk-definition
+    relation: supports
+  - finding: f-hm10b-cosmopoisk-activities
+    relation: supports
+  source_base_en: 'Almost entirely retold from named secondary sources: a 1979 newspaper quotation and three Wikipedia-type
+    pages (CAUS, Cosmopoisk, Znanie), their footnote markers left in the text and the originals not linked by URL. The only
+    first-person content is a child''s memory of a brochure series. The piece gives no data of its own and never states what
+    the excerpts are meant to show; the two internal conflicts (CIA year 1952 vs 1953; CAUS formation date) are recorded.'
+  source_base_ru: 'Почти целиком пересказ названных вторичных источников: газетная цитата 1979 года и три страницы типа Wikipedia
+    (CAUS, «Космопоиск», «Знание»); сноски остались в тексте, URL оригиналов не даны. Единственное содержание от первого лица
+    — детская память о серии брошюр. Собственных данных нет, и не сказано, что выдержки должны показать; записаны два внутренних
+    противоречия (год ЦРУ 1952 и 1953; дата образования CAUS).'
+  links_internal:
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten
+    relation: continues
+    note_en: Same title and series; part ten ends 'To be continued...'.
+    note_ru: То же название и серия; часть десятая кончается «To be continued...».
+    evidence: thematic
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight
+    relation: related
+    note_en: Part eight tells UFO/UAP stories and a newspaper item on Soviet saucers; this part adds CIA-file disclosure and
+      Cosmopoisk.
+    note_ru: Часть восьмая рассказывает истории о НЛО и газетную заметку о советских тарелках; эта часть добавляет раскрытие
+      дел ЦРУ и «Космопоиск».
+    evidence: thematic
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine
+    relation: related
+    note_en: Part nine also mentions CIA archive material on UAP.
+    note_ru: Часть девятая также упоминает материалы архива ЦРУ об UAP.
+    evidence: thematic
+  links_research:
+  - target: uap-reverse-engineering:p-archives-record-not-validate
+    relation: same_topic
+    strength: thematic
+    finding: f-hm10b-nyt-group-conclusion
+    note_en: The study records archive claims (Lazar, Chernobrov and others) without validating them; this piece likewise
+      records claims of a group about government files without validating them. Cosmopoisk's founder is a figure of that track.
+    note_ru: Исследование записывает архивные утверждения (Лазар, Чернобров и др.) без подтверждения; этот материал так же
+      записывает утверждения группы о правительственных делах без подтверждения. Основатель «Космопоиска» — фигура этого трека.
+  links_other_hubs:
+  - target: 'media: The New York Times, 1979-01-14, p. 23'
+    relation: cites
+    note_en: Quoted at line 6.
+    note_ru: Процитирована в строке 6.
+  - target: 'organisation: Cosmopoisk'
+    relation: mentions
+    note_en: Lines 1, 57-71.
+    note_ru: Строки 1, 57-71.
+  open_questions_en:
+  - Which Wikipedia page versions (CAUS, Cosmopoisk, Znanie) are the text copied from, and were they translated by machine?
+  - What does the Eldridge brochure have to do with the rest of the piece? The text does not say; the title matches the 'Philadelphia
+    experiment' story from background knowledge only.
+  - '''This phrase has already become a household name'' (line 15) refers to a phrase that is not printed.'
+  - Do the 1952/1953 and 1977/1980 conflicts come from the sources or from the translation?
+  - 'Legal-case summary (CAUS v. NSA) retold from a secondary text: check against court records before reuse.'
+  open_questions_ru:
+  - Из каких версий страниц Wikipedia (CAUS, «Космопоиск», «Знание») скопирован текст и переводился ли он машинно?
+  - Какое отношение брошюра об «Эддридже» имеет к остальному материалу? Текст не говорит; название совпадает с историей «Филадельфийского
+    эксперимента» только по общим знаниям.
+  - «Эта фраза уже стала притчей во языцех» (строка 15) относится к фразе, которая не напечатана.
+  - Противоречия 1952/1953 и 1977/1980 идут из источников или из перевода?
+  - 'Резюме судебного дела (CAUS против АНБ) — пересказ вторичного текста: перед использованием сверить с судебными материалами.'
+  shielding_en: null
+  shielding_ru: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] document id d-how-i-found-my-way-home-or-events-that-change-us-forever-p → d-how-i-found-my-way-home-or-events-that-change-us-forever
+      (unique, at most 60 characters after d-).'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503

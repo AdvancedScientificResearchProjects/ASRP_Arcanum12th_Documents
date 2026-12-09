@@ -1,0 +1,109 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-v
+  path: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m
+  title_en: Assembly Point - a fragment of the course 'The Art of Dreaming' - 'The First Gates' (second lecture, second cycle,
+    part two) - 'The place where perception is assembled'
+  title_ru: Точка сборки - фрагмент курса «Искусство сновидений» - «Первые врата» (вторая лекция второго цикла, часть вторая)
+    - «Место, где собирается восприятие»
+  genre: course-fragment
+  topic: dreaming-and-consciousness
+  author_en: null
+  series:
+    id: art-of-dreaming-first-gates
+    part: 2
+    of: 2
+  thesis_en: The Assembly Point, imagined by analogy as the multidimensional pinhole of a camera obscura, selects which part
+    of reality a person perceives; moving it (slightly by everyday influences, strongly by substances, dreaming or practice)
+    changes the perceived world, and magic is the controlled movement of the point. The article borrows the concept from Castaneda
+    and supports it with an optics analogy and string-theory background.
+  thesis_ru: Точка сборки, по аналогии представленная как многомерное отверстие камеры-обскуры, выбирает, какую часть реальности
+    человек воспринимает; её смещение (слабое — бытовыми влияниями, сильное — веществами, сновидением или практикой) меняет
+    воспринимаемый мир, а магия — это управляемое перемещение точки. Статья берёт понятие у Кастанеды и подкрепляет его оптической
+    аналогией и фоном теории струн.
+  rests_on:
+  - finding: f-asmpt-camera-obscura-analogy
+    relation: hypothesis_source
+  - finding: f-asmpt-ap-is-multidimensional-hole
+    relation: hypothesis_source
+  - finding: f-asmpt-castaneda-ap-luminous-point
+    relation: supports
+  - finding: f-asmpt-ap-determines-interaction-with-world
+    relation: hypothesis_source
+  - finding: f-asmpt-castaneda-power-of-silence-ap
+    relation: supports
+  - finding: f-asmpt-small-shift-ordinary-causes
+    relation: hypothesis_source
+  - finding: f-asmpt-madness-vs-magic
+    relation: hypothesis_source
+  - finding: f-asmpt-three-attentions
+    relation: hypothesis_source
+  - finding: f-asmpt-witten-m-theory
+    relation: qualifies
+  - finding: f-asmpt-partial-view-of-reality
+    relation: hypothesis_source
+  - finding: f-asmpt-ap-gathers-world-threads
+    relation: hypothesis_source
+  source_base_en: The main source is Castaneda's books, quoted from The Wheel of Time and The Power of Silence and invoked
+    for the very idea of the point, seers, attentions and the mage; none was opened. Two background blocks lean on Wikipedia
+    pages (history of the camera obscura, string theory and extra dimensions) that are accurate-sounding retellings but do
+    not connect to perception. The Japanese hiropon passage has no source. Two sibling fragments by the same author are linked.
+    The article gives no observation or experiment, and the analogy and the physics background do not support the thesis themselves.
+  source_base_ru: Главный источник — книги Кастанеды, процитированные из «Колеса времени» и «Силы безмолвия» и привлечённые
+    для самой идеи точки, видящих, видов внимания и мага; ни одна не открывалась. Два фоновых блока опираются на страницы
+    Википедии (история камеры-обскуры, теория струн и дополнительные измерения) — это правдоподобные пересказы, не связанные
+    с восприятием. У рассказа о японском хиропоне источника нет. Дано две ссылки на статьи того же автора. Наблюдений и эксперимента
+    статья не даёт, а аналогия и физический фон сами тезис не подтверждают.
+  links_internal:
+  - document: documents/what-is-cocoon-the-art-of-dreaming-first-gate
+    relation: part_of_series
+    note_en: Part one of the same lecture (cocoon); this article links to it for what a cocoon is and defines the Assembly
+      Point as a luminous point on the cocoon.
+    evidence: content.ru.md:89
+    note_ru: Часть первая той же лекции (кокон); статья отсылает к ней за тем, что такое кокон, и определяет Точку сборки
+      как светящуюся точку на коконе.
+  - document: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir
+    relation: cites
+    note_en: Linked for endogenous DMT during dreaming.
+    evidence: content.ru.md:103
+    note_ru: Ссылка дана ради эндогенного ДМТ во время сновидения.
+  - document: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate
+    relation: related
+    note_en: Another fragment of the course on chemistry and altered states.
+    evidence: thematic
+    note_ru: Другой фрагмент курса о химии и изменённых состояниях.
+  links_research:
+  - target: hyperbolic-daat-crystal:p-5-centre-to-assembly-point
+    relation: same_topic
+    strength: thematic
+    finding: f-asmpt-ap-is-multidimensional-hole
+    note_en: The study also treats the assembly point as a perceptual aperture; this article names no ASRP study, so only
+      the shared topic is recorded.
+    note_ru: Исследование тоже трактует точку сборки как апертуру восприятия; статья не называет ни одного исследования ASRP,
+      поэтому записана только общая тема.
+  links_other_hubs:
+  - target: 'course: The Art of Dreaming - The First Gates (fourth cycle, resuscitation of the pineal gland)'
+    relation: cites
+    note_en: Named as a further fragment.
+    note_ru: Названа как ещё один фрагмент курса.
+  open_questions_en:
+  - Which Castaneda book supports the 'seers see the point as a luminous point on the cocoon' attribution (not titled)?
+  - What is the source of the Japanese hiropon 'cat eyes' story, and does any literature support near-infrared vision after
+    methamphetamine?
+  - Does any text connect the string-theory dimensions to perception beyond analogy?
+  - The article gives no observation or experiment for the Assembly Point; the analogy and the physics background do not themselves
+    support the thesis.
+  shielding_en: null
+  shielding_ru: null
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+  open_questions_ru:
+  - Какая книга Кастанеды подтверждает утверждение «видящие видят точку как светящуюся точку на коконе» (название не указано)?
+  - Каков источник рассказа о японском хиропоне и «кошачьих глазках» и есть ли литература о ближнем инфракрасном зрении после
+    метамфетамина?
+  - Связывает ли какой-нибудь текст измерения теории струн с восприятием, кроме аналогии?
+  - В статье нет наблюдений или эксперимента в пользу точки сборки; аналогия и физический фон тезис сами не подтверждают.
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'

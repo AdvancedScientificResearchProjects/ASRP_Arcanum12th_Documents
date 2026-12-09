@@ -1,0 +1,80 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-google-adk-and-startup-technical-guide-ai-agents
+  path: documents/google-adk-and-startup-technical-guide-ai-agents
+  title_en: 'Google ADK and “Startup Technical Guide: AI Agents”: how Google is redefining the way AI agents are built'
+  title_ru: 'Google ADK и «Startup Technical Guide: AI Agents»: как Google переопределяет способ создания AI-агентов'
+  genre: review
+  topic: ai-and-software
+  thesis_en: 'Reading Google Cloud''s 64-page Startup Technical Guide: AI Agents, the author draws five insights: agents are
+    a new paradigm rather than chatbots, one LLM is not enough without infrastructure, grounding (RAG) is needed against hallucination,
+    AgentOps needs systematic testing and monitoring, and security is a requirement; his conclusion is that moving from prototype
+    to production is disciplined engineering.'
+  thesis_ru: 'Прочитав 64-страничное «Startup Technical Guide: AI Agents» Google Cloud, автор выводит пять идей: агенты —
+    новая парадигма, а не чат-боты; одной LLM недостаточно без инфраструктуры; для борьбы с галлюцинациями нужно заземление
+    (RAG); AgentOps требует систематических тестов и мониторинга; безопасность обязательна. Итог: путь от прототипа к продакшену
+    — это дисциплинированная инженерия.'
+  rests_on:
+  - finding: f-adk-startup-prototype-to-production-is-disciplined-engineering
+    relation: supports
+  - finding: f-adk-startup-agents-pursue-goals-not-chat
+    relation: supports
+  - finding: f-adk-startup-one-llm-not-enough
+    relation: supports
+  - finding: f-adk-startup-grounding-not-finetuning
+    relation: supports
+  - finding: f-adk-startup-agentops-four-layer-evaluation
+    relation: supports
+  - finding: f-adk-startup-security-non-negotiable-responsibility
+    relation: supports
+  - finding: f-adk-startup-defense-in-depth-four-layers
+    relation: supports
+  source_base_en: The article is a reader's review of one named document, the Google Cloud guide, linked in the P.S. and not
+    opened in this run; all guide content is the author's retelling plus a few verbatim quotes. A few outside items are named
+    without references (ReAct, SAIF, Check Grounding API, Agent Starter Pack, a CEO remark, an anonymous Reddit comment).
+    The author's own voice adds opinions and short anecdotes (a support agent without RAG, a first web-search agent, enterprise
+    work) with no data. No ASRP study or product is involved.
+  source_base_ru: Статья — читательский обзор одного названного документа, руководства Google Cloud (ссылка в P.S.; в этом
+    прогоне не открывалось); всё о руководстве — пересказ автора и несколько дословных цитат. Ряд внешних вещей назван без
+    ссылок (ReAct, SAIF, Check Grounding API, Agent Starter Pack, слова главы компании, анонимный комментарий на Reddit).
+    Собственный голос автора — мнения и короткие случаи (агент поддержки без RAG, первый агент с поиском, корпоративная работа)
+    без данных. Исследований или продуктов ASRP нет.
+  author_en: null
+  series: null
+  links_internal:
+  - document: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples
+    relation: cites
+    note_en: The article links the author's earlier Medium article on ADK and a custom UI, which is the same-named article
+      of this corner.
+    evidence: content.en.md:3
+    note_ru: Статья ссылается на более раннюю статью автора на Medium об ADK и собственном интерфейсе — это одноимённая статья
+      этого уголка.
+  - document: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk
+    relation: related
+    note_en: Same theme (building agents on Google ADK); no textual link.
+    evidence: thematic
+    note_ru: Та же тема (построение агентов на Google ADK); прямой ссылки в тексте нет.
+  links_research: []
+  links_other_hubs:
+  - target: 'product: Google Agent Development Kit (ADK)'
+    relation: mentions
+    note_en: Framework the guide and article build on.
+    note_ru: Фреймворк, на котором строятся руководство и статья.
+  - target: 'product: Vertex AI / Gemini / Agentspace (Google Cloud)'
+    relation: mentions
+    note_en: Ecosystem named as part of the guide's single workflow.
+    note_ru: Экосистема, названная частью единого рабочего процесса руководства.
+  open_questions_en:
+  - Open the Google Cloud guide PDF and check the retold claims (64 pages, four-layer evaluation, four-layer defense-in-depth,
+    quotes) against it.
+  - Is the Kurian quote from the guide, and is SAIF described correctly as an 'internal' policy?
+  - The author is not named in the text or metadata; the Medium link suggests the ASRP CTO, to be confirmed by a human.
+  shielding_en: null
+  shielding_ru: null
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+  open_questions_ru:
+  - Открыть PDF руководства Google Cloud и сверить пересказанное (64 страницы, четыре уровня оценки, четыре уровня защиты,
+    цитаты).
+  - Принадлежит ли цитата Куриана руководству и верно ли SAIF описан как «внутренняя» политика?
+  - Автор в тексте и метаданных не назван; ссылка на Medium намекает на CTO ASRP — подтвердить должен человек.

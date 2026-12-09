@@ -1,0 +1,28 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0211
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two
+  sha256: null
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six
+  sha256: null
+- path: documents/know-your-caste
+  sha256: null
+- path: documents/market-of-magical-forms-objects-and-technologies
+  sha256: null
+outputs:
+- path: knowledge/findings/for-the-chosen-ones-or-does-magic-really-exist-part-two.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-six.yaml
+  sha256: null
+- path: knowledge/findings/know-your-caste.yaml
+  sha256: null
+- path: knowledge/findings/market-of-magical-forms-objects-and-technologies.yaml
+  sha256: null
+counts:
+  findings: 116
+notes: Writer run; the model is not recorded in `origin`.

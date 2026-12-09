@@ -1,0 +1,41 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0607v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir
+  sha256: null
+outputs:
+- path: knowledge/findings/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir.yaml
+  sha256: null
+counts:
+  findings_checked: 59
+  passed: 54
+  failed: 5
+  promoted_core: 11
+  sources_added: 1
+  links_removed: 0
+documents:
+- path: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir
+  findings_checked: 59
+  passed: 54
+  failed: 5
+  failed_ids:
+  - f-lucid-dim-ans-paradigm-dated
+  - f-lucid-dim-fluoride-not-in-brain-pineal-outside-bbb
+  - f-lucid-dim-pineal-may-isolate-fluoride
+  - f-lucid-dim-chizhevsky-aeroionizer
+  - f-lucid-dim-ayahuasca-experience-reports
+  promoted_core: 11
+  sources_added: 1
+  links_removed: 0
+  notes_en: 'Strict default-reject pass. 5 failed: an inferred ''outdated'' claim, two dropped hedges / mis-stated referents,
+    a merged ayahuasca claim, and an unshown ''coined terms'' attribution. own-text made strict (study-text wherever a recorded
+    source is in the evidence); implicit-literature source added; booleans/n/a normalised; thesis rewritten because the article
+    never says the pineal''s DMT restores it; one series link downgraded to cites; no research-hub link holds (the only pineal
+    claim concerns red light, which the article does not discuss).'
+notes: Strict default-reject semantic verifier; not the writer of the records.

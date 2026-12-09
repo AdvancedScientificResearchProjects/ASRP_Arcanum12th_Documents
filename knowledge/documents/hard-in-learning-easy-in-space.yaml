@@ -1,0 +1,98 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-hard-in-learning-easy-in-space
+  path: documents/hard-in-learning-easy-in-space
+  title_en: Hard in learning, easy in space
+  title_ru: Тяжело в учении легко в космосе
+  author_en: null
+  series: null
+  genre: memoir
+  topic: memoir-and-reflections
+  thesis_en: 'Telling two episodes from the author''s move to Baikonur and then Kaliningrad (a winning lottery ticket bought
+    with his last 50 roubles, and a lost folder of all his documents found by replaying the day), the article presents them
+    as practice of what he had only known in theory: a state of thought-silence in which consciousness affects events, and
+    the recapitulation technique from Castaneda''s books.'
+  thesis_ru: 'Рассказывая два эпизода из жизни автора после переезда на Байконур и в Калининград (выигрышный лотерейный билет
+    на последние 50 рублей и потерянная папка со всеми документами, найденная прокруткой дня), статья подаёт их как практику
+    того, что он знал лишь в теории: состояния тишины мыслей, в котором сознание влияет на события, и техники перепросмотра
+    из книг Кастанеды.'
+  rests_on:
+  - finding: f-hard-silence-state-control
+    relation: supports
+  - finding: f-hard-lottery-ticket-decision
+    relation: supports
+  - finding: f-hard-lottery-win-certainty
+    relation: supports
+  - finding: f-hard-silence-then-review-command
+    relation: supports
+  - finding: f-hard-review-saved-me
+    relation: supports
+  - finding: f-hard-folder-found-at-notary
+    relation: supports
+  - finding: f-hard-review-did-not-show-location
+    relation: qualifies
+  - finding: f-hard-eagles-gift-technique
+    relation: hypothesis_source
+  - finding: f-hard-chronology-uncertain
+    relation: qualifies
+  source_base_en: 'A first-person memoir. Almost everything rests on the author''s own recollection of events with no documents
+    or witnesses named (the winning ticket, the notary building, the guard). Two outside works carry the teaching: Castaneda''s
+    books for the recapitulation technique and Coelho''s novel as a coincidence of reading. Captions add encyclopedic facts
+    with no source, and seven of the author''s own Facebook articles are linked for the concepts of castes and assembly point,
+    which the text does not define. The article admits it does not remember the order of the two episodes and that the first
+    replay did not show where the folder was.'
+  source_base_ru: 'Мемуар от первого лица. Почти всё держится на собственном воспоминании автора, документы и свидетели не
+    названы (выигрышный билет, здание нотариуса, охранник). Учение несут два внешних произведения: книги Кастанеды (техника
+    перепросмотра) и роман Коэльо (совпадение по чтению). Подписи добавляют энциклопедические сведения без источника, а на
+    семь собственных статей автора в Facebook даны ссылки для понятий каст и точки сборки, которые текст не определяет. Статья
+    признаёт, что не помнит порядок двух эпизодов и что первый прогон дня не показал, где папка.'
+  links_internal:
+  - document: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes
+    relation: cites
+    note_en: The article links, by title, the post 'Motivation and value scale, or the continuation of the story with castes'
+      to explain castes.
+    note_ru: Статья по заголовку ссылается на пост «Мотивация и шкала ценностей или продолжение истории с кастами» для объяснения
+      каст.
+    evidence: content.ru.md:3
+  - document: documents/know-your-caste
+    relation: related
+    note_en: Same caste teaching that this memoir uses without defining (second and third castes).
+    note_ru: То же учение о кастах, которым мемуар пользуется без определения (вторая и третья касты).
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'external: Carlos Castaneda, The Eagle''s Gift'
+    relation: cites
+    note_en: Named in a caption as the source of the recapitulation technique.
+    note_ru: Назван в подписи как источник техники перепросмотра.
+  - target: 'external: Paulo Coelho, Diary of a Magus'
+    relation: mentions
+    note_en: Book the author began reading on the day of the lottery episode.
+    note_ru: Книга, которую автор начал читать в день лотерейного эпизода.
+  - target: 'media: author''s Facebook articles on castes, ''On the materiality of thought'', ''My life, episode I'''
+    relation: cites
+    note_en: Seven linked posts; the later article on materiality of thought is about this phenomenon.
+    note_ru: Семь связанных постов; поздняя статья о материальности мысли посвящена этому явлению.
+  open_questions_en:
+  - Only the Russian text exists in the corner (no content.en.md); quotes point to content.ru.md line 3, where the whole article
+    stands on one line.
+  - Who is the author? Metadata gives none; the linked Facebook posts carry a profile name only in URLs.
+  - Are the linked Facebook posts (castes, 'On the materiality of thought', 'My life, episode I') available and do they define
+    the concepts used here?
+  - Dates are absent for every event (move, lottery, lost folder); the article says it does not remember their order.
+  open_questions_ru:
+  - В уголке есть только русский текст (нет content.en.md); цитаты указывают на content.ru.md, строка 3, где вся статья стоит
+    в одной строке.
+  - Кто автор? В метаданных его нет; в ссылках на посты Facebook имя профиля есть только в URL.
+  - Доступны ли ссылки на посты Facebook (касты, «О материальности мысли», «Моя жизнь. Эпизод I») и определяют ли они используемые
+    здесь понятия?
+  - Дат нет ни у одного события (переезд, лотерея, потеря папки); статья говорит, что не помнит порядок.
+  shielding_en: null
+  shielding_ru: null
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319

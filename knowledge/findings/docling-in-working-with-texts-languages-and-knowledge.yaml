@@ -1,0 +1,2150 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-docling-project-found-docling
+  claim_en: The authors say that while automating academic submission workflows in an ASRP research project they came across
+    the platform Docling.
+  claim_ru: Авторы говорят, что при автоматизации процессов подачи научных работ в исследовательском проекте ASRP они обнаружили
+    платформу Docling.
+  type: personal-account
+  polarity: positive
+  scope_en: Account of an ASRP project; no dates, team or repository named.
+  scope_ru: Рассказ о проекте ASRP; дат, команды и репозитория нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: asrp-docling-pipeline
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:1
+    quote: we were solving the problem of automating academic submission workflows, which led us to discover a platform called
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-journal-parsing-problem
+  claim_en: The article states that a key difficulty in building the new-generation academic journal ASRP.science was automating
+    the parsing of submitted research documents for submission, processing and archiving.
+  claim_ru: В статье сказано, что ключевой трудностью при создании журнала нового поколения ASRP.science была автоматизация
+    разбора присланных исследовательских документов для подачи, обработки и архивации.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: asrp-science-journal
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:5
+    quote: One of the key issues was the automation of parsing academic research documents
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-goal-statement
+  claim_en: The prototype goal was set as developing or adapting a platform for linguistically and conceptually annotated
+    texts, compatible with academic publication formats, with export and interoperability for LLM pipelines and knowledge
+    bases.
+  claim_ru: 'Цель прототипа: разработать или адаптировать платформу для лингвистически и концептуально размеченных текстов,
+    совместимую с форматами научных публикаций, с экспортом и интероперабельностью для LLM-конвейеров и баз знаний.'
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-docling-pipeline
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:9
+    quote: Develop or adapt a platform capable of effectively handling linguistically and conceptually annotated texts
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-publications-need-structure
+  claim_en: The article opines that modern digital publications increasingly need tools that structure knowledge, annotate
+    content and handle metadata, terminology and interlinked concepts, with machine-readable output.
+  claim_ru: Статья высказывает мнение, что современным цифровым публикациям всё нужнее инструменты, структурирующие знание,
+    размечающие контент и работающие с метаданными, терминологией и связанными понятиями, с машиночитаемым выходом.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:5
+    quote: Modern digital publications increasingly require tools that not only accept text submissions but also structure
+      knowledge
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-what-docling-is
+  claim_en: The article describes Docling as an open-source project designed for linguists, researchers and digital humanists,
+    'surprisingly well-aligned' with the authors' needs although built for language and text in a linguistic context.
+  claim_ru: Статья описывает Docling как проект с открытым кодом для лингвистов, исследователей и цифровых гуманитариев, «на
+    удивление подходящий» под нужды авторов, хотя создан для работы с языком и текстом в лингвистическом контексте.
+  type: definition
+  polarity: positive
+  scope_en: The description is the article's own; it is not checked against the project's documentation. The code the article
+    shows (docling.document_converter) is a PDF-conversion API.
+  scope_ru: Описание принадлежит статье и не сверено с документацией проекта. Код в статье (docling.document_converter) —
+    это API конвертации PDF.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:11
+    quote: an open-source project called **Docling**, designed for linguists, researchers, and digital humanists
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-json-format
+  claim_en: Docling is said to store data in a structured, lightweight JSON format that integrates easily into research pipelines
+    and software workflows.
+  claim_ru: Говорится, что Docling хранит данные в структурированном лёгком формате JSON, который легко встраивается в исследовательские
+    конвейеры и программные процессы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:15
+    quote: Docling stores data in a structured, lightweight JSON format
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-graph-tree-representation
+  claim_en: Docling is said to support graph and tree representations of knowledge, so that a research paper becomes a network
+    of interrelated nodes (sections, definitions, examples) rather than plain text.
+  claim_ru: Говорится, что Docling поддерживает графовое и древовидное представление знания, так что научная статья становится
+    сетью связанных узлов (разделы, определения, примеры), а не просто текстом.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:17
+    quote: It supports graph and tree representations of knowledge
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-llm-interface
+  claim_en: 'The article says Docling can serve as an interface to AI systems including LLMs: its structured JSON output can
+    feed machine learning pipelines or improve prompt engineering by giving context in a structured way.'
+  claim_ru: 'Статья говорит, что Docling может служить интерфейсом к ИИ-системам, включая LLM: структурированный JSON-выход
+    можно подавать в ML-конвейеры или использовать для улучшения промпт-инжиниринга.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:23
+    quote: Docling can serve as an interface for interaction with AI systems, including LLMs
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-parse-pdf-method
+  claim_en: The article teaches how to parse an uploaded PDF into a graph of nodes with Docling's Python API (DocumentConverter,
+    convert, iterate_items) and read each node's label and text.
+  claim_ru: Статья учит разбирать загруженный PDF в граф узлов через Python-API Docling (DocumentConverter, convert, iterate_items)
+    и читать метку и текст каждого узла.
+  type: teaching
+  polarity: positive
+  scope_en: Code snippet shown in the article; execution not shown.
+  scope_ru: Фрагмент кода из статьи; запуск не показан.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:34
+    quote: from docling.document_converter import DocumentConverter
+    relation: supports
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:38
+    quote: docling_doc = converter.convert("sample_article.pdf").document
+    relation: supports
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:39
+    quote: 'for node, _ in docling_doc.iterate_items():'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-docitem-label-text
+  claim_en: Each parsed node is a Docling DocItem with a label (content type such as Title, Heading, Paragraph) and text,
+    so a submitted paper becomes a hierarchy of interrelated parts.
+  claim_ru: 'Каждый разобранный узел — это DocItem Docling с меткой (тип содержимого: Title, Heading, Paragraph) и текстом,
+    поэтому присланная статья становится иерархией связанных частей.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:44
+    quote: each `node` is a Docling **DocItem**with a `label` (type of content, e.g. Title, Heading, Paragraph) and `text`
+      content
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-sample-output-printed
+  claim_en: 'The article shows ''something like'' what the snippet prints on a sample article: a Title node (the title of
+    an ASRP forecasting paper) and a Paragraph node; the sample output is illustrative, not a logged run.'
+  claim_ru: 'Статья показывает, «что-то вроде» того, что печатает фрагмент на примере статьи: узел Title (название статьи
+    ASRP о прогнозировании) и узел Paragraph; вывод иллюстративный, не лог запуска.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: asrp-forecasting-paper
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:44
+    quote: running the above on a sample article prints something like
+    relation: supports
+  - source: asrp-forecasting-paper
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:47
+    quote: 'Title: Forecasting Social, Geopolitical, and Economic Events Using the ''Banchenko-Technology'''
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim adds that the sample is 'illustrative, not a logged run' and that the title is that of an ASRP paper; the
+      quotes ('prints something like', a title line) state neither; inferred.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-text-metadata-hybrid
+  claim_en: Each node can hold text plus metadata (author, source, tags, time period, custom fields); the data model is built
+    on Pydantic and node.model_dump() returns a JSON-ready dict.
+  claim_ru: Каждый узел может хранить текст и метаданные (автор, источник, теги, период, пользовательские поля); модель данных
+    построена на Pydantic, node.model_dump() возвращает словарь, готовый к JSON.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:53
+    quote: Each node in Docling can contain text
+    relation: supports
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:53
+    quote: Docling’s data model (built on Pydantic)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-paper-as-knowledge-graph
+  claim_en: The article claims that once in Docling a submitted paper becomes a mini knowledge graph in which any node can
+    link to any other, so reviewers or algorithms can trace an argument through the tree/graph; the authors call this a huge
+    plus for machine-assisted peer review.
+  claim_ru: Статья утверждает, что в Docling присланная статья становится мини-графом знаний, где любой узел связывается с
+    любым, и рецензенты или алгоритмы могут проследить аргумент по дереву/графу; авторы называют это большим плюсом для машинно-поддерживаемого
+    рецензирования.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:55
+    quote: once in Docling, it becomes a mini knowledge graph
+    relation: supports
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:55
+    quote: This was a huge plus for us in thinking about machine-assisted peer review.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Two statements merged: a description of what Docling does (mini knowledge graph, any node linked to any other)
+      and the authors'' evaluation (''a huge plus'' for machine-assisted peer review); one is description, the other opinion.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-peer-review-traversal
+  claim_en: The article claims that with the node-based structure reviewers can isolate the central hypothesis node and see
+    all linked evidence nodes instead of hunting through the text.
+  claim_ru: Статья утверждает, что при узловой структуре рецензенты могут выделить центральный узел-гипотезу и увидеть все
+    связанные узлы-доказательства, не ища их по тексту.
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated as what reviewers 'can' do; no reviewer use is reported.
+  scope_ru: Сказано как возможность рецензентов; использование рецензентами не описано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:57
+    quote: they can quickly isolate the central hypothesis node and see all evidence nodes linked to it
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-interoperability-claims
+  claim_en: The article lists integrations of Docling's JSON with Zotero (bibliographic export), semantic indexing such as
+    Elasticsearch, and machine learning pipelines, phrased as what 'we can' or 'one could' do.
+  claim_ru: Статья перечисляет интеграции JSON Docling с Zotero (экспорт библиографии), семантическим индексированием вроде
+    Elasticsearch и ML-конвейерами, формулируя их как то, что «можно» сделать.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: zotero
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:61
+    quote: We can export bibliographic metadata or structured references from Docling and import them into citation managers.
+    relation: supports
+  - source: zotero
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:63
+    quote: one could dump all Docling nodes into an Elasticsearch index
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim lists machine learning pipelines as a third integration, but neither quote covers it (the ML pipeline text
+      at line 65 is a different statement: an experiment); three statements merged.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-ai-agent-experiment
+  claim_en: The authors say they experimented with an AI agent that consumes Docling-structured data to extract insights,
+    for example answering which author affiliations a parsed document has.
+  claim_ru: Авторы говорят, что экспериментировали с ИИ-агентом, который использует структурированные данные Docling для извлечения
+    сведений, например отвечает, какие аффилиации у авторов разобранного документа.
+  type: personal-account
+  polarity: positive
+  scope_en: No evaluation, sample size or accuracy given.
+  scope_ru: Оценки, размера выборки и точности нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: asrp-docling-pipeline
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:65
+    quote: We experimented with an AI agent that consumes Docling-structured data to extract insights.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-langchain-agent-setup
+  claim_en: The article describes a FastAPI service passing a user query and file path to a LangChain agent equipped with
+    tools (get title, get authors) that read the Docling-parsed content, returning a JSON string parsed into a Python dict.
+  claim_ru: Статья описывает сервис FastAPI, который передаёт запрос и путь к файлу LangChain-агенту с инструментами (получить
+    название, авторов), читающими разобранный Docling контент; ответ — строка JSON, разбираемая в словарь Python.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: asrp-docling-pipeline
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:79
+    quote: In our FastAPI service, we pass the user’s query and the document’s file path into a LangChain agent
+    relation: supports
+  - source: asrp-docling-pipeline
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:79
+    quote: The agent has been configured with tools that interface with Docling
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-fastapi-used
+  claim_en: The authors state that their service is built with FastAPI.
+  claim_ru: Авторы указывают, что их сервис построен на FastAPI.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-docling-pipeline
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:79
+    quote: In our FastAPI service
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-sample-metadata-json
+  claim_en: The 'example output' metadata JSON lists as title the ASRP forecasting paper 'Forecasting Social, Geopolitical,
+    and Economic Events Using the Banchenko-Technology', two authors, a DOI 10.33425/2690-8077.1119 and five keywords.
+  claim_ru: «Пример вывода» с метаданными содержит название статьи ASRP о прогнозировании «Forecasting Social, Geopolitical,
+    and Economic Events Using the Banchenko-Technology», двух авторов, DOI 10.33425/2690-8077.1119 и пять ключевых слов.
+  type: observation
+  polarity: positive
+  scope_en: Illustrative JSON, said to be LLM-generated from the Docling structure; not verified against the published paper
+    here.
+  scope_ru: Иллюстративный JSON, по словам авторов созданный LLM по структуре Docling; здесь не сверен с опубликованной статьёй.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: asrp-forecasting-paper
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:85
+    quote: Denis Banchenko
+    relation: supports
+  - source: asrp-forecasting-paper
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:86
+    quote: Mykhailo Kapustin
+    relation: supports
+  - source: asrp-forecasting-paper
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:89
+    quote: '"doi": "10.33425/2690-8077.1119",'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Quotes cover only the two author lines and the DOI; the claim also states the title, five keywords and that the
+      paper is an ASRP paper, none of which is quoted or said by the article.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-sample-abstract-blackrock
+  claim_en: The abstract in the sample JSON says the article introduces a digital system for managing event forecasts and
+    market trends developed by BlackRock Corporation, with the AI used within BlackRock covering overvalued companies, risks,
+    political projects and possible financial crises.
+  claim_ru: Аннотация в примере JSON говорит, что статья представляет цифровую систему управления прогнозами событий и рыночными
+    трендами, разработанную корпорацией BlackRock, а ИИ внутри BlackRock охватывает переоценённые компании, риски, политические
+    проекты и возможные финансовые кризисы.
+  type: observation
+  polarity: positive
+  scope_en: Quoted as part of the example output; the article does not itself vouch for the abstract.
+  scope_ru: Приведено как часть примера вывода; статья сама за аннотацию не ручается.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: asrp-forecasting-paper
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:88
+    quote: The article introduces a digital system for managing event forecasts and market trends developed by BlackRock Corporation.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-example-output-affiliations-gap
+  claim_en: The article says the agent identified 'title, authors, affiliations, abstract' but the example JSON it prints
+    has no affiliations field.
+  claim_ru: Статья говорит, что агент определил «название, авторов, аффилиации, аннотацию», но в напечатанном примере JSON
+    поля аффилиаций нет.
+  type: observation
+  polarity: negative
+  scope_en: Internal inconsistency between text and example; the JSON is at lines 82-97.
+  scope_ru: Расхождение между текстом и примером; JSON в строках 82-97.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: asrp-docling-pipeline
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:100
+    quote: Here the agent has identified key fields from the document — title, authors, affiliations, abstract, etc.
+    relation: supports
+  - source: asrp-docling-pipeline
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:79
+    quote: The agent’s final answer
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim rests on an absence (no affiliations field in the printed JSON) that neither quote shows; the second
+      quote ('The agent's final answer') is not the JSON. Should be an internal-inconsistency finding quoting line 100 and
+      the JSON keys.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-dynamic-glossary
+  claim_en: The article proposes that terms defined in several papers could be merged into one lexical node referenced by
+    all occurrences, creating a dynamic glossary.
+  claim_ru: Статья предлагает объединять термины, определённые в нескольких работах, в один лексический узел с ссылками из
+    всех употреблений, получая динамический глоссарий.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:102
+    quote: we could merge those into a single lexical node referenced by all occurrences
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-everything-is-node
+  claim_en: Docling is taught to treat words, sentences, comments, lexical entries and even metadata as nodes in one graph
+    that can be linked.
+  claim_ru: Учится, что Docling трактует слова, предложения, комментарии, лексические статьи и даже метаданные как узлы единого
+    графа, которые можно связывать.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:110
+    quote: In Docling, both linguistic elements and text segments are stored as nodes in a graph.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-node-json-shape
+  claim_en: The article teaches that each node is a JSON object with fields such as id, type or label, text and a links array
+    of node ids, and shows a simplified sentence node.
+  claim_ru: Статья учит, что каждый узел — JSON-объект с полями id, type или label, text и массивом links с идентификаторами
+    узлов, и показывает упрощённый узел-предложение.
+  type: teaching
+  polarity: positive
+  scope_en: The node is a 'simplified representation'; the article says real Docling JSON may have additional fields.
+  scope_ru: Узел — «упрощённое представление»; статья оговаривает, что реальный JSON Docling может иметь больше полей.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:112
+    quote: Each object/node has fields such as an `id` (unique identifier)
+    relation: supports
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:116
+    quote: '"id": "node123",'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-stored-docs-as-json-git
+  claim_en: The authors say they stored entire documents as collections of JSON nodes and used model_dump() and model_dump_json()
+    to serialise them, sending data over an API or storing it in Git.
+  claim_ru: Авторы говорят, что хранили целые документы как наборы JSON-узлов и использовали model_dump() и model_dump_json()
+    для сериализации, передавая данные по API или храня в Git.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: asrp-docling-pipeline
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:124
+    quote: In our project, we leveraged this by storing entire documents as collections of JSON nodes.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Text says 'we could easily serialize or deserialize ... send it over an API, or store it in Git' (a possibility);
+      the claim presents sending over an API and Git storage as what the authors did.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-relation-types
+  claim_en: 'The article teaches three kinds of links between nodes: parent-child, semantic (related-to, supports, contradicts)
+    and alignment (parallel texts, translations); it admits the alignment links were not used much in the authors'' academic
+    context.'
+  claim_ru: 'Статья учит трём видам связей между узлами: родитель-потомок, семантические (related-to, supports, contradicts)
+    и выравнивающие (параллельные тексты, переводы); признаёт, что выравнивающие связи в их академическом контексте почти
+    не использовались.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:127
+    quote: '**Parent-child** (hierarchical structure)'
+    relation: supports
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:128
+    quote: '**Semantic links:**'
+    relation: supports
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:129
+    quote: In our academic context, we didn’t use this as much
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Two statements merged: a teaching of three link types and the authors'' admission that alignment links were little
+      used in their project.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-provenance-page-field
+  claim_en: 'The authors say each node carried a prov field with the PDF page number, so that a quote or fact extracted by
+    the AI agent can be traced to its page for verification; they added prov: {page_no: X} to each node when parsing.'
+  claim_ru: 'Авторы говорят, что каждый узел нёс поле prov с номером страницы PDF, чтобы цитату или факт, извлечённые ИИ-агентом,
+    можно было проследить до страницы для проверки; они добавляли prov: {page_no: X} к каждому узлу при разборе.'
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: asrp-docling-pipeline
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:137
+    quote: each DocItem carried a reference to the page number of the PDF it came from, via a `prov` field
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-multimodal-limit
+  claim_en: Docling is said to support attachments such as audio and images linked to transcript nodes; the authors state
+    their own project dealt mainly with PDFs and text.
+  claim_ru: Говорится, что Docling поддерживает вложения (аудио, изображения), связанные с узлами-транскриптами; авторы заявляют,
+    что их проект работал в основном с PDF и текстом.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:139
+    quote: Docling supports attachments like audio or images
+    relation: supports
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:139
+    quote: While our project dealt mainly with PDFs and text
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Two statements merged: a feature of Docling (attachments linked to transcripts) and the authors'' own scope (mainly
+      PDFs and text).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-export-formats
+  claim_en: Docling is said to export complete project JSON, filtered subsets or subtrees, CSV tables and static read-only
+    HTML.
+  claim_ru: Говорится, что Docling экспортирует полный JSON проекта, отфильтрованные подмножества или поддеревья, CSV-таблицы
+    и статический HTML только для чтения.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:142
+    quote: '**Complete project JSON:**'
+    relation: supports
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:144
+    quote: '**CSV:** Tabular export'
+    relation: supports
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:145
+    quote: '**Static HTML:**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-tree-view-insight
+  claim_en: The authors report that the tree view was especially insightful for mapping the structure of arguments (evidence
+    nodes branching from hypothesis nodes) and helped both human understanding and the design of AI prompts.
+  claim_ru: Авторы сообщают, что древовидный вид был особенно полезен для картирования структуры аргументов (узлы-доказательства,
+    отходящие от узлов-гипотез) и помогал и пониманию людей, и составлению промптов ИИ.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: asrp-docling-pipeline
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:147
+    quote: We found the tree view especially insightful when mapping the structure of arguments in a paper
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-figure-docling-paper
+  claim_en: The article reproduces an image captioned 'Docling Pipeline from docling paper', naming a paper about Docling
+    without citing it.
+  claim_ru: Статья воспроизводит изображение с подписью «Docling Pipeline from docling paper», называя статью о Docling без
+    ссылки на неё.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: docling-paper
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:151
+    quote: '*Docling Pipeline from docling paper*'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-digital-inequality-hypothetical
+  claim_en: The 'Digital Inequality' use case is an imagined scenario, not a project the authors report carrying out.
+  claim_ru: Сценарий «цифровое неравенство» — воображаемый пример, а не проект, который авторы сообщают как выполненный.
+  type: observation
+  polarity: negative
+  scope_en: 'Self-limiting: the walk-through (segmentation, tagging, argument map, collaboration) is hypothetical.'
+  scope_ru: 'Самоограничение: пошаговый разбор (сегментация, теги, карта аргументов, соавторство) гипотетический.'
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:159
+    quote: Imagine a researcher working on a study titled
+    relation: supports
+  - source: self
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:157
+    quote: '**Example Scenario: Research Paper on “Digital Inequality”**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-llm-summary-test
+  claim_en: 'The authors say they tested once: after structuring a paper they exported metadata and content to JSON and fed
+    it to a language model, and the summaries were more accurate because the model saw labelled sections and relationships.'
+  claim_ru: 'Авторы говорят, что провели один тест: после структурирования статьи экспортировали метаданные и содержимое в
+    JSON и подали языковой модели, и резюме оказались точнее, потому что модель видела размеченные разделы и связи.'
+  type: causal
+  polarity: positive
+  scope_en: One informal test; no baseline, metric, model name or number of papers given.
+  scope_ru: Один неформальный тест; базового сравнения, метрики, названия модели и числа статей нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: asrp-docling-pipeline
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:171
+    quote: we actually did this for a test
+    relation: supports
+  - source: asrp-docling-pipeline
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:171
+    quote: The structured JSON input made the summaries more accurate
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: Repeating the test (same paper, same model) with plain text and with the Docling JSON, scored blind by
+    independent readers, showing no accuracy difference or a worse one for the JSON input would show the claim false.
+  falsifiable_by_ru: Повтор теста (та же статья, та же модель) на обычном тексте и на JSON из Docling с слепой оценкой независимыми
+    читателями, показавший отсутствие разницы в точности или худший результат для JSON, опроверг бы утверждение.
+  alternatives_en:
+  - The summaries looked better because of prompt wording or model sampling variance, not the structure.
+  - The 'more accurate' judgement was the authors' impression with no scoring.
+  alternatives_ru:
+  - Резюме выглядели лучше из-за формулировки запроса или случайного разброса модели, а не из-за структуры.
+  - Оценка «точнее» — впечатление авторов, без подсчёта.
+  assumptions_en:
+  - One informal test is a valid basis for a general statement.
+  - The authors judged accuracy against the paper itself.
+  assumptions_ru:
+  - Один неформальный тест годится как основа для общего вывода.
+  - Авторы оценивали точность по самой статье.
+- id: f-docling-outcome-searchable-modular
+  claim_en: The article claims a structured paper is searchable, interactive, modular and connected to external corpora, as
+    an illustration of the imagined scenario.
+  claim_ru: Статья утверждает, что структурированная работа становится доступной для поиска, интерактивной, модульной и связанной
+    с внешними корпусами, — в рамках воображаемого сценария.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:173
+    quote: '**Searchable:**'
+    relation: supports
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:173
+    quote: '**Modular:**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-llms-learn-better-structured
+  claim_en: The article states that LLMs learn better from structured, annotated corpora and that feeding Docling JSON instead
+    of raw text could improve fine-tuning or prompt engineering.
+  claim_ru: Статья утверждает, что LLM лучше учатся на структурированных размеченных корпусах и что подача JSON Docling вместо
+    сырого текста могла бы улучшить дообучение или промпт-инжиниринг.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:185
+    quote: Large Language Models (LLMs) learn better from structured, annotated corpora.
+    relation: supports
+  - source: self
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:185
+    quote: This could improve fine-tuning processes or prompt engineering
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-mrkl-agent-prototype
+  claim_en: The authors say their prototype was an LLM agent with tools (get_title, get_authors, find node containing X) that
+    fetched parts of the Docling graph, described as an 'MRKL (Mindstorm Reasoning Knowledge Language)' approach, and that
+    the result was more accurate and traceable because the consulted nodes were known.
+  claim_ru: Авторы говорят, что их прототип — LLM-агент с инструментами (get_title, get_authors, find node containing X),
+    получавший части графа Docling; подход назван «MRKL (Mindstorm Reasoning Knowledge Language)», а результат — более точным
+    и прослеживаемым, так как известны использованные узлы.
+  type: causal
+  polarity: positive
+  scope_en: Prototype description; no accuracy figures or comparison to reading the full text.
+  scope_ru: Описание прототипа; цифр точности и сравнения с чтением полного текста нет.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: mrkl
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:187
+    quote: we set up an LLM-based agent with tools that knew how to fetch parts of the Docling graph
+    relation: supports
+  - source: mrkl
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:187
+    quote: This MRKL (Mindstorm Reasoning Knowledge Language) approach
+    relation: supports
+  - source: mrkl
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:187
+    quote: The result was more accurate and traceable
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Merged: the prototype description, the MRKL label with its expansion, and the result claim (''more accurate and
+      traceable''); quotes are separate statements.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: A comparison on the same questions between the tool-using agent and an agent reading the whole text,
+    showing equal or lower accuracy, or an audit showing the agent's answers did not come from the consulted nodes.
+  falsifiable_by_ru: Сравнение на тех же вопросах агента с инструментами и агента, читающего весь текст, без выигрыша в точности,
+    либо аудит, показывающий, что ответы агента не опирались на запрошенные узлы.
+  alternatives_en:
+  - Accuracy comes from the LLM, not from node retrieval.
+  - Traceability is a logging property, independent of Docling.
+  - Questions were easy metadata lookups.
+  alternatives_ru:
+  - Точность даёт сама LLM, а не выборка узлов.
+  - Прослеживаемость — свойство журналирования, не зависящее от Docling.
+  - Вопросы были простыми запросами метаданных.
+  assumptions_en:
+  - Tool calls are logged and reviewed.
+  - Answers were checked against the paper.
+  assumptions_ru:
+  - Вызовы инструментов журналируются и просматриваются.
+  - Ответы сверялись со статьёй.
+- id: f-docling-manual-orchestration
+  claim_en: The authors say the Docling-to-LLM integration was orchestrated manually with Python code and LangChain; a direct
+    plugin or built-in LLM query tool is only imagined for the future.
+  claim_ru: Авторы говорят, что связка Docling и LLM собиралась вручную на Python и LangChain; прямой плагин или встроенный
+    LLM-запрос только предполагается в будущем.
+  type: personal-account
+  polarity: positive
+  scope_en: 'Self-limiting: no built-in integration exists in the account.'
+  scope_ru: 'Самоограничение: встроенной интеграции в рассказе нет.'
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: langchain
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:189
+    quote: In our use, we manually orchestrated it with Python code and LangChain
+    relation: supports
+  - source: langchain
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:189
+    quote: one could imagine a future where Docling has a direct plugin to feed data to an LLM
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Two statements merged: what the authors did (manual orchestration with Python and LangChain) and a imagined future
+      plugin.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-symbiosis-claim
+  claim_en: The article claims that Docling provides structured knowledge and LLMs provide reasoning, so together they can
+    form an AI grounded in a curated knowledge base, with 'a lot of promise' for research and NLP.
+  claim_ru: Статья утверждает, что Docling даёт структурированное знание, а LLM — рассуждение, и вместе они образуют ИИ, опирающийся
+    на курируемую базу знаний; это «очень многообещающе» для науки и NLP.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:189
+    quote: Docling provides structured knowledge; LLMs provide reasoning and language generation.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-git-version-control
+  claim_en: The authors say they put their Docling project under Git and could see line-by-line JSON diffs after each editing
+    session.
+  claim_ru: Авторы говорят, что поместили проект Docling под Git и видели построчные различия JSON после каждой сессии правок.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: asrp-docling-pipeline
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:201
+    quote: we put our Docling project under Git
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-peer-review-mode-imagined
+  claim_en: The article imagines a peer-review mode where reviewer comments are nodes anchored to the sentences they criticise;
+    it is framed as 'imagine a mode', not as an existing feature.
+  claim_ru: Статья воображает режим рецензирования, где замечания рецензента — узлы, привязанные к критикуемым предложениям;
+    подано как «представьте режим», а не как существующая функция.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:203
+    quote: Imagine a mode where a reviewer or editor can leave structured comments directly linked to specific nodes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-tool-integrations-elan-flex-obsidian
+  claim_en: The article suggests Docling could import ELAN transcripts and FLEx lexicons and sync to Obsidian or Notion, all
+    stated conditionally ('could', 'possible API endpoints').
+  claim_ru: Статья предполагает, что Docling мог бы импортировать транскрипты ELAN и лексиконы FLEx и синхронизироваться с
+    Obsidian или Notion; всё сказано условно («мог бы», «возможные API»).
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:209
+    quote: FLEx lexicons could be imported as Docling lexicon nodes.
+    relation: supports
+  - source: self
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:211
+    quote: you could sync data to an Obsidian vault or a Notion database
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-educational-potential
+  claim_en: 'The article proposes classroom uses: students exploring an article non-linearly through argument nodes, custom
+    teaching corpora, and interactive case-study modules; none is reported as done.'
+  claim_ru: 'Статья предлагает применения в обучении: нелинейное изучение статьи студентами через узлы аргументов, учебные
+    корпуса, интерактивные кейс-модули; ничто из этого не описано как выполненное.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:215
+    quote: Docling can be used in the classroom.
+    relation: supports
+  - source: self
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:215
+    quote: an instructor can build a tailored corpus
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-liked-open-source-custom-scripts
+  claim_en: The authors say they liked Docling's JSON backbone and open-source lightweight nature, integrated it into existing
+    workflows with minimal friction, and wrote custom scripts on its data model.
+  claim_ru: Авторы говорят, что им понравились JSON-основа и открытый лёгкий характер Docling, они встроили его в рабочие
+    процессы с минимальным трением и написали собственные скрипты поверх модели данных.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: asrp-docling-pipeline
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:227
+    quote: We were able to integrate Docling into our existing workflows with minimal friction
+    relation: supports
+  - source: asrp-docling-pipeline
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:231
+    quote: we wrote custom scripts on top of Docling’s data model
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-limits-docs-ui-i18n
+  claim_en: 'The authors name weaknesses of Docling: thin documentation (they had to read code and community examples), a
+    bare-bones UI, and limited localisation and accessibility.'
+  claim_ru: 'Авторы называют слабые стороны Docling: скудная документация (пришлось читать код и примеры сообщества), аскетичный
+    интерфейс, ограниченные локализация и доступность.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:237
+    quote: We had to read through some code and community examples to fully grasp the best practices.
+    relation: supports
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:239
+    quote: may feel a bit bare-bones or technical for less tech-savvy users
+    relation: supports
+  - source: docling
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:241
+    quote: Better internationalization (i18n) support would make Docling more inclusive
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-why-chose-docling
+  claim_en: The authors say they chose Docling because they needed a tool that could structure scientific thought rather than
+    only store it, combining linguistic depth, openness and adaptability to AI workflows.
+  claim_ru: 'Авторы говорят, что выбрали Docling, потому что им нужен инструмент, структурирующий научную мысль, а не только
+    хранящий её: сочетание лингвистической глубины, открытости и приспособленности к ИИ-процессам.'
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-science-journal
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:243
+    quote: we needed a tool that could *structure* scientific thought, not just store it
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-planned-pilot-not-done
+  claim_en: The authors state that a pilot in the journal's submission pipeline, a custom JSON-to-LLM pipeline for semantic
+    analysis and teaching modules on argument mapping are plans, not completed work.
+  claim_ru: Авторы заявляют, что пилот в конвейере подачи журнала, собственный конвейер JSON-в-LLM для семантического анализа
+    и учебные модули по картированию аргументов — планы, а не завершённая работа.
+  type: personal-account
+  polarity: positive
+  scope_en: Status as printed in the article; its date is not given (metadata created 2025-10-16).
+  scope_ru: 'Статус как напечатано в статье; даты в статье нет (метаданные: 2025-10-16).'
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: asrp-science-journal
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:245
+    quote: we plan to do a pilot implementation in our journal’s submission pipeline
+    relation: supports
+  - source: asrp-science-journal
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:245
+    quote: We’re also building a custom JSON-to-LLM pipeline
+    relation: supports
+  - source: asrp-science-journal
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:245
+    quote: we are exploring developing teaching modules
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-final-philosophical-shift
+  claim_en: The article closes with the opinion that Docling is a philosophical shift in how text, structure and meaning are
+    thought of, helping documents preserve intention, logic and nuance.
+  claim_ru: Статья завершается мнением, что Docling — философский сдвиг в том, как думают о тексте, структуре и смысле, и
+    помогает документам сохранять намерение, логику и нюансы.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:247
+    quote: it’s a philosophical shift in how we think about text, structure, and meaning
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-docling-ru-code-translated
+  claim_en: The Russian text translates the Python keywords inside the code blocks (e.g. 'из ... импортировать', 'для ...
+    в'), so the RU snippets are not runnable; the EN snippets are the code of record. Substance of the prose is otherwise
+    parallel.
+  claim_ru: Русский текст переводит ключевые слова Python внутри блоков кода («из ... импортировать», «для ... в»), поэтому
+    RU-фрагменты неработоспособны; кодом записи служит EN-вариант. По существу проза параллельна.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:34
+    quote: from docling.document_converter import DocumentConverter
+    relation: supports
+  - source: self
+    locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.ru.md:34
+    quote: из docling.document_converter импортировать DocumentConverter
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Meta-observation by the recorder, not a statement of the article; 'so the RU snippets are not runnable' and 'EN
+      is the code of record' are inferred and not quoted.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []

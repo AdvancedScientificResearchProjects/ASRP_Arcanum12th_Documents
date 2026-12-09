@@ -1,0 +1,112 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-how-to-become-a-successful-person-or-what-am-i-doin
+  title_en: How to become a successful person or what am I doing wrong
+  title_ru: Как стать успешным человеком, или что я делаю не так
+  genre: practice-guide
+  topic: memoir-and-reflections
+  author_en: Lord Denis Banchenko (printed as author in credit lines 15, 169, 217, 245)
+  series: null
+  thesis_en: 'Success is relative to a person''s "Caste" in the author''s Magic theory: satisfaction comes only from developing
+    the qualities of one''s own Caste (Worker, Merchant, Warrior), and a person who cannot tell their Caste can learn it from
+    a mage or the author''s courses.'
+  thesis_ru: 'Успех относителен к «Касте» в теории Магии автора: удовлетворение приходит только от развития качеств своей
+    Касты (Работник, Торговец, Воин), а человек, не знающий свою Касту, может узнать её у мага или на курсах автора.'
+  rests_on:
+  - finding: f-succ-no-satisfaction-outside-caste
+    relation: hypothesis_source
+  - finding: f-succ-satisfaction-in-own-caste
+    relation: supports
+  - finding: f-succ-success-relative
+    relation: supports
+  - finding: f-succ-success-relative-to-caste
+    relation: supports
+  - finding: f-succ-three-human-castes
+    relation: supports
+  - finding: f-succ-first-caste-fails-in-business
+    relation: supports
+  - finding: f-succ-first-extrasensory-channel
+    relation: hypothesis_source
+  - finding: f-succ-magic-theory-evolution
+    relation: supports
+  source_base_en: 'A teaching in the author''s own voice. The Caste doctrine (twelve stages, Gea, Assembly Point, Manipura,
+    extrasensory channels) rests on no cited work: it is the author''s Magic theory, with pointers to his own posts, courses
+    and a book. Illustrations are Wikipedia biographies (Rembrandt, Garrett, Hauser, Tesla), the Wikipedia page on dekulakization
+    and four film fragments used as examples, not as evidence. No data, case study or test is given; the claims about brain
+    processing and satisfaction are unsupported. The text also promotes the author''s paid courses, service and book, and
+    asks for donations.'
+  source_base_ru: 'Учение от лица автора. Доктрина Каст (двенадцать ступеней, Гея, Точка Сборки, Манипура, экстрасенсорные
+    каналы) не опирается на цитируемые работы: это теория Магии автора со ссылками на его посты, курсы и книгу. Иллюстрации
+    — биографии из Википедии (Рембрандт, Гаррет, Хаусер, Тесла), страница о раскулачивании и четыре фрагмента фильмов как
+    примеры, а не доказательства. Данных, случаев или проверки нет; утверждения о работе мозга и удовлетворении ничем не подкреплены.
+    Текст также продвигает платные курсы, услугу и книгу автора и просит пожертвований.'
+  shielding_en: Persons of the first three Castes are said unable to determine their own Caste and must rely on a mage or
+    extrasensory practitioner, and dissatisfaction is read as proof of a Caste mismatch, so the thesis cannot be tested by
+    a person's own report.
+  shielding_ru: Говорится, что люди первых трёх Каст не могут сами определить свою Касту и должны полагаться на мага или экстрасенса,
+    а неудовлетворённость читается как признак несоответствия Касте, поэтому тезис нельзя проверить собственным отчётом человека.
+  links_internal:
+  - document: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes
+    relation: cites
+    note_en: Linked as the article that explains the Castes.
+    note_ru: Названа как статья, объясняющая Касты.
+    evidence: content.en.md:15
+  - document: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment
+    relation: cites
+    note_en: Linked for details about Gea.
+    note_ru: Дана ссылка ради подробностей о Гее.
+    evidence: content.en.md:75
+  - document: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-
+    relation: cites
+    note_en: Linked for details about Gea and relationships.
+    note_ru: Дана ссылка ради подробностей о Гее и отношениях.
+    evidence: content.en.md:77
+  - document: documents/know-your-caste
+    relation: cites
+    note_en: Linked as the service for identifying one's Caste.
+    note_ru: Названа как услуга определения Касты.
+    evidence: content.en.md:169
+  - document: documents/does-magic-exist
+    relation: related
+    note_en: Same Caste teaching and the same author.
+    note_ru: То же учение о Кастах и тот же автор.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'course: Tarot | Tarot | Tarochi (Tarot as Science), Udemy'
+    relation: promotes
+    note_en: Offered to learn to determine a Caste (line 223).
+    note_ru: Предложен для обучения определению Касты (строка 223).
+  - target: 'course: Fundamentals of Extrasensory Perception'
+    relation: promotes
+    note_en: Second course offered (line 227).
+    note_ru: Второй предложенный курс (строка 227).
+  - target: 'book: A Brief Course on Tarot Card Reading for Beginners'
+    relation: promotes
+    note_en: Recommended at line 233.
+    note_ru: Рекомендована в строке 233.
+  - target: 'service: Know Your Caste'
+    relation: promotes
+    note_en: Line 167.
+    note_ru: Строка 167.
+  open_questions_en:
+  - Which of the Wikipedia-backed biographical facts match the linked pages (none opened)?
+  - The dekulakization dates (1925-1932) and the claim that it "ended badly" because of Caste mismatch need a historical check.
+  - The English text says "determine their helmet" where the Russian says "каску" (a typo for "касту", Caste); the Russian
+    has the same slip.
+  - No case or test of the Caste teaching is given; any evidence would sit in the linked posts and interviews.
+  - The article asks for donations (no amount stated) and promotes paid products; see sensitive.
+  open_questions_ru:
+  - Совпадают ли биографические факты со ссылочными страницами Википедии (ни одна не открывалась)?
+  - Даты раскулачивания (1925-1932) и утверждение, что оно «плохо кончилось» из-за несоответствия Касте, нужно проверить исторически.
+  - В английском тексте «determine their helmet», в русском «каску» (опечатка вместо «касту»); в русском та же описка.
+  - Случая или проверки учения о Кастах в статье нет; доказательства, если есть, в ссылочных постах и интервью.
+  - Статья просит пожертвований (сумма не указана) и продвигает платные продукты; см. sensitive.
+  path: documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0504

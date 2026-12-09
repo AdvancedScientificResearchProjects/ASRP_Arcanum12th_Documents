@@ -1,0 +1,81 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-ovsyannikova-banchenko-hypothesis-p1
+  path: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p
+  title_en: 'The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis.
+    Part I'
+  title_ru: 'Связь кристаллических структур с биологическими системами: гипотеза Овсянниковой–Банченко. Часть I'
+  genre: hypothesis-essay
+  topic: asrp-research
+  thesis_en: Living systems should be modelled as distributed, nonlinear, field-sensitive wholes, and access to the related
+    states of consciousness requires prolonged inner preparation, so lack of mass reproducibility is not evidence against
+    them. Part I sets this frame (introduction and Chapter I) and does not yet mention crystals.
+  thesis_ru: Живые системы следует моделировать как распределённые, нелинейные, полево-чувствительные целые, а доступ к связанным
+    состояниям сознания требует длительной внутренней подготовки, поэтому отсутствие массовой воспроизводимости не свидетельствует
+    против них. Часть I задаёт эту рамку (введение и глава I) и кристаллы ещё не упоминает.
+  rests_on:
+  - finding: f-ovs-p1-distributed-functional-nodes
+    relation: hypothesis_source
+  - finding: f-ovs-p1-unified-conglomerate-model
+    relation: hypothesis_source
+  - finding: f-ovs-p1-preparation-hypothesis
+    relation: hypothesis_source
+  - finding: f-ovs-p1-barrier-of-entry
+    relation: hypothesis_source
+  - finding: f-ovs-p1-irreproducibility-not-counterevidence
+    relation: qualifies
+  - finding: f-ovs-p1-reductionism-limits
+    relation: supports
+  - finding: f-ovs-p1-multilevel-models-stance
+    relation: supports
+  source_base_en: Almost entirely the author's own argument. The text leans on unnamed classes of sources (traditional descriptions
+    of flows and centres, neurophenomenology, studies of coherence and ultra-weak signals, clinical anomalies) but cites no
+    work, author, DOI or case. No data are shown. One finding (irreproducibility is not counter-evidence) shields the main
+    hypothesis from ordinary replication, which a verifier should note.
+  source_base_ru: Почти целиком собственная аргументация автора. Текст опирается на безымянные классы источников (традиционные
+    описания потоков и центров, нейрофеноменология, исследования когерентности и сверхслабых сигналов, клинические аномалии),
+    но не цитирует ни работу, ни автора, ни DOI, ни случай. Данных нет. Одно положение (невоспроизводимость не есть довод
+    против) защищает главную гипотезу от обычной репликации; проверяющему это стоит отметить.
+  links_internal:
+  - document: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2
+    relation: part_of_series
+    note_en: Part II (Chapter II) introduces crystals, shape effect, fractality and morphogenetic fields on top of this frame
+      and reuses its idea of subject preparation.
+    evidence: 'thematic: continuation by title and chapter numbering (Introduction + Chapter I here, Chapter II there)'
+    note_ru: Часть II (глава II) вводит кристаллы, эффект формы, фрактальность и морфогенетические поля поверх этой рамки
+      и использует её идею подготовки субъекта.
+  - document: documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif
+    relation: related
+    note_en: 'Same corner, same theme: both read traditional ''centres'' as functional nodes; the chakra article does it with
+      citations, this one in general terms. Neither text names the other.'
+    evidence: thematic
+    note_ru: 'Тот же уголок и та же тема: оба читают традиционные «центры» как функциональные узлы; статья о чакрах делает
+      это со ссылками, эта — в общих терминах. Ни один текст не называет другой.'
+  - document: documents/time-as-medicine-prospective-asrp-research-in-biomedicine
+    relation: related
+    note_en: 'Not a citation or repeat: the same named author (Ovsyannikova, head of the ASRP biomedical department in that
+      article) appears; this article does not cite it. Thematic neighbour only.'
+    evidence: thematic
+    note_ru: 'Не цитата и не повтор: встречается тот же автор по имени (Овсянникова, руководитель биомедицинского направления
+      ASRP в той статье); эта статья её не цитирует. Только тематическое соседство.'
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - Who wrote the article? The metadata has author_id null; the title names Ovsyannikova and Banchenko as the hypothesis,
+    not as authors of the text.
+  - Which traditions, neurophenomenology works and coherence studies does the text lean on? None is named; a human should
+    ask the author.
+  - Does the irreproducibility argument (line 21) have a testable form, for example prepared versus unprepared subjects?
+  - Is the 'organism-environment-consciousness' conglomerate defined anywhere measurable? The text gives no operational definition.
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  open_questions_ru:
+  - Кто написал статью? В метаданных author_id пуст; заголовок называет Овсянникову и Банченко автором гипотезы, а не текста.
+  - На какие традиции, работы по нейрофеноменологии и исследования когерентности опирается текст? Ни одна не названа; человеку
+    стоит спросить автора.
+  - Есть ли у аргумента о невоспроизводимости (строка 21) проверяемая форма, например подготовленные против неподготовленных?
+  - Определён ли комплекс «организм — среда — сознание» измеримо? Операционного определения в тексте нет.
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'

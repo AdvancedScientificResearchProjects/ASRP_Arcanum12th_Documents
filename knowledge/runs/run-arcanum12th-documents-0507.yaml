@@ -1,0 +1,20 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0507
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: documents/the-path-to-the-spirit-or-the-warrior-s-way
+  sha256: null
+- path: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-
+  sha256: null
+outputs:
+- path: knowledge/findings/the-path-to-the-spirit-or-the-warrior-s-way.yaml
+  sha256: null
+- path: knowledge/findings/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.yaml
+  sha256: null
+counts:
+  findings: 119
+notes: Writer run; the model is not recorded in `origin`.

@@ -1,0 +1,101 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  title_en: How I found my way home or events that change us forever - part five
+  title_ru: Как я нашёл дорогу домой, или События, которые меняют нас навсегда — часть пятая
+  genre: memoir
+  topic: memoir-and-reflections
+  author_en: null
+  series:
+    id: how-i-found-my-way-home
+    part: 5
+    of: 10
+  thesis_en: The author tells of a childhood evening in Jambul (Taraz) when a silent silver stepped-disc object, first mistaken
+    for an An-2 plane and then an eagle, passed within arm's reach; he says it matches the craft of Bob Lazar's project and
+    that he sought an earthly explanation, to be given in the next part.
+  thesis_ru: Автор рассказывает о детском вечере в Джамбуле (Таразе), когда беззвучный серебристый объект из ступенчатых дисков,
+    сначала принятый за Ан-2, затем за орла, пролетел на расстоянии вытянутой руки; он говорит, что объект совпадает с аппаратом
+    из проекта Боба Лазара и что искал земное объяснение, обещанное в следующей части.
+  rests_on:
+  - finding: f-hm5-silent-flight
+    relation: supports
+  - finding: f-hm5-close-pass-description
+    relation: supports
+  - finding: f-hm5-size-and-markings
+    relation: supports
+  - finding: f-hm5-trace-broken-branches
+    relation: supports
+  - finding: f-hm5-lazar-identity
+    relation: hypothesis_source
+  - finding: f-hm5-seek-earthly-origin
+    relation: qualifies
+  - finding: f-hm5-reaction-mistake
+    relation: qualifies
+  source_base_en: 'Almost entirely the author''s own childhood memory, with no year, date, drawing, photograph of the object
+    or independent witness; illustrative images are archive or reconstruction pictures. The identification with Bob Lazar''s
+    craft rests on a caption that gives dates and place for Lazar but no document. Encyclopedic facts (An-2, searchlights)
+    are linked to reference pages that were not opened. The author states his own limits: he first misread the object, later
+    learned eagles do not fly at night, calls his reaction foolish, and says he looked for an earthly origin.'
+  source_base_ru: 'Почти целиком собственное детское воспоминание автора: ни года, ни даты, ни рисунка, ни фото объекта, ни
+    независимого свидетеля; иллюстрации — архивные или реконструкции. Отождествление с аппаратом Боба Лазара опирается на
+    подпись с датами и местом для Лазара, но без документа. Справочные факты (Ан-2, прожекторы) даны ссылками на страницы,
+    которые не открывались. Автор сам оговаривает пределы: сначала ошибся с образом, позже узнал, что орлы ночью не летают,
+    называет свою реакцию глупой и говорит, что искал земное происхождение.'
+  links_internal:
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six
+    relation: part_of_series
+    note_en: 'Next part: the author promises the most rational earthly origin there.'
+    evidence: content.en.md:56
+    note_ru: 'Следующая часть: автор обещает там самое рациональное земное происхождение.'
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven
+    relation: expands
+    note_en: Part seven retells Bob Lazar's interviews that part five invokes in the first caption.
+    evidence: thematic
+    note_ru: Часть седьмая пересказывает интервью Боба Лазара, на которого ссылается первая подпись части пятой.
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine
+    relation: related
+    note_en: Part nine names Bob Lazar again when tying the series together.
+    evidence: thematic
+    note_ru: Часть девятая снова называет Боба Лазара, связывая цикл воедино.
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one
+    relation: part_of_series
+    note_en: First part of the series (Arecibo message and the 2001 pictogram).
+    evidence: content.en.md:49
+    note_ru: Первая часть цикла (послание Аресибо и пиктограмма 2001 года).
+  links_research:
+  - target: uap-reverse-engineering:t-main
+    relation: same_topic
+    strength: thematic
+    note_en: The hub study examines a UAP-related object and Lazar-related archives; part five is a personal sighting with
+      no data, so it is the same topic only, not evidence for or against the study.
+    finding: f-hm5-lazar-identity
+    note_ru: Исследование-хаб изучает объект UAP и архивы, связанные с Лазаром; часть пятая - личное наблюдение без данных,
+      поэтому это лишь та же тема, а не довод за или против исследования.
+  links_other_hubs:
+  - target: 'person: Bob (Robert Scott) Lazar, S-4 / Area 51 story'
+    relation: mentions
+    note_en: Named in the first caption; developed in part seven.
+    note_ru: Назван в первой подписи; развит в части седьмой.
+  shielding_en: null
+  shielding_ru: null
+  open_questions_en:
+  - In which year did the evening take place, and is the Yandex Maps location (image caption) the exact spot?
+  - What 'earthly origin' did the author find (promised in part six)?
+  - Which classification is the P1 illustration from?
+  - The caption states identity with Lazar's craft; part seven only reports Lazar's claims. Which is the author's position?
+  id: d-how-i-found-my-way-home-part-five
+  path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+  open_questions_ru:
+  - В каком году был этот вечер и является ли место на Яндекс.Картах (подпись к изображению) точным?
+  - Какое «земное происхождение» нашёл автор (обещано в части шестой)?
+  - Из какой классификации иллюстрация P1?
+  - Подпись утверждает тождество с аппаратом Лазара; часть седьмая лишь излагает слова Лазара. Какова позиция автора?
+  as_of: '2026-12-09'
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    notes: '[assemble] document id d-how-i-found-my-way-home-or-events-that-change-us-forever-p → d-how-i-found-my-way-home-part-five
+      (unique, at most 60 characters after d-). [assemble] links_other_hubs relation ''invokes'' → ''mentions'' (closed list)
+      for target ''person: Bob (Robert Scott) Lazar, S-4 / Area 51 story''.'

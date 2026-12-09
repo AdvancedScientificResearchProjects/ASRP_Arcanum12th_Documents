@@ -1,0 +1,39 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0604v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm
+  sha256: null
+outputs:
+- path: knowledge/findings/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm.yaml
+  sha256: null
+counts:
+  findings_checked: 27
+  passed: 21
+  failed: 4
+  promoted_core: 9
+  sources_added: 1
+  links_removed: 1
+documents:
+- path: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm
+  findings_checked: 27
+  passed: 21
+  failed: 4
+  failed_ids:
+  - f-ans-ctrl-hof-2014-hyperventilation
+  - f-ans-ctrl-hof-method-from-training
+  - f-ans-ctrl-ivanov-way-of-life
+  - f-ans-ctrl-no-limits-stated
+  promoted_core: 9
+  sources_added: 1
+  links_removed: 1
+  notes_en: Two sensitive findings deleted (psychiatric diagnosis and political repression/rehabilitation of a named person).
+    Four failed (merged claims, absence-claim with no quote). Own-text findings that lean on a recorded source converted to
+    study-text; shared_authors n/a replaced by no; Inspira-X link removed (article names no device); Cocoon link downgraded
+    to related; research-hub Kox claim linked as same_topic. Course price (money) present in f-ans-ctrl-course-offer.
+notes: Strict default-reject semantic verifier; not the writer of the records.

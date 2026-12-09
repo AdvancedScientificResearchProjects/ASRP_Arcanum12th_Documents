@@ -1,0 +1,1075 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-ovs-p1-reductionism-limits
+  claim_en: The article holds that reductionist models, built for local, linear, easily observable processes, show growing
+    limits, especially for consciousness, integrative regulation and boundary modes of living systems.
+  claim_ru: Статья утверждает, что редукционистские модели (локальные, линейные, легко наблюдаемые процессы) всё очевиднее
+    ограничены, особенно для сознания, интегративной регуляции и пограничных режимов живых систем.
+  type: opinion
+  polarity: 'null'
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:3
+    quote: the limitations of reductionist models—primarily oriented toward local, linear, and easily observable processes—become
+      increasingly evident
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: Reductionist models are shown to account for the weak, nonlinear and altered-state phenomena the article
+    lists.
+  falsifiable_by_ru: Редукционистские модели объясняют перечисленные в статье слабые, нелинейные явления и изменённые состояния.
+  alternatives_en:
+  - The limits reflect missing data, not a limit of the paradigm.
+  alternatives_ru:
+  - Ограничения отражают нехватку данных, а не предел парадигмы.
+  assumptions_en:
+  - The listed phenomena exist and are measured as described.
+  assumptions_ru:
+  - Перечисленные явления существуют и измеряются, как описано.
+- id: f-ovs-p1-anomalies-recorded
+  claim_en: The article says that physiological anomalies are recorded by instruments but are not sufficiently explained by
+    existing models; it names no instrument, study or case.
+  claim_ru: Статья говорит, что физиологические аномалии фиксируются приборами, но недостаточно объяснены существующими моделями;
+    ни прибор, ни исследование, ни случай не названы.
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:5
+    quote: physiological anomalies are recorded by instruments yet remain insufficiently explained within existing theoretical
+      models
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p1-atypical-states-list
+  claim_en: Atypical states are said to arise in deep meditation, clinical death, altered states of consciousness and extreme
+    adaptation, and to resist a simple structure-function description.
+  claim_ru: Атипичные состояния, по статье, возникают при глубокой медитации, клинической смерти, изменённых состояниях сознания
+    и экстремальной адаптации и не укладываются в схему «структура — функция».
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: clinical-anomalies
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:5
+    quote: atypical states arising during deep meditation, clinical death, altered states of consciousness, and extreme adaptive
+      conditions
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p1-traditions-figurative-language
+  claim_en: Similar phenomena were historically described in figurative, symbolic language (flows, centres, nodes, levels
+    of organisation) in various traditional systems; the article says these were not anatomical descriptions.
+  claim_ru: Подобные феномены исторически описывались образным и символическим языком в разных традиционных системах (потоки,
+    центры, узлы, уровни организации); по статье, это не были анатомические описания.
+  type: review-statement
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: traditional-systems
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:7
+    quote: Historically, similar phenomena were described using figurative and symbolic language within various traditional
+      systems
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p1-traditions-experiential
+  claim_en: The article reads the traditional descriptions as reflecting experiential engagement with the organism as one
+    dynamic system, not as modern anatomy.
+  claim_ru: Статья читает традиционные описания как отражение опытного обращения с организмом как единой динамической системой,
+    а не как современную анатомию.
+  type: review-statement
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: traditional-systems
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:7
+    quote: These descriptions were not anatomical in the modern sense but reflected experiential engagement with the organism
+      as a unified dynamic system.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p1-science-ignored-traditions
+  claim_en: The article states that modern science, focused on reproducibility and measurability, long ignored such traditional
+    approaches.
+  claim_ru: Статья утверждает, что современная наука, ориентированная на воспроизводимость и измеримость, долго игнорировала
+    такие подходы.
+  type: opinion
+  polarity: 'null'
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:7
+    quote: For a long time, modern science—focused on reproducibility and measurability—largely ignored such approaches.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p1-recent-shift-in-science
+  claim_en: In recent decades science has turned toward distributed networks, nonlinear dynamics, embodied cognition and ultra-weak
+    signals once treated as noise (no works named).
+  claim_ru: За последние десятилетия наука повернулась к распределённым сетям, нелинейной динамике, воплощённому познанию
+    и сверхслабым сигналам, ранее считавшимся шумом (работы не названы).
+  type: review-statement
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: signal-coherence-ultraweak
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:7
+    quote: in recent decades, a shift has emerged toward the study of distributed networks, nonlinear dynamics, embodied cognition,
+      and ultra-weak signals previously regarded as noise
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p1-distributed-functional-nodes
+  claim_en: 'Hypothesis: fundamental regulation need not sit in specific anatomical structures but may appear as highly connected
+    functional nodes where neural, endocrine, vascular, fascial and electrophysiological components converge.'
+  claim_ru: 'Гипотеза: фундаментальная регуляция может быть не привязана к анатомическим структурам, а проявляться как сильно
+    связанные функциональные узлы, где сходятся нервные, эндокринные, сосудистые, фасциальные и электрофизиологические компоненты.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:9
+    quote: fundamental regulatory processes may not be localized within specific anatomical structures but instead manifest
+      as highly connected functional nodes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: Regulation of a defined function (for example heart-rate variability) turns out to be fully explained
+    by one anatomical structure, with no added contribution from convergent neural, endocrine, vascular, fascial and electrophysiological
+    components.
+  falsifiable_by_ru: Регуляция заданной функции (например, вариабельности сердечного ритма) полностью объясняется одной анатомической
+    структурой, без добавочного вклада сходящихся нервных, эндокринных, сосудистых, фасциальных и электрофизиологических компонентов.
+  alternatives_en:
+  - Ordinary hierarchical organ-level control with local feedback already accounts for integration.
+  alternatives_ru:
+  - Обычное иерархическое управление на уровне органов с локальной обратной связью уже объясняет интеграцию.
+  assumptions_en:
+  - '"Highly connected functional nodes" can be defined and measured independently of anatomy.'
+  assumptions_ru:
+  - «Высокосвязные функциональные узлы» можно определить и измерить независимо от анатомии.
+- id: f-ovs-p1-nodes-heightened-sensitivity
+  claim_en: The functional nodes are proposed to be regions of heightened sensitivity to external and internal stimuli, with
+    systemic influence on the organism's state.
+  claim_ru: Функциональные узлы предположительно являются зонами повышенной чувствительности к внешним и внутренним стимулам
+    и влияют на состояние организма в целом.
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:9
+    quote: may be regarded as regions of heightened sensitivity to both external and internal stimuli
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p1-subjective-experience-as-data
+  claim_en: 'Method stance: subjective experience can serve as data if it is rigorously correlated with objective measurements;
+    the article names neurophenomenology, signal variability and coherence studies.'
+  claim_ru: 'Методическая позиция: субъективный опыт может служить данными при строгой корреляции с объективными измерениями;
+    статья называет нейрофеноменологию и исследования вариабельности и когерентности сигналов.'
+  type: method
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: neurophenomenology
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:11
+    quote: incorporating subjective experience as a source of data, provided that such experience is rigorously correlated
+      with objective measurements
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p1-ultraweak-field-technologies
+  claim_en: Technologies for registering ultra-weak fields and microdynamics are said to offer a way to partly go beyond the
+    classical anatomo-physiological paradigm (no technology named).
+  claim_ru: Технологии регистрации сверхслабых полей и микродинамики, по статье, дают возможность частично выйти за рамки
+    классической анатомо-физиологической парадигмы (технологии не названы).
+  type: review-statement
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: signal-coherence-ultraweak
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:11
+    quote: technologies for registering ultra-weak fields and microdynamics, offer the possibility of partially transcending
+      the classical anatomo-physiological paradigm
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p1-multilevel-models-stance
+  claim_en: 'Stance of the work: progress needs neither rejection nor uncritical acceptance of traditional descriptions, but
+    multi-level models linking subjective phenomena, distributed organismic dynamics and measurable physical and biological
+    processes.'
+  claim_ru: 'Позиция работы: прогресс требует не отрицания и не некритичного принятия традиционных описаний, а многоуровневых
+    моделей, связывающих субъективные феномены, распределённую динамику организма и измеримые процессы.'
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:13
+    quote: requires neither the rejection of traditional descriptions nor their uncritical acceptance, but the development
+      of multi-level models
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: 'None — normative: the record is wrong only if the article does not state this stance.'
+  falsifiable_by_ru: 'Нет — нормативное: запись неверна, только если статья этой позиции не высказывает.'
+  alternatives_en:
+  - Reductionist models suffice, or traditional descriptions should be rejected.
+  alternatives_ru:
+  - Редукционистских моделей достаточно, либо традиционные описания надо отвергнуть.
+  assumptions_en:
+  - Multi-level models can link subjective phenomena to measurable processes.
+  assumptions_ru:
+  - Многоуровневые модели способны связать субъективные явления с измеримыми процессами.
+- id: f-ovs-p1-barrier-of-entry
+  claim_en: 'Key proposition: there is a structural (not prohibitive) barrier of entry to states and skills of deep regulation
+    of attention, body and experience; they need long, deliberate, systematic inner preparation.'
+  claim_ru: 'Ключевое положение: существует структурный (не запретительный) барьер входа к состояниям и навыкам глубокой регуляции
+    внимания, тела и опыта; они требуют долгой, осознанной, систематической внутренней подготовки.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:17
+    quote: there exists a barrier of entry to certain states and skills associated with deep regulation of attention, bodily
+      processes, and subjective experience
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: Untrained subjects acquire the skills without prolonged systematic preparation, or prolonged preparation
+    fails to produce the states.
+  falsifiable_by_ru: Неподготовленные субъекты осваивают навыки без длительной систематической подготовки, либо длительная
+    подготовка не даёт этих состояний.
+  alternatives_en:
+  - Practices are rare because of low interest or cultural factors, not a structural barrier.
+  alternatives_ru:
+  - Практики редки из-за малого интереса или культурных факторов, а не из-за структурного барьера.
+  assumptions_en:
+  - The states and skills are real and separable from motivation and discipline.
+  assumptions_ru:
+  - Состояния и навыки реальны и отделимы от мотивации и дисциплины.
+- id: f-ovs-p1-no-concealment-self-selection
+  claim_en: The limited historical spread of these practices is explained by self-selection (motivation, discipline, capacity
+    for sustained self-tuning), not by prohibition or concealment of knowledge.
+  claim_ru: Ограниченное историческое распространение этих практик объясняется самоотбором (мотивация, дисциплина, способность
+    к длительной самонастройке), а не запретом или сокрытием знания.
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:17
+    quote: not by external prohibition or concealment of knowledge, but by a form of natural selection based on motivation,
+      discipline, and the capacity for sustained self-tuning
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p1-subject-treated-as-averaged
+  claim_en: Classical science is said to treat the research subject as interchangeable and statistically averaged, and the
+    organism as anatomy plus biochemistry; the article calls this insufficient for weak, altered-state phenomena.
+  claim_ru: Классическая наука, по статье, считает субъекта исследования взаимозаменяемым и усреднённым, а организм — анатомией
+    и биохимией; для слабых феноменов изменённых состояний этого, по статье, недостаточно.
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:19
+    quote: the research subject has traditionally been treated as interchangeable and statistically averaged
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p1-contemporary-science-distributed
+  claim_en: The article says contemporary science increasingly indicates that key functional processes are realised as distributed
+    dynamics (neural, endocrine, vascular, fascial, electrophysiological) and interact with internal and external fields;
+    no work is cited.
+  claim_ru: 'Статья говорит, что современная наука всё чаще указывает: ключевые функции реализуются как распределённая динамика
+    (нервная, эндокринная, сосудистая, фасциальная, электрофизиологическая) во взаимодействии с полями; работы не цитируются.'
+  type: review-statement
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: signal-coherence-ultraweak
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:19
+    quote: Contemporary scientific developments increasingly indicate that key functional processes in living systems are
+      not exhausted by anatomy and localized structures
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p1-preparation-hypothesis
+  claim_en: 'Hypothesis: access to certain states of consciousness and their phenomena is possible only with prior internal
+    preparation of the subject, so such states are non-universal and hard to reproduce under standard conditions.'
+  claim_ru: 'Гипотеза: доступ к определённым состояниям сознания и связанным феноменам возможен лишь при предварительной внутренней
+    подготовке субъекта, поэтому они не универсальны и плохо воспроизводятся в стандартных условиях.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:21
+    quote: access to certain states of consciousness and their associated phenomena is possible only in the presence of a
+      pre-established internal preparation of the subject
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: Unprepared subjects reach the same states at the same rate as prepared subjects under standard conditions.
+  falsifiable_by_ru: Неподготовленные субъекты достигают тех же состояний с той же частотой, что и подготовленные, в стандартных
+    условиях.
+  alternatives_en:
+  - Selection of naturally susceptible people or expectation effects, not preparation.
+  - The reported states are not distinct physiological states.
+  alternatives_ru:
+  - Отбор от природы восприимчивых людей или эффекты ожидания, а не подготовка.
+  - Описанные состояния — не отдельные физиологические состояния.
+  assumptions_en:
+  - '"Internal preparation" can be defined and measured independently of whether the state is reached.'
+  assumptions_ru:
+  - «Внутреннюю подготовку» можно определить и измерить независимо от того, достигнуто ли состояние.
+- id: f-ovs-p1-irreproducibility-not-counterevidence
+  claim_en: The article holds that lack of large-scale reproducibility is not evidence against the phenomenon but reflects
+    unpreparedness of the research framework and perception. This makes the hypothesis hard to test by ordinary replication.
+  claim_ru: Статья считает, что отсутствие масштабной воспроизводимости не свидетельствует против феномена, а отражает неготовность
+    исследовательской рамки и восприятия. Это затрудняет проверку гипотезы обычной репликацией.
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:21
+    quote: the absence of large-scale reproducibility cannot be regarded as evidence against the existence of the phenomenon
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: The record is wrong only if the article does not say this. The stance itself is shielded from non-replication
+    by design; a pre-registered test on subjects prepared as defined in advance could test it.
+  falsifiable_by_ru: Запись неверна, только если статья этого не говорит. Сама позиция по замыслу защищена от невоспроизведения;
+    проверить её могла бы предрегистрированная проверка на заранее определённо подготовленных субъектах.
+  alternatives_en:
+  - Non-reproducibility is evidence that the phenomenon is absent or an artefact.
+  alternatives_ru:
+  - Невоспроизводимость — свидетельство отсутствия явления или артефакта.
+  assumptions_en:
+  - Failure to replicate reflects unpreparedness of the research framework, not absence of the effect.
+  assumptions_ru:
+  - Неудача репликации отражает неготовность исследовательской рамки, а не отсутствие эффекта.
+- id: f-ovs-p1-models-linear-noise
+  claim_en: Existing models of living systems are said to focus on linear cause-effect, localised structures and averages,
+    leaving distributed regulation, phase synchronisation and critical regimes outside focus or treated as noise.
+  claim_ru: Существующие модели живых систем, по статье, ориентированы на линейные связи, локальные структуры и средние; распределённая
+    регуляция, фазовая синхронизация и критические режимы остаются вне фокуса или считаются шумом.
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:23
+    quote: either remain outside the focus of investigation or are interpreted as noise
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p1-unified-conglomerate-model
+  claim_en: 'Proposal: biological structures and fields form one interconnected conglomerate that generates the holistic state
+    of the ''organism-environment-consciousness'' system; the article says accumulating evidence points this way but cites
+    none.'
+  claim_ru: 'Предложение: биологические структуры и поля образуют единый связанный конгломерат, порождающий целостное состояние
+    системы «организм — среда — сознание»; статья говорит о накапливающихся данных, но не цитирует их.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:23
+    quote: biological structures and fields are treated as elements of a unified, interconnected conglomerate that generates
+      the holistic state of the “organism–environment–consciousness” system
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: A model of the organism that leaves out field interactions predicts organism state as well as one that
+    includes them in every tested condition.
+  falsifiable_by_ru: Модель организма без полевых взаимодействий предсказывает его состояние так же хорошо, как модель с ними,
+    во всех проверенных условиях.
+  alternatives_en:
+  - Standard physiology with the environment treated as an external input, not as part of one system.
+  alternatives_ru:
+  - Стандартная физиология, где среда — внешний вход, а не часть единой системы.
+  assumptions_en:
+  - The "organism-environment-consciousness" system can be turned into measurable variables.
+  assumptions_ru:
+  - Систему «организм — среда — сознание» можно превратить в измеряемые переменные.
+- id: f-ovs-p1-variability-as-information
+  claim_en: 'Method proposal: treat individual variability as an informative parameter, not a confound, and analyse the organism
+    as an integrated system of biological processes and field interactions.'
+  claim_ru: 'Методическое предложение: считать индивидуальную вариабельность информативным параметром, а не помехой, и изучать
+    организм как целостную систему биологических процессов и полевых взаимодействий.'
+  type: method
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:25
+    quote: treating individual variability as an informative parameter rather than a confounding factor
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p1-focus-shift-to-functional-nodes
+  claim_en: The research focus is to move from universal anatomical correspondences to functional nodes, states and modes
+    of interaction in one biophysical and perceptual continuum.
+  claim_ru: Фокус исследований смещается от универсальных анатомических соответствий к функциональным узлам, состояниям и
+    режимам взаимодействия в едином биофизическом и перцептивном континууме.
+  type: method
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md:25
+    quote: the research focus shifts from the search for universal anatomical correspondences toward the analysis of functional
+      nodes, states, and modes of interaction
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []

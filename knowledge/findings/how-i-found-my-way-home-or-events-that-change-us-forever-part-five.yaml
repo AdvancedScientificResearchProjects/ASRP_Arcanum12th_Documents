@@ -1,0 +1,996 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-hm5-ussr-reading
+  claim_en: As a child in the USSR the author read much scientific literature (named magazines) but says none of it shed light
+    on the existence of other civilisations, though some good science fiction appeared there.
+  claim_ru: В детстве в СССР автор много читал научной литературы (названы журналы), но говорит, что она не проливала света
+    на вопрос о других цивилизациях, хотя иногда печатала хорошую фантастику.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: soviet-popular-science-periodicals
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:5
+    quote: I certainly read a lot of scientific literature
+    relation: supports
+  - source: soviet-popular-science-periodicals
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:5
+    quote: But they shed no light on the question of the existence of other civilizations
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm5-ussr-attitude
+  claim_en: The author says that in the USSR the idea of other civilisations was seen as fairy-tale fantasy and that it was
+    hard to take little green men seriously where even toilet paper was missing in the regions.
+  claim_ru: Автор говорит, что в СССР идея иных цивилизаций воспринималась как сказочная фантазия, и в стране, где в регионах
+    не было даже туалетной бумаги, всерьёз верить в зелёных человечков было трудно.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:5
+    quote: the idea of their existence was more perceived as a fairy-tale fantasy rather than a possible objective reality
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:5
+    quote: But in a country where there was not even toilet paper in the regions
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm5-event-one-evening
+  claim_en: The author reports an event in the city of Jambul (now Taraz), Kazakh SSR, on one summer evening in childhood
+    that he says divided his life into before and after; it lasted about 15 minutes. The year is not given.
+  claim_ru: Автор рассказывает о событии в городе Джамбул (ныне Тараз), Казахская ССР, одним летним вечером в детстве, которое,
+    по его словам, разделило жизнь на «до» и «после»; оно длилось около 15 минут. Год не указан.
+  type: personal-account
+  polarity: positive
+  scope_en: Single-witness memory; no year, no date, no corroboration in the text.
+  scope_ru: Воспоминание одного свидетеля; ни года, ни даты, ни подтверждений в тексте.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:9
+    quote: one summer evening
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:21
+    quote: 15 minutes
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:21
+    quote: would change my life forever, dividing it into
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says the event lasted about 15 minutes; the text says only that "the next 15 minutes would change my life
+      forever" - the duration of the event is inferred.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm5-setting-floodlit
+  claim_en: The place was lit like daytime by aviation floodlights around a nine-storey building under construction behind
+    the fence; few stars were visible because of the glare.
+  claim_ru: Место было освещено как днём авиационными прожекторами вокруг строящегося девятиэтажного дома за забором; звёзд
+    из-за яркого света было видно мало.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:15
+    quote: it was very bright, like during the day
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:21
+    quote: there were few stars visible this time
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm5-first-seen-as-an2
+  claim_en: The author first took the object for a low-flying An-2 'Kukuruznik', a plane he says often flew low even at night,
+    and was not alarmed.
+  claim_ru: Сначала автор принял объект за низколетящий Ан-2 «кукурузник», которые, по его словам, часто летали низко, в том
+    числе ночью, и не встревожился.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:21
+    quote: often flew at low altitudes, including at night, so his flight did not surprise
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm5-silent-flight
+  claim_en: The author says he realised the 'plane' made no engine noise at all, although he knew the loud sound of the An-2
+    engine well, and that the object flew absolutely silently, turned, and flew over him toward residential areas.
+  claim_ru: 'Автор говорит, что понял: «самолёт» не издавал звука двигателя, хотя звук Ан-2 ему хорошо знаком, объект летел
+    абсолютно бесшумно, сделал поворот и пролетел над ним в сторону жилых кварталов.'
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:27
+    quote: there is no engine noise
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:27
+    quote: the object is flying absolutely silently
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:27
+    quote: This sound was very familiar to me
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An independent record (document, witness, log) contradicting the author's account of this point; the
+    record shows only that the author says it.
+  falsifiable_by_ru: Независимая запись (документ, свидетель, журнал), противоречащая рассказу автора в этом пункте; запись
+    показывает лишь, что автор так говорит.
+  alternatives_en:
+  - Memory error or later reconstruction of a long-past event.
+  - Embellishment or interpretation added in retelling.
+  alternatives_ru:
+  - Ошибка памяти или поздняя реконструкция давнего события.
+  - Приукрашивание или толкование, добавленные при пересказе.
+  assumptions_en:
+  - The author reports honestly and from memory; nothing independent is available.
+  assumptions_ru:
+  - Автор рассказывает честно и по памяти; независимых данных нет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm5-eagle-impression
+  claim_en: The object seemed to him to transform into a giant black eagle soaring with stepped, motionless wings that did
+    not flap and moved as monolithically as a stone.
+  claim_ru: Объект, по его словам, преобразился в гигантского чёрного орла с ступенчатыми неподвижными крыльями, которые не
+    махали; двигался он монолитно, как камень.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:27
+    quote: soaring on wings in the air
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:31
+    quote: my 'Eagle' was completely black and unnaturally holding its wings, they were stepped
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:33
+    quote: the bird did not flap them at all
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm5-bird-knowledge
+  claim_en: The author says that he later lived about seven years close to wild nature with his own owl, falcon and hawk,
+    and so learned that eagles do not fly at night, which made the 'eagle' impression wrong.
+  claim_ru: Автор говорит, что позже около семи лет жил рядом с дикой природой, держал сову, сокола и ястреба и поэтому узнал,
+    что орлы ночью не летают, то есть образ «орла» был ошибочным.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:33
+    quote: for about seven years, I will closely communicate with wild birds, I will have my own owl, falcon, and hawk
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:33
+    quote: eagles do not fly at night
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim that learning eagles do not fly at night made the eagle impression wrong is the writer's inference; the
+      text gives the bird knowledge and the later correction separately.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm5-close-pass-description
+  claim_en: 'The author describes the object as passing within arm''s reach, very slowly and silently: silvery, made of several
+    stepped discs of different diameters like a staircase, with a rectangular top holding a thin egg-shaped part.'
+  claim_ru: 'Автор описывает объект как проходивший на расстоянии вытянутой руки, очень медленно и бесшумно: серебристый,
+    из нескольких ступенчатых дисков разного диаметра, как лестница, с прямоугольной верхушкой, в которой виден тонкий яйцевидный
+    элемент.'
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:39
+    quote: At some point, the object approached me within arm's reach.
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:39
+    quote: It moved absolutely silently and very slowly.
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:39
+    quote: It was silvery, in the form of several stepped discs of different diameters, arranged like a staircase.
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:39
+    quote: At the top, there was something resembling a rectangular top within which the surface of a thin egg-shaped part
+      was visible.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An independent record (document, witness, log) contradicting the author's account of this point; the
+    record shows only that the author says it.
+  falsifiable_by_ru: Независимая запись (документ, свидетель, журнал), противоречащая рассказу автора в этом пункте; запись
+    показывает лишь, что автор так говорит.
+  alternatives_en:
+  - Memory error or later reconstruction of a long-past event.
+  - Embellishment or interpretation added in retelling.
+  alternatives_ru:
+  - Ошибка памяти или поздняя реконструкция давнего события.
+  - Приукрашивание или толкование, добавленные при пересказе.
+  assumptions_en:
+  - The author reports honestly and from memory; nothing independent is available.
+  assumptions_ru:
+  - Автор рассказывает честно и по памяти; независимых данных нет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm5-clarity-claim
+  claim_en: The author claims he saw it as clearly as the laptop in front of him now and can describe every detail.
+  claim_ru: Автор утверждает, что видел объект так же ясно, как ноутбук перед собой сейчас, и может описать каждую деталь.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:39
+    quote: I saw it so clearly and closely, as I see the laptop in front of me now
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm5-size-and-markings
+  claim_en: The object was about four metres in diameter and one metre high, silver or steel-coloured, with no marks, drawings
+    or paint, and its silence resembled an owl's flight seen later.
+  claim_ru: Объект был около четырёх метров в диаметре и метра в высоту, серебристого или стального цвета, без знаков, рисунков
+    и краски; его бесшумность напоминала полёт совы, который автор наблюдал позже.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:45
+    quote: He was not large, about four meters in diameter and a meter in height, silver or steel-colored, without any distinguishing
+      marks or identification, no drawings, no paint.
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:45
+    quote: something similar I only observed later when watching an owl fly at night
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An independent record (document, witness, log) contradicting the author's account of this point; the
+    record shows only that the author says it.
+  falsifiable_by_ru: Независимая запись (документ, свидетель, журнал), противоречащая рассказу автора в этом пункте; запись
+    показывает лишь, что автор так говорит.
+  alternatives_en:
+  - Memory error or later reconstruction of a long-past event.
+  - Embellishment or interpretation added in retelling.
+  alternatives_ru:
+  - Ошибка памяти или поздняя реконструкция давнего события.
+  - Приукрашивание или толкование, добавленные при пересказе.
+  assumptions_en:
+  - The author reports honestly and from memory; nothing independent is available.
+  assumptions_ru:
+  - Автор рассказывает честно и по памяти; независимых данных нет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm5-p1-shape-class
+  claim_en: The author says the object's shape was closest to the type labelled P1 in an illustration of UFO types seen by
+    witnesses over time and across the planet.
+  claim_ru: Автор говорит, что форма объекта ближе всего к типу P1 на иллюстрации типов НЛО, виденных свидетелями в разное
+    время в разных частях планеты.
+  type: observation
+  polarity: positive
+  scope_en: The classification is not named or dated.
+  scope_ru: Классификация не названа и не датирована.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ufo-shape-classification-unnamed
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:39
+    quote: closest in shape to the image designated as
+    relation: supports
+  - source: ufo-shape-classification-unnamed
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:43
+    quote: This image shows types of UFOs ever seen by witnesses.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm5-other-witnesses-metamorphoses
+  claim_en: The author says close encounters are very rare and that in the few reported, similar metamorphoses (the object
+    changing appearance) were almost always observed, which he calls possible camouflage or some influence; no case is cited.
+  claim_ru: Автор говорит, что близкие встречи очень редки и что в немногих известных случаях почти всегда наблюдались сходные
+    метаморфозы (смена облика объекта), в чём он видит возможную маскировку или воздействие; ни одного случая не приведено.
+  type: observation
+  polarity: positive
+  scope_en: Unreferenced generalisation about other eyewitness stories.
+  scope_ru: Генерализация о рассказах других очевидцев без ссылок.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: literature-implicit
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:39
+    quote: such close encounters were very rare
+    relation: supports
+  - source: literature-implicit
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:39
+    quote: similar metamorphoses were almost always observed
+    relation: supports
+  - source: literature-implicit
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:39
+    quote: possible elements of camouflage or some kind of influence
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm5-reaction-mistake
+  claim_en: The author calls his own reaction (shouting 'saucer' and running into the house) foolish and useless and says
+    it would have been better to observe longer and sketch, as he would do now.
+  claim_ru: Автор называет свою реакцию (крик «тарелка» и бег в дом) глупой и бесполезной и говорит, что лучше было бы наблюдать
+    дольше и зарисовать, как он сделал бы теперь.
+  type: personal-account
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:45
+    quote: My maneuver was foolish and useless; it would have been better to just observe it for as long as possible
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An independent record (document, witness, log) contradicting the author's account of this point; the
+    record shows only that the author says it.
+  falsifiable_by_ru: Независимая запись (документ, свидетель, журнал), противоречащая рассказу автора в этом пункте; запись
+    показывает лишь, что автор так говорит.
+  alternatives_en:
+  - Memory error or later reconstruction of a long-past event.
+  - Embellishment or interpretation added in retelling.
+  alternatives_ru:
+  - Ошибка памяти или поздняя реконструкция давнего события.
+  - Приукрашивание или толкование, добавленные при пересказе.
+  assumptions_en:
+  - The author reports honestly and from memory; nothing independent is available.
+  assumptions_ru:
+  - Автор рассказывает честно и по памяти; независимых данных нет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm5-trace-broken-branches
+  claim_en: Afterwards he found only broken branches between the poplars in the direction the object flew away; the text does
+    not say that anyone else saw the object.
+  claim_ru: Потом он нашёл лишь сломанные ветки между тополями в направлении, куда улетел объект; в тексте не сказано, что
+    объект видел кто-либо ещё.
+  type: personal-account
+  polarity: positive
+  scope_en: Own observation; no photo, no other witness stated; household members were alarmed by the shouting only.
+  scope_ru: Собственное наблюдение; ни фото, ни других свидетелей; домашние встревожились лишь от крика.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:45
+    quote: I only found broken branches between the poplars in the direction the contraption flew off.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An independent record (document, witness, log) contradicting the author's account of this point; the
+    record shows only that the author says it.
+  falsifiable_by_ru: Независимая запись (документ, свидетель, журнал), противоречащая рассказу автора в этом пункте; запись
+    показывает лишь, что автор так говорит.
+  alternatives_en:
+  - Memory error or later reconstruction of a long-past event.
+  - Embellishment or interpretation added in retelling.
+  alternatives_ru:
+  - Ошибка памяти или поздняя реконструкция давнего события.
+  - Приукрашивание или толкование, добавленные при пересказе.
+  assumptions_en:
+  - The author reports honestly and from memory; nothing independent is available.
+  assumptions_ru:
+  - Автор рассказывает честно и по памяти; независимых данных нет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm5-lazar-identity
+  claim_en: 'A caption says the pictured object is identical to the one that flew up to the author and was part of Bob Lazar''s
+    project: from December 1988 to April 1989 a young physicist, Bob Lazar, worked at the S4 research centre in the Nevada
+    desert, whose hangar was about 15 miles south of Area 51.'
+  claim_ru: 'Подпись говорит, что объект на фото идентичен тому, что пролетел рядом с автором, и был частью проекта Боба Лазара:
+    с декабря 1988 по апрель 1989 молодой физик Боб Лазар работал в исследовательском центре S4 в пустыне Невада, ангар которого
+    находился примерно в 15 милях к югу от зоны 51.'
+  type: observation
+  polarity: positive
+  scope_en: Stated as identity in a caption, whereas part seven attributes the same story to Lazar's claims.
+  scope_ru: В подписи подано как тождество, тогда как часть седьмая приписывает ту же историю заявлениям Лазара.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lazar-account
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:3
+    quote: This object is identical to the object, which flew up to me very close
+    relation: supports
+  - source: lazar-account
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:3
+    quote: named Bob Lazar worked at a government research center in the desert Nevada
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A source (Lazar's own description or drawing, or another witness) showing the craft of the Lazar project
+    had a different shape than the stepped-disc object described, or the caption being shown not to be the author's statement;
+    the record of what the caption says would then be wrong.
+  falsifiable_by_ru: Источник (описание или рисунок самого Лазара, либо другой свидетель), показывающий, что аппарат проекта
+    Лазара имел иную форму, чем описанный ступенчатый диск, либо показ того, что подпись не принадлежит автору; тогда запись
+    о содержании подписи неверна.
+  alternatives_en:
+  - The resemblance is the author's retrospective matching of a childhood memory to a later well-known story.
+  - The pictured object is a generic disc-shaped illustration, not tied to the sighting.
+  alternatives_ru:
+  - Сходство - позднее подгонка детского воспоминания под известную историю.
+  - Изображённый объект - обобщённая иллюстрация диска, не связанная с наблюдением.
+  assumptions_en:
+  - The caption is the author's own text.
+  - The identity is asserted without any document; it is recorded as the caption's claim, not as shown.
+  assumptions_ru:
+  - Подпись принадлежит автору.
+  - Тождество заявлено без документа; записано как утверждение подписи, а не как показанное.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm5-seek-earthly-origin
+  claim_en: The author says that while writing and researching he tried to find the most rational earthly origin of the object
+    in order to keep adequate criticism, found something, and defers it to the next part.
+  claim_ru: Автор говорит, что при написании и исследовании пытался найти наиболее рациональное земное происхождение объекта,
+    чтобы сохранить адекватную критичность; кое-что нашёл, но отложил на следующую часть.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:45
+    quote: I also tried to find the most rational earthly origin of this object in order to maintain adequate criticism.
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:45
+    quote: I managed to discover something, but that will be discussed in the next part.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An independent record (document, witness, log) contradicting the author's account of this point; the
+    record shows only that the author says it.
+  falsifiable_by_ru: Независимая запись (документ, свидетель, журнал), противоречащая рассказу автора в этом пункте; запись
+    показывает лишь, что автор так говорит.
+  alternatives_en:
+  - Memory error or later reconstruction of a long-past event.
+  - Embellishment or interpretation added in retelling.
+  alternatives_ru:
+  - Ошибка памяти или поздняя реконструкция давнего события.
+  - Приукрашивание или толкование, добавленные при пересказе.
+  assumptions_en:
+  - The author reports honestly and from memory; nothing independent is available.
+  assumptions_ru:
+  - Автор рассказывает честно и по памяти; независимых данных нет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm5-ufo-topic-znanie
+  claim_en: The author says UFOs were discussed in society but concerned him little as a child; later he came to the Znanie
+    publishing house and 'immersed' himself in the topic completely.
+  claim_ru: Автор говорит, что тема НЛО обсуждалась в обществе, но в детстве его почти не касалась; позже он познакомился
+    с издательством «Знание» и полностью погрузился в тему.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: znanie-publisher
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:9
+    quote: it concerned me little because I didn't quite understand what it was
+    relation: supports
+  - source: znanie-publisher
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:9
+    quote: I would immerse myself in this topic completely
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm5-an2-facts
+  claim_en: 'The article gives encyclopedic facts on the An-2: a Soviet single-engine biplane with an ASh-62IR engine, over
+    18,000 built, in production for over 70 years.'
+  claim_ru: 'Статья приводит справочные данные об Ан-2: советский одномоторный биплан с двигателем АШ-62ИР, выпущено более
+    18 000, производство длится более 70 лет.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: an-2-aircraft-page
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:25
+    quote: Over 18,000 An-2 aircraft were built.
+    relation: supports
+  - source: an-2-aircraft-page
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:25
+    quote: Equipped with the ASh-62IR engine designed by A. D. Shvetsov
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm5-family-context
+  claim_en: The author places the event at a relative's private house in the evening, with a construction site behind the
+    fence; he was outside with a young relative at night, which was a habit.
+  claim_ru: Автор помещает событие у частного дома родственника вечером, со стройкой за забором; он был на улице с юным родственником
+    ночью, что было привычкой.
+  type: personal-account
+  polarity: positive
+  scope_en: Family members are not named here; role only.
+  scope_ru: Члены семьи здесь не названы, только роль.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:15
+    quote: often wandered around the backyard at night
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says he was outside with a "young" relative; the text gives no age and the quote only says "we often wandered
+      around the backyard at night".
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216

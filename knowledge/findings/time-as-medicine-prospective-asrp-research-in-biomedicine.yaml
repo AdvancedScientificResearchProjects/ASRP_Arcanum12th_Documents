@@ -1,0 +1,1155 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-time-med-local-rhythm-of-time-as-active-agent
+  claim_en: The department says it is developing drugs and physiotherapy whose main active ingredient is a local rhythm of
+    time instead of a molecule.
+  claim_ru: Отдел заявляет, что разрабатывает лекарства и физиотерапию, где главный действующий фактор — не молекула, а локальный
+    ритм времени.
+  type: hypothesis
+  polarity: positive
+  scope_en: Programme statement of ASRP Biomedical Research Department; no data in the article.
+  scope_ru: Программное заявление отдела биомедицинских исследований ASRP; данных в статье нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:3
+    quote: where the main active ingredient is not a molecule, but a local rhythm of time
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+  falsifiable_by_en: A controlled test in which carriers treated with modulated fields show no change in the rate of any measured
+    process compared with untreated carriers.
+  falsifiable_by_ru: Контролируемый тест, где носители, обработанные модулированными полями, не показывают изменения скорости
+    ни одного измеряемого процесса по сравнению с необработанными.
+  alternatives_en:
+  - Any observed change could come from the carrier preparation, handling or placebo effect, not from a changed rate of time.
+  alternatives_ru:
+  - Любое наблюдаемое изменение может идти от подготовки носителя, обращения с ним или плацебо, а не от изменённого темпа
+    времени.
+  assumptions_en:
+  - '''Rate of time'' is a meaningful, locally changeable parameter of a living system; the article gives no operational definition
+    beyond reaction kinetics.'
+  assumptions_ru:
+  - «Темп времени» - осмысленный локально изменяемый параметр живой системы; статья не даёт операционного определения кроме
+    кинетики реакций.
+- id: f-time-med-claims-real-experiments
+  claim_en: The article calls the work 'real experiments' at the intersection of biophysics and systemic medicine and says
+    cells, blood plasma or radioactive agents are 'programmed' to a different rate of time; no experiment, protocol or number
+    is given.
+  claim_ru: Статья называет работу «реальными экспериментами» на стыке биофизики и системной медицины и говорит, что клетки,
+    плазма крови или радиоактивные агенты «программируются» на иной темп времени; ни эксперимента, ни протокола, ни чисел
+    не приводится.
+  type: observation
+  polarity: positive
+  scope_en: Unreferenced own experiments; text gives no n, dates, controls or results.
+  scope_ru: Собственные эксперименты без ссылки; в тексте нет n, дат, контролей и результатов.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-biomed-experiments
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:3
+    quote: we take cells, blood plasma, or even radioactive agents
+    relation: supports
+  - source: asrp-biomed-experiments
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:3
+    quote: This is not fiction, but our real experiments at the intersection of biophysics and systemic medicine
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+  falsifiable_by_en: 'No experiment record exists: no protocol, dataset or report of the department''s experiments can be
+    produced.'
+  falsifiable_by_ru: 'Записей эксперимента нет: нельзя предъявить ни протокола, ни набора данных, ни отчёта об экспериментах
+    отдела.'
+  alternatives_en:
+  - '''Real experiments'' may mean exploratory laboratory work or only plans.'
+  alternatives_ru:
+  - «Реальные эксперименты» могут означать поисковую лабораторную работу или лишь планы.
+  assumptions_en:
+  - The statement is made in good faith by the department; the article offers no check of it.
+  assumptions_ru:
+  - Утверждение сделано отделом добросовестно; статья не предлагает его проверки.
+- id: f-time-med-biological-time-definition
+  claim_en: 'Biological time is defined as a parameter reflecting the rate of internal processes of a living system: a dynamic
+    characteristic of metabolic, biochemical and structural activity, not a philosophical category.'
+  claim_ru: 'Биологическое время определено как параметр, отражающий темп внутренних процессов живой системы: динамическая
+    характеристика метаболической, биохимической и структурной активности, а не философская категория.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:8
+    quote: biological time as a parameter reflecting the rate of internal processes of a living system
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+- id: f-time-med-carrier-types
+  claim_en: Target cells, blood plasma, biological vectors and diagnostic or contrast agents are named as carriers, by analogy
+    with molecular platforms in PET or MRI.
+  claim_ru: В качестве носителей названы клетки-мишени, плазма крови, биологические векторы и диагностические или контрастные
+    агенты — по аналогии с молекулярными платформами в ПЭТ и МРТ.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:10
+    quote: Target cells, blood plasma, biological vectors, as well as diagnostic or contrast agents are used as a carrier
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+- id: f-time-med-hyperbolic-fields-processing
+  claim_en: The carrier is processed in a system of hyperbolically modulated fields, which produces a controlled deviation
+    of its internal rate of processes (accelerated or slowed, depending on the therapeutic task).
+  claim_ru: Носитель обрабатывается в системе гиперболически модулированных полей, что создаёт управляемое отклонение внутреннего
+    темпа процессов (ускоренное или замедленное — в зависимости от терапевтической задачи).
+  type: mechanism
+  polarity: positive
+  scope_en: No field parameters, device or channel named in the article.
+  scope_ru: Параметры поля, устройство и канал в статье не названы.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-hyperbolic-field-tech
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:12
+    quote: The carrier is processed in a system of hyperbolically modulated fields, where a deviation of the internal rate
+      of processes is formed
+    relation: supports
+  - source: asrp-hyperbolic-field-tech
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:12
+    quote: accelerated or slowed down, depending on the therapeutic task
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+  falsifiable_by_en: A blinded, controlled experiment showing no difference in reaction kinetics between field-processed and
+    sham-processed carriers.
+  falsifiable_by_ru: Слепой контролируемый эксперимент, не показывающий разницы кинетики реакций между обработанными полем
+    и имитацией носителями.
+  alternatives_en:
+  - Any difference could come from heating, handling or measurement artefacts of the processing system.
+  alternatives_ru:
+  - Любая разница может идти от нагрева, обращения или артефактов измерения самой системы обработки.
+  assumptions_en:
+  - Hyperbolically modulated fields act on a biological carrier as the article says; the article names no device, study or
+    measurement.
+  assumptions_ru:
+  - Гиперболически модулированные поля действуют на биологический носитель так, как говорит статья; статья не называет ни
+    устройства, ни исследования, ни измерения.
+- id: f-time-med-local-effect-observed
+  claim_en: After administration, the carrier is said to change the rate of regenerative processes, modulate metabolic density
+    and correct degradation reactions in the area of its accumulation ('are observed'); no measurement is shown.
+  claim_ru: После введения носитель, как сказано, меняет темп регенеративных процессов, модулирует метаболическую плотность
+    и корректирует реакции деградации в зоне накопления («наблюдаются»); измерений не показано.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-biomed-experiments
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:14
+    quote: In the area of its accumulation, a change in the rate of regenerative processes, modulation of metabolic density,
+      and correction of degradation reactions are observed.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+- id: f-time-med-therapeutic-window-hours-days
+  claim_en: The effect is stated to be temporary, limited to a therapeutic window of hours to days, after which the system
+    returns to synchronisation with the environment by entropic relaxation.
+  claim_ru: Эффект назван временным, ограниченным терапевтическим окном от часов до суток, после чего система возвращается
+    к синхронизации с внешней средой путём энтропийной релаксации.
+  type: prediction
+  polarity: positive
+  scope_en: Stated as a property of the technology; no duration measured in the text.
+  scope_ru: Подано как свойство технологии; длительность в тексте не измерена.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:16
+    quote: The effect is temporary and limited to a therapeutic window — from hours to days.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+- id: f-time-med-shift-from-molecules-to-temporal-architecture
+  claim_en: The proposed technology is framed as a shift from delivering active molecules to managing the temporal architecture
+    of biological processes.
+  claim_ru: Предлагаемая технология подана как переход от доставки активных молекул к управлению временной архитектурой биологических
+    процессов.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:16
+    quote: the proposed technology represents a transition from the delivery of active molecules to the management of the
+      temporal architecture of biological processes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+- id: f-time-med-regeneration-dna-repair
+  claim_en: In regenerative models the effect is said to show as accelerated recovery reactions, including DNA repair and
+    remodelling of the tissue matrix.
+  claim_ru: В регенеративных моделях эффект, как сказано, проявляется как ускорение восстановительных реакций, включая репарацию
+    ДНК и ремоделирование тканевого матрикса.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-biomed-experiments
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:21
+    quote: In regenerative models, this manifests as an acceleration of recovery reactions, including DNA repair processes
+      and remodeling of the tissue matrix.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+- id: f-time-med-oncology-opposite-vector-theoretical
+  claim_en: For cancer, the opposite vector (lower metabolic intensity, slower proliferation) is described as only theoretically
+    possible.
+  claim_ru: Для онкологии обратный вектор (снижение метаболической интенсивности, замедление пролиферации) назван лишь теоретически
+    возможным.
+  type: prediction
+  polarity: negative
+  scope_en: 'Self-limiting: the article itself marks this as theory.'
+  scope_ru: 'Самоограничение: статья сама помечает это как теорию.'
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:21
+    quote: In oncological scenarios, the opposite vector is theoretically possible
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+- id: f-time-med-cell-concentrates-angiogenesis
+  claim_en: The article states as known that cell concentrates take part in initiating angiogenesis and activating regenerative
+    cascades, with the effect correlating with their quantitative and structural composition; no reference is given.
+  claim_ru: Статья подаёт как известное, что клеточные концентраты участвуют в запуске ангиогенеза и активации регенеративных
+    каскадов, а выраженность эффекта коррелирует с их количественным и структурным составом; ссылки нет.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: unspecified-concentrate-literature
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:23
+    quote: It is known that cell concentrates participate in the initiation of angiogenesis and activation of regenerative
+      cascades
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+- id: f-time-med-muscle-concentrate-assumption
+  claim_en: It is assumed, not shown, that matching the rhythmic configuration of a field-treated autologous concentrate to
+    muscle-tissue biodynamics can make recovery more effective (e.g. in angiopathies with chronic hypoxia).
+  claim_ru: Предполагается, но не показано, что согласование ритмической конфигурации обработанного полем аутологичного концентрата
+    с биодинамикой мышечной ткани может сделать восстановление эффективнее (например, при ангиопатиях с хронической гипоксией).
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated as assumption.
+  scope_ru: Подано как допущение.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:25
+    quote: It is assumed that the coordination of the rhythmic configuration of the concentrate with the biodynamics of muscle
+      tissue can contribute to more effective recovery.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+- id: f-time-med-concentrates-set-formed
+  claim_en: A set of autologous concentrates from whole blood has been formed and classified by their 'supposed' correspondence
+    to the physiological renewal rhythms of different tissues; this is said to be a basis for future reproducible protocols,
+    not yet protocols.
+  claim_ru: Сформирован набор аутологичных концентратов из цельной крови, классифицированных по «предполагаемому» соответствию
+    физиологическим ритмам обновления разных тканей; это названо основой для будущих воспроизводимых протоколов, а не самими
+    протоколами.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-biomed-experiments
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:29
+    quote: Currently, a set of autologous concentrates of various compositions and functional profiles has been formed
+    relation: supports
+  - source: asrp-biomed-experiments
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:29
+    quote: classified according to their supposed correspondence to the physiological rhythms of renewal of various types
+      of tissues
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+- id: f-time-med-pilot-tests-striking
+  claim_en: The article states that pilot tests are 'striking' and that tissue synchronisation produces effects unattainable
+    by chemistry; no pilot data is shown.
+  claim_ru: Статья утверждает, что пилотные тесты «поразительны», а синхронизация тканей даёт эффекты, недостижимые для химии;
+    данных пилотов не показано.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-biomed-experiments
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:36
+    quote: 'Our pilot tests are striking: tissue synchronization produces effects unattainable by chemistry.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+  falsifiable_by_en: A pilot-test report that shows a result no larger than chance or than chemical controls.
+  falsifiable_by_ru: Отчёт пилотных тестов, показывающий результат не больше случайного или химических контролей.
+  alternatives_en:
+  - '''Striking'' may be a promotional word for small unreplicated changes.'
+  alternatives_ru:
+  - «Поразительные» может быть рекламным словом для малых невоспроизведённых изменений.
+  assumptions_en:
+  - The pilot tests exist as described; none is named or shown.
+  assumptions_ru:
+  - Пилотные тесты существуют как описано; ни один не назван и не показан.
+- id: f-time-med-temporal-medicine-super-layer
+  claim_en: Temporal medicine is presented as a super-layer above pharmacology, hormone therapy and genetic engineering, not
+    a replacement for them.
+  claim_ru: Временная медицина представлена как надстройка над фармакологией, гормональной терапией и генной инженерией, а
+    не их замена.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:36
+    quote: This is not a replacement for pharmacology, but a super-layer
+    relation: supports
+  - source: self
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:74
+    quote: not a replacement for antibiotics, hormone therapy, or genetic engineering, but a new layer above them
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+- id: f-time-med-hypothetical-status-reservation
+  claim_en: The article itself says the concept has a hypothetical status and carries 'cautious reservations'.
+  claim_ru: Сама статья говорит, что у концепции гипотетический статус и что к ней относятся с «осторожными оговорками».
+  type: opinion
+  polarity: negative
+  scope_en: Self-limiting statement; stands next to the 'pilot tests are striking' claim.
+  scope_ru: Самоограничение; стоит рядом с утверждением о «поразительных» пилотах.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:38
+    quote: with cautious reservations about the hypothetical status of the concept.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+  falsifiable_by_en: None - normative. The record would be wrong only if the article did not say this.
+  falsifiable_by_ru: Нет - нормативное утверждение. Запись была бы неверна только если бы статья этого не говорила.
+  alternatives_en:
+  - The reservation may be formal, while the promotional register elsewhere in the article says the opposite.
+  alternatives_ru:
+  - Оговорка может быть формальной, тогда как рекламный регистр в других местах статьи говорит обратное.
+  assumptions_en:
+  - The caveat applies to the whole concept, not only to one passage.
+  assumptions_ru:
+  - Оговорка относится ко всей концепции, а не к одному отрывку.
+- id: f-time-med-tissues-run-in-different-thermodynamic-modes
+  claim_en: Different tissues are said to function in different thermodynamic modes (brain and liver show higher metabolic
+    activity and heat release than peripheral tissue and muscle), used as an analogy for heterogeneity of biological time.
+  claim_ru: Утверждается, что разные ткани работают в разных термодинамических режимах (мозг и печень показывают более высокую
+    метаболическую активность и тепловыделение, чем периферические ткани и мышцы); это используется как аналогия неоднородности
+    биологического времени.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: unspecified-biophysics-gradients
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:42
+    quote: 'different tissues function in different thermodynamic modes: the brain and liver show higher metabolic activity
+      and heat release'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+- id: f-time-med-pace-not-uniform-assumption
+  claim_en: From the tissue-temperature analogy the article assumes that the pace of biological processes is not strictly
+    uniform in the body, and that local pace is set by energy state, metabolic flow density, structural order and biochemical
+    activity.
+  claim_ru: Из аналогии с температурой тканей статья допускает, что темп биологических процессов в организме строго не однороден,
+    а локальный темп задают энергетическое состояние, плотность метаболических потоков, структурный порядок и характер биохимической
+    активности.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:44
+    quote: it can be assumed that the pace of biological processes in the body is not strictly uniform either
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+  falsifiable_by_en: Measurements showing that the rate of cellular and molecular processes is uniform across tissues once
+    energy state and metabolic flow are matched.
+  falsifiable_by_ru: Измерения, показывающие, что скорость клеточных и молекулярных процессов одинакова в тканях при выровненных
+    энергетическом состоянии и метаболическом потоке.
+  alternatives_en:
+  - Differences in process rate across tissues are ordinary metabolic differences and need no notion of local biological time.
+  alternatives_ru:
+  - Различия скорости процессов между тканями - обычные метаболические различия и не требуют понятия локального биологического
+    времени.
+  assumptions_en:
+  - The tissue-temperature analogy is a valid basis for inferring non-uniform pace of processes.
+  assumptions_ru:
+  - Аналогия с температурой тканей - допустимое основание для вывода о неоднородном темпе процессов.
+- id: f-time-med-disease-as-desynchronisation
+  claim_en: Within this hypothesis, disease may involve not only molecular disorders but desynchronisation of dynamic regimes
+    between cellular, tissue and systemic levels (excess acceleration in hyperproliferation or inflammation, slowing in degeneration
+    or ischaemia).
+  claim_ru: В рамках этой гипотезы болезнь может быть связана не только с молекулярными нарушениями, но и с десинхронизацией
+    динамических режимов между клеточным, тканевым и системным уровнями (избыточное ускорение — гиперпролиферация, воспаление;
+    замедление — дегенерация, ишемия).
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:46
+    quote: pathological conditions may be associated not only with molecular disorders, but also with desynchronization of
+      dynamic regimes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+  falsifiable_by_en: A cohort study showing that disease states are not associated with a mismatch in the pace of processes
+    between levels, beyond known molecular causes.
+  falsifiable_by_ru: Когортное исследование, показывающее, что болезни не связаны с рассогласованием темпа процессов между
+    уровнями сверх известных молекулярных причин.
+  alternatives_en:
+  - Excess acceleration or slowing in disease is a consequence of known molecular disorders, not a separate cause.
+  alternatives_ru:
+  - Избыточное ускорение или замедление при болезни - следствие известных молекулярных нарушений, а не отдельная причина.
+  assumptions_en:
+  - '''Pace of processes'' can be defined and compared across cellular, tissue and systemic levels.'
+  assumptions_ru:
+  - «Темп процессов» можно определить и сравнить на клеточном, тканевом и системном уровнях.
+- id: f-time-med-speed-of-time-not-measurable
+  claim_en: The article concedes that direct measurement of the 'speed of time' in biosystems is impossible and says only
+    its manifestations (reaction kinetics, metabolic power, rhythmic activity, rate of structural rearrangement) are measurable.
+  claim_ru: Статья признаёт, что прямое измерение «скорости времени» в биосистемах невозможно, и говорит, что измеримы лишь
+    её проявления (кинетика реакций, метаболическая мощность, ритмическая активность, скорость структурных перестроек).
+  type: epistemic-stance
+  polarity: negative
+  scope_en: 'Self-limiting statement: the central quantity cannot be measured directly.'
+  scope_ru: 'Самоограничение: центральную величину нельзя измерить напрямую.'
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:48
+    quote: in biosystems is impossible, parameters reflecting its manifestations remain measurable
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+  falsifiable_by_en: None - normative. The record would be wrong only if the article did not say this.
+  falsifiable_by_ru: Нет - нормативное утверждение. Запись была бы неверна только если бы статья этого не говорила.
+  alternatives_en:
+  - The measurable manifestations named (reaction kinetics, metabolic power) may not stand for 'speed of time' at all.
+  alternatives_ru:
+  - Названные измеримые проявления (кинетика реакций, метаболическая мощность) могут вовсе не представлять «скорость времени».
+  assumptions_en:
+  - The article's claim of measurable manifestations is meant as a proxy route to testing, not as a test.
+  assumptions_ru:
+  - Утверждение статьи об измеримых проявлениях задумано как косвенный путь к проверке, а не как проверка.
+- id: f-time-med-biophysics-entropic-gradients-basis
+  claim_en: The approach is said to rest on modern biophysics ideas about the role of entropic and energy gradients in regulating
+    cellular dynamics; no work is named.
+  claim_ru: Подход, как сказано, опирается на современные биофизические представления о роли энтропийных и энергетических
+    градиентов в регуляции клеточной динамики; работы не названы.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: unspecified-biophysics-gradients
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:48
+    quote: This approach is based on modern biophysics ideas about the role of entropic and energy gradients in the regulation
+      of cellular dynamics.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+- id: f-time-med-heterogeneity-is-a-model
+  claim_en: The heterogeneity of biological time is called a model for describing differences in the pace of life processes
+    and a potential tool for explaining functional discoordination, i.e. not an established fact.
+  claim_ru: Неоднородность биологического времени названа моделью для описания различий в темпе жизненных процессов и потенциальным
+    инструментом объяснения функциональной рассогласованности, то есть не установленным фактом.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:50
+    quote: the concept of heterogeneity of biological time is considered as a model for describing differences in the pace
+      of life processes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+- id: f-time-med-kozyrev-anisotropy-of-time
+  claim_en: The article retells that Nikolai Kozyrev, a Soviet astronomer, studied time experimentally as a physical medium,
+    assumed its anisotropy, and ran experiments with 'time radiation'; it adds that this remains controversial in mainstream
+    physics.
+  claim_ru: Статья пересказывает, что Николай Козырев, советский астроном, экспериментально изучал время как физическую среду,
+    допускал его анизотропию и ставил опыты с «излучением времени»; добавлено, что это остаётся спорным в основной физике.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: kozyrev-time-work
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:55
+    quote: Kozyrev assumed the anisotropy of time
+    relation: supports
+  - source: kozyrev-time-work
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:55
+    quote: This remains controversial in mainstream physics
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+  falsifiable_by_en: A check of Kozyrev's publications showing that he did not propose anisotropy of time or run experiments
+    on 'time radiation'.
+  falsifiable_by_ru: Проверка публикаций Козырева, показывающая, что он не предлагал анизотропию времени и не ставил опытов
+    по «излучению времени».
+  alternatives_en:
+  - The article's description of Kozyrev's work may be simplified or inaccurate; no reference is given.
+  alternatives_ru:
+  - Описание работ Козырева в статье может быть упрощённым или неточным; ссылки нет.
+  assumptions_en:
+  - The Kozyrev meant is Nikolai Kozyrev the astronomer, as the article says.
+  assumptions_ru:
+  - Имеется в виду Николай Козырев, астроном, как говорит статья.
+- id: f-time-med-chernobrov-desync-speculative
+  claim_en: The article retells Vladimir Chernobrov's hypothesis that diseases may be tied to desynchronisation of the body's
+    internal time, and itself calls it purely speculative and not confirmed by consensus.
+  claim_ru: Статья пересказывает гипотезу Владимира Черноброва о том, что болезни могут быть связаны с десинхронизацией внутреннего
+    времени организма, и сама называет её чисто умозрительной и не подтверждённой консенсусом.
+  type: review-statement
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: chernobrov-hypothesis
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:57
+    quote: a purely speculative idea, not confirmed by consensus
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+- id: f-time-med-extrapolation-from-gravitational-relativistic
+  claim_en: ASRP says its approach is an extrapolation to biology of ideas about gravitational-relativistic effects enhanced
+    by hyperbolic fields.
+  claim_ru: ASRP говорит, что его подход — экстраполяция на биологию идей о гравитационно-релятивистских эффектах, усиленных
+    гиперболическими полями.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-hyperbolic-field-tech
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:57
+    quote: ASRP emphasizes that their approach is an extrapolation to biology of ideas about gravitational-relativistic effects
+      enhanced by hyperbolic fields.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+- id: f-time-med-applications-list
+  claim_en: 'Proposed applications: faster regeneration (wounds, neurons in Alzheimer''s), slower degradation (freezing cancer-cell
+    metabolism), fixing states (cryotherapy, transplantology), compressing biochemical cycles against antibiotic-resistant
+    infections, and non-invasive field physiotherapy.'
+  claim_ru: 'Предлагаемые применения: ускорение регенерации (раны, нейроны при болезни Альцгеймера), замедление деградации
+    («замораживание» метаболизма раковых клеток), фиксация состояний (криотерапия, трансплантология), сжатие биохимических
+    циклов против устойчивых к антибиотикам инфекций и неинвазивная полевая физиотерапия.'
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:64
+    quote: Tissue regeneration in wounds or neurons in Alzheimer's.
+    relation: supports
+  - source: self
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:65
+    quote: Controlling cancer cells by
+    relation: supports
+  - source: self
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:67
+    quote: Compressing biochemical cycles for antibiotic-resistant infections.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+- id: f-time-med-mri-contrast-analogy
+  claim_en: The class of agents is described as impossible in classical pharmacology and comparable to MRI contrast agents,
+    but with a temporary effect.
+  claim_ru: Класс агентов описан как невозможный в классической фармакологии и сравнимый с контрастными веществами в МРТ,
+    но с временным эффектом.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:70
+    quote: comparable to the introduction of contrast agents in MRI, but with a temporary effect
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+- id: f-time-med-needs-controlled-trials
+  claim_en: The article states that this is early-stage research that requires verification in controlled trials, and that
+    clinical impact holds only if the hypotheses are confirmed.
+  claim_ru: Статья заявляет, что это исследование ранней стадии, требующее проверки в контролируемых испытаниях, а клиническое
+    значение возможно лишь при подтверждении гипотез.
+  type: opinion
+  polarity: negative
+  scope_en: Self-limiting statement; contradicts the tone of 'we are writing history'.
+  scope_ru: Самоограничение; расходится с тоном «мы пишем историю».
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:74
+    quote: Early-stage research requires verification in controlled trials
+    relation: supports
+  - source: self
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:74
+    quote: if the hypotheses are confirmed
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+  falsifiable_by_en: None - normative. The record would be wrong only if the article did not say this.
+  falsifiable_by_ru: Нет - нормативное утверждение. Запись была бы неверна только если бы статья этого не говорила.
+  alternatives_en:
+  - The article also says the potential is 'revolutionary' and that pilots are 'striking', which pulls against the caveat.
+  alternatives_ru:
+  - Статья также называет потенциал «революционным», а пилоты «поразительными», что противоречит оговорке.
+  assumptions_en:
+  - Controlled trials are possible for this concept; the article proposes none.
+  assumptions_ru:
+  - Контролируемые испытания для этой концепции возможны; статья ни одного не предлагает.

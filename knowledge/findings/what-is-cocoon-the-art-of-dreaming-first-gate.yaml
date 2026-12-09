@@ -1,0 +1,1211 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-cocoon-gse-biological-definition
+  claim_en: 'The article quotes the Great Soviet Encyclopedia: a cocoon is a protective structure of many insect larvae, usually
+    woven from silk before pupation; the silkworm''s continuous thread can reach 1200 metres at 20-30 micrometres.'
+  claim_ru: 'Статья цитирует Большую советскую энциклопедию: кокон — защитное образование личинок многих насекомых, обычно
+    сплетённое из шёлковой нити перед окукливанием; непрерывная нить шелкопряда может достигать 1200 метров при толщине 20-30
+    микрометров.'
+  type: definition
+  polarity: positive
+  scope_en: Biological meaning only; included as the starting point before the esoteric use.
+  scope_ru: Только биологический смысл; приведён как отправная точка перед эзотерическим употреблением.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: gse-cocoon
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:11
+    quote: a protective structure of many insect larvae
+    relation: supports
+  - source: gse-cocoon
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:13
+    quote: The length of the continuous silk thread can reach up to 1200 meters, with a thickness of 20-30 micrometers.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-castaneda-popularised-term
+  claim_en: The article says that in magic, esotericism and occultism the term 'cocoon' became widely used after Carlos Castaneda's
+    works spread, and that before that the term 'aura' was most commonly used.
+  claim_ru: Статья говорит, что в магии, эзотерике и оккультизме термин «кокон» стал широко употребляться после распространения
+    работ Карлоса Кастанеды, а до этого чаще использовали термин «аура».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: castaneda-works-cocoon
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:17
+    quote: became widely used after the wide dissemination in the world of the works of
+    relation: supports
+  - source: castaneda-works-cocoon
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:17
+    quote: Before that, the term
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-castaneda-profile
+  claim_en: The article describes Castaneda as an American writer, doctor of philosophy in anthropology, ethnographer and
+    mystic, author of 12 best-selling volumes with a circulation of 28 million copies in 17 languages.
+  claim_ru: Статья описывает Кастанеду как американского писателя, доктора философии по антропологии, этнографа и мистика,
+    автора 12 книг-бестселлеров тиражом 28 миллионов экземпляров на 17 языках.
+  type: observation
+  polarity: positive
+  scope_en: Circulation figures stated without source; not checked.
+  scope_ru: Тиражи без источника; не проверялись.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: castaneda-works-cocoon
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:17
+    quote: 12 best-selling volumes
+    relation: supports
+  - source: castaneda-works-cocoon
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:17
+    quote: 28 million copies in 17 languages
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-aura-description
+  claim_en: The article says that in religions and legends the aura is a glow around the head or whole body, seen only in
+    extrasensory perception, and in art is known as halo, nimbus or aureole.
+  claim_ru: Статья говорит, что в религиях и легендах аура — свечение вокруг головы или всего тела, видимое только при экстрасенсорном
+    восприятии, а в изобразительном искусстве известна как нимб, ореол.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:17
+    quote: In religions and legends,
+    relation: supports
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:17
+    quote: it is described as visible only in extrasensory perception
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Merges two attributions: the text says religions and legends describe the aura as a glow, and ''mystical literature''
+      (a different source) describes it as visible only in extrasensory perception; the claim gives both to religions and
+      legends.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-energy-cocoon-definition
+  claim_en: The article asserts that 'in reality' an energy cocoon is an egg-shaped energy structure around all objects, woven
+    from glowing energy lines that permeate the Universe, and that the objects themselves consist of the same threads.
+  claim_ru: Статья утверждает, что «на самом деле» энергетический кокон — яйцевидная энергетическая структура вокруг всех
+    объектов, сплетённая из светящихся линий энергии, пронизывающих Вселенную, и сами объекты состоят из тех же нитей.
+  type: hypothesis
+  polarity: positive
+  scope_en: Metaphysical assertion; no measurement or detection method is given.
+  scope_ru: Метафизическое утверждение; метода измерения или обнаружения не дано.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:23
+    quote: is an egg-shaped energy structure that surrounds all objects, woven from glowing energy lines permeating the entire
+    relation: supports
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:23
+    quote: The objects themselves are also made up of these same threads.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A defined, reproducible detection procedure (instrument or blinded perception test) that, applied to
+    objects and people, finds no egg-shaped structure or no difference from a null condition.
+  falsifiable_by_ru: Определённая воспроизводимая процедура обнаружения (прибор или слепой тест восприятия), которая на объектах
+    и людях не находит яйцевидной структуры или не отличает её от нуля.
+  alternatives_en:
+  - The 'cocoon' is a metaphor or a visualisation (imagery) with no physical referent.
+  - Perceived luminous eggs arise from expectation, suggestion or visual illusion.
+  alternatives_ru:
+  - «Кокон» — метафора или визуализация без физического референта.
+  - Видимые светящиеся яйца возникают из ожидания, внушения или зрительной иллюзии.
+  assumptions_en:
+  - Energy structures of the described kind exist and are perceivable.
+  - The term 'energy' is used in a physical sense.
+  assumptions_ru:
+  - Энергетические структуры описанного рода существуют и воспринимаемы.
+  - Слово «энергия» употреблено в физическом смысле.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-living-vs-inanimate
+  claim_en: The article says living and inanimate cocoons differ in shape and in that inanimate ones are static or change
+    extremely slowly, while a living one is mobile and constantly changing and has an 'Assembly Point' that inanimate objects
+    lack.
+  claim_ru: Статья говорит, что кокон живого и неживого объекта различается формой, и что неживые коконы статичны или меняются
+    крайне медленно, а живой подвижен, постоянно меняется и имеет «Точку сборки», которой у неживых объектов нет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:23
+    quote: The cocoon of a living object is mobile and dynamic, constantly changing
+    relation: supports
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:23
+    quote: the cocoons of inanimate objects are static
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-world-is-information
+  claim_en: The article states that the world consists of unevenly distributed information in space, and that the density
+    gradient of this information forms thread-like structures from which the universe is woven.
+  claim_ru: Статья утверждает, что мир состоит из неравномерно распределённой в пространстве информации, градиент плотности
+    которой образует подобия нитей, из которых соткана Вселенная.
+  type: hypothesis
+  polarity: positive
+  scope_en: The illustrating figure caption calls the image an 'example'; no source for the image or measurement is given.
+  scope_ru: Подпись к рисунку называет его «примером»; источника рисунка и измерений нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:31
+    quote: The world consists of unevenly distributed information in space
+    relation: supports
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:31
+    quote: The density gradient of this information forms semblances of threads
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A physical model with a measurable information-density field whose gradients do not form filament-like
+    structure, or a test showing the 'threads' are not needed to explain any observation.
+  falsifiable_by_ru: Физическая модель с измеримым полем плотности информации, градиенты которого не образуют нитевидных структур,
+    либо тест, показывающий, что «нити» не нужны для объяснения наблюдений.
+  alternatives_en:
+  - The claim is a poetic restatement of the Castaneda 'threads of light' image.
+  - Large-scale structure of matter (cosmic web) is mistaken for an information density.
+  alternatives_ru:
+  - Утверждение — поэтическое пересказывание образа Кастанеды о «нитях света».
+  - Крупномасштабная структура вещества (космическая паутина) принята за плотность информации.
+  assumptions_en:
+  - '''Information density'' is a well-defined physical quantity at universe scale.'
+  - The cosmic web is evidence of the same structure.
+  assumptions_ru:
+  - «Плотность информации» — определённая физическая величина в масштабе Вселенной.
+  - Космическая паутина — свидетельство той же структуры.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-cocoon-in-seven-bodies
+  claim_en: The article says the cocoon is woven into this whole system and is an integral part of all 6 subtle bodies plus
+    the physical body; the subtle bodies from the Anahata to Sahasrara chakras (Animal, Human, Superhuman and Divine Mental
+    Bodies) form the Monad.
+  claim_ru: Статья говорит, что кокон вплетён во всю эту систему и составляет неотъемлемую часть всех 6 тонких тел и физического
+    тела; тонкие тела от чакр Анахата до Сахасрара (ментальные тела животного, человеческого, сверхчеловеческого и божественного)
+    образуют Монаду.
+  type: definition
+  polarity: positive
+  scope_en: Defers to the author's book for details on chakras and bodies.
+  scope_ru: Подробности по чакрам и телам отсылает к книге автора.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:31
+    quote: is an integral part of all 6 subtle bodies and + 1 physical body
+    relation: supports
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:31
+    quote: Animal Mental Body
+    relation: supports
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:31
+    quote: Divine Mental Body
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-fifteenth-channel-gaia
+  claim_en: The article says the '15th System Channel' exists only on Gee or Gaia (planet Earth) as one of 22 system channels
+    constituting the planet's 'Genius'; the linked article is titled with the 6th system channel and the text elsewhere speaks
+    of a 3rd channel, so the numbering is not consistent within the text.
+  claim_ru: Статья говорит, что «15-й системный канал» существует только на Ги или Гайе (планета Земля) как один из 22 системных
+    каналов, образующих «Гения» планеты; в заголовке приведённой статьи указан 6-й системный канал, а ниже речь о 3-м канале,
+    так что нумерация внутри текста не согласована.
+  type: observation
+  polarity: positive
+  scope_en: Numbers are as printed; the article does not reconcile 15th, 6th and 3rd channels.
+  scope_ru: Номера приведены как напечатаны; статья не согласует 15-й, 6-й и 3-й каналы.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: lib-force-of-attraction
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:39
+    quote: forming connections, exists only on
+    relation: supports
+  - source: lib-force-of-attraction
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:41
+    quote: The force of attraction or the 6th systemic channel
+    relation: supports
+  - source: lib-force-of-attraction
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:45
+    quote: Above, through the
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Adds an inference the text does not state: the 15th, 6th and 3rd channels are different channels, and the article
+      never says the numbering is inconsistent; the claim merges a quote with the recorder''s reading. [assemble] basis own-text
+      → study-text: rests on recorded source(s) [''lib-force-of-attraction''] (Addendum C rule 3).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-gaia-peer-reviewed-claim
+  claim_en: The article says it gives information on what Gaia is with scientific materials published in peer-reviewed journals
+    in its own articles and other course fragments; the pointers lead to the author's own Medium articles and no journal is
+    named in this text.
+  claim_ru: Статья говорит, что информацию о том, что такое Гайя, она даёт с научными материалами из рецензируемых журналов
+    в своих статьях и других фрагментах курсов; указатели ведут к собственным статьям автора на Medium, журнал в этом тексте
+    не назван.
+  type: observation
+  polarity: positive
+  scope_en: Claim of support elsewhere; unverifiable from this text.
+  scope_ru: Заявление о подтверждении в других местах; по этому тексту непроверяемо.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: gaia-peer-reviewed
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:39
+    quote: with scientific materials published in peer-reviewed journals on research in this area
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim goes beyond the quote: the quote only says the author gives peer-reviewed materials in his articles; ''pointers
+      lead to the author''s own Medium articles and no journal is named'' is the recorder''s inference. [assemble] basis own-text
+      → study-text: rests on recorded source(s) [''gaia-peer-reviewed''] (Addendum C rule 3).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-tarot-channel-glyphs
+  claim_en: The article says each 'System Channel' describes its functions and settings with glyphs or other visual representations
+    of a separate map of the major arcana of the Tarot, and that the 3rd channel leads to the 'Genius of the Solar System'.
+  claim_ru: Статья говорит, что каждый «системный канал» описывает свои функции и настройки глифами или иными визуальными
+    изображениями отдельной карты старших арканов Таро, а 3-й канал ведёт к «Гению Солнечной системы».
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:45
+    quote: Each 'System Channel' describes its functions and system settings with glyphs or other visual representations of
+      a separate map of the major or great arcana of Tarot cards.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-castaneda-threads-egg
+  claim_en: 'The article quotes Castaneda (The Power of Silence): the universe consists of infinite energy fields like threads
+    of light, emanating from a source called the Eagle, and humans are likewise made of thread-like fields appearing as a
+    large glowing egg, called the human cocoon.'
+  claim_ru: 'Статья цитирует Кастанеду («Сила безмолвия»): Вселенная состоит из бесконечного числа энергетических полей, подобных
+    нитям света, исходящих от источника, называемого Орлом, и человек тоже состоит из нитевидных полей, проявляющихся как
+    большое светящееся яйцо — человеческий кокон.'
+  type: review-statement
+  polarity: positive
+  scope_en: Quoted from a literary work presented by its author as teaching; the book was not opened.
+  scope_ru: Цитата из литературного произведения, подаваемого автором как учение; книгу не открывали.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: castaneda-power-of-silence
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:53
+    quote: The universe consists of an infinite number of energy fields resembling threads of light.
+    relation: supports
+  - source: castaneda-power-of-silence
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:55
+    quote: These thread-like energy fields emanate from a source of unimaginable vastness
+    relation: supports
+  - source: castaneda-power-of-silence
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:57
+    quote: This egg is called the human cocoon.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-castaneda-egg-shell-break
+  claim_en: 'The article quotes Castaneda (The Eagle''s Gift): human beings appear to the seer as luminous eggs, the egg shape
+    is only an outer shell concealing a core of concentric luminous rings; the shell must be broken from within at the right
+    time, and losing the human form releases the core of awareness, which serves as food for the Eagle.'
+  claim_ru: 'Статья цитирует Кастанеду («Дар Орла»): человек предстаёт видящему светящимся яйцом, яйцевидная форма лишь внешняя
+    оболочка, скрывающая ядро из концентрических колец; оболочку надо разбить изнутри в нужное время, а утрата человеческой
+    формы освобождает ядро осознания, служащее пищей Орлу.'
+  type: review-statement
+  polarity: positive
+  scope_en: Presented as a literary quotation, not as a result.
+  scope_ru: Дано как литературная цитата, не как результат.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: castaneda-eagles-gift
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:131
+    quote: the egg-like form is just an outer cocoon, a shell of luminosity that conceals an extremely intriguing, captivating,
+      mesmerizing core
+    relation: supports
+  - source: castaneda-eagles-gift
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:131
+    quote: told us that losing the human form is the only means of releasing the luminous core of awareness, which serves
+      as food for the Eagle.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-seven-bodies-udemy
+  claim_en: The article says that for those who completed the Udemy course on Tarot it is known that a person is a complex
+    of seven subtle-multidimensional bodies, the physical body being only one of them, and refers to a four-part YouTube lecture
+    from a Moscow seminar for details.
+  claim_ru: 'Статья говорит, что тем, кто прошёл курс по Таро на Udemy, известно: человек есть комплекс «семи тонко-многомерных
+    тел», физическое тело — лишь одно из них; подробности отсылает в четырёхчастную видеолекцию YouTube с московского семинара.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: udemy-tarot-course
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:61
+    quote: a person represents a complex of conjunctions
+    relation: supports
+  - source: banchenko-esp-seminar-videos
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:61
+    quote: this lecture is available in
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-bodies-have-sense-organs
+  claim_en: The article says each subtle body has its own differentiation and sense organs similar to the physical body, so
+    the astral body has organs analysing light and sound on different frequencies.
+  claim_ru: Статья говорит, что у каждого тонкого тела своя дифференциация и свои органы чувств, подобные физическому телу,
+    например астральное тело имеет органы, анализирующие свет и звук на других частотах.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:79
+    quote: each body has differentiation
+    relation: supports
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:79
+    quote: similar to the physical body
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-etheric-body-appearance
+  claim_en: The article describes the etheric body as seen in the most energy-efficient perspective as a leaden-coloured mist
+    repeating the form of the physical body, and the other bodies as auras or egg-shaped structures around a person.
+  claim_ru: Статья описывает эфирное тело в «наиболее энергоэффективном ракурсе» как туман свинцового цвета, повторяющий форму
+    физического тела, а остальные тела — как ауры или яйцевидные структуры вокруг человека.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:85
+    quote: is seen as a mist of leaden color repeating the form of the
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-egg-thickness-castes
+  claim_en: The article says the lower part of the egg is the thickest and the upper the thinnest because, in the first three
+    'Castes' of the human, there is more energy in the lower chakras than in the upper ones.
+  claim_ru: Статья говорит, что нижняя часть яйца самая толстая, а верхняя самая тонкая, потому что у первых трёх «каст» человека
+    больше энергии в нижних чакрах, чем в верхних.
+  type: causal
+  polarity: positive
+  scope_en: Explanation by the caste doctrine of the author; details deferred to three Facebook articles.
+  scope_ru: Объяснение через авторское учение о кастах; подробности отсылает к трём статьям на Facebook.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:91
+    quote: lower part of the egg is the thickest
+    relation: supports
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:91
+    quote: this is due to the fact that in the first three
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A blinded description of the same subject's 'egg' by several perceivers that does not show a stable thick-bottom
+    shape, or no relation between caste ratings and the described shape.
+  falsifiable_by_ru: Слепые описания «яйца» одного и того же человека несколькими воспринимающими, не показывающие устойчивой
+    формы с утолщением снизу, либо отсутствие связи между оценкой касты и формой.
+  alternatives_en:
+  - The drawn egg shape is conventional iconography, not an observation.
+  - Shape differences come from the perceiver's expectations.
+  alternatives_ru:
+  - Нарисованная форма яйца — условная иконография, а не наблюдение.
+  - Различия формы вызваны ожиданиями воспринимающего.
+  assumptions_en:
+  - Castes as the article defines them are measurable categories.
+  - Energy per chakra is a quantity that can be compared.
+  assumptions_ru:
+  - Касты в определении автора — измеримые категории.
+  - Энергия по чакрам — величина, которую можно сравнить.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-mandal-triangles
+  claim_en: The article says that in the 'Magical System of Mandal' people are encoded by an upright triangle and mages by
+    an inverted triangle, and that a mage's energy and structures sit mostly in high-frequency mental bodies (consciousness),
+    while a person's sit in the physical, etheric or astral bodies.
+  claim_ru: Статья говорит, что в «магической системе Мандал» люди кодируются прямым треугольником, а маги — перевёрнутым,
+    и что энергия и структуры мага в основном находятся в высокочастотных ментальных телах (в сознании), а у человека — в
+    физическом, эфирном или астральном телах.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-mandal-video
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:101
+    quote: are encoded by an upright triangle, while
+    relation: supports
+  - source: banchenko-mandal-video
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:109
+    quote: bodies or otherwise in consciousness, that is, in
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Overstates: the text says ''a significant portion of the energy and structures of Mages'' is in high-frequency
+      mental bodies; the claim says ''mostly''. The second quote also starts mid-sentence and the subject clause stands in
+      the previous line. [assemble] basis own-text → study-text: rests on recorded source(s) [''banchenko-mandal-video'']
+      (Addendum C rule 3).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-other-perspectives-totem
+  claim_en: The article says other perspectives on the subtle bodies are possible, but require great effort and energy expenditure
+    from the viewer, and with them one can discern a person's 'Totem'.
+  claim_ru: Статья говорит, что возможны и иные ракурсы наблюдения тонких тел, но они требуют от наблюдателя больших усилий
+    и затрат энергии, и с ними можно различить «Тотем» человека.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:121
+    quote: Possible and other perspectives of viewing
+    relation: supports
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:121
+    quote: it is possible to see
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-shift-body-not-separate
+  claim_en: The article says it is impossible to separate any of a person's subtle bodies from the Anahata level upward from
+    the monad, as that would destroy the monad, but the subtle body can be shifted relative to the physical body in some areas.
+  claim_ru: Статья говорит, что нельзя отделить от монады ни одно из тонко-многомерных тел человека от уровня Анахаты и выше,
+    так как это разрушило бы монаду, но можно сместить тонкое тело относительно физического в некоторых областях.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:129
+    quote: as it would be the destruction of the monad,
+    relation: supports
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:129
+    quote: but it is possible to shift the subtle body of a person relative to the physical body in some areas
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-no-measurement
+  claim_en: The article gives no measurement, instrument, controlled observation or reproducible procedure for the cocoon,
+    the subtle bodies or the Assembly Point; its evidence is the author's teaching, quotations from Castaneda, a dictionary
+    definition, and the author's other courses.
+  claim_ru: Статья не даёт измерения, прибора, контролируемого наблюдения или воспроизводимой процедуры для кокона, тонких
+    тел или Точки сборки; её опора — учение автора, цитаты Кастанеды, словарное определение и другие курсы автора.
+  type: observation
+  polarity: negative
+  scope_en: Absence of data; recorded as a gap for the verifier.
+  scope_ru: Отсутствие данных; записано как пробел для проверяющего.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:23
+    quote: In reality, an
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'An absence claim cannot be shown by a quote: ''In reality, an'' does not state that the article has no measurement
+      or observation; this is the recorder''s inference.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-student-reviews
+  claim_en: The article points readers to student reviews of a previous run of the course (27 June to 8 August 2020) published
+    on the author's Facebook profile; the reviews themselves are not reproduced in the text.
+  claim_ru: Статья отсылает читателей к отзывам студентов о прошлом наборе курса (с 27 июня по 8 августа 2020 года), опубликованным
+    в профиле автора на Facebook; сами отзывы в тексте не приведены.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:139
+    quote: and the students' reviews about it, published on the personal profile of
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-cocoon-course-offer
+  claim_en: 'The article offers the course ''The Art of Dreaming - the First Gates'': six weeks, group classes on Saturdays
+    and Sundays 11:00-13:00 with self-practice, individual lessons available, priced at 1.00 XAU (one troy ounce of gold)
+    or the freely convertible equivalent.'
+  claim_ru: 'Статья предлагает курс «Искусство сновидений — первые врата»: шесть недель, групповые занятия по субботам и воскресеньям
+    с 11:00 до 13:00 и самопрактика, возможны индивидуальные занятия, стоимость 1,00 XAU (одна тройская унция золота) или
+    эквивалент в свободно конвертируемой валюте.'
+  type: observation
+  polarity: positive
+  scope_en: Commercial offer; money item, not for outside speech. The sister fragment lists 2.00 XAU.
+  scope_ru: Коммерческое предложение; денежный пункт, не для внешней речи. В соседнем фрагменте указано 2,00 XAU.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:145
+    quote: is six weeks.
+    relation: supports
+  - source: self
+    locator: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:145
+    quote: The cost of the course is estimated at
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208

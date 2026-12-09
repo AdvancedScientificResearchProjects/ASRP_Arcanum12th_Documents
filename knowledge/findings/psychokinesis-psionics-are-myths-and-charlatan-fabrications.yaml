@@ -1,0 +1,1359 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-pk-definition-pk
+  claim_en: Psychokinesis is defined as the ability of consciousness (the psyche, or the brain as its substrate) to influence
+    other biological objects, from bacteria to biocenoses including higher animals.
+  claim_ru: Психокинез определён как способность сознания (психики, или мозга как её носителя) влиять на другие биологические
+    объекты, от бактерий до биоценозов, включая высших животных.
+  type: definition
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:5
+    quote: the ability
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-first-publications-dates
+  claim_en: The article says the first modern fundamental scientific publications 'directly or indirectly related' to psychokinesis
+    date to 1966, 1978 and 1984, and presents secondary biogenic radiation as such research; the qualifier 'directly or indirectly'
+    is its own.
+  claim_ru: Статья говорит, что первые современные фундаментальные научные публикации, «прямо или косвенно» связанные с психокинезом,
+    относятся к 1966, 1978 и 1984 годам, и относит к ним вторичное биогенное излучение; оговорка «прямо или косвенно» принадлежит
+    статье.
+  type: observation
+  polarity: positive
+  scope_en: Studies of biogenic radiation are not studies of psychokinesis; the link is the author's.
+  scope_ru: Исследования биогенного излучения не являются исследованиями психокинеза; связь проведена автором.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: gurwitsch-mitogenetic-radiation
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:5
+    quote: dated back to
+    relation: supports
+  - source: gurwitsch-mitogenetic-radiation
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:5
+    quote: discovered
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Works earlier than 1966 that the article itself counts as related, or publications that do not exist
+    for the stated years, would show the statement wrong.
+  falsifiable_by_ru: Более ранние работы, которые сама статья считает связанными, или отсутствие публикаций за названные годы
+    показали бы утверждение неверным.
+  alternatives_en:
+  - The dates 1966, 1978, 1984 are tied to the sources in later paragraphs; the sentence is loose about which work is which.
+  alternatives_ru:
+  - Даты 1966, 1978, 1984 привязаны к источникам в следующих абзацах; предложение нечётко указывает, какая работа какая.
+  assumptions_en:
+  - '"Directly or indirectly related" is the author''s own qualifier.'
+  assumptions_ru:
+  - «Прямо или косвенно связанных» — собственное уточнение автора.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-mgr-1923-gurwitsch
+  claim_en: Mitogenetic radiation is said to have been discovered in 1923 by A. G. Gurwitsch as very weak ultraviolet radiation
+    (190-325 nm) from exothermic reactions in living systems that stimulates cell division.
+  claim_ru: Митогенетическое излучение, по тексту, открыто в 1923 г. А. Г. Гурвичем как очень слабое ультрафиолетовое излучение
+    (190-325 нм) экзотермических реакций в живых системах, стимулирующее деление клеток.
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: gurwitsch-mitogenetic-radiation
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:5
+    quote: discovered
+    relation: supports
+  - source: gurwitsch-mitogenetic-radiation
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:5
+    quote: in 1923
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-kaznacheev-1981-discovery
+  claim_en: The article says the first results were registered as a scientific discovery and published in 1981 in the monograph
+    by Kaznacheev and Mikhailova.
+  claim_ru: Статья сообщает, что первые результаты зарегистрированы как научное открытие и опубликованы в 1981 г. в монографии
+    Казначеева и Михайловой.
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: kaznacheev-mikhailova-1981
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:15
+    quote: The results of the first works were registered as a scientific discovery and officially published in
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The monograph not stating a registered discovery, or a different publication year, would show the claim
+    wrong.
+  falsifiable_by_ru: Монография, не сообщающая о зарегистрированном открытии, или иной год издания показали бы утверждение
+    неверным.
+  alternatives_en:
+  - '"Registered as a scientific discovery" may refer to a different body or date than the monograph.'
+  alternatives_ru:
+  - «Зарегистрировано как научное открытие» может относиться к другому органу или дате, чем монография.
+  assumptions_en:
+  - The linked library scan is the monograph the article names; it was not opened.
+  assumptions_ru:
+  - Ссылка на библиотечный скан ведёт на названную монографию; скан не открывался.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-biofield-morphogenesis
+  claim_en: The existence of mitogenetic radiation is described as a manifestation of a 'biological field' that governs ordered
+    complexes during morphogenesis; models are said to be built on holographic induction of morphogenesis and quantum electrodynamics.
+  claim_ru: Существование митогенетического излучения описано как проявление «биологического поля», управляющего упорядоченными
+    комплексами при морфогенезе; модели, по тексту, строятся на голографической индукции морфогенеза и квантовой электродинамике.
+  type: definition
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: elibrary-holographic-induction-morphogenesis
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:21
+    quote: which governs ordered high-molecular non-equilibrium complexes during
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-light-body-scientific-basis
+  claim_en: The caption says the existence of the 'Light Body of a Mage' or 'Mental Body' in magic may have a completely scientific
+    basis (hedged with 'may').
+  claim_ru: Подпись говорит, что существование в магии «Светового тела мага» или «Ментального тела» может иметь вполне научную
+    основу (с оговоркой «может»).
+  type: hypothesis
+  polarity: positive
+  scope_en: Hedged; no study named for this step.
+  scope_ru: С оговоркой; исследование для этого шага не названо.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:19
+    quote: may have a completely scientific basis
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-perov-rabbits-7km
+  claim_en: The article says rabbit experiments of 1965-1967 (team of V. P. Perov, electrodes in the brain, electronic recording)
+    produced an objective method and statistically significant confirmation of a biological connection between animals without
+    sensory contact up to 7 km; it presents this as relevant to 'psychokinesis'.
+  claim_ru: Статья сообщает, что опыты на кроликах 1965-1967 гг. (группа В. П. Перова, электроды в мозге, электронная регистрация)
+    дали объективную методику и статистически значимое подтверждение биологической связи между животными без сенсорного контакта
+    на расстоянии до 7 км; это подано как относящееся к «психокинезу».
+  type: observation
+  polarity: positive
+  scope_en: Retold from a printed volume; no n, p-value or effect size is given in the article.
+  scope_ru: Пересказ печатного тома; ни n, ни p, ни размера эффекта в статье нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: perov-rabbit-experiments-1965-67
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:39
+    quote: statistically significant confirmation of the existence of a biological connection between animals in the absence
+      of sensory contact remotely up to 7 kilometers away experiments
+    relation: supports
+  - source: krasnogorskaya-em-fields-biosphere
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:39
+    quote: with the implantation of electrodes in the brain
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A report of the experiment (Krasnogorskaya volume or CIA material) showing no significant connection,
+    or a different distance, would show the claim wrong.
+  falsifiable_by_ru: Отчёт об опыте (том Красногорской или материалы ЦРУ), не показывающий значимой связи или называющий другое
+    расстояние, показал бы утверждение неверным.
+  alternatives_en:
+  - Reactions of the rabbit could come from shared environment, timing artefacts or experimenter cues, not a biological channel.
+  alternatives_ru:
+  - Реакции кролика могли быть вызваны общей средой, артефактами синхронизации или сигналами экспериментаторов, а не биологическим
+    каналом.
+  assumptions_en:
+  - The article retells the volume correctly; the volume was not opened.
+  assumptions_ru:
+  - Статья верно пересказывает том; том не открывался.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-low-power-em-channel
+  claim_en: The article assumes that very low-power electromagnetic radiation may be a physical communication channel between
+    biological objects.
+  claim_ru: Статья предполагает, что электромагнитное излучение очень малой мощности может быть физическим каналом связи между
+    биологическими объектами.
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: krasnogorskaya-em-fields-biosphere
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:45
+    quote: It is assumed that electromagnetic radiation of very low power may be a possible
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A shielded replication (Faraday cage or distance beyond any EM reach) of the rabbit design showing the
+    same effect, or no effect with EM-transparent vs EM-opaque separation, would decide between the channel and its absence.
+  falsifiable_by_ru: Экранированное повторение схемы с кроликами (клетка Фарадея или расстояние вне досягаемости ЭМ) с тем
+    же эффектом, либо отсутствие эффекта при ЭМ-прозрачном и ЭМ-непрозрачном разделении, разрешили бы вопрос о канале.
+  alternatives_en:
+  - The recorded reactions have non-electromagnetic or conventional causes (artefacts, shared stimuli, chance).
+  - The channel is another physical or chemical one.
+  alternatives_ru:
+  - Зарегистрированные реакции имеют обычные причины (артефакты, общий раздражитель, случайность).
+  - Канал другой физической или химической природы.
+  assumptions_en:
+  - The 1965-67 results are accurately retold and replicable.
+  - The retold effect is not an artefact of recording.
+  assumptions_ru:
+  - Результаты 1965-67 гг. пересказаны точно и воспроизводимы.
+  - Описанный эффект не является артефактом регистрации.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type hypothesis makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-metacommunication-army-2019
+  claim_en: The article says a 2019 Russian Ministry of Defense 'Army Collection' article describes 'Metacommunication', a
+    technology for connecting to biological or information systems through electromagnetic-biological communication, for example
+    reading documents in an unfamiliar language from a safe, achieved by Russian specialists working with dolphins.
+  claim_ru: Статья сообщает, что в «Армейском сборнике» Минобороны РФ (2019) описана технология «Метакоммуникации» — подключения
+    к биологическим или информационным системам через электромагнитно-биологическую связь, например чтение документов на незнакомом
+    языке из сейфа, достигнутое российскими специалистами на дельфинах.
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: army-collection-2019-metacommunication
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:51
+    quote: an article was released describing the so-called
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-metacommunication-combat-use
+  claim_en: The author states that he personally used Metacommunication 'in combat conditions' and obtained the same results
+    on a control group, reading paper documents in safes on secured territory.
+  claim_ru: Автор утверждает, что лично применял «Метакоммуникацию» в боевых условиях и получил те же результаты на контрольной
+    группе, получая информацию с бумажных носителей в сейфах на охраняемой территории.
+  type: personal-account
+  polarity: positive
+  scope_en: Unverifiable first-person statement; no date, place, count or record. 'Control group' is named without design.
+  scope_ru: Непроверяемое утверждение от первого лица; нет даты, места, числа, записей. «Контрольная группа» названа без описания
+    схемы.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:51
+    quote: I can fully confirm this information, as I myself used
+    relation: supports
+  - source: self
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:51
+    quote: And obtained exactly the same results on the control group with practical application
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: 'None checkable: a first-person statement without date, place or record. The record is wrong only if
+    the text does not say this.'
+  falsifiable_by_ru: 'Проверить нечего: утверждение от первого лица без даты, места и записи. Запись неверна, лишь если текста
+    нет.'
+  alternatives_en:
+  - The reported results could have ordinary explanations (access, inference, chance) or be inaccurate.
+  alternatives_ru:
+  - Описанные результаты могли иметь обычные объяснения (доступ, догадка, случайность) или быть неточными.
+  assumptions_en:
+  - The author is describing real events as he remembers them.
+  assumptions_ru:
+  - Автор описывает реальные события, как их помнит.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-spiegel-1974
+  claim_en: The article says Der Spiegel wrote about parapsychology in January 1974 (issue 5/1974) and reproduces scans of
+    that piece.
+  claim_ru: Статья сообщает, что журнал Der Spiegel писал о парапсихологии в январе 1974 г. (выпуск 5/1974), и воспроизводит
+    сканы материала.
+  type: observation
+  polarity: positive
+  scope_en: The content of the Spiegel piece is not stated in the article.
+  scope_ru: Содержание материала Spiegel в статье не излагается.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: spiegel-1974-parapsychologie
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:73
+    quote: the magazine wrote
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-stargate-cia
+  claim_en: 'The article says declassified CIA documents made known the ''Stargate'' project: the use of people with psychokinetic
+    or psionic (''extrasensory'') abilities in military intelligence gathering.'
+  claim_ru: Статья сообщает, что рассекреченные документы ЦРУ сделали известным проект «Stargate» — использование людей с
+    психокинетическими или псионическими («экстрасенсорными») способностями для сбора военной разведывательной информации.
+  type: observation
+  polarity: positive
+  scope_en: The article states the project's purpose; it does not state any result of the project.
+  scope_ru: Статья называет цель проекта, но не его результаты.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: cia-reading-room-stargate
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:73
+    quote: a scientific and military project on the use of people with pronounced
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: CIA documents on Stargate that describe no use of such abilities in intelligence gathering would show
+    the claim wrong.
+  falsifiable_by_ru: Документы ЦРУ о Stargate, не описывающие применения таких способностей в разведке, показали бы утверждение
+    неверным.
+  alternatives_en:
+  - The programme may have been an evaluation that found no operational value; the article does not say.
+  alternatives_ru:
+  - Программа могла быть оценочной и не выявить практической ценности; статья этого не говорит.
+  assumptions_en:
+  - The linked document and project page say what the parenthesis says; they were not opened.
+  assumptions_ru:
+  - Связанные документ и страница проекта говорят то, что сказано в скобках; они не открывались.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-wojciechowski-1974
+  claim_en: The article says a 1974 Polish book on radio-electronic toys (Russian edition 1978) was the first in the former
+    socialist bloc to discuss, openly and scientifically, biological communication (sections 15.7-15.8).
+  claim_ru: Статья говорит, что польская книга 1974 г. о радиоэлектронных игрушках (русское издание 1978) впервые в литературе
+    бывшего соцлагеря открыто и научно рассказала о биологической связи (разделы 15.7-15.8).
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: wojciechowski-electronic-toys
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:83
+    quote: For the first time in the literature of former socialist bloc countries, openly, and from a scientific point of
+      view, based on the fundamental research of scientists, not on myths and speculations, one could read in the book of
+      the famous Polish inventor and engineer
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Line 83 says only that one "could read" something in the book for the first time; the topic (biological communication,
+      sections 15.7-15.8) is taken from the image captions at lines 79-81 and is not stated by the quoted sentence. Inferred
+      and merged.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-further-reading
+  claim_en: The article lists two books on psychotronic or psychic warfare (Vinokurov and Gurtovaya; Ebon 1983) and four DOIs
+    as 'very fresh studies' without saying what they show.
+  claim_ru: Статья перечисляет две книги о психотронной (парапсихической) войне (Винокуров и Гуртовая; Эбон, 1983) и четыре
+    DOI как «совсем свежие исследования», не говоря, что они показывают.
+  type: review-statement
+  polarity: positive
+  scope_en: No claim is attached to the four DOIs; their findings are not stated.
+  scope_ru: К четырём DOI не привязано утверждения; их результаты не изложены.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: vinokurov-gurtovaya-psychotronic-war
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:85
+    quote: Information about the study
+    relation: supports
+  - source: ebon-1983-psychic-warfare
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:93
+    quote: Psychic warfare
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim covers four DOIs listed as "very fresh studies" (lines 99-104) but the quotes are at lines 85 and 93
+      and do not state it; merged statements.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-not-science-fiction
+  claim_en: The article says psychokinetic abilities have long ceased to be science fiction and have been studied by serious
+    R&D institutions for years.
+  claim_ru: Статья говорит, что психокинетические способности давно перестали быть фантастикой и годами изучаются серьёзными
+    R&D-институтами.
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:108
+    quote: have long ceased to be science fiction
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type opinion makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-ions-diploma-monroe-darpa
+  claim_en: The article says IONS leads this field in the USA with serious scientific publications, that a diploma it awards
+    allows holding government positions, and that the Monroe Institute collaborates with DARPA and the US Department of Defense;
+    no publication or contract is cited.
+  claim_ru: Статья говорит, что IONS лидирует в этой области в США с серьёзными научными публикациями, его диплом позволяет
+    занимать государственные должности, а Институт Монро сотрудничает с DARPA и Минобороны США; публикации и контракты не
+    названы.
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ions-and-monroe-institute
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:108
+    quote: leads in this field, with very serious scientific publications
+    relation: supports
+  - source: ions-and-monroe-institute
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:108
+    quote: Upon completion, a diploma is awarded, which allows for holding government positions, among others.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '"Upon completion, a diploma is awarded" has no stated subject; attributing it to IONS is an inference. Three statements
+      merged.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-magic-as-psionics-provided
+  claim_en: 'The article classes magic, witchcraft and extrasensory perception as special cases of psionic or psychokinetic
+    abilities and states a condition: provided such abilities actually exist in people.'
+  claim_ru: 'Статья относит магию, колдовство и экстрасенсорное восприятие к частным случаям псионических или психокинетических
+    способностей и ставит условие: при условии, что такие способности действительно существуют у людей.'
+  type: definition
+  polarity: positive
+  scope_en: 'A self-limiting condition: the existence of the abilities is not asserted by this sentence.'
+  scope_ru: 'Самоограничивающее условие: это предложение не утверждает существование способностей.'
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:108
+    quote: (provided that such abilities actually exist in people)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: 'None: a definitional classification with a stated condition. The record is wrong only if the text does
+    not say this.'
+  falsifiable_by_ru: 'Нет: определительная классификация с заявленным условием. Запись неверна, лишь если текста нет.'
+  alternatives_en:
+  - Magic, witchcraft and ESP may name different practices that are not one set of abilities.
+  alternatives_ru:
+  - Магия, колдовство и экстрасенсорика могут обозначать разные практики, а не один набор способностей.
+  assumptions_en:
+  - The condition "if such abilities actually exist" is taken as the author's own.
+  assumptions_ru:
+  - Условие «если такие способности существуют» принято как оговорка автора.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-stance-ignorance-uninitiated
+  claim_en: 'The article attributes disbelief in these phenomena to ignorance: those who do not follow the field and are not
+    ''initiated'' fail to understand that magic and extrasensory perception are cases of psionic abilities.'
+  claim_ru: 'Статья объясняет неверие в эти явления невежеством: те, кто не следит за областью и не «посвящён», не понимают,
+    что магия и экстрасенсорика — частные случаи псионики.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: Protects the thesis from sceptics by assigning their doubt to lack of initiation.
+  scope_ru: Защищает тезис от скептиков, относя их сомнения к отсутствию посвящения.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:108
+    quote: Due to ignorance, those who do not follow and are not initiated do not understand that phenomena such as
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: 'None: the stance explains disbelief by ignorance and is not testable. The record is wrong only if the
+    text does not say this.'
+  falsifiable_by_ru: 'Нет: позиция объясняет неверие невежеством и не проверяема. Запись неверна, лишь если текста нет.'
+  alternatives_en:
+  - Disbelief can come from lack of replicable evidence rather than ignorance.
+  alternatives_ru:
+  - Неверие может происходить из отсутствия воспроизводимых доказательств, а не из невежества.
+  assumptions_en:
+  - The author sees "initiation" as the way to understand the phenomena.
+  assumptions_ru:
+  - Автор считает «посвящённость» путём к пониманию явлений.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-state-informal-system
+  claim_en: The article asserts that state bodies turning to people with such abilities is a norm and de facto, structured
+    into an informal system within governmental, law-enforcement and military structures.
+  claim_ru: Статья утверждает, что обращение государственных органов к людям с такими способностями — норма и факт, оформленный
+    в неформальную систему в государственных, правоохранительных и военных структурах.
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:110
+    quote: are not just a norm and a situation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-agents-informal-employees
+  claim_en: The author says he repeatedly met cases where clairvoyants were treated as informal employees of the Ministry
+    of Internal Affairs and other structures and paid as 'agents', since no staff unit exists.
+  claim_ru: Автор говорит, что неоднократно встречал случаи, когда ясновидящие оформлялись неформальными сотрудниками МВД
+    и иных структур и оплачивались как «агенты», поскольку штатной единицы нет.
+  type: personal-account
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:115
+    quote: I have repeatedly encountered situations of formalizing
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-allison-4000-cases
+  claim_en: The article says a 1993 Law and Order piece (NCJ 144859, Rachlin) records that one named psychic helped police
+    in more than 4000 investigations and received letters from agencies; no outcome rate is given.
+  claim_ru: 'Статья говорит, что материал Law and Order 1993 г. (NCJ 144859, Rachlin) сообщает: одна названная экстрасенс
+    помогла полиции более чем в 4000 расследований и получала письма от ведомств; доли успешных случаев нет.'
+  type: observation
+  polarity: positive
+  scope_en: Number of cases of involvement, not number of solved cases.
+  scope_ru: Число случаев участия, а не число раскрытых дел.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ojp-ncj-144859-psychics-police
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:140
+    quote: helped the police in more than
+    relation: supports
+  - source: ojp-ncj-144859-psychics-police
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:120
+    quote: information about an official document is located
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The OJP abstract (NCJ 144859) not saying this would show the article's retelling wrong.
+  falsifiable_by_ru: Аннотация OJP (NCJ 144859), не говорящая этого, показала бы пересказ статьи неверным.
+  alternatives_en:
+  - A count of "investigations helped" does not say how often the help was real; the abstract gives no outcome rate.
+  alternatives_ru:
+  - Число «расследований с помощью» не говорит, как часто помощь была реальной; в аннотации нет доли успехов.
+  assumptions_en:
+  - The OJP abstract is read as printed in the article; it was not opened.
+  assumptions_ru:
+  - Аннотация OJP принята так, как напечатана в статье; не открывалась.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-allison-place-inconsistency
+  claim_en: The same person's home town is spelled differently in the caption ('Natley') and in the body text ('Natalie').
+  claim_ru: Родной город одной и той же персоны написан по-разному в подписи («Natley») и в тексте («Natalie»).
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:118
+    quote: Dorothy Allison from Natley
+    relation: supports
+  - source: self
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:140
+    quote: Natalie
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-always-part-of-society
+  claim_en: The article states that psychokinesis or psionics has been and always will be an integral part of social life.
+  claim_ru: Статья утверждает, что психокинез или псионика всегда были и будут неотъемлемой частью общественной жизни.
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:144
+    quote: has been and always will be an integral part of our social life in modern society
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-market-billions
+  claim_en: The article says a market of magic services is a functioning structure with billions in turnover and cites lenta.ru
+    that Russians spend 30 billion dollars on sorcerers and psychics, a figure it calls comparable to some countries' budgets.
+  claim_ru: 'Статья говорит, что рынок магических услуг — действующая структура с оборотом в миллиарды, и ссылается на lenta.ru:
+    россияне тратят 30 млрд долларов на колдунов и экстрасенсов; цифру автор называет сопоставимой с бюджетами некоторых стран.'
+  type: observation
+  polarity: positive
+  scope_en: Market size of paid services is not evidence that the abilities exist.
+  scope_ru: Размер рынка платных услуг не свидетельствует о существовании способностей.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: lenta-2013-30-billion
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:145
+    quote: truly functioning socio-economic structure with billions in turnover
+    relation: supports
+  - source: lenta-2013-30-billion
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:145
+    quote: These figures are comparable to the budgets of some countries.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A different figure in the lenta.ru report would show the claim wrong.
+  falsifiable_by_ru: Иная цифра в материале lenta.ru показала бы утверждение неверным.
+  alternatives_en:
+  - The 30 billion figure may count all spending on esoteric services, not psychokinetic abilities; and may not mean a real
+    turnover.
+  alternatives_ru:
+  - Цифра в 30 миллиардов может включать любые траты на эзотерические услуги, а не психокинез, и не обязательно означает реальный
+    оборот.
+  assumptions_en:
+  - The article's "Market" is the market of magic services, linked to the author's market piece.
+  assumptions_ru:
+  - «Рынок» в статье — рынок магических услуг, со ссылкой на материал автора о рынке.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-moscow-registry-proposal
+  claim_en: The article says Moscow officials proposed identifying 'magician-swindlers' for a registry and creating a professional
+    association for psychics not caught in deception, citing Izvestia.
+  claim_ru: Статья сообщает, что в Москве предложили выявлять «магов-мошенников» для реестра и создать профессиональную ассоциацию
+    для тех экстрасенсов, кого не поймали на обмане (со ссылкой на «Известия»).
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: izvestia-psychic-registry
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:145
+    quote: they proposed identifying
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-deputies-legalisation
+  claim_en: The article says that on several occasions regional and federal deputies tried to bring 'psychokinetics' out of
+    the shadows.
+  claim_ru: Статья говорит, что несколько раз региональные и федеральные депутаты пытались вывести «психокинетиков» из тени.
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: news-deputies-psychics-legal
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:146
+    quote: Several times
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The text says "Psychokinetics" tried to emerge from the shadows and lists the deputies "in particular"; the claim
+      reverses the agent (deputies tried to bring them out). Inferred.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-dreaming-develops-pk
+  claim_en: The article claims that a large layer of psychokinetic abilities develops through mastering the 'Art of Dreaming',
+    a technology of fully controllable conscious dream space, and that this state is used to train psychokinetic skills.
+  claim_ru: Статья утверждает, что большой пласт психокинетических способностей развивается через освоение «Искусства сновидения»
+    — технологии полностью управляемого осознанного пространства сна, и что это состояние используется для тренировки психокинетических
+    навыков.
+  type: hypothesis
+  polarity: positive
+  scope_en: '''Our team''s research'' is unreferenced; no data.'
+  scope_ru: «Исследования нашей команды» без ссылки; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:150
+    quote: The amazing fact of the research conducted by our team is that a huge layer of
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Controlled trial in which matched participants with and without Art-of-Dreaming training are tested on
+    a pre-registered, blinded psychokinetic task; no group difference would count against the claim.
+  falsifiable_by_ru: Контролируемое испытание, где подобранные участники с обучением «Искусству сновидения» и без него проходят
+    предварительно зарегистрированное слепое психокинетическое задание; отсутствие различий говорило бы против утверждения.
+  alternatives_en:
+  - Training raises expectancy, attention or suggestibility rather than any new ability.
+  - Reported gains reflect selection of motivated students.
+  alternatives_ru:
+  - Обучение повышает ожидания, внимание или внушаемость, а не создаёт новую способность.
+  - Улучшения отражают отбор мотивированных учеников.
+  assumptions_en:
+  - Psychokinetic abilities exist and are measurable.
+  - Dream practice is the causal step.
+  assumptions_ru:
+  - Психокинетические способности существуют и измеримы.
+  - Практика сновидений — причинное звено.
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim merges line 150 (abilities develop through Art of Dreaming) with line 156 ("This state is used for training");
+      the second part is not in the evidence quote. [assemble] evidence_level E1 → E0: type hypothesis makes no empirical
+      claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-rem-single-network
+  claim_en: The article states that during REM sleep the active right hemispheres and subcortical regions of all sleeping
+    people are united through biological communication systems into one network, a 'biological mainframe' called the dream
+    space.
+  claim_ru: Статья утверждает, что в фазе быстрого сна активные правые полушария и подкорковые области всех спящих объединяются
+    через системы биологической связи в одну сеть — «биологический мейнфрейм», называемый пространством сна.
+  type: mechanism
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:150
+    quote: are united through biological communication systems into a single network
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Simultaneous recordings of sleepers in REM sleep showing no shared signal or coupling between their brains
+    beyond chance would show the claim wrong.
+  falsifiable_by_ru: Одновременные записи спящих в REM-фазе, не показывающие общего сигнала или связи их мозга сверх случайной,
+    показали бы, что утверждение неверно.
+  alternatives_en:
+  - Dream similarities between people come from shared culture, expectation and memory, not from a physical network.
+  alternatives_ru:
+  - Сходство сновидений у людей объясняется общей культурой, ожиданиями и памятью, а не физической сетью.
+  assumptions_en:
+  - A biological communication channel between brains exists and can operate during sleep.
+  - The author’s own account of dream experience is taken as data.
+  assumptions_ru:
+  - Биологический канал связи между мозгами существует и может работать во сне.
+  - Собственный рассказ автора о сновидениях принят за данные.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-pk-dream-space-not-virtual
+  claim_en: The article says the dream space may be called a virtual environment but that this is incorrect, it is not virtual,
+    and refers to the author's course fragment for the explanation.
+  claim_ru: Статья говорит, что пространство сна можно назвать виртуальной средой, но это неверно, оно не виртуально, и отсылает
+    к фрагменту курса автора за объяснением.
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: asrp-what-are-dreams-fragment
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:156
+    quote: although this would be incorrect,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312

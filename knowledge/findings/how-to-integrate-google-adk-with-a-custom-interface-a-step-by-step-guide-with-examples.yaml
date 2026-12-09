@@ -1,0 +1,1416 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-adk-ui-author-role
+  claim_en: The author presents himself as a developer with 10 years of experience, co-founder and CTO of the research project
+    Advanced Scientific Research Projects.
+  claim_ru: Автор представляется как разработчик с 10-летним опытом, сооснователь и CTO исследовательского проекта Advanced
+    Scientific Research Projects.
+  type: personal-account
+  polarity: positive
+  scope_en: Self-description; public author role.
+  scope_ru: Самоописание; публичная роль автора.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:2
+    quote: I’m a developer with 10 years of experience
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-task-origin
+  claim_en: The author was tasked with building a custom interactive agent with a custom UI that could be integrated into
+    the project's existing infrastructure.
+  claim_ru: Автору поручили создать собственного интерактивного агента с собственным интерфейсом, встраиваемого в существующую
+    инфраструктуру проекта.
+  type: personal-account
+  polarity: positive
+  scope_en: Which ASRP project or product is meant is not stated.
+  scope_ru: Какой именно проект или продукт ASRP имеется в виду, не указано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:4
+    quote: Recently, I was tasked with building a custom interactive agent with a custom UI
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-little-public-guidance
+  claim_en: The author found that there is very little documentation or public guidance on integrating Google ADK into real-world
+    interfaces.
+  claim_ru: Автор обнаружил, что документации и публичных руководств по интеграции Google ADK в реальные интерфейсы очень
+    мало.
+  type: observation
+  polarity: positive
+  scope_en: Based on the author's research and talks, no survey of documentation shown.
+  scope_ru: На основе поисков и разговоров автора; обзора документации не показано.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:4
+    quote: there is very little documentation or public guidance on how to integrate
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A reproduction of the described step or setup, or the product documentation, contradicting the statement;
+    or the quoted passage being absent from the document.
+  falsifiable_by_ru: Воспроизведение описанного шага или настройки либо документация продукта, противоречащие утверждению;
+    либо отсутствие процитированного места в документе.
+  alternatives_en:
+  - The author may be generalising from one setup, one product version or one point in time.
+  alternatives_ru:
+  - Автор может обобщать по одной конфигурации, одной версии продукта или одному моменту времени.
+  assumptions_en:
+  - The document text is the author's own and reflects the state of things at its date.
+  assumptions_ru:
+  - Текст документа принадлежит самому автору и отражает положение дел на дату публикации.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-discussions-with-engineers
+  claim_en: The author discussed the topic with other engineers.
+  claim_ru: Автор обсуждал тему с другими инженерами.
+  type: personal-account
+  polarity: positive
+  scope_en: The named private person is described by role only.
+  scope_ru: Названный частный человек описан только ролью.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: engineer-discussions
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:4
+    quote: had discussions with other engineers
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim says the talks happened 'before writing'; the text only says the author, once tasked, researched and
+      talked with engineers, and says nothing about writing. The identifying employer detail was also removed from the claim.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-adk-definition-and-launch
+  claim_en: Google Agent Development Kit (ADK) is an open-source toolkit introduced by Google on April 9, 2025.
+  claim_ru: Google Agent Development Kit (ADK) — открытый набор инструментов, представленный Google 9 апреля 2025 года.
+  type: definition
+  polarity: positive
+  scope_en: Date given without a reference.
+  scope_ru: Дата дана без ссылки.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: adk-launch-claim
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:8
+    quote: is an open-source toolkit introduced by Google on April 9, 2025.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-adk-capabilities
+  claim_en: ADK is designed for building LLM agents that hold conversations, invoke external functions, manage internal state,
+    connect to documents and perform complex reasoning, locally or in the cloud with minimal code.
+  claim_ru: ADK создан для построения LLM-агентов, которые ведут диалог, вызывают внешние функции, хранят внутреннее состояние,
+    работают с документами и сложными рассуждениями, локально или в облаке и с минимумом кода.
+  type: definition
+  polarity: positive
+  scope_en: Feature summary, no link.
+  scope_ru: Краткое описание возможностей, без ссылки.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:8
+    quote: designed for building LLM agents capable of holding conversations, invoking external functions, managing internal
+      state
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-adk-young-and-limited
+  claim_en: The author admits ADK is relatively new and has some technical limitations, though it is rapidly evolving.
+  claim_ru: Автор признаёт, что ADK относительно нов и имеет технические ограничения, хотя быстро развивается.
+  type: opinion
+  polarity: negative
+  scope_en: Limitations are not listed.
+  scope_ru: Ограничения не перечислены.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:10
+    quote: Despite being relatively new and having some technical limitations, ADK is rapidly evolving.
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-simple-agent-minimal-code
+  claim_en: 'A basic ADK agent needs very little code: name, model, instruction, description and a tool such as google_search;
+    the author says even someone with little programming experience can build a first agent.'
+  claim_ru: 'Базовый агент на ADK требует очень мало кода: имя, модель, инструкция, описание и инструмент вроде google_search;
+    по словам автора, первого агента может собрать даже малоопытный программист.'
+  type: method
+  polarity: positive
+  scope_en: Example uses model gemini-2.0-flash; the author says to substitute a preferred Gemini model.
+  scope_ru: В примере модель gemini-2.0-flash; автор советует подставить предпочтительную модель Gemini.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: adk-python
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:23
+    quote: root_agent = Agent(
+    relation: supports
+  - source: adk-python
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:28
+    quote: tools=[google_search]
+    relation: supports
+  - source: adk-python
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:14
+    quote: most basic use cases require very little code
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-adk-samples-recommended
+  claim_en: For more advanced starts the author recommends the official adk-samples repository with working templates, including
+    function calls, reasoning chains, internal state and built-in tests.
+  claim_ru: 'Для более сложного старта автор рекомендует официальный репозиторий adk-samples с рабочими шаблонами: вызовы
+    функций, цепочки рассуждений, внутреннее состояние, встроенные тесты.'
+  type: method
+  polarity: positive
+  scope_en: Repository content as described by the article.
+  scope_ru: Содержание репозитория по описанию статьи.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: adk-samples
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:34
+    quote: where you’ll find working templates, including agents with function calls, reasoning chains, internal state, and
+      built-in tests.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-adk-web-local-ui
+  claim_en: Running the command adk web starts a ready-to-use local web chat interface for the agent, with no additional code
+    or infrastructure setup.
+  claim_ru: Команда adk web запускает готовый локальный веб-чат с агентом без дополнительного кода и настройки инфраструктуры.
+  type: method
+  polarity: positive
+  scope_en: Local development use only.
+  scope_ru: Только локальная разработка.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: adk-python
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:36
+    quote: 'To launch the agent, simply run the command:'
+    relation: supports
+  - source: adk-python
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:42
+    quote: Everything runs locally — no additional code or infrastructure setup required.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-sessions-and-state
+  claim_en: 'On the first message in adk web ADK automatically creates a unique session; inside it the agent keeps internal
+    state: message history, reasoning steps, invoked functions and events, and generated artifacts.'
+  claim_ru: 'При первом сообщении в adk web ADK автоматически создаёт уникальную сессию; внутри неё агент хранит состояние:
+    историю сообщений, шаги рассуждений, вызванные функции и события, созданные артефакты.'
+  type: definition
+  polarity: positive
+  scope_en: Describes adk web behaviour as observed by the author.
+  scope_ru: Описывает поведение adk web по наблюдениям автора.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:46
+    quote: Google ADK automatically creates a unique session for the ongoing dialogue.
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:52
+    quote: message history,
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:53
+    quote: reasoning steps and intermediate thoughts,
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:54
+    quote: a list of invoked functions and events,
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:55
+    quote: artifacts (if generated by the agent).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-fastapi-server-custom-ui
+  claim_en: Google ADK runs a full FastAPI server that adk web itself uses, so a custom UI with its own authentication, logic
+    and experience can use the same API methods.
+  claim_ru: Google ADK запускает полноценный FastAPI-сервер, которым пользуется и adk web, поэтому собственный интерфейс со
+    своей аутентификацией и логикой может использовать те же методы API.
+  type: method
+  polarity: positive
+  scope_en: Author's inference from experiments with adk web, then confirmed by running the API server.
+  scope_ru: Вывод автора из экспериментов с adk web, затем подтверждён запуском API-сервера.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:68
+    quote: The answer is yes.
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:68
+    quote: This means you can build your own UI
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:68
+    quote: using the same set of API methods.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None for the claim itself (normative or descriptive of the author's practice); the record would be wrong
+    if the quoted passage were absent or said otherwise.
+  falsifiable_by_ru: Для самого утверждения - нет (оно нормативное или описывает практику автора); запись была бы неверной,
+    если бы процитированного места не было или оно говорило иное.
+  alternatives_en:
+  - The author may be generalising from one setup, one product version or one point in time.
+  alternatives_ru:
+  - Автор может обобщать по одной конфигурации, одной версии продукта или одному моменту времени.
+  assumptions_en:
+  - The document text is the author's own and reflects the state of things at its date.
+  assumptions_ru:
+  - Текст документа принадлежит самому автору и отражает положение дел на дату публикации.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-api-server-command-port
+  claim_en: The command adk api_server starts a local FastAPI server on port 8000 whose API documentation is at /docs.
+  claim_ru: Команда adk api_server запускает локальный FastAPI-сервер на порту 8000, документация API доступна по адресу /docs.
+  type: method
+  polarity: positive
+  scope_en: Console log shown as evidence of the author's local run.
+  scope_ru: Консольный лог показан как свидетельство локального запуска автора.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:70
+    quote: 'To launch the ADK API, just run the following command:'
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:82
+    quote: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:85
+    quote: 'And you can access the Google ADK API documentation at:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-api-server-endpoints
+  claim_en: The ADK API server exposes endpoints for single-turn queries (POST /run), streaming responses via SSE (GET /run_sse),
+    session management (POST /sessions), built-in evaluations (POST /evals) and artifacts (GET /artifacts).
+  claim_ru: API-сервер ADK предоставляет эндпоинты для одиночных запросов (POST /run), потоковых ответов по SSE (GET /run_sse),
+    управления сессиями (POST /sessions), встроенных оценок (POST /evals) и артефактов (GET /artifacts).
+  type: definition
+  polarity: positive
+  scope_en: List as read from the generated docs page.
+  scope_ru: Список считан со страницы сгенерированной документации.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:91
+    quote: for single-turn agent queries;
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:92
+    quote: for streaming responses (SSE);
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:93
+    quote: for managing user sessions;
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:94
+    quote: for launching built-in evaluation routines;
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:95
+    quote: for accessing artifacts created by the agent.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-production-needs-external-deploy
+  claim_en: Local experiments work well, but moving to production requires deploying the agent somewhere reliably reachable
+    from outside, independent of the local machine.
+  claim_ru: Локальные эксперименты работают хорошо, но для продакшена агента нужно развернуть там, где он надёжно доступен
+    снаружи и не зависит от локальной машины.
+  type: opinion
+  polarity: positive
+  scope_en: Motivation for the deployment section.
+  scope_ru: Мотивация для раздела о развёртывании.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:99
+    quote: Everything works well in local experiments.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-three-deployment-options
+  claim_en: 'Google offers three official deployment options, each requiring the agent to be packaged as a container: Vertex
+    AI Agent Engine (fully managed), Cloud Run (lightweight container runtime) and custom infrastructure (Docker, GKE or on-premise).'
+  claim_ru: 'Google предлагает три официальных варианта развёртывания, каждый требует упаковать агента в контейнер: Vertex
+    AI Agent Engine (полностью управляемый), Cloud Run (лёгкий запуск контейнеров) и собственная инфраструктура (Docker, GKE
+    или on-premise).'
+  type: definition
+  polarity: positive
+  scope_en: Linked deployment documentation at line 136, not opened.
+  scope_ru: Документация по развёртыванию связана в строке 136, не открывалась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: adk-deploy-docs
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:103
+    quote: Google offers three official deployment options
+    relation: supports
+  - source: adk-deploy-docs
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:105
+    quote: a fully managed solution from Google Cloud;
+    relation: supports
+  - source: adk-deploy-docs
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:106
+    quote: a lightweight way to run containers in the cloud;
+    relation: supports
+  - source: adk-deploy-docs
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:107
+    quote: self-managed deployment using Docker, GKE, or on-premise solutions.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-author-chose-agent-engine
+  claim_en: The author chose Vertex AI Agent Engine, a fully managed platform for deploying LLM agents in production, so as
+    not to worry about infrastructure, networking, load balancing or authentication.
+  claim_ru: Автор выбрал Vertex AI Agent Engine — полностью управляемую платформу для развёртывания LLM-агентов в продакшене,
+    чтобы не заниматься инфраструктурой, сетью, балансировкой и аутентификацией.
+  type: personal-account
+  polarity: positive
+  scope_en: Choice made for the author's own project; alternatives not benchmarked.
+  scope_ru: Выбор для проекта автора; альтернативы не сравнивались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: agent-engine-docs
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:111
+    quote: Of the three options, I chose
+    relation: supports
+  - source: agent-engine-docs
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:111
+    quote: a fully managed platform built specifically for deploying LLM agents in production
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-deploy-single-command
+  claim_en: An ADK agent is deployed to Agent Engine with a single call (agent_engines.create with requirements and extra
+    packages), and Agent Engine creates the container, launches the server and provides an endpoint.
+  claim_ru: Агент ADK разворачивается в Agent Engine одним вызовом (agent_engines.create с requirements и extra_packages);
+    Agent Engine сам создаёт контейнер, запускает сервер и выдаёт эндпоинт.
+  type: method
+  polarity: positive
+  scope_en: Code is shown, no run log.
+  scope_ru: Код показан, лога запуска нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:122
+    quote: 'You can deploy it with a single command:'
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:125
+    quote: remote_app = agent_engines.create(
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:132
+    quote: Agent Engine automatically creates the container, launches the server, and provides an endpoint
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-agent-engine-minimises-overhead
+  claim_en: Compared with Cloud Run or custom infrastructure, Agent Engine minimises engineering overhead and speeds up development,
+    and can be extended with own authentication, logging or analytics.
+  claim_ru: По сравнению с Cloud Run и особенно с собственной инфраструктурой Agent Engine снижает инженерные затраты и ускоряет
+    разработку; при необходимости его можно расширить своей аутентификацией, логированием и аналитикой.
+  type: opinion
+  polarity: positive
+  scope_en: Comparison without measurement.
+  scope_ru: Сравнение без измерений.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:134
+    quote: Compared to Cloud Run or especially Custom Infrastructure, Agent Engine minimizes engineering overhead
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-agent-engine-api-differs-from-adk-api
+  claim_en: After deployment to Agent Engine one no longer calls the Google ADK API directly but a separate Agent Engine API
+    built on ADK, with differences in format, routes and capabilities.
+  claim_ru: После развёртывания в Agent Engine вызывают уже не API Google ADK напрямую, а отдельный Agent Engine API поверх
+    ADK; форматы, маршруты и возможности различаются.
+  type: definition
+  polarity: positive
+  scope_en: Differences are not enumerated.
+  scope_ru: Различия не перечислены.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: agent-engine-docs
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:140
+    quote: you no longer interact directly with the Google ADK API
+    relation: supports
+  - source: agent-engine-docs
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:142
+    quote: there are differences in format, routes, and capabilities that are important to understand.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The named source (official documentation or the cited page) states something that contradicts what the
+    document attributes to it; or the quoted passage is absent from the document.
+  falsifiable_by_ru: Названный источник (официальная документация или указанная страница) говорит иное, чем приписывает ему
+    документ; либо процитированного места в документе нет.
+  alternatives_en:
+  - The author may be generalising from one setup, one product version or one point in time.
+  alternatives_ru:
+  - Автор может обобщать по одной конфигурации, одной версии продукта или одному моменту времени.
+  assumptions_en:
+  - The document text is the author's own and reflects the state of things at its date.
+  assumptions_ru:
+  - Текст документа принадлежит самому автору и отражает положение дел на дату публикации.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-agent-engine-methods
+  claim_en: Agent Engine offers session methods (create_session, get_session, list_sessions, delete_session) and interaction
+    methods (stream_query, async_stream_query, streaming_agent_run_with_events returning step-by-step events).
+  claim_ru: Agent Engine предоставляет методы сессий (create_session, get_session, list_sessions, delete_session) и методы
+    взаимодействия (stream_query, async_stream_query, streaming_agent_run_with_events с пошаговыми событиями).
+  type: definition
+  polarity: positive
+  scope_en: Method list; official documentation is linked at line 161-162.
+  scope_ru: Список методов; официальная документация связана в строках 161–162.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: agent-engine-docs
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:148
+    quote: creates a new session
+    relation: supports
+  - source: agent-engine-docs
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:150
+    quote: lists all user sessions
+    relation: supports
+  - source: agent-engine-docs
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:155
+    quote: the primary method for interactive communication with the agent
+    relation: supports
+  - source: agent-engine-docs
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:157
+    quote: an advanced endpoint that returns step-by-step events
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-three-integration-architectures
+  claim_en: 'Three architectures for connecting an agent to a product are compared: frontend directly to LLM (fast but insecure),
+    a proxy backend (more control, needs streaming proxy and state sync) and a shared database (simple state access but race-condition
+    and consistency risks).'
+  claim_ru: 'Сравниваются три архитектуры подключения агента к продукту: фронтенд напрямую к LLM (быстро, но небезопасно),
+    прокси-бэкенд (больше контроля, нужны прокси потока и синхронизация состояния) и общая база данных (простой доступ к состоянию,
+    но риски гонок и согласованности).'
+  type: opinion
+  polarity: positive
+  scope_en: Author says he explored several approaches; no tests or numbers.
+  scope_ru: Автор пишет, что пробовал несколько подходов; тестов и чисел нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:171
+    quote: 'Simple and fast, but insecure: you’d have to give the agent access to your database and internal APIs'
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:173
+    quote: 'Provides more control: you can log messages, filter responses, and implement authorization.'
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:175
+    quote: Simplifies state access, but introduces risks around race conditions, data consistency, and long-term support.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type opinion makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-author-chose-proxy-backend
+  claim_en: In the author's project a proxy backend authenticates users, filters or enriches responses, logs data and requests
+    session state from the model.
+  claim_ru: В проекте автора прокси-бэкенд аутентифицирует пользователей, фильтрует и обогащает ответы, пишет логи и запрашивает
+    у модели состояние сессии.
+  type: personal-account
+  polarity: positive
+  scope_en: Describes one production design; not evaluated against others.
+  scope_ru: Описан один рабочий дизайн; с другими не сравнивался.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:177
+    quote: All of these approaches are valid, especially if you have the experience and resources
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:179
+    quote: authenticates users,
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:182
+    quote: requests session state from the model to understand what’s going on inside.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A reproduction of the described step or setup, or the product documentation, contradicting the statement;
+    or the quoted passage being absent from the document.
+  falsifiable_by_ru: Воспроизведение описанного шага или настройки либо документация продукта, противоречащие утверждению;
+    либо отсутствие процитированного места в документе.
+  alternatives_en:
+  - The author may be generalising from one setup, one product version or one point in time.
+  alternatives_ru:
+  - Автор может обобщать по одной конфигурации, одной версии продукта или одному моменту времени.
+  assumptions_en:
+  - The document text is the author's own and reflects the state of things at its date.
+  assumptions_ru:
+  - Текст документа принадлежит самому автору и отражает положение дел на дату публикации.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-proxy-workflow-six-steps
+  claim_en: 'The proxy workflow has six steps: the frontend sends a message to the backend, the backend forwards it to the
+    LLM (query or stream_query), the LLM updates the session state and responds, the backend fetches the session state by
+    session_id, and the result goes to the frontend.'
+  claim_ru: 'Процесс через прокси состоит из шести шагов: фронтенд шлёт сообщение бэкенду, бэкенд передаёт его LLM (query
+    или stream_query), LLM обновляет состояние сессии и отвечает, бэкенд получает состояние по session_id, результат уходит
+    фронтенду.'
+  type: method
+  polarity: positive
+  scope_en: Sequence as written; see diagram image at line 193.
+  scope_ru: Последовательность как написано; схема — изображение в строке 193.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:186
+    quote: The frontend sends a message to the backend.
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:190
+    quote: The backend fetches the session state using
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-streaming-must-be-proxied
+  claim_en: 'The only caveat of the proxy design is streaming: stream_query must be proxied through WebSocket or SSE so the
+    response arrives in real time.'
+  claim_ru: 'Единственная оговорка прокси-схемы — потоковая передача: stream_query нужно проксировать через WebSocket или
+    SSE, чтобы ответ приходил в реальном времени.'
+  type: method
+  polarity: positive
+  scope_en: Self-limiting caveat.
+  scope_ru: Самоограничивающая оговорка.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:195
+    quote: so that the response arrives in real time.
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-callbacks-update-state
+  claim_en: 'ADK provides a callback mechanism: functions triggered automatically after a response is generated or a tool
+    is executed, which can be used to update session state during the conversation.'
+  claim_ru: 'ADK предоставляет механизм колбэков: функции, автоматически вызываемые после генерации ответа или выполнения
+    инструмента; с их помощью состояние сессии обновляется по ходу диалога.'
+  type: method
+  polarity: positive
+  scope_en: The text says the callback is attached with after_model_callback, but the shown code has no line that registers
+    it.
+  scope_ru: Текст говорит, что колбэк подключается через after_model_callback, но в показанном коде строки с регистрацией
+    нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: adk-callbacks-docs
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:201
+    quote: functions that are triggered automatically after a response is generated or a tool is executed.
+    relation: supports
+  - source: adk-callbacks-docs
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:209
+    quote: 'def memorize_list(key: str, value: str, tool_context: ToolContext) -> dict:'
+    relation: supports
+  - source: adk-callbacks-docs
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:221
+    quote: 'def save_to_state(callback_context: CallbackContext, llm_response: LlmResponse) -> Optional[LlmResponse]:'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The named source (official documentation or the cited page) states something that contradicts what the
+    document attributes to it; or the quoted passage is absent from the document.
+  falsifiable_by_ru: Названный источник (официальная документация или указанная страница) говорит иное, чем приписывает ему
+    документ; либо процитированного места в документе нет.
+  alternatives_en:
+  - The author may be generalising from one setup, one product version or one point in time.
+  alternatives_ru:
+  - Автор может обобщать по одной конфигурации, одной версии продукта или одному моменту времени.
+  assumptions_en:
+  - The document text is the author's own and reflects the state of things at its date.
+  assumptions_ru:
+  - Текст документа принадлежит самому автору и отражает положение дел на дату публикации.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-memory-aware-agent
+  claim_en: 'With a state-saving callback the agent becomes memory-aware: it knows which step the user is on, what is done
+    and what to do next, and the controllable memory can adapt behaviour and serve later analysis or training.'
+  claim_ru: 'С колбэком, сохраняющим состояние, агент становится «осведомлённым о памяти»: знает, на каком шаге пользователь,
+    что сделано и что дальше; управляемую память можно использовать для адаптации поведения, анализа и обучения.'
+  type: opinion
+  polarity: positive
+  scope_en: Claimed benefit, no demo of adaptation.
+  scope_ru: Заявленная польза, демонстрации адаптации нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:225
+    quote: it knows which step the user is on, what has already been completed, and what to do next.
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:227
+    quote: you gain controllable memory that can be used both to adapt the agent’s behavior and for later analysis or training.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-what-to-remember-is-business-logic
+  claim_en: What the agent should remember and why is no longer a question of code but of business logic and product goals.
+  claim_ru: Что именно агент должен помнить и зачем — уже вопрос не кода, а бизнес-логики и целей продукта.
+  type: opinion
+  polarity: positive
+  scope_en: Author's remark.
+  scope_ru: Замечание автора.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:237
+    quote: And that’s no longer a question of code, but of business logic and product goals.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-rest-endpoint-two-modes
+  claim_en: A deployed Agent Engine agent is reachable through a REST endpoint of the form .../reasoningEngines/RESOURCE_ID:MODE
+    with two modes, query and streamQuery.
+  claim_ru: Развёрнутый в Agent Engine агент доступен через REST-эндпоинт вида .../reasoningEngines/RESOURCE_ID:MODE с двумя
+    режимами — query и streamQuery.
+  type: definition
+  polarity: positive
+  scope_en: URL pattern is a template.
+  scope_ru: URL — шаблон.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: agent-engine-docs
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:244
+    quote: reasoningEngines/RESOURCE_ID:MODE
+    relation: supports
+  - source: agent-engine-docs
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:247
+    quote: 'The API provides two interaction modes:'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-create-session-with-initial-state
+  claim_en: A session with a predefined state is created in query mode with classMethod create_session; the id field of the
+    response is the session ID.
+  claim_ru: Сессию с заранее заданным состоянием создают в режиме query с classMethod create_session; поле id в ответе — идентификатор
+    сессии.
+  type: method
+  polarity: positive
+  scope_en: Example request and response with placeholder values.
+  scope_ru: Пример запроса и ответа с условными значениями.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:248
+    quote: 'to initialize a session with a predefined state:'
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:253
+    quote: '"classMethod": "create_session",'
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:287
+    quote: field represents the session ID.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-streamquery-and-get-session-inspect-state
+  claim_en: Messages are sent in streamQuery mode, and get_session in query mode returns the session state, letting one inspect
+    what happens inside the LLM and how it evolves.
+  claim_ru: Сообщения отправляют в режиме streamQuery, а get_session в режиме query возвращает состояние сессии, позволяя
+    видеть, что происходит внутри LLM и как оно меняется.
+  type: method
+  polarity: positive
+  scope_en: Sample responses are illustrative, not captured logs.
+  scope_ru: Примеры ответов иллюстративные, не реальные логи.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:288
+    quote: Once the session is created, we can send a message using the
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:328
+    quote: to inspect what’s happening inside the LLM and how it’s evolving over time.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-send-update-retrieve-enables-memory-agents
+  claim_en: With message sending, state updates and state retrieval in place, one can build memory-aware agents that track
+    progress and context dynamically.
+  claim_ru: Когда есть отправка сообщений, обновление и чтение состояния, можно строить агентов с памятью, отслеживающих прогресс
+    и контекст.
+  type: opinion
+  polarity: positive
+  scope_en: Conclusion of the walkthrough.
+  scope_ru: Вывод пошагового описания.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:390
+    quote: This opens the door to building memory-aware agents that track progress and context dynamically.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type opinion makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-adk-ui-conclusion-flexible-architecture
+  claim_en: The author concludes that integrating ADK and Vertex AI Agent Engine gives a flexible, scalable architecture where
+    state, callbacks and a backend let you manage memory, monitor sessions and tailor interaction, and that the LLM interface
+    is the beginning, not the end, of a product architecture.
+  claim_ru: 'Автор заключает, что интеграция ADK и Vertex AI Agent Engine даёт гибкую масштабируемую архитектуру: состояние,
+    колбэки и бэкенд позволяют управлять памятью, мониторить сессии и подстраивать взаимодействие; интерфейс LLM — начало,
+    а не конец архитектуры продукта.'
+  type: opinion
+  polarity: positive
+  scope_en: Concluding claim; no outcomes of the author's own deployment are reported.
+  scope_ru: Итоговое утверждение; результатов собственного развёртывания не приводится.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:399
+    quote: 'With the help of state, callbacks, and a thoughtful backend structure, you can:'
+    relation: supports
+  - source: self
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:409
+    quote: It’s the beginning of a new branch in your product’s architecture.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None for the claim itself (normative or descriptive of the author's practice); the record would be wrong
+    if the quoted passage were absent or said otherwise.
+  falsifiable_by_ru: Для самого утверждения - нет (оно нормативное или описывает практику автора); запись была бы неверной,
+    если бы процитированного места не было или оно говорило иное.
+  alternatives_en:
+  - The author may be generalising from one setup, one product version or one point in time.
+  alternatives_ru:
+  - Автор может обобщать по одной конфигурации, одной версии продукта или одному моменту времени.
+  assumptions_en:
+  - The document text is the author's own and reflects the state of things at its date.
+  assumptions_ru:
+  - Текст документа принадлежит самому автору и отражает положение дел на дату публикации.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304

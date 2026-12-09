@@ -1,0 +1,116 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-for-the-chosen-ones-part-two
+  title_en: '"For the chosen ones" or does "Magic" really exist — part two'
+  title_ru: «Для избранных» или существует ли «Магия» на самом деле — часть вторая
+  genre: opinion
+  topic: magic-and-artifacts
+  author_en: Lord Denis Banchenko (printed at lines 113, 281)
+  series:
+    id: for-the-chosen-ones
+    part: 2
+    of: 2
+  thesis_en: 'Magic exists, and doubt about it is no argument: nobody has seen it directly, just as nobody has seen electricity
+    or radio waves, only their effects; people reject it from ignorance and fear, as doctors once rejected Semmelweis, and
+    there are too few real Magi who can teach it as a science and build the Machines and Artifacts it needs.'
+  thesis_ru: 'Магия существует, и сомнение — не довод: напрямую её никто не видел, как никто не видел электричество и радиоволны,
+    только их действие; её отвергают из невежества и страха, как врачи отвергли Земмельвейса, а настоящих Магов, способных
+    преподавать её как науку и строить нужные Машины и Артефакты, слишком мало.'
+  rests_on:
+  - finding: f-chosen2-world-surrounded-by-magic
+    relation: supports
+  - finding: f-chosen2-magic-seen-only-through-derivatives
+    relation: supports
+  - finding: f-chosen2-tarot-is-precise-technology
+    relation: supports
+  - finding: f-chosen2-radio-waves-analogy
+    relation: supports
+  - finding: f-chosen2-magic-definition
+    relation: supports
+  - finding: f-chosen2-few-real-magi
+    relation: supports
+  - finding: f-chosen2-magi-must-build-machines-and-artifacts
+    relation: supports
+  - finding: f-chosen2-semmelweis-rejection-story
+    relation: supports
+  - finding: f-chosen2-monkey-world-same-as-middle-ages
+    relation: supports
+  source_base_en: Argument by analogy in the author's voice (electricity, radio waves, radiation) and by one retold history
+    (Semmelweis, no source). Evidence offered for the existence of Magic is a list of 35 dated links to the author's own tarot
+    posts, not shown or checked here, and a closing quotation from Castaneda. Part one is said to hold the detailed argument.
+  source_base_ru: Рассуждение по аналогии от лица автора (электричество, радиоволны, радиация) и одна пересказанная история
+    (Земмельвейс, без источника). В пользу существования Магии приведён список из 35 датированных ссылок на собственные посты
+    автора о Таро, которые здесь не показаны и не проверены, и завершающая цитата из Кастанеды. Подробное рассуждение отнесено
+    к части первой.
+  shielding_en: Disbelief is put down to ignorance, fear and lower caste, and belief is declared irrelevant to Magic, so doubt
+    is not allowed to count as evidence against it.
+  shielding_ru: Неверие объяснено невежеством, страхом и низкой кастой, а вера объявлена не относящейся к Магии, поэтому сомнение
+    не может считаться доводом против неё.
+  links_internal:
+  - document: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one
+    relation: part_of_series
+    note_en: Continues part one, which the text says explains in detail why Magic exists (lines 3, 19-21).
+    evidence: content.ru.md:19
+    note_ru: Продолжает часть первую, которая, по тексту, подробно объясняет существование Магии (строки 3, 19-21).
+  - document: documents/does-magic-exist
+    relation: repeats_idea
+    note_en: Same question and same theme; not cited here.
+    evidence: thematic
+    note_ru: Тот же вопрос и та же тема; здесь не цитируется.
+  - document: documents/know-your-caste
+    relation: related
+    note_en: Mentions the lower Castes at line 123-131 and promotes the same tarot book and Udemy course.
+    evidence: content.ru.md:123
+    note_ru: Упоминает низшие Касты (строки 123-131) и рекламирует ту же книгу по Таро и курс Udemy.
+  - document: documents/philosophy-and-the-secret-meaning-donation
+    relation: related
+    note_en: Line 285 sends the reader to a post on the philosophy of donation; same subject as this document, but the link
+      target is not printed, so a textual link is not shown.
+    evidence: thematic
+    note_ru: Строка 285 отсылает к посту о философии донейшна; тема та же, адрес ссылки в документе не подтверждён.
+  - document: documents/market-of-magical-forms-objects-and-technologies
+    relation: related
+    note_en: Line 141 refers to a post on market problems and pricing of such services; possibly the same subject, not confirmed.
+    evidence: thematic
+    note_ru: Строка 141 отсылает к посту о проблемах рынка и ценообразования таких услуг; возможно, та же тема.
+  links_research: []
+  links_other_hubs:
+  - target: 'book: A short course on fortune-telling with Tarot cards for beginners (Litres)'
+    relation: promotes
+    note_en: Line 275.
+    note_ru: Строка 275.
+  - target: 'course: Udemy course by the author (link only)'
+    relation: promotes
+    note_en: Line 279.
+    note_ru: Строка 279.
+  - target: request for donations to the author
+    relation: promotes
+    note_en: Line 285.
+    note_ru: Строка 285.
+  open_questions_en:
+  - What do the 35 listed tarot posts contain and were their forecasts later checked? The article shows none of it.
+  - Who is the author as printed? The line "Лорд Денис Банченко" stands in the definition (line 113) and "Банченко Денис"
+    at line 281.
+  - Semmelweis facts (birth place and year, the sevenfold drop, the asylum story) are retold without a source; check against
+    a biography before any reuse.
+  - Which documentary on Chernobyl is meant at line 121?
+  - Do other documents of this corner (for example does-magic-exist) carry an English text of this article? No EN text exists
+    in this folder.
+  path: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+  open_questions_ru:
+  - Что содержат 35 перечисленных постов о Таро и проверялись ли их прогнозы позже? Статья ничего из этого не показывает.
+  - Кто автор в печатном виде? Строка «Лорд Денис Банченко» стоит в определении (строка 113), «Банченко Денис» — в строке
+    281.
+  - Факты о Земмельвейсе (место и год рождения, падение смертности в 7 раз, история с психбольницей) пересказаны без источника;
+    перед использованием сверить с биографией.
+  - Какой документальный фильм о Чернобыле имеется в виду в строке 121?
+  - Другие документы уголка (например does-magic-exist) могут содержать английский текст этой статьи; в этой папке английского
+    текста нет.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] open question ''No EN text exists, only content.ru.md; all quotes are RU.'' dropped: it had no RU twin
+      and the next question says the same (no EN text in this folder).'

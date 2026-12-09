@@ -1,0 +1,120 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0603v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids
+  sha256: null
+- path: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms
+  sha256: null
+- path: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai
+  sha256: null
+- path: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization
+  sha256: null
+- path: documents/communication-protocols-the-language-of-electronic-devices
+  sha256: null
+outputs:
+- path: knowledge/findings/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids.yaml
+  sha256: null
+- path: knowledge/findings/bits-and-bytes-demystified-understanding-how-digital-information-forms.yaml
+  sha256: null
+- path: knowledge/findings/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai.yaml
+  sha256: null
+- path: knowledge/findings/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization.yaml
+  sha256: null
+- path: knowledge/findings/communication-protocols-the-language-of-electronic-devices.yaml
+  sha256: null
+counts:
+  findings_checked: 95
+  passed: 81
+  failed: 14
+  promoted_core: 35
+  sources_added: 0
+  links_removed: 2
+documents:
+- path: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids
+  findings_checked: 26
+  passed: 20
+  failed: 6
+  failed_ids:
+  - f-neuro-organoid-thesis-biohybrid
+  - f-neuro-organoid-scar-effects
+  - f-neuro-organoid-micromotion-trauma
+  - f-neuro-organoid-neuropixels-months
+  - f-neuro-organoid-dbs-side-effects
+  - f-neuro-organoid-limits-of-evidence
+  promoted_core: 8
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Six findings failed: one overstated thesis claim, three where the sentence carries no citation of its own (or
+    merges cited and uncited text) and the source attribution is an inference, one with a self evidence item under study-text,
+    one writer inference. Findings cited by author and year stay study-text with named or unresolved sources (seven in-text
+    citations are not in the reference list). Own-text findings that rested on the writer''s author-reasoning and figure sources
+    now rest on self. Thesis softened to the article''s own ''may lie'' wording because the strong ''should move'' claim only
+    existed in the failed finding. Opinions about brain evolution and quantum-like transmission are recorded as what the document
+    says, not as established science.'
+- path: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms
+  findings_checked: 10
+  passed: 10
+  failed: 0
+  failed_ids: []
+  promoted_core: 6
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'All findings pass: textbook definitions retold from the unnamed video marked [1]; quotes stand at their locators
+    (some are fragments split by markdown bold, the claim is stated in the same sentence). The conclusion carries a [1] marker
+    and became study-text with the video source; the credit line is own-text/self and proven. Link note to the protocols article
+    corrected (it speaks of bits, not bytes). Open: who made the video.'
+- path: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai
+  findings_checked: 20
+  passed: 18
+  failed: 2
+  failed_ids:
+  - f-resume-trpc-coupling-limit
+  - f-resume-trpc-zod-form-data-validation
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Two findings failed (coupling-limit: quote is the author''s own words but attributed to the Directus blog; zod-form-data:
+    claim merges lines 7 and 31). Own-text findings that cited tool sources (libraries, Vertex AI) now rest on self: the author
+    describes his own build, he does not retell those sources. The repository evidence was dropped from the built-matcher
+    finding because it does not support the claim. Two internal link notes rewritten (no same-author claim can be shown).
+    Thesis unchanged: coupling is carried by the tradeoffs-for-demo finding.'
+- path: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization
+  findings_checked: 27
+  passed: 24
+  failed: 3
+  failed_ids:
+  - f-appstore-nlp-fetcher-limits
+  - f-appstore-nlp-preprocessing-facts
+  - f-appstore-nlp-future-work
+  promoted_core: 8
+  sources_added: 0
+  links_removed: 1
+  notes_en: 'Three findings failed (two wrongly based own-data for method descriptions, one with an inferred limit). Own-text
+    findings that cited tool or ASRP-study sources (gfs-correlation-idea, gfs-scale-up, VADER, TF-IDF, stack) now rest on
+    self: the author states his own design or idea and retells no result of those sources; only gfs-motivation stays study-text
+    on the ASRP study (asrp_affiliated yes). Removed the research link to c-gfs-no-forecast-accuracy-shown: the article makes
+    no forecast-accuracy claim. The remaining GFS link stays same_topic. Percentages of issue categories sum to 165; recorded
+    as an open question.'
+- path: documents/communication-protocols-the-language-of-electronic-devices
+  findings_checked: 12
+  passed: 9
+  failed: 3
+  failed_ids:
+  - f-comm-proto-serial-protocols-list
+  - f-comm-proto-serial-one-bit-per-clock
+  - f-comm-proto-scope-limit
+  promoted_core: 4
+  sources_added: 0
+  links_removed: 1
+  notes_en: 'Three findings failed: two merge a [1]-marked statement with unmarked author text (serial protocols list; one
+    bit per clock pulse vs parallel), one is a writer inference (scope limit). Own-text findings that cited the invented ''author-explanation''
+    source now rest on self (that source stays only on the failed finding). Removed the RS-latch link (neighbouring index
+    in a topic list is not a thematic link). Thesis trimmed to drop the failed one-bit-per-clock clause; publisher_affiliation
+    of the unresolved source set to unknown.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

@@ -1,0 +1,85 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-how-i-found-my-way-home-part-two
+  title_en: How I found my way home or events that change us forever - part two
+  title_ru: Как я нашел дорогу домой или события, которые меняют нас навсегда - часть вторая
+  genre: memoir
+  topic: memoir-and-reflections
+  author_en: Denis Yurievich Banchenko (named in the photo credit at line 70)
+  series:
+    id: how-i-found-my-way-home
+    part: 2
+    of: 10
+  thesis_en: The first deliberate radio message into space was the 1962 Soviet message "Peace, Lenin, USSR", not Arecibo,
+    and the idea of such contact has a Russian-Finnish precursor in Edvard Neovius's 1876 book.
+  thesis_ru: Первым целенаправленным радиопосланием в космос было советское послание 1962 года «Мир, Ленин, СССР», а не Аресибо,
+    а у идеи такого контакта есть российско-финляндский предшественник — книга Эдварда Неовиуса 1876 года.
+  rests_on:
+  - finding: f-hm2-first-deliberate-message
+    relation: supports
+  - finding: f-hm2-transmission-dates
+    relation: supports
+  - finding: f-hm2-rzhiga-proposal
+    relation: supports
+  - finding: f-hm2-precursor-not-contact
+    relation: supports
+  - finding: f-hm2-arecibo-misattribution
+    relation: supports
+  - finding: f-hm2-neovius-book-1876
+    relation: supports
+  - finding: f-hm2-neovius-book-content
+    relation: supports
+  - finding: f-hm2-gindilis-on-neovius
+    relation: supports
+  - finding: f-hm2-lehti-paper
+    relation: supports
+  source_base_en: A history-of-science retelling that leans mostly on linked Wikipedia pages, a library catalogue record,
+    a peer-reviewed paper by Raimo Lehti and a statement of astrophysicist Lev Gindilis; nearly every fact has a link, but
+    none was opened by this run. The author adds opinions (Soviet leadership, why Arecibo is credited). The part contains
+    no personal memoir; the only personal element is the photo credit. The text disagrees with itself about the number of
+    copies of the book and about paper versus digital.
+  source_base_ru: Историческое изложение, опирающееся в основном на ссылки на Википедию, каталожную запись библиотеки, рецензируемую
+    статью Раймо Лехти и высказывание астрофизика Льва Гиндилиса; почти у каждого факта есть ссылка, но этот прогон их не
+    открывал. Автор добавляет мнения (лидерство СССР, почему приписывают Аресибо). Личных воспоминаний в этой части нет, только
+    подпись к фото. Текст противоречит себе о числе экземпляров книги и о бумажной и цифровой версии.
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one
+    relation: part_of_series
+    note_en: Navigation link "Beginning" points to part one.
+    note_ru: Ссылка «Beginning» ведёт к первой части.
+    evidence: content.en.md:55
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three
+    relation: part_of_series
+    note_en: Navigation link "Continuation (Part Three)".
+    note_ru: Ссылка «Continuation (Part Three)».
+    evidence: content.en.md:59
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four
+    relation: part_of_series
+    note_en: Navigation link "Continuation (Part Four)".
+    note_ru: Ссылка «Continuation (Part Four)».
+    evidence: content.en.md:60
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - Which of the linked pages say what the article attributes to them (none was opened)?
+  - Does the book exist in one copy or several, and is there a digital version?
+  - Is the "Pluton" antenna photo of 2009 related to the 1962 transmission equipment (ADU-1000)?
+  - The text does not state how this history ties to the author's own story ("how I found my way home"); that link may be
+    in part one.
+  open_questions_ru:
+  - Говорят ли связанные страницы то, что им приписывает статья (ни одна не открывалась)?
+  - Существует ли книга в одном экземпляре или нескольких, есть ли цифровая версия?
+  - Связано ли фото антенны «Плутон» 2009 года с оборудованием передачи 1962 года (АДУ-1000)?
+  - Текст не говорит, как эта история связана с личной историей автора («как я нашёл дорогу домой»); связь может быть в первой
+    части.
+  path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0504
+  author_ru: Денис Юрьевич Банченко (назван в подписи к фото, строка 70)

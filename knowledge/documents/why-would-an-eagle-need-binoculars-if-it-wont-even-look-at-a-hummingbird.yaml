@@ -1,0 +1,120 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-eagle-binoculars-caste-brain-structure
+  path: documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird
+  title_en: Why would an eagle need binoculars if it won't even look at a hummingbird, or how official science has approached
+    'Caste'
+  title_ru: Зачем орлу бинокль, если он даже колибри не замечает, или как официальная наука подошла к пониманию «Касты»
+  genre: opinion
+  topic: ai-and-software
+  thesis_en: People differ from birth in brain structure so strongly (Saveliev's fortyfold variation, retold) that the article
+    treats them as different species or 'Castes'; from this, plus the Magic ideas of Assembly Point, Defilement and Frequency
+    Beating, it concludes that relationships across Castes cannot be equal or healthy, and that Mages see structures directly
+    without instruments.
+  thesis_ru: Люди от рождения различаются строением мозга настолько сильно (по пересказу — до сорока раз у Савельева), что
+    статья считает их разными видами, или «Кастами»; отсюда и из идей Магии о Точке Сборки, Осквернении и Биении частот она
+    заключает, что отношения между Кастами не могут быть равными и здоровыми, а Маги видят структуры напрямую без приборов.
+  rests_on:
+  - finding: f-eagle-saveliev-fortyfold
+    relation: supports
+  - finding: f-eagle-species-level-difference
+    relation: hypothesis_source
+  - finding: f-eagle-brain-differs-by-caste
+    relation: hypothesis_source
+  - finding: f-eagle-caste-physiology-nourishment
+    relation: hypothesis_source
+  - finding: f-eagle-cross-caste-understanding-impossible
+    relation: hypothesis_source
+  - finding: f-eagle-defilement-energy-loss
+    relation: hypothesis_source
+  - finding: f-eagle-frequency-beating-conflicts
+    relation: hypothesis_source
+  - finding: f-eagle-lower-caste-energy-consumer
+    relation: hypothesis_source
+  - finding: f-eagle-mages-see-without-instruments
+    relation: hypothesis_source
+  - finding: f-eagle-science-veils-caste
+    relation: qualifies
+  - finding: f-eagle-postmortem-only
+    relation: qualifies
+  source_base_en: The one outside empirical anchor is a retold video of a Russian neuroscientist (variation up to fortyfold),
+    cited by link and name but not opened and not given with any paper. Brain-energy figures and the '10 % legend' are stated
+    as common knowledge. The Caste mechanisms rest on the author's own Magic theory (Assembly Point, Defilement, Frequency
+    Beating), defined in his other material, and on his earlier articles and courses; no data, measurement or study is shown.
+    Illustrations are a biblical story and two documentaries. The text admits that the structural claims cannot yet be checked
+    in living people, and shields the thesis by saying official science speaks only in a veiled way.
+  source_base_ru: Единственная внешняя эмпирическая опора — пересказ видео российского нейроучёного (вариативность до сорока
+    раз), данный ссылкой и именем, но не открывавшийся и без статьи. Цифры энергопотребления мозга и «легенда о 10 %» поданы
+    как общеизвестное. Механизмы Каст опираются на собственную теорию Магии автора (Точка Сборки, Осквернение, Биение частот),
+    определённую в его других материалах, и на его прежние статьи и курсы; данных, измерений и исследований не показано. Иллюстрации
+    — библейский сюжет и два документальных фильма. Текст признаёт, что структурные утверждения пока нельзя проверить у живых
+    людей, и защищает тезис словами о том, что официальная наука говорит лишь завуалированно.
+  author_en: Lord Denis Banchenko
+  series: null
+  shielding_en: Says official science presents the difference only in a very indirect and veiled way, so absence of open scientific
+    statements is not counted against the thesis.
+  shielding_ru: Говорит, что официальная наука подаёт различие лишь очень косвенно и завуалированно, поэтому отсутствие открытых
+    научных утверждений не считается доводом против тезиса.
+  links_internal:
+  - document: documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong
+    relation: cites
+    note_en: Named as the first earlier article on Castes.
+    evidence: content.en.md:141
+    note_ru: Названа как первая из прежних статей о Кастах.
+  - document: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes
+    relation: cites
+    note_en: Named as the second earlier article on Castes.
+    evidence: content.en.md:143
+    note_ru: Названа как вторая из прежних статей о Кастах.
+  - document: documents/know-your-caste
+    relation: cites
+    note_en: Service for identifying one's Caste, described there.
+    evidence: content.en.md:147
+    note_ru: Сервис определения «Касты», описанный в той статье.
+  links_research: []
+  links_other_hubs:
+  - target: 'course: Tarot | Tarot | Tarochi (Tarot as a Science), Udemy'
+    relation: promotes
+    note_en: Postscript recommends it for learning to determine Caste.
+    note_ru: Постскриптум рекомендует его для умения определять «Касту».
+  - target: 'course: Fundamentals of Extrasensory Perception (in person or live video; Moscow seminar)'
+    relation: promotes
+    note_en: Second course recommended in the postscript.
+    note_ru: Второй курс, рекомендованный в постскриптуме.
+  - target: 'book: Short course on Tarot card reading for beginners'
+    relation: promotes
+    note_en: Self-study route recommended in the postscript.
+    note_ru: Путь самостоятельного изучения, рекомендованный в постскриптуме.
+  - target: 'media: eleven-part interview cycle ''Castes'' with a psychologist'
+    relation: promotes
+    note_en: Embedded videos, Parts I-XI.
+    note_ru: Встроенные видео, части I–XI.
+  - target: 'person: Natalya Dyomkina (public figure, documentary subject)'
+    relation: mentions
+    note_en: Named as an example of a high-Caste Healer Mage.
+    note_ru: Назван как пример человека высокой «Касты» по специализации «Маги-Целители».
+  open_questions_en:
+  - Which publication or lecture of Saveliev contains the 'fortyfold' figure, and what exactly was counted (present or missing
+    fields and subfields)?
+  - How is 'Caste' operationalised, and does the 'Know your Caste' service give a reproducible result?
+  - The article calls Caste differences both species-level (ape vs human) and, in the last lines, differences 'of races';
+    the term needs a definition.
+  - The article treats a Third-Caste person's mental speed as exceeding quality; the criterion is not given.
+  - 'Ethics: statements that some groups are ''doomed'' in relationships and compare to animals; for the owner, not for the
+    corner.'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+  author_ru: Лорд Денис Банченко
+  open_questions_ru:
+  - В какой публикации или лекции Савельева содержится цифра «в сорок раз» и что именно считалось (наличие или отсутствие
+    полей и подполей)?
+  - Как операционализируется «Каста» и даёт ли сервис «Знай свою Касту» воспроизводимый результат?
+  - Статья называет различия Каст то видовыми (обезьяна против человека), то в последних строках различиями «рас»; термин
+    нужно определить.
+  - Статья считает, что скорость мыслительных процессов у человека «Третьей Касты» превосходит их качество; критерий не приведён.
+  - 'Этика: утверждения, что некоторые группы «обречены» в отношениях, и сравнения с животными; решение за владельцем, не
+    за уголком.'
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'

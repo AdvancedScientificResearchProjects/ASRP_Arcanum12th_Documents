@@ -1,0 +1,1305 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-qnx-autopilot-demands
+  claim_en: The article opens by saying modern autopilot systems in automotive and other industries demand high software performance
+    and reliability and often run on NVIDIA-based computing platforms under the QNX real-time OS.
+  claim_ru: Статья начинает с утверждения, что современные системы автопилота в автомобильной и других отраслях предъявляют
+    высокие требования к производительности и надёжности ПО и часто работают на платформах NVIDIA под ОС реального времени
+    QNX.
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:3
+    quote: Modern autopilot systems in automotive and other industries impose high demands on the performance and reliability
+      of software.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds a second statement (autopilot systems often run on NVIDIA-based platforms under QNX) that the quoted
+      sentence does not contain.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-qnx-definition
+  claim_en: QNX is defined as a real-time operating system widely used in mission-critical systems needing reliability, safety
+    and minimal latency, certified for automotive, aerospace and defense use; its microkernel architecture is later cited
+    as why it became the standard.
+  claim_ru: QNX определён как операционная система реального времени, широко используемая в критичных системах, где нужны
+    надёжность, безопасность и минимальная задержка; сертифицирована для автомобильной, аэрокосмической и оборонной отраслей;
+    позже её микроядерная архитектура названа причиной стандарта.
+  type: definition
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qnx-profiling-literature-implicit
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:5
+    quote: is a real-time operating system (RTOS) that is widely used in mission-critical systems where high reliability,
+      safety, and minimal latency are required
+    relation: supports
+  - source: qnx-profiling-literature-implicit
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:5
+    quote: It is certified for use in the automotive, aerospace, and defense industries.
+    relation: supports
+  - source: qnx-profiling-literature-implicit
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:17
+    quote: thanks to its microkernel architecture and certified reliability, has become the standard for mission-critical
+      applications
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A QNX document stating that QNX is not a real-time OS or has no safety certification would show the statement
+    wrong.
+  falsifiable_by_ru: Документ QNX, где сказано, что QNX не является ОСРВ или не имеет сертификации безопасности, показал бы
+    утверждение неверным.
+  alternatives_en:
+  - The wording is vendor-style marketing; certification applies to specific QNX versions and products, not to every use.
+  alternatives_ru:
+  - Формулировка в стиле маркетинга вендора; сертификация относится к конкретным версиям и продуктам QNX, а не к любому применению.
+  assumptions_en:
+  - Certification and wide use are taken from general knowledge; the text gives no certificate.
+  assumptions_ru:
+  - Сертификация и широкое применение взяты из общих знаний; сертификат в тексте не приведён.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-lockheed-qnx
+  claim_en: The article says Lockheed Martin is among industry leaders using QNX, citing a QNX press release (defense and
+    aviation systems, including unmanned aerial vehicles and onboard electronics); it later repeats this with a QNX defense
+    PDF.
+  claim_ru: Статья говорит, что Lockheed Martin — среди лидеров, использующих QNX, со ссылкой на пресс-релиз QNX (оборонные
+    и авиационные системы, включая БПЛА и бортовую электронику); позже повторяет это со ссылкой на PDF QNX Defense.
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qnx-press-lockheed
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:5
+    quote: which is confirmed by official sources
+    relation: supports
+  - source: qnx-vendor-pages
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:19
+    quote: in aviation and defense projects to ensure stable operation of onboard electronics and navigation systems
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-amentum-no-confirmation
+  claim_en: The article states that there is no direct official confirmation that QNX is used in projects of Amentum (a Lockheed
+    Martin partner); it supports the plausibility only by industry job postings that mention QNX.
+  claim_ru: Статья признаёт, что прямого официального подтверждения использования QNX в проектах Amentum (партнёра Lockheed
+    Martin) нет; правдоподобие подкрепляется лишь вакансиями отрасли с упоминанием QNX.
+  type: observation
+  polarity: negative
+  scope_en: Self-limiting statement; the article keeps Amentum in the text despite the missing confirmation.
+  scope_ru: Самоограничение; статья оставляет Amentum в тексте несмотря на отсутствие подтверждения.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: indeed-job-search
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:5
+    quote: there are no direct official confirmations of the use of QNX in Amentum projects
+    relation: supports
+  - source: indeed-job-search
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:5
+    quote: is currently actively discussed in the industry
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim says the plausibility is supported "only" by job postings; the text does not say this and the quoted
+      job-posting sentence does not state it. Inferred and merged.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-blackberry-nvidia-deal
+  claim_en: The article reports, with no official confirmation, that experts and analysts think a BlackBerry-NVIDIA partnership
+    or acquisition of QNX could strengthen NVIDIA in autonomous vehicles and AI, and that NVIDIA would then use QNX as the
+    base of its autopilot platforms.
+  claim_ru: Статья сообщает, без официального подтверждения, что эксперты и аналитики считают возможное партнёрство BlackBerry-NVIDIA
+    или покупку QNX усилением позиций NVIDIA в беспилотниках и ИИ, а NVIDIA тогда использовала бы QNX как основу автопилотных
+    платформ.
+  type: hypothesis
+  polarity: positive
+  scope_en: Speculation retold; the cited page is a blockchain-news site.
+  scope_ru: Пересказ предположений; источник — сайт блокчейн-новостей.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: blockchainreview-nvidia-qnx
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:7
+    quote: Although there are no official confirmations of the deal yet
+    relation: supports
+  - source: blockchainreview-nvidia-qnx
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:7
+    quote: the acquisition of QNX could strengthen NVIDIA's position in the field of autonomous vehicles and AI
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The final part (NVIDIA would plan to use QNX as the foundation of its autopilot platforms) is the article own conditional,
+      not attributed to the experts, and is not covered by the quotes.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-thor-integration
+  claim_en: The article states that QNX is already integrated into NVIDIA DRIVE AGX Thor, which it says meets ISO 26262 ASIL-D
+    and ISO 21434, and that Toyota, BMW, Mercedes-Benz and Volvo use QNX in their autonomous-driving platforms.
+  claim_ru: Статья утверждает, что QNX уже интегрирована в NVIDIA DRIVE AGX Thor, которая, по её словам, соответствует ISO
+    26262 ASIL-D и ISO 21434, и что Toyota, BMW, Mercedes-Benz и Volvo используют QNX в платформах автономного вождения.
+  type: observation
+  polarity: positive
+  scope_en: Retold from vendor and news pages; the pages were not opened; the claim about automakers' platforms is broader
+    than a Thor press release would show.
+  scope_ru: Пересказ страниц вендора и новостей; страницы не открывались; утверждение о платформах автопроизводителей шире,
+    чем покажет пресс-релиз о Thor.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: investing-blackberry-qnx-nvidia
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:11
+    quote: QNX is already integrated into NVIDIA DRIVE AGX Thor
+    relation: supports
+  - source: safety-standards-named
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:11
+    quote: compliance with strict industry safety standards (ISO 26262 ASIL-D, ISO 21434)
+    relation: supports
+  - source: blackberry-investor-press
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:11
+    quote: in their autonomous driving platforms
+    relation: supports
+  - source: automotiveworld-thor
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:25
+    quote: QNX is integrated into the autopilot platforms of leading automakers
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A statement by BlackBerry or NVIDIA that QNX is not part of DRIVE AGX Thor, or that the named automakers
+    do not use QNX in autonomy platforms, would show the claim wrong.
+  falsifiable_by_ru: Заявление BlackBerry или NVIDIA, что QNX не входит в DRIVE AGX Thor, или что названные автопроизводители
+    не используют QNX в платформах автономности, показало бы утверждение неверным.
+  alternatives_en:
+  - QNX may be used by those automakers in other systems (infotainment, instrument clusters) rather than in autonomous-driving
+    platforms.
+  alternatives_ru:
+  - Эти автопроизводители могут применять QNX в других системах (мультимедиа, приборная панель), а не в платформах автономного
+    вождения.
+  assumptions_en:
+  - The linked press pages say what the article says; they were not opened.
+  assumptions_ru:
+  - Связанные пресс-страницы говорят то же, что статья; они не открывались.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-qnx-integration-opportunity
+  claim_en: 'Opinion: QNX integration into the NVIDIA ecosystem opens opportunities for platforms combining GPUs, AI and a
+    certified RTOS; QNX is called a key element for AI and autonomous vehicles on NVIDIA technology.'
+  claim_ru: 'Мнение: интеграция QNX в экосистему NVIDIA открывает возможности для платформ, сочетающих GPU, ИИ и сертифицированную
+    ОСРВ; QNX названа ключевым элементом для ИИ и беспилотников на технологиях NVIDIA.'
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: investing-blackberry-qnx-nvidia
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:15
+    quote: The integration of QNX into the NVIDIA ecosystem opens up new opportunities
+    relation: supports
+  - source: investing-blackberry-qnx-nvidia
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:15
+    quote: a key element for the development of AI and autonomous vehicles
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-industry-uses-aviation
+  claim_en: The article says QNX is used in control systems of unmanned aerial vehicles, military and civilian, where low
+    latency and fault tolerance are required.
+  claim_ru: Статья говорит, что QNX используется в системах управления беспилотными летательными аппаратами, военными и гражданскими,
+    где нужны малая задержка и отказоустойчивость.
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qnx-vendor-pages
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:19
+    quote: QNX is used in the control systems of unmanned aerial vehicles (UAVs)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-industry-uses-robotics
+  claim_en: The article says QNX is the foundation of Boston Dynamics robots (Spot, Atlas); the supporting links are a robot-guide
+    page, a Reddit stock forum thread and a Hacker News thread, not a vendor or company statement.
+  claim_ru: Статья говорит, что QNX — основа роботов Boston Dynamics (Spot, Atlas); подтверждающие ссылки — страница справочника
+    по роботам, ветка форума акций на Reddit и ветка Hacker News, а не заявление вендора или компании.
+  type: observation
+  polarity: positive
+  scope_en: Source quality is weak (forum links).
+  scope_ru: Качество источников слабое (ссылки на форумы).
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: boston-dynamics-community-links
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:21
+    quote: QNX is the foundation for robots
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-industry-uses-medical
+  claim_en: The article says QNX is used in diagnostic and surgical robots, radiation therapy and lab automation, confirmed
+    by medical devices certified to ISO 13485 and IEC 62304.
+  claim_ru: Статья говорит, что QNX используется в диагностических и хирургических роботах, лучевой терапии и автоматизации
+    лабораторий, что подтверждается медицинскими изделиями, сертифицированными по ISO 13485 и IEC 62304.
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qnx-vendor-pages
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:23
+    quote: This is confirmed by the use of QNX in medical devices certified to standards
+    relation: supports
+  - source: safety-standards-named
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:23
+    quote: ISO 13485
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-seapi-purpose
+  claim_en: 'The stated purpose: to discuss IntelSEAPI for profiling autopilot programs on QNX, including technical details
+    of integration and strategic recommendations for BlackBerry and NVIDIA partners.'
+  claim_ru: 'Заявленная цель: рассмотреть IntelSEAPI для профилирования программ автопилота на QNX, включая технические детали
+    интеграции и стратегические рекомендации для партнёров BlackBerry и NVIDIA.'
+  type: definition
+  polarity: positive
+  scope_en: The text announces integration details but shows no port, build, run or trace from QNX.
+  scope_ru: Текст обещает детали интеграции, но не показывает порта, сборки, запуска или трассы на QNX.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:31
+    quote: This article discusses the use of the IntelSEAPI toolkit for profiling autopilot programs on the QNX platform
+    relation: supports
+  - source: self
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:31
+    quote: We will explore the technical details of integrating IntelSEAPI into the QNX environment
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: None as a fact; the record is wrong only if the article states another purpose. The text is a statement
+    of intent.
+  falsifiable_by_ru: Как факт — нет; запись неверна, лишь если статья называет другую цель. Текст — заявление о намерении.
+  alternatives_en:
+  - The article delivers mostly a feature list and general QNX background rather than integration details.
+  alternatives_ru:
+  - Статья в основном даёт перечень возможностей и общий фон о QNX, а не детали интеграции.
+  assumptions_en:
+  - The stated plan matches the sections that follow.
+  assumptions_ru:
+  - Заявленный план соответствует следующим разделам.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-seapi-definition
+  claim_en: IntelSEAPI (Intel Single Event API) is described as a cross-platform instrumentation library for fine profiling,
+    credited to its original developer, an Intel engineer also tied to VTune Profiler and Intel GPA, and usable on ARM platforms,
+    which the article calls relevant for QNX on NVIDIA devices.
+  claim_ru: IntelSEAPI (Intel Single Event API) описана как кроссплатформенная библиотека инструментирования для тонкого профилирования,
+    приписана её первому разработчику, инженеру Intel, связанному также с VTune Profiler и Intel GPA, и применима на ARM,
+    что статья считает значимым для QNX на устройствах NVIDIA.
+  type: definition
+  polarity: positive
+  scope_en: The author-credit sentence rests on a LinkedIn link; the claim 'relevant for QNX' is an inference, not a test.
+  scope_ru: Отнесение авторства опирается на ссылку LinkedIn; «актуально для QNX» — вывод, не проверка.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: intel-seapi-github
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:35
+    quote: is a cross-platform instrumentation library originally developed
+    relation: supports
+  - source: intel-seapi-github
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:35
+    quote: IntelSEAPI can also be used on platforms with ARM processors
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The IntelSEAPI repository describing itself otherwise, or showing no ARM support, would show the description
+    wrong.
+  falsifiable_by_ru: Репозиторий IntelSEAPI, описывающий себя иначе или не показывающий поддержки ARM, показал бы описание
+    неверным.
+  alternatives_en:
+  - The credit to a named original developer rests on a social-network link, not on repository history.
+  alternatives_ru:
+  - Указание создателя опирается на ссылку соцсети, а не на историю репозитория.
+  assumptions_en:
+  - The GitHub repository is the project the article means.
+  assumptions_ru:
+  - Репозиторий GitHub — тот проект, о котором говорит статья.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-seapi-low-overhead
+  claim_en: The article says ITT-based task markers have minimal impact on execution and that the library is designed for
+    minimal system impact, which matters under QNX real-time requirements; no overhead measurement is given.
+  claim_ru: Статья говорит, что маркеры на основе ITT минимально влияют на выполнение, а библиотека рассчитана на минимальное
+    влияние на систему, что важно для ограничений реального времени QNX; измерений накладных расходов нет.
+  type: observation
+  polarity: positive
+  scope_en: No measurement of overhead on QNX or any platform.
+  scope_ru: Нет замеров накладных расходов на QNX или другой платформе.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qnx-profiling-literature-implicit
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:39
+    quote: These markers minimally impact execution and are collected into a program execution trace.
+    relation: supports
+  - source: qnx-profiling-literature-implicit
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:43
+    quote: The library is designed for minimal impact on the system
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A measurement showing ITT task markers add noticeable run-time cost on QNX targets would show the statement
+    wrong.
+  falsifiable_by_ru: Измерение, показывающее заметные накладные расходы маркеров ITT на целях QNX, показало бы утверждение
+    неверным.
+  alternatives_en:
+  - Overhead depends on marker density and the collector; "minimal" is a design claim, not a measurement.
+  alternatives_ru:
+  - Накладные расходы зависят от плотности маркеров и сборщика; «минимальные» — проектное утверждение, не измерение.
+  assumptions_en:
+  - No overhead number is given; the claim rests on how the library is described.
+  assumptions_ru:
+  - Числа накладных расходов нет; утверждение опирается на описание библиотеки.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-seapi-memory-profiling
+  claim_en: The article says IntelSEAPI intercepts malloc/free calls, and a trace shows memory use by block size and unfreed
+    blocks that indicate leaks; the cited pages are QNX IDE documentation on memory-analysis tools.
+  claim_ru: Статья говорит, что IntelSEAPI перехватывает вызовы malloc/free, а трасса показывает использование памяти по размерам
+    блоков и неосвобождённые блоки как утечки; цитируемые страницы — документация QNX IDE по анализу памяти.
+  type: observation
+  polarity: positive
+  scope_en: The links point to QNX IDE memory tools, not to IntelSEAPI; whether SEAPI offers this on QNX is not shown.
+  scope_ru: Ссылки ведут на инструменты памяти QNX IDE, а не на IntelSEAPI; предоставляет ли SEAPI это на QNX, не показано.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qnx-ide-docs
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:47
+    quote: intercepts malloc/free calls and records
+    relation: supports
+  - source: qnx-ide-docs
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:47
+    quote: unfreed blocks at the end of the trace explicitly indicate memory leaks
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-tracelogger-combination
+  claim_en: 'Teaching: combine IntelSEAPI with QNX tracelogger, which collects kernel events (threads, interrupts, task switches)
+    into a .kev trace file, so developers see the autopilot software and the OS together.'
+  claim_ru: 'Обучение: сочетать IntelSEAPI с QNX tracelogger, который собирает события ядра (потоки, прерывания, переключения
+    задач) в файл трассы .kev, чтобы видеть программу автопилота и ОС вместе.'
+  type: teaching
+  polarity: positive
+  scope_en: Tracelogger facts come from QNX docs; the joint use with IntelSEAPI is the author's proposal, not demonstrated.
+  scope_ru: Факты о tracelogger — из документации QNX; совместное использование с IntelSEAPI — предложение автора, не продемонстрировано.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: qnx-ide-docs
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:51
+    quote: can be used together with the QNX system tracing mechanism (tracelogger utility)
+    relation: supports
+  - source: qnx-ide-docs
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:51
+    quote: saves them to a trace file (.kev)
+    relation: supports
+  - source: qnx-ide-docs
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:53
+    quote: developers gain a holistic view of the interaction between the autopilot software and the OS
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A QNX document showing tracelogger cannot be used with user-space instrumentation, or that SEAPI cannot
+    run on QNX, would show the advice wrong.
+  falsifiable_by_ru: Документ QNX, показывающий, что tracelogger нельзя применять вместе с пользовательской инструментацией
+    или что SEAPI не работает на QNX, показал бы совет неверным.
+  alternatives_en:
+  - QNX native tools (System Profiler) already combine kernel and application events, so the combination may be unnecessary.
+  alternatives_ru:
+  - Родные инструменты QNX (System Profiler) уже объединяют события ядра и приложения, так что сочетание может быть лишним.
+  assumptions_en:
+  - IntelSEAPI runs on QNX; the article shows no port or trace.
+  assumptions_ru:
+  - IntelSEAPI работает на QNX; статья не показывает ни порта, ни трассы.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-chrome-trace-format
+  claim_en: 'Teaching: IntelSEAPI traces can be saved in Chrome Trace (JSON) format and opened in chrome://tracing, or analysed
+    offline in the viewer shipped with IntelSEAPI.'
+  claim_ru: 'Обучение: трассы IntelSEAPI можно сохранять в формате Chrome Trace (JSON) и открывать в chrome://tracing или
+    анализировать офлайн во встроенном просмотрщике IntelSEAPI.'
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: qnx-profiling-literature-implicit
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:57
+    quote: Traces collected using IntelSEAPI are saved, for example, in Chrome Trace format (JSON)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-vtune-compatibility
+  claim_en: IntelSEAPI is based on the open ITT API, and VTune Profiler collects user events via ITT.
+  claim_ru: IntelSEAPI основана на открытом ITT API, а VTune Profiler собирает пользовательские события через ITT.
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: intel-vtune-itt-doc
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:61
+    quote: Intel VTune Profiler supports collecting user events via the ITT API
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-vtune-no-direct-load
+  claim_en: 'Limit stated by the article: traces in IntelSEAPI''s proprietary format cannot be loaded straight into the VTune
+    interface; use Chrome Trace viewing or the built-in viewer for offline analysis, VTune for online sessions.'
+  claim_ru: 'Ограничение, названное статьёй: трассы в собственном формате IntelSEAPI нельзя напрямую загрузить в интерфейс
+    VTune; для офлайн-анализа — просмотр Chrome Trace или встроенный viewer, VTune — для онлайн-сессий.'
+  type: observation
+  polarity: negative
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qnx-profiling-literature-implicit
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:63
+    quote: saved traces in IntelSEAPI's proprietary format cannot be directly loaded into the VTune interface
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-early-instrumentation
+  claim_en: 'Recommendation: enable IntelSEAPI instrumentation early in autopilot module development to find bottlenecks before
+    integration, and for CPU/GPU workloads synchronise the CPU profile with GPU telemetry from NVIDIA tools such as Nsight.'
+  claim_ru: 'Рекомендация: включать инструментирование IntelSEAPI на ранних этапах разработки модулей автопилота, чтобы найти
+    узкие места до интеграции, а для CPU/GPU-нагрузок синхронизировать профиль CPU с телеметрией GPU из инструментов NVIDIA,
+    например Nsight.'
+  type: teaching
+  polarity: positive
+  scope_en: Recommendation without a demonstration or case.
+  scope_ru: Рекомендация без демонстрации или примера.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: nvidia-nsight-named
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:69
+    quote: it is recommended to enable IntelSEAPI instrumentation at early stages of developing autopilot modules
+    relation: supports
+  - source: nvidia-nsight-named
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:69
+    quote: synchronize the profile with the GPU telemetry collected by NVIDIA tools (e.g., Nsight)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: None as a fact; the record is wrong only if the article does not make this recommendation. The advice
+    itself is normative.
+  falsifiable_by_ru: Как факт — нет; запись неверна, лишь если статья не даёт такой рекомендации. Сам совет нормативен.
+  alternatives_en:
+  - Late profiling or hardware tracing may suit some projects better than early source instrumentation.
+  alternatives_ru:
+  - Позднее профилирование или аппаратная трассировка могут подходить некоторым проектам лучше ранней инструментации исходников.
+  assumptions_en:
+  - Heterogeneous CPU/GPU autopilot code is the target case.
+  assumptions_ru:
+  - Целевой случай — гетерогенный код автопилота на CPU и GPU.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-integration-proposal
+  claim_en: 'Proposal: QNX and NVIDIA should cooperate on profiling, integrating ITT API and IntelSEAPI trace support into
+    QNX Momentics or NVIDIA Drive debug kits, and consider joint support of open profiling tools for cars, aviation, space,
+    marine, industrial and defense systems.'
+  claim_ru: 'Предложение: QNX и NVIDIA должны сотрудничать в профилировании, встроив поддержку ITT API и формата трасс IntelSEAPI
+    в QNX Momentics или отладочные наборы NVIDIA Drive, и рассмотреть совместную поддержку открытых инструментов профилирования
+    для автомобилей, авиации, космоса, флота, промышленности и обороны.'
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:71
+    quote: It could be proposed to integrate support for the ITT API and IntelSEAPI trace format directly into the QNX Momentics
+      toolkit or into NVIDIA Drive debug kits.
+    relation: supports
+  - source: self
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:73
+    quote: QNX and NVIDIA partners should consider the possibility joint support and development of open profiling tools
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-seapi-discontinued
+  claim_en: The article admits IntelSEAPI is officially discontinued by Intel but says it stays available and could be adapted
+    for the latest QNX and NVIDIA platforms including ARM64; no adaptation is shown.
+  claim_ru: Статья признаёт, что IntelSEAPI официально прекращена Intel, но остаётся доступной и может быть адаптирована под
+    новые платформы QNX и NVIDIA, включая ARM64; адаптация не показана.
+  type: observation
+  polarity: negative
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: qnx-profiling-literature-implicit
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:75
+    quote: although officially discontinued by Intel, remains available to the community and can be adapted
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A statement from Intel that the project is actively maintained would show the discontinuation claim wrong;
+    a successful port to current QNX/ARM64 would show the adaptation claim right.
+  falsifiable_by_ru: Заявление Intel, что проект активно поддерживается, показало бы утверждение о прекращении неверным; успешный
+    порт на текущий QNX/ARM64 подтвердил бы тезис об адаптации.
+  alternatives_en:
+  - The project may be inactive rather than officially discontinued; adaptation may need substantial work.
+  alternatives_ru:
+  - Проект может быть неактивен, а не официально прекращён; адаптация может потребовать значительной работы.
+  assumptions_en:
+  - Open-source availability makes adaptation possible; no adaptation is shown.
+  assumptions_ru:
+  - Открытость кода делает адаптацию возможной; адаптация не показана.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-uap-qnx-hypothesis
+  claim_en: Section 'QNX and UAV' says there is no official confirmation of QNX in reverse engineering of 'UAV (Unidentified
+    Aerial Phenomena)', but enthusiasts' discussions suggest QNX could theoretically control experimental or defense unmanned
+    vehicles with unusual characteristics.
+  claim_ru: Раздел «QNX and UAV» говорит, что официального подтверждения использования QNX в реверс-инжиниринге «UAV (Unidentified
+    Aerial Phenomena)» нет, но в обсуждениях энтузиастов QNX теоретически подходит для управления экспериментальными и оборонными
+    беспилотниками с необычными характеристиками.
+  type: hypothesis
+  polarity: positive
+  scope_en: Based on forum and blog discussions; no evidence for any such project.
+  scope_ru: Опирается на форумы и блоги; доказательств существования таких проектов нет.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: uap-forum-discussions
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:81
+    quote: QNX, due to its reliability and determinism, could theoretically be used in control systems for experimental or
+      defense unmanned vehicles
+    relation: supports
+  - source: uap-forum-discussions
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:83
+    quote: QNX could be one of the suitable platforms
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A documented, non-classified statement that QNX is not used, or any official project record showing which
+    operating system the vehicles studied under this label use, would settle or refute the idea; at present nothing is checkable.
+  falsifiable_by_ru: Задокументированное открытое заявление, что QNX там не используется, или официальная запись проекта об
+    ОС таких аппаратов решили бы вопрос; сейчас проверить нечего.
+  alternatives_en:
+  - Such systems, if they exist, run another real-time OS or custom software, or the phenomena are not engineered vehicles
+    at all.
+  alternatives_ru:
+  - Такие системы, если они есть, работают на другой ОСРВ или собственном ПО, либо явления вообще не являются созданными аппаратами.
+  assumptions_en:
+  - Reverse-engineered or experimental vehicles exist and have an autopilot software stack that could use a commercial RTOS.
+  assumptions_ru:
+  - Существуют аппараты обратной разработки или экспериментальные, и у них есть стек автопилота, способный использовать коммерческую
+    ОСРВ.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-uap-classified-stance
+  claim_en: The article says the QNX-in-UAP idea remains a hypothesis because official data are classified or unavailable;
+    absence of data is thus given as the reason it cannot be confirmed.
+  claim_ru: Статья говорит, что идея о QNX в UAP остаётся гипотезой, потому что официальные данные засекречены или недоступны;
+    отсутствие данных названо причиной невозможности подтверждения.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: 'Self-limiting, but also a form of shielding: ''classified or unavailable'' explains lack of evidence without
+    a test that could disprove it.'
+  scope_ru: 'Самоограничение, но и форма защиты: «засекречено или недоступно» объясняет отсутствие доказательств без проверки,
+    способной опровергнуть.'
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:83
+    quote: However, this remains **a hypothesis** as official data on such projects is classified or unavailable.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: 'None: the stance makes the hypothesis untestable by design. The record is wrong only if the text does
+    not say this.'
+  falsifiable_by_ru: 'Нет: позиция делает гипотезу непроверяемой по построению. Запись неверна, лишь если текст этого не говорит.'
+  alternatives_en:
+  - Absence of data is also what one expects if no such use exists; classification explains the gap only if one assumes the
+    use.
+  alternatives_ru:
+  - Отсутствие данных ожидаемо и тогда, когда такого применения нет; секретность объясняет пробел, лишь если применение предполагается.
+  assumptions_en:
+  - The article treats classification as the reason for missing data.
+  assumptions_ru:
+  - Статья считает причиной отсутствия данных засекреченность.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-qnx-uav-term-inconsistency
+  claim_en: The abbreviation UAV is used for unmanned aerial vehicles in the aviation and autopilot passages, but the heading
+    names it 'unidentified aerial vehicles' and the next line 'Unidentified Aerial Phenomena' (the usual meaning of UAP).
+  claim_ru: Аббревиатура UAV используется как «беспилотные летательные аппараты» в разделах об авиации и автопилотах, но заголовок
+    называет её «unidentified aerial vehicles», а следующая строка — «Unidentified Aerial Phenomena» (обычное значение UAP).
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:79
+    quote: QNX and UAV (unidentified aerial vehicles)
+    relation: undermines
+  - source: self
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:81
+    quote: (Unidentified Aerial Phenomena)
+    relation: undermines
+  - source: self
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:19
+    quote: unmanned aerial vehicles (UAVs)
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305

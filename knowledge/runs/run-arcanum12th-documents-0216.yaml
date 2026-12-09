@@ -1,0 +1,32 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0216
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five
+  sha256: null
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four
+  sha256: null
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine
+  sha256: null
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one
+  sha256: null
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven
+  sha256: null
+outputs:
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-five.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-four.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-one.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven.yaml
+  sha256: null
+counts:
+  findings: 101
+notes: Writer run; the model is not recorded in `origin`.

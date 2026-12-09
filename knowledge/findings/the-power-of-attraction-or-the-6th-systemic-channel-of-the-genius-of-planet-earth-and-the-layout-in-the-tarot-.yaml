@@ -1,0 +1,3661 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-attraction-ch6-gravity-definition
+  claim_en: 'The article quotes a Wikipedia definition: gravity is the universal fundamental interaction between all material
+    bodies, described by Newton''s theory and, in general, by Einstein''s general relativity.'
+  claim_ru: 'Статья приводит определение из Википедии: гравитация - универсальное фундаментальное взаимодействие между всеми
+    материальными телами, описываемое теорией Ньютона и в общем случае общей теорией относительности Эйнштейна.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: wikipedia-gravity
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:6
+    quote: the universal fundamental interaction between all material bodies
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-genius-meaning
+  claim_en: In Magic the term Genius denotes not a talented person but consciousness or soul, in other readings the Spirit
+    of the planet or of the Solar system.
+  claim_ru: В Магии термин Гений обозначает не талантливого человека, а сознание или душу, в других трактовках - Дух планеты
+    или Солнечной системы.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:12
+    quote: describes not a talented person, but
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-genius-wiki
+  claim_en: The article refers the reader to the Wikipedia entry on Genius (mythology) for this meaning.
+  claim_ru: Статья отсылает читателя к статье Википедии о Genius (mythology) для этого значения.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: wikipedia-genius-mythology
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:14
+    quote: Genius—wikipedia
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-planets-living-beings
+  claim_en: In Magic, unlike the official scientific view, planets are considered living beings and conscious organisms.
+  claim_ru: В Магии, в отличие от официальной научной точки зрения, планеты считаются живыми существами и сознательными организмами.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:16
+    quote: unlike the official scientific point of view
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-gaia-1970
+  claim_en: The article says that in 1970 James Lovelock with Lynn Margulis first proposed the Gaia Hypothesis, which other
+    scientists had mentioned earlier under another name.
+  claim_ru: Статья говорит, что в 1970 году Джеймс Лавлок вместе с Линн Маргулис впервые предложил гипотезу Гайи, которую
+    раньше упоминали другие учёные под другим названием.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: lovelock-margulis-gaia-hypothesis
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:24
+    quote: in collaboration with American microbiologist
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-gaia-superorganism
+  claim_en: According to the Gaia Hypothesis, all living beings on Earth form a superorganism that self-regulates; Lovelock's
+    example is a regulated composition of the atmosphere that supports life.
+  claim_ru: По гипотезе Гайи все живые существа Земли образуют сверхорганизм, который саморегулируется; пример Лавлока - регулируемый
+    состав атмосферы, поддерживающий жизнь.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: lovelock-margulis-gaia
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:32
+    quote: to ensure the development and maintenance of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-gaia-axiom-in-magic
+  claim_en: 'In Magic, the author says, Gaia is not a hypothesis but an axiom and an immutable fact: Earth is a living superorganism
+    with its own higher consciousness.'
+  claim_ru: 'В Магии, по словам автора, Гайя - не гипотеза, а аксиома и непреложный факт: Земля - живой сверхорганизм с собственным
+    высшим сознанием.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: A hypothesis is declared an axiom by the tradition; no test is offered.
+  scope_ru: Гипотеза объявлена аксиомой традицией; проверки не предлагается.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: 'none — normative: the record is wrong only if the document does not say this'
+  falsifiable_by_ru: 'нет — нормативное: запись неверна, только если документ этого не говорит'
+  alternatives_en:
+  - Gaia remains a hypothesis; the claim of an axiom is a declaration, not a finding.
+  alternatives_ru:
+  - Гайя остаётся гипотезой; утверждение об аксиоме - декларация, а не результат.
+  assumptions_en:
+  - Mages' knowledge is established independently of science.
+  assumptions_ru:
+  - Знание Магов установлено независимо от науки.
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:36
+    quote: is not merely a hypothesis but an
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-magic-beyond-science
+  claim_en: The author says the term Magic, as Mages themselves apply it, denotes a concept that has advanced far beyond mere
+    science.
+  claim_ru: Автор говорит, что термин Магия в трактовке самих Магов обозначает понятие, далеко ушедшее за пределы науки.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:36
+    quote: has advanced far beyond mere
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-genius-structure-studied
+  claim_en: The author says the consciousness structure of the planet Earth, and of more, is quite well studied in Magic,
+    with people and phenomena as elements of a supersystem.
+  claim_ru: Автор говорит, что структура сознания планеты Земля и не только хорошо изучена в Магии, а люди и явления рассматриваются
+    как элементы суперсистемы.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:36
+    quote: is quite well studied in
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-gravity-term
+  claim_en: The article states that 'gravitational force' is used only for surface forces on Earth, whereas 'gravity' describes
+    a universal law.
+  claim_ru: Статья утверждает, что 'сила тяжести' используется только для поверхностных сил на Земле, тогда как 'гравитация'
+    описывает универсальный закон.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: wikipedia-gravity
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:50
+    quote: is a term used exclusively in relation to
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-neuron-brain-analogy
+  claim_en: The article captions a figure with the analogy that a neuron is part of the brain just as an individual's consciousness
+    is a component of the consciousness of the planet Earth or Gaia.
+  claim_ru: 'Статья подписывает рисунок аналогией: нейрон - часть мозга, как сознание отдельного человека - составляющая сознания
+    планеты Земля или Гайи.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: wikipedia-soul
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:56
+    quote: just as an individual's consciousness is a component of the consciousness of the planet Earth
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-nesting-monad-genius
+  claim_en: 'The article teaches nesting: a person''s Monad is included in the Genius of planet Earth, which is included in
+    the Genius of the Solar System, then of the Milky Way, and so on.'
+  claim_ru: 'Статья учит вложенности: Монада человека входит в Гения планеты Земля, тот - в Гения Солнечной системы, затем
+    Млечного Пути и так далее.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:60
+    quote: To begin with, we need to understand that the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-monad-etymology
+  claim_en: A caption defines Monad as Greek 'unit', which the Pythagoreans used for 'divinity', the 'first essence' or 'the
+    one, as indivisible'.
+  claim_ru: Подпись определяет Монаду как греческое 'единица', которое пифагорейцы употребляли для 'божества', 'первой сущности'
+    или 'единого как неделимого'.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: wikipedia-monad
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:64
+    quote: According to the Pythagoreans
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-laws-universal-levels
+  claim_en: The author claims that a number of laws and phenomena are universal and operate at all levels, from the smallest
+    element to the largest.
+  claim_ru: Автор утверждает, что ряд законов и явлений универсален и действует на всех уровнях, от мельчайшего элемента до
+    крупнейшего.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:68
+    quote: operate at all levels, from the smallest element to the largest
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-law-physical-to-social
+  claim_en: The article claims such a law acts from physical phenomena of the real world to virtual phenomena such as social
+    relationships.
+  claim_ru: Статья утверждает, что такой закон действует от физических явлений реального мира до виртуальных, таких как общественные
+    отношения.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:68
+    quote: is capable of acting in a wide range from
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-milky-way-caption
+  claim_en: A caption states, quoting Wikipedia, that the Milky Way is a barred spiral galaxy and part of the Local Group
+    within the Virgo Supercluster.
+  claim_ru: Подпись, цитируя Википедию, утверждает, что Млечный Путь - спиральная галактика с перемычкой и часть Местной группы
+    в сверхскоплении Девы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: wikipedia-illustration-captions
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:72
+    quote: belongs to spiral galaxies with a bar
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-science-special-case-of-magic
+  claim_en: The author claims science is essentially a special case of Magic.
+  claim_ru: Автор утверждает, что наука - по сути лишь частный случай Магии.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:76
+    quote: which is essentially just a special case of
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-magic-studies-principles
+  claim_en: Per the author, science studies laws of three-dimensional reality plus time, while Magic studies the ideas and
+    principles on which these laws are later formed.
+  claim_ru: По словам автора, наука изучает законы трёхмерной реальности плюс время, а Магия - идеи и принципы, на основе
+    которых затем формируются эти законы.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:76
+    quote: Then in
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-magic-multidimensional-science
+  claim_en: The author asserts that Magic is a very advanced science of multidimensional spaces and therefore can connect
+    concepts and phenomena that classical science cannot.
+  claim_ru: Автор утверждает, что Магия - очень продвинутая наука о многомерных пространствах, поэтому может связывать понятия
+    и явления, которые классическая наука связать не может.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:76
+    quote: cannot connect.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-film-caption
+  claim_en: A caption presents the film 'Parallel Worlds' (director Juan Diego Solanas) as reflecting the emotional attraction
+    between a man and a woman.
+  claim_ru: Подпись представляет фильм 'Параллельные миры' (режиссёр Хуан Диего Соланас) как отражающий эмоциональное притяжение
+    между мужчиной и женщиной.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: wikipedia-illustration-captions
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:80
+    quote: A fantastic melodrama by director Juan Diego Solanas
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-science-attraction-chemical
+  claim_en: The article says classical science gives attraction and infatuation a chemical and psychological basis that can
+    be proven theoretically, experimentally and medically.
+  claim_ru: Статья говорит, что классическая наука даёт влечению и влюблённости химическую и психологическую основу, доказуемую
+    теоретически, экспериментально и медицинскими методами.
+  type: review-statement
+  polarity: positive
+  scope_en: Linked only to a Wikipedia page on Attraction; no specific study.
+  scope_ru: Привязано лишь к странице Википедии о влечении; конкретного исследования нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: wikipedia-attraction
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:84
+    quote: can be easily proven not only theoretically but also experimentally, including
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-magic-attraction-physical
+  claim_en: The author says Magic regards attraction and infatuation as real physical phenomena whose initial manifestations
+    lie in multidimensional space, with biochemistry as their three-dimensional reflection.
+  claim_ru: Автор говорит, что Магия считает влечение и влюблённость реальными физическими явлениями, первичные проявления
+    которых лежат в многомерном пространстве, а биохимия - их трёхмерное отражение.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:88
+    quote: ', having their initial manifestations in a'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-same-nature-planet-emotion
+  claim_en: The article claims that planetary attraction and emotional attraction between people have the same nature at their
+    core.
+  claim_ru: Статья утверждает, что планетарное притяжение и эмоциональное влечение между людьми имеют в основе одну природу.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: Showing that emotional attraction between people lacks the mass-product and distance-squared dependence
+    of planetary attraction, or that nothing common underlies the two.
+  falsifiable_by_ru: Показать, что у эмоционального влечения между людьми нет зависимости от произведения масс и квадрата
+    расстояния, как у планетарного притяжения, либо что у них нет ничего общего.
+  alternatives_en:
+  - The link is only an analogy of words (attraction) and not one nature.
+  alternatives_ru:
+  - Связь - лишь словесная аналогия (притяжение), а не одна природа.
+  assumptions_en:
+  - Multidimensional reality exists and the physical world is its reflection.
+  assumptions_ru:
+  - Многомерная реальность существует, а физический мир - её отражение.
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:88
+    quote: have the same
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-science-person-is-body
+  claim_en: The article describes classical science as treating a person exclusively as a physical body, personality being
+    a set of neural connections in the cerebral cortex.
+  claim_ru: Статья описывает классическую науку как рассматривающую человека исключительно как физическое тело, а личность
+    - как набор нейронных связей в коре.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: academic-science-literature-implicit
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:92
+    quote: is a set of neural connections in the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-magic-seven-bodies
+  claim_en: Magic sees the physical body as one element of a complex of seven bodies.
+  claim_ru: Магия видит физическое тело лишь как один элемент комплекса из семи тел.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: 'none — normative: the record is wrong only if the document does not say this'
+  falsifiable_by_ru: 'нет — нормативное: запись неверна, только если документ этого не говорит'
+  alternatives_en:
+  - A person is only a physical body with a nervous system (the classical science view the article states).
+  alternatives_ru:
+  - Человек - лишь физическое тело с нервной системой (взгляд классической науки, который приводит статья).
+  assumptions_en:
+  - The Magic tradition's account of seven bodies is correct.
+  assumptions_ru:
+  - Описание семи тел в традиции Магии верно.
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:92
+    quote: complex of conjunctions consisting of seven bodies
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-bodies-have-mass-organs
+  claim_en: The author says Magic considers each of the seven bodies complete, with its own perception organs, mass and structure,
+    interacting by specific laws with each other and with other people's subtle bodies.
+  claim_ru: Автор говорит, что Магия считает каждое из семи тел полноценным, со своими органами восприятия, массой и структурой,
+    взаимодействующим по законам с другими телами и с тонкими телами других людей.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: 'none — normative: the record is wrong only if the document does not say this'
+  falsifiable_by_ru: 'нет — нормативное: запись неверна, только если документ этого не говорит'
+  alternatives_en:
+  - Subtle bodies, if they exist, have no mass or perception organs.
+  alternatives_ru:
+  - Тонкие тела, если они есть, не имеют массы и органов восприятия.
+  assumptions_en:
+  - Subtle bodies exist and interact by specific laws.
+  assumptions_ru:
+  - Тонкие тела существуют и взаимодействуют по определённым законам.
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:98
+    quote: considers each of these
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-book-source
+  claim_en: The author refers to his own book (Short course on Tarot card reading for beginners) for a detailed account of
+    the bodies and chakras.
+  claim_ru: Автор отсылает к своей книге (Краткий курс гадания на картах Таро для начинающих) за подробным изложением о телах
+    и чакрах.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: banchenko-tarot-book
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:98
+    quote: I write about this in great detail in my book
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-emotion-as-contact
+  claim_en: From the perspective of Magic, emotional attachment means a subtle body with specific structure and mass has come
+    into physical contact with a subtle body of another person.
+  claim_ru: С точки зрения Магии, эмоциональная привязанность означает, что тонкое тело с определённой структурой и массой
+    вступило в физический контакт с тонким телом другого человека.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:108
+    quote: has come into physical contact with one of the subtle bodies of another person
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-animal-mental-body
+  claim_en: The Animal Mental (Emotional) Body is responsible for the emotional aspect and is sometimes called the Anahata
+    Chakra Body.
+  claim_ru: За эмоциональный аспект отвечает Животное ментальное (эмоциональное) тело, иногда называемое телом чакры Анахата.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:114
+    quote: sometimes referred to as the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-mental-definition
+  claim_en: In Magic, 'mental' refers to an abstract parameter describing any consciousness, primitive or very advanced.
+  claim_ru: В Магии 'ментальное' - абстрактный параметр, описывающий любое сознание, примитивное или очень развитое.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:114
+    quote: any consciousness, even if it is
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-chakras-like-ports
+  claim_en: The author compares chakras to computer ports, from power ports to data and video outputs.
+  claim_ru: Автор сравнивает чакры с компьютерными портами - от портов питания до портов данных и видео.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:118
+    quote: Chakras are similar to computer ports
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-chakra-vision-projection
+  claim_en: Visions of chakras are said to be primarily visions of their projection as glowing spheres in areas of the Astral
+    Body.
+  claim_ru: Видения чакр, как утверждается, - это прежде всего видение их проекции в виде светящихся сфер в областях Астрального
+    тела.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:118
+    quote: primarily imply the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-chakra-planes-vary
+  claim_en: Chakras seen on different planes have different projections and consciousness interprets them differently.
+  claim_ru: Чакры, видимые на разных планах, имеют разные проекции, и сознание интерпретирует их по-разному.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:124
+    quote: Although when seeing
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-assemblage-point-vision
+  claim_en: The type of vision depends on the position of the person's Assemblage Point.
+  claim_ru: Тип видения зависит от положения точки сборки человека.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: banchenko-fb-assemblage-point
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:130
+    quote: depends on the position of the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-assemblage-fb-source
+  claim_en: The author points to his Facebook article on the Assemblage Point for the concept.
+  claim_ru: Автор отсылает к своей статье в Facebook о точке сборки.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: banchenko-fb-assemblage-point
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:132
+    quote: a Facebook article by author
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-assemblage-yantras
+  claim_en: With the Assemblage Point between Anahata and Vishuddha a chakra looks like a coloured sphere; at Vishuddha and
+    above clear geometric forms appear, hence chakra yantras.
+  claim_ru: При точке сборки между Анахатой и Вишуддхой чакра видится цветной сферой; на уровне Вишуддхи и выше появляются
+    чёткие геометрические формы - отсюда янтры чакр.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: banchenko-fb-assemblage-point
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:134
+    quote: hence the so-called
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-physical-closeness-not-enough
+  claim_en: Two physical bodies at the same point of space and time do not guarantee that their subtle bodies are near or
+    interact.
+  claim_ru: Два физических тела в одной точке пространства и времени не гарантируют, что их тонкие тела рядом и взаимодействуют.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:144
+    quote: it is not necessary that their subtle-multidimensional bodies will also be nearby and interact.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-emotional-link-other-params
+  claim_en: Whether an emotional connection arises depends on many other parameters not related to the physical three-dimensional
+    world.
+  claim_ru: Возникновение эмоциональной связи зависит от многих других параметров, не связанных с физическим трёхмерным миром.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:146
+    quote: depends on many other parameters
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-psychology-emotion-types
+  claim_en: The author says academic psychology came closest to describing the Animal mental body, with the concept of types
+    of individual emotions, developed by enthusiasts into a numerical tone scale; debates on its use continue.
+  claim_ru: Автор говорит, что ближе всего к описанию Животного ментального тела подошла академическая психология с понятием
+    типов эмоций, превращённым энтузиастами в числовую шкалу тонов; споры о её применении продолжаются.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: academic-science-literature-implicit
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:146
+    quote: Debates about these terms and their use in psychology
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-emotional-intelligence-tool
+  claim_en: The article says academic psychology introduced 'Emotional Intelligence' as a tool to define and manage the physical
+    parameters of the Animal Mind Body.
+  claim_ru: Статья говорит, что академическая психология ввела 'эмоциональный интеллект' как инструмент определения и управления
+    физическими параметрами Животного ментального тела.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: wikipedia-emotional-intelligence
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:154
+    quote: to define and manage the physical parameters of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-castes-egg-shell
+  claim_en: The author claims that for most people (the first three castes, assemblage point up to Manipura) the Animal mental
+    body looks like an egg-shaped neon-green energy shell.
+  claim_ru: Автор утверждает, что у большинства людей (первые три касты, точка сборки до Манипуры) Животное ментальное тело
+    выглядит как яйцевидная неоново-зелёная энергетическая оболочка.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: banchenko-fb-castes
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:162
+    quote: most of the people on the planet look like an
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-castes-fb-source
+  claim_en: The author refers to his Facebook article on castes for details.
+  claim_ru: Автор отсылает к своей статье в Facebook о кастах за подробностями.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: banchenko-fb-castes
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:160
+    quote: an article about Castes
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-certified-psychic-condition
+  claim_en: The egg-shell view is said to hold when viewing is done by a certified psychic, whose abilities were verified
+    by a medical institution, research institute or public organization; no such verification is named.
+  claim_ru: Вид яйцевидной оболочки, как сказано, верен, если смотрит сертифицированный экстрасенс, чьи способности проверены
+    медицинским учреждением, институтом или общественной организацией; ни одна такая проверка не названа.
+  type: observation
+  polarity: positive
+  scope_en: Certifying body and certificate are not named.
+  scope_ru: Сертифицирующий орган и сертификат не названы.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: author-experience-attraction-ch6
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:166
+    quote: It should be noted that this is the case if the viewing is conducted by a
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim adds "no such verification is named", which the quote does not state; also the source author-experience is
+      not what the text cites for this condition (it is the article's own stated condition).
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-deeper-view-totem
+  claim_en: From deeper viewing positions of the assemblage point a Human Totem or Magical Power Animal may become visible.
+  claim_ru: С более глубоких положений точки сборки может стать доступен для просмотра Тотем человека или его Магическое животное
+    силы.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: banchenko-fb-totem
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:166
+    quote: it may already be available for viewing
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-course-lucid-dreaming
+  claim_en: The author says this aspect is studied in his course on the art of lucid dreaming, with enrolment announced on
+    his Facebook page.
+  claim_ru: Автор говорит, что этот аспект изучается в его курсе об искусстве осознанных сновидений, набор объявляется на
+    его странице в Facebook.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: course-art-of-lucid-dreaming
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:166
+    quote: enrollment for which is periodically announced on my page on
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-interaction-similar-bodies
+  claim_en: The author concludes that emotional interaction is possible if the parameters of two people's Animal Mental Bodies
+    are similar or close in multidimensional space.
+  claim_ru: Автор заключает, что эмоциональное взаимодействие возможно, если параметры Животных ментальных тел двух людей
+    схожи или близки в многомерном пространстве.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:172
+    quote: is possible if their
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-attraction-is-gravity
+  claim_en: 'The core claim: emotional attachment or attraction is nothing but the action of gravitational forces between
+    subtle bodies of individuals that have mass.'
+  claim_ru: 'Центральное утверждение: эмоциональная привязанность или влечение - не что иное, как действие гравитационных
+    сил между тонкими телами людей, обладающих массой.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: A test in which measured attraction between people shows no dependence on any proposed subtle-body mass
+    and no inverse-square fall-off with distance in multidimensional space.
+  falsifiable_by_ru: Проверка, в которой измеряемое влечение между людьми не зависит ни от какой заявленной массы тонких тел
+    и не убывает обратно пропорционально квадрату расстояния в многомерном пространстве.
+  alternatives_en:
+  - Attraction has a chemical and psychological basis (the classical science view stated in the article).
+  - Attraction follows shared interests and social proximity.
+  alternatives_ru:
+  - У влечения химическая и психологическая основа (взгляд классической науки, изложенный в статье).
+  - Влечение следует общим интересам и социальной близости.
+  assumptions_en:
+  - Subtle bodies exist and have mass.
+  - Newton's law extends to subtle bodies in multidimensional space.
+  assumptions_ru:
+  - Тонкие тела существуют и обладают массой.
+  - Закон Ньютона распространяется на тонкие тела в многомерном пространстве.
+  evidence:
+  - source: self
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:176
+    quote: is nothing but the action of
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-attraction-etheric
+  claim_en: Attraction is said to be related more to the Etheric Body than to the Human Mental Body.
+  claim_ru: Влечение, как сказано, связано скорее с Эфирным телом, чем с Ментальным телом человека.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:176
+    quote: although the latter is more related to the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-no-physical-proximity-needed
+  claim_en: Physical proximity is not needed for emotional attachment; examples are teenagers in love with idols they never
+    saw, or feelings arising in correspondence.
+  claim_ru: Физическая близость для эмоциональной привязанности не нужна; примеры - подростки, влюбляющиеся в кумиров, которых
+    не видели, или чувства, возникающие в переписке.
+  type: observation
+  polarity: positive
+  scope_en: Everyday examples; no study, and not shown to need gravity of subtle bodies as explanation.
+  scope_ru: Бытовые примеры; не исследование и не показано, что они требуют гравитации тонких тел.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:176
+    quote: Very often, for example, teenagers fall in love with their idols without ever seeing them
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-assumed-misreading-guard
+  claim_en: The article anticipates the objection that it links incompatible paradigms and is unscientific, and answers 'that's
+    not the case' by saying Magic is a science that has advanced far beyond all scientific communities.
+  claim_ru: Статья предвосхищает возражение, что связываются несовместимые парадигмы и текст ненаучен, и отвечает 'это не
+    так', утверждая, что Магия - наука, ушедшая далеко за пределы всех научных сообществ.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: 'none — normative: the record is wrong only if the document does not say this'
+  falsifiable_by_ru: 'нет — нормативное: запись неверна, только если документ этого не говорит'
+  alternatives_en:
+  - The objection of unscientific linking of paradigms stands and is not answered by the claim that Magic is ahead of all
+    scientific communities.
+  alternatives_ru:
+  - Возражение о ненаучном соединении парадигм остаётся и не снимается утверждением, что Магия опередила все научные сообщества.
+  assumptions_en:
+  - Magic is a science in the sense the author uses.
+  assumptions_ru:
+  - Магия - наука в том смысле, который использует автор.
+  evidence:
+  - source: self
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:184
+    quote: has advanced far beyond all social formations and any scientific communities
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-mendeleev-1906
+  claim_en: The article says the unaltered Mendeleev table was last seen in 1906 in St Petersburg in the 8th edition of 'Fundamentals
+    of Chemistry', whose zero group was later moved to the 8th and from which the lighter-than-hydrogen 'Newtonium' was removed.
+  claim_ru: Статья говорит, что неискажённую таблицу Менделеева в последний раз видели в 1906 году в Санкт-Петербурге в 8-м
+    издании 'Основ химии'; позже нулевую группу перенесли в 8-ю, а элемент легче водорода 'Ньютоний' исключили.
+  type: observation
+  polarity: positive
+  scope_en: The claim of removal and of an element 'Newtonium' is not referenced to the 1906 text itself.
+  scope_ru: Утверждение об исключении и об элементе 'ньютоний' не подкреплено ссылкой на сам текст 1906 года.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: mendeleev-fundamentals-1906-attraction-ch6
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:184
+    quote: The last time the real
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-newtonium-removed
+  claim_en: The first element, conventionally called Newtonium or 'the First Element of Ether', is said to have been completely
+    excluded from the modern table.
+  claim_ru: Первый элемент, условно названный ньютонием или 'первым элементом эфира', по утверждению статьи, полностью исключён
+    из современной таблицы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: wikipedia-newtonian
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:184
+    quote: has been completely excluded
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-monument-mosaic
+  claim_en: A mosaic monument-table at the Mendeleev All-Russian Research Institute of Metrology (19 Moskovsky Avenue, St
+    Petersburg) is said to show the undistorted table, 9 m high with an area of 69 square metres, based on the 1906 8th edition.
+  claim_ru: Мозаичный памятник-таблица на здании ВНИИМ им. Менделеева (Московский проспект, 19, Санкт-Петербург), как сказано,
+    показывает неискажённую таблицу, высотой 9 м и площадью 69 кв. м, по 8-му изданию 1906 года.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: mendeleev-monument-spb
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:192
+    quote: The monument is based on the table from the last posthumous
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-mendeleev-ether
+  claim_en: Mendeleev is said to have been one of the last internationally renowned Russian scientists of the late 19th century
+    to defend the idea of the ether as a universal substantial essence.
+  claim_ru: Менделеев, как сказано, был одним из последних всемирно известных русских учёных конца XIX века, защищавших идею
+    эфира как универсальной субстанциональной сущности.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: wikipedia-talk-aether
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:192
+    quote: was one of the last internationally renowned Russian scientists of the late 19th century who defended the idea
+      of the ether
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-periodic-law-falsified
+  claim_en: The article claims Mendeleev's Periodic Law was 'deliberately and universally falsified by academic science' after
+    his death in 1907.
+  claim_ru: Статья утверждает, что Периодический закон Менделеева был 'намеренно и повсеместно фальсифицирован академической
+    наукой' после его смерти в 1907 году.
+  type: causal
+  polarity: positive
+  scope_en: The only reference is a Wikipedia talk page, which is a discussion, not evidence.
+  scope_ru: Единственная ссылка - страница обсуждения Википедии, а это дискуссия, а не доказательство.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: wikipedia-talk-aether
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:192
+    quote: deliberately and universally falsified by academic science
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-etheric-body-first
+  claim_en: The Etheric body is said to be the first body after the physical in dimensionality, close in parameters to the
+    physical body, reacting to magnetic fields and having significant mass.
+  claim_ru: Эфирное тело, как сказано, первое после физического по размерности, близко к нему по параметрам, реагирует на
+    магнитные поля и обладает значительной массой.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:196
+    quote: is so close in parameters to the physical world
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-astral-body-sensations
+  claim_en: Physical sensations are said to be the responsibility of the Astral body.
+  claim_ru: За физические ощущения, как сказано, отвечает Астральное тело.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:196
+    quote: which, by the way, are responsible for
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-svadhisthana-channel
+  claim_en: Interaction through the Svadhisthana chakra typically results in a stable energetic channel.
+  claim_ru: Взаимодействие через чакру Свадхистхана обычно приводит к устойчивому энергетическому каналу.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: banchenko-fb-third-degree-contacts
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:202
+    quote: typically results in a stable energetic channel
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-third-degree-fb-source
+  claim_en: The author points to his Facebook article on 'close intimate contacts of the third degree' for details.
+  claim_ru: Автор отсылает к своей статье в Facebook о 'близких интимных контактах третьей степени'.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: banchenko-fb-third-degree-contacts
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:204
+    quote: Close intimate contacts of the third degree
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-ether-theory-atsyukovsky
+  claim_en: The ether theory is said to be well illuminated in modern society by scientists such as Vladimir Akimovich Atsyukovsky.
+  claim_ru: Эфирная теория, как сказано, хорошо освещена в современном обществе такими учёными, как Владимир Акимович Ацюковский.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: atsyukovsky-ether-theory
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:206
+    quote: by scientists such as for example
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-atsyukovsky-credentials
+  claim_en: A caption describes Atsyukovsky as a Russian engineer and Doctor of Technical Sciences, member of the Russian
+    Academy of Natural Sciences and other public academies.
+  claim_ru: Подпись описывает Ацюковского как российского инженера, доктора технических наук, члена Российской академии естественных
+    наук и других общественных академий.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: atsyukovsky-ether-theory
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:210
+    quote: Doctor of Technical Sciences
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-subtle-bodies-own-medium
+  claim_en: Each higher subtle body is said to have its own proto-forming environment and mass capable of gravitational interaction,
+    going not into smaller scales but toward higher frequency of oscillation of the medium.
+  claim_ru: Каждое последующее тонкое тело, как сказано, имеет собственную протоформирующую среду и массу, способную к гравитационному
+    взаимодействию, причём погружение идёт не в малые масштабы, а к росту частоты колебаний среды.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:214
+    quote: realm of increasing the frequency of oscillations of environmental elements
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-sephiroth-tree-genius
+  claim_en: The Tree of Sephiroth is said to describe the structure of the Genius of planet Earth, the Consciousness of Gaia.
+  claim_ru: Дерево Сефирот, как сказано, описывает структуру Гения планеты Земля, Сознания Гайи.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: wikipedia-tree-of-life-kabbalah
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:222
+    quote: whose image is located above, describes the structure of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-sephiroth-time-left
+  claim_en: The article assigns Sephiroth Hod, Geburah and Binah to the past, Netzach, Chesed and Chokmah to the future, and
+    the central pillar (Malkuth, Yesod, Tiferet, Keter) to the present.
+  claim_ru: Статья относит сефирот Ход, Гебура и Бина к прошлому, Нецах, Хесед и Хокма - к будущему, а центральный столп (Малкут,
+    Йесод, Тиферет, Кетер) - к настоящему.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:222
+    quote: in this pillar are located
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-sephiroth-right-both
+  claim_en: 'Internal inconsistency: in one paragraph the Sephiroth of the past are said to lie to the right, and in the next
+    sentence the Sephiroth of the future are also said to lie to the right.'
+  claim_ru: 'Внутреннее противоречие: в одном абзаце сефирот прошлого находятся справа, а в следующем предложении справа же
+    находятся сефирот будущего.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:222
+    quote: are located to the right if we align
+    relation: supports
+  - source: self
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:222
+    quote: to the right are related to the future
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-sephiroth-planes
+  claim_en: Malkuth is said to describe the physical world, Yesod the etheric plane, Netzach the dream state, subconscious
+    and collective unconscious.
+  claim_ru: Малкут, как сказано, описывает физический мир, Йесод - эфирный план, Нецах - состояние сна, подсознание и коллективное
+    бессознательное.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:226
+    quote: The world describing the functioning of the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-tarot-course-udemy
+  claim_en: The author refers to his Udemy course 'Tarot as Science' for more detail.
+  claim_ru: Автор отсылает к своему курсу на Udemy 'Таро как наука' за подробностями.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: udemy-tarot-as-science
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:228
+    quote: Tarot | Tarot | Tarochi (Tarot as Science)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-arcanum6-in-future
+  claim_en: The 6th Major Arcanum, which describes the 6th System Channel of the Genius of the Earth, is said to act from
+    the future relative to the physical three-dimensional world.
+  claim_ru: 6-й Старший аркан, описывающий 6-й системный канал Гения планеты Земля, как сказано, действует из будущего относительно
+    физического трёхмерного мира.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: 'none — normative: the record is wrong only if the document does not say this'
+  falsifiable_by_ru: 'нет — нормативное: запись неверна, только если документ этого не говорит'
+  alternatives_en:
+  - The Major Arcana order is a symbolic convention that carries no time structure.
+  alternatives_ru:
+  - Порядок Старших арканов - символическая условность без временной структуры.
+  assumptions_en:
+  - The Tree of Sephiroth structure of the Genius of Earth maps to time and to the Arcana.
+  assumptions_ru:
+  - Структура Древа сефирот Гения Земли соотносится со временем и арканами.
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:230
+    quote: is located in the future relative to the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-attraction-not-full-interaction
+  claim_en: Attraction is a force, not an interaction, because it is not yet complete interaction, which operates in the 15th
+    System Channel and is described by the 15th Major Arcanum.
+  claim_ru: Притяжение - сила, а не взаимодействие, потому что это ещё не полное взаимодействие, действующее в 15-м системном
+    канале и описываемое 15-м Старшим арканом.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: 'none — normative: the record is wrong only if the document does not say this'
+  falsifiable_by_ru: 'нет — нормативное: запись неверна, только если документ этого не говорит'
+  alternatives_en:
+  - The word attraction is used loosely and the distinction is not meaningful.
+  alternatives_ru:
+  - Слово «притяжение» употреблено вольно, различие не имеет смысла.
+  assumptions_en:
+  - The 15th system channel describes full interaction.
+  assumptions_ru:
+  - 15-й системный канал описывает полное взаимодействие.
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:230
+    quote: which as a principle operates in the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-sympathy-not-full-interaction
+  claim_en: People who feel sympathy after visual contact, correspondence or a seen dream have not yet passed to full interaction.
+  claim_ru: Люди, почувствовавшие симпатию после зрительного контакта, переписки или увиденного сна, ещё не перешли к полному
+    взаимодействию.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:230
+    quote: have not yet transitioned into a state of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-newton-law
+  claim_en: 'The article states Newton''s law: two bodies attract with force directly proportional to the product of their
+    masses and inversely proportional to the square of the distance.'
+  claim_ru: 'Статья формулирует закон Ньютона: два тела притягиваются с силой, прямо пропорциональной произведению масс и
+    обратно пропорциональной квадрату расстояния.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: 'none — normative: the record is wrong only if the document does not say this'
+  falsifiable_by_ru: 'нет — нормативное: запись неверна, только если документ этого не говорит'
+  alternatives_en:
+  - None; this is the textbook statement of Newton's law.
+  alternatives_ru:
+  - Нет; это учебная формулировка закона Ньютона.
+  assumptions_en:
+  - The law as stated is the standard Newtonian form.
+  assumptions_ru:
+  - Закон в изложенной форме - стандартная ньютоновская.
+  evidence:
+  - source: wikipedia-gravity
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:236
+    quote: two bodies attract each other with
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-mass-of-subtle-body
+  claim_en: The force between subtle bodies is said to depend on their mass, which depends on structure and accumulated energy,
+    since energy accumulates only in structures.
+  claim_ru: Сила между тонкими телами, как сказано, зависит от их массы, а масса - от структуры и накопленной энергии, ведь
+    энергия накапливается только в структурах.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: No independent measure links a subtle body's claimed mass to its structure or accumulated energy, or
+    people said to hold more energy do not draw more interaction in a blind test.
+  falsifiable_by_ru: Никакая независимая мера не связывает заявленную массу тонкого тела с его структурой или накопленной
+    энергией, либо люди с якобы большей энергией не привлекают больше взаимодействий в слепом тесте.
+  alternatives_en:
+  - Attractiveness of a person comes from charisma, status or knowledge in ordinary social terms.
+  alternatives_ru:
+  - 'Привлекательность человека объясняется обычными социальными причинами: харизмой, статусом, знаниями.'
+  assumptions_en:
+  - Energy accumulates exclusively in structures.
+  - Subtle bodies have mass that grows with accumulated energy.
+  assumptions_ru:
+  - Энергия накапливается исключительно в структурах.
+  - У тонких тел есть масса, растущая с накоплением энергии.
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:242
+    quote: energy is capable of accumulating exclusively in structures
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-scientist-attracts
+  claim_en: A scientist with much energy at Vishuddha is said to attract conversationalists who orbit around him like planets
+    around the sun.
+  claim_ru: Учёный с большим запасом энергии в области Вишуддхи, как сказано, притягивает собеседников, которые вращаются
+    вокруг него, как планеты вокруг солнца.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:242
+    quote: just like planets orbit around the sun
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-scientists-correspondence
+  claim_en: The article attributes decades-long correspondence between great scientists to the gravitational force of their
+    subtle bodies.
+  claim_ru: Статья объясняет многодесятилетнюю переписку великих учёных гравитационной силой их тонких тел.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:242
+    quote: usually in the form of communication or correspondence stretching over decades
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-girl-attracts
+  claim_en: A girl with much energy at Anahata is said to cause infatuation, and with much energy at Svadhisthana sexual attraction,
+    the effect falling with the square of the distance.
+  claim_ru: Девушка с большим запасом энергии в Анахате, как сказано, вызывает влюблённость, а в Свадхистхане - сексуальное
+    влечение; эффект падает пропорционально квадрату расстояния.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:242
+    quote: will decrease as this woman moves away from them proportionally to the square of the distance
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-calculable-by-gravity-formula
+  claim_en: The author claims the force of interaction can be calculated precisely with the same formulas as gravitational
+    force between planets; no calculation, unit of subtle mass or measurement is given.
+  claim_ru: Автор утверждает, что силу взаимодействия можно точно рассчитать теми же формулами, что и гравитационную силу
+    между планетами; расчёта, единицы тонкой массы и измерений не приведено.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:242
+    quote: as the force of gravitational interaction between planets.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim adds "no calculation, unit of subtle mass or measurement is given", which the quote does not state (absence
+      is not in the text); the quote supports only that the force can be calculated with the same formulas.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-causes-unnoticed
+  claim_en: The author says these influences appear as unusual types of interaction so causal relationships often remain unnoticed.
+  claim_ru: Автор говорит, что эти влияния проявляются необычными видами взаимодействия, поэтому причинные связи часто остаются
+    незамеченными.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:242
+    quote: very often remain unnoticed and unconscious
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-layout-purpose
+  claim_en: The Layout of the 6th Major Arcana is intended for newly started relationships between people or social structures
+    where there is only mutual attraction, sympathy or affection.
+  claim_ru: Расклад 6-го Старшего аркана предназначен для только что начавшихся отношений между людьми или социальными структурами,
+    где есть лишь взаимное влечение, привязанность или симпатия.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: 'none — normative: the record is wrong only if the document does not say this'
+  falsifiable_by_ru: 'нет — нормативное: запись неверна, только если документ этого не говорит'
+  alternatives_en:
+  - The layout is a general tarot spread with no special ability to assess early relationships.
+  alternatives_ru:
+  - Расклад - обычный расклад Таро без особой способности оценивать начальные отношения.
+  assumptions_en:
+  - The 6th Major Arcanum layout can characterise gravitational forces.
+  assumptions_ru:
+  - Расклад 6-го Старшего аркана может характеризовать гравитационные силы.
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:249
+    quote: when there is only
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-layout-rider-waite
+  claim_en: The layout scheme exists for card 6 of the Major Arcana of the Rider-Waite deck.
+  claim_ru: Схема расклада существует для карты 6 Старших арканов колоды Райдера-Уэйта.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: rider-waite-tarot
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:249
+    quote: There is a layout scheme for the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-layout-quantify
+  claim_en: The layout is intended to give quantitative and qualitative characterisation of the acting gravitational forces.
+  claim_ru: Расклад предназначен для количественной и качественной характеристики действующих гравитационных сил.
+  type: teaching
+  polarity: positive
+  scope_en: No scale, unit or procedure for the 'quantitative' part is given.
+  scope_ru: Шкала, единица и процедура 'количественной' части не приведены.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:249
+    quote: is intended to provide a
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-layout-break-away
+  claim_en: Participants retain the ability to break away by an effort of will and a certain amount of energy.
+  claim_ru: Участники сохраняют способность разорвать связь усилием воли, затратив определённое количество энергии.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:255
+    quote: each of them retains the ability to
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-waite-caption
+  claim_en: A caption describes Arthur Edward Waite as a British mystic, occultist and Freemason and co-creator of the Rider-Waite
+    Tarot.
+  claim_ru: Подпись описывает Артура Эдварда Уэйта как британского мистика, оккультиста и масона, соавтора Таро Райдера-Уэйта.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: rider-waite-tarot
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:259
+    quote: a renowned British mystic
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-layout-uses-deals
+  claim_en: The layout is most often used to assess deal prospects before legally significant agreements; completed deals
+    and their durability are assessed by the 15th Major Arcanum layout.
+  claim_ru: Расклад чаще всего применяется для оценки перспектив сделок перед юридически значимыми соглашениями; уже заключённые
+    сделки и их прочность оцениваются раскладом 15-го аркана.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:263
+    quote: Most often, this layout is used to assess
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-layout-uses-relations
+  claim_en: The layout is also used to assess the likelihood of continuing personal relationships after a brief acquaintance,
+    correspondence or phone communication.
+  claim_ru: Расклад также используют, чтобы оценить вероятность продолжения личных отношений после краткого знакомства, переписки
+    или телефонного разговора.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:263
+    quote: This layout is also used to assess the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-layout-card-sides
+  claim_en: If the question concerns a man and a woman, left cards show the woman and right cards the man.
+  claim_ru: Если вопрос о мужчине и женщине, левые карты показывают женщину, правые - мужчину.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:269
+    quote: then the cards on the left show information about the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-layout-default-sides
+  claim_en: In other cases the left cards belong to the querent and the right ones to the person asked about; the side with
+    less gravitational force should be on the left.
+  claim_ru: В остальных случаях левые карты относятся к спрашивающему, правые - к тому, о ком спрашивают; сторона с меньшей
+    гравитационной силой должна быть слева.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: magic-tradition
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:269
+    quote: In any other unspecified cases,
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-crowley-caption
+  claim_en: A caption presents a map of the VI Major Arcanum of the Tarot by Aleister Crowley alongside the Waite deck.
+  claim_ru: Подпись представляет карту VI Старшего аркана Таро Алистера Кроули рядом с колодой Уэйта.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: crowley-thoth-tarot-attraction-ch6
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:273
+    quote: Map of the VI Major Arcana of the Tarot by Aleister Crowley
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-video-lecture
+  claim_en: The article points to a video lecture of the original course 'Tarot as a Science' that explains the mechanisms
+    of the Tarot system.
+  claim_ru: Статья указывает на видеолекцию оригинального курса 'Таро как наука', объясняющую механизмы системы Таро.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: udemy-tarot-as-science
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:275
+    quote: there is a video lecture of the original course
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-attraction-ch6-citation-condition
+  claim_en: 'The text sets a condition: reuse of the article''s materials requires a reference to the author and source.'
+  claim_ru: 'Текст ставит условие: при использовании материалов статьи обязательна ссылка на автора и источник.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:283
+    quote: a reference to the
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507

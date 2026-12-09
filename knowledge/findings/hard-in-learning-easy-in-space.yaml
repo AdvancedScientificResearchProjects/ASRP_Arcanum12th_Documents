@@ -1,0 +1,1568 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-hard-epigraph-socrates
+  claim_en: 'The article opens with a saying attributed to Socrates: the height of the mountain you climbed is set by the
+    depth of the pit you climbed out of.'
+  claim_ru: 'Статья открывается изречением, приписанным Сократу: высота горы, на которую поднялся, определяется глубиной ямы,
+    из которой выбрался.'
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: socrates-attribution
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: Высота горы, на которую ты поднялся, определяется глубиной ямы, из которой ты выбрался.(с) Сократ
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-review-known-in-theory
+  claim_en: Before the events told, the author already knew the recapitulation (перепросмотр) technique and how it is done,
+    from reading Castaneda.
+  claim_ru: До описанных событий автор уже знал технику перепросмотра и как она выполняется, по книгам Кастанеды.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: castaneda-eagles-gift
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: о перепросмотре я уже знал, и даже знал, как он этот самый перепросмотр делается
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Quote says he already knew the recapitulation technique, but not that he knew it from reading Castaneda; that source
+      link is inferred from another passage (caption), merged into the claim.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-consciousness-affects-world-theory
+  claim_en: The author says he held, as theory only, the idea that consciousness can influence the world, and that the two
+    episodes are the practice of it.
+  claim_ru: Автор говорит, что идея о влиянии сознания на мир была у него лишь теорией, а два эпизода — её практика.
+  type: hypothesis
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: где-то вдалеке брезжила идея о том, что сознание способно влиять на мир, но то теория, а на практике…
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Quote ends in an ellipsis ("а на практике…"); the claim that the two episodes are the practice of this theory is
+      inferred and not stated in the quote.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-castaneda-bio-caption
+  claim_en: A caption states that Castaneda wrote 12 bestselling volumes with 28 million copies sold in 17 languages.
+  claim_ru: Подпись сообщает, что Кастанеда — автор 12 томов бестселлеров тиражом 28 млн экземпляров на 17 языках.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: encyclopedic-captions
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: автор 12 томов книг-бестселлеров, разошедшихся тиражом в 28 миллионов экземпляров на 17 языках
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-citizenship-cost
+  claim_en: The author says that getting Russian citizenship and moving cost him eight years of life and about a million roubles
+    for flights, documents and related costs.
+  claim_ru: Автор говорит, что получение российского гражданства и переезд стоили ему восьми лет жизни и около миллиона рублей
+    на перелёты, документы и сопутствующие расходы.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: Восемь лет жизни и около миллиона рублей, большие деньги по тем временам.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-citizenship-barrier
+  claim_en: The author says his Kazakh citizenship barred him from working at Roscosmos and its subsidiaries (state secrecy),
+    which motivated the move.
+  claim_ru: Автор говорит, что казахстанское гражданство не позволяло ему работать в Роскосмосе и его дочерних предприятиях
+    (гостайна), это и подтолкнуло к переезду.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: с Казахстанским гражданством доставшимся мне по наследству с развалом СССР, устроиться работать в Роскосмос я не
+      мог
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-first-company-22
+  claim_en: The author says he opened his first company at 22, with a friend, and that it was Russian.
+  claim_ru: Автор говорит, что в 22 года открыл первую компанию вместе с товарищем и что она была российской.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: в 22 года я уже открыл свою первую компанию
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-castes-initiation-painful
+  claim_en: The author says he went through the 'initiation' into the second and third castes painfully and with losses while
+    leading a team of people all older than him.
+  claim_ru: Автор говорит, что проходил «посвящение» во вторую и третью касты болезненно и с потерями, руководя коллективом,
+    где все были старше.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: я болезненно и с потерями проходил посвящение во вторую и третью касты, пытаясь руководить коллективом в котором
+      все люди были старше меня
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-caste-concepts-by-reference
+  claim_en: The text uses the concepts of castes and assembly point without defining them and sends the reader to seven own
+    Facebook articles to understand them.
+  claim_ru: Текст пользуется понятиями каст и точки сборки без определения и отсылает читателя к семи собственным статьям
+    в Facebook.
+  type: observation
+  polarity: negative
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: author-caste-articles
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: Если Вы незнакомы с понятием Каст и Точки Сборки то прочитайте вот эти статьи Вы поймете о чем речь
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-space-industry-supplier
+  claim_en: The author says the closest he got to the space industry at Baikonur was supplying computer equipment and consumables
+    to Roscosmos enterprises for specific launches; he could not even be at the launch complex.
+  claim_ru: Автор говорит, что ближе всего к космической отрасли на Байконуре он подошёл через поставки компьютерной техники
+    и расходников предприятиям Роскосмоса под конкретные пуски; на стартовый комплекс попасть не мог.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: Максимальное расстояние к космосу, и космической отрасли, на которое я смог приблизиться, измерялось не милями,
+      а поставками компьютерной техники и расходных материалов для предприятий Роскосмоса, под конкретные пуски
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-later-worked-site-254
+  claim_en: A caption on the Gagarin launch site says the author will later work at this complex, site 254; no dates or role
+    are given.
+  claim_ru: Подпись к Гагаринскому старту говорит, что автор позже будет работать на этом комплексе, площадка 254; даты и
+    роль не указаны.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: позже я стану работать на этом комплексе площадко 254
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-rainbow-bridge-later
+  claim_en: The epilogue says that despite what happens later, the author will manage to build his own 'rainbow bridge' into
+    space; no detail is given.
+  claim_ru: Эпилог говорит, что несмотря на последующие события автор сможет построить свой «радужный мост» в космос; подробностей
+    нет.
+  type: prediction
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: Несмотря на всё то, что случится позднее, я смогу построить свой радужный мост в космос
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-kazcosmos-connections
+  claim_en: The author says Kazcosmos hiring depends on connections he lacked, while Roscosmos enterprises hired him at once
+    until citizenship came up.
+  claim_ru: Автор говорит, что в Казкосмосе при найме решают связи, которых у него не было, а предприятия Роскосмоса принимали
+    сразу, пока речь не заходила о гражданстве.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: я подал резюме в Казкосмос, и посетив Астану быстро понял, что при устройстве на работу в этом учреждении роль
+      играют связи, которых не было
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim merges two separate statements: the quote covers only the Kazcosmos/connections remark; the Roscosmos-hired-at-once-until-citizenship
+      part is a different sentence not quoted.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-straight-line-curve
+  claim_en: The author says he often tells clients and audiences that only in geometry is a straight line the shortest path;
+    in life it is a complex curve.
+  claim_ru: 'Автор говорит, что часто повторяет на приёмах и лекциях: прямая — кратчайший путь лишь в геометрии, в жизни это
+    сложная кривая.'
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: это только в геометрии, прямая самый короткий путь между двумя точками. В жизни это очень сложная кривая
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-kaliningrad-hardship
+  claim_en: In Kaliningrad, with money nearly gone, the author says he walked about 20 km a day for two months on a diet of
+    boiled potatoes and grated carrot.
+  claim_ru: В Калининграде, когда деньги почти кончились, автор говорит, что два месяца ходил пешком по 20 км в день, питаясь
+    в основном варёной картошкой и тёртой морковью.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: Вот уже второй месяц я проходил ежедневно пешком по 20 километров, и при этом рацион мой составляла в основном
+      вареная картошка, тёртая морковка
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-lottery-ticket-decision
+  claim_en: The author says he spent his last 50 roubles on an instant-lottery ticket, calling the chance of winning anything
+    negligible.
+  claim_ru: Автор говорит, что потратил последние 50 рублей на билет моментальной лотереи, называя шанс на выигрыш ничтожным.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: я принял решение, купить лотерейный билет мгновенной лотереи который стоил ровно 50 рублей. Это были все мои деньги
+      и вероятность выиграть хоть, что-то была ничтожной.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An independent record (document, witness, log) contradicting the author's account of this point; the
+    record shows only that the author says it.
+  falsifiable_by_ru: Независимая запись (документ, свидетель, журнал), противоречащая рассказу автора в этом пункте; запись
+    показывает лишь, что автор так говорит.
+  alternatives_en:
+  - Memory error or later reconstruction of a long-past event.
+  - Embellishment or interpretation added in retelling.
+  alternatives_ru:
+  - Ошибка памяти или поздняя реконструкция давнего события.
+  - Приукрашивание или толкование, добавленные при пересказе.
+  assumptions_en:
+  - The author reports honestly and from memory; nothing independent is available.
+  assumptions_ru:
+  - Автор рассказывает честно и по памяти; независимых данных нет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-silence-state-control
+  claim_en: Before buying the ticket the author says his stream of thoughts stopped and he felt his consciousness pressing
+    on space, events rearranging, with absolute control of body, mind, people and surroundings.
+  claim_ru: Перед покупкой билета, по словам автора, поток мыслей остановился, он почувствовал, как сознание продавливает
+    пространство и события перестраиваются, и абсолютный контроль над телом, умом, людьми и обстановкой.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: Вдруг поток мыслей остановился, в голове стало тихо.
+    relation: supports
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: я почувствовал, реально прочувствовал, как мое сознание продавливает пространство. И события начинают перестраиваться
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An independent record (document, witness, log) contradicting the author's account of this point; the
+    record shows only that the author says it.
+  falsifiable_by_ru: Независимая запись (документ, свидетель, журнал), противоречащая рассказу автора в этом пункте; запись
+    показывает лишь, что автор так говорит.
+  alternatives_en:
+  - Memory error or later reconstruction of a long-past event.
+  - Embellishment or interpretation added in retelling.
+  alternatives_ru:
+  - Ошибка памяти или поздняя реконструкция давнего события.
+  - Приукрашивание или толкование, добавленные при пересказе.
+  assumptions_en:
+  - The author reports honestly and from memory; nothing independent is available.
+  assumptions_ru:
+  - Автор рассказывает честно и по памяти; независимых данных нет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-lottery-win-certainty
+  claim_en: The author says he had no doubt the ticket was a winner and that scratching it showed a substantial win; the amount
+    is not given and no ticket or receipt is shown.
+  claim_ru: Автор говорит, что ни секунды не сомневался в выигрышности билета и стёр защитный слой, увидев внушительный выигрыш;
+    сумма не названа, билет и чек не показаны.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: Ни секунды я не сомневался, что этот билет выигрышный.
+    relation: supports
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: увидел, что я выиграл внушительную сумму
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An independent record (document, witness, log) contradicting the author's account of this point; the
+    record shows only that the author says it.
+  falsifiable_by_ru: Независимая запись (документ, свидетель, журнал), противоречащая рассказу автора в этом пункте; запись
+    показывает лишь, что автор так говорит.
+  alternatives_en:
+  - Memory error or later reconstruction of a long-past event.
+  - Embellishment or interpretation added in retelling.
+  alternatives_ru:
+  - Ошибка памяти или поздняя реконструкция давнего события.
+  - Приукрашивание или толкование, добавленные при пересказе.
+  assumptions_en:
+  - The author reports honestly and from memory; nothing independent is available.
+  assumptions_ru:
+  - Автор рассказывает честно и по памяти; независимых данных нет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-win-caused-by-consciousness
+  claim_en: 'The episode is offered as an instance of consciousness reshaping events: the win follows the felt state of absolute
+    control, and the article treats it as practice of the theory that consciousness affects the world.'
+  claim_ru: 'Эпизод подан как случай, когда сознание перестраивает события: выигрыш следует за ощущаемым состоянием абсолютного
+    контроля, и статья рассматривает его как практику теории о влиянии сознания на мир.'
+  type: causal
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: я почувствовал, реально прочувствовал, как мое сознание продавливает пространство. И события начинают перестраиваться
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Causal claim is not stated: the quote gives the felt state (consciousness pressing space, events rearranging),
+      but the article nowhere says the win was caused by it; link to the theory is inferred from the prologue.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-dopamine-endorphins
+  claim_en: The author states that at the moment of the win the amount of dopamine and endorphins released in his brain went
+    off the scale; nothing was measured.
+  claim_ru: Автор утверждает, что в момент выигрыша выброс дофамина и эндорфинов в мозге «зашкалил»; ничего не измерялось.
+  type: mechanism
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: количество выделившегося дофамина и эндорфинов в моём мозгу просто зашкалили
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-coelho-same-day
+  claim_en: The author says he began reading Coelho's 'Diary of a Magus' that same day, not realising it was partly about
+    him.
+  claim_ru: Автор говорит, что в тот же день начал читать «Дневник Мага» Коэльо, не понимая, что книга отчасти и о нём.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: coelho-diary-of-a-magus
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: я начал читать роман Пауло Коэльо «Дневники Мага»
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-coelho-circulation-caption
+  claim_en: A caption states that Coelho's books have a total circulation above 300 million.
+  claim_ru: Подпись сообщает, что общий тираж книг Коэльо превышает 300 миллионов.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: encyclopedic-captions
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: Общий тираж его книг на всех языках превышает 300 миллионов.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-article-read-by-thousands
+  claim_en: The author says he later studied the phenomenon and wrote an article on it, 'On the materiality of thought', which
+    thousands read; no reader numbers are given.
+  claim_ru: Автор говорит, что позже изучил феномен и написал статью «О материальности мысли», которую прочитали тысячи; цифр
+    нет.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: author-materiality-of-thought
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: позже я изучу это феномен и даже напишу об этом интереснейшую статью, которую прочитают тысячи людей
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-chronology-uncertain
+  claim_en: The author admits he does not remember whether the second episode came before or after the first.
+  claim_ru: Автор признаёт, что не помнит, был ли второй случай до или после первого.
+  type: observation
+  polarity: negative
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: Второй случай был до или после первого, я не помню точно.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An independent record (document, witness, log) contradicting the author's account of this point; the
+    record shows only that the author says it.
+  falsifiable_by_ru: Независимая запись (документ, свидетель, журнал), противоречащая рассказу автора в этом пункте; запись
+    показывает лишь, что автор так говорит.
+  alternatives_en:
+  - Memory error or later reconstruction of a long-past event.
+  - Embellishment or interpretation added in retelling.
+  alternatives_ru:
+  - Ошибка памяти или поздняя реконструкция давнего события.
+  - Приукрашивание или толкование, добавленные при пересказе.
+  assumptions_en:
+  - The author reports honestly and from memory; nothing independent is available.
+  assumptions_ru:
+  - Автор рассказывает честно и по памяти; независимых данных нет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-folder-lost-panic
+  claim_en: The author says that in a park he found the folder holding all his documents missing from his rucksack, left him
+    without valid citizenship papers, and caused acute fear of statelessness.
+  claim_ru: Автор говорит, что в парке обнаружил отсутствие в рюкзаке папки со всеми документами, остался без подтверждающих
+    гражданство бумаг и испытал острый страх остаться без гражданства.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: осознание того, что в рюкзаке отсутствует папка со всеми моими документами
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-silence-then-review-command
+  claim_en: At the peak of panic the author says his head fell silent, thinking sped up, and clear inner commands, as if from
+    Don Juan of Castaneda's books, told him to do the recapitulation.
+  claim_ru: На пике паники, по словам автора, в голове стало тихо, мышление ускорилось, и чёткие внутренние команды, будто
+    от Дона Хуана из книг Кастанеды, велели делать перепросмотр.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: castaneda-eagles-gift
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: вдруг в голове стало очень тихо, мыслей не было.
+    relation: supports
+  - source: castaneda-eagles-gift
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: Команды были четкими и однозначными, перепросмотр делай его.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: An independent record (document, witness, log) contradicting the author's account of this point; the
+    record shows only that the author says it.
+  falsifiable_by_ru: Независимая запись (документ, свидетель, журнал), противоречащая рассказу автора в этом пункте; запись
+    показывает лишь, что автор так говорит.
+  alternatives_en:
+  - Memory error or later reconstruction of a long-past event.
+  - Embellishment or interpretation added in retelling.
+  alternatives_ru:
+  - Ошибка памяти или поздняя реконструкция давнего события.
+  - Приукрашивание или толкование, добавленные при пересказе.
+  assumptions_en:
+  - The author reports honestly and from memory; nothing independent is available.
+  assumptions_ru:
+  - Автор рассказывает честно и по памяти; независимых данных нет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-review-did-not-show-location
+  claim_en: The author admits the first replay of the day did not show where the folder was left; he then replayed the day
+    in reverse order and went round the places by taxi.
+  claim_ru: Автор признаёт, что первый прогон дня не показал, где оставлена папка; затем он прогнал день в обратном порядке
+    и объехал места на такси.
+  type: observation
+  polarity: negative
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: Где бы я мог оставить папку? Я не увидел этого фрагмента.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An independent record (document, witness, log) contradicting the author's account of this point; the
+    record shows only that the author says it.
+  falsifiable_by_ru: Независимая запись (документ, свидетель, журнал), противоречащая рассказу автора в этом пункте; запись
+    показывает лишь, что автор так говорит.
+  alternatives_en:
+  - Memory error or later reconstruction of a long-past event.
+  - Embellishment or interpretation added in retelling.
+  alternatives_ru:
+  - Ошибка памяти или поздняя реконструкция давнего события.
+  - Приукрашивание или толкование, добавленные при пересказе.
+  assumptions_en:
+  - The author reports honestly and from memory; nothing independent is available.
+  assumptions_ru:
+  - Автор рассказывает честно и по памяти; независимых данных нет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-folder-found-at-notary
+  claim_en: The author says the folder was found at the first place of his day, the building where he had had copies certified,
+    where a guard handed it back; it had fallen out in the cloakroom and guards saw it on camera.
+  claim_ru: Автор говорит, что папка нашлась в первом месте его дня, в здании, где он заверял копии; охранник вернул её, папка
+    выпала в гардеробе, охрана видела это по камере.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: Папки не было нигде. И последним местом куда я приехал, оказалось первое место с которого я начел свой день.
+    relation: supports
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: папка выпала, когда я одевался в гардеробе
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An independent record (document, witness, log) contradicting the author's account of this point; the
+    record shows only that the author says it.
+  falsifiable_by_ru: Независимая запись (документ, свидетель, журнал), противоречащая рассказу автора в этом пункте; запись
+    показывает лишь, что автор так говорит.
+  alternatives_en:
+  - Memory error or later reconstruction of a long-past event.
+  - Embellishment or interpretation added in retelling.
+  alternatives_ru:
+  - Ошибка памяти или поздняя реконструкция давнего события.
+  - Приукрашивание или толкование, добавленные при пересказе.
+  assumptions_en:
+  - The author reports honestly and from memory; nothing independent is available.
+  assumptions_ru:
+  - Автор рассказывает честно и по памяти; независимых данных нет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-review-saved-me
+  claim_en: The author concludes that magic and the practice of recapitulation alone saved him, and that without deep meditation
+    he would never have reached the business centre; the text itself shows the find came from retracing his route.
+  claim_ru: Автор заключает, что его спасли только магия и практика перепросмотра и без глубокой медитации он бы не добрался
+    до бизнес-центра; сам текст показывает, что находка — результат повторного обхода маршрута.
+  type: causal
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: единственное, что спасло меня, это Магия и практика перепросмотра
+    relation: supports
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: без глубокой медитации, перепросмотра я бы никогда не добрался до этого Бизнес центра
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A record of the day (witness, camera log, taxi route) showing the folder was recovered by an ordinary
+    route search unrelated to the replay, or the author stating in the text that the replay played no part; the record would
+    then be wrong about the author's conclusion.
+  falsifiable_by_ru: Запись дня (свидетель, журнал камеры, маршрут такси), показывающая, что папка найдена обычным обходом
+    мест независимо от перепросмотра, либо слова автора в тексте, что перепросмотр роли не играл; тогда запись неверно передаёт
+    вывод автора.
+  alternatives_en:
+  - He found the folder simply by retracing his own route by taxi, which anyone could do after losing it.
+  - The guards had already noticed the fall on camera, so the folder was waiting at the first place regardless of any replay.
+  alternatives_ru:
+  - Он нашёл папку просто повторив свой маршрут на такси, что мог бы сделать любой.
+  - Охранники уже видели падение на камере, так что папка ждала в первом месте независимо от перепросмотра.
+  assumptions_en:
+  - The author's account of the day is accurate and complete.
+  - The conclusion is the author's belief and is recorded as stated, not as shown.
+  assumptions_ru:
+  - Рассказ автора о дне точен и полон.
+  - Вывод есть убеждение автора и записан как заявленный, а не как показанный.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-eagles-gift-technique
+  claim_en: A caption says Castaneda's 'The Eagle's Gift' first described the recapitulation technique that Don Juan Matus
+    taught Castaneda, and that the author learned it from Castaneda's books.
+  claim_ru: Подпись говорит, что в «Даре Орла» впервые описана техника перепросмотра, которой Дон Хуан Матус обучил Кастанеду
+    и которую автор изучал по его книгам.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: castaneda-eagles-gift
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: в неё впервые описалась техника перепросмотра, которой Дон Хуан Матус обучил Кастанеду, и которую по его книгам
+      изучал я
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: An independent record (document, witness, log) contradicting the author's account of this point; the
+    record shows only that the author says it.
+  falsifiable_by_ru: Независимая запись (документ, свидетель, журнал), противоречащая рассказу автора в этом пункте; запись
+    показывает лишь, что автор так говорит.
+  alternatives_en:
+  - Memory error or later reconstruction of a long-past event.
+  - Embellishment or interpretation added in retelling.
+  alternatives_ru:
+  - Ошибка памяти или поздняя реконструкция давнего события.
+  - Приукрашивание или толкование, добавленные при пересказе.
+  assumptions_en:
+  - The author reports honestly and from memory; nothing independent is available.
+  assumptions_ru:
+  - Автор рассказывает честно и по памяти; независимых данных нет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-epilogue-vision-etheric
+  claim_en: The epilogue says the author came to these lands with theory only and will leave with a vision of the etheric
+    plane; the 'most incredible' part is promised for later.
+  claim_ru: Эпилог говорит, что автор приехал только с теорией, а уедет с видением эфирного плана; «самое невероятное» обещано
+    позже.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: я приехал в эти земли только с теорией, а уеду с видением эфирного плана
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-scope-magic-only
+  claim_en: The author says he leaves out most of this period of his biography because the page is devoted to magic.
+  claim_ru: Автор говорит, что многое из этого периода биографии опускает, потому что страница посвящена магии.
+  type: observation
+  polarity: negative
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: Мне есть много о чём рассказать в этот период моей биографии, но эта страница посвящена Магии
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-gagarin-start-caption
+  claim_en: A caption says the Gagarin launch site is where Gagarin, the first person of the current civilization, went into
+    space.
+  claim_ru: Подпись говорит, что со Гагаринского старта в космос отправился Гагарин, «первый человек текущей цивилизации».
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: encyclopedic-captions
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: с этого места Гагарин и собсвенно первый человек текущей цивилизации отправился в космос
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-expedition-42-caption
+  claim_en: A caption lists the crew of ISS Expedition 42 (commander from NASA, two flight engineers from Roscosmos and ESA)
+    with no link to the story.
+  claim_ru: Подпись перечисляет экипаж экспедиции МКС-42 (командир от NASA, бортинженеры от Роскосмоса и ESA) без связи с
+    повествованием.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: encyclopedic-captions
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: 42—я экспедиция на Международную Космическую Станцию, состав экипажа
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319
+- id: f-hard-earlier-post-cosmodrome
+  claim_en: The author says he had already written a little about his cosmodrome adventures earlier, in the post 'My life,
+    episode I', and that the story continues.
+  claim_ru: Автор говорит, что уже немного писал о приключениях на космодроме в посте «Моя жизнь. Эпизод I» и что продолжение
+    следует.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data or reference shown at this place.
+  scope_ru: Утверждение статьи; данных и ссылок в этом месте нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: author-my-life-episode-1
+    locator: documents/hard-in-learning-easy-in-space/content.ru.md:3
+    quote: До этого я уже немного писал о своих приключениях на космодроме
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0319

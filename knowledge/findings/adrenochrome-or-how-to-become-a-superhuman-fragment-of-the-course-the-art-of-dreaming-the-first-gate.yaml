@@ -1,0 +1,2113 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-adreno-pineal-description
+  claim_en: The article opens with an unattributed encyclopedic block saying the pineal gland (epiphysis) is a neuro-endocrine
+    gland of the midbrain region that produces melatonin, serotonin, adrenoglomerulotropin and dimethyltryptamine and lies
+    behind the blood-brain barrier.
+  claim_ru: 'Статья открывается неподписанным энциклопедическим блоком: эпифиз — нейроэндокринная железа области среднего
+    мозга, вырабатывает мелатонин, серотонин, адреногломерулотропин и диметилтриптамин и находится за гематоэнцефалическим
+    барьером.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: encyclopedic-text-implicit
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:1
+    quote: It produces melatonin , serotonin , adrenoglomerulotropin , dimethyltryptamine .
+    relation: supports
+  - source: encyclopedic-text-implicit
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:1
+    quote: Based on morphological features, the epiphysis is classified as an organ located behind the blood-brain barrier.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-no-vector-entropy
+  claim_en: The article says a person whose consciousness is an amorphous information structure with no direction of growth
+    adds entropy to the 'System' (the planet's consciousness).
+  claim_ru: Статья говорит, что человек, чьё сознание — аморфная информационная структура без направления роста, увеличивает
+    энтропию в «Системе» (сознании планеты).
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:5
+    quote: amorphous informational structure or its semblance
+    relation: supports
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:5
+    quote: '***individual*** ***consciousness causes growth***'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim adds the parenthetical equation 'System' = the planet's consciousness, which comes from line 11, not from
+      the quoted sentence (line 5); two statements merged.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-gaia-proven
+  claim_en: The article states that the Gaia Hypothesis is currently proven and that it means the planet Earth is a single
+    Superorganism.
+  claim_ru: Статья утверждает, что «Гипотеза Геи» в настоящее время доказана и означает, что планета Земля — единый Сверхорганизм.
+  type: review-statement
+  polarity: positive
+  scope_en: The article cites a Wikipedia page and its own earlier article, not a paper; it does not say who proposed the
+    hypothesis or what 'proven' rests on.
+  scope_ru: Статья ссылается на страницу Википедии и собственную прежнюю статью, не на работу; не говорит, кто выдвинул гипотезу
+    и на чём основано «доказана».
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-gaia-hypothesis
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:9
+    quote: which is currently proven, the planet
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-system-is-earth-consciousness
+  claim_en: The article equates the 'System' with the 'Consciousness of planet Earth' and refers to the author's other articles
+    for details.
+  claim_ru: Статья отождествляет «Систему» с «Сознанием планеты Земля» и отсылает к другим статьям автора за подробностями.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-art-gaia-channel
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:11
+    quote: More details about the ***"Gaia Hypothesis"*** and what is ***"System"*** or ***"Consciousness of planet Earth"***
+      can be found in one of my articles
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-restricted-access-system-operator
+  claim_en: 'The article says a person without a growth vector in their consciousness has sharply restricted access rights:
+    they are not allowed significant work with the collective unconscious as ''system operator'' or to change event parameters
+    within the System, and are used like a cell with a limited division cycle to be replaced.'
+  claim_ru: 'Статья говорит, что человек без вектора роста в сознании резко ограничен в правах доступа: ему не позволено существенно
+    работать с коллективным бессознательным как «оператору системы» или менять параметры событий в Системе, он используется
+    как клетка с ограниченным циклом делений для последующей замены.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:19
+    quote: '***not allowed to engage in any significant work with the collective unconscious as the system operator***'
+    relation: supports
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:19
+    quote: with a limited cycle of divisions and growth
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: No observable difference in ability to influence outcomes between people with and without a stated growth
+    direction, under defined and blinded measures of 'work with the collective unconscious'.
+  falsifiable_by_ru: Отсутствие наблюдаемой разницы в способности влиять на исходы между людьми с заявленным направлением
+    роста и без него при заданных слепых мерах «работы с коллективным бессознательным».
+  alternatives_en:
+  - Differences in life outcomes are explained by ordinary psychology and circumstances, not by access rights to a planetary
+    system.
+  alternatives_ru:
+  - Различия в жизненных исходах объясняются обычной психологией и обстоятельствами, а не правами доступа к планетарной системе.
+  assumptions_en:
+  - The 'System' exists and has access rights.
+  - A 'growth vector' can be identified independently of the outcome.
+  assumptions_ru:
+  - «Система» существует и имеет права доступа.
+  - «Вектор роста» можно определить независимо от исхода.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-cell-replacement-selection
+  claim_en: The article says using such persons like replaceable cells ensures natural selection and evolutionary development.
+  claim_ru: Статья говорит, что использование таких людей как заменяемых клеток обеспечивает принцип естественного отбора
+    и эволюционного развития.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:19
+    quote: This ensures the principle of natural selection and evolutionary development.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-hayflick-limit
+  claim_en: The article reproduces that the average cell divides about 50-70 times before dying and that telomeres at the
+    chromosome ends shorten with each division (the Hayflick limit).
+  claim_ru: Статья воспроизводит, что обычная клетка делится около 50–70 раз до гибели и что при делении теломеры на концах
+    хромосом укорачиваются (предел Хейфлика).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-hayflick
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:23
+    quote: The average cell divides about 50-70 times before dying . As the cell divides, telomeres at the end of the chromosome
+      become shorter .
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-consciousness-needs-finiteness
+  claim_en: The article says the formation and growth of consciousness is impossible without understanding the finiteness
+    of one's existence through bodily experience in which the whole being realises death, marked by chemical reactions and
+    strong adrenaline release when the nervous system moves into survival mode.
+  claim_ru: Статья говорит, что формирование и рост сознания невозможны без понимания конечности своего существования через
+    телесный опыт, в котором всё существо осознаёт смерть, с химическими реакциями и мощными выбросами адреналина при переходе
+    нервной системы в режим выживания.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:29
+    quote: is impossible without understanding the
+    relation: supports
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:29
+    quote: This process is accompanied and marked by chemical reactions, with strong threats to
+    relation: supports
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:29
+    quote: mode, there are strong releases of
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-survival-nervous-system-new-modes
+  claim_en: The article says that at such moments the nervous system works in modes in which it has never worked, and the
+    person's body becomes capable of things it never could; adrenaline acts only on the peripheral nervous system.
+  claim_ru: Статья говорит, что в такие моменты нервная система работает в режимах, в которых раньше не работала, и тело человека
+    способно на то, на что раньше не было способно; адреналин действует только на периферическую нервную систему.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:37
+    quote: A person becomes capable of things he has never been capable of before, more precisely his body.
+    relation: supports
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:45
+    quote: affects only the
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim merges two separate statements: line 37 (nervous system works in new modes) and line 45 (adrenaline acts
+      only on the peripheral nervous system).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-adrenaline-definition
+  claim_en: The article reproduces from encyclopedia pages that adrenaline (epinephrine) is a catecholamine hormone made by
+    the adrenal glands from tyrosine, narrowing vessels and redistributing blood, and part of the 'fight or flight' response.
+  claim_ru: Статья воспроизводит из энциклопедических страниц, что адреналин (эпинефрин) — гормон-катехоламин надпочечников,
+    образуется из тирозина, сужает сосуды и перераспределяет кровь и участвует в реакции «бей или беги».
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-adrenaline
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:35
+    quote: a hormone synthesized by the adrenal glands.
+    relation: supports
+  - source: wiki-adrenaline
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:57
+    quote: It plays an important role in the physiological response
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-adrenaline-definition-inconsistency
+  claim_en: The article says adrenaline is made by the adrenal glands (and from tyrosine) and, a few paragraphs later, that
+    it is a hormone synthesized by the body 'from adrenaline', which is circular.
+  claim_ru: Статья говорит, что адреналин вырабатывается надпочечниками (из тирозина), а несколькими абзацами ниже — что это
+    гормон, синтезируемый организмом «из адреналина», что круг в определении.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:35
+    quote: a hormone synthesized by the adrenal glands.
+    relation: supports
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:51
+    quote: '- a hormone synthesized by the body from'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The two quoted places do not contradict each other (adrenal glands vs 'the body'); 'circular' is the writer's interpretation
+      of a garbled sentence, not a statement or a conflicting number in the text.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-epinephrine-naming-dispute
+  claim_en: The article says the names adrenaline and epinephrine both mean 'near the kidney' (Latin and Greek) and reflect
+    a more than century-old dispute between American and English universities.
+  claim_ru: Статья говорит, что названия «адреналин» и «эпинефрин» оба означают «возле почки» (латынь и греческий) и отражают
+    более чем столетний спор американских и английских университетов.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-adrenaline
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:57
+    quote: reflect a more than century-old dispute between
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-oliver-schafer-cybulski-discovery
+  claim_en: The article says the physiological action of adrenal extracts on the cardiovascular system was first described
+    in nearly simultaneous articles by the Englishmen Oliver and Schafer and the Pole Napoleon Cybulski, and that the active
+    substance was not yet identified.
+  claim_ru: Статья говорит, что физиологическое действие экстрактов надпочечников на сердечно-сосудистую систему впервые описано
+    в почти одновременных работах англичан Оливера и Шефера и поляка Наполеона Цыбульского, активное вещество ещё не было
+    выделено.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: oliver-schafer-adrenal-extract
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:63
+    quote: published almost simultaneously.
+    relation: supports
+  - source: oliver-schafer-adrenal-extract
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:69
+    quote: '***active substance was not identified***'
+    relation: supports
+  - source: cybulski-adrenal-extract
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:63
+    quote: on the ***cardiovascular system*** was first described in the articles of
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-cybulski-little-known
+  claim_en: The article says Cybulski wrote in Polish in a Jagiellonian University publication, so his work is little known,
+    whereas Oliver and Schafer published in English in J Physiol.
+  claim_ru: Статья говорит, что Цыбульский писал по-польски в издании Ягеллонского университета, поэтому его работа мало известна,
+    тогда как Оливер и Шефер публиковались по-английски в J Physiol.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: cybulski-adrenal-extract
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:69
+    quote: described his research in Polish in a preprint from the Jagiellonian University, so his work is little known.
+    relation: supports
+  - source: oliver-schafer-adrenal-extract
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:69
+    quote: published their article in English in the journal
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-cybulski-biography
+  claim_en: 'The article gives a biography of Napoleon Cybulski: born 1854, professor at the Jagiellonian University from
+    1885 to 1919 and head of its physiology department, who with a student obtained an active adrenal extract in 1893-1896
+    and in 1894 discovered the physiological action of adrenal extracts.'
+  claim_ru: 'Статья приводит биографию Наполеона Цыбульского: родился в 1854 году, с 1885 по 1919 год профессор Ягеллонского
+    университета и заведующий кафедрой физиологии, вместе с учеником получил активный экстракт надпочечников в 1893–1896 годах,
+    а в 1894 году открыл физиологическое действие экстрактов надпочечников.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: cybulski-adrenal-extract
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:75
+    quote: first obtained in 1893–1896 an active extract of the adrenal glands
+    relation: supports
+  - source: cybulski-adrenal-extract
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:75
+    quote: discovered the physiological action of adrenal extracts
+    relation: supports
+  - source: cybulski-adrenal-extract
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:67
+    quote: born on September 13, 1854
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-adrenaline-cannot-cross-bbb
+  claim_en: The article says adrenaline cannot overcome the blood-brain barrier and so cannot effectively affect the brain
+    and the pineal gland, because the barrier is virtually impermeable to catecholamines, with the hypothalamic neurons almost
+    the only exception.
+  claim_ru: Статья говорит, что адреналин не может преодолеть гематоэнцефалический барьер и поэтому не может эффективно влиять
+    на мозг и эпифиз, так как барьер практически непроницаем для катехоламинов, почти единственное исключение — нейроны гипоталамуса.
+  type: mechanism
+  polarity: positive
+  scope_en: Retold passage with no named source; the 'experiments with tritium-labeled adrenaline' are not cited.
+  scope_ru: Пересказанный фрагмент без названного источника; «опыты с тритиевым адреналином» не цитируются.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: encyclopedic-text-implicit
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:81
+    quote: is unable to overcome the
+    relation: supports
+  - source: encyclopedic-text-implicit
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:89
+    quote: is virtually impermeable to
+    relation: supports
+  - source: encyclopedic-text-implicit
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:89
+    quote: Almost the only known exception is the
+    relation: supports
+  - source: encyclopedic-text-implicit
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:89
+    quote: as confirmed by experiments with
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A study showing that circulating adrenaline reaches the pineal gland or adjacent brain tissue in meaningful
+    amounts, or that peripheral adrenaline changes pineal function directly.
+  falsifiable_by_ru: Исследование, показывающее, что циркулирующий адреналин достигает эпифиза или соседней мозговой ткани
+    в значимом количестве или что периферический адреналин напрямую меняет работу эпифиза.
+  alternatives_en:
+  - Peripheral adrenaline changes brain function indirectly (through vagal signalling, glucose and arousal) without crossing
+    the barrier.
+  alternatives_ru:
+  - Периферический адреналин меняет работу мозга косвенно (через вагусные сигналы, глюкозу и возбуждение), не проходя барьер.
+  assumptions_en:
+  - The barrier is equally tight in all conditions and brain regions.
+  - The unattributed passage reports the literature correctly.
+  assumptions_ru:
+  - Барьер одинаково плотен при всех условиях и во всех областях мозга.
+  - Неподписанный фрагмент верно передаёт литературу.
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim joins line 81 (adrenaline unable to cross the barrier), line 89 (barrier impermeable to catecholamines) and
+      an unexplained 'exception' with a causal 'because' that the text does not state.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-bbb-structure-history
+  claim_en: The article describes the blood-brain barrier as endothelial cells on a basal membrane plus a layer of neurons
+    forming a three-dimensional network that regulates entry of active substances and blocks foreign substances, and says
+    it was partially revealed 130 years ago.
+  claim_ru: Статья описывает гематоэнцефалический барьер как эндотелиальные клетки на базальной мембране плюс слой нейронов
+    в трёхмерную сеть, регулирующий проникновение активных веществ и не пускающий чужеродные, и говорит, что он частично открыт
+    130 лет назад.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: encyclopedic-text-implicit
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:81
+    quote: ago, one of the brain's mechanisms was partially revealed to humanity
+    relation: supports
+  - source: encyclopedic-text-implicit
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:81
+    quote: '***This structure allows regulating the penetration of biologically active substances from the blood into the
+      brain***'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-bbb-circadian
+  claim_en: The article says a team led by Professor Amita Sehgal of the University of Pennsylvania found that the cells of
+    the blood-brain barrier follow circadian rhythms and the barrier's permeability changes with the time of day.
+  claim_ru: Статья говорит, что команда профессора Амиты Сегал из Пенсильванского университета обнаружила, что клетки гематоэнцефалического
+    барьера следуют циркадным ритмам и проницаемость барьера меняется в зависимости от времени суток.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sehgal-bbb-circadian
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:95
+    quote: This was discovered by a team of biologists led by
+    relation: supports
+  - source: sehgal-bbb-circadian
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:95
+    quote: the barrier's permeability changes depending on the time of day.
+    relation: supports
+  - source: sehgal-bbb-circadian
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:97
+    quote: A Circadian Clock in the Blood-Brain Barrier Regulates Xenobiotic Efflux
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-adrenochrome-crosses-and-activates
+  claim_en: The article says adrenochrome, formed by oxidation of adrenaline, overcomes the blood-brain barrier and activates
+    brain function, bringing brain and consciousness into the fourth working mode, the 'Magical State'.
+  claim_ru: Статья говорит, что адренохром, образующийся при окислении адреналина, преодолевает гематоэнцефалический барьер
+    и активирует работу мозга, переводя мозг и сознание в четвёртый рабочий режим — «Магическое Состояние».
+  type: hypothesis
+  polarity: positive
+  scope_en: No source is given for the claim that adrenochrome crosses the barrier or activates brain function.
+  scope_ru: Источник утверждения о прохождении барьера и активации мозга адренохромом не назван.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:107
+    quote: performs the function of overcoming
+    relation: supports
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:107
+    quote: '***fourth basic working mode*** called ***"Magical State"***'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Measuring brain adrenochrome and showing that it does not rise during the claimed practices, or that
+    raising it does not produce any change in brain activity, state of consciousness or measurable ability.
+  falsifiable_by_ru: Измерение адренохрома в мозге, показывающее, что он не растёт при заявленных практиках, или что его повышение
+    не вызывает изменений активности мозга, состояния сознания и измеримых способностей.
+  alternatives_en:
+  - Altered states during such practices come from hyperventilation, hypoxia, expectation and suggestion rather than adrenochrome.
+  alternatives_ru:
+  - Изменённые состояния при таких практиках вызываются гипервентиляцией, гипоксией, ожиданием и внушением, а не адренохромом.
+  assumptions_en:
+  - Adrenochrome is formed in the brain in meaningful amounts.
+  - It crosses the barrier and acts on neurons as claimed.
+  assumptions_ru:
+  - Адренохром образуется в мозге в значимых количествах.
+  - Он проходит барьер и действует на нейроны так, как заявлено.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-lecture-on-magical-state
+  claim_en: 'The article says the Magical State of consciousness is detailed in one of the lectures of the course ''The Art
+    of Dreaming — The First Gate'' and that four states are studied in the course: arousal, sleep, lucid dreams and magical
+    states.'
+  claim_ru: 'Статья говорит, что Магическое Состояние сознания подробно описано в одной из лекций курса «Искусство сновидения
+    — Первые Врата» и что в курсе изучаются четыре состояния: бодрствование, сон, осознанные сны и магические состояния.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: course-art-of-dreaming-first-gate
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:107
+    quote: This mode of consciousness operation was detailed in one of the lectures of this course.
+    relation: supports
+  - source: course-art-of-dreaming-first-gate
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:189
+    quote: and all four states of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges two statements from different paragraphs (line 107 lecture pointer; line 189 list of four states).
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-magical-state-effects
+  claim_en: The article says the Magical State lets an individual Mage consciousness influence their own body and its autonomous
+    systems and the objective reality within the 'fields of the planet Earth', that is within Gaia consciousness.
+  claim_ru: Статья говорит, что Магическое Состояние позволяет сознанию отдельного Мага влиять на собственное тело и его автономные
+    системы и на объективную реальность внутри «полей планеты Земля», то есть внутри Сознания Геи.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: course-art-of-dreaming-first-gate
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:107
+    quote: to influence both their
+    relation: supports
+  - source: course-art-of-dreaming-first-gate
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:107
+    quote: '***objective reality within the "fields of the planet Earth"***'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Pre-registered blinded tests of practitioners in the Magical State showing no influence on autonomic
+    parameters or on external events beyond chance.
+  falsifiable_by_ru: Предрегистрированные слепые испытания практиков в Магическом Состоянии, не показывающие влияния на вегетативные
+    показатели или внешние события сверх случайного.
+  alternatives_en:
+  - Voluntary influence on autonomic parameters is known for trained breathing and meditation; influence on external reality
+    is not demonstrated.
+  alternatives_ru:
+  - Произвольное влияние на вегетативные показатели известно для тренированного дыхания и медитации; влияние на внешнюю реальность
+    не показано.
+  assumptions_en:
+  - Individual consciousness can act on a planetary field.
+  - The state can be induced and detected on demand.
+  assumptions_ru:
+  - Индивидуальное сознание может действовать на планетарное поле.
+  - Состояние можно вызвать и обнаружить по требованию.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-gaia-collective-weather
+  claim_en: The article says organisms of people, animals and plants collectively form weather, earthquakes through lithospheric
+    plate shift, epidemics and population regulation through their biological communication systems within Gaia superconsciousness.
+  claim_ru: Статья говорит, что организмы людей, животных и растений коллективно формируют погоду, землетрясения из-за сдвига
+    литосферных плит, эпидемии и регуляцию численности видов через биологические системы коммуникации внутри Сверхсознания
+    Геи.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:107
+    quote: form such macro manifestations as
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-sephirotic-magic-principle
+  claim_en: The article says the entire 'Sephirotic Magic' is built on the interaction of an individual Mage consciousness
+    with the 'Superconsciousness of the planet Earth'.
+  claim_ru: Статья говорит, что вся «Сефиротическая Магия» построена на взаимодействии сознания отдельного Мага со «Сверхсознанием
+    планеты Земля».
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: course-art-of-dreaming-first-gate
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:107
+    quote: that the entire ***"Sephirotic Magic"*** is built.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-hypoxia-method
+  claim_en: The article says a large amount of adrenochrome, needed to move brain function into the fourth Magical mode, can
+    be obtained by lowering the oxygen concentration in body tissues after first changing blood pH.
+  claim_ru: Статья говорит, что большое количество адренохрома, необходимое для перевода работы мозга в четвёртый Магический
+    режим, можно получить, снизив концентрацию кислорода в тканях тела после предварительного изменения pH крови.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:115
+    quote: can be obtained by reducing the oxygen concentration in the body tissues, with prior alteration of
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Measurement of adrenochrome (or its metabolites) in blood, cerebrospinal fluid or brain before and after
+    the practice showing no rise beyond baseline variation.
+  falsifiable_by_ru: Измерение адренохрома (или его метаболитов) в крови, ликворе или мозге до и после практики, не показывающее
+    роста выше фоновой вариации.
+  alternatives_en:
+  - Hypoxia raises many stress-related compounds and radicals; adrenochrome is not shown to be the relevant one.
+  alternatives_ru:
+  - Гипоксия повышает множество связанных со стрессом веществ и радикалов; адренохром не показан как значимый.
+  assumptions_en:
+  - Adrenochrome is the active mediator.
+  - The cited cellular findings carry over to a whole-body practice.
+  assumptions_ru:
+  - Адренохром — действующий медиатор.
+  - Клеточные находки переносятся на практику всего тела.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-hypoxia-reduced-coenzymes
+  claim_en: The article retells, without a named source, that hypoxia accumulates reduced forms of coenzymes (NADH, NADPH,
+    FADH, ubiquinones) and that mitochondrial radical-forming systems are pH-dependent and activated in acidosis.
+  claim_ru: Статья без названного источника пересказывает, что гипоксия накапливает восстановленные формы коферментов (NADH,
+    NADPH, FADH, убихиноны) и что радикалообразующие системы митохондрий зависят от pH и активируются при ацидозе.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: encyclopedic-text-implicit
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:123
+    quote: is accompanied by the accumulation of a large amount of reduced forms of various compounds
+    relation: supports
+  - source: encyclopedic-text-implicit
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:135
+    quote: '***radical-forming systems of mitochondria are pH-dependent***'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-ischemia-ros-mitochondria
+  claim_en: The article retells, without a named source, that in ischemia reactive oxygen species formation in mitochondria
+    rises sharply as the respiratory chain is blocked, with enzyme complexes activated when cerebral blood flow falls below
+    20 ml/100 g/min, and that mitochondria are the primary ROS source.
+  claim_ru: Статья без названного источника пересказывает, что при ишемии образование активных форм кислорода в митохондриях
+    резко растёт при блокаде дыхательной цепи, ферментные комплексы активируются при снижении мозгового кровотока ниже 20
+    мл/100 г/мин, а митохондрии — основной источник АФК.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: encyclopedic-text-implicit
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:143
+    quote: are activated in response to a decrease in cerebral blood flow below 20 ml/100 g/min.
+    relation: supports
+  - source: encyclopedic-text-implicit
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:143
+    quote: There is ***compelling evidence*** that the central role in ***ROS production belongs to mitochondria***
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-catecholamine-ros-pathways
+  claim_en: 'The article names two pathways by which ROS arise with catecholamines: initiation in target organs such as the
+    brain, and formation of active oxygen forms as in adrenaline biosynthesis and the oxidation of adrenaline to adrenochrome.'
+  claim_ru: 'Статья называет два пути возникновения АФК при участии катехоламинов: запуск в органах-мишенях, таких как мозг,
+    и образование активных форм кислорода, как при биосинтезе адреналина и окислении адреналина до адренохрома.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: encyclopedic-text-implicit
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:143
+    quote: The first pathway of ***CRO initiation by catecholamines*** is possible in
+    relation: supports
+  - source: encyclopedic-text-implicit
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:149
+    quote: The second pathway can be implemented through the formation of active oxygen forms, in particular,
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-breathing-ph-adrenochrome
+  claim_en: The article says that if controlled breathing practice shifts blood pH from acidic to alkaline, the amount of
+    adrenochrome released when the respiratory chain is interrupted will be significant and the negative consequences of ordinary
+    hypoxia do not occur at all.
+  claim_ru: Статья говорит, что если практика контролируемого дыхания сдвигает pH крови от кислого к щелочному, количество
+    адренохрома, высвобождаемого при прерывании дыхательной цепи, будет значительным, а негативные последствия обычной гипоксии
+    не возникнут вовсе.
+  type: causal
+  polarity: positive
+  scope_en: Practice to be taught later in the course; the article gives no protocol, measurement or participant data.
+  scope_ru: Практика, которой обучают позже в курсе; протокола, измерений и данных участников статья не даёт.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:149
+    quote: '***controlled breathing practice, the blood pH changes from acidic to alkaline***'
+    relation: supports
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:149
+    quote: '***the amount of adrenochrome released upon interruption of the respiratory chain will be significant***'
+    relation: supports
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:149
+    quote: '***and the negative consequences resulting from ordinary classical hypoxia do not occur at all***'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Controlled comparison of the breathing practice with a sham practice, measuring blood pH, adrenochrome
+    and adverse effects (e.g. dizziness, tetany, syncope), showing no adrenochrome rise or the usual hypoxic and hyperventilation
+    adverse effects.
+  falsifiable_by_ru: 'Контролируемое сравнение дыхательной практики с имитацией: pH крови, адренохром и побочные эффекты (головокружение,
+    тетания, обморок) — без роста адренохрома или с обычными побочными эффектами гипоксии и гипервентиляции.'
+  alternatives_en:
+  - Alkalosis from hyperventilation is itself known to cause dizziness and tingling and can mimic altered states, without
+    adrenochrome.
+  alternatives_ru:
+  - Алкалоз при гипервентиляции сам известен головокружением и покалыванием и может имитировать изменённые состояния без адренохрома.
+  assumptions_en:
+  - Alkaline pH is compatible with the hypoxic mechanism described.
+  - The practice avoids all negative consequences of hypoxia.
+  assumptions_ru:
+  - Щелочной pH совместим с описанным гипоксическим механизмом.
+  - Практика избегает всех негативных последствий гипоксии.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-belenichev-pointer
+  claim_en: The article points to the work 'Neuroprotection and Neuroplasticity' (a multi-author text with named authors and
+    two reviewers) for more detail on the hypoxia and ROS mechanism.
+  claim_ru: Статья отсылает к работе «Нейропротекция и нейропластичность» (многоавторский текст с названными авторами и двумя
+    рецензентами) за подробностями о механизме гипоксии и АФК.
+  type: review-statement
+  polarity: positive
+  scope_en: The work was not opened; whether it supports the adrenochrome practice is not checked.
+  scope_ru: Работа не открывалась; поддерживает ли она практику с адренохромом — не проверено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: belenichev-neuroprotection
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:149
+    quote: More details on this can be found in the scientific work
+    relation: supports
+  - source: belenichev-neuroprotection
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:151
+    quote: 'Authors: Belenichev I. F., Cherniy V. I., Nagornaya E. A.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says the work gives detail on 'the hypoxia and ROS mechanism'; the quote says only 'more details on this',
+      where 'this' is the breathing, pH and adrenochrome sentence. The scope of the pointer is inferred.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-smythies-osmond-1952-m-factor
+  claim_en: The article says that in 1952 Smythies and Osmond, noting the similarity of mescaline hallucinations to schizophrenic
+    ones, hypothesised that schizophrenia is caused by an endogenous hallucinogen, the 'M-factor', and identified an adrenaline
+    oxidation product, adrenochrome, as its candidate.
+  claim_ru: Статья говорит, что в 1952 году Смизис и Осмонд, отметив сходство мескалиновых галлюцинаций с шизофреническими,
+    выдвинули гипотезу, что шизофрению вызывает эндогенный галлюциноген — «М-фактор», и назвали кандидатом продукт окисления
+    адреналина адренохром.
+  type: observation
+  polarity: positive
+  scope_en: The article says nothing about the later fate of this hypothesis.
+  scope_ru: Статья ничего не говорит о дальнейшей судьбе этой гипотезы.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: smythies-osmond-1952
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:157
+    quote: hypothesized that ***schizophrenia may be caused by an endogenous hallucinogen***
+    relation: supports
+  - source: smythies-osmond-1952
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:157
+    quote: they formulated the pathogenesis hypothesis of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-osmond-hoffer-vitamins
+  claim_en: The article says Osmond and Hoffer proposed treating schizophrenia with very large doses of vitamin C and vitamin
+    B3 to lower adrenochrome in the brain.
+  claim_ru: Статья говорит, что Осмонд и Хоффер предложили лечить шизофрению очень большими дозами витаминов C и B3, чтобы
+    снизить адренохром в мозге.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: smythies-osmond-1952
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:157
+    quote: proposed treating schizophrenia with very large doses of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-adrenochrome-produced-in-pineal
+  claim_en: The article says adrenochrome is synthesised in laboratories and sold in pharmacies, is produced in the adrenal
+    glands and the pineal gland of the brain, and is a free-radical (quinoid) oxidation product of adrenaline in oxidative
+    stress; the pineal production is the fact most important to the course.
+  claim_ru: Статья говорит, что адренохром синтезируют в лабораториях и продают в аптеках, он образуется в надпочечниках и
+    в эпифизе мозга и является продуктом свободнорадикального (хиноидного) окисления адреналина при окислительном стрессе;
+    образование в эпифизе — самый важный для курса факт.
+  type: observation
+  polarity: positive
+  scope_en: Encyclopedic page not opened; the article gives no study showing adrenochrome in the human pineal gland.
+  scope_ru: Энциклопедическая страница не открывалась; статья не приводит исследования, показывающего адренохром в эпифизе
+    человека.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-adrenochrome
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:165
+    quote: (this fact is the most important within the framework of the course being conducted)
+    relation: supports
+  - source: wiki-adrenochrome
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:165
+    quote: '***produced in the adrenal glands*** and ***pineal gland of the brain***'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-fringe-prototype
+  claim_en: The article says the fictional substance Cortexiphan in the TV series Fringe (premiered 2008 on Fox) had as its
+    real-world prototype endogenous adrenochrome.
+  claim_ru: Статья говорит, что вымышленное вещество кортексифан из сериала «Грань» (премьера 2008 года на Fox) имело в реальности
+    прототипом эндогенный адренохром.
+  type: hypothesis
+  polarity: positive
+  scope_en: A fictional work used as illustration; no statement by its makers is cited.
+  scope_ru: Вымышленное произведение как иллюстрация; заявлений его создателей не приведено.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:173
+    quote: which premiered on ***September 9, 2008*** in the ***USA*** on the ***Fox*** channel.
+    relation: supports
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:181
+    quote: The prototype of this substance in reality was endogenous adrenochrome
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-adrenochrome-speeds-computation
+  claim_en: The article says adrenochrome that crosses the blood-brain barrier raises the speed of the brain's computational
+    processes, involving both hemispheres and the pineal gland.
+  claim_ru: Статья говорит, что адренохром, проникающий через гематоэнцефалический барьер, повышает скорость вычислительных
+    процессов мозга, вовлекая оба полушария и эпифиз.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:189
+    quote: increases the speed of computational processes of the
+    relation: supports
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:189
+    quote: involving both hemispheres and
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-stress-keeps-pineal-alive
+  claim_en: The article says people under prolonged stress with risk to life keep their pineal gland alive, which otherwise
+    dies by about age 25 in almost everyone, and so have more pronounced magical abilities such as Vision and control of other
+    people and reality through their own consciousness.
+  claim_ru: Статья говорит, что люди, живущие в длительном стрессе с риском для жизни, сохраняют живой эпифиз, который у почти
+    всех иначе погибает к 25 годам, и потому у них сильнее выражены магические способности — Видение и управление другими
+    людьми и реальностью через собственное сознание.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:189
+    quote: ultimately keep alive their
+    relation: supports
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:189
+    quote: due to natural causes in almost all people.
+    relation: supports
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:189
+    quote: Also, such individuals have more pronounced
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Imaging or autopsy data showing the pineal gland persists into adulthood in most people regardless of
+    stress history, and a blinded ability test showing no advantage in people with prolonged life-risk stress.
+  falsifiable_by_ru: Данные визуализации или вскрытий, показывающие, что эпифиз сохраняется во взрослом возрасте у большинства
+    независимо от истории стресса, и слепой тест способностей без преимущества у людей с длительным стрессом и риском для
+    жизни.
+  alternatives_en:
+  - The pineal gland persists in adults (calcification is not death of the gland) and chronic stress is mostly harmful to
+    cognition.
+  alternatives_ru:
+  - Эпифиз сохраняется у взрослых (кальцификация не означает гибели железы), а хронический стресс в основном вредит мышлению.
+  assumptions_en:
+  - The pineal gland dies by 25 in almost everyone.
+  - '''Magical abilities'' can be measured and compared across groups.'
+  assumptions_ru:
+  - Эпифиз гибнет к 25 годам почти у всех.
+  - «Магические способности» можно измерить и сравнить между группами.
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim turns the text's 'Also, such individuals have more pronounced magical abilities' into a consequence ('and
+      so'), and merges two statements; the type 'prediction' does not fit.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-successful-mages-from-harsh-countries
+  claim_en: The article says the most successful Mages in training come from the poorest, most dangerous, criminal and corrupt
+    countries and societies, with very strong Adepts in countries with unstable dictatorships, because survival there demands
+    active use of consciousness.
+  claim_ru: Статья говорит, что самые успешные в обучении Маги — из самых бедных, опасных, криминальных и коррумпированных
+    стран и обществ, а очень сильные Адепты встречаются в странах с нестабильными диктатурами, потому что выживание там требует
+    активно использовать сознание.
+  type: observation
+  polarity: positive
+  scope_en: Presented as an observation but no data, count or criteria for 'successful' are given.
+  scope_ru: Подано как наблюдение, но данных, подсчёта и критериев «успешности» нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:189
+    quote: For these reasons, the most successful
+    relation: supports
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:189
+    quote: human life is worthless
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-pineal-insight
+  claim_en: The article says activation of the pineal gland without a physical threat produces illumination, inspiration,
+    flow or insight, and that most scientific discoveries occur during such activation.
+  claim_ru: Статья говорит, что активация эпифиза без угрозы физического уничтожения даёт озарение, вдохновение, состояние
+    потока или инсайт и что именно во время такой активации происходит большинство научных открытий.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:195
+    quote: It is precisely during the activation of the ***pineal gland that most scientific discoveries occur***.
+    relation: supports
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:195
+    quote: a redistribution of potential occurs
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-motionless-body-accumulation-quantum
+  claim_en: The article says that with a motionless physical body endogenous adrenochrome accumulates in the pineal gland
+    and raises its function orders of magnitude, which under mortal danger strengthens quantum computing processes in the
+    brain to find survival solutions.
+  claim_ru: Статья говорит, что при неподвижном теле эндогенный адренохром накапливается в эпифизе и повышает его функцию
+    на порядки, что при смертельной опасности усиливает квантовые вычислительные процессы в мозге для поиска решений выживания.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:195
+    quote: in conditions of a ***motionless physical body***, it begins to accumulate in the ***pineal gland***
+    relation: supports
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:195
+    quote: leads to the enhancement of ***quantum computing processes in the brain***
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Measurements showing no pineal adrenochrome accumulation in motionless or immobilised subjects, or showing
+    that brain computation under threat is explained by classical neural processes with no evidence of quantum computation.
+  falsifiable_by_ru: Измерения, не показывающие накопления адренохрома в эпифизе у неподвижных или обездвиженных людей, или
+    показывающие, что вычисления мозга при угрозе объясняются классическими нейронными процессами без признаков квантовых.
+  alternatives_en:
+  - Fast decisions in danger come from stress hormones and trained reflexes in classical neural circuits.
+  alternatives_ru:
+  - Быстрые решения в опасности обеспечиваются стресс-гормонами и натренированными рефлексами в классических нейронных цепях.
+  assumptions_en:
+  - The brain performs quantum computation relevant to behaviour.
+  - Immobility causes adrenochrome accumulation specifically in the pineal gland.
+  assumptions_ru:
+  - Мозг выполняет квантовые вычисления, значимые для поведения.
+  - Неподвижность вызывает накопление адренохрома именно в эпифизе.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-superhuman-state
+  claim_en: The article says that when the surplus computing power is not needed for survival it activates 'Magical consciousness
+    abilities' and for a short time the person becomes a superhuman with psychokinetic abilities.
+  claim_ru: Статья говорит, что когда избыточная вычислительная мощность не нужна для выживания, она активирует «Магические
+    способности сознания», и на короткое время человек становится сверхчеловеком с психокинетическими способностями.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:195
+    quote: a person becomes a superhuman, acquiring various psychokinetic abilities.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Controlled demonstration, with independent observers and pre-registered criteria, that a person in the
+    described state cannot influence objects or events beyond chance.
+  falsifiable_by_ru: Контролируемая демонстрация с независимыми наблюдателями и предрегистрированными критериями, что человек
+    в описанном состоянии не может влиять на предметы или события сверх случайного.
+  alternatives_en:
+  - Reports of psychokinesis arise from misperception, suggestion or fraud; no controlled evidence of psychokinesis exists.
+  alternatives_ru:
+  - Сообщения о психокинезе возникают из-за ошибок восприятия, внушения или обмана; контролируемых доказательств психокинеза
+    нет.
+  assumptions_en:
+  - Excess brain computation exists and can be redirected.
+  - Psychokinesis is a real effect.
+  assumptions_ru:
+  - Избыточные вычисления мозга существуют и могут перенаправляться.
+  - Психокинез — реальный эффект.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-black-magicians-harvest-claim
+  claim_en: The author says that for two years he has been receiving information that the modern ruling elite of the 'third
+    caste' has been enslaved by 'Black Magicians' who passed on a technology for obtaining pure adrenochrome from the blood
+    and pineal glands of terrorised children, sold as an expensive narcotic on the black market; no source, case or evidence
+    is given.
+  claim_ru: Автор говорит, что два года постоянно получает информацию о том, что современная правящая элита «третьей касты»
+    порабощена «Чёрными Магами», передавшими ей технологию получения чистого адренохрома из крови и эпифиза запуганных детей,
+    продаваемого как дорогой наркотик на чёрном рынке; ни источника, ни случая, ни доказательств не приводится.
+  type: personal-account
+  polarity: positive
+  scope_en: An allegation of serious crime stated as the author's received information; unverified and not supported by any
+    cited source.
+  scope_ru: Утверждение о тяжком преступлении, поданное как полученная автором информация; не проверено и не подкреплено названным
+    источником.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: black-magician-information
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:201
+    quote: For the past two years, I have been constantly receiving information that the
+    relation: supports
+  - source: black-magician-information
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:201
+    quote: The finished product is then sold as a high-quality expensive narcotic drug.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-endogenous-vs-synthetic-adrenochrome
+  claim_en: The article says that, contrary to the mass-media argument that adrenochrome is cheap to synthesise, any scientist
+    familiar with the issue knows that endogenous and chemically obtained adrenochrome are completely different substances.
+  claim_ru: 'Статья говорит, что вопреки аргументу СМИ о дешевизне синтеза адренохрома любой знакомый с вопросом учёный знает:
+    эндогенный и химически полученный адренохром — совершенно разные вещества.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:201
+    quote: '***endogenous and chemically obtained adrenochrome are completely different substances***'
+    relation: supports
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:201
+    quote: any scientist familiar with this issue knows well that
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Chemical analysis showing that adrenochrome from the body and from the laboratory is the same molecule
+    with the same properties, since chemical identity is defined by structure.
+  falsifiable_by_ru: Химический анализ, показывающий, что адренохром из организма и из лаборатории — одна и та же молекула
+    с теми же свойствами, так как химическая идентичность определяется структурой.
+  alternatives_en:
+  - A molecule is the same whatever its origin; any difference would lie in purity, dose or the co-occurring compounds.
+  alternatives_ru:
+  - Молекула одна и та же независимо от происхождения; различие может быть лишь в чистоте, дозе и сопутствующих соединениях.
+  assumptions_en:
+  - '''Endogenous'' adrenochrome has a distinct chemical property.'
+  - The unnamed scientists exist and agree.
+  assumptions_ru:
+  - У «эндогенного» адренохрома есть отличное химическое свойство.
+  - Безымянные учёные существуют и согласны.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-self-generation-practice
+  claim_en: The article says any person, through work with the body and consciousness and specific practices, can independently
+    generate their own endogenous adrenochrome, so there is no objective reason to harm others for it.
+  claim_ru: Статья говорит, что любой человек через работу с телом и сознанием и специальные практики способен самостоятельно
+    вырабатывать свой эндогенный адренохром, поэтому нет объективной причины жертвовать ради него чужими жизнями.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: course-art-of-dreaming-first-gate
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:201
+    quote: through the ***implementation of specific*** practices
+    relation: supports
+  - source: course-art-of-dreaming-first-gate
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:201
+    quote: '***independently generate their endogenous adrenochrome***'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-adreno-disinformation-stance
+  claim_en: The article says a whole system of disinformation exists to ridicule and discredit Mages who know the truth, citing
+    as its main argument the claim that adrenochrome can be synthesised cheaply; critics' arguments are thus treated as part
+    of the disinformation.
+  claim_ru: Статья говорит, что существует целая система дезинформации, высмеивающая и дискредитирующая Магов, знающих правду;
+    её главным аргументом названо утверждение, что адренохром можно дёшево синтезировать; возражения критиков тем самым считаются
+    частью дезинформации.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:201
+    quote: There is a whole system of disinformation in place to ridicule and discredit all those
+    relation: supports
+  - source: self
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:201
+    quote: The main argument used in the mass media is that
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307

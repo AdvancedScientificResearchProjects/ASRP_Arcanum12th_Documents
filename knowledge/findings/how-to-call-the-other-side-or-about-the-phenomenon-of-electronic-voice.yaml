@@ -1,0 +1,3356 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-evp-series-aim
+  claim_en: The article presents itself as a continuation of a series in which the author will reveal 'Magical Technologies',
+    removing their mystical aura and describing mechanisms accessible to many readers.
+  claim_ru: Статья заявлена как продолжение серии, где автор раскроет «Магические технологии», сняв с них мистический ореол
+    и описав механизмы, доступные многим читателям.
+  type: method
+  polarity: positive
+  scope_en: Programme statement of the author about the series.
+  scope_ru: Программное заявление автора о серии.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:20
+    quote: I continue a series of articles-posts in which I will reveal some
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-hope-magic-tech-return
+  claim_en: The author states a belief and hope that 'Magical Technologies' will one day return to our world in full and allow
+    a sustainable communication channel between the Hod and Malkuth worlds (Tree of Life terms).
+  claim_ru: Автор выражает веру и надежду, что «Магические технологии» однажды вернутся в наш мир и позволят построить устойчивый
+    канал связи между мирами Ход и Малкут (термины Древа жизни).
+  type: opinion
+  polarity: positive
+  scope_en: Dedication; hope, not a claim of fact.
+  scope_ru: Посвящение; надежда, а не утверждение факта.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:12
+    quote: will one day return to our world in full and allow to build a sustainable channel of communication between the
+      Worlds of
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds '(Tree of Life terms)', a gloss the text does not make; the text only names the Worlds of Hod and
+      Malkuth.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-knowledge-from-magician-friend
+  claim_en: The author says part of his knowledge came from long conversations with a magician friend to whom the article
+    is dedicated.
+  claim_ru: Автор говорит, что часть его знаний получена из долгих бесед с другом-магом, которому посвящена статья.
+  type: personal-account
+  polarity: positive
+  scope_en: Oral transmission; content of the conversations is not given. Private person, described by role only.
+  scope_ru: Устная передача; содержание бесед не приводится. Частное лицо, описано только по роли.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magician-friend-conversations
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:12
+    quote: for the knowledge that You generously shared
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-jurgenson-1959-tape
+  claim_en: The article says that in 1959 Friedrich Jürgenson, recording bird voices, found an unknown male voice speaking
+    Norwegian on the tape, and that he found no Norwegian radio programme of that content on that day.
+  claim_ru: Статья сообщает, что в 1959 году Фридрих Юргенсон, записывая голоса птиц, обнаружил на плёнке неизвестный мужской
+    голос на норвежском и не нашёл ни одной норвежской радиопередачи такого содержания в тот день.
+  type: observation
+  polarity: positive
+  scope_en: One recording, retold with no reference; checking was done by Jürgenson himself per the article.
+  scope_ru: Одна запись, пересказ без ссылки; проверку, по статье, делал сам Юргенсон.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jurgenson-1959-recordings
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:34
+    quote: he discovered, in addition to the bird voices, a recording of an unknown male voice speaking in Norwegian on the
+      tape
+    relation: supports
+  - source: jurgenson-1959-recordings
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:34
+    quote: none of the Norwegian radio stations were airing programs of similar content
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-jurgenson-bender
+  claim_en: The article says Jürgenson worked on the problem with the head of the parapsychology department at the University
+    of Freiburg.
+  claim_ru: Статья говорит, что Юргенсон работал над проблемой вместе с главой отдела парапсихологии Фрайбургского университета.
+  type: observation
+  polarity: positive
+  scope_en: Named institutional collaboration; no source for it.
+  scope_ru: Названное институциональное сотрудничество; источника нет.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: jurgenson-1959-recordings
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:34
+    quote: the head of the parapsychology department at
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-raudive-1965-meeting
+  claim_en: The article says that in 1965 Konstantins Raudive, described as a renowned psychologist and student of Jung, met
+    Jürgenson, confirmed EVP to himself and became fascinated by it.
+  claim_ru: Статья говорит, что в 1965 году Константин Раудиве, названный известным психологом и учеником Юнга, встретил Юргенсона,
+    подтвердил для себя EVP и увлёкся им.
+  type: observation
+  polarity: positive
+  scope_en: Biographical narrative; 'confirming' is the article's wording.
+  scope_ru: Биографическое повествование; «подтвердив» — формулировка статьи.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: wikipedia-evp
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:56
+    quote: renowned psychologist and student of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-raudive-crystal-receiver
+  claim_en: Raudive is said to have attracted physicists and electronics engineers and built his own receiver whose main element
+    is a pure crystal.
+  claim_ru: Раудиве, по статье, привлёк физиков и инженеров-электронщиков и создал собственный приёмник, главный элемент которого
+    — чистый кристалл.
+  type: observation
+  polarity: positive
+  scope_en: Device description with no design, circuit or reference.
+  scope_ru: Описание устройства без схемы и ссылки.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: raudive-breakthrough-1968
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:64
+    quote: created his own receiver, in which the main element is a pure crystal
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-raudive-recordings-count
+  claim_en: The article says Raudive recorded thousands of voices from another plane of reality and, working with Jürgenson,
+    made over 100,000 recordings which he called communication with disembodied people.
+  claim_ru: Статья говорит, что Раудиве записал тысячи голосов с другого плана реальности и вместе с Юргенсоном сделал более
+    100 000 записей, которые называл общением с бестелесными людьми.
+  type: observation
+  polarity: positive
+  scope_en: Counts of recordings as the article retells them; 'voices' and 'recordings' are different units.
+  scope_ru: Число записей в пересказе статьи; «голоса» и «записи» — разные единицы.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: raudive-breakthrough-1968
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:64
+    quote: recorded thousands of voices from another plane of reality
+    relation: supports
+  - source: raudive-breakthrough-1968
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:64
+    quote: managed to make over
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-raudive-book-1968
+  claim_en: The article says Raudive published a report in 1968 and his first book, 'Breakthrough', in 1968, translated into
+    English in 1971.
+  claim_ru: Статья говорит, что Раудиве опубликовал в 1968 году отчёт и первую книгу «Breakthrough», переведённую на английский
+    в 1971.
+  type: observation
+  polarity: positive
+  scope_en: Bibliographic fact; title, year and edition links are printed in the article.
+  scope_ru: Библиографический факт; название, год и ссылки на издание приведены в статье.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: raudive-breakthrough-1968
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:72
+    quote: published his first book
+    relation: supports
+  - source: raudive-breakthrough-1968
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:72
+    quote: it was translated into English
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim says Raudive released a report in 1968, but the quotes (line 72) only support the book; the 1968 report
+      is a separate statement at line 64 not quoted here.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-raudive-clarity-argument
+  claim_en: Raudive is said to have believed that the clarity of the voices in his recordings meant they could not be easily
+    explained by conventional means.
+  claim_ru: 'Раудиве, по статье, считал, что ясность голосов в его записях означает: их нельзя просто объяснить обычными средствами.'
+  type: opinion
+  polarity: positive
+  scope_en: Raudive's own interpretation, retold; no test described.
+  scope_ru: Собственная трактовка Раудиве в пересказе; проверка не описана.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: raudive-breakthrough-1968
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:72
+    quote: He believed that the clarity of the voices heard in his recordings implied that they could not be easily explained
+      by conventional means.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type opinion makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-raudive-listener-panel
+  claim_en: To confirm the content of his recordings Raudive invited listeners to listen to and interpret them; some recordings
+    are said to have been made in a verified laboratory.
+  claim_ru: Чтобы подтвердить содержание записей, Раудиве приглашал слушателей прослушать и истолковать их; часть записей,
+    по статье, сделана в проверенной лаборатории.
+  type: method
+  polarity: positive
+  scope_en: Interpretation by listeners with no stated blinding or count.
+  scope_ru: Интерпретация слушателями без заявленного ослепления или числа.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: raudive-breakthrough-1968
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:72
+    quote: invited listeners to listen to and interpret them
+    relation: supports
+  - source: raudive-breakthrough-1968
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:72
+    quote: Some of these recordings were made in a laboratory that had been verified
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-bacci-session-procedure
+  claim_en: 'The article describes Bacci''s sessions: an old tube radio tuned between 7 and 9 MHz on a shortwave segment free
+    of broadcasts, a ten to twenty minute wait, changes in the static, then a voice that talks with Bacci or participants;
+    a session lasts about forty minutes.'
+  claim_ru: 'Статья описывает сеансы Баччи: старый ламповый радиоприёмник на частоте между 7 и 9 МГц в коротковолновом участке
+    без вещания, ожидание десять–двадцать минут, изменения шума, затем голос, беседующий с Баччи или участниками; сеанс длится
+    около сорока минут.'
+  type: method
+  polarity: positive
+  scope_en: Procedure only; no recordings, logs or controls shown.
+  scope_ru: Только процедура; записей, журналов и контролей нет.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: bacci-sessions
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:89
+    quote: in the shortwave range, on a segment free from regular radio broadcasts
+    relation: supports
+  - source: bacci-sessions
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:89
+    quote: The entire experiment in each case lasts about forty minutes.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-bacci-audience
+  claim_en: Sessions took place in the presence of many people, sometimes up to seventy.
+  claim_ru: Сеансы проходили в присутствии многих людей, иногда до семидесяти.
+  type: observation
+  polarity: positive
+  scope_en: Crowd setting; no independent observers are named.
+  scope_ru: Групповая обстановка; независимых наблюдателей не названо.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: bacci-sessions
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:89
+    quote: sometimes up to seventy people attended sessions
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-bacci-autonomous-beings
+  claim_en: The article says all contacts 'unmistakably indicate' autonomous intelligent beings, each with its own acoustics,
+    fluency and emotional and conceptual content, and that the voices say they are 'Spiritual Beings'.
+  claim_ru: Статья утверждает, что все контакты «безошибочно указывают» на автономных разумных существ, у каждого свои акустика,
+    беглость речи и эмоционально-понятийное содержание; голоса называют себя «духовными существами».
+  type: opinion
+  polarity: positive
+  scope_en: Interpretation of the session content; no test excluding hoax, radio pick-up or listener projection is described.
+  scope_ru: Интерпретация содержания сеансов; проверки, исключающей подлог, приём радиосигнала или проекцию слушателей, нет.
+  tier: core
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: bacci-sessions
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:89
+    quote: All contacts unmistakably indicate the presence of autonomous intelligent beings
+    relation: supports
+  - source: bacci-sessions
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:89
+    quote: The invisible entities claimed to be
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong only if the article text does not say this; the statement itself carries no data.
+  falsifiable_by_ru: Запись неверна лишь если текст статьи этого не говорит; само утверждение не содержит данных.
+  alternatives_en:
+  - The article misreports or overstates its (unopened) source.
+  alternatives_ru:
+  - Статья неверно или чрезмерно передаёт свой (неоткрытый) источник.
+  assumptions_en:
+  - The quote is the article’s own wording.
+  assumptions_ru:
+  - Цитата — собственная формулировка статьи.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+- id: f-evp-bacci-messages-content
+  claim_en: 'The article quotes messages from the voices in translation from Italian: a path ''to grasp a new truth'', a call
+    to replace self-assertion as a chosen one with seeking truth together, and a statement that life does not end with earthly
+    death.'
+  claim_ru: 'Статья приводит в переводе с итальянского сообщения голосов: путь «постичь новую истину», призыв заменить самоутверждение
+    избранным поиском истины вместе с другими, и утверждение, что жизнь не заканчивается земной смертью.'
+  type: observation
+  polarity: positive
+  scope_en: Message texts as printed; origin of the translation not stated.
+  scope_ru: Тексты сообщений как напечатаны; происхождение перевода не указано.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: bacci-sessions
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:93
+    quote: Here is the Spirit, he speaks, Bacchi.
+    relation: supports
+  - source: bacci-sessions
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:99
+    quote: life does not end with earthly death, do not forget this!
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-bacci-medium-stance
+  claim_en: The article treats the fact that paranormal contacts occur only in Bacci's presence as unequivocal confirmation
+    that his mediumistic abilities matter, rather than as a limit on reproducibility.
+  claim_ru: Статья считает тот факт, что паранормальные контакты возникают только в присутствии Баччи, однозначным подтверждением
+    роли его медиумических способностей, а не ограничением воспроизводимости.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: A condition tied to one person is read as evidence of the phenomenon; no test with the person absent or blinded
+    is described.
+  scope_ru: Условие, привязанное к одному человеку, читается как свидетельство явления; проверка без этого человека или вслепую
+    не описана.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: bacci-sessions
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:101
+    quote: is unequivocally confirmed by the fact that
+    relation: supports
+  - source: bacci-sessions
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:101
+    quote: paranormal contacts only occur in his presence
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds 'rather than as a limit on reproducibility', an inference the text does not state; the text only
+      says Bacchi's mediumistic abilities are confirmed by contacts occurring only in his presence.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+- id: f-evp-bacci-quality-factors
+  claim_en: 'The article lists factors it says improved Bacci''s results over the decades: diligence, a harmonious group of
+    friends, and giving laboratory access to people who had lost parents, whose comfort was a significant factor.'
+  claim_ru: 'Статья перечисляет факторы, которые, по ней, улучшили результаты Баччи за десятилетия: усердие, гармоничная группа
+    друзей и допуск в лабораторию людей, потерявших родителей, для которых контакт был утешением.'
+  type: causal
+  polarity: positive
+  scope_en: Attributed causes of 'improvement' with no measurement of quality.
+  scope_ru: Приписанные причины «улучшения» без измерения качества.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: bacci-sessions
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:101
+    quote: This improvement was influenced by many factors
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote 'This improvement was influenced by many factors' does not state the list; and the claim says the bereaved
+      people's comfort was a factor, whereas the text says access for them was the decisive factor and contact brought them
+      comfort (a result).
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-edison-afterlife-device
+  claim_en: The article says Edison worked on an electronic device to receive information from the souls of the dead and that
+    there is a version that he built it; it also says neither the device nor its designs are preserved.
+  claim_ru: Статья говорит, что Эдисон работал над электронным устройством для получения информации от душ умерших и что существует
+    версия, будто он его собрал; она же замечает, что ни устройство, ни чертежи не сохранились.
+  type: observation
+  polarity: positive
+  scope_en: Retold history with a stated absence of the artefact; no citation of Edison's own text.
+  scope_ru: Пересказ истории с признанием отсутствия самого устройства; цитаты из текстов Эдисона нет.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: edison-afterlife-device
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:115
+    quote: worked on creating an electronic device that would allow receiving information transmitted by the souls of deceased
+      people
+    relation: supports
+  - source: edison-afterlife-device
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:356
+    quote: Unfortunately, neither the device nor its designs are preserved.
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-edison-scientific-american-claim
+  claim_en: The article says Edison agreed with a colleague that whoever died first would send a voice message from the afterlife;
+    after that colleague's death in 1920 Edison claimed in Scientific American that he communicated with him by his device.
+  claim_ru: 'Статья говорит, что Эдисон договорился с коллегой: кто умрёт первым, пришлёт голосовое сообщение из загробного
+    мира; после смерти коллеги в 1920 Эдисон заявил в Scientific American, что общался с ним с помощью устройства.'
+  type: observation
+  polarity: positive
+  scope_en: Named journal, no issue or date; the article itself says the device is lost.
+  scope_ru: Журнал назван, номера и даты нет; сама статья говорит, что устройство утрачено.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: edison-afterlife-device
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:356
+    quote: that he communicated with him using his device
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim calls William Duddie a colleague; the text does not say so (it names him only as the party to the agreement).
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-edison-senses-not-adapted-art-of-dreaming
+  claim_en: The article says Edison believed people cannot contact the spirit world because their sense organs are not adapted
+    for it; the author replies that humans have biological means of communication whose development is studied in the course
+    'The Art of Dreaming'.
+  claim_ru: Статья говорит, что Эдисон считал, что люди не могут общаться с миром духов, потому что органы чувств не приспособлены;
+    автор возражает, что у человека есть биологические средства связи, развитию которых посвящён курс «Искусство сновидения».
+  type: teaching
+  polarity: positive
+  scope_en: 'Course promotion: the article states the abilities exist and are studied in an ASRP course; no data or course
+    material is given here.'
+  scope_ru: 'Продвижение курса: статья утверждает, что способности существуют и изучаются в курсе ASRP; данных и материалов
+    курса здесь нет.'
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:352
+    quote: believed that people were unable to communicate with the spirit world because their sensory organs were not adequately
+      adapted for it
+    relation: supports
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:352
+    quote: However, these abilities need to be developed, and all of this is being studied in the course of
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Merges two statements with different voices (the retold belief of Edison and the author''s own reply about biological
+      communication and the course); evidence mixes sources while basis is own-text. [assemble] evidence_level E1 → E0: type
+      teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+- id: f-evp-spiricom-meek-goal
+  claim_en: George Meek is said to have wanted a system giving consistent, clear two-way communication between living people
+    and the spiritual realm, and to have formed a research group (the Metascience Foundation) with colleagues.
+  claim_ru: Джордж Мик, по статье, хотел создать систему устойчивой ясной двусторонней связи между живыми людьми и духовным
+    миром и вместе с коллегами основал исследовательскую группу (Metascience Foundation).
+  type: observation
+  polarity: positive
+  scope_en: Goal and organisation as retold; foundation link printed is a social-network page.
+  scope_ru: Цель и организация в пересказе; приведённая ссылка на фонд ведёт на страницу в соцсети.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: spiricom-history-account
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:125
+    quote: aimed to develop a system that would consistently provide clear two-way communication between earthly humans and
+      the spiritual realm
+    relation: supports
+  - source: spiricom-history-account
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:125
+    quote: and a few like-minded colleagues formed a research group called
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-spiricom-trance-guided-engineering
+  claim_en: The article says the group guided its signal-measurement work by messages received in trance-channelling sessions
+    with mediums in Philadelphia, and that a deceased science lecturer's spirit was believed to have given the theoretical
+    and technical basis.
+  claim_ru: Статья говорит, что группа направляла свои измерения сигнала сообщениями, полученными в трансовых сеансах с медиумами
+    в Филадельфии, и что дух умершего научного лектора, как считалось, дал теоретическую и техническую основу.
+  type: observation
+  polarity: positive
+  scope_en: Engineering inputs claimed to come from channelled messages; no sessions or protocols shown.
+  scope_ru: Инженерные входные данные якобы из канальных сообщений; сеансы и протоколы не приведены.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: spiricom-history-account
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:129
+    quote: the group guided their signal measurement processes based on messages received during trance channeling sessions
+      with mediums in
+    relation: supports
+  - source: spiricom-history-account
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:133
+    quote: It was believed that his disembodied spirit provided the group with
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+- id: f-evp-spiricom-early-results-limited
+  claim_en: The article says early Spiricom results were promising and showed interesting effects, but the desired communication
+    quality remained unattainable.
+  claim_ru: Статья говорит, что ранние результаты «Спирикома» были многообещающими и показали интересные эффекты, но желаемое
+    качество связи оставалось недостижимым.
+  type: null-result
+  polarity: negative
+  scope_en: A limit admitted for the early prototypes, no numbers.
+  scope_ru: Ограничение, признанное для ранних прототипов, без чисел.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: spiricom-history-account
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:139
+    quote: but the desired quality of communication remained unattainable
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-spiricom-oneil-1977-contact
+  claim_en: In 1977 an electronics technician (O'Neil) reported vocal contact with a disembodied consciousness calling itself
+    'Doc Nick' using a Spiricom Mark 3, and later contact with a deceased scientist who identified himself as Dr George J.
+    Mueller.
+  claim_ru: В 1977 году электронщик (О'Нил) сообщил о голосовом контакте с бестелесным сознанием, называвшим себя «Док Ник»,
+    на «Спириком Mark 3», а позднее — о контакте с умершим учёным, назвавшимся д-ром Джорджем Дж. Мюллером.
+  type: observation
+  polarity: positive
+  scope_en: Self-reports of one technician; the article marks them 'reportedly'.
+  scope_ru: Самоотчёты одного техника; статья помечает их как «по сообщениям».
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: spiricom-history-account
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:139
+    quote: reported that he was able to achieve vocal contact with a disembodied consciousness calling itself
+    relation: supports
+  - source: spiricom-history-account
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:151
+    quote: This new contact identified himself as Doctor
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-spiricom-thirteen-frequencies
+  claim_en: Dr Mueller (the voice) is credited with proposing a combination of 13 specific sound frequencies as background
+    noise through which the spirit could be heard.
+  claim_ru: Д-ру Мюллеру (голосу) приписывают предложение комбинации из 13 определённых звуковых частот как фонового шума,
+    через который дух мог быть услышан.
+  type: method
+  polarity: positive
+  scope_en: Device parameter attributed to the voice; the article gives no frequencies.
+  scope_ru: Параметр устройства, приписанный голосу; частоты в статье не приведены.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: spiricom-history-account
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:151
+    quote: is credited with proposing a combination of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-spiricom-naming-inconsistency
+  claim_en: The article names the deceased scientist contacted through the Mark 4 as 'Bill O'Neil' in one place and as Dr
+    George J. Mueller in the next, though O'Neil is elsewhere the living builder of the device.
+  claim_ru: Статья в одном месте называет умершего учёного, с которым связались через Mark 4, «Билл О'Нил», а в следующем
+    — д-р Джордж Дж. Мюллер, хотя О'Нил в других местах — живой создатель устройства.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Likely an editing or translation slip; recorded as printed.
+  scope_ru: Вероятно, ошибка редактуры или перевода; записано как напечатано.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:145
+    quote: It was soon reported that contact with another deceased scientist,
+    relation: supports
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:151
+    quote: This new contact identified himself as Doctor
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-spiricom-oneil-1980-device
+  claim_en: The article says O'Neil built the 'Spirecom' device in 1980 with technology and specifications he said he had
+    received from George Mueller, a scientist who had died six years earlier.
+  claim_ru: Статья говорит, что в 1980 О'Нил построил устройство «Спириком» по технологии и спецификациям, которые, по его
+    словам, получил от Джорджа Мюллера, учёного, умершего шестью годами ранее.
+  type: observation
+  polarity: positive
+  scope_en: Inventor's claim; spelling varies (Spirecom, Mueller, Muller) within the article.
+  scope_ru: Заявление изобретателя; написание в статье варьируется (Spirecom, Mueller, Muller).
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: spiricom-history-account
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:157
+    quote: claimed that the device was built using technology and specifications he received from
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-spiricom-1982-press-claim
+  claim_en: At a Washington press conference on 6 April 1982 O'Neil stated he could maintain stable two-way communication
+    with spirits through Spiricom and gave the specifications free to all interested researchers.
+  claim_ru: На пресс-конференции в Вашингтоне 6 апреля 1982 О'Нил заявил, что может поддерживать устойчивую двустороннюю связь
+    с духами через «Спириком» и бесплатно передал спецификации всем заинтересованным исследователям.
+  type: observation
+  polarity: positive
+  scope_en: Public claim by the inventor; no independent replication is mentioned.
+  scope_ru: Публичное заявление изобретателя; независимая репликация не упомянута.
+  tier: core
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: spiricom-history-account
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:163
+    quote: stated that he could maintain a stable two-way communication with spirits through the device
+    relation: supports
+  - source: spiricom-history-account
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:163
+    quote: provided the technical specifications of the device to all interested researchers for free
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong only if the article text does not say this; the statement itself carries no data.
+  falsifiable_by_ru: Запись неверна лишь если текст статьи этого не говорит; само утверждение не содержит данных.
+  alternatives_en:
+  - The article misreports or overstates its (unopened) source.
+  alternatives_ru:
+  - Статья неверно или чрезмерно передаёт свой (неоткрытый) источник.
+  assumptions_en:
+  - The quote is the article’s own wording.
+  assumptions_ru:
+  - Цитата — собственная формулировка статьи.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+- id: f-evp-spiricom-device-and-hours
+  claim_en: The inventor claims the device was several generators simulating 13 voices plus a receiving system, and that he
+    recorded 20 hours of conversation with a recently deceased NASA scientist.
+  claim_ru: Изобретатель утверждает, что устройство состояло из нескольких генераторов, имитирующих 13 голосов, и приёмной
+    системы, и что он записал 20 часов беседы с недавно умершим учёным NASA.
+  type: observation
+  polarity: positive
+  scope_en: '''The inventor claims''; the recordings are not shown in the article.'
+  scope_ru: «Изобретатель утверждает»; записи в статье не показаны.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: spiricom-history-account
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:169
+    quote: The device consisted of several generators,
+    relation: supports
+  - source: spiricom-history-account
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:169
+    quote: recorded 20 hours of conversation
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim attributes the description of the device (generators simulating 13 voices) to the inventor's claim, but
+      the text states it in the article's own voice; only the NASA contact and 20 hours are 'the inventor claims'.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-spiricom-manual-no-blueprint
+  claim_en: The article says that, contrary to what many sources claim, the Spiricom technical manual does not give a complete
+    blueprint of any specific device, only a functional block diagram, an overview of tested equipment and future projects.
+  claim_ru: Статья говорит, что, вопреки многим источникам, технический справочник «Спирикома» не даёт полной схемы конкретного
+    устройства, а только функциональную блок-схему, обзор испытанного оборудования и будущих проектов.
+  type: observation
+  polarity: negative
+  scope_en: 'Self-limiting statement: the device cannot be rebuilt from the manual alone; it sits in tension with the ''specifications
+    free to all'' claim.'
+  scope_ru: 'Самоограничение: устройство нельзя воссоздать только по справочнику; это в напряжении с заявлением о «бесплатных
+    спецификациях».'
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: spiricom-manual-1982
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:211
+    quote: the technical manual does not provide a complete blueprint for creating any specific device
+    relation: supports
+  - source: spiricom-manual-1982
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:215
+    quote: and this diagram shows what the main working components were and how the system was supposed to operate
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+- id: f-evp-spiricom-publications
+  claim_en: 'The article names the publications that carried the Spiricom story: a 1982 Metascience booklet, John G. Fuller''s
+    1985 book ''The Ghost of 29 Megacycles'', and a January 1987 FATE Magazine article ''Spiricom or Spiricon''.'
+  claim_ru: 'Статья называет публикации, донёсшие историю «Спирикома»: буклет Metascience 1982 года, книгу Джона Фуллера «The
+    Ghost of 29 Megacycles» 1985 года и статью «Spiricom or Spiricon» в FATE Magazine, январь 1987.'
+  type: observation
+  polarity: positive
+  scope_en: Bibliography of the story; all three are non-peer-reviewed and none was opened.
+  scope_ru: Библиография истории; все три не рецензируемые, ни одна не открывалась.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fuller-ghost-29-megacycles-1985
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:187
+    quote: were first presented to the world public in
+    relation: supports
+  - source: spiricom-manual-1982
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:195
+    quote: offers the most basic information to help us understand what
+    relation: supports
+  - source: peterson-fate-1987
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:175
+    quote: an article titled
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-frank-box-2002
+  claim_en: The article says Frank Sumption created the 'Frank's Box' (Ghost Box) in 2002 for alleged real-time communication
+    with the dead, and that, according to him, the description of the technology came from another plane; it gained less fame
+    than Spiricom.
+  claim_ru: Статья говорит, что Фрэнк Самптион создал в 2002 «Frank's Box» («Ghost Box») для предполагаемой связи с умершими
+    в реальном времени и что, по его словам, описание технологии получено с другого плана; она стала менее известной, чем
+    «Спириком».
+  type: observation
+  polarity: positive
+  scope_en: Claim by the inventor, retold without reference.
+  scope_ru: Заявление изобретателя, пересказано без ссылки.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: frank-sumption-ghost-box
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:227
+    quote: the technology's description was received from another plane of existence
+    relation: supports
+  - source: frank-sumption-ghost-box
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:227
+    quote: this device did not gain as much fame and popularity as its predecessor
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-aa-evp-1982
+  claim_en: The article says Sarah Estep founded the American Association of Electronic Voice Phenomena in 1982 as a non-profit
+    to raise public awareness and train engineers and radio amateurs in standard methods; she began her own research in 1976
+    and claimed hundreds of recordings of messages from the dead and from extraterrestrials.
+  claim_ru: Статья говорит, что Сара Эстеп основала в 1982 Американскую ассоциацию электронного голосового феномена как некоммерческую
+    организацию для информирования общества и обучения инженеров и радиолюбителей стандартным методам; свои исследования она
+    начала в 1976 и заявляла о сотнях записей сообщений от умерших и от внеземных существ.
+  type: observation
+  polarity: positive
+  scope_en: Organisation fact plus the founder's own claim, retold without reference.
+  scope_ru: Факт об организации и собственное заявление основательницы, пересказ без ссылки.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: estep-aa-evp
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:231
+    quote: a non-profit organization aimed at raising public awareness of the
+    relation: supports
+  - source: estep-aa-evp
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:231
+    quote: began her individual research on
+    relation: supports
+  - source: estep-aa-evp
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:233
+    quote: she made hundreds of recordings of messages from deceased friends, relatives, and extraterrestrials
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-itc-definition
+  claim_en: The article defines 'instrumental transcommunication' (ITC), a term it credits to Ernst Senkowski in the 1970s,
+    as communication through any electronic devices (tape recorders, fax, televisions, computers) between spirits or other
+    disembodied entities and living beings.
+  claim_ru: Статья определяет «инструментальную транскоммуникацию» (ITC), термин которой приписывает Эрнсту Сенковскому в
+    1970-е, как связь через любые электронные устройства (магнитофоны, факсы, телевизоры, компьютеры) между духами или другими
+    бестелесными сущностями и живыми.
+  type: definition
+  polarity: positive
+  scope_en: Definition; the term's author is named, no publication.
+  scope_ru: Определение; автор термина назван, публикации нет.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: senkowski-itc
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:239
+    quote: to denote, in a broader sense, communication through any electronic devices such as tape recorders, fax machines,
+      televisions, or computers
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-itc-tv-case
+  claim_en: As a 'particularly well-known case' of ITC the article cites an image of Jürgenson appearing on a colleague's
+    television on the day of his funeral.
+  claim_ru: Как «особенно известный случай» ITC статья приводит появление образа Юргенсона на телевизоре коллеги в день его
+    похорон.
+  type: observation
+  polarity: positive
+  scope_en: Anecdote with no source; the article adds that ITC enthusiasts note the Droste feedback effect with TV and camera.
+  scope_ru: Анекдот без источника; статья добавляет, что энтузиасты ITC отмечают эффект Дросте при связке ТВ и камеры.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: early-evp-cases
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:239
+    quote: appeared on the television in the home of his colleague, who had specifically tuned to an open channel
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-rogo-phone-calls
+  claim_en: The article says that in 1979 parapsychologist D. Scott Rogo described an alleged phenomenon of people receiving
+    short phone calls from the spirits of the dead.
+  claim_ru: 'Статья говорит, что в 1979 парапсихолог Д. Скотт Рого описал предполагаемое явление: люди получают краткие телефонные
+    звонки от духов умерших.'
+  type: observation
+  polarity: positive
+  scope_en: Author and year named; the article words it as 'alleged'.
+  scope_ru: Автор и год названы; статья пишет «предполагаемое».
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rogo-1979-phone-calls
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:239
+    quote: described an alleged paranormal phenomenon in which people report receiving simple, short, and usually singular
+      phone calls from the spirits
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-fontana-poltergeist-devices
+  claim_en: In 1995 parapsychologist David Fontana suggested that poltergeists could affect electronic devices such as tape
+    recorders, and speculated this may have happened to an investigator of the Enfield case.
+  claim_ru: В 1995 парапсихолог Дэвид Фонтана предположил, что полтергейсты могут влиять на электронные устройства, например
+    магнитофоны, и допустил, что это случилось с исследователем дела Энфилда.
+  type: hypothesis
+  polarity: positive
+  scope_en: Speculation attributed to one author.
+  scope_ru: Предположение, приписанное одному автору.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: fontana-1995-poltergeist-devices
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:243
+    quote: suggested in his article that poltergeists could affect electronic devices, such as tape recorders.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type hypothesis makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-barus-1997-design
+  claim_en: 'The article says that in 1997 Imants Barušs (Western Ontario, psychology) ran EVP experiments following Raudive''s
+    methods and Mark Macy''s ITC work: radio tuned to an empty frequency, 81 sessions, 60 h 11 min of recordings, the person
+    sitting silently or trying to communicate; results were published in 2001 with a literature review.'
+  claim_ru: 'Статья говорит, что в 1997 Имант Баруш (Западный Онтарио, психология) провёл эксперименты по EVP по методам Раудиве
+    и работам Марка Мэйси по ITC: радио на пустой частоте, 81 сеанс, 60 ч 11 мин записей, человек молчал или пытался общаться;
+    результаты опубликованы в 2001 с обзором литературы.'
+  type: method
+  polarity: positive
+  scope_en: Design as retold; the article prints the paper pages as images but does not discuss them.
+  scope_ru: Дизайн в пересказе; статья печатает страницы работы как изображения, но не обсуждает их.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: barus-2001-jse
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:253
+    quote: The radio was tuned to an empty frequency
+    relation: supports
+  - source: barus-2001-jse
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:253
+    quote: a total of 60 hours and 11 minutes of recordings were collected over 81 sessions
+    relation: supports
+  - source: barus-2001-jse
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:253
+    quote: The results were published in the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-barus-failure-to-replicate-title
+  claim_en: The only controlled replication the article presents is Barušs's paper, whose title as printed under the page
+    images is 'Failure to Replicate Electronic Voice Phenomenon'; the article's prose reports the design but never states
+    the outcome.
+  claim_ru: Единственная контролируемая попытка воспроизведения в статье — работа Баруша, чьё название под изображениями страниц
+    — «Failure to Replicate Electronic Voice Phenomenon» («Не удалось воспроизвести феномен электронного голоса»); в тексте
+    статьи изложен дизайн, но результат не назван.
+  type: null-result
+  polarity: negative
+  scope_en: A null result is visible only in the title of reprinted page images; the article does not say it and returns to
+    its thesis that contact is real.
+  scope_ru: Нулевой результат виден только в названии воспроизведённых страниц; статья его не называет и возвращается к тезису
+    о реальности контакта.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: barus-2001-jse
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:257
+    quote: Failure to Replicate Electronic Voice Phenomenon
+    relation: supports
+  - source: barus-2001-jse
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:259
+    quote: Failure to Replicate Electronic Voice Phenomenon
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds 'the only controlled replication the article presents' and that the prose never states the outcome;
+      'controlled' and 'only' are inferences not stated in the text.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+- id: f-evp-macrae-2005-listening
+  claim_en: The article says Macrae reported (2005) recording sessions with a device of his own design and had seven people
+    match selected recordings to a list of five phrases; he stated the choices indicated a paranormal origin.
+  claim_ru: Статья говорит, что Макрей сообщил (2005) о записях с устройством собственной конструкции и попросил семь человек
+    сопоставить отобранные записи со списком из пяти фраз; он заявил, что выбор указывает на паранормальное происхождение.
+  type: observation
+  polarity: positive
+  scope_en: Seven raters, five phrases; the inference to 'paranormal origin' is Macrae's as retold.
+  scope_ru: Семь слушателей, пять фраз; вывод о «паранормальном происхождении» — Макрея в пересказе.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: macrae-2005-spr
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:281
+    quote: Macrae conducted recording sessions using a device of his own design that generated
+    relation: supports
+  - source: macrae-2005-spr
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:289
+    quote: asked seven individuals to compare some selected options with a list of five phrases he provided
+    relation: supports
+  - source: macrae-2005-spr
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:289
+    quote: stated that the listening results indicated that people
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-rf-shielding-and-learning
+  claim_en: The article says EVP enthusiasts sometimes record in radio-frequency- and sound-shielded rooms because devices
+    are susceptible to radio-frequency pollution, and some describe hearing words in EVP as an ability like learning a new
+    language.
+  claim_ru: Статья говорит, что энтузиасты EVP иногда записывают в комнатах с радио- и звукоизоляцией, так как устройства
+    восприимчивы к радиопомехам, а некоторые описывают умение слышать слова в EVP как навык, подобный изучению языка.
+  type: method
+  polarity: positive
+  scope_en: Practice notes with no source; the second is a subjective report that hearing words is learned.
+  scope_ru: Заметки о практике без источника; вторая — субъективный отчёт, что слышать слова учатся.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: evp-enthusiast-literature-implicit
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:295
+    quote: Since some of these devices are very susceptible to radio frequency pollution
+    relation: supports
+  - source: evp-enthusiast-literature-implicit
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:295
+    quote: ability very similar to learning a new language
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-research-quality-admission
+  claim_en: The article admits that EVP and ITC are rarely studied in the scientific community, that much research is done
+    by enthusiasts who lack the training and resources for full scientific research, and that they are motivated by subjective
+    rather than objective beliefs.
+  claim_ru: Статья признаёт, что EVP и ITC редко изучаются научным сообществом, что многие исследования проводят энтузиасты
+    без подготовки и ресурсов для полноценной науки, и что ими движут субъективные, а не объективные убеждения.
+  type: review-statement
+  polarity: negative
+  scope_en: Self-limiting statement about the field's evidence base; it applies to much of what the article itself retells.
+  scope_ru: Самоограничительное заявление о базе доказательств области; относится и к значительной части того, что пересказывает
+    сама статья.
+  tier: core
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: evp-enthusiast-literature-implicit
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:301
+    quote: so much of the research in this area is conducted by enthusiast researchers who lack the training and resources
+      for conducting full-fledged scientific research
+    relation: supports
+  - source: evp-enthusiast-literature-implicit
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:301
+    quote: are motivated by subjective rather than objective beliefs
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong only if the article text does not say this; the statement itself carries no data.
+  falsifiable_by_ru: Запись неверна лишь если текст статьи этого не говорит; само утверждение не содержит данных.
+  alternatives_en:
+  - The article misreports or overstates its (unopened) source.
+  alternatives_ru:
+  - Статья неверно или чрезмерно передаёт свой (неоткрытый) источник.
+  assumptions_en:
+  - The quote is the article’s own wording.
+  assumptions_ru:
+  - Цитата — собственная формулировка статьи.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+- id: f-evp-spr-founding
+  claim_en: The article says the Society for Psychical Research was officially founded on 20 February 1882 with Henry Sidgwick
+    as first president and aims to study such problems without prejudice, in the spirit of exact and impartial investigation;
+    early members included Crookes, Lodge, Richet and William James.
+  claim_ru: Статья говорит, что Общество психических исследований официально основано 20 февраля 1882 с Генри Сиджвиком первым
+    президентом и ставит целью изучать такие проблемы без предубеждений, в духе точного и беспристрастного исследования; среди
+    ранних членов — Крукс, Лодж, Рише и Уильям Джеймс.
+  type: observation
+  polarity: positive
+  scope_en: Institutional history taken from an encyclopedia entry.
+  scope_ru: Институциональная история из энциклопедической статьи.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: spr-history-wikipedia
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:307
+    quote: was officially established on February 20, 1882, with philosopher
+    relation: supports
+  - source: spr-history-wikipedia
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:313
+    quote: to approach these various problems without prejudice of any kind
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-doyle-left-spr
+  claim_en: A picture caption says Arthur Conan Doyle later left the SPR in 1930 in protest against what he considered its
+    excessively strict standards of proof.
+  claim_ru: Подпись к рисунку сообщает, что Артур Конан Дойл позже вышел из SPR в 1930 в знак протеста против того, что считал
+    чрезмерно строгими стандартами доказательств.
+  type: observation
+  polarity: positive
+  scope_en: Caption fact; the article's section title speaks of 'closed societies', but the text does not develop it.
+  scope_ru: Факт из подписи; заголовок раздела говорит о «закрытых обществах», но текст это не развивает.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: spr-history-wikipedia
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:311
+    quote: left the SPR in 1930 in protest against what he considered excessively strict standards of proof
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-suppression-explains-silence
+  claim_en: Asked why the reader has not heard of all this, the article answers that technological communication with other
+    planes is a strategic, economic, political and evolutionary advantage; the lack of public knowledge is thus explained
+    by its strategic value.
+  claim_ru: Отвечая, почему читатель об этом не знал, статья говорит, что технологическая связь с другими планами — стратегическое,
+    экономическое, политическое и эволюционное преимущество; отсутствие общественного знания объясняется его стратегической
+    ценностью.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: The absence of mainstream acceptance and replication is read as concealment, which no evidence in the article
+    can contradict.
+  scope_ru: Отсутствие признания и воспроизведений трактуется как сокрытие, чему не может противоречить никакое свидетельство
+    в статье.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:323
+    quote: Communication with other planes of reality, real technological communication, is a strategic, economic, political,
+      and evolutionary advantage.
+    relation: supports
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:380
+    quote: the possibility of certain forces or structures not wanting to make such research public
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong only if the article text does not say this; the statement itself carries no data.
+  falsifiable_by_ru: Запись неверна лишь если текст статьи этого не говорит; само утверждение не содержит данных.
+  alternatives_en:
+  - The author states this as belief without support.
+  alternatives_ru:
+  - Автор высказывает это как убеждение без опоры.
+  assumptions_en:
+  - The quote is the article’s own wording.
+  assumptions_ru:
+  - Цитата — собственная формулировка статьи.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+- id: f-evp-unix-stolen-claim
+  claim_en: The article states that UNIX was stolen and illegally exported from the West, later adapted for Soviet research-institute
+    computers, enabling data exchange between institutions.
+  claim_ru: Статья утверждает, что UNIX был украден и нелегально вывезен из США, затем адаптирован для компьютеров советских
+    институтов, что позволило обмен данными между институтами.
+  type: observation
+  polarity: positive
+  scope_en: Historical assertion with no citation; the article points to a documentary video for the wider theme.
+  scope_ru: Историческое утверждение без ссылки; для общей темы статья отсылает к документальному видео.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:323
+    quote: was stolen and illegally exported. This later allowed it to be adapted for obsolete morally and technologically
+      existing
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-internet-new-elites
+  claim_en: The article says the Internet formed a new generation of intellectual, economic and political elites and recommends
+    a video on the history of the Russian internet to understand how new communication changes reality.
+  claim_ru: Статья говорит, что интернет сформировал новое поколение интеллектуальных, экономических и политических элит,
+    и рекомендует видео об истории российского интернета, чтобы понять, как новая связь меняет реальность.
+  type: opinion
+  polarity: positive
+  scope_en: Opinion supported only by a recommended video.
+  scope_ru: Мнение, подкреплённое только рекомендованным видео.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:323
+    quote: But the main thing is that it formed a new generation of intellectual, economic, and political elites.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Merges the author''s opinion about elites with a recommendation of a video; the quote supports only the opinion
+      and the text does not say the video states it. [assemble] evidence_level E1 → E0: type opinion makes no empirical claim
+      (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-radio-history-restricted
+  claim_en: The article says communication was long reserved for government, officials and special services, with amateur
+    radio operators a small exception with limited exchanges and very few able to build their own equipment.
+  claim_ru: Статья говорит, что связь долго была только у государства, чиновников и спецслужб, а радиолюбители — малая группа
+    с ограниченным обменом, и очень немногие могли сами строить аппаратуру.
+  type: observation
+  polarity: positive
+  scope_en: General historical statement without reference.
+  scope_ru: Общее историческое утверждение без ссылки.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:327
+    quote: communication was singular, only for the government, high-ranking officials, and representatives of special services
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-connection-technological-and-elite
+  claim_en: The article concludes that there is certainly a connection with other planes of existence, that it is highly technological
+    and available only to an elite.
+  claim_ru: Статья заключает, что связь с другими планами существования, безусловно, есть, она высокотехнологична и доступна
+    только элите.
+  type: hypothesis
+  polarity: positive
+  scope_en: Conclusion drawn from the history just retold, in the author's voice.
+  scope_ru: Вывод из только что пересказанной истории, в голосе автора.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:347
+    quote: there is certainly a connection with other planes of existence, and moreover, it is highly technological, and these
+      technologies, as usual, are only available to the so-called elite.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A documented, replicated two-way exchange under blinded, shielded conditions that is fully explained
+    by radio pickup, pareidolia or fraud would show the conclusion unsupported; the record is wrong only if the article does
+    not say it.
+  falsifiable_by_ru: Документированный, воспроизведённый двусторонний обмен в слепых экранированных условиях, полностью объяснимый
+    радиоприёмом, парейдолией или обманом, показал бы вывод неподкреплённым; запись неверна лишь если статья этого не говорит.
+  alternatives_en:
+  - The recordings are radio interference, apophenia or hoax; the history is retold uncritically.
+  alternatives_ru:
+  - Радиопомехи, апофения или мистификация; история пересказана некритично.
+  assumptions_en:
+  - The retold cases are accurate and show genuine contact.
+  assumptions_ru:
+  - Пересказанные случаи точны и показывают подлинный контакт.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+- id: f-evp-blockade-hypothesis
+  claim_en: The article proposes that the slow development of such technologies indicates our planet is under blockade, most
+    likely captured by a more advanced form of beings, perhaps not protein-based.
+  claim_ru: 'Статья предполагает, что медленное развитие таких технологий указывает: планета находится под блокадой, скорее
+    всего, захвачена более развитой формой существ, возможно, не белковой.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Speculation; no data, no mechanism and no alternative considered in the text.
+  scope_ru: Спекуляция; данных, механизма и альтернатив в тексте нет.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:347
+    quote: the slow development of such technologies indicates that our planet and our world are under blockade, and most
+      likely captured by a more advanced form of beings
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Evidence that the pace of such technologies is explained by ordinary factors (lack of replication, funding,
+    absence of an effect) rather than outside control would count against it.
+  falsifiable_by_ru: Данные, что темп развития таких технологий объясняется обычными факторами (невоспроизводимость, финансирование,
+    отсутствие эффекта), а не внешним контролем, говорили бы против.
+  alternatives_en:
+  - Slow development reflects absence of a real effect.
+  alternatives_ru:
+  - Медленное развитие отражает отсутствие реального эффекта.
+  assumptions_en:
+  - Such technologies work, and their slow development needs an explanation.
+  assumptions_ru:
+  - Такие технологии работают, а их медленное развитие требует объяснения.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+- id: f-evp-near-future-prediction
+  claim_en: The article predicts that events will occur that bring these technologies out of the shadows and calls it a matter
+    of the near future, expecting new elites, economy, currencies and weapons to follow.
+  claim_ru: Статья предсказывает, что произойдут события, которые выведут эти технологии из тени, называет это делом ближайшего
+    будущего и ждёт появления новых элит, экономики, валют и вооружений.
+  type: prediction
+  polarity: positive
+  scope_en: No date, observable or criterion for what would count as the event.
+  scope_ru: Ни даты, ни наблюдаемого признака, ни критерия события не дано.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:347
+    quote: events will occur that will bring these technologies out of the shadows
+    relation: supports
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:347
+    quote: Undoubtedly, this is already a matter of the near future
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: If no verified public demonstration of such technology appears over the stated near-term horizon, the
+    prediction fails; the article gives no date.
+  falsifiable_by_ru: Если проверяемой публичной демонстрации такой технологии не появится в названном ближайшем горизонте,
+    прогноз не сбывается; статья дат не даёт.
+  alternatives_en:
+  - Such events never occur because the effect is not real.
+  alternatives_ru:
+  - Такие события не наступят, потому что эффекта нет.
+  assumptions_en:
+  - The technology exists and is hidden; its disclosure is imminent.
+  assumptions_ru:
+  - Технология существует и скрыта; её раскрытие близко.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+- id: f-evp-societal-consequences
+  claim_en: 'The article imagines what changes if contact were available: new attitudes to death, comfort for relatives, new
+    information from deceased scientists, new elites, a changed economy and new forms of currency and intelligence.'
+  claim_ru: 'Статья рисует, что изменилось бы при доступности контакта: новое отношение к смерти, утешение родных, новая информация
+    от умерших учёных, новые элиты, иная экономика, новые формы валюты и интеллекта.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Thought experiment; marked 'Imagine'.
+  scope_ru: Мысленный эксперимент; помечен «представьте».
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:347
+    quote: This would lead to the emergence of
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-discovery-film-reference
+  claim_en: The article recommends the film 'The Discovery' as a treatment of the theme.
+  claim_ru: Статья рекомендует фильм «Открытие» как раскрытие темы.
+  type: observation
+  polarity: positive
+  scope_en: A work of fiction recommended as illustration, not as evidence.
+  scope_ru: Художественный фильм, рекомендованный как иллюстрация, а не как свидетельство.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: discovery-film
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:347
+    quote: I recently watched a movie about this, it's called Discovery
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-early-cases-1952-1956
+  claim_en: 'The article lists early cases: a voice on a tape in Milan in 1952 said to be a late colleague of two priests
+    (not public until 1990), Morse recordings by an amateur telegrapher, and a 1956 Los Angeles experiment with two mediums
+    whose results were published three years later.'
+  claim_ru: 'Статья перечисляет ранние случаи: голос на плёнке в Милане в 1952 — якобы умершего коллеги двух священников (до
+    1990 не публиковался), записи азбуки Морзе радиотелеграфиста-любителя и эксперимент 1956 в Лос-Анджелесе с двумя медиумами,
+    опубликованный тремя годами позже.'
+  type: observation
+  polarity: positive
+  scope_en: Cases without references; the 1952 case is stated to have been unknown until 1990.
+  scope_ru: Случаи без ссылок; 1952 год, по статье, был неизвестен до 1990.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: early-evp-cases
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:352
+    quote: 'were listening to recordings of their chants. Suddenly, a voice on the tape said:'
+    relation: supports
+  - source: early-evp-cases
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:352
+    quote: no one knew about this incident
+    relation: supports
+  - source: early-evp-cases
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:352
+    quote: They recorded numerous voices of deceased individuals and published their results three years later.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-evp-acknowledged-1959
+  claim_en: The article says that since 1959 EVP, previously ignored and silenced, 'had to be acknowledged as a reality'.
+  claim_ru: Статья говорит, что с 1959 EVP, прежде игнорируемый и замалчиваемый, «пришлось признать реальностью».
+  type: opinion
+  polarity: positive
+  scope_en: Assertion of acceptance; the article elsewhere admits EVP is rarely studied scientifically.
+  scope_ru: Утверждение о признании; сама статья в другом месте признаёт, что EVP редко изучается наукой.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:352
+    quote: which was previously ignored and silenced, had to be acknowledged as a reality.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-tesla-frightened
+  claim_en: The article says Tesla also recorded messages from the 'other side' but was frightened by the results of his discoveries.
+  claim_ru: Статья говорит, что Тесла тоже записывал сообщения «с того света», но был напуган результатами своих открытий.
+  type: observation
+  polarity: positive
+  scope_en: No source for the claim.
+  scope_ru: Источника утверждения нет.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: early-evp-cases
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:356
+    quote: also recorded messages from the
+    relation: supports
+  - source: early-evp-cases
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:356
+    quote: but was frightened by the results of his discoveries.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-koenig-1983-radio
+  claim_en: The article says electrician Hans Otto König built a device to record voices of the dead and in 1983 demonstrated
+    it live on Radio Luxembourg; a voice said 'We hear your voice, speak', and the host swore on his children's lives that
+    tricks were excluded.
+  claim_ru: Статья говорит, что электрик Ханс Отто Кёниг построил устройство для записи голосов умерших и в 1983 демонстрировал
+    его в прямом эфире Радио Люксембург; голос сказал «Мы слышим ваш голос, говорите», а ведущий поклялся жизнью детей, что
+    обмана нет.
+  type: observation
+  polarity: positive
+  scope_en: A host's oath is the only guarantee given; a link to the inventor's site is printed.
+  scope_ru: Единственная гарантия — клятва ведущего; приведена ссылка на сайт изобретателя.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: koenig-radio-luxembourg-1983
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:356
+    quote: the engineer was invited to appear live on Radio
+    relation: supports
+  - source: koenig-radio-luxembourg-1983
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:362
+    quote: any tricks were excluded, he, like everyone else, clearly heard the mystical voice.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-rait-claims
+  claim_en: The article says the Russian Association of Instrumental Transcommunication in St Petersburg reports two-way contacts
+    through a computer using internet radio frequency changes, and that its researchers count registered contacts in the thousands.
+  claim_ru: Статья говорит, что Российская ассоциация инструментальной транскоммуникации в Санкт-Петербурге сообщает о двусторонних
+    контактах через компьютер с помощью смены частот интернет-радио и что зарегистрированные контакты исчисляются тысячами.
+  type: observation
+  polarity: positive
+  scope_en: Organisation's own count; no protocol or data is shown.
+  scope_ru: Подсчёт самой организации; протокол и данные не показаны.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rait-itc-russia
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:362
+    quote: a scientific organization was established, named
+    relation: supports
+  - source: rait-itc-russia
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:366
+    quote: announced the implementation of two-way contacts through a computer and a connected technical device that, through
+      constant frequency changes of internet radio, forms a sound wave.
+    relation: supports
+  - source: rait-itc-russia
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:366
+    quote: such registered contacts already number in the thousands
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-rait-deleted-files-noise
+  claim_en: 'The article draws an analogy: deleted and recovered text files act as a ''textual white noise'' that supplies
+    material for messages from the dead, like background noise in EVP recordings.'
+  claim_ru: 'Статья проводит аналогию: удалённые и восстановленные текстовые файлы выступают «текстовым белым шумом», дающим
+    материал для сообщений умерших, как фоновый шум в записях EVP.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Analogy in the author's words about RAIT observations; no data.
+  scope_ru: Аналогия в словах автора о наблюдениях RAIT; данных нет.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rait-itc-russia
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:366
+    quote: deleted documents represent a kind of textual white noise
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-life-continues-statement
+  claim_en: The article states that with the death of the physical body life does not end but continues in another reality.
+  claim_ru: Статья утверждает, что со смертью физического тела жизнь не заканчивается, а продолжается в другой реальности.
+  type: opinion
+  polarity: positive
+  scope_en: Stated as a conclusion of the preceding retelling; no evidence is given in the sentence.
+  scope_ru: Сформулировано как вывод из предшествующего пересказа; доказательства в предложении нет.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:366
+    quote: With the death of our physical bodies, life does not end but continues to exist in another reality.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong only if the article text does not say this; the statement itself carries no data.
+  falsifiable_by_ru: Запись неверна лишь если текст статьи этого не говорит; само утверждение не содержит данных.
+  alternatives_en:
+  - The author states this as belief without support.
+  alternatives_ru:
+  - Автор высказывает это как убеждение без опоры.
+  assumptions_en:
+  - The quote is the article’s own wording.
+  assumptions_ru:
+  - Цитата — собственная формулировка статьи.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+- id: f-evp-seven-bodies-teaching
+  claim_en: The article teaches that a person is a complex combination of seven bodies, the physical being one, and says graduates
+    know and study this in courses.
+  claim_ru: Статья учит, что человек — сложная совокупность семи тел, физическое — одно из них, и говорит, что выпускники
+    знают и изучают это на курсах.
+  type: teaching
+  polarity: positive
+  scope_en: Teaching of the ASRP school; no data shown here, course not named.
+  scope_ru: Учение школы ASRP; данных здесь нет, курс не назван.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-courses-seven-bodies
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:372
+    quote: a person is a complex combination of seven bodies
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong only if the article text does not say this; the statement itself carries no data.
+  falsifiable_by_ru: Запись неверна лишь если текст статьи этого не говорит; само утверждение не содержит данных.
+  alternatives_en:
+  - The article misreports or overstates its (unopened) source.
+  alternatives_ru:
+  - Статья неверно или чрезмерно передаёт свой (неоткрытый) источник.
+  assumptions_en:
+  - The quote is the article’s own wording.
+  assumptions_ru:
+  - Цитата — собственная формулировка статьи.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+- id: f-evp-etheric-body-radio-contact
+  claim_en: The article teaches that the etheric body is a conglomerate of cell fields and radiations close to the radio-frequency
+    range, so during life, sleep, meditation or after death (within a forty-day period before it disintegrates) a person can
+    make contact in that range if the equipment is built correctly.
+  claim_ru: Статья учит, что эфирное тело — конгломерат клеточных полей и излучений вблизи радиочастотного диапазона, поэтому
+    при жизни, во сне, медитации или после смерти (в течение сорока дней до его распада) человек может выходить на связь в
+    этом диапазоне при правильно построенной аппаратуре.
+  type: mechanism
+  polarity: positive
+  scope_en: Mechanism asserted without measurement or reference; links the ASRP seven-body teaching to the radio-based EVP
+    technique.
+  scope_ru: Механизм заявлен без измерений и ссылок; связывает учение ASRP о семи телах с радиотехникой EVP.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-courses-seven-bodies
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:372
+    quote: the etheric body is a conglomerate of cell fields and radiations close to the radio frequency range of electromagnetic
+      waves
+    relation: supports
+  - source: asrp-courses-seven-bodies
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:372
+    quote: after death, during the forty-day period until the etheric body disintegrates, can make contact within that range,
+      provided the equipment is built correctly.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A functioning radio-range receiver of etheric-body signals that fails after forty days, or an absence
+    of any signal specific to the etheric range in a blinded test, would show the mechanism false.
+  falsifiable_by_ru: Работающий приёмник сигналов эфирного тела в радиодиапазоне, перестающий работать после сорока дней,
+    или отсутствие специфического сигнала в слепом тесте опровергли бы механизм.
+  alternatives_en:
+  - No etheric body exists; recordings come from noise, interference or the listener's expectation.
+  alternatives_ru:
+  - Эфирного тела нет; записи — шум, помехи или ожидание слушателя.
+  assumptions_en:
+  - The seven-body model taught in ASRP courses is correct.
+  - The forty-day window is a physical constant.
+  assumptions_ru:
+  - Модель семи тел, преподаваемая на курсах ASRP, верна.
+  - Сорокадневное окно — физическая константа.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+- id: f-evp-astral-body-optical-nerve-cells
+  claim_en: The article proposes that after forty days contact technology needs the optical range or electronics joined with
+    specially grown living nerve cells decoded by neural networks, because the astral body integrates with the nervous system
+    and interacts well with the optical range.
+  claim_ru: Статья предлагает, что после сорока дней для контакта нужна технология оптического диапазона или электроника,
+    соединённая со специально выращенными живыми нервными клетками и декодируемая нейросетями, поскольку астральное тело легко
+    встраивается в нервную систему и хорошо взаимодействует с оптическим диапазоном.
+  type: prediction
+  polarity: positive
+  scope_en: A proposed technology direction; no design or experiment.
+  scope_ru: Предлагаемое направление технологии; дизайна и эксперимента нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-courses-seven-bodies
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:372
+    quote: the next body up in frequencies is the astral body, which can easily integrate with the nervous system and interacts
+      well with the optical range
+    relation: supports
+  - source: asrp-courses-seven-bodies
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:372
+    quote: Or integrating electronics with living nerve cells
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-authentication-needed
+  claim_en: The article says algorithms will be needed to verify the authenticity of the party in such contacts, using the
+    example of fraud by prisoners with illegal phones who pose as relatives or bank staff.
+  claim_ru: Статья говорит, что понадобятся алгоритмы проверки подлинности собеседника при таких контактах, и приводит пример
+    мошенничества заключённых с нелегальными телефонами, выдающих себя за родственников или банковских служащих.
+  type: opinion
+  polarity: positive
+  scope_en: An analogy from phone fraud; no design given.
+  scope_ru: Аналогия с телефонным мошенничеством; дизайна нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:372
+    quote: We will also need algorithms to verify the authenticity of the interacting person
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-thin-worlds-risks
+  claim_en: The article says the thin worlds also hold entities and representatives of other civilisations not all with good
+    intentions, that much discovery work is needed, that a huge number of processes on the planet may be guided from there,
+    and that such communication was once the norm and was lost.
+  claim_ru: Статья говорит, что в тонких мирах есть и другие сущности и представители иных цивилизаций, не все с добрыми намерениями,
+    что нужно много открытий, что огромное число процессов на планете, возможно, направляется оттуда и что такая связь прежде
+    была нормой и была утрачена.
+  type: hypothesis
+  polarity: positive
+  scope_en: Speculation, framed with 'possible'.
+  scope_ru: Спекуляция, оформленная словами «возможно».
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:376
+    quote: Not all of them have good and reliable intentions
+    relation: supports
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:376
+    quote: it is possible that a huge number of processes occurring on the planet are guided precisely from there
+    relation: supports
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:376
+    quote: such communication was a norm within civilization before but for some reason was lost
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-fbi-archive-study
+  claim_en: The author says that while working on the article he studied declassified FBI archives on the Tesla case and infers
+    that Tesla was under close scrutiny during his lifetime by authorities and also by intelligence services of Nazi Germany
+    and other countries.
+  claim_ru: Автор говорит, что при подготовке статьи изучил рассекреченные архивы ФБР по делу Теслы и делает вывод, что при
+    жизни Тесла был под пристальным вниманием властей, а также разведок нацистской Германии и других стран.
+  type: personal-account
+  polarity: positive
+  scope_en: The author's reading of a primary archive; page images of volume 3, pages 3 and 4, are in the article. Not opened
+    here.
+  scope_ru: Прочтение автором первичного архива; изображения страниц 3 и 4 тома 3 приведены в статье. Здесь не открывался.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fbi-vault-tesla
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:386
+    quote: Working on this article, I studied declassified archives of the
+    relation: supports
+  - source: fbi-vault-tesla
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:386
+    quote: from the case materials, it can be inferred that even during his lifetime, he was the subject of close scrutiny
+      not only by the authorities but also by intelligence agencies of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-fbi-tesla-1938-interplanetary
+  claim_en: The article says an FBI document in volume 3 states that in 1938 Tesla and his engineers built a communication
+    system for interplanetary messages, that the station was put into operation and kept contact with representatives of other
+    life forms, and that he also worked on a device for communication with a subtle plane.
+  claim_ru: 'Статья говорит, что документ ФБР в томе 3 сообщает: в 1938 Тесла и его инженеры построили систему связи для межпланетных
+    сообщений, станцию ввели в действие, и она поддерживала связь с представителями других форм жизни; он также работал над
+    устройством связи с тонким планом.'
+  type: observation
+  polarity: positive
+  scope_en: The article's reading of two page photocopies of an FBI file; this run has not opened the file, so what the file
+    itself says is unverified.
+  scope_ru: Прочтение статьёй двух фотокопий страниц дела ФБР; этот прогон файл не открывал, поэтому содержание файла не проверено.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fbi-vault-tesla
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:400
+    quote: and his engineers built a communication system for interplanetary messages
+    relation: supports
+  - source: fbi-vault-tesla
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:400
+    quote: maintained communication with representatives of other life forms
+    relation: supports
+  - source: fbi-vault-tesla
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:400
+    quote: the engineer also worked on a communication device with a subtle plane
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong only if the article text does not say this; the statement itself carries no data.
+  falsifiable_by_ru: Запись неверна лишь если текст статьи этого не говорит; само утверждение не содержит данных.
+  alternatives_en:
+  - The article misreports or overstates its (unopened) source.
+  alternatives_ru:
+  - Статья неверно или чрезмерно передаёт свой (неоткрытый) источник.
+  assumptions_en:
+  - The quote is the article’s own wording.
+  assumptions_ru:
+  - Цитата — собственная формулировка статьи.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+- id: f-evp-tesla-crookes-correspondence
+  claim_en: The article says Tesla corresponded for years with William Crookes, who tried to study spiritistic phenomena scientifically;
+    records of the sessions are said to have been preserved in a strictly scientific-experimental manner, with hundreds of
+    photographs of materialised ghosts.
+  claim_ru: Статья говорит, что Тесла годами переписывался с Уильямом Круксом, пытавшимся научно изучать спиритические явления;
+    записи сеансов, по ней, сохранились в строго научно-экспериментальном виде, с сотнями фотографий материализованных призраков.
+  type: observation
+  polarity: positive
+  scope_en: Attributed to the same FBI passage in the article's flow; origin of the 'hundreds of photographs' claim is not
+    given.
+  scope_ru: В потоке статьи отнесено к тому же фрагменту ФБР; происхождение утверждения о «сотнях фотографий» не указано.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: fbi-vault-tesla
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:400
+    quote: who attempted to scientifically study spiritistic phenomena
+    relation: supports
+  - source: fbi-vault-tesla
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:400
+    quote: Many records of these sessions have been preserved in a strictly scientific-experimental manner
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-crookes-letter-spiral
+  claim_en: The article says a 1893 letter in the Nikola Tesla Museum in Belgrade has Crookes thanking Tesla for a special
+    electromagnetic spiral device creating a field in which the outlines of spirits are more clearly manifested and which
+    benefits the medium.
+  claim_ru: Статья говорит, что в письме 1893 из Музея Николы Теслы в Белграде Крукс благодарит Теслу за особую электромагнитную
+    спираль, создающую поле, в котором контуры духов проявляются яснее и которое благотворно действует на медиума.
+  type: observation
+  polarity: positive
+  scope_en: Letter described, not reproduced; no catalogue reference.
+  scope_ru: Письмо описано, не воспроизведено; каталожной ссылки нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: crookes-tesla-correspondence
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:412
+    quote: thanks
+    relation: supports
+  - source: crookes-tesla-correspondence
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:412
+    quote: a certain spiral that generates a field in which the outlines of spirits are more clearly manifested
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-crookes-tesla-letters-lost-tension
+  claim_en: The article says the Tesla-Crookes letters disappeared with the archive in 1918, yet a few lines later says a
+    1893 Crookes letter exists in the Belgrade museum.
+  claim_ru: Статья говорит, что письма Теслы и Крукса исчезли вместе с архивом в 1918, но несколькими строками ниже сообщает
+    о письме Крукса 1893 года в белградском музее.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Possibly partial loss, not a contradiction; recorded as a tension for the reader to resolve.
+  scope_ru: Возможна частичная утрата, а не противоречие; записано как напряжение, которое предстоит разрешить.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:406
+    quote: disappeared along with the archive
+    relation: supports
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:412
+    quote: there is a letter from
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-abramovich-writes-about-tesla
+  claim_en: The article says Professor Velimir Abramovich has repeatedly written about Tesla's studies of death and spiritism
+    and quotes a long passage.
+  claim_ru: Статья говорит, что профессор Велимир Абрамович неоднократно писал об исследованиях Теслы, связанных со смертью
+    и спиритизмом, и приводит длинный отрывок.
+  type: observation
+  polarity: positive
+  scope_en: Quoted passage is a personal narrative about a named person's family and is not recorded here (sensitive-category
+    rule).
+  scope_ru: Цитируемый отрывок — личный рассказ о семье названного лица и здесь не записан (правило чувствительных категорий).
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: abramovich-tesla-writings
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:418
+    quote: has repeatedly written about these studies
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-evp-tesla-sleep-life-death-next
+  claim_en: The article announces the next part of the series on the link between sleep, life and death and on technology
+    to contact disembodied people, sleepers and other civilisations.
+  claim_ru: Статья анонсирует следующую часть серии о связи сна, жизни и смерти и о технологии контакта с бестелесными людьми,
+    спящими и другими цивилизациями.
+  type: observation
+  polarity: positive
+  scope_en: Announcement only.
+  scope_ru: Только анонс.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:426
+    quote: In the next article in this series, I will talk about the connection between sleep, life, and death
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0612v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0309
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []

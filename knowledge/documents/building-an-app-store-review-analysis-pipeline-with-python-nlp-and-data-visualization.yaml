@@ -1,0 +1,96 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-building-an-app-store-review-analysis-pipeline-with-python
+  path: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization
+  title_en: Building an App Store Review Analysis Pipeline with Python NLP & Data Visualization
+  title_ru: Построение конвейера анализа отзывов App Store на Python NLP и визуализации данных
+  genre: practice-guide
+  topic: ai-and-software
+  author_en: null
+  series: null
+  thesis_en: A deterministic Python pipeline (RSS fetch, VADER plus star-rating sentiment, TF-IDF issue extraction) turns
+    about 500 reviews of one app into prioritised issues in hours, and the author proposes the same method, aggregated across
+    apps, as a possible social signal for the Global Forecasting System.
+  thesis_ru: Детерминированный Python-конвейер (RSS, тональность VADER плюс оценка в звёздах, TF-IDF для проблем) за несколько
+    часов превращает около 500 отзывов одного приложения в приоритизированные проблемы; автор предлагает тот же метод в агрегате
+    по приложениям как возможный социальный сигнал для Global Forecasting System.
+  rests_on:
+  - finding: f-appstore-nlp-pipeline-built
+    relation: supports
+  - finding: f-appstore-nlp-hybrid-sentiment-formula
+    relation: supports
+  - finding: f-appstore-nlp-tfidf-issue-extraction
+    relation: supports
+  - finding: f-appstore-nlp-sentiment-split
+    relation: supports
+  - finding: f-appstore-nlp-top-issue-shares
+    relation: supports
+  - finding: f-appstore-nlp-hours-effort
+    relation: supports
+  - finding: f-appstore-nlp-reliability-and-trust-drive-sentiment
+    relation: supports
+  - finding: f-appstore-nlp-gfs-motivation
+    relation: supports
+  - finding: f-appstore-nlp-qualitative-reveals-patterns
+    relation: hypothesis_source
+  - finding: f-appstore-nlp-gfs-scale-up
+    relation: hypothesis_source
+  - finding: f-appstore-nlp-gfs-correlation-idea
+    relation: hypothesis_source
+  source_base_en: 'First-person engineering report with the author''s own data: one anonymous app (App X), about 500 recent
+    reviews from Apple''s RSS feed, and charts described in captions. Method claims lean on named tools (FastAPI, VADER, TF-IDF)
+    with no references; the GFS link is a statement of motivation with no data. Weights, thresholds and priority timelines
+    are given without justification; the expected business effect and the cross-app ''early indicator'' idea are untested.'
+  source_base_ru: 'Инженерный отчёт от первого лица с собственными данными: одно анонимное приложение (App X), около 500 свежих
+    отзывов из RSS Apple, графики описаны в подписях. Методические утверждения опираются на названные инструменты (FastAPI,
+    VADER, TF-IDF) без ссылок; связь с GFS — заявление о мотивации без данных. Веса, пороги и сроки приоритетов даны без обоснования;
+    ожидаемый бизнес-эффект и идея «ранних индикаторов» по приложениям не проверялись.'
+  links_internal:
+  - document: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk
+    relation: related
+    note_en: The heading of this article rejects an all-in-one Google ADK agent; the other article builds an LLM agent on
+      Google ADK.
+    note_ru: Заголовок этой статьи отвергает универсального агента на Google ADK; другая статья строит LLM-агента на Google
+      ADK.
+    evidence: content.en.md:27
+  - document: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai
+    relation: related
+    note_en: Another NLP build report whose repository sits under the same GitHub account; it uses a hosted LLM as a black
+      box, this one a deterministic pipeline.
+    note_ru: Другой отчёт о сборке NLP-проекта, репозиторий которого лежит в том же аккаунте GitHub; он использует облачную
+      LLM как чёрный ящик, этот — детерминированный конвейер.
+    evidence: thematic
+  links_research:
+  - target: global-forecasting-system:t-main
+    relation: same_topic
+    strength: direct
+    note_en: The article names GFS as the research motivation and proposes app-review sentiment as a possible input signal;
+      the hub study documents GFS and its inputs but records no app-review stream.
+    note_ru: Статья называет GFS мотивацией исследования и предлагает тональность отзывов как возможный входной сигнал; исследование
+      в хабе описывает GFS и его входы, но потока отзывов приложений не фиксирует.
+    finding: f-appstore-nlp-gfs-motivation
+  links_other_hubs:
+  - target: 'code: github.com/Kapustin2000/appstore-insights'
+    relation: cites
+    note_en: Repository of the pipeline.
+    note_ru: Репозиторий конвейера.
+  shielding_en: null
+  shielding_ru: null
+  open_questions_en:
+  - Which app is 'App X' (astrology/lifestyle) and is it an ASRP product?
+  - Is app-review sentiment used anywhere in GFS code or data (hub study records free-text dream inputs)?
+  - Do the repository results match the charts (not opened)?
+  - The percentages for the issue categories do not sum to 100; how are they computed (share of negative reviews mentioning
+    each)?
+  open_questions_ru:
+  - Какое приложение скрывается за «App X» (астрология/лайфстайл) и является ли оно продуктом ASRP?
+  - Используется ли тональность отзывов где-либо в коде или данных GFS (исследование в хабе фиксирует свободные тексты снов)?
+  - Совпадают ли результаты в репозитории с графиками (не открывался)?
+  - Проценты категорий проблем в сумме не дают 100; как они считаются (доля негативных отзывов, упоминающих каждую)?
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301

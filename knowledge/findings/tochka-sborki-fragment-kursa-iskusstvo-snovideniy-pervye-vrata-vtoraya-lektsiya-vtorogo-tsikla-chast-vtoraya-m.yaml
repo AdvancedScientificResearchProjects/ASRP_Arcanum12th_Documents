@@ -1,0 +1,1609 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-asmpt-camera-obscura-analogy
+  claim_en: The article proposes, as a first simplified approximation, that the Assembly Point can be imagined as a camera
+    obscura.
+  claim_ru: Статья предлагает в самом первом упрощённом приближении представлять Точку сборки как камеру-обскуру.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:5
+    quote: В самом первом упрощённом приближении
+    relation: supports
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:5
+    quote: для понимания адепту можно представить в качестве
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-camera-obscura-description
+  claim_en: 'The article describes a camera obscura as the simplest device for obtaining an optical image: a light-tight box
+    with a small hole (about 0.1-5 mm) and a screen on the opposite wall, giving an inverted image; pinhole cameras are built
+    on it.'
+  claim_ru: 'Статья описывает камеру-обскуру как простейшее устройство для получения оптического изображения: светонепроницаемый
+    ящик с малым отверстием (около 0,1-5 мм) и экраном на противоположной стене, дающий перевёрнутое изображение; на её основе
+    сделаны камеры-стенопы.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-camera-obscura
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:9
+    quote: это простейший вид устройства, позволяющего получать оптическое изображение различных объектов
+    relation: supports
+  - source: wikipedia-camera-obscura
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:11
+    quote: создают перевёрнутое изображение на экране
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-coded-aperture-high-energy
+  claim_en: The article says the camera obscura is only a special case of a more advanced device with a coded aperture and,
+    having no optical elements acting on the radiation sources, is ideal for imaging in high-energy parts of the spectrum
+    such as cosmic rays or gamma radiation.
+  claim_ru: Статья говорит, что камера-обскура — лишь частный случай более совершенного устройства с кодирующей апертурой
+    и, не имея оптических элементов, воздействующих на источники излучения, идеально подходит для получения изображений в
+    высокоэнергетических областях спектра, например космических лучей и гамма-излучения.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-coded-aperture
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:19
+    quote: является всего лишь частным случаем более совершенного устройства с
+    relation: supports
+  - source: wikipedia-coded-aperture
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:27
+    quote: она идеально подходит для создания изображений в
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-history-camera-obscura
+  claim_en: 'The article gives a history of the camera obscura: followers of Mozi (5th-4th century BC) described the inverted
+    image, Aristotle asked why a round image of the Sun arises through a square hole, and Ibn al-Haytham (11th century) was
+    the first to explain its principle from rectilinear light propagation.'
+  claim_ru: 'Статья излагает историю камеры-обскуры: последователи Мо-цзы (V-IV век до н. э.) описали перевёрнутое изображение,
+    Аристотель спрашивал, почему через квадратное отверстие возникает круглое изображение Солнца, а Ибн ал-Хайсам (XI век)
+    первым объяснил её принцип прямолинейностью распространения света.'
+  type: observation
+  polarity: positive
+  scope_en: Retold from linked Wikipedia pages; dates as printed, not checked.
+  scope_ru: Пересказ со ссылок на Википедию; даты как напечатаны, не проверялись.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-camera-obscura-history
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:33
+    quote: последователи китайского философа
+    relation: supports
+  - source: wikipedia-camera-obscura-history
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:41
+    quote: каким образом может возникать круглое изображение Солнца когда оно светит через квадратное отверстие
+    relation: supports
+  - source: wikipedia-camera-obscura-history
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:57
+    quote: был первым, кто объяснил принцип действия
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-ibn-haytham-theory-of-light
+  claim_en: The article says Ibn al-Haytham concluded from the camera obscura that the then-accepted theory of light, in which
+    rays leave the eyes and feel the object, did not correspond to reality.
+  claim_ru: 'Статья говорит, что Ибн ал-Хайсам по камере-обскуре сделал вывод: общепринятая тогда теория света, по которой
+    лучи исходят из глаз и ощупывают предмет, не соответствует действительности.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-camera-obscura-history
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:57
+    quote: общепринятая в те годы теория распространения света (согласно которой лучи света исходят из глаз и как бы ощупывают
+      объект) не соответствует действительности
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-medieval-astronomy-use
+  claim_en: 'The article says in the Middle Ages the camera obscura was used for astronomy: Roger Bacon and Guillaume de Saint-Cloud
+    for solar eclipses in the 13th century, and Levi ben Gershom and Ibn al-Shatir to measure the Sun''s angular diameter
+    in the 14th century.'
+  claim_ru: 'Статья говорит, что в средние века камеру-обскуру использовали для наблюдений в астрономии: Роджер Бэкон и Гильом
+    де Сен-Клу — для солнечных затмений в XIII веке, Леви бен Гершом и Ибн аш-Шатир — для измерения углового диаметра Солнца
+    в XIV веке.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-camera-obscura-history
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:57
+    quote: неоднократно использовалась для астрономических наблюдений
+    relation: supports
+  - source: wikipedia-camera-obscura-history
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:57
+    quote: использовали её для наблюдения солнечных затмений
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-ap-is-multidimensional-hole
+  claim_en: 'The article''s core analogy: the Assembly Point works like the hole of a camera obscura, except that the hole
+    is multidimensional, unlike the three-dimensional hole of the camera obscura.'
+  claim_ru: 'Центральная аналогия статьи: Точка сборки работает как отверстие камеры-обскуры, но это отверстие многомерное,
+    в отличие от трёхмерного отверстия камеры-обскуры.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Analogy stated as identity; the multidimensional 'hole' is not defined or measured.
+  scope_ru: Аналогия поданна как тождество; многомерное «отверстие» не определено и не измерено.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:79
+    quote: работает как отверстие в
+    relation: supports
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:79
+    quote: только отверстие это
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: No observation is offered. The analogy would fail if a defined, measurable position of such a point could
+    be changed with no change in perception, or if perception is not selective the way a pinhole selects light.
+  falsifiable_by_ru: Аналогия не выдержала бы проверки, если бы нашлось определимое, измеримое положение такой точки, смена
+    которого не меняет восприятие, или если восприятие не избирательно так, как отверстие избирательно пропускает свет.
+  alternatives_en:
+  - Perceptual selection is fully explained by sensory limits, attention and brain processing, with no multidimensional aperture.
+  - The camera obscura is only a teaching metaphor with no explanatory content.
+  alternatives_ru:
+  - Избирательность восприятия полностью объясняется пределами органов чувств, вниманием и работой мозга без многомерной апертуры.
+  - Камера-обскура — лишь учебная метафора без объясняющей силы.
+  assumptions_en:
+  - A single 'point' selects what is perceived.
+  - Perception can be treated as imaging through an aperture.
+  - The point has more than three dimensions.
+  assumptions_ru:
+  - Единая «точка» выбирает то, что воспринимается.
+  - Восприятие можно рассматривать как построение изображения через апертуру.
+  - У точки больше трёх измерений.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-castaneda-wheel-of-time-quote
+  claim_en: 'The article quotes Castaneda (The Wheel of Time): ordinary people cannot appreciate the most important aspect
+    of knowledge available to human beings, the existence of the assemblage point and the fact that it can be shifted.'
+  claim_ru: 'Статья цитирует Кастанеду («Колесо времени»): обычные люди не способны оценить важнейший аспект знания, доступного
+    человеку, — наличие точки сборки и факт, что её можно сдвигать.'
+  type: review-statement
+  polarity: positive
+  scope_en: Literary quotation; the book was not opened.
+  scope_ru: Литературная цитата; книгу не открывали.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: castaneda-wheel-of-time
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:83
+    quote: наличие точки сборки и факт, что ее можно сдвигать
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-castaneda-ap-luminous-point
+  claim_en: The article says that, according to Castaneda, the Assembly Point is a purely conventional term and so-called
+    seers perceive it as a luminous point on the cocoon of a being endowed with awareness.
+  claim_ru: Статья говорит, что по Кастанеде «точка сборки» — чисто условный термин, а так называемые «видящие» воспринимают
+    её как светящуюся точку на коконе существа, наделённого осознанием.
+  type: review-statement
+  polarity: positive
+  scope_en: The article does not give a title for this attribution.
+  scope_ru: Статья не указывает произведения для этого приписывания.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: castaneda-works-asmpt
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:89
+    quote: это чисто условный термин
+    relation: supports
+  - source: castaneda-works-asmpt
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:89
+    quote: способны к
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-ap-determines-interaction-with-world
+  claim_en: 'The article states that the position of the Assembly Point completely determines a person''s interaction with
+    the world: which energy flows of the ''Nagual'' are used to assemble the perceived world; any shift makes some flows passive
+    and activates others previously passive.'
+  claim_ru: 'Статья утверждает, что положение Точки сборки полностью определяет взаимодействие человека с миром: какие энергопотоки
+    «Нагваля» задействованы для сборки воспринимаемого мира; любое смещение переводит часть потоков в пассивное состояние
+    и активирует прежде пассивные.'
+  type: mechanism
+  polarity: positive
+  scope_en: The Nagual is described as a 'system part' reached through the right hemisphere, the subconscious, the collective
+    unconscious and system channels; none of this is sourced.
+  scope_ru: «Нагваль» описан как «системная часть», доступная через правое полушарие, подсознание, коллективное бессознательное
+    и системные каналы; ничто из этого не имеет источника.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: castaneda-works-asmpt
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:93
+    quote: полностью определяется взаимодействие человека с миром
+    relation: supports
+  - source: castaneda-works-asmpt
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:93
+    quote: Любое смещение
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The claim would be shown false if a person's perceived world stayed unchanged when the claimed point
+    is shifted, or if perception is fully explained with no 'energy flows of the Nagual'. No operational measure of the point
+    is given.
+  falsifiable_by_ru: Утверждение было бы опровергнуто, если бы воспринимаемый мир человека не менялся при смещении заявленной
+    точки или если бы восприятие полностью объяснялось без «энергопотоков Нагваля». Операционального измерения точки не дано.
+  alternatives_en:
+  - Perception is determined by sensory input, attention and neural processing; 'energy flows' have no independent existence.
+  alternatives_ru:
+  - Восприятие определяется сенсорным входом, вниманием и нейронной обработкой; «энергопотоков» как самостоятельной сущности
+    нет.
+  assumptions_en:
+  - The 'Nagual' energy flows exist and can be activated or made passive.
+  - The point has a position that can be set and read.
+  assumptions_ru:
+  - «Энергопотоки Нагваля» существуют и могут активироваться или переходить в пассивное состояние.
+  - У точки есть положение, которое можно задать и считать.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-nagual-system-part
+  claim_en: The article defines the 'Nagual' (term of North American Indian tradition) as the 'System part' reached through
+    the right hemisphere into the subconscious, then the collective unconscious, then the 'Consciousness of planet Earth',
+    then via the 'Third system channel' into external channels of the Solar System and beyond.
+  claim_ru: Статья определяет «Нагваль» (термин традиции североамериканских индейцев) как «системную часть», доступ в которую
+    идёт через правое полушарие в подсознание, далее в коллективное бессознательное, в «Сознание планеты Земля», затем через
+    «Третий системный канал» во внешние каналы Солнечной системы и далее.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:93
+    quote: этим термином в традиции североамериканских индейцев обозначается
+    relation: supports
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:93
+    quote: далее в коллективное бессознательное, через него в
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-visible-band-narrow
+  claim_en: The article says the part of the known electromagnetic spectrum perceived by consciousness occupies a very narrow
+    band of frequencies.
+  claim_ru: Статья говорит, что воспринимаемый сознанием диапазон известного науке электромагнитного спектра занимает очень
+    узкую полосу частот.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:95
+    quote: Воспринимаемый сознанием диапазон в этом спектре занимает очень узкую полосу частот.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-small-shift-ordinary-causes
+  claim_en: The article says a slight shift of the Assembly Point changes views and subjective perception of a situation,
+    is easily caused by another person (for example a psychologist) or by foods that raise or lower blood sugar or blood pressure
+    and thereby affect emotional and physiological state.
+  claim_ru: Статья говорит, что незначительное смещение Точки сборки меняет взгляды и субъективное восприятие ситуации, легко
+    вызывается другим человеком (например, психологом) или продуктами, повышающими либо понижающими сахар и давление и тем
+    влияющими на эмоциональное и физиологическое состояние.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:99
+    quote: На самом деле такое смещение легко достигается под влиянием другого человека
+    relation: supports
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:99
+    quote: способны влиять на эмоциональное и физиологическое состояние человека
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: No operational measure of the Assembly Point exists, so the claim that these influences move it cannot
+    be tested directly. It would be false if no change of views or emotional state followed such influences, or if any change
+    were fully explained without the point.
+  falsifiable_by_ru: Операционального измерения точки сборки нет, поэтому утверждение, что эти влияния её смещают, напрямую
+    не проверяется. Оно было бы ложным, если бы после таких влияний взгляды и эмоциональное состояние не менялись, или если
+    бы любое изменение полностью объяснялось без точки.
+  alternatives_en:
+  - Talking to a psychologist or eating food that changes blood sugar or pressure alters views and mood through ordinary psychological
+    and physiological effects; the 'point' adds nothing.
+  alternatives_ru:
+  - Разговор с психологом или пища, меняющая сахар и давление, меняют взгляды и настроение обычными психологическими и физиологическими
+    путями; «точка» ничего не добавляет.
+  assumptions_en:
+  - The Assembly Point exists and its position is what changes.
+  - Views and emotional state are readouts of the point's position.
+  assumptions_ru:
+  - Точка сборки существует, и меняется именно её положение.
+  - Взгляды и эмоциональное состояние отражают положение точки.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-dmt-strong-shift
+  claim_en: The article says a stronger shift, changing vision and perception of the everyday world, is often caused by psychoactive
+    substances such as dimethyltryptamine, which also exists endogenously and is produced during dreaming along with other
+    hormones.
+  claim_ru: Статья говорит, что более сильное смещение, меняющее видение и восприятие повседневного мира, часто вызывают психоактивные
+    вещества, например диметилтриптамин, существующий и в эндогенной форме и вырабатываемый во время сновидений наряду с другими
+    гормонами.
+  type: causal
+  polarity: positive
+  scope_en: Deferred to another course fragment; no study named here.
+  scope_ru: Отсылка к другому фрагменту курса; исследование здесь не названо.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:101
+    quote: Более сильное смещение
+    relation: supports
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:101
+    quote: именно он вырабатывается в процессе
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-japan-hiropon-cat-eyes
+  claim_en: The article reports that Japanese research on narcotics from the late 19th century produced, in 1930s military-medical
+    laboratories, the stimulant hiropon (philopon) used by the army, which at a certain dose sharpened vision and shifted
+    the perceived spectrum into the near infrared, hence the imperial army nickname 'cat eyes'.
+  claim_ru: Статья сообщает, что японские исследования наркотических препаратов с конца XIX века привели в 1930-х годах в
+    военно-медицинских лабораториях к синтезу стимулятора хиропон (филопон), применявшегося в армии и при определённой дозировке
+    обострявшего зрение и сдвигавшего воспринимаемый спектр в ближний инфракрасный, за что в императорской армии его звали
+    «Кошачьи глазки».
+  type: observation
+  polarity: positive
+  scope_en: No source for the near-infrared vision claim; methamphetamine is not known to shift the visible spectrum (not
+    checked against literature here).
+  scope_ru: Источника утверждения о ближнем инфракрасном зрении нет; метамфетамин не известен как сдвигающий видимый спектр
+    (с литературой здесь не сверялось).
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: japan-hiropon-account
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:107
+    quote: сдвигая область воспринмаемого сознанием спектра электромагнитного излучения фиксируемого глазом, в область ближнего
+      инфоракрасного спектра
+    relation: supports
+  - source: japan-hiropon-account
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:107
+    quote: невероятно обострял зрение
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-dainippon-billion-tablets
+  claim_en: The article says Dainippon Pharmaceuticals produced over one billion methamphetamine tablets (trade name philopon)
+    from 1939 to 1945, and that Akira Ogata first synthesised methamphetamine in crystalline form in 1919.
+  claim_ru: Статья говорит, что в 1939-1945 годах компания Dainippon Pharmaceuticals выпустила свыше одного миллиарда таблеток
+    метамфетамина (торговое название филопон), а Акира Огата первым синтезировал метамфетамин в кристаллической форме в 1919
+    году.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-dainippon-ogata
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:111
+    quote: одного миллиарда таблеток метамфетамина
+    relation: supports
+  - source: wikipedia-dainippon-ogata
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:113
+    quote: первым, кто синтезировал
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-strong-shift-other-worlds
+  claim_en: The article says a very strong shift (the 'Shift') leads to disappearance from the current world and arrival in
+    another world, an idea it says is realised in the 2019 Netflix film Synchronic.
+  claim_ru: Статья говорит, что очень сильное смещение («Сдвиг») ведёт к исчезновению из текущего мира и попаданию в другой
+    мир; эту идею, по статье, реализует фильм Netflix «Synchronic» (2019).
+  type: hypothesis
+  polarity: positive
+  scope_en: A feature film is used as an illustration.
+  scope_ru: Игровой фильм использован как иллюстрация.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: film-synchronic-asmpt
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:121
+    quote: приводит к исчезновению из текущего
+    relation: supports
+  - source: film-synchronic-asmpt
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:121
+    quote: производство компании
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-madness-vs-magic
+  claim_en: The article defines madness as random, uncontrolled shifting of the Assembly Point, and magic as conscious controlled
+    movement of the point; the 'mage', unlike the madman, controls the shift and opens new worlds, and the key to magic is
+    understanding the point's mechanisms of control.
+  claim_ru: Статья определяет сумасшествие как случайное и неконтролируемое смещение точки сборки, а магию — как осознанное
+    и контролируемое перемещение точки; «маг», в отличие от сумасшедшего, сам управляет смещением и открывает новые миры,
+    а ключ к магии — понимание механизмов управления точкой.
+  type: definition
+  polarity: positive
+  scope_en: Equates a psychiatric condition with a random shift of the point; no clinical source.
+  scope_ru: Приравнивает психиатрическое состояние к случайному сдвигу точки; клинического источника нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: castaneda-works-asmpt
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:127
+    quote: это случайное и неконтролируемое смещение точки сборки
+    relation: supports
+  - source: castaneda-works-asmpt
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:127
+    quote: Основное содержание
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-three-attentions
+  claim_en: 'The article lists three types of attention by the mobility of the Assembly Point: first attention (fixed point,
+    everyday description of the world), second attention (the point can take several, up to 600, positions) and third attention
+    (free movement of the point and full awareness of energy fields).'
+  claim_ru: 'Статья перечисляет три типа внимания по подвижности Точки сборки: первое внимание (фиксированная точка, повседневное
+    описание мира), второе внимание (точка принимает несколько, до 600, положений) и третье внимание (свободное перемещение
+    точки и полное осознание энергетических полей).'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: castaneda-works-asmpt
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:131
+    quote: соответствует повседневному стабильному описанию мира; жёстко фиксированная точка сборки
+    relation: supports
+  - source: castaneda-works-asmpt
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:132
+    quote: точка сборки способна принимать несколько до
+    relation: supports
+  - source: castaneda-works-asmpt
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:133
+    quote: соответствует высшему состоянию развития внимания, при котором происходит полное осознание энергетических полей
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-witten-m-theory
+  claim_en: The article says that in the mid-1990s Edward Witten and other theoretical physicists found strong evidence that
+    the various superstring theories are limiting cases of a not-yet-developed 11-dimensional M-theory, and that string theory
+    predicts a multidimensional universe.
+  claim_ru: Статья говорит, что в середине 1990-х Эдвард Виттен и другие физики-теоретики нашли веские доказательства того,
+    что разные теории суперструн — предельные случаи пока не разработанной 11-мерной М-теории, и что теория струн предсказывает
+    многомерность Вселенной.
+  type: review-statement
+  polarity: positive
+  scope_en: Physics background retold from Wikipedia; used by the article as support for extra dimensions in perception, a
+    step the physics sources do not take.
+  scope_ru: Фон из физики по Википедии; статья использует его как опору для дополнительных измерений в восприятии — шаг, который
+    физические источники не делают.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-string-theory-pages
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:147
+    quote: обнаружили веские доказательства того, что различные суперструнные теории представляют собой различные предельные
+      случаи
+    relation: supports
+  - source: wikipedia-string-theory-pages
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:147
+    quote: Интригующим предсказанием теории струн является многомерность Вселенной.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-kaluza-klein-dimensions
+  claim_en: 'The article gives the physics of extra dimensions: Kaluza added a fifth dimension in 1919, Klein explained its
+    non-observability by compactness in 1926, bosonic string theory needs 26 dimensions and superstring theories 10.'
+  claim_ru: 'Статья излагает физику дополнительных измерений: Калуца добавил пятое измерение в 1919 году, Клейн объяснил его
+    ненаблюдаемость компактностью в 1926 году, бозонная теория струн требует 26 измерений, суперструнные — 10.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-string-theory-pages
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:155
+    quote: оказался немецкий математик
+    relation: supports
+  - source: wikipedia-string-theory-pages
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:165
+    quote: Обоснование не наблюдаемости пятого измерения (его компактности) было предложено
+    relation: supports
+  - source: wikipedia-string-theory-pages
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:169
+    quote: может быть построена только
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-compactification-localization
+  claim_en: 'The article says string theory hides extra dimensions in two ways: compactification (closed in on themselves
+    at tiny scales, as in Calabi-Yau spaces, illustrated by a garden hose) and localization (all particles are confined to
+    a four-dimensional brane in a multiverse).'
+  claim_ru: 'Статья говорит, что теория струн скрывает дополнительные измерения двумя способами: компактификацией (замыкание
+    на себя на малых масштабах, как в пространствах Калаби-Яу, иллюстрация — садовый шланг) и локализацией (все частицы заперты
+    на четырёхмерной бране в мультивселенной).'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-string-theory-pages
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:183
+    quote: то есть замыкание их на себя на таких малых расстояниях
+    relation: supports
+  - source: wikipedia-string-theory-pages
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:195
+    quote: Классическая аналогия, используемая при рассмотрении
+    relation: supports
+  - source: wikipedia-string-theory-pages
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:195
+    quote: все частицы нашего мира локализованы на четырёхмерном листе в многомерной вселенной (мультивселенной) и не могут
+      его покинуть
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-gravity-only-probe
+  claim_en: The article states that the only way to detect extra dimensions is gravity, since gravity as curvature of space-time
+    is not localised on the brane, so gravitons and microscopic black holes could escape outward.
+  claim_ru: Статья утверждает, что единственная возможность обнаружить дополнительные измерения — гравитация, так как гравитация
+    как искривление пространства-времени не локализована на бране, и потому гравитоны и микроскопические чёрные дыры могут
+    выходить наружу.
+  type: review-statement
+  polarity: positive
+  scope_en: A brane-world hypothesis stated as fact; no experimental detection exists in this text.
+  scope_ru: Гипотеза мира на бранах подана как факт; экспериментального обнаружения в тексте нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-string-theory-pages
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:203
+    quote: Единственная возможность обнаружить присутствие дополнительных измерений—гравитация
+    relation: supports
+  - source: wikipedia-string-theory-pages
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:203
+    quote: не локализована на
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-ap-gathers-world-threads
+  claim_en: The article says that, like a gravitational mass that warps space around itself, the Assembly Point gathers 'world
+    threads' onto itself.
+  claim_ru: Статья говорит, что, подобно гравитационной массе, искривляющей пространство вокруг себя, Точка сборки собирает
+    на себя «мировые нити».
+  type: hypothesis
+  polarity: positive
+  scope_en: Analogy to gravity; 'world threads' are not defined here (see the Cocoon fragment).
+  scope_ru: Аналогия с гравитацией; «мировые нити» здесь не определены (см. фрагмент «Кокон»).
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:211
+    quote: собирает на себя
+    relation: supports
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:215
+    quote: собирает на себя
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: '''World threads'' are not defined or measured in the article. The claim would be false if no such entities
+    exist or if the gravity analogy gives no testable relation between the point''s position and perceived content.'
+  falsifiable_by_ru: «Мировые нити» в статье не определены и не измеряются. Утверждение было бы ложным, если бы таких сущностей
+    не существовало или если бы гравитационная аналогия не давала проверяемой связи между положением точки и воспринимаемым
+    содержанием.
+  alternatives_en:
+  - The gravity comparison is a figure of speech; no entity called 'world threads' exists.
+  alternatives_ru:
+  - Сравнение с гравитацией — лишь образ; сущности «мировые нити» не существует.
+  assumptions_en:
+  - '''World threads'' exist.'
+  - The point acts on them as a mass acts on space.
+  assumptions_ru:
+  - «Мировые нити» существуют.
+  - Точка действует на них так, как масса действует на пространство.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-partial-view-of-reality
+  claim_en: The article says the Assembly Point, like the camera obscura, lets a person see only part of the real world (a
+    portrait painter sees the girl but not the castle and sky), so each position of the point yields one 'picture of the world'.
+  claim_ru: Статья говорит, что Точка сборки, как и камера-обскура, позволяет увидеть лишь часть реального мира (художник
+    в камере видит девушку, но не замок и небо), поэтому каждое положение точки даёт одну «картину мира».
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:215
+    quote: позволяет увидеть лишь часть или фрагмент от полной картины
+    relation: supports
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:215
+    quote: Точно так же человек через определённое положение точки сборки видит лишь определённую часть
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The claim would be shown false if people with different claimed point positions perceive the same part
+    of reality, or if the part perceived is fully explained by sensory limits and attention.
+  falsifiable_by_ru: Утверждение было бы опровергнуто, если бы люди с разным заявленным положением точки воспринимали одну
+    и ту же часть реальности или если бы воспринимаемая часть полностью объяснялась пределами органов чувств и вниманием.
+  alternatives_en:
+  - A partial view of the world follows from sensory limits, attention and cognition, not from a point position.
+  alternatives_ru:
+  - Частичность картины мира следует из пределов органов чувств, внимания и познания, а не из положения точки.
+  assumptions_en:
+  - There is a fuller picture of reality than any one person perceives.
+  - One position of the point corresponds to one picture of the world.
+  assumptions_ru:
+  - Существует более полная картина реальности, чем воспринимает один человек.
+  - Одному положению точки соответствует одна картина мира.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-fragmentarity
+  claim_en: 'The article describes ''fragmentarity'': when the Assembly Point moves to a position through which another complete
+    world is assembled, the previous world and perception become inaccessible and only a memory remains, or none if memory
+    is poorly trained.'
+  claim_ru: 'Статья описывает «фрагментарность»: когда Точка сборки сместилась в положение, через которое собран другой полноценный
+    мир, прежний мир и прежнее восприятие становятся недоступны, остаётся лишь воспоминание, а при плохо тренированной памяти
+    и его нет.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:219
+    quote: то предыдущий мир и предыдущее восприятие становиться более не доступно
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-castaneda-power-of-silence-ap
+  claim_en: 'The article quotes Castaneda (The Power of Silence): perception happens when the energy fields lit by the point
+    of light on the cocoon surface light up fields outside; the point can be shifted anywhere on or inside the cocoon, and
+    when shifted far enough a person perceives an entirely new world as real as the ordinary one; intent is the force that
+    tunes the fields; the warriors'' goal is to experience all possible perceptions.'
+  claim_ru: 'Статья цитирует Кастанеду («Сила безмолвия»): восприятие происходит, когда энергетические поля, освещённые точкой
+    света на поверхности кокона, распространяют свечение на поля вне кокона; точку можно сместить в любое положение на поверхности
+    и внутри кокона, и при достаточно далёком сдвиге человек воспринимает совершенно новый мир, столь же реальный, как обычный;
+    намерение настраивает поля; цель воинов — пережить все возможные восприятия.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: castaneda-power-of-silence
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:225
+    quote: Точку сборки можно сместить в любое другое положение на поверхности кокона и даже внутри него.
+    relation: supports
+  - source: castaneda-power-of-silence
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:227
+    quote: Когда точка сборки смещается достаточно далеко, человек воспринимает совершенно новый мир, настолько же реальный,
+      как и мир обычного восприятия.
+    relation: supports
+  - source: castaneda-power-of-silence
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:229
+    quote: Во всей вселенной существует таинственная сила, именуемая намерением.
+    relation: supports
+  - source: castaneda-power-of-silence
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:231
+    quote: Цель воинов заключается в переживании всех возможных восприятий
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-identity-loss-in-altered-states
+  claim_en: The article says that in strong altered states (sleep, lucid dreaming, strong psychotropic substances, deep meditation)
+    a strong shift can make a person lose full self-identification and the memories of their whole previous life, because
+    of gaps in awareness, memory and perception.
+  claim_ru: Статья говорит, что при сильных изменённых состояниях сознания (сон, осознанное сновидение, сильные психотропные
+    вещества, глубокая медитация) сильный сдвиг может привести к потере полноценной самоидентификации и воспоминаний обо всей
+    прежней жизни из-за разрывов в осознании, памяти и восприятии.
+  type: causal
+  polarity: positive
+  scope_en: No clinical or experimental source; safety of such states is not discussed.
+  scope_ru: Клинического или экспериментального источника нет; безопасность таких состояний не обсуждается.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:235
+    quote: Это происходит ввиду разрывов в его
+    relation: supports
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:235
+    quote: человек может потерять возможность
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-other-course-fragments
+  claim_en: 'The article points to other course fragments and events: the final lecture of the fourth cycle (''resuscitation
+    of the pineal gland'') and the earlier course of 27 June to 8 August 2020 with student reviews on Facebook.'
+  claim_ru: 'Статья отсылает к другим фрагментам и событиям курса: заключительной лекции четвёртого цикла («реанимация эпифиза»)
+    и прежнему курсу с 27 июня по 8 августа 2020 года с отзывами студентов на Facebook.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:237
+    quote: реанимация эпифиза
+    relation: supports
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:239
+    quote: с 27 июня 2020 года по 08 августа 2020 года
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-asmpt-no-evidence-for-ap
+  claim_en: The article offers no observation, measurement or experiment for the Assembly Point; its support is an analogy
+    (camera obscura), Castaneda quotations, string-theory background and a film, with the physics of extra dimensions not
+    linked to perception by any source.
+  claim_ru: Статья не даёт наблюдений, измерений или эксперимента для Точки сборки; её опора — аналогия (камера-обскура),
+    цитаты Кастанеды, фон теории струн и фильм, а физика дополнительных измерений не связана с восприятием ни одним источником.
+  type: observation
+  polarity: negative
+  scope_en: Absence of data; recorded as a gap for the verifier.
+  scope_ru: Отсутствие данных; записано как пробел для проверяющего.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:79
+    quote: только отверстие это
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0620v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote (line 79) is the article's own analogy sentence; it does not state that the article offers no observation
+      or evidence. The claim is the writer's assessment, not something the article says, so the quote does not state it. Covered
+      by document source_base and open_questions.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208

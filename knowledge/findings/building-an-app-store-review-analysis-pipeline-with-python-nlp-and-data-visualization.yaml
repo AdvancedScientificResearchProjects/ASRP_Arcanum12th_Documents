@@ -1,0 +1,1285 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-appstore-nlp-gfs-motivation
+  claim_en: The author became interested in how user feedback can reflect social dynamics, not just product performance, as
+    part of broader Global Forecasting System (GFS) research.
+  claim_ru: Автора заинтересовало, как отзывы пользователей могут отражать социальную динамику, а не только качество продукта,
+    в рамках более широких исследований Global Forecasting System (GFS).
+  type: personal-account
+  polarity: positive
+  scope_en: The GFS study itself is not cited here.
+  scope_ru: Само исследование GFS здесь не цитируется.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 1 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 1 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - The link to GFS is a motivation statement; the text shows no GFS result or code using review sentiment.
+  alternatives_ru:
+  - Связь с GFS — заявление о мотивации; текст не показывает ни результата GFS, ни кода, использующего тональность отзывов.
+  assumptions_en:
+  - The article's GFS research is as the author describes it; it was not opened.
+  assumptions_ru:
+  - Исследование GFS в статье таково, как его описывает автор; оно не открывалось.
+  evidence:
+  - source: gfs-research
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:1
+    quote: As part of my broader **Global Forecasting System (GFS)** research, I became interested in how user feedback can
+      reflect social dynamics
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-pipeline-built
+  claim_en: The author built an App Store review analysis pipeline using Python, NLP, TF-IDF, VADER and data visualisation
+    to turn hundreds of reviews into structured insights quickly.
+  claim_ru: Автор построил конвейер анализа отзывов App Store на Python, NLP, TF-IDF, VADER и визуализации, чтобы быстро превращать
+    сотни отзывов в структурированные выводы.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 3 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 3 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - The pipeline is a small experiment on one app; 'hundreds of reviews' do not make it a general method.
+  alternatives_ru:
+  - Конвейер — небольшой эксперимент на одном приложении; «сотни отзывов» не делают его общим методом.
+  assumptions_en:
+  - The author's account of his own build is accurate; the repository was not opened.
+  assumptions_ru:
+  - Рассказ автора о собственной сборке точен; репозиторий не открывался.
+  evidence:
+  - source: author-experience
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:3
+    quote: I built an Apple App Store review analysis pipeline using **Python**, **NLP**, **TF‑IDF**, **VADER**, and **data
+      visualization**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-qualitative-reveals-patterns
+  claim_en: The experiment is said to show that qualitative feedback can reveal both product weaknesses and early indicators
+    of broader behavioural patterns that might later feed predictive models.
+  claim_ru: Эксперимент, по словам автора, показывает, что качественная обратная связь может выявлять и слабые места продукта,
+    и ранние индикаторы более широких поведенческих паттернов, которые позже могут питать прогнозные модели.
+  type: hypothesis
+  polarity: positive
+  scope_en: The case study shows product issues of one app; no behavioural indicator is demonstrated.
+  scope_ru: Кейс показывает проблемы продукта одного приложения; поведенческие индикаторы не продемонстрированы.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: Aggregated review sentiment across apps failing to track or lead independent behavioural or economic
+    indicators would falsify the 'early indicator' part.
+  falsifiable_by_ru: Агрегированная тональность отзывов по приложениям, не отслеживающая и не опережающая независимые поведенческие
+    или экономические индикаторы, опровергла бы часть про «ранние индикаторы».
+  alternatives_en:
+  - Review sentiment may reflect app-specific events (updates, billing changes) not social trends.
+  - Reviewers are a self-selected, non-representative group.
+  alternatives_ru:
+  - Тональность отзывов может отражать события конкретных приложений (обновления, изменения тарифов), а не социальные тренды.
+  - Авторы отзывов — самоотобранная нерепрезентативная группа.
+  assumptions_en:
+  - Review text carries signals beyond product experience.
+  - Signals persist after aggregation across apps.
+  assumptions_ru:
+  - Текст отзывов несёт сигналы помимо опыта работы с продуктом.
+  - Сигналы сохраняются при агрегации по приложениям.
+  evidence:
+  - source: self
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:3
+    quote: qualitative feedback can reveal both product weaknesses and early indicators of broader behavioral patterns
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-reviews-social-signals
+  claim_en: 'Reviews function as social signals with four uses: market understanding, product strategy and improvement, behavioural
+    insights (language patterns hinting at user psychology) and reputation and trust.'
+  claim_ru: 'Отзывы работают как социальные сигналы с четырьмя применениями: понимание рынка, продуктовая стратегия, поведенческие
+    инсайты (паттерны языка как намёк на психологию) и репутация и доверие.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:9
+    quote: They function as **social signals** — snapshots of consumer sentiment and behavior that can echo broader trends
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-language-patterns-psychology
+  claim_en: 'Patterns in language can hint at user psychology: for example more anxious language in finance app reviews during
+    an economic downturn, or pandemic terms in health app reviews; aggregated across apps, reviews can reflect socio-economic
+    undercurrents.'
+  claim_ru: 'Паттерны языка могут намекать на психологию пользователей: например, более тревожный язык в отзывах финансовых
+    приложений в спад, упоминания пандемии в отзывах о приложениях для здоровья; в агрегате отзывы могут отражать социально-экономические
+    течения.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Posed as questions; no data.
+  scope_ru: Сформулировано как вопросы; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:15
+    quote: Are users using more anxious language in finance app reviews during an economic downturn?
+    relation: supports
+  - source: self
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:15
+    quote: Aggregated across apps, reviews can reflect socio-economic undercurrents.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-gfs-correlation-idea
+  claim_en: In the GFS context the author imagines correlating rising negativity in gig-economy app reviews with labour market
+    trends, or travel app sentiment as a proxy for consumer confidence.
+  claim_ru: В контексте GFS автор представляет сопоставление растущей негативности в отзывах приложений гиг-экономики с трендами
+    рынка труда или тональности отзывов о путешествиях как индикатора потребительской уверенности.
+  type: prediction
+  polarity: positive
+  scope_en: A thought experiment; not tested.
+  scope_ru: Мысленный эксперимент; не проверялся.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: No correlation (or lag relation) between aggregated review sentiment and the labour or consumer indicators
+    over a pre-specified period would falsify it.
+  falsifiable_by_ru: Отсутствие корреляции (или лаговой связи) между агрегированной тональностью отзывов и показателями рынка
+    труда или потребительской уверенности за заранее заданный период опровергло бы идею.
+  alternatives_en:
+  - Both series may move together due to a common seasonal factor.
+  - App-specific changes may drive sentiment.
+  alternatives_ru:
+  - Оба ряда могут двигаться вместе из-за общего сезонного фактора.
+  - Тональность может определяться изменениями в конкретных приложениях.
+  assumptions_en:
+  - Reviewer sentiment is a usable proxy for population mood.
+  - Sample sizes per app and period are adequate.
+  assumptions_ru:
+  - Тональность авторов отзывов — пригодный прокси настроения населения.
+  - Объёмы выборок на приложение и период достаточны.
+  evidence:
+  - source: self
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:19
+    quote: Imagine correlating rising negativity in gig-economy app reviews with broader labor market trends
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-stars-mislead
+  claim_en: 'Star ratings alone can mislead: an app can keep a 4.5 average while recent reviews hide serious discontent; in
+    the case study App X''s official rating is high but the analysis exposed clear friction points.'
+  claim_ru: 'Одни звёзды могут вводить в заблуждение: у приложения может быть средняя 4,5, а недавние отзывы скрывают серьёзное
+    недовольство; в кейсе у App X официальный рейтинг высок, но анализ показал явные точки трения.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: app-x-reviews
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:25
+    quote: star ratings alone can be misleading
+    relation: supports
+  - source: app-x-reviews
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:25
+    quote: App X (astrology/lifestyle)’s official rating is quite high, but our analysis exposed clear friction points
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-modular-architecture
+  claim_en: 'The system is modular: a FastAPI app with an /analyze endpoint, an app-info and review fetcher, review processing,
+    sentiment analysis, keyword and issue extraction and an insights engine, so each part can be tested and extended independently.'
+  claim_ru: 'Система модульная: приложение FastAPI с эндпоинтом /analyze, получение данных о приложении и отзывах, обработка
+    отзывов, анализ тональности, извлечение ключевых слов и проблем и движок выводов, так что каждую часть можно тестировать
+    и расширять отдельно.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:29
+    quote: I split the logic into clear components
+    relation: supports
+  - source: author-experience
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:43
+    quote: The modular structure made development and testing simple.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-hybrid-sentiment-formula
+  claim_en: Sentiment is a hybrid of VADER text sentiment and star rating, sentiment = 0.6 x VADER + 0.4 x normalised star,
+    with thresholds above 0.2 positive and below -0.2 negative, to balance mismatched reviews such as 1-star 'good app' or
+    5-star 'crashes often'.
+  claim_ru: 'Тональность — гибрид VADER и звёздной оценки: sentiment = 0,6 × VADER + 0,4 × нормированная оценка, пороги: выше
+    0,2 — позитив, ниже −0,2 — негатив; это выравнивает несоответствия вроде 1★ «хорошее приложение» или 5★ «часто падает».'
+  type: method
+  polarity: positive
+  scope_en: Weights and thresholds are stated without justification or tuning data.
+  scope_ru: Веса и пороги приведены без обоснования и данных подбора.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 37 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 37 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - The weights 0.6 and 0.4 and the thresholds are chosen by the author without justification or validation against labelled
+    reviews.
+  alternatives_ru:
+  - Веса 0,6 и 0,4 и пороги выбраны автором без обоснования и проверки на размеченных отзывах.
+  assumptions_en:
+  - The author's account of his own build is accurate; the repository was not opened.
+  assumptions_ru:
+  - Рассказ автора о собственной сборке точен; репозиторий не открывался.
+  evidence:
+  - source: self
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:37
+    quote: 'a hybrid score: `0.6 × text sentiment + 0.4 × star rating`'
+    relation: supports
+  - source: self
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:65
+    quote: '`sentiment = 0.6 × VADER + 0.4 × normalized_star`'
+    relation: supports
+  - source: self
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:65
+    quote: Thresholds were simple — above 0.2 positive, below –0.2 negative, else neutral.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-correlation-check
+  claim_en: Correlation checks showed that ratings and text sentiment aligned well, which the author takes as confirming data
+    quality; no coefficient is given.
+  claim_ru: Проверки корреляции показали хорошее согласие оценок и тональности текста, что автор считает подтверждением качества
+    данных; коэффициент не приведён.
+  type: observation
+  polarity: positive
+  scope_en: No number, n or method for the check.
+  scope_ru: Нет числа, n и метода проверки.
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: app-x-reviews
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:65
+    quote: Correlation checks showed ratings and text sentiment aligned well, confirming data quality.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-tfidf-issue-extraction
+  claim_en: Issues are extracted from negative reviews with a TF-IDF vectorizer (unigrams and bigrams, English stopwords removed),
+    top keywords are mapped to predefined categories and scored by frequency, importance and severity, with rule-based severity
+    such as 'scam' = Critical.
+  claim_ru: Проблемы извлекаются из негативных отзывов TF-IDF-векторизатором (униграммы и биграммы, английские стоп-слова
+    убраны), ключевые слова сопоставляются с заранее заданными категориями и оцениваются по частоте, важности и серьёзности;
+    правила дают, например, «scam» = Critical.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 67 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 67 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - Mapping of keywords to categories and the severity rules are the author's manual choices; other categorisations would
+    give other issue lists.
+  alternatives_ru:
+  - Сопоставление ключевых слов с категориями и правила серьёзности — ручные решения автора; другая категоризация дала бы
+    другой список проблем.
+  assumptions_en:
+  - The author's account of his own build is accurate; the repository was not opened.
+  assumptions_ru:
+  - Рассказ автора о собственной сборке точен; репозиторий не открывался.
+  evidence:
+  - source: self
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:67
+    quote: I analyzed **negative reviews** using a **TF-IDF vectorizer**
+    relation: supports
+  - source: self
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:39
+    quote: Severity blends rules (e.g., “scam” = Critical) with data (frequency × impact).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-deterministic-over-agent
+  claim_en: A deterministic, modular pipeline is preferred over a single end-to-end AI agent (such as a Google ADK agent)
+    because it gives reproducibility and measurable, auditable results across thousands of reviews, which the author calls
+    essential for research-level reliability such as in GFS.
+  claim_ru: Детерминированный модульный конвейер предпочтён единому сквозному ИИ-агенту (например, на Google ADK), так как
+    даёт воспроизводимость и измеримые, проверяемые результаты на тысячах отзывов, что автор считает необходимым для исследовательской
+    надёжности, как в GFS.
+  type: opinion
+  polarity: positive
+  scope_en: Not compared against an LLM agent in the article; 'thousands' while the case uses about 500.
+  scope_ru: С LLM-агентом не сравнивалось; «тысячи», хотя в кейсе около 500.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:43
+    quote: Using a single end-to-end AI might be faster, but it sacrifices reproducibility and measurable outputs.
+    relation: supports
+  - source: self
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:43
+    quote: The pipeline’s deterministic design ensures consistent, auditable results across thousands of reviews
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-speed
+  claim_en: The implementation processes around 500 reviews in just a few seconds, and caching could make it even faster.
+  claim_ru: Реализация обрабатывает около 500 отзывов за несколько секунд, а кэширование могло бы ускорить ещё больше.
+  type: observation
+  polarity: positive
+  scope_en: No hardware or timing table.
+  scope_ru: Нет сведений об оборудовании и таблицы замеров.
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: author-experience
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:43
+    quote: It processes around 500 reviews in just a few seconds
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-rss-no-paid-api
+  claim_en: Data are collected from Apple's own RSS customer-reviews feed and the iTunes Lookup API at zero cost, with no
+    API keys, third-party services or scrapers; the author calls it an official public endpoint.
+  claim_ru: Данные собираются из официального RSS-канала отзывов Apple и iTunes Lookup API бесплатно, без ключей, сторонних
+    сервисов и скрейперов; автор называет это официальной публичной точкой доступа.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: apple-rss-lookup
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:47
+    quote: One of my design constraints was **zero cost**
+    relation: supports
+  - source: apple-rss-lookup
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:55
+    quote: No API keys or paid access are needed — this is an official public endpoint.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-fetcher-limits
+  claim_en: The fetcher pages through the feed to a limit (default 300, raised to 500 for App X) with one second between requests,
+    stores raw JSONL and deduplicates by review ID.
+  claim_ru: Сборщик листает канал до лимита (по умолчанию 300, для App X — 500) с паузой в секунду между запросами, хранит
+    сырые данные в JSONL и убирает дубликаты по ID отзыва.
+  type: method
+  polarity: positive
+  scope_en: The feed returns only recent reviews sorted most recent first, so the sample is the latest ones.
+  scope_ru: Канал отдаёт только свежие отзывы в порядке новизны, поэтому выборка — последние отзывы.
+  tier: raw
+  basis: own-data
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: app-x-reviews
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:55
+    quote: default 300, raised to 500 for App X
+    relation: supports
+  - source: apple-rss-lookup
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:49
+    quote: sortBy=mostRecent
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Basis own-data does not fit a description of the author's own method; the second evidence item (the URL fragment
+      'sortBy=mostRecent', line 49) does not support the paging limit, delay, JSONL storage or deduplication in the claim.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-preprocessing-facts
+  claim_en: Preprocessing merges title and body, fixes encoding with ftfy, strips HTML with BeautifulSoup, removes URLs and
+    emojis, skips lemmatisation, excludes reviews under three tokens, and a language detector found 95% of reviews were English.
+  claim_ru: Предобработка объединяет заголовок и текст, исправляет кодировку (ftfy), убирает HTML (BeautifulSoup), URL и эмодзи,
+    пропускает лемматизацию, исключает отзывы короче трёх токенов; детектор языка показал 95% английских отзывов.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: app-x-reviews
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:59
+    quote: A lightweight language detector confirmed 95% of reviews were English.
+    relation: supports
+  - source: app-x-reviews
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:59
+    quote: I skipped lemmatization for speed
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges a method list (title and body merge, ftfy, BeautifulSoup, URL and emoji removal, no lemmatisation,
+      three-token cut) with one data point (95% English); basis own-data does not fit the method steps and the two quotes
+      cover only two of the statements.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-sentiment-split
+  claim_en: In the App X sample (about 500 reviews) 79% of reviews are positive and 21% negative, and the sample's average
+    rating (3.9) is lower than the official App Store rating (4.6).
+  claim_ru: В выборке App X (около 500 отзывов) 79% отзывов позитивные и 21% негативные, а средняя оценка выборки (3,9) ниже
+    официальной в App Store (4,6).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 79 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 79 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - Shares come from about 500 recent reviews of one app and may reflect the sample (the article itself hints at a recent
+    dip or newer-review bias).
+  alternatives_ru:
+  - Доли получены по примерно 500 свежим отзывам одного приложения и могут отражать выборку (сама статья намекает на недавний
+    спад или смещение к новым отзывам).
+  assumptions_en:
+  - The reviews were collected and counted as described; the dataset and charts were not available to check.
+  assumptions_ru:
+  - Отзывы собраны и посчитаны так, как описано; набор данных и графики для проверки недоступны.
+  evidence:
+  - source: app-x-reviews
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:79
+    quote: About **79%** of reviews are positive
+    relation: supports
+  - source: app-x-reviews
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:79
+    quote: The sample’s average rating (**3.9**) is lower than the official App Store rating (**4.6**)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-rating-gap-hint
+  claim_en: The gap between the sample average (3.9) and the official rating (4.6) is read as hinting at a recent dip or at
+    a bias toward newer, more critical reviews.
+  claim_ru: Разрыв между средней по выборке (3,9) и официальной оценкой (4,6) трактуется как намёк на недавнее ухудшение или
+    на смещение в сторону более новых, критичных отзывов.
+  type: hypothesis
+  polarity: positive
+  scope_en: Two explanations offered, neither tested.
+  scope_ru: Предложены два объяснения, ни одно не проверено.
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: app-x-reviews
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:79
+    quote: hinting at a recent dip or bias toward newer, more critical reviews
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-rating-polarised
+  claim_en: 'The rating distribution of 500 App X reviews is polarised: 68% five-star and 18% one-star, with almost no middle
+    ground.'
+  claim_ru: 'Распределение оценок 500 отзывов App X поляризовано: 68% пятизвёздочных и 18% однозвёздочных, середины почти
+    нет.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: app-x-reviews
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:85
+    quote: 68% of users give 5★ and 18% give 1★
+    relation: supports
+  - source: app-x-reviews
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:83
+    quote: 68% five-star, 10% four-star, 3% three-star, 1% two-star, and 18% one-star ratings
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-top-issue-shares
+  claim_en: Among negative reviews of App X, functionality issues (crashes, lag) appear in 59%, scam allegations in 30%, subscription
+    model concerns in 27%, billing problems in 21% and cancellation difficulties in 28%.
+  claim_ru: Среди негативных отзывов App X проблемы функциональности (сбои, лаги) — 59%, обвинения в мошенничестве — 30%,
+    жалобы на подписку — 27%, проблемы с оплатой — 21%, трудности с отменой — 28%.
+  type: observation
+  polarity: positive
+  scope_en: Shares overlap and sum above 100%; text calls the list a TF-IDF ranking while the order is not by these shares.
+  scope_ru: Доли пересекаются и в сумме больше 100%; в тексте список назван рейтингом TF-IDF, но порядок не совпадает с долями.
+  tier: core
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 93 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 93 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - The percentages sum to 165, so categories overlap (one review can mention several issues) or are computed differently
+    from what the text says.
+  alternatives_ru:
+  - Проценты в сумме дают 165, значит категории пересекаются (один отзыв может упоминать несколько проблем) или считаются
+    не так, как сказано в тексте.
+  assumptions_en:
+  - The reviews were collected and counted as described; the dataset and charts were not available to check.
+  assumptions_ru:
+  - Отзывы собраны и посчитаны так, как описано; набор данных и графики для проверки недоступны.
+  evidence:
+  - source: app-x-reviews
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:93
+    quote: '**Functionality issues** (crashes, lag — 59% of negatives).'
+    relation: supports
+  - source: app-x-reviews
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:95
+    quote: '**Scam allegations** (30%).'
+    relation: supports
+  - source: app-x-reviews
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:97
+    quote: '**Subscription model** concerns (27%).'
+    relation: supports
+  - source: app-x-reviews
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:99
+    quote: '**Billing problems** (21%).'
+    relation: supports
+  - source: app-x-reviews
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:101
+    quote: '**Cancellation difficulties** (28%).'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-reliability-and-trust-drive-sentiment
+  claim_en: The leading complaints show that technical reliability and trust in monetisation drive user sentiment more than
+    content quality.
+  claim_ru: Основные жалобы показывают, что на тональность пользователей влияют техническая надёжность и доверие к монетизации
+    сильнее, чем качество контента.
+  type: causal
+  polarity: positive
+  scope_en: Content quality was not measured in the pipeline; only negative reviews are analysed for issues.
+  scope_ru: Качество контента в конвейере не измерялось; проблемы извлечены только из негативных отзывов.
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: Positive reviews or a content-quality category showing equal or larger weight in sentiment than reliability
+    and trust would falsify it.
+  falsifiable_by_ru: Если в позитивных отзывах или в категории качества контента вес в тональности равен или больше, чем у
+    надёжности и доверия, утверждение опровергнуто.
+  alternatives_en:
+  - Negative reviews naturally concentrate on bugs and billing, while content praise sits in positive reviews.
+  - One app's sample may not generalise.
+  alternatives_ru:
+  - Негативные отзывы по природе концентрируются на сбоях и оплате, а похвала контента — в позитивных.
+  - Выборка одного приложения может не обобщаться.
+  assumptions_en:
+  - Keyword categories capture topics correctly.
+  - Frequency in negative reviews reflects driver strength.
+  assumptions_ru:
+  - Категории ключевых слов верно отражают темы.
+  - Частота в негативных отзывах отражает силу фактора.
+  evidence:
+  - source: app-x-reviews
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:102
+    quote: technical reliability and trust in monetization drive user sentiment more than content quality
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-two-red-zones
+  claim_en: 'A probability-versus-impact heatmap shows only two red zones: scam allegations (critical trust risk) and functionality
+    issues (core experience risk); others are medium or low.'
+  claim_ru: 'Тепловая карта «вероятность × влияние» показывает только две красные зоны: обвинения в мошенничестве (критичный
+    риск доверия) и проблемы функциональности (риск базового опыта); остальные — средние или низкие.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: app-x-reviews
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:112
+    quote: shows only two red zones
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-roadmap-priorities
+  claim_en: The roadmap puts scam perception and communication clarity as immediate, stability and subscription UX as short-term
+    (2-4 weeks), and billing reliability and cancellation flow as medium-term (1-2 months), with the expectation that most
+    critical issues could be mitigated within one or two release cycles.
+  claim_ru: Дорожная карта ставит немедленно восприятие мошенничества и ясность коммуникации, в краткосрок (2–4 недели) стабильность
+    и UX подписки, в среднесрок (1–2 месяца) надёжность оплаты и отмену подписки; ожидается, что основные проблемы можно смягчить
+    за один–два релизных цикла.
+  type: prediction
+  polarity: positive
+  scope_en: Recommendation; the app's team action and outcome are not reported.
+  scope_ru: Рекомендация; действия команды приложения и результат не приведены.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:125
+    quote: most critical issues could be mitigated within one or two release cycles
+    relation: supports
+  - source: self
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:120
+    quote: '**Immediate:** address scam perception and communication clarity.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-expected-retention-revenue
+  claim_en: The author expects that fixing critical bugs and mending trust will reduce negative reviews, improve rating and
+    image, and likely improve retention and revenue.
+  claim_ru: Автор ожидает, что исправление критичных ошибок и восстановление доверия снизят число негативных отзывов, улучшат
+    рейтинг и имидж и, вероятно, повысят удержание и доход.
+  type: prediction
+  polarity: positive
+  scope_en: Stated as expectation; no follow-up data.
+  scope_ru: Сформулировано как ожидание; последующих данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: If after fixes negative reviews, rating, retention or revenue do not improve relative to a baseline,
+    the expectation fails.
+  falsifiable_by_ru: Если после исправлений негативные отзывы, рейтинг, удержание или доход не улучшаются относительно базы,
+    ожидание не подтверждается.
+  alternatives_en:
+  - Changes in rating may come from seasonal or marketing effects.
+  - Fixing issues may not change opinions of already-lost users.
+  alternatives_ru:
+  - Изменения рейтинга могут быть из-за сезонности или маркетинга.
+  - Исправления могут не изменить мнение уже ушедших пользователей.
+  assumptions_en:
+  - The review-derived priorities capture the real drivers of churn.
+  - The team can execute the fixes.
+  assumptions_ru:
+  - Приоритеты из отзывов отражают реальные причины оттока.
+  - Команда способна выполнить исправления.
+  evidence:
+  - source: self
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:127
+    quote: The expectation is that doing so will not only reduce negative reviews
+    relation: supports
+  - source: self
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:127
+    quote: also likely improve user retention and revenue
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-hours-effort
+  claim_en: The author says that in a few hours the analysis turned thousands of words into measurable trends and priorities
+    for App X.
+  claim_ru: Автор говорит, что за несколько часов анализ превратил тысячи слов в измеримые тренды и приоритеты для App X.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 131 of the text of record) did not say this in
+    context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 131 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - '''A few hours'' counts the author''s own working time on a small project and does not include design, data access or
+    review of the results.'
+  alternatives_ru:
+  - «Несколько часов» — собственное рабочее время автора над небольшим проектом, без учёта проектирования, доступа к данным
+    и проверки результатов.
+  assumptions_en:
+  - The author's account of his own build is accurate; the repository was not opened.
+  assumptions_ru:
+  - Рассказ автора о собственной сборке точен; репозиторий не открывался.
+  evidence:
+  - source: author-experience
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:131
+    quote: In just a few hours, I transformed thousands of words into measurable trends and priorities.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-gfs-scale-up
+  claim_en: At scale, analysing sentiment across many apps could highlight shifts in topics like privacy, AI or trust, early
+    indicators of larger social or economic changes.
+  claim_ru: В масштабе анализ тональности по многим приложениям мог бы выявлять сдвиги в темах вроде приватности, ИИ или доверия
+    — ранние индикаторы более крупных социальных или экономических изменений.
+  type: hypothesis
+  polarity: positive
+  scope_en: No cross-app analysis is run in the article.
+  scope_ru: Межприложенческий анализ в статье не проводится.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: Aggregated sentiment across many apps that shows no relation to later privacy, AI or trust shifts or
+    to social or economic events would count against the idea; the record would be wrong if line 133 did not say this.
+  falsifiable_by_ru: Агрегированная тональность по многим приложениям, не показывающая связи с последующими сдвигами в темах
+    приватности, ИИ или доверия либо с социальными и экономическими событиями, говорила бы против идеи; запись неверна, если
+    строка 133 этого не говорит.
+  alternatives_en:
+  - Review topics shift with product updates, marketing and platform changes rather than with broad social change; reviews
+    are a self-selected sample.
+  alternatives_ru:
+  - Темы отзывов меняются с обновлениями продуктов, маркетингом и изменениями платформы, а не с общественными сдвигами; отзывы
+    — самоотобранная выборка.
+  assumptions_en:
+  - Reviews of many apps can be collected and compared over time; sentiment tracks something larger than the product.
+  assumptions_ru:
+  - Отзывы многих приложений можно собирать и сравнивать во времени; тональность отражает нечто большее, чем продукт.
+  evidence:
+  - source: self
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:133
+    quote: analyzing sentiment across many apps could highlight shifts in topics like privacy, AI, or trust
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-appstore-nlp-future-work
+  claim_en: 'Future improvements named: Google Play data, topic modelling or aspect-based sentiment, and an interactive dashboard
+    for continuous monitoring; the case covers only one app and one store.'
+  claim_ru: 'Названные будущие улучшения: данные Google Play, тематическое моделирование или аспектный анализ тональности,
+    интерактивная панель для постоянного мониторинга; кейс охватывает одно приложение и один магазин.'
+  type: review-statement
+  polarity: negative
+  scope_en: Self-limiting statement.
+  scope_ru: Самоограничение.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:135
+    quote: Future improvements could include adding Google Play data
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The second half of the claim ('the case covers only one app and one store') is the writer's inference; the quote
+      only lists future improvements.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301

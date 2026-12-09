@@ -1,0 +1,584 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-rslatch-definition
+  claim_en: 'The RS latch (RS flip-flop) is defined as one of the most fundamental memory elements in digital electronics:
+    it stores one bit and is the basis of more complex flip-flops and latches used in modern devices.'
+  claim_ru: 'RS-триггер (RS-защёлка) определён как один из самых фундаментальных элементов памяти цифровой электроники: он
+    хранит один бит и является основой более сложных триггеров и защёлок в современных устройствах.'
+  type: definition
+  polarity: positive
+  scope_en: Teaching stated in the article's own voice; no source cited; text exists only in Russian.
+  scope_ru: Обучающее утверждение от лица статьи; источник не указан; текст только на русском.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rs-latch-textbook-implicit
+    locator: documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:1
+    quote: Он хранит один бит информации и является основой для более сложных триггеров и защёлок
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A standard digital-electronics text that treats the RS latch as a marginal element not underlying other
+    latches would show the statement wrong.
+  falsifiable_by_ru: Стандартный учебник цифровой электроники, где RS-триггер считается периферийным и не лежащим в основе
+    других триггеров, показал бы утверждение неверным.
+  alternatives_en:
+  - 'The text may overstate: the latch is basic for storage but flip-flops with clocks add structure of their own.'
+  alternatives_ru:
+  - 'Текст может преувеличивать: защёлка базовая для хранения, но тактируемые триггеры добавляют собственную структуру.'
+  assumptions_en:
+  - The article means the logic-gate latch of standard digital design.
+  assumptions_ru:
+  - Статья имеет в виду защёлку на логических вентилях из стандартной цифровой схемотехники.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-rslatch-purpose-inputs
+  claim_en: The latch stores one binary value; input S (Set) sets output Q to 1, input R (Reset) resets Q to 0; there are
+    two outputs, Q and its inverse.
+  claim_ru: Триггер хранит одно двоичное значение; вход S (Set) устанавливает выход Q в 1, вход R (Reset) сбрасывает Q в 0;
+    выходов два — Q и инверсный.
+  type: definition
+  polarity: positive
+  scope_en: Teaching stated in the article's own voice; no source cited; text exists only in Russian.
+  scope_ru: Обучающее утверждение от лица статьи; источник не указан; текст только на русском.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rs-latch-textbook-implicit
+    locator: documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:7
+    quote: RS-триггер предназначен для хранения одного двоичного значения — 0 или 1.
+    relation: supports
+  - source: rs-latch-textbook-implicit
+    locator: documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:9
+    quote: устанавливает выход Q в 1
+    relation: supports
+  - source: rs-latch-textbook-implicit
+    locator: documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:11
+    quote: сбрасывает выход Q в 0
+    relation: supports
+  - source: rs-latch-textbook-implicit
+    locator: documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:13
+    quote: Также есть два выхода
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A textbook latch where S drives Q to 0 or R drives Q to 1 under the stated conventions would show the
+    description wrong.
+  falsifiable_by_ru: Учебная защёлка, где S устанавливает Q в 0 или R — в 1 при заявленных соглашениях, показала бы описание
+    неверным.
+  alternatives_en:
+  - Some conventions use active-low inputs (S-bar, R-bar), where logic 0 sets the latch.
+  alternatives_ru:
+  - В некоторых соглашениях входы активны по нулю (S-bar, R-bar), и устанавливает защёлку логический 0.
+  assumptions_en:
+  - Active-high inputs are assumed, as in the NOR version.
+  assumptions_ru:
+  - Предполагаются входы, активные по единице, как в версии на NOR.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-rslatch-positive-feedback
+  claim_en: 'The ability to remember is explained by positive feedback: cross-coupled connections return the output signal
+    to the input and hold the state after the control signal disappears.'
+  claim_ru: 'Способность запоминать объясняется положительной обратной связью: перекрёстные соединения возвращают сигнал с
+    выхода на вход и удерживают состояние после исчезновения управляющего сигнала.'
+  type: mechanism
+  polarity: positive
+  scope_en: Teaching stated in the article's own voice; no source cited; text exists only in Russian.
+  scope_ru: Обучающее утверждение от лица статьи; источник не указан; текст только на русском.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rs-latch-textbook-implicit
+    locator: documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:19
+    quote: Перекрёстные соединения внутри схемы возвращают сигнал с выхода на вход, удерживая состояние даже после исчезновения
+      управляющего сигнала.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A latch circuit without any cross-coupled feedback path that still holds its output after the input is
+    removed would show the explanation wrong.
+  falsifiable_by_ru: Схема защёлки без перекрёстной обратной связи, которая всё же удерживает выход после снятия входа, показала
+    бы, что объяснение неверно.
+  alternatives_en:
+  - Memory held by stored charge or a mechanical element rather than by feedback between gates.
+  alternatives_ru:
+  - Память держится на накопленном заряде или механическом элементе, а не на обратной связи между вентилями.
+  assumptions_en:
+  - The latch is built from logic gates (NAND or NOR) with outputs fed back to inputs.
+  assumptions_ru:
+  - Защёлка построена на логических вентилях (NAND или NOR) с подачей выходов на входы.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-rslatch-level-sensitive
+  claim_en: The latch responds to voltage levels, not to signal changes over time, so a constant input level is treated as
+    a command.
+  claim_ru: Триггер реагирует на уровни напряжения, а не на изменение сигнала во времени, поэтому постоянный уровень на входе
+    воспринимается как команда.
+  type: definition
+  polarity: positive
+  scope_en: Teaching stated in the article's own voice; no source cited; text exists only in Russian.
+  scope_ru: Обучающее утверждение от лица статьи; источник не указан; текст только на русском.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rs-latch-textbook-implicit
+    locator: documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:23
+    quote: а не на изменение сигнала во времени
+    relation: supports
+  - source: rs-latch-textbook-implicit
+    locator: documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:23
+    quote: RS-триггер реагирует на *уровни напряжения*
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A latch that reacts only to signal edges, not to levels, would show the claim wrong for that device.
+  falsifiable_by_ru: Защёлка, реагирующая только на фронты, а не на уровни, показала бы, что утверждение неверно для неё.
+  alternatives_en:
+  - Clocked flip-flops are edge-triggered; the claim holds for the basic asynchronous latch only.
+  alternatives_ru:
+  - Тактируемые триггеры срабатывают по фронту; утверждение верно только для простой асинхронной защёлки.
+  assumptions_en:
+  - The article means the basic asynchronous RS latch.
+  assumptions_ru:
+  - Статья имеет в виду простую асинхронную RS-защёлку.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-rslatch-characteristic-equation
+  claim_en: The new output state depends on the current S and R and the previous Q; this is formalised in the characteristic
+    equation, which the article does not write out.
+  claim_ru: Новое состояние выхода зависит от текущих S и R и предыдущего Q; это формализуется характеристическим уравнением,
+    которое статья не приводит.
+  type: definition
+  polarity: positive
+  scope_en: The equation itself is not given.
+  scope_ru: Само уравнение не приведено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rs-latch-textbook-implicit
+    locator: documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:29
+    quote: Новое состояние выхода определяется текущими входами (S и R) и предыдущим состоянием Q.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-rslatch-async-forbidden-state
+  claim_en: An asynchronous RS latch reacts to input changes immediately, without a clock; applying S and R together or switching
+    them too fast can lead to a forbidden state. The article does not say which input combination is forbidden in each implementation.
+  claim_ru: Асинхронный RS-триггер реагирует на изменение входов сразу, без тактового сигнала; одновременная подача S и R
+    или слишком быстрое переключение может привести к запрещённому состоянию. Статья не говорит, какая именно комбинация запрещена
+    в каждой реализации.
+  type: observation
+  polarity: negative
+  scope_en: Limit stated by the article; the forbidden combination and the 'too fast' case are not explained.
+  scope_ru: Ограничение, названное статьёй; запрещённая комбинация и случай «слишком быстро» не объяснены.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rs-latch-textbook-implicit
+    locator: documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:33
+    quote: если одновременно подать сигналы S и R или переключать их слишком быстро, можно попасть в
+    relation: supports
+  - source: rs-latch-textbook-implicit
+    locator: documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:33
+    quote: реагирует на изменение входов сразу, без тактового сигнала
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A basic RS latch that stays in a defined state for every input pair, with no forbidden combination, would
+    show the claim wrong.
+  falsifiable_by_ru: Простая RS-защёлка, остающаяся в определённом состоянии при любой паре входов без запрещённой комбинации,
+    показала бы утверждение неверным.
+  alternatives_en:
+  - The forbidden state is a property of the specific gate type (NAND or NOR); the article does not say which pair is forbidden.
+  alternatives_ru:
+  - Запрещённое состояние зависит от типа вентилей (NAND или NOR); статья не говорит, какая пара запрещена.
+  assumptions_en:
+  - Both inputs active at once is what the article calls simultaneous S and R.
+  assumptions_ru:
+  - Под одновременной подачей S и R статья понимает активность обоих входов.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-rslatch-nand-implementation
+  claim_en: 'Implementation on NAND gates uses active-low inputs: a logic 0 on S or R changes the state.'
+  claim_ru: 'Реализация на элементах NAND использует активный ноль: логический 0 на входе S или R меняет состояние.'
+  type: teaching
+  polarity: positive
+  scope_en: Teaching stated in the article's own voice; no source cited; text exists only in Russian.
+  scope_ru: Обучающее утверждение от лица статьи; источник не указан; текст только на русском.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rs-latch-textbook-implicit
+    locator: documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:39
+    quote: 'Использует активный ноль: логический 0 на входе S или R вызывает изменение состояния.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-rslatch-nor-implementation
+  claim_en: 'Implementation on NOR gates uses active-high inputs: a logic 1 on S or R changes the state.'
+  claim_ru: 'Реализация на элементах NOR использует активную единицу: логическая 1 на входе S или R меняет состояние.'
+  type: teaching
+  polarity: positive
+  scope_en: Teaching stated in the article's own voice; no source cited; text exists only in Russian.
+  scope_ru: Обучающее утверждение от лица статьи; источник не указан; текст только на русском.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rs-latch-textbook-implicit
+    locator: documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:43
+    quote: 'Использует активную единицу: логическая 1 на входе S или R вызывает изменение состояния.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-rslatch-d-latch-origin
+  claim_en: The D flip-flop is said to have appeared after an inverter was added to the RS latch, which avoids forbidden input
+    combinations; the article does not mention the clock or enable that a D flip-flop also needs.
+  claim_ru: Утверждается, что D-триггер появился после добавления инвертора к RS-триггеру, что позволило избежать запрещённых
+    комбинаций входов; статья не упоминает тактирование или разрешение, которые нужны D-триггеру.
+  type: observation
+  polarity: positive
+  scope_en: Simplified; the historical order of invention is not stated.
+  scope_ru: Упрощение; исторический порядок появления не указан.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rs-latch-textbook-implicit
+    locator: documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:49
+    quote: Появился после добавления инвертора к RS-триггеру, что позволило избежать запрещённых комбинаций входов.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-rslatch-jk-t-evolution
+  claim_en: The JK flip-flop is called an improved version able to toggle when both inputs are active; the T flip-flop a simplified
+    JK version often used for counting.
+  claim_ru: JK-триггер назван улучшенной версией, способной переключать состояние при обоих активных входах; T-триггер — упрощённой
+    версией JK, часто применяемой для счёта.
+  type: observation
+  polarity: positive
+  scope_en: Teaching stated in the article's own voice; no source cited; text exists only in Russian.
+  scope_ru: Обучающее утверждение от лица статьи; источник не указан; текст только на русском.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rs-latch-textbook-implicit
+    locator: documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:53
+    quote: Улучшенная версия, способная переключать состояние при активных обоих входах.
+    relation: supports
+  - source: rs-latch-textbook-implicit
+    locator: documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:57
+    quote: Упрощённая версия JK-триггера, часто используемая для счёта.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-rslatch-ancestor-of-memory
+  claim_en: 'Claim: almost all modern flip-flops descend from the simple RS latch, and understanding it is an important step
+    in learning digital memory circuits.'
+  claim_ru: 'Утверждение: почти все современные триггеры происходят от простого RS-триггера, а понимание его работы — важный
+    шаг в изучении цифровых схем памяти.'
+  type: hypothesis
+  polarity: positive
+  scope_en: '''Digital memory'' in the heading is broader than flip-flops; DRAM and flash are not latches. Descent is logical,
+    not historical, and no source is given.'
+  scope_ru: «Цифровая память» в заголовке шире триггеров; DRAM и флеш — не защёлки. Происхождение логическое, а не историческое;
+    источника нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rs-latch-textbook-implicit
+    locator: documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:63
+    quote: Почти все современные триггеры происходят от простого RS-триггера.
+    relation: supports
+  - source: rs-latch-textbook-implicit
+    locator: documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:61
+    quote: Предок всей цифровой памяти
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Showing a widely used flip-flop family whose design does not derive from cross-coupled gates, or a historical
+    account that the main designs arose independently.
+  falsifiable_by_ru: Указание широко применяемого семейства триггеров, не выводимого из перекрёстных элементов, либо исторического
+    описания независимого возникновения основных схем.
+  alternatives_en:
+  - Flip-flops can be derived from other primitives (master-slave pairs, transmission-gate designs) and be taught from those.
+  alternatives_ru:
+  - Триггеры можно выводить из других примитивов (master-slave, схемы на ключах) и преподавать на них.
+  assumptions_en:
+  - '''Derives'' means conceptual derivation, not history of invention.'
+  assumptions_ru:
+  - «Происходит» означает концептуальный вывод, а не историю изобретения.
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0617v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim merges two separate statements (almost all modern flip-flops descend from the RS latch; understanding
+      it is an important step in learning digital memory); the second quote is a heading, not a statement of the claim.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305

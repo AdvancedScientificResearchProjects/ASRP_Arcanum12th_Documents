@@ -1,0 +1,1118 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-hm10b-nyt-cia-since-1949
+  claim_en: The quoted 1979 newspaper text says documents obtained in a legal action against the CIA confirm that it was studying
+    UFOs since 1949, though the CIA had periodically said its investigation ended in 1952.
+  claim_ru: Процитированный текст газеты 1979 года говорит, что документы, полученные в судебном процессе против ЦРУ, подтверждают,
+    что оно изучало НЛО с 1949 года, хотя ЦРУ периодически заявляло, что расследование закончено в 1952 году.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: nyt-1979-cia-ufo-papers
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:6
+    quote: confirm that it was involved in studying
+    relation: supports
+  - source: nyt-1979-cia-ufo-papers
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:6
+    quote: stated that the investigation of UFO sightings was concluded in 1952
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-nyt-1000-pages-foia
+  claim_en: The quoted text says about 1000 pages of documents obtained under the Freedom of Information Act reveal that the
+    government has been deceiving the public about UFOs.
+  claim_ru: Процитированный текст говорит, что около 1000 страниц документов, полученных по закону о свободе информации, показывают,
+    что правительство обманывало общество насчёт НЛО.
+  type: observation
+  polarity: positive
+  scope_en: The documents themselves are not shown.
+  scope_ru: Сами документы не показаны.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: nyt-1979-cia-ufo-papers
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:6
+    quote: obtained through the Freedom of Information Act
+    relation: supports
+  - source: nyt-1979-cia-ufo-papers
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:6
+    quote: that the government has been deceiving us all these years
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-nyt-group-conclusion
+  claim_en: The quoted text says a local UFO research group of about 500 scientists, headed by one W. Spalding, concluded
+    after reviewing the documents that UFOs are real and that the US government pursues a policy of complete suppression of
+    UFO information.
+  claim_ru: Процитированный текст говорит, что местная группа исследователей НЛО из около 500 учёных, возглавляемая В. Спалдингом,
+    после изучения документов пришла к выводу, что НЛО реальны, а правительство США проводит политику полного сокрытия информации.
+  type: opinion
+  polarity: positive
+  scope_en: The claim is the group head's conclusion, quoted by the newspaper; the group's basis is not shown.
+  scope_ru: Это вывод главы группы в цитате газеты; основание группы не показано.
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: nyt-1979-cia-ufo-papers
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: nyt-1979-cia-ufo-papers
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:6
+    quote: comprising about 500 scientists
+    relation: supports
+  - source: nyt-1979-cia-ufo-papers
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:6
+    quote: After reviewing the obtained documents
+    relation: supports
+  - source: nyt-1979-cia-ufo-papers
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:6
+    quote: government has been dishonest and is pursuing a policy of complete UFO information suppression
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None — the statement is the quoted opinion of a named group head as printed in a 1979 newspaper text;
+    the record would be wrong only if the quoted text does not say it.
+  falsifiable_by_ru: Нет — это процитированное мнение названного главы группы из газетного текста 1979 года; запись была бы
+    неверной, только если в цитируемом тексте этого нет.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type opinion makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-nyt-citation
+  claim_en: The article cites the quote as 'New York Times, January 14, 1979, page 23, Phoenix, Arizona' and the headline
+    'C.I.A. Papers Detail U.F.O. Surveillance'.
+  claim_ru: Статья указывает источник цитаты как «New York Times, 14 января 1979, стр. 23, Феникс, Аризона» и заголовок «C.I.A.
+    Papers Detail U.F.O. Surveillance».
+  type: observation
+  polarity: positive
+  scope_en: The article links the original; the link was not opened.
+  scope_ru: Статья даёт ссылку на оригинал; ссылка не открывалась.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:8
+    quote: New York Times", January 14, 1979, page 23, Phoenix, Arizona
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:10
+    quote: C.I.A. PAPERS DETAIL U.F.O. SURVEILLANCE
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-cia-year-conflict
+  claim_en: 'The piece gives two different years for the CIA''s stated end of interest in UFOs: 1952 in the quoted 1979 text
+    and 1953 in the CAUS retelling.'
+  claim_ru: 'Материал называет два разных года, когда ЦРУ заявило об утрате интереса к НЛО: 1952 в цитате 1979 года и 1953
+    в пересказе о CAUS.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: nyt-1979-cia-ufo-papers
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:6
+    quote: stated that the investigation of UFO sightings was concluded in 1952
+    relation: supports
+  - source: wikipedia-caus
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:49
+    quote: the CIA stated that they lost interest in UFOs in 1953
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-caus-formation-conflict
+  claim_en: The piece says CAUS was formed in 1977, yet says that on 24 June 1980 its founder sued the NSA 'in his newly formed
+    organization CAUS'.
+  claim_ru: Материал говорит, что CAUS образован в 1977 году, но далее — что 24 июня 1980 года его основатель подал иск против
+    АНБ «в своей недавно образованной организации CAUS».
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-caus
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:34
+    quote: was formed in 1977 by V. Todd Zechel, Brad Sparks, and Peter Gersten
+    relation: supports
+  - source: wikipedia-caus
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:47
+    quote: A year later, on June 24, 1980, Gersten sued the NSA in his newly formed organization CAUS
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-caus-definition
+  claim_en: The piece describes Citizens Against UFO Secrecy (CAUS) as a group of information-freedom activists, formed in
+    1977 by three founders to press for disclosure of UFO information classified by government agencies under the Freedom
+    of Information Act.
+  claim_ru: Материал описывает «Граждан против секретности НЛО» (CAUS) как группу активистов за свободу информации, образованную
+    в 1977 году тремя основателями ради раскрытия секретных сведений о НЛО по закону о свободе информации.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-caus
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:32
+    quote: is a group of activists for information freedom
+    relation: supports
+  - source: wikipedia-caus
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:34
+    quote: to advocate for the disclosure of UFO information
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-caus-principles
+  claim_en: 'The piece lists the CAUS principles: against any secrecy about contacts with extraterrestrial intelligence, and
+    that the public has an absolute and unconditional right to know about this contact.'
+  claim_ru: 'Материал перечисляет принципы CAUS: против любой секретности о контактах с внеземным разумом и что общество имеет
+    абсолютное и безусловное право знать об этом контакте.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-caus
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:38
+    quote: This is against any secrecy related to contacts with all forms of extraterrestrial intelligence
+    relation: supports
+  - source: wikipedia-caus
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:39
+    quote: The public has an absolute and unconditional right to know about this contact.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-caus-aliens-claim
+  claim_en: The piece says CAUS members claim that aliens are contacting us, directly or indirectly, at an ever-increasing
+    rate as 'galactic alignment' approaches, and that we have the means to uncover the truth ourselves.
+  claim_ru: Материал говорит, что члены CAUS утверждают, что пришельцы контактируют с нами прямо или косвенно всё чаще по
+    мере приближения «галактического выравнивания» и что у нас есть средства самим узнать правду.
+  type: opinion
+  polarity: positive
+  scope_en: A claim of the group's members as retold; no evidence is given.
+  scope_ru: Утверждение членов группы в пересказе; доказательств не приведено.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: wikipedia-caus
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:43
+    quote: Aliens are contacting us, directly or indirectly
+    relation: supports
+  - source: wikipedia-caus
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:43
+    quote: as we approach galactic alignment
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-caus-cia-foia
+  claim_en: The piece says the CAUS founder sued the CIA in 1977 under the Freedom of Information Act and obtained over nine
+    hundred UFO documents in 1979, while the CIA withheld fifty-seven documents citing national security.
+  claim_ru: Материал говорит, что основатель CAUS в 1977 году подал иск против ЦРУ по закону о свободе информации и в 1979
+    году получил свыше девятисот документов о НЛО, тогда как ЦРУ изъяло пятьдесят семь документов ссылкой на нацбезопасность.
+  type: observation
+  polarity: positive
+  scope_en: Court records are not shown; the text is a retelling with footnote markers.
+  scope_ru: Судебные материалы не показаны; текст — пересказ со сносками.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-caus
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:47
+    quote: obtained over nine hundred UFO documents from the CIA in 1979
+    relation: supports
+  - source: wikipedia-caus
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:47
+    quote: the CIA excluded fifty-seven documents
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-caus-nsa-case
+  claim_en: The piece says CAUS sued the NSA on 24 June 1980 and that on 18 November 1980 the judge accepted the NSA's arguments
+    to withhold the documents, although the judge was not given access to the highly classified information.
+  claim_ru: Материал говорит, что CAUS подал иск против АНБ 24 июня 1980 года, а 18 ноября 1980 года судья принял доводы АНБ
+    об удержании документов, хотя доступа к строго секретным сведениям у судьи не было.
+  type: observation
+  polarity: positive
+  scope_en: Legal case summary retold from Wikipedia-type text.
+  scope_ru: Пересказ юридического дела по тексту типа Wikipedia.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-caus
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:47
+    quote: the judge accepted NSA's arguments to withhold the documents
+    relation: supports
+  - source: wikipedia-caus
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:47
+    quote: even though the judge was not allowed access to
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-nsa-testimony
+  claim_en: The piece says the NSA's sworn testimony argued that no significant amount of information can be declassified
+    without giving intelligence agencies information on the timing and methods of information interception in the USA.
+  claim_ru: 'Материал говорит, что в присяжных показаниях АНБ утверждалось: значительную часть сведений нельзя рассекретить,
+    не раскрыв разведслужбам сроки и методы перехвата информации в США.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-caus
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:53
+    quote: no significant amount of information can be declassified without providing intelligence agencies with information
+      on the timing and methods of information interception
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-redactions-presumption
+  claim_en: The piece says the secret NSA affidavit was released with 75% redactions and reissued in 1997 with about 25%,
+    and that it is presumed the remaining redacted information mainly consists of UFO intelligence.
+  claim_ru: Материал говорит, что секретные показания АНБ были выпущены с 75% купюр и переизданы в 1997 году с примерно 25%,
+    и что предполагается, что оставшиеся купюры в основном скрывают разведданные о НЛО.
+  type: hypothesis
+  polarity: positive
+  scope_en: The presumption is not backed in the text.
+  scope_ru: Предположение в тексте не подкреплено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: wikipedia-caus
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:55
+    quote: was released with 75% redactions, and later reissued with less severe corrections in 1997
+    relation: supports
+  - source: wikipedia-caus
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:55
+    quote: it is presumed that the information still redacted mainly consists of UFO intelligence
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-caus-inactive
+  claim_en: The piece says CAUS was most active in the 1970s-80s but currently shows no activity, although another passage
+    says it has been led by its founder since 1998.
+  claim_ru: Материал говорит, что CAUS был наиболее активен в 1970-80-х, но сейчас активности не проявляет, хотя другой абзац
+    говорит, что с 1998 года его возглавляет основатель.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-caus
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:45
+    quote: The organization was most active in the 70-80s, but currently shows no activity
+    relation: supports
+  - source: wikipedia-caus
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:34
+    quote: Since 1998, the organization has been led by
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Merges two passages (line 45 and line 34) into one claim with a contrast the text does not draw; the quotes state
+      each part separately.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-cosmopoisk-definition
+  claim_en: The caption and text describe Cosmopoisk as a non-academic all-Russian public association studying anomalous phenomena
+    (UFOs, poltergeists, cryptobiology, cereology), founded in 1980 as a research group at the Moscow Aviation Institute by
+    an aerospace engineer graduate of the institute.
+  claim_ru: Подпись и текст описывают «Космопоиск» как неакадемическое всероссийское общественное объединение по изучению
+    аномальных явлений (НЛО, полтергейст, криптобиология, цереология), основанное в 1980 году как исследовательская группа
+    при Московском авиационном институте выпускником института, аэрокосмическим инженером.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-cosmopoisk
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:1
+    quote: a non-academic organization for the study of anomalous phenomena
+    relation: supports
+  - source: wikipedia-cosmopoisk
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:57
+    quote: as a research group at the
+    relation: supports
+  - source: wikipedia-cosmopoisk
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:57
+    quote: The organization was founded and inspired by a graduate of the institute
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-cosmopoisk-branches
+  claim_en: The piece says Cosmopoisk was registered in 2004 as an all-Russian public organisation with regional branches
+    (including abroad) and has the status of an international organisation.
+  claim_ru: Материал говорит, что «Космопоиск» в 2004 году зарегистрирован как всероссийская общественная организация с региональными
+    отделениями (в том числе за рубежом) и имеет статус международной.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-cosmopoisk
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:59
+    quote: In 2004, the registration of 'Cosmopoisk' as an all-Russian public organization with regional branches took place
+    relation: supports
+  - source: wikipedia-cosmopoisk
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:61
+    quote: Has the status of an international organization
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-cosmopoisk-activities
+  claim_en: The piece says that in the 1980s-90s Cosmopoisk collected observation data on anomalous phenomena, ran expeditions
+    (Tunguska area, Molyobka zone), experimented with so-called 'time machine' installations (biophysics and electromagnetic-field
+    stands), and from 1997 held Korenevsk meteorite expeditions; a 1995 congress on paleoastronautics was held with Erich
+    von Daniken.
+  claim_ru: Материал говорит, что в 1980-90-х «Космопоиск» собирал данные о наблюдениях аномальных явлений, проводил экспедиции
+    (район Тунгусского метеорита, Молёбка), ставил опыты с так называемыми «машинами времени» (стенды по биофизике и электромагнитным
+    полям), с 1997 года проводил Кореневские метеоритные экспедиции; в 1995 году прошёл конгресс по палеоастронавтике с участием
+    Эриха фон Дэникена.
+  type: observation
+  polarity: positive
+  scope_en: No results of the 'time machine' experiments are given.
+  scope_ru: Результаты опытов с «машинами времени» не приведены.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-cosmopoisk
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:65
+    quote: the collection and systematization of data on observations of anomalous phenomena
+    relation: supports
+  - source: wikipedia-cosmopoisk
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:65
+    quote: stationary stands for experiments in the field of biophysics and electromagnetic fields
+    relation: supports
+  - source: wikipedia-cosmopoisk
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:63
+    quote: held an international Congress of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-crop-circles
+  claim_en: 'The piece says Cosmopoisk studied crop circles in Krasnodar Krai: in June 2009 circles were recorded in the Dinsk
+    district with members already on site ''anticipating'' them, and in June 2015 circles in an Adygea wheat field were said
+    to have formed within hours.'
+  claim_ru: 'Материал говорит, что «Космопоиск» изучал круги на полях в Краснодарском крае: в июне 2009 года круги зафиксированы
+    в Динском районе, где члены уже находились на месте, «предвидя» их появление, а в июне 2015 года круги на пшеничном поле
+    в Адыгее, как сказано, образовались за часы.'
+  type: observation
+  polarity: positive
+  scope_en: Retold from a Wikipedia-type text with footnote markers; no measurements are given and how members anticipated
+    the circles is not explained.
+  scope_ru: Пересказ текста типа Wikipedia со сносками; измерений нет, как члены «предвидели» круги, не объяснено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-cosmopoisk
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:67
+    quote: Studies were conducted on the phenomenon of the appearance of
+    relation: supports
+  - source: wikipedia-cosmopoisk
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:69
+    quote: was recorded in the Dinsk district
+    relation: supports
+  - source: wikipedia-cosmopoisk
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:69
+    quote: members of the
+    relation: supports
+  - source: wikipedia-cosmopoisk
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:71
+    quote: which formed within hours
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Inexact: the claim puts the June 2015 Adygea circles under ''Krasnodar Krai'', while the text names Adygea separately;
+      the study subject of line 71 is also only implied.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-childhood-reading
+  claim_en: The author recalls that as a small child he was fascinated by publications of the 'Knowledge' publishing house,
+    and that the first brochure he read in its 'Question Mark' subscription series was 'What happened to the destroyer Eldridge'.
+  claim_ru: Автор вспоминает, что в раннем детстве увлекался изданиями издательства «Знание», и что первой брошюрой, прочитанной
+    им в его абонементной серии «Вопросительный знак», была «Что случилось с эсминцем «Эддридж»».
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:15
+    quote: I was just fascinated by the publications of the
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:15
+    quote: The very first book of this edition that I read
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-eldridge-brochure-data
+  claim_en: 'The caption gives bibliographic data for the Eldridge brochure: Knowledge publishing house, Moscow 1991, ''Question
+    Mark'' series, authors A. Kuzovkin and N. Nepomnyashchy, circulation 2,819,854 copies, 48 pages, 3 photographs.'
+  claim_ru: 'Подпись даёт библиографию брошюры об «Эддридже»: издательство «Знание», Москва 1991, серия «Вопросительный знак»,
+    авторы А. Кузовкин и Н. Непомнящий, тираж 2 819 854 экземпляров, 48 страниц, 3 фотографии.'
+  type: observation
+  polarity: positive
+  scope_en: The article never says what the brochure is about or why it appears here.
+  scope_ru: Статья не говорит, о чём брошюра и почему она здесь.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: eldridge-brochure-1991
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:21
+    quote: Moscow 1991
+    relation: supports
+  - source: eldridge-brochure-1991
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:21
+    quote: 'circulation: 2819854 copies'
+    relation: supports
+  - source: eldridge-brochure-1991
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:21
+    quote: 48 pages
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-znanie-history
+  claim_en: The piece says the All-Union Society (later 'Knowledge') was established in 1947, was renamed 'Knowledge' in 1963,
+    set up its own publishing house in 1951, and in 2009 alone its publishing house released over 600 monographs and scientific
+    publications.
+  claim_ru: Материал говорит, что Всесоюзное общество («Знание») создано в 1947 году, переименовано в «Знание» в 1963-м, собственное
+    издательство основано в 1951-м, а только в 2009 году издательство выпустило свыше 600 монографий и научных изданий.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-znanie
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:23
+    quote: established in 1947
+    relation: supports
+  - source: wikipedia-znanie
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:23
+    quote: its own publishing house was established
+    relation: supports
+  - source: wikipedia-znanie
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:23
+    quote: was renamed to
+    relation: supports
+  - source: wikipedia-znanie
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:23
+    quote: released over
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-znanie-structure
+  claim_en: The piece says the society absorbed property and functions of the All-Union Lecture Bureau and the Union of Militant
+    Atheists, formed 14 republican societies and in 1957 a 15th, All-Union one, and published mass popular-science series.
+  claim_ru: Материал говорит, что общество приняло имущество и функции Всесоюзного лекционного бюро и Союза воинствующих безбожников,
+    образовало 14 республиканских обществ, а в 1957 году 15-е, Всесоюзное, и издавало массовые научно-популярные серии.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-znanie
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:23
+    quote: Union of Militant Atheists
+    relation: supports
+  - source: wikipedia-znanie
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:23
+    quote: 14 republican societies for the dissemination of political and scientific knowledge
+    relation: supports
+  - source: wikipedia-znanie
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:23
+    quote: producing mass editions of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10b-no-own-thesis
+  claim_en: The piece is a compilation of excerpts (a 1979 newspaper text, CAUS, Cosmopoisk, the Knowledge publisher) with
+    a short childhood memory; it states no explicit claim of the author's own about UFOs, and the source of the encyclopaedic
+    parts is only shown by Wikipedia captions and footnote markers.
+  claim_ru: Материал — подборка выдержек (текст газеты 1979 года, CAUS, «Космопоиск», издательство «Знание») с короткой детской
+    памятью; явного собственного утверждения автора о НЛО нет, а источник энциклопедических частей виден лишь по подписям
+    Wikipedia и сноскам.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:13
+    quote: Cosmopoisk
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:36
+    quote: CAUS is a non-profit organization that adheres to the following principles
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Not stated by the quotes: the claim is the writer''s assessment of the whole piece (compilation, no own claim,
+      source markers); the two quoted lines say nothing of this.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
