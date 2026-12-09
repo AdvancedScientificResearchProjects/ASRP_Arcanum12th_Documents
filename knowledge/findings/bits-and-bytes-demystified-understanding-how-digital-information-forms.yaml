@@ -1,0 +1,532 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-bitbyte-all-digital-is-ones-zeros
+  claim_en: The article says all information in the digital world, from text and images to video and programs, starts from
+    the simplest elements, ones and zeros, and any complex information is formed from them.
+  claim_ru: Статья говорит, что вся информация в цифровом мире, от текста и изображений до видео и программ, начинается с
+    простейших элементов — единиц и нулей, и из них формируется любая сложная информация.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bytes-0-1-video
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:1
+    quote: Вся информация в цифровом мире, от текста и изображений до видео и программ, начинается с самых простых элементов
+    relation: supports
+  - source: bytes-0-1-video
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:1
+    quote: Именно из них формируется любая сложная информация
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 1 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 1 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - 'The statement is a simplification: physical storage and transmission use voltages, charges or light pulses that are then
+    read as binary values.'
+  alternatives_ru:
+  - 'Утверждение упрощено: физически данные хранятся и передаются напряжениями, зарядами или световыми импульсами, которые
+    затем читаются как двоичные значения.'
+  assumptions_en:
+  - The unnamed video says what the article attributes to it; the video was not opened.
+  assumptions_ru:
+  - Неназванное видео говорит то, что приписывает ему статья; видео не открывалось.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-bitbyte-bit-definition
+  claim_en: A bit is the most basic unit of information, a small digit that takes one of two values, 0 or 1.
+  claim_ru: 'Бит — самая базовая единица информации, маленькая цифра, принимающая одно из двух значений: 0 или 1.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bytes-0-1-video
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:5
+    quote: 'Бит — это маленькая цифра, которая может принимать одно из двух значений:'
+    relation: supports
+  - source: bytes-0-1-video
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:5
+    quote: Самая базовая единица информации называется
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 5 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 5 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - In information theory a bit is also a unit of information content (entropy), not only a binary digit.
+  alternatives_ru:
+  - В теории информации бит также единица количества информации (энтропии), а не только двоичная цифра.
+  assumptions_en:
+  - The unnamed video says what the article attributes to it; the video was not opened.
+  assumptions_ru:
+  - Неназванное видео говорит то, что приписывает ему статья; видео не открывалось.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-bitbyte-bit-examples
+  claim_en: The article illustrates a single bit with presence or absence of a thing (a cat in the room, printed as 'code
+    (cat)' in the Russian text, a typographic slip) and with 0 dollars as 0 and 1 dollar as 1.
+  claim_ru: Статья иллюстрирует один бит наличием или отсутствием предмета (кот в комнате; в русском тексте напечатано «код
+    (кот)», описка) и тем, что 0 долларов — это 0, а 1 доллар — 1.
+  type: observation
+  polarity: positive
+  scope_en: Wording slip 'код (кот)' kept as printed.
+  scope_ru: Описка «код (кот)» сохранена как напечатана.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bytes-0-1-video
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:5
+    quote: 'Представьте простой пример: если код (кот) в комнате, это может быть'
+    relation: supports
+  - source: bytes-0-1-video
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:7
+    quote: '"0 долларов" может быть представлен как 0'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-bitbyte-more-bits-more-values
+  claim_en: 'The article states that the more bits, the more values can be encoded; adding one bit doubles the number of values:
+    two bits give four, three bits eight, four bits sixteen.'
+  claim_ru: 'Статья утверждает: чем больше битов, тем больше значений можно закодировать; добавление одного бита удваивает
+    число значений: два бита дают четыре, три — восемь, четыре — шестнадцать.'
+  type: definition
+  polarity: positive
+  scope_en: Arithmetic rule 2^n stated without formula.
+  scope_ru: Арифметическое правило 2^n сказано без формулы.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bytes-0-1-video
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:11
+    quote: 'Принцип прост:'
+    relation: supports
+  - source: bytes-0-1-video
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:13
+    quote: можно закодировать
+    relation: supports
+  - source: bytes-0-1-video
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:15
+    quote: Когда мы добавляем ещё один бит, количество возможных значений
+    relation: supports
+  - source: bytes-0-1-video
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:17
+    quote: Если добавить четвёртую цифру (бит), мы сможем создать
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 11 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 11 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - The doubling holds for plain binary counting; other encodings may use bits differently.
+  alternatives_ru:
+  - Удвоение верно для обычного двоичного счёта; другие кодировки могут использовать биты иначе.
+  assumptions_en:
+  - The unnamed video says what the article attributes to it; the video was not opened.
+  assumptions_ru:
+  - Неназванное видео говорит то, что приписывает ему статья; видео не открывалось.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-bitbyte-dollar-examples
+  claim_en: 'The article encodes dollar amounts in binary: 2 as ''10'', 3 as ''11'', 4 as ''100'', 5 as ''101'', up to seven
+    with three bits.'
+  claim_ru: 'Статья кодирует суммы в долларах двоично: 2 как «10», 3 как «11», 4 как «100», 5 как «101», до семи на трёх битах.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bytes-0-1-video
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:13
+    quote: 2 доллара могут быть представлены как "10", а 3 доллара как "11"
+    relation: supports
+  - source: bytes-0-1-video
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:15
+    quote: 4 доллара кодируются как "100", 5 долларов как "101"
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-bitbyte-byte-definition
+  claim_en: A byte is a group of eight bits, the standard unit for storing and processing data in computer systems.
+  claim_ru: Байт — группа из восьми битов, стандартная единица хранения и обработки данных в компьютерных системах.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bytes-0-1-video
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:21
+    quote: называется
+    relation: supports
+  - source: bytes-0-1-video
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:21
+    quote: Байт является стандартной единицей для хранения и обработки данных в компьютерных системах
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 21 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 21 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - Historically a byte was not always eight bits; the lesson uses the modern standard.
+  alternatives_ru:
+  - Исторически байт не всегда состоял из восьми бит; урок использует современный стандарт.
+  assumptions_en:
+  - The unnamed video says what the article attributes to it; the video was not opened.
+  assumptions_ru:
+  - Неназванное видео говорит то, что приписывает ему статья; видео не открывалось.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-bitbyte-byte-range
+  claim_en: One byte can record numbers from zero to 255.
+  claim_ru: Один байт позволяет записывать числа от нуля до 255.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bytes-0-1-video
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:23
+    quote: позволяет нам записывать числа в диапазоне от
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 23 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 23 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - The range 0 to 255 holds for an unsigned byte; a signed byte covers -128 to 127.
+  alternatives_ru:
+  - Диапазон от 0 до 255 верен для беззнакового байта; знаковый байт покрывает от -128 до 127.
+  assumptions_en:
+  - The unnamed video says what the article attributes to it; the video was not opened.
+  assumptions_ru:
+  - Неназванное видео говорит то, что приписывает ему статья; видео не открывалось.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-bitbyte-encodings-text
+  claim_en: To record text, systems called encodings convert the numeric values of bytes into readable characters; ASCII is
+    named, and UTF-8 is described as a more modern and flexible encoding, so byte sequences become words and sentences on
+    screen.
+  claim_ru: Для записи текста применяют системы — кодировки, преобразующие числовые значения байтов в читаемые символы; названы
+    ASCII и UTF-8 (описана как более современная и гибкая), благодаря чему последовательности байтов становятся словами и
+    предложениями на экране.
+  type: definition
+  polarity: positive
+  scope_en: No details of code tables, byte width of ASCII or multi-byte UTF-8 are given.
+  scope_ru: Не даны таблицы кодов, разрядность ASCII и многобайтность UTF-8.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bytes-0-1-video
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:27
+    quote: Эти кодировки преобразуют числовые значения байтов в символы, которые мы можем читать
+    relation: supports
+  - source: bytes-0-1-video
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:31
+    quote: (American Standard Code for Information Interchange)
+    relation: supports
+  - source: bytes-0-1-video
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:33
+    quote: Более современная и гибкая кодировка
+    relation: supports
+  - source: bytes-0-1-video
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:35
+    quote: последовательности байтов превращаются в осмысленные слова и предложения
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 27 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 27 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - Encodings differ in how many bytes one character takes; the lesson gives no detail.
+  alternatives_ru:
+  - Кодировки различаются тем, сколько байт занимает символ; урок не даёт подробностей.
+  assumptions_en:
+  - The unnamed video says what the article attributes to it; the video was not opened.
+  assumptions_ru:
+  - Неназванное видео говорит то, что приписывает ему статья; видео не открывалось.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-bitbyte-conclusion-foundation
+  claim_en: The article concludes that understanding how ones and zeros form bits and bytes is the key to understanding how
+    the whole digital world works, from on/off switches to complex programs and web pages.
+  claim_ru: Статья заключает, что понимание того, как единицы и нули образуют биты и байты, — ключ к пониманию работы всего
+    цифрового мира, от переключателей «включено/выключено» до сложных программ и интернет-страниц.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: bytes-0-1-video
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:39
+    quote: является ключом к осознанию того, как работает весь цифровой мир
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-bitbyte-source-video-credit
+  claim_en: The article states that its information is based on the video material 'bytes-0-1.mp4' (marked [1] after almost
+    every sentence) and gives a 2023 copyright note; the video's author and title are not given.
+  claim_ru: Статья указывает, что её информация основана на видеоматериале «bytes-0-1.mp4» (помечено [1] почти после каждого
+    предложения) и содержит отметку об авторских правах 2023 года; автор и название видео не указаны.
+  type: observation
+  polarity: positive
+  scope_en: The only source is a video file name; its content is not available in this corner.
+  scope_ru: Единственный источник — имя видеофайла; его содержания в этом уголке нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:41
+    quote: Информация основана на видеоматериале
+    relation: supports
+  - source: self
+    locator: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:41
+    quote: © 2023.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208

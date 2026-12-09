@@ -1,0 +1,686 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-i2c-name-itc
+  claim_en: The article names the bus Inter-Integrated Circuit, I2C, and says it is 'sometimes also denoted ITC'.
+  claim_ru: Статья называет шину Inter-Integrated Circuit, I2C, и добавляет, что иногда её обозначают как ITC.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:1
+    quote: '**Inter-Integrated Circuit, или I2C (также иногда обозначается как ITC)**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-i2c-purpose
+  claim_en: I2C is widely used to connect integrated devices; it is a low-speed bus designed for transferring small volumes
+    of data.
+  claim_ru: I2C широко используется для соединения интегральных устройств; это низкоскоростная шина, предназначенная для передачи
+    небольших объёмов данных.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref-1
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:5
+    quote: '**используется для соединения интегральных устройств** [1]'
+    relation: supports
+  - source: ref-1
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:5
+    quote: '**низкоскоростную шину**, которая специально **предназначена для передачи данных в небольших объёмах** [1]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The official I2C specification or manufacturer datasheets giving a different value or role than the one
+    the article states, or the article's numbered source not saying it.
+  falsifiable_by_ru: Официальная спецификация I2C или даташиты производителей, дающие иное значение или роль, чем в статье,
+    либо номерной источник статьи этого не говорит.
+  alternatives_en:
+  - The source may describe typical use of one implementation, not the bus in general.
+  alternatives_ru:
+  - Источник мог описывать типичное применение одной реализации, а не шину в целом.
+  assumptions_en:
+  - The unnamed numbered source is an accurate technical description of I2C.
+  assumptions_ru:
+  - Безымянный номерной источник — точное техническое описание I2C.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-i2c-advantage
+  claim_en: Its main advantage is simplicity and efficiency, requiring a minimal number of physical connections.
+  claim_ru: Её главное преимущество — простота и эффективность при минимуме физических соединений.
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:5
+    quote: Её основное преимущество заключается в простоте и эффективности, требующей минимального количества физических соединений.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-i2c-two-wires
+  claim_en: 'I2C communicates with only two signal wires: SDA (Serial Data Line) carries the data bits and SCL (Serial Clock
+    Line) carries the clock pulses that synchronise the exchange.'
+  claim_ru: 'I2C связывает устройства всего двумя сигнальными проводами: SDA (Serial Data Line) передаёт биты данных, SCL
+    (Serial Clock Line) — тактовые импульсы, синхронизирующие обмен.'
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref-1
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:9
+    quote: с помощью всего двух сигнальных проводов** [1]
+    relation: supports
+  - source: ref-1
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:11
+    quote: '**Serial Data Line (SDA)**: Это провод, предназначенный **для передачи данных** [1].'
+    relation: supports
+  - source: ref-1
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:13
+    quote: '**Serial Clock Line (SCL)**: Это провод, используемый **для передачи тактовых импульсов** [1].'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The official I2C specification or manufacturer datasheets giving a different value or role than the one
+    the article states, or the article's numbered source not saying it.
+  falsifiable_by_ru: Официальная спецификация I2C или даташиты производителей, дающие иное значение или роль, чем в статье,
+    либо номерной источник статьи этого не говорит.
+  alternatives_en:
+  - Variants and extensions may add lines (power, interrupt, reset) around the two signal wires.
+  alternatives_ru:
+  - Варианты и расширения могут добавлять линии (питание, прерывание, сброс) вокруг двух сигнальных проводов.
+  assumptions_en:
+  - The unnamed numbered source is an accurate technical description of I2C.
+  assumptions_ru:
+  - Безымянный номерной источник — точное техническое описание I2C.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-i2c-master-slave
+  claim_en: 'Exchange follows a master-slave model: the master generates the clock pulses, drives the bus and initiates and
+    controls the transfer; slaves use the clock to synchronise the exchange.'
+  claim_ru: 'Обмен построен по модели «ведущий–ведомый»: ведущий формирует тактовые импульсы, управляет шиной, инициирует
+    и контролирует передачу; ведомые используют тактовые импульсы для синхронизации обмена.'
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref-1
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:19
+    quote: '**формирует тактовые импульсы и "заправляет" шиной**'
+    relation: supports
+  - source: ref-1
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:21
+    quote: '**используют тактовые импульсы для синхронизации обмена данными** [1]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The official I2C specification or manufacturer datasheets giving a different value or role than the one
+    the article states, or the article's numbered source not saying it.
+  falsifiable_by_ru: Официальная спецификация I2C или даташиты производителей, дающие иное значение или роль, чем в статье,
+    либо номерной источник статьи этого не говорит.
+  alternatives_en:
+  - Multi-master operation exists; the article describes only the single-master picture.
+  alternatives_ru:
+  - Существует режим с несколькими ведущими; статья описывает только схему с одним ведущим.
+  assumptions_en:
+  - The unnamed numbered source is an accurate technical description of I2C.
+  assumptions_ru:
+  - Безымянный номерной источник — точное техническое описание I2C.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-i2c-data-both-ways
+  claim_en: Data can be generated by both the master and its slaves, which makes I2C flexible for two-way exchange.
+  claim_ru: Данные могут формироваться как ведущим, так и ведомыми устройствами, что делает I2C гибкой для двустороннего обмена.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref-1
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:23
+    quote: '**данные могут формироваться как ведущим устройством, так и его ведомыми** [1]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-i2c-pullups-role
+  claim_en: Pull-up resistors, connected to the power supply, keep a logical high level on SDA and SCL when no device is transmitting;
+    a transmitting device pulls the line low, and with no transmission the line stays high, giving reliable detection of one
+    and zero.
+  claim_ru: Подтягивающие резисторы, подключённые к питанию, поддерживают логически высокий уровень на SDA и SCL, когда никто
+    не передаёт; передающее устройство опускает линию в низкий уровень, а без передачи линия остаётся высокой, что обеспечивает
+    надёжное различение единицы и нуля.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref-1
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:29
+    quote: Эти резисторы **подключаются к питанию** [1].
+    relation: supports
+  - source: ref-1
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:31
+    quote: '**поддерживать логически высокий уровень на линиях**'
+    relation: supports
+  - source: ref-1
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:33
+    quote: оно изменяет состояние линии на низкий уровень** [1]
+    relation: supports
+  - source: ref-1
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:35
+    quote: '**нет передачи данных, линия остаётся на высоком уровне благодаря этим резисторам** [1]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The official I2C specification or manufacturer datasheets giving a different value or role than the one
+    the article states, or the article's numbered source not saying it.
+  falsifiable_by_ru: Официальная спецификация I2C или даташиты производителей, дающие иное значение или роль, чем в статье,
+    либо номерной источник статьи этого не говорит.
+  alternatives_en:
+  - Some devices or controllers provide internal weak pull-ups; the article treats them as separate resistors only.
+  alternatives_ru:
+  - Некоторые устройства или контроллеры имеют внутренние слабые подтяжки; статья говорит только об отдельных резисторах.
+  assumptions_en:
+  - The unnamed numbered source is an accurate technical description of I2C.
+  assumptions_ru:
+  - Безымянный номерной источник — точное техническое описание I2C.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-i2c-speed
+  claim_en: In standard mode the bus transfers data at up to 100 kbit/s, with the possibility of raising (overclocking) the
+    speed.
+  claim_ru: В стандартном режиме шина передаёт данные со скоростью до 100 кбит/с, с возможностью увеличения скорости (разгона).
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref-2
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:41
+    quote: '**передаёт данные со скоростью до 100 кбит/с**, с возможностью увеличения скорости (разгона) [2]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The official I2C specification or manufacturer datasheets giving a different value or role than the one
+    the article states, or the article's numbered source not saying it.
+  falsifiable_by_ru: Официальная спецификация I2C или даташиты производителей, дающие иное значение или роль, чем в статье,
+    либо номерной источник статьи этого не говорит.
+  alternatives_en:
+  - The 100 kbit/s figure is the standard-mode limit; faster modes exist and the article only hints at them.
+  alternatives_ru:
+  - Цифра 100 кбит/с — предел стандартного режима; есть более быстрые режимы, статья лишь намекает на них.
+  assumptions_en:
+  - The unnamed numbered source is an accurate technical description of I2C.
+  assumptions_ru:
+  - Безымянный номерной источник — точное техническое описание I2C.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-i2c-length
+  claim_en: For reliable communication the I2C bus length usually does not exceed one metre.
+  claim_ru: Для надёжной связи длина шины I2C обычно не превышает одного метра.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref-1
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:43
+    quote: '**I2C обычно не превышает одного метра** [1]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The official I2C specification or manufacturer datasheets giving a different value or role than the one
+    the article states, or the article's numbered source not saying it.
+  falsifiable_by_ru: Официальная спецификация I2C или даташиты производителей, дающие иное значение или роль, чем в статье,
+    либо номерной источник статьи этого не говорит.
+  alternatives_en:
+  - The one-metre figure is a rule of thumb that depends on speed, capacitance and pull-up values, not a fixed limit.
+  alternatives_ru:
+  - Один метр — практическое правило, зависящее от скорости, ёмкости и подтяжек, а не жёсткий предел.
+  assumptions_en:
+  - The unnamed numbered source is an accurate technical description of I2C.
+  assumptions_ru:
+  - Безымянный номерной источник — точное техническое описание I2C.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-i2c-addressing
+  claim_en: I2C uses seven-bit addressing, which in theory allows up to 128 uniquely addressed devices; in practice there
+    are far fewer because some addresses are reserved.
+  claim_ru: I2C использует семибитную адресацию, что теоретически позволяет подключить до 128 устройств с уникальным адресом;
+    на практике их куда меньше из-за зарезервированных адресов.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref-2
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:47
+    quote: I2C использует **семибитную адресацию** [2]
+    relation: supports
+  - source: ref-2
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:49
+    quote: '**подключить до 128 устройств**'
+    relation: supports
+  - source: ref-2
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:51
+    quote: '**на практике их куда меньше** из-за зарезервированных адресов [2]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The official I2C specification or manufacturer datasheets giving a different value or role than the one
+    the article states, or the article's numbered source not saying it.
+  falsifiable_by_ru: Официальная спецификация I2C или даташиты производителей, дающие иное значение или роль, чем в статье,
+    либо номерной источник статьи этого не говорит.
+  alternatives_en:
+  - Ten-bit addressing exists as an extension; the article states only seven-bit.
+  alternatives_ru:
+  - Существует десятибитная адресация как расширение; статья говорит только о семибитной.
+  assumptions_en:
+  - The unnamed numbered source is an accurate technical description of I2C.
+  assumptions_ru:
+  - Безымянный номерной источник — точное техническое описание I2C.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-i2c-capacitance-limit
+  claim_en: The maximum bus capacitance is 400 pF, including the wires and all connected devices; longer wires have higher
+    capacitance, so capacitance limits bus length and device count, and exceeding it can distort signals and cause unstable
+    operation.
+  claim_ru: Максимальная ёмкость шины — 400 пФ, включая провода и все подключённые устройства; чем длиннее провода, тем выше
+    ёмкость, поэтому ёмкость ограничивает длину шины и число устройств, а превышение предела может исказить сигналы и вызвать
+    нестабильную работу.
+  type: causal
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref-2
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:55
+    quote: Максимальная ёмкость шины составляет **400 пикофарад (пФ)** [2].
+    relation: supports
+  - source: ref-2
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:57
+    quote: '**Чем длиннее провода, тем выше их ёмкость** [2].'
+    relation: supports
+  - source: ref-2
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:59
+    quote: '**ограничивает длину шины и количество подключаемых устройств** [2]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A measurement or the specification showing a different maximum bus capacitance, or devices working reliably
+    well above 400 pF at standard settings; or a source showing capacitance does not limit length or device count.
+  falsifiable_by_ru: Измерение или спецификация с иным максимумом ёмкости шины либо надёжная работа устройств заметно выше
+    400 пФ при стандартных настройках; либо источник, показывающий, что ёмкость не ограничивает длину и число устройств.
+  alternatives_en:
+  - Pull-up strength, rise-time budget or bus speed may be the real limiting factor rather than capacitance alone.
+  alternatives_ru:
+  - Реальным ограничением могут быть сопротивление подтяжек, допуск на время фронта или скорость шины, а не одна ёмкость.
+  assumptions_en:
+  - Capacitance of wires and devices adds up on one shared bus and the 400 pF figure is the correct ceiling.
+  assumptions_ru:
+  - Ёмкость проводов и устройств складывается на общей шине, а 400 пФ — верный потолок.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-i2c-lower-pullup-resistance
+  claim_en: To improve operation at higher speeds or longer bus lengths, the resistance of the pull-up resistors is often
+    lowered, which shortens line charge and discharge time and is critical for correct signal shaping.
+  claim_ru: Для улучшения работы на более высоких скоростях или при большей длине шины сопротивление подтягивающих резисторов
+    часто снижают, что сокращает время заряда и разряда линий и критично для правильного формирования сигнала.
+  type: mechanism
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref-2
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:61
+    quote: '**часто снижают сопротивление подтягивающих резисторов** [2]'
+    relation: supports
+  - source: ref-2
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:61
+    quote: '**уменьшить время заряда и разряда** линий'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-i2c-start-stop-diagram
+  claim_en: An idealised signal diagram defines the start and end of data transfer on the bus, giving a clearly defined exchange
+    protocol; the diagram itself is not reproduced in the text.
+  claim_ru: Идеализированная схема сигнала определяет начало и конец передачи данных по шине, обеспечивая чётко определённый
+    протокол обмена; сама схема в тексте не приведена.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref-2
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:63
+    quote: '**идеализированная схемка сигнала, которая определяет начало и конец передачи данных по шине** [2]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-i2c-conclusion
+  claim_en: I2C is a cornerstone of many embedded designs thanks to its simplicity, economy (two wires) and flexibility; understanding
+    master/slave roles, pull-ups and capacitance limits is crucial for stable electronic devices.
+  claim_ru: I2C — краеугольный камень проектирования многих встроенных систем благодаря простоте, экономичности (два провода)
+    и гибкости; понимание ролей ведущего и ведомого, подтяжки и ёмкостных ограничений крайне важно для стабильных электронных
+    устройств.
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:67
+    quote: Шина I2C является краеугольным камнем в проектировании многих встроенных систем
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-i2c-citations-unnamed
+  claim_en: The text marks every technical statement with a numbered citation [1] or [2], but prints no list of what [1] and
+    [2] are.
+  claim_ru: Текст помечает каждое техническое утверждение номерной ссылкой [1] или [2], но не печатает перечня, чем являются
+    [1] и [2].
+  type: review-statement
+  polarity: negative
+  scope_en: Reader's note about the article's reference markers; the quote only shows the marker.
+  scope_ru: Заметка читателя о ссылочных маркерах статьи; цитата показывает только маркер.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:5
+    quote: Шина I2C широко **используется для соединения интегральных устройств** [1].
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim is about what the article does not print (no reference list); the quote shows only a [1] marker and does
+      not state the absence. Inferred from the whole text, not stated at the locator.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306

@@ -1,0 +1,1183 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-neuro-organoid-thesis-biohybrid
+  claim_en: The article proposes that progress needs a paradigm shift from rigid electrode interfaces to biologically harmonized
+    ones, such as autologous neural organoids and hybrid tissue interfaces that can integrate into the brain and support self-learning.
+  claim_ru: 'Статья предлагает, что прогресс требует смены парадигмы: от жёстких электродных интерфейсов к биологически согласованным
+    — аутологичным нейрональным органоидам и гибридным тканевым интерфейсам, способным интегрироваться в мозг и поддерживать
+    самообучение.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: A controlled transplantation study in which autologous organoid grafts fail to integrate, or give no
+    better long-term signal or function than electrodes, would falsify it.
+  falsifiable_by_ru: Контролируемое исследование трансплантации, где аутологичные органоиды не интегрируются или не дают лучшего
+    долгосрочного сигнала и функции, чем электроды, опровергло бы тезис.
+  alternatives_en:
+  - Improved soft or flexible electrodes and non-invasive modulation may solve the durability problem without living tissue.
+  - Organoid grafts may add risks (tumours, uncontrolled activity) that offset gains.
+  alternatives_ru:
+  - Улучшенные мягкие электроды и неинвазивная модуляция могут решить проблему долговечности без живой ткани.
+  - Трансплантаты органоидов могут нести риски (опухоли, неконтролируемая активность), перекрывающие выигрыш.
+  assumptions_en:
+  - Animal integration results transfer to humans.
+  - Organoid networks can carry a useful read/write interface.
+  assumptions_ru:
+  - Результаты интеграции у животных переносятся на человека.
+  - Сети органоидов могут служить полезным интерфейсом чтения/записи.
+  evidence:
+  - source: self
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:3
+    quote: autologous neural organoids and hybrid tissue interfaces, which are capable of integrating into the brain
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Overstated: the quote (abstract, line 3) says the article ''discusses the prospects'' of the transition; the claim
+      that progress ''needs a paradigm shift'' merges in line 33, which the quote does not carry.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-first-platforms-feasible
+  claim_en: The first clinical platforms (BrainGate, Utah array, Neuralink) confirmed that neural activity can be recorded
+    and decoded directly to control external devices.
+  claim_ru: Первые клинические платформы (BrainGate, Utah array, Neuralink) подтвердили возможность напрямую записывать и
+    декодировать нейронную активность для управления внешними устройствами.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: hochberg-2012
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:9
+    quote: have confirmed the feasibility of directly recording and decoding neural activity to control external devices
+    relation: supports
+  - source: musk-neuralink-2019
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:9
+    quote: '[Hochberg et al., 2012; Musk & Neuralink, 2019]'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-short-term-success
+  claim_en: Patients with severe paralysis can control a cursor, type text or interact with external devices through decoding
+    of neural activity in short-term experiments.
+  claim_ru: Пациенты с тяжёлым параличом в краткосрочных экспериментах могут управлять курсором, печатать текст и взаимодействовать
+    с устройствами через декодирование нейронной активности.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: hochberg-2012
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:13
+    quote: patients with severe  paralysis can control a cursor, type text, or interact with external devices directly  through
+      neural activity decoding
+    relation: supports
+  - source: musk-neuralink-2019
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:13
+    quote: '[Hochberg et al., 2012; Musk & Neuralink, 2019]'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-long-term-stability-unresolved
+  claim_en: The issue of long-term stability of invasive interfaces remains unresolved, in the article's words a serious challenge.
+  claim_ru: Проблема долговременной стабильности инвазивных интерфейсов остаётся нерешённой — по словам статьи, серьёзный
+    вызов.
+  type: review-statement
+  polarity: positive
+  scope_en: Own framing; the cited works are about short-term feasibility.
+  scope_ru: Собственная формулировка; цитируемые работы — о краткосрочной осуществимости.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 9 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 9 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - Some chronic recordings last years (the article itself cites 1-2 years for the Utah array), so 'unresolved' is relative
+    to a goal of more than 10 years.
+  alternatives_ru:
+  - Часть хронических записей длится годами (сама статья называет 1-2 года для Utah array), поэтому «нерешена» — относительно
+    цели в десять и более лет.
+  assumptions_en:
+  - The author's wording in the text of record means what it says.
+  assumptions_ru:
+  - Формулировка автора в основном тексте означает то, что в ней сказано.
+  evidence:
+  - source: self
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:9
+    quote: the issue of long term stability remains unresolved
+    relation: supports
+  - source: self
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:13
+    quote: the long-term stability of such interfaces remains a serious challenge
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-foreign-body-glial-scar
+  claim_en: Implanted electrodes are perceived by the brain as a foreign body, triggering microglial and astrocytic activation,
+    glial scar formation and encapsulation of the implant site.
+  claim_ru: Имплантированные электроды воспринимаются мозгом как инородное тело, что запускает активацию микроглии и астроцитов,
+    формирование глиального рубца и инкапсуляцию места имплантации.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  falsifiable_by_en: Histology or imaging of chronic implants showing no microglial or astrocytic activation and no encapsulation
+    would show the stated response false; the record would be wrong if line 15 did not say this with the citation.
+  falsifiable_by_ru: Гистология или визуализация хронических имплантов, не показывающие активации микроглии и астроцитов и
+    инкапсуляции, опровергли бы описанную реакцию; запись неверна, если строка 15 не говорит этого со ссылкой.
+  alternatives_en:
+  - Part of the response is caused by insertion trauma and blood-brain barrier damage rather than by the electrode as a foreign
+    body.
+  alternatives_ru:
+  - Часть реакции вызвана травмой при введении и нарушением гематоэнцефалического барьера, а не электродом как инородным телом.
+  assumptions_en:
+  - The cited works say what the article attributes to them; they were not opened (several are not even in the reference list).
+  assumptions_ru:
+  - Цитируемые работы говорят то, что им приписывает статья; они не открывались (часть даже отсутствует в списке литературы).
+  evidence:
+  - source: polikov-2005
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:15
+    quote: any implanted electrode is perceived by the brain as a  foreign body
+    relation: supports
+  - source: campbell-wu-2018
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:15
+    quote: '[Polikov et al., 2005; Campbell & Wu, 2018]'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-scar-effects
+  claim_en: The tissue response is accompanied by reduced neuronal density near the electrode, rising impedance and a lower
+    signal-to-noise ratio.
+  claim_ru: Реакция ткани сопровождается снижением плотности нейронов у электрода, ростом импеданса и падением отношения сигнал/шум.
+  type: correlation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: literature-review
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: polikov-2005
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:15
+    quote: a  reduction in neuronal density near the electrode, an increase in impedance, and a  decline in the signal-to-noise
+      ratio
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Attribution not shown: the sentence about reduced neuronal density, impedance and signal-to-noise ratio carries
+      no citation (the Polikov and Campbell citation ends the previous sentence), so assigning it to Polikov et al. is an
+      inference.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-mechanical-mismatch
+  claim_en: Soft brain tissue has a Young's modulus of tens of kilopascals whereas rigid electrode materials reach hundreds
+    of gigapascals, and the mechanical mismatch is named as a key factor.
+  claim_ru: Модуль Юнга мягкой ткани мозга — порядка десятков килопаскалей, жёстких материалов электродов — сотни гигапаскалей;
+    механическое несоответствие названо ключевым фактором.
+  type: observation
+  polarity: positive
+  scope_en: Figures stated without a table; the cited paper is about micromotion, citation fidelity not checked.
+  scope_ru: Цифры без таблицы; цитируемая работа — о микродвижениях, соответствие цитаты не проверялось.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 15 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 15 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - The article's modulus figures come with one citation about micromotion in rodent cortex; whether that paper states them
+    is unchecked.
+  alternatives_ru:
+  - Значения модуля упругости даны с одной ссылкой на работу о микродвижениях в коре грызунов; говорит ли она об этих значениях,
+    не проверено.
+  assumptions_en:
+  - The cited works say what the article attributes to them; they were not opened (several are not even in the reference list).
+  assumptions_ru:
+  - Цитируемые работы говорят то, что им приписывает статья; они не открывались (часть даже отсутствует в списке литературы).
+  evidence:
+  - source: gilletti-2006
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:15
+    quote: soft brain  tissue has a Young’s modulus on the order of tens of kilopascals, whereas rigid  electrode materials
+      reach hundreds of gigapascals
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-micromotion-trauma
+  claim_en: Natural micromotions of the brain (breathing, vascular pulsation) against a rigid electrode lead to chronic tissue
+    trauma.
+  claim_ru: Естественные микродвижения мозга (дыхание, пульсация сосудов) рядом с жёстким электродом приводят к хронической
+    травме ткани.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: literature-review
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: gilletti-2006
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:15
+    quote: natural micromotions of the brain (breathing, vascular pulsation) lead to  chronic tissue trauma
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Attribution not shown: ''As a result, natural micromotions ... chronic tissue trauma'' is the author''s uncited
+      consequence sentence; the Gilletti citation stands on the previous sentence.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-utah-array-1-2-years
+  claim_en: The Utah array can give stable recordings for 1 to 2 years, but the number of functional channels gradually decreases.
+  claim_ru: Utah array может давать стабильные записи 1–2 года, но число рабочих каналов со временем уменьшается.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: barrese-2013
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:17
+    quote: The Utah array can provide stable  recordings for 1–2 years
+    relation: supports
+  - source: prasad-2014
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:17
+    quote: '[Barrese et al., 2013; Prasad et al., 2014]'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-neuropixels-months
+  claim_en: Neuropixels 2.0 shows months of stable performance in animal models; the prospects of long-term (more than 10
+    years) use in humans remain unclear.
+  claim_ru: Neuropixels 2.0 демонстрирует месяцы стабильной работы на животных; перспективы длительного (более 10 лет) применения
+    у человека неясны.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: steinmetz-2021
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:17
+    quote: demonstrates months of stable performance in animal models [Steinmetz et al., 2021]
+    relation: supports
+  - source: self
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:17
+    quote: the prospects for long-term (>10 years)  application in humans remain unclear
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges a cited statement (Steinmetz 2021, months of stable performance in animals) with the author's own
+      uncited remark that >10-year use in humans is unclear; the second evidence item is 'self' under a study-text finding.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-neuralink-retraction-2024
+  claim_en: In 2024 Neuralink reported the retraction of a portion of polymer threads in its first implanted patient, which
+    the article takes as showing unresolved chronic biocompatibility.
+  claim_ru: В 2024 г. Neuralink сообщила о втягивании части полимерных нитей у первого пациента с имплантом; статья трактует
+    это как неразрешённую проблему хронической биосовместимости.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: neuralink-update-2024
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:17
+    quote: In 2024, Neuralink reported retraction of a  portion of polymer threads in its first implanted patient
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-stdp-hebbian
+  claim_en: Neuroplasticity is mediated by synaptic remodelling including Hebbian plasticity and spike-timing dependent plasticity,
+    where millisecond-scale activity correlations and endogenous rhythms (theta, gamma, alpha) set strengthening or weakening
+    of synapses.
+  claim_ru: Нейропластичность опосредована перестройкой синапсов, включая хеббовскую пластичность и STDP, где миллисекундные
+    корреляции активности и эндогенные ритмы (тета, гамма, альфа) определяют усиление или ослабление связей.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: markram-2012
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:21
+    quote: spike-timing dependent plasticity (STDP),  where millisecond-scale correlations of activity and endogenous rhythms
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-electrodes-suppress-plasticity
+  claim_en: 'Invasive electrodes disrupt this harmony: a ''dead zone'' of degenerated neurons forms around the electrode,
+    and coarse, noisy current activating hundreds of cells does not sustain, and instead constrains, the brain''s self-learning.'
+  claim_ru: 'Инвазивные электроды нарушают эту гармонию: вокруг электрода возникает «мёртвая зона» дегенерировавших нейронов,
+    а грубый зашумлённый ток, активирующий сотни клеток, не поддерживает, а ограничивает самообучение мозга.'
+  type: causal
+  polarity: positive
+  scope_en: No citation for this paragraph; it follows the cited glial-scar literature.
+  scope_ru: Для абзаца нет ссылок; он следует за цитируемой литературой о глиальном рубце.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: Long-term implant recordings showing preserved or growing learning-related plasticity near the electrode
+    over years would contradict the claim; the record would be wrong if line 23 did not say this.
+  falsifiable_by_ru: Долговременные записи с импланта, показывающие сохранённую или растущую пластичность, связанную с обучением,
+    возле электрода на протяжении лет, противоречили бы утверждению; запись неверна, если строка 23 этого не говорит.
+  alternatives_en:
+  - Signal loss may come from glial scarring and hardware failure rather than from suppressed plasticity; BCI users do learn
+    to control cursors, which implies adaptation.
+  alternatives_ru:
+  - Потеря сигнала может быть вызвана глиальным рубцом и отказом оборудования, а не подавлением пластичности; пользователи
+    ИМК учатся управлять курсором, что означает адаптацию.
+  assumptions_en:
+  - Local degeneration near the electrode extends to network-level plasticity, and coarse current is the cause rather than
+    surgery or disease state.
+  assumptions_ru:
+  - Локальная дегенерация возле электрода распространяется на пластичность на уровне сети, а причина — грубый ток, а не операция
+    или состояние болезни.
+  evidence:
+  - source: self
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:23
+    quote: it does not sustain the physiological process of brain self-learning and, on the  contrary, constrains it
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-dbs-duality
+  claim_en: In deep brain stimulation for Parkinson's disease patients get lasting relief of motor symptoms, which indicates
+    that stimulation can induce plastic reorganisation.
+  claim_ru: При глубокой стимуляции мозга при болезни Паркинсона пациенты получают устойчивое облегчение моторных симптомов,
+    что указывает на способность стимуляции вызывать пластическую реорганизацию.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: temel-2006
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:25
+    quote: patients achieve lasting relief of motor symptoms
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-dbs-side-effects
+  claim_en: Chronic DBS may produce cognitive side effects such as reduced cognitive flexibility, mood alterations or pathological
+    behavioural patterns; the article reads this as an external rhythm interfering with endogenous self-regulation.
+  claim_ru: Хроническая DBS может давать когнитивные побочные эффекты — сниженную гибкость, перемены настроения, патологические
+    поведенческие паттерны; статья читает это как вмешательство внешнего ритма в эндогенную саморегуляцию.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: literature-review
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: krack-2010
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:25
+    quote: chronic stimulation may produce cognitive side effects
+    relation: supports
+  - source: self
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:25
+    quote: This suggests that imposing an  external rhythm interferes with the endogenous processes of brain self-regulation.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges the cited side-effects statement (Krack 2010) with the author's own reading ('This suggests ...');
+      the second evidence item is 'self' under a study-text finding.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-rigid-implant-reduces-potential
+  claim_en: The article argues conditionally that if the brain teaches itself through intrinsic oscillations, a rigid implant
+    delivering a monotypic signal is more likely to reduce this potential than unlock it.
+  claim_ru: 'Статья условно утверждает: если мозг учится через собственные колебания, жёсткий имплант с «монотипным» сигналом
+    скорее снизит этот потенциал, чем раскроет его.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated with 'if' and 'more likely'; no data.
+  scope_ru: Сформулировано с «если» и «скорее»; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:27
+    quote: a rigid implant  delivering a “monotypic” signal is more likely to reduce this potential than to unlock it
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-shift-to-soft-noninvasive
+  claim_en: Research is increasingly shifting to soft biocompatible interfaces and non-invasive modulation (TMS, tDCS, tACS,
+    ultrasound, optogenetics, magnetoelectric nanoparticles) that aim to adjust, not replace, natural rhythms.
+  claim_ru: Исследования всё чаще смещаются к мягким биосовместимым интерфейсам и неинвазивной модуляции (TMS, tDCS, tACS,
+    ультразвук, оптогенетика, магнитоэлектрические наночастицы), цель которых — согласованная подстройка, а не замена естественных
+    ритмов.
+  type: review-statement
+  polarity: positive
+  scope_en: Uncited trend statement.
+  scope_ru: Тренд без ссылок.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:29
+    quote: research efforts are increasingly shifting toward soft  and biocompatible interfaces
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-implant-as-mechanical-crutch
+  claim_en: 'The article calls a massive electrode or polymer thread a mechanical crutch and says that in the long run biology
+    prevails: gliosis forms, neurons degenerate and plasticity declines.'
+  claim_ru: 'Статья называет массивный электрод или полимерную нить механическим костылём и говорит, что в долгой перспективе
+    побеждает биология: возникает глиоз, нейроны дегенерируют, пластичность падает.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:33
+    quote: essentially remains a mechanical crutch
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-organoids-oscillations
+  claim_en: Organoids derived from induced pluripotent stem cells have shown the ability to form functional neural networks
+    with oscillatory activity comparable to that of the cortex.
+  claim_ru: Органоиды из индуцированных плюрипотентных стволовых клеток способны формировать функциональные нейронные сети
+    с осцилляторной активностью, сопоставимой с корковой.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 35 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 35 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - '''Oscillatory activity comparable to the cortex'' shows similar rhythms, not cortical function.'
+  alternatives_ru:
+  - «Колебательная активность, сопоставимая с корой» показывает сходные ритмы, но не корковую функцию.
+  assumptions_en:
+  - The cited works say what the article attributes to them; they were not opened (several are not even in the reference list).
+  assumptions_ru:
+  - Цитируемые работы говорят то, что им приписывает статья; они не открывались (часть даже отсутствует в списке литературы).
+  evidence:
+  - source: trujillo-2019
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:35
+    quote: have demonstrated the ability to form  functional neural networks with oscillatory activity comparable to that
+      of the cortex
+    relation: supports
+  - source: sharf-2022
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:35
+    quote: '[Trujillo et al., 2019; Sharf et al., 2022]'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-transplant-integration-claim
+  claim_en: 'On transplantation into animal brains organoids integrate: angiogenesis occurs, new synaptic connections form
+    and organoids begin to resonate with the endogenous rhythms of the host tissue.'
+  claim_ru: 'При трансплантации в мозг животных органоиды интегрируются: возникает ангиогенез, образуются новые синаптические
+    связи, органоиды начинают резонировать с эндогенными ритмами ткани-хозяина.'
+  type: observation
+  polarity: positive
+  scope_en: The sentence carries no reference of its own; the nearest cited works are about organoids in vitro.
+  scope_ru: У предложения нет собственной ссылки; ближайшие цитаты — об органоидах in vitro.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 35 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 35 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - The statement is uncited in the article; animal transplantation studies exist but none is named.
+  alternatives_ru:
+  - Утверждение в статье не сопровождается ссылкой; исследования трансплантации у животных существуют, но ни одно не названо.
+  assumptions_en:
+  - A supporting animal study exists; none is identified in the text.
+  assumptions_ru:
+  - Подтверждающее исследование на животных существует; в тексте оно не названо.
+  evidence:
+  - source: self
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:35
+    quote: Upon transplantation, such structures integrate  into the brains of animals
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-figure-organoid
+  claim_en: Figure 1 shows a neural organoid in vitro as a bright-field image of a spherical structure and a transmission
+    electron microscopy image of its cellular organisation and peripheral layering (scale bar 10 µm).
+  claim_ru: 'Рисунок 1 показывает нейрональный органоид in vitro: светлопольное изображение сферической структуры и снимок
+    просвечивающей электронной микроскопии клеточной организации и периферийных слоёв (масштаб 10 мкм).'
+  type: observation
+  polarity: positive
+  scope_en: Image origin not given.
+  scope_ru: Происхождение изображения не указано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:39
+    quote: Neural organoid in vitro.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-autologous-no-rejection
+  claim_en: The use of autologous cells eliminates immune rejection and lets the organoid become part of the existing neural
+    network, offering a new substrate for neuroplasticity instead of local neuronal death.
+  claim_ru: Аутологичные клетки устраняют проблему иммунного отторжения и позволяют органоиду стать частью существующей нейронной
+    сети — новым субстратом пластичности вместо локальной гибели нейронов.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: A transplant of autologous iPSC-derived organoids that provokes an immune or inflammatory response or
+    fails to integrate synaptically would show the claim false; the record would be wrong if line 41 did not say this.
+  falsifiable_by_ru: Трансплантат аутологичных органоидов из iPSC, вызывающий иммунный или воспалительный ответ или не интегрирующийся
+    синаптически, опроверг бы утверждение; запись неверна, если строка 41 этого не говорит.
+  alternatives_en:
+  - Reprogramming can produce immunogenic or mutated cells, and surgical injury alone causes inflammation and scarring.
+  alternatives_ru:
+  - Репрограммирование может давать иммуногенные или мутантные клетки, а сама хирургическая травма вызывает воспаление и рубцевание.
+  assumptions_en:
+  - Autologous iPSC-derived tissue is not recognised as foreign, and an organoid can connect with the circuits of a human
+    brain (the article shows animals only).
+  assumptions_ru:
+  - Аутологичная ткань из iPSC не распознаётся как чужая, и органоид может соединиться с сетями мозга человека (статья говорит
+    только о животных).
+  evidence:
+  - source: self
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:41
+    quote: The use of autologous cells eliminates the problem of immune rejection
+    relation: supports
+  - source: self
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:41
+    quote: an organoid may provide a novel substrate for  neuroplasticity
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-biological-ally-future
+  claim_en: The future of neurotechnology 'may lie' in biohybrid systems that extend neural tissue itself, a shift from mechanical
+    adversary to biological ally that supports natural rhythms.
+  claim_ru: 'Будущее нейротехнологий «может лежать» в биогибридных системах, продолжающих саму нервную ткань: переход от «механического
+    противника» к «биологическому союзнику», поддерживающему естественные ритмы.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Hedged with 'may'; the conclusion later asserts it more firmly.
+  scope_ru: Оговорено «может»; в выводе звучит увереннее.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: Long-term animal or human studies in which organoid grafts degrade, fail to integrate or give no functional
+    benefit would count against the idea; the record would be wrong if line 43 did not say 'may lie'.
+  falsifiable_by_ru: Долговременные исследования на животных или людях, в которых органоидные трансплантаты деградируют, не
+    интегрируются или не дают функциональной пользы, говорили бы против идеи; запись неверна, если строка 43 не говорит «may
+    lie».
+  alternatives_en:
+  - Soft flexible electrodes or non-invasive modulation (named in the article) may solve the stability problem without grafts.
+  alternatives_ru:
+  - Мягкие гибкие электроды или неинвазивная модуляция (названы в статье) могут решить проблему стабильности без трансплантатов.
+  assumptions_en:
+  - Organoid integration scales from animal brains to human function, and the benefit outweighs surgical risk.
+  assumptions_ru:
+  - Интеграция органоидов масштабируется от мозга животных к функции человека, а польза перевешивает хирургический риск.
+  evidence:
+  - source: self
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:43
+    quote: the future of neurotechnology may lie not in the attempt to “wire the brain”
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-evolution-argument
+  claim_en: The article argues that attempts to connect foreign constructs that were never part of the brain's evolutionary
+    trajectory inevitably yield only short-term effects.
+  claim_ru: Статья утверждает, что попытки подключить чужеродные конструкции, не бывшие частью эволюционной траектории мозга,
+    неизбежно дают лишь краткосрочный эффект.
+  type: opinion
+  polarity: positive
+  scope_en: Stronger than the earlier hedged statements; no source.
+  scope_ru: Сильнее предыдущих оговорённых утверждений; источника нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:47
+    quote: inevitably yield only short-term effects
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-quantum-like-transmission
+  claim_en: The article says impulse transmission at synapses occurs through molecular and even quantum-like mechanisms, and
+    that a metallic or polymer conductor's thickness is incompatible with that scale.
+  claim_ru: Статья говорит, что передача импульсов в синапсах идёт молекулярными и даже «квантоподобными» механизмами, а толщина
+    металлического или полимерного проводника несовместима с этим масштабом.
+  type: mechanism
+  polarity: positive
+  scope_en: Uncited; the term 'quantum-like' is not defined.
+  scope_ru: Без ссылки; термин «квантоподобный» не определён.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:49
+    quote: impulse transmission occurs through molecular and even quantum-like mechanisms
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-neuro-organoid-limits-of-evidence
+  claim_en: The positive claims for organoid interfaces rest on animal and in vitro work; the article reports no human result
+    for an autologous organoid interface and gives no data of its own.
+  claim_ru: Положительные утверждения об органоидных интерфейсах опираются на работы in vitro и на животных; статья не приводит
+    результатов на человеке для аутологичного органоидного интерфейса и собственных данных.
+  type: review-statement
+  polarity: negative
+  scope_en: Absence recorded from reading the whole text; the article does not state it itself.
+  scope_ru: Отсутствие зафиксировано по прочтению текста; сама статья этого не утверждает.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:35
+    quote: Upon transplantation, such structures integrate  into the brains of animals
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim (no human result, no own data) is the writer's inference; the quote only says that organoids integrate
+      into the brains of animals, so the document does not state the limit.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301

@@ -1,0 +1,2143 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-caste-occasion
+  claim_en: The article was written because, over two days of private chats, the author explained to people how castes form
+    and what motivates them, and several commenters referred to finance in a two-week period.
+  claim_ru: Статья написана потому, что два дня в личных чатах автор объяснял людям, как формируются касты и их мотивация
+    к действию, а за две недели несколько человек в комментариях ссылались на тему финансов.
+  type: personal-account
+  polarity: positive
+  scope_en: Autobiographical context; no numbers of people or chats.
+  scope_ru: Автобиографический контекст; число людей и чатов не названо.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: author-chat-experience
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:5
+    quote: я рассказывал людям, о том как формируются касты
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-stance-axioms
+  claim_en: The article presents its four statements about castes as 'axioms and laws', that is, as starting points to be
+    accepted rather than conclusions argued from evidence.
+  claim_ru: Статья подаёт свои четыре утверждения о кастах как «аксиомы и законы», то есть как исходные положения, а не выводы
+    из данных.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: Premises are declared axioms, which removes them from testing.
+  scope_ru: Посылки объявлены аксиомами, что выводит их из проверки.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:7
+    quote: Итак аксиомы и законы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-unequal-from-birth
+  claim_en: The article states as an axiom that people are unequal from birth and by the fact of birth.
+  claim_ru: Статья утверждает как аксиому, что люди не равны от рождения и по факту рождения.
+  type: opinion
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:9
+    quote: не равны уже от рождения и по факту рождения
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative
+  falsifiable_by_ru: нет — нормативное
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-physical-nature-of-division
+  claim_en: The article states that the division into castes is purely physical and is reflected both in the structure of
+    the brain and in the energy structure of a person's subtle bodies.
+  claim_ru: Статья утверждает, что деление на касты имеет чисто физическую природу и отражено и в строении головного мозга,
+    и в энергетической структуре тонких тел человека.
+  type: hypothesis
+  polarity: positive
+  scope_en: Asserted in the axiom; no measurement is cited.
+  scope_ru: Утверждено в аксиоме; измерений не приведено.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:11
+    quote: имеет чисто физическою природу отраженную как в структуре и строении головного мозга так и в энергетической структуре
+      тонких тел человека
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A structural or imaging study of brains (and any independent measure of the claimed subtle-body structure)
+    showing no difference between people assigned to different castes under a blind assignment procedure.
+  falsifiable_by_ru: Структурное или нейровизуализационное исследование мозга (и независимое измерение заявленной структуры
+    тонких тел), не показывающее различий между людьми разных каст при слепом назначении касты.
+  alternatives_en:
+  - Observed differences in behaviour come from upbringing, education and social position, not from a physical division.
+  alternatives_ru:
+  - Различия в поведении объясняются воспитанием, образованием и социальным положением, а не физическим делением.
+  assumptions_en:
+  - Castes can be assigned to individuals reliably; subtle bodies are measurable; no assignment procedure is given.
+  assumptions_ru:
+  - Касту можно надёжно определить у человека; тонкие тела измеримы; процедуры определения касты нет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-different-value-scales
+  claim_en: The article states that each caste has a motivation system and value scale radically different from all the others.
+  claim_ru: Статья утверждает, что у каждой касты система мотиваций и шкала ценностей кардинально отличается от всех остальных.
+  type: opinion
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:13
+    quote: система мотиваций и шкала ценностей отличается кардинально от всех остальных
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative
+  falsifiable_by_ru: нет — нормативное
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-four-castes
+  claim_en: 'The article states there are exactly four castes: three castes of people and one caste of Magi or Sages, itself
+    divided into four sub-castes.'
+  claim_ru: 'Статья утверждает, что каст ровно четыре: три касты людей и одна каста Магов или Мудрецов, внутри которой четыре
+    подкасты.'
+  type: definition
+  polarity: positive
+  scope_en: The four sub-castes of the caste of Magi are not described in the article.
+  scope_ru: Четыре подкасты касты Магов в статье не описаны.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:15
+    quote: Каст всего 4-ре
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-assembly-point-sets-caste
+  claim_en: The caption says a person's caste depends on the position of the 'assembly point' within a frequency range corresponding
+    to a chakra; later text says that moving up through castes moves the assembly point upward.
+  claim_ru: Подпись говорит, что каста человека зависит от положения «Точки сборки» в диапазоне частот, соответствующем чакре;
+    далее сказано, что при движении вверх по кастам точка сборки тоже поднимается.
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: assembly-point-tradition
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:1
+    quote: Именно от положения “Точки Сборки” в определённом диапазоне частот соответствующего чакре зависит
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Any independent method that locates the 'assembly point' and finds no relation between its position and
+    the classification by caste, or an independent classifier that disagrees with the author's assignments beyond chance.
+  falsifiable_by_ru: Любой независимый метод, определяющий положение «точки сборки», не находящий связи положения с кастой,
+    либо независимый классификатор, расходящийся с оценками автора выше случайного.
+  alternatives_en:
+  - The assembly point is a metaphor for attention or life orientation and has no physical position.
+  - The caste label is assigned from behaviour first and the 'position' is inferred afterwards.
+  alternatives_ru:
+  - «Точка сборки» — метафора внимания или жизненной ориентации и не имеет физического положения.
+  - Касту присваивают по поведению, а «положение» выводят потом.
+  assumptions_en:
+  - The assembly point and chakra frequency ranges exist as measurable quantities.
+  - The frequency ranges map onto castes in order.
+  assumptions_ru:
+  - «Точка сборки» и частотные диапазоны чакр существуют как измеримые величины.
+  - Диапазоны частот соответствуют кастам по порядку.
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Merged claim: the quote (line 1, caption) supports only that caste depends on the assembly point position; the
+      claim adds that moving up through castes moves the assembly point upward, which stands in lines 59-63, not in the quoted
+      text.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-upward-movement-mind-over-body
+  claim_en: The article says that moving up through the castes work with consciousness grows and work with the body fades.
+  claim_ru: Статья говорит, что при движении вверх по кастам работа сознанием нарастает, а работа телом убывает.
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:63
+    quote: работа сознанием будет все нарастать
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-first-caste-monad
+  claim_en: The article teaches that in the first caste the Monad, a true 22-dimensional entity made of a set of subtle bodies
+    from the 'Body of Animal Mental' to the 'Body of Divine Mental', is formed and that it is what later reincarnates.
+  claim_ru: Статья учит, что в первой касте формируется Монада — истинный 22-мерный объект из набора тонких тел от «Тела животного
+    ментала» до «Тела божественного ментала», и именно она потом перерождается.
+  type: hypothesis
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: gaia-collective-unconscious-teaching
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:23
+    quote: то, что в последствии станет перерождаться
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-gaia-forms-first-caste
+  claim_en: The article says the first caste is usually formed and embodied by the collective unconscious, called the consciousness
+    of Gaia, which endows it with abstract principles; it refers to its Artifacts article for Gaia's mechanisms and 'scientific
+    proofs'.
+  claim_ru: Статья говорит, что первую касту, как правило, формирует и воплощает коллективное бессознательное — сознание Геи,
+    наделяя её абстрактными принципами; за механизмами Геи и «научными доказательствами» она отсылает к своей статье об артефактах.
+  type: hypothesis
+  polarity: positive
+  scope_en: The scientific proofs are only referred to, not presented here.
+  scope_ru: Научные доказательства лишь упомянуты, здесь не приведены.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: gaia-collective-unconscious-teaching
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:23
+    quote: формирует и воплощает
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type hypothesis makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-gaia-scientific-proofs-referred
+  claim_en: The author says he explains Gaia, its mechanisms and its scientific proofs in detail in his article 'Artifacts
+    | Amulets - technologies of making and use - course fragment'.
+  claim_ru: Автор говорит, что подробно рассказывает о Гее, её механизмах и научных доказательствах в статье «Артефакты |
+    Амулеты — технологии изготовления и использования — фрагмент курса».
+  type: observation
+  polarity: positive
+  scope_en: A pointer; the article here does not state the proofs.
+  scope_ru: Указатель; сами доказательства здесь не излагаются.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: asrp-artifacts-course-fragment
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:23
+    quote: механизмах её работы, и научными доказательсвами, я подробно расказываю в статье
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-wooden-idols-store-mental-field
+  claim_en: The article says wooden idols, being natural biological material, interact easily with the human mental field
+    and can accumulate it effectively.
+  claim_ru: Статья говорит, что деревянные идолы, будучи естественным биологическим материалом, легко взаимодействуют с человеческим
+    ментальным полем и способны эффективно его накапливать.
+  type: hypothesis
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:27
+    quote: Деревянные идолы, будучи естественным биологическим материалом благодаря своей внутренней структуре довольно легко
+      взаимодействуют с человеческим ментальным полем
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-statue-worship-forms-monad
+  claim_en: The article says that in the history of Magic and Earth there is a known case where many people worshipped a statue
+    and their collective attention was enough to form a Monad for a first incarnation; worship is not required, attention
+    of a large society of a certain quality suffices.
+  claim_ru: Статья говорит, что в истории Магии и Земли известен случай, когда множество людей поклонялось статуе и их коллективного
+    внимания хватило для образования Монады первого воплощения; поклонение не обязательно, достаточно внимания большого социума
+    определённого качества.
+  type: hypothesis
+  polarity: positive
+  scope_en: '''Known case'' is not identified.'
+  scope_ru: «Известный случай» не назван.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:31
+    quote: и в какой то момент этого колективного внимание и его энергии хватило для образования
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-cats-first-incarnation
+  claim_en: The article says animals living very close to people, for example cats, have a high chance of a first incarnation
+    in a first-caste human body, because they copy enough of people's mental structures onto their subtle bodies; the mechanism
+    is said to work not only with cats.
+  claim_ru: Статья говорит, что у животных, тесно живущих с людьми, например кошек, велики шансы на первое воплощение в теле
+    человека первой касты, так как они копируют достаточно ментальных структур на свои тонкие тела; механизм, по тексту, работает
+    не только с кошками.
+  type: hypothesis
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:31
+    quote: Очень велики шансы иметь первое воплощение в теле человека первой касты у животных, очень тесно живущих с людьми
+    relation: supports
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:35
+    quote: копирует достаточное количество определённых ментальных структур
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-first-caste-red-colour
+  claim_en: The article says the dominant colour of the first caste is red, by the range of the corresponding chakra (energy
+    mostly in the red-orange range, with survival and reproduction as the main idea).
+  claim_ru: Статья говорит, что доминирующий цвет первой касты — красный, по диапазону соответствующей чакры (энергия в красно-оранжевом
+    диапазоне, главная идея — выживание и размножение).
+  type: observation
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: assembly-point-tradition
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:21
+    quote: Доминирующим цветом относящимся к этой касте является красный цвет
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Merged claim: the quote (line 21) supports the red colour of the first caste; the added ''red-orange range'' and
+      ''survival and reproduction as the main idea'' stand in the caption at line 55, not at this locator.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-first-caste-physical-work
+  claim_en: The article says the first caste of people is capable only of physical work and mastering a trade, and finds any
+    complex intellectual activity extremely hard and unwanted.
+  claim_ru: Статья говорит, что первая каста способна только на физическую работу и овладение ремеслом, а сложная интеллектуальная
+    деятельность даётся ей невероятно тяжело и не нужна.
+  type: opinion
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:45
+    quote: людей способна только на физическую работу
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-first-caste-artists-right-hemisphere
+  claim_en: The article says drawing is not intellectual activity and is tied to the right hemisphere, the subconscious and
+    through it the collective unconscious, which is why exceptionally talented painters occasionally appear in the first caste,
+    whose conscious mind suppresses the right hemisphere less.
+  claim_ru: 'Статья говорит, что рисование не является интеллектуальной деятельностью и связано с правым полушарием, подсознанием
+    и через него с коллективным бессознательным, поэтому в первой касте изредка встречаются очень талантливые художники: сознание
+    там слабее подавляет правое полушарие.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Neuroscience framing without any citation.
+  scope_ru: Нейронаучная рамка без ссылок.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: caste-literature-implicit
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:45
+    quote: Однако рисование не является интелектульной деятельностью, и связанно с правым полушарием головного мозга
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-first-caste-no-poets
+  claim_en: The article says talented poets, indeed poets at all, are not found among first-caste people because they cannot
+    build complex chains of thought, let alone express them.
+  claim_ru: 'Статья говорит, что среди людей первой касты не встретить талантливых поэтов и вообще поэтов: они не способны
+    строить сложные цепочки мыслей, не то что выражать их словами.'
+  type: opinion
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:45
+    quote: талантливых поэтов, да и как вцелом вообще поэтом среди людей
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-first-caste-view-of-scientists
+  claim_en: The article says that from the first caste's point of view scientists, politicians, businessmen and artists are
+    pure idlers of no use.
+  claim_ru: Статья говорит, что с точки зрения первой касты учёные, политики, бизнесмены и деятели искусства — чистые бездельники,
+    от которых нет пользы.
+  type: opinion
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:51
+    quote: ученные, политики, бизнесмены и деятели искусства это истенные бездельники чистой воды
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-first-caste-values-survival
+  claim_en: 'The article says the first caste''s perception and value scale reduces to work and survival: a job is good, education
+    is needed to find a job, and the meaning of life is never or hardly ever considered.'
+  claim_ru: 'Статья говорит, что система восприятия и шкала ценностей первой касты сводятся к работе и выживанию: работа —
+    благо, образование нужно, чтобы найти работу, а о смысле жизни не думают или думают раз-два в жизни.'
+  type: opinion
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:71
+    quote: система восприятия первой касты и шкала её ценностей сводится к работе и выживанию
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative
+  falsifiable_by_ru: нет — нормативное
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-first-caste-worker
+  claim_en: 'The article characterises the modern first caste by the word ''Worker'': a person who owns no land and no business
+    and works for someone of a higher caste for a salary.'
+  claim_ru: 'Статья характеризует первую касту в современном мире словом «Работник»: человек, которому не принадлежит земля,
+    который не владеет бизнесом и работает за зарплату на того, чья каста выше.'
+  type: definition
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: ru-wikipedia-definitions
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:75
+    quote: такому человеку не принадлежит земля, он не владеет бизнесом
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-tarot-card-first-caste
+  claim_en: The article says the 22nd or 0th Major Arcanum of Aleister Crowley's deck best reflects the first caste, an adaptability
+    and learning principle, with an animal head and an evolution spiral showing closeness to animals and a crystal in the
+    right hand showing a formed Monad; details are taught in the author's Udemy course.
+  claim_ru: 'Статья говорит, что 22-й или 0-й Старший аркан колоды Алистера Кроули лучше всего отражает первую касту, принцип
+    приспособляемости и обучения: голова животного и спираль эволюции показывают близость к животным, кристалл в правой руке
+    — сформированную Монаду; детали разбираются в авторском курсе на Udemy.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Interpretation of a card by the author; the course is only referred to.
+  scope_ru: Трактовка карты автором; курс лишь упомянут.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: crowley-thoth-tarot-deck
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:63
+    quote: то такую связь наилучшим образом отразит карта
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type hypothesis makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-second-caste-communicators
+  claim_en: The article says the second caste talks constantly and easily builds and keeps connections because it has a lot
+    of energy in the Svadhisthana chakra; it includes businessmen, merchants, entrepreneurs and spoken-genre performers who
+    build structures around themselves.
+  claim_ru: Статья говорит, что вторая каста постоянно говорит и легко строит и поддерживает связи, так как у неё много энергии
+    в чакре Свадхистхана; сюда входят бизнесмены, коммерсанты, предприниматели и артисты разговорного жанра, строящие вокруг
+    себя структуры.
+  type: observation
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:89
+    quote: строить и поддерживать связи ему не сложно
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-second-caste-money-main-value
+  claim_en: The article says the main value of the second caste is money, above people and conscience, and the whole world
+    is perceived as profitable or unprofitable.
+  claim_ru: Статья говорит, что главная ценность второй касты — деньги, выше людей и совести, а весь мир воспринимается через
+    «выгодно или не выгодно».
+  type: opinion
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:95
+    quote: Главная ценность “Второй касты”—это деньги
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative
+  falsifiable_by_ru: нет — нормативное
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-second-caste-no-honour
+  claim_en: The article says the second caste has no concept of honour, infidelity in marriage is more the norm than the exception,
+    marriages are often made for profit, and conversation is about earning more.
+  claim_ru: Статья говорит, что во второй касте нет понятия чести, измены в браке скорее норма, браки часто заключаются из
+    выгоды, а разговоры — о заработке.
+  type: opinion
+  polarity: positive
+  scope_en: Sweeping generalisation about a group; no data.
+  scope_ru: Широкое обобщение о группе; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:95
+    quote: понятие чести отсутсвует, бесконечные измены в браке скорее норма чем исключение
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-second-caste-money-no-smell
+  claim_en: The article says the second caste accepts no sincere impulses, sees every action as done for money, and loves
+    the saying 'money does not smell'.
+  claim_ru: Статья говорит, что вторая каста не воспринимает искренних порывов, считает любой поступок ради денег и любит
+    поговорку «деньги не пахнут».
+  type: opinion
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:97
+    quote: Никакие искренние порывы не воспринимаются
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-second-caste-sells-secrets
+  claim_en: The article says a second-caste person working for someone sells the enterprise's resources and secrets, since
+    only money and profit matter to him.
+  claim_ru: Статья говорит, что человек второй касты, работая на кого-то, распродаёт ресурсы предприятия и его секреты, так
+    как важны лишь деньги и прибыль.
+  type: opinion
+  polarity: positive
+  scope_en: Generalisation about a group; no data.
+  scope_ru: Обобщение о группе; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:103
+    quote: он распродает ресурсы предприятия его секреты и прочее
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-second-caste-end-heads-of-companies
+  claim_en: The article says that at the end of their evolution second-caste people become heads of companies, corporations
+    and other financial institutions and build skills for passing to the third caste.
+  claim_ru: Статья говорит, что в конце эволюции люди второй касты становятся главами компаний, корпораций и финансовых институтов
+    и нарабатывают навыки для перехода в третью касту.
+  type: opinion
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:103
+    quote: становятся главами компаний и корпораций
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-skills-lost-on-transition
+  claim_en: The article says that when a person passes from one caste to the next, the skills built in the previous caste
+    lose value in the new caste's field and its laws do not work there.
+  claim_ru: Статья говорит, что при переходе в следующую касту навыки прежней теряют ценность в поле новой, а её законы там
+    не работают.
+  type: opinion
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:105
+    quote: теряют ценность
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-film-velvet-hands
+  claim_en: The article says a clip from the 1979 Italian comedy 'Mani di velluto' posted on the author's Facebook profile
+    best demonstrates the behaviour and perception of the second caste.
+  claim_ru: Статья говорит, что фрагмент итальянской комедии 1979 года «Бархатные ручки», размещённый в профиле автора, лучше
+    всего демонстрирует поведение и восприятие второй касты.
+  type: observation
+  polarity: positive
+  scope_en: A film is used as an illustration, not as evidence.
+  scope_ru: Фильм использован как иллюстрация, а не как свидетельство.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: film-mani-di-velluto-1979
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:105
+    quote: данный фрагмент наилучшим образом демонстрирует поведение и восприятие
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-third-caste-power-value
+  claim_en: The article says the main value of the third caste, the caste of Warriors, is not money but Power, defined as
+    the ability to impose one's will on others even against their resistance.
+  claim_ru: Статья говорит, что главная ценность третьей касты — касты Воинов — не деньги, а Власть, то есть возможность навязать
+    свою волю другим даже вопреки их сопротивлению.
+  type: opinion
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:119
+    quote: основная ценность в этой области не деньги
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative
+  falsifiable_by_ru: нет — нормативное
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-politicians-renounce-business
+  claim_en: 'The article says there is a ritual all over the world: a businessman entering power gives up what he had, re-registering
+    it to affiliated persons or renouncing it, because money no longer works as the main value in the third caste.'
+  claim_ru: 'Статья говорит, что во всём мире существует ритуал: бизнесмен, попав во власть, отказывается от имущества, переписывая
+    его на аффилированных лиц, потому что деньги в третьей касте не главное.'
+  type: observation
+  polarity: positive
+  scope_en: Presented as a worldwide rule; no examples or data.
+  scope_ru: Подано как всемирное правило; примеров и данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:127
+    quote: Попадая во власть, бизнесмен если что то и имел, отказывается от этого
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-merchants-pay-warriors
+  claim_en: The article says merchants (second caste) willingly bring their money to Warriors, who share power for money and
+    help merchants earn.
+  claim_ru: Статья говорит, что купцы (вторая каста) охотно несут деньги Воинам, а те, делясь властью за деньги, помогают
+    купцам зарабатывать.
+  type: opinion
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:127
+    quote: охотно несут свои деньги
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-third-caste-range
+  claim_en: The article says the third caste ranges from the ordinary bandit and hooligan to the president, king and queen,
+    with rules ranging from criminal 'concepts' to international law, and honour, dignity, subordination, responsibility and
+    duty replacing 'money does not smell'.
+  claim_ru: Статья говорит, что третья каста простирается от рядового бандита и хулигана до президента, короля и королевы,
+    с правилами от «понятий» до международных законов, а честь, достоинство, субординация, ответственность и долг заменяют
+    «деньги не пахнут».
+  type: definition
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:127
+    quote: у нас простирается от
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-royal-family-property
+  claim_en: The article says the British royal family tries hard to lead a modest life although it in essence owns all of
+    England and at least another quarter of the world.
+  claim_ru: Статья говорит, что британская королевская семья старается вести скромный образ жизни, хотя по сути ей принадлежит
+    вся Англия и как минимум ещё четверть мира.
+  type: observation
+  polarity: positive
+  scope_en: Unsourced assertion about property; E0.
+  scope_ru: Недокументированное утверждение о собственности; E0.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:135
+    quote: и как минимум ещё четветь мира
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-second-caste-in-power-corporation
+  claim_en: The article says that if the second caste comes to power in a country, the country turns into a corporation or
+    profitable business and begins to fall apart; it contrasts mayors of European capitals commuting by public transport.
+  claim_ru: Статья говорит, что если во главе страны оказывается вторая каста, страна превращается в корпорацию или выгодный
+    бизнес и начинает разваливаться; в пример приведены мэры европейских столиц, ездящие на работу общественным транспортом.
+  type: prediction
+  polarity: positive
+  scope_en: No country, date or indicator is named; the mayors example is unsourced.
+  scope_ru: Ни страна, ни дата, ни показатель не названы; пример с мэрами без источника.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:141
+    quote: страна превращается в корпорацию
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Comparing countries led by business-background and non-business-background leaders on pre-defined indicators
+    of state cohesion over time, with a caste classification made blind to the outcome; no difference would count against
+    the claim.
+  falsifiable_by_ru: Сравнение стран с руководителями из бизнеса и не из бизнеса по заранее заданным показателям устойчивости
+    государства во времени при классификации касты вслепую; отсутствие различий говорило бы против.
+  alternatives_en:
+  - Declines have economic, institutional or external causes unrelated to leaders' background.
+  - '''Second caste'' is assigned after the fact to leaders of failing countries.'
+  alternatives_ru:
+  - Упадок имеет экономические, институциональные или внешние причины, не связанные с происхождением лидеров.
+  - «Вторая каста» присваивается задним числом лидерам неудачных стран.
+  assumptions_en:
+  - Leaders can be classified by caste independently of their results.
+  - Business background alone defines the second caste.
+  assumptions_ru:
+  - Лидеров можно относить к касте независимо от их результатов.
+  - Бизнес-происхождение само определяет вторую касту.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-film-no-country
+  claim_en: The article offers a clip of a dialogue between a hitman 'with principles' and a gas-station merchant from the
+    Hollywood film 'No Country for Old Men' as an example of how the second and third castes interact.
+  claim_ru: Статья приводит фрагмент диалога наёмного убийцы «с принципами» и торговца на бензоколонке из голливудского фильма
+    «Старикам тут не место» как пример взаимодействия второй и третьей каст.
+  type: observation
+  polarity: positive
+  scope_en: A film used as illustration.
+  scope_ru: Фильм использован как иллюстрация.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: film-no-country-for-old-men-caste
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:141
+    quote: я привожу, как пример фрагмент из голивудского художественного фильма
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-fourth-caste-species-leap
+  claim_en: The article says the fourth caste is a very large evolutionary leap and a species-level transition from human
+    to Mage, from human consciousness to scientific and magical consciousness, with the distance between third- and fourth-caste
+    assembly points very large.
+  claim_ru: Статья говорит, что четвёртая каста — очень большой эволюционный скачок и видовой переход от человека к Магу,
+    от человеческого сознания к научному и магическому, а расстояние между точками сборки третьей и четвёртой каст очень велико.
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:153
+    quote: это очень большой эволюционный скачёк и видовой переход от человека к
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Showing that people assigned to the fourth caste do not differ from the third caste in the claimed distance
+    of assembly point, perception or values, or that individuals pass into it without any initiation.
+  falsifiable_by_ru: Показать, что люди четвёртой касты не отличаются от третьей по заявленному расстоянию точки сборки, восприятию
+    или ценностям, либо что переход в неё происходит без посвящения.
+  alternatives_en:
+  - The difference is one of degree (knowledge, interests, education), not a species-level transition.
+  alternatives_ru:
+  - Различие количественное (знания, интересы, образование), а не видовой переход.
+  assumptions_en:
+  - Assembly point position and species-level difference are real and observable; the fourth caste is judged by its own members.
+  assumptions_ru:
+  - Положение точки сборки и видовое различие реальны и наблюдаемы; четвёртую касту оценивают её же представители.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-initiation-required
+  claim_en: The article says that passing into the fourth caste is extremely hard and cannot be done without 'Initiation'
+    by a group of fourth-caste people, so that caste develops as a separate society, evolving like another species by its
+    own laws.
+  claim_ru: Статья говорит, что переход в четвёртую касту крайне труден и невозможен без «Посвящения» группой её представителей,
+    поэтому она развивается как отдельный социум, как другой вид, по своим законам.
+  type: opinion
+  polarity: positive
+  scope_en: The initiators belong to the fourth caste by definition, so the claim cannot be checked from outside.
+  scope_ru: Посвящающие по определению относятся к четвёртой касте, поэтому извне утверждение проверить нельзя.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:153
+    quote: без “Посвящения” группой представителей “Четвёртой касты” не реализуемое
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — normative
+  falsifiable_by_ru: нет — нормативное
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-first-extrasensory-channel
+  claim_en: 'The article says that in the fourth caste the ''first extrasensory channel'' opens: signals from multidimensional
+    subtle worlds, processed by the astral body, are projected onto the brain area for the lowest-frequency aspect, tactile
+    sensation, and a library of sensations and their interpretations builds up.'
+  claim_ru: 'Статья говорит, что в четвёртой касте открывается «первый экстрасенсорный канал»: сигналы из многомерных тонких
+    миров, обработанные астральным телом, накладываются на область мозга, отвечающую за самый низкочастотный аспект — тактильные
+    ощущения, и нарабатывается библиотека ощущений и их интерпретаций.'
+  type: mechanism
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано в собственном голосе статьи.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:157
+    quote: Накладывающий сигналы поступающие из области
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Blind tests in which people described as having this channel must report, from tactile sensations alone,
+    information inaccessible by ordinary senses; at-chance performance under adequate controls would count against the claim.
+  falsifiable_by_ru: Слепые тесты, где люди с таким «каналом» должны по тактильным ощущениям сообщить информацию, недоступную
+    обычным чувствам; результат на уровне случайного при достаточных контролях говорил бы против.
+  alternatives_en:
+  - Tactile impressions are interoceptive or suggestion-driven and carry no external signal.
+  - Reported accuracy comes from cold reading or prior knowledge.
+  alternatives_ru:
+  - Тактильные ощущения интероцептивны или вызваны внушением и не несут внешнего сигнала.
+  - Точность объясняется холодным чтением или заранее известным.
+  assumptions_en:
+  - Subtle worlds and an astral body exist and can carry signals.
+  - The brain region for touch decodes them.
+  assumptions_ru:
+  - Тонкие миры и астральное тело существуют и могут нести сигналы.
+  - Область мозга, отвечающая за осязание, их расшифровывает.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-fourth-caste-awareness-of-death
+  claim_en: The article says that in the fourth caste brain parts responsible for heightened awareness are unlocked, awareness
+    of the finitude of life and the inevitability of death appears, money and power lose their leading role, and thirst for
+    knowledge comes first.
+  claim_ru: Статья говорит, что в четвёртой касте разблокируются части мозга, отвечающие за повышенное осознание, приходит
+    осознание конечности жизни и неизбежности смерти, деньги и власть теряют главенство, на первое место выходит жажда познания.
+  type: opinion
+  polarity: positive
+  scope_en: Brain claim without citation.
+  scope_ru: Утверждение о мозге без ссылки.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:157
+    quote: Полностью теряют главенствующею роль в жизни
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-many-scientists-fourth-caste
+  claim_en: The article says there are many scientists in the fourth caste and that they make discoveries thanks to thirst
+    for knowledge.
+  claim_ru: Статья говорит, что в четвёртой касте много учёных, и они делают открытия благодаря жажде познания.
+  type: opinion
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:157
+    quote: ученых в этой Касте
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-only-knowledge-taken-beyond
+  claim_en: The article says that on 'the other side' other laws apply and money has no force, and only knowledge can be taken
+    along, and only in exceptional cases.
+  claim_ru: Статья говорит, что «на том свете» действуют другие законы и деньги не имеют силы, только знания можно взять с
+    собой, и то в исключительных случаях.
+  type: opinion
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:157
+    quote: только знания можно взять с собой и то в исключительных случаях
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-lower-castes-view-of-higher
+  claim_en: The article says the second caste sees the third as useless robbers and the fourth caste as non-existent, and
+    only the third caste begins to guess that there is something besides Power.
+  claim_ru: Статья говорит, что вторая каста видит в третьей бесполезных грабителей, а четвёртой как будто не существует,
+    и только третья каста начинает догадываться, что есть что-то кроме Власти.
+  type: opinion
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:159
+    quote: начинает догадываться, что есть, что то ещё по мимо
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-flame-temperature-video
+  claim_en: 'The author says that in one of his videos he shows physical-world parameters changing under the consciousness
+    of a fourth-caste person: the temperature of a flame changes during the making of an ''Artifact''. No measurement method,
+    instrument, numbers or controls are given in the text.'
+  claim_ru: 'Автор говорит, что в одном из своих видео показывает, как параметры физического мира меняются под действием сознания
+    представителя четвёртой касты: меняется температура пламени при изготовлении «Артефакта». Метод измерения, прибор, числа
+    и контроли в тексте не приведены.'
+  type: causal
+  polarity: positive
+  scope_en: Reported author observation; the video is not described and is not in the text.
+  scope_ru: Сообщение об наблюдении автора; видео не описано и в тексте его нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: author-flame-video
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:159
+    quote: я показываю, как могут меняться параметры
+    relation: supports
+  - source: author-flame-video
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:161
+    quote: Изменение температуры пламени при изготовлении
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A recorded measurement of the flame temperature with a calibrated instrument and a control run without
+    the fourth-caste person showing no difference; or a measurement showing a change explained by the flame itself.
+  falsifiable_by_ru: Записанное измерение температуры пламени калиброванным прибором и контрольный прогон без человека четвёртой
+    касты, не показывающие различия; либо измерение, где изменение объясняется самим пламенем.
+  alternatives_en:
+  - Ordinary variation in the burning flame or in the camera image/colour rendering during the making of the Artifact.
+  alternatives_ru:
+  - Обычные колебания горящего пламени или цвета на изображении камеры при изготовлении Артефакта.
+  assumptions_en:
+  - The video exists and shows a real temperature change; the fourth-caste status of the person is accepted as given.
+  assumptions_ru:
+  - Видео существует и показывает реальное изменение температуры; принадлежность человека к четвёртой касте принимается как
+    данность.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-tarot-17-border-fourth-caste
+  claim_en: The article says the 17th Major Arcanum of Crowley's deck reflects the border of passage into the fourth caste,
+    and that in the Tree of Sephiroth the '17th system channel' is the border between human society and the society of Magi;
+    see the article 'Society of Magi'.
+  claim_ru: Статья говорит, что 17-й Старший аркан колоды Кроули отражает границу перехода в четвёртую касту, а в Древе Сефирот
+    «17-й системный канал» является границей между человеческим социумом и социумом Магов; подробнее — в статье «Социум Магов».
+  type: hypothesis
+  polarity: positive
+  scope_en: Teaching of the author; no data or citation.
+  scope_ru: Учение автора; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: sephiroth-tree-17th-channel
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:171
+    quote: является границей разделяющей
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type hypothesis makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-interview-series
+  claim_en: The article embeds a full cycle of eleven interview parts between an 'international psychologist and gopnologist'
+    and the author on castes; the text carries only the part captions, not the content.
+  claim_ru: Статья содержит полный цикл из одиннадцати частей интервью «международного психолога и гопнолога» с автором о
+    кастах; в тексте только подписи частей, содержания нет.
+  type: observation
+  polarity: positive
+  scope_en: Content of the interviews is not in the text.
+  scope_ru: Содержания интервью в тексте нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: caste-interview-series
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:175
+    quote: Ниже расположен полный цикл интервью с международным психологом и гопнологом
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-caste-compatibility-frequency-beating
+  claim_en: The article says that the castes of both partners need to be determined to avoid a 'beating of frequencies' that
+    destroys a relationship or a marriage.
+  claim_ru: Статья говорит, что касты обоих партнёров нужно определять, чтобы избежать «биения частот», разрушающего отношения
+    и семейный союз.
+  type: prediction
+  polarity: positive
+  scope_en: No data on relationships; the physical meaning of 'beating of frequencies' is not defined.
+  scope_ru: Данных об отношениях нет; физический смысл «биения частот» не определён.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:205
+    quote: в воизбежания возникновения биения частот и разрушения таких отношений и такого союза
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-caste-know-your-caste-service
+  claim_en: The article advertises the author's service 'Know your caste' for determining one's caste, for example for a Tarot
+    layout on destiny or to analyse relationships.
+  claim_ru: Статья рекламирует услугу автора «Знай свою касту» по определению своей касты, например для расклада Таро на предназначение
+    или анализа отношений.
+  type: observation
+  polarity: positive
+  scope_en: Promotional; price not in the text.
+  scope_ru: Рекламный фрагмент; цены в тексте нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: asrp-art-know-caste
+    locator: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:205
+    quote: имеет смысл воспользоватся услугой
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312

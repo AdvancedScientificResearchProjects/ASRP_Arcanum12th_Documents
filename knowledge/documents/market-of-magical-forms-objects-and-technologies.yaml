@@ -1,0 +1,154 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-market-of-magical-forms-objects-and-technologies
+  title_en: Market of Magical forms, objects, and technologies (Closed Market of Artifacts — fragment of the course "Artifacts")
+  title_ru: Рынок магических форм, объектов и технологий (Закрытый рынок Артефактов — фрагмент курса «Артефакты»)
+  genre: course-fragment
+  topic: magic-and-artifacts
+  author_en: Lord Denis Banchenko
+  series: null
+  thesis_en: 'A closed three-level "Market of Magic" exists beside ordinary society: level one sells cheap enchanted objects
+    and Artifacts to the uninitiated, level two is a closed elite market of Healer and Alchemist Mages, level three trades
+    with Extraterrestrial and Higher Civilizations; thought-forms and spells are its goods, priced by complexity, and the
+    author says completing his seven basic courses gives a chance of access to the second level.'
+  thesis_ru: 'Рядом с обычным обществом существует закрытый трёхуровневый «Рынок Магии»: на первом уровне непосвящённым продают
+    недорогие заговорённые предметы и Артефакты, второй — закрытый рынок элиты Магов-Целителей и Алхимиков, третий торгует
+    с Внеземными и Высшими Цивилизациями; товары — мыслеформы и заклинания с ценой по сложности, а прохождение семи базовых
+    курсов автора, по его словам, даёт шанс доступа ко второму уровню.'
+  rests_on:
+  - finding: f-market-closed-market-of-magic-exists
+    relation: supports
+  - finding: f-market-three-levels
+    relation: supports
+  - finding: f-market-artifacts-needed-to-raise-assembly-point
+    relation: supports
+  - finding: f-market-level1-price-range
+    relation: supports
+  - finding: f-market-unregulated-service-market-unverifiable
+    relation: qualifies
+  - finding: f-market-level2-closed-and-priced
+    relation: supports
+  - finding: f-market-level2-elite
+    relation: supports
+  - finding: f-market-level3-trade-with-extraterrestrials
+    relation: supports
+  - finding: f-market-level3-payment-in-art-and-organs
+    relation: supports
+  - finding: f-market-thought-forms-raw-material-for-spells
+    relation: supports
+  - finding: f-market-access-to-level2-via-seven-courses
+    relation: supports
+  source_base_en: Teaching in the author's voice, built on a textbook market definition (McConnell and Brue), Wikipedia pages
+    for places and organisations in captions, two 2017 news items on Russian bills, the Tarot and Egyptian scarab traditions,
+    Castaneda, and the author's own articles and courses. The three levels, prices, payment forms and the Earth Elite are
+    the author's own account; no market data or witnesses are given. The text itself says the quality of magical services
+    is hard or impossible to verify and that only a Wizard can tell enchanted from plain.
+  source_base_ru: Учение от лица автора, построенное на учебном определении рынка (Макконнелл и Брю), страницах Википедии
+    о местах и организациях в подписях, двух новостях 2017 года о российских законопроектах, традициях Таро и египетского
+    скарабея, Кастанеде и собственных статьях и курсах автора. Три уровня, цены, формы оплаты и Элита Земли — собственный
+    рассказ автора; рыночных данных и свидетелей нет. Сам текст говорит, что качество магических услуг трудно или невозможно
+    проверить и что заговорённое от простого отличит только Маг.
+  shielding_en: The text says only a Wizard can tell an enchanted object from a plain one and that the quality of magical
+    services is impossible or very difficult to verify.
+  shielding_ru: Текст говорит, что заговорённый предмет от простого отличит только Маг и что качество магических услуг невозможно
+    или очень трудно проверить.
+  links_internal:
+  - document: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment
+    relation: cites
+    note_en: Another fragment of the course 'Artifacts'; linked at lines 132 and 136 for the Gei and Artifacts materials.
+    evidence: content.en.md:136
+    note_ru: Другой фрагмент курса «Артефакты»; дана ссылка в строках 132 и 136 для материалов о Гее и Артефактах.
+  - document: documents/the-society-of-magi-a-fragment-of-the-artifacts-course
+    relation: related
+    note_en: Another fragment of the 'Artifacts' course by the same author; no textual link.
+    evidence: thematic
+    note_ru: Другой фрагмент курса «Артефакты» того же автора; прямой ссылки в тексте нет.
+  - document: documents/know-your-caste
+    relation: cites
+    note_en: Linked for defining one's caste (line 126); know-your-caste in turn cites this article.
+    evidence: content.en.md:126
+    note_ru: Дана ссылка для определения своей касты (строка 126); know-your-caste в свою очередь ссылается на эту статью.
+  - document: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-
+    relation: cites
+    note_en: Linked for Gei and systemic channels (line 134).
+    evidence: content.en.md:134
+    note_ru: Дана ссылка для понятий Геи и системных каналов (строка 134).
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one
+    relation: cites
+    note_en: Linked for the Arecibo and "Peace, Work, Lenin" signals (line 166); part two at line 168.
+    evidence: content.en.md:166
+    note_ru: Дана ссылка для сигналов «Аресибо» и «Мир, Труд, Ленин» (строка 166); часть вторая в строке 168.
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two
+    relation: cites
+    note_en: Linked at line 168 for the same independent-contact stories.
+    evidence: content.en.md:168
+    note_ru: Дана ссылка в строке 168 для тех же историй о самостоятельном контакте.
+  - document: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped
+    relation: cites
+    note_en: Linked at line 240 for the "Substitution" form.
+    evidence: content.en.md:240
+    note_ru: Дана ссылка в строке 240 для формы «Подмена».
+  links_research:
+  - target: hyperbolic-daat-crystal:t-main
+    relation: same_topic
+    strength: thematic
+    note_en: 'The article names the crystal "DAAT Ver. 2.0", grown with a "Magic Machine" from crystals bought at Mount Shasta,
+      as a level-one Artifact. The study tests a DAAT crystal grown under the hyperbolic emitter and worn at a neuroendocrine
+      centre. The article does not cite the study and gives no data; whether the two crystals are the same object is not stated.
+      Strength lowered to thematic: the article names the crystal but not the study.'
+    finding: f-market-daat-ver2-crystal-example
+    note_ru: 'Статья называет кристалл «DAAT Ver. 2.0», выращенный в «Магической Машине» из кристаллов, купленных на горе
+      Шаста, как Артефакт первого уровня. Исследование проверяет кристалл DAAT, выращенный под гиперболическим излучателем
+      и носимый на нейроэндокринном центре. Статья на исследование не ссылается и данных не даёт; тот же ли это объект, не
+      сказано. Связь снижена до тематической: статья называет кристалл, но не исследование.'
+  - target: hyperbolic-daat-crystal:p-5-centre-to-assembly-point
+    relation: same_topic
+    strength: thematic
+    note_en: The article says Artifacts and Machines fix the Assembly Point at a higher position and that Mages' Assembly
+      Point lies between Anahata and Manipura. The study's chain link 5 relates a neuroendocrine centre to the assembly point.
+      No test or measurement is shown in the article.
+    finding: f-market-artifacts-needed-to-raise-assembly-point
+    note_ru: Статья говорит, что Артефакты и Машины фиксируют Точку Сборки выше и что Точка Сборки магов лежит между Анахатой
+      и Манипурой. Звено 5 цепочки исследования связывает нейроэндокринный центр с точкой сборки. Статья не показывает ни
+      теста, ни измерения.
+  links_other_hubs:
+  - target: 'course: seven basic courses of the author (Fundamentals of Extrasensory Perception … Magical Technologies and
+      Machines)'
+    relation: promotes
+    note_en: Line 290; access to level two is tied to completing them.
+    note_ru: Строка 290; доступ ко второму уровню связан с их прохождением.
+  - target: 'Facebook shop: individual amulets with a programme'
+    relation: promotes
+    note_en: Line 88.
+    note_ru: Строка 88.
+  - target: 'auction: crystals DAAT / DAAT Ver. 2.0 among course students (Facebook)'
+    relation: promotes
+    note_en: Lines 144-146.
+    note_ru: Строки 144–146.
+  open_questions_en:
+  - 'Money items: prices in pounds at lines 86, 90, 148, 184, 210, 250 and the auction at 144-146 are commercial offers; route
+    to the owner before any outside use.'
+  - Named organisations (EG&G, IBM, Los Alamos National Laboratory, CERN) are called participants of the third level (lines
+    180-200) with no evidence; legal and reputational sensitivity.
+  - Statements about trade in human organs and people (line 192) and about politicians shooting down craft (line 164) are
+    made without sources.
+  - Is the DAAT Ver. 2.0 crystal the same object as the DAAT crystal of the ASRP research study? The text does not say.
+  - Lines 142 and 138 label the same section "second level" and "first Magic Market"; headings seem inconsistent with the
+    text (level two at line 148).
+  - The Gei channel numbers (13, 15, 17, 19, 20, 21, 22) are used as given; which channel means what is defined in other articles.
+  - Three findings failed verification (see verify record); their claims need a narrower rewrite by a writer, not by the verifier.
+  path: documents/market-of-magical-forms-objects-and-technologies
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+  author_ru: Лорд Денис Банченко
+  open_questions_ru:
+  - 'Денежные позиции: цены в фунтах в строках 86, 90, 148, 184, 210, 250 и аукцион в 144–146 — коммерческие предложения;
+    до внешнего использования передать владельцу.'
+  - Названные организации (EG&G, IBM, Лос-Аламосская национальная лаборатория, ЦЕРН) названы участниками третьего уровня (строки
+    180–200) без доказательств; юридическая и репутационная чувствительность.
+  - Утверждения о торговле органами и людьми (строка 192) и о сбивании аппаратов политиками (строка 164) сделаны без источников.
+  - Тот же ли кристалл DAAT Ver. 2.0 и кристалл DAAT из исследования ASRP? Текст не говорит.
+  - Строки 142 и 138 называют один раздел «вторым уровнем» и «первым Магическим рынком»; заголовки, похоже, не согласуются
+    с текстом (второй уровень в строке 148).
+  - Номера каналов Геи (13, 15, 17, 19, 20, 21, 22) приняты как даны; что означает каждый канал, определено в других статьях.
+  - Три находки не прошли проверку (см. запись verify); их формулировки должен сузить писатель, а не верификатор.

@@ -1,0 +1,1368 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-ans-ctrl-science-said-impossible
+  claim_en: The article says modern academic science assured everyone that the vegetative (autonomic) nervous system and the
+    immune system cannot be influenced voluntarily by consciousness and function regardless of the state of consciousness
+    or direction of attention.
+  claim_ru: Статья говорит, что современная академическая наука уверяла всех, будто вегетативную нервную систему и иммунную
+    систему нельзя произвольно менять сознанием и что они работают независимо от состояния сознания и направления внимания.
+  type: opinion
+  polarity: positive
+  scope_en: Polemical characterisation of 'academic science'; no source for the alleged consensus.
+  scope_ru: Полемическая характеристика «академической науки»; источника для приписываемого консенсуса нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:5
+    quote: foaming at the mouth, and disagreeing with religious vegetation, assured us all that the
+    relation: supports
+  - source: self
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:5
+    quote: functioning regardless of the
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-kox-pnas-refutes
+  claim_en: The article says a PNAS study by Kox, van Eijk, Zwaag, van den Wildenberg, Sweep, van der Hoeven and Pickkers,
+    titled 'Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response in humans',
+    showed that the claim of involuntary-only control is not the case at all.
+  claim_ru: Статья говорит, что исследование в PNAS (Кокс, ван Эйк, Цваг, ван ден Вильденберг, Свип, ван дер Хувен, Пиккерс)
+    «Произвольная активация симпатической нервной системы и ослабление врождённого иммунного ответа у человека» показало,
+    что утверждение о невозможности произвольного влияния совсем неверно.
+  type: review-statement
+  polarity: positive
+  scope_en: Retold from the article; the paper was not opened in this run.
+  scope_ru: Пересказ статьи; саму работу в этом прогоне не открывали.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kox-2014-pnas
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:5
+    quote: showed that this is
+    relation: supports
+  - source: kox-2014-pnas
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:5
+    quote: conducted by a group of scientists
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The record is wrong if the Kox et al. PNAS paper does not claim voluntary influence on the sympathetic
+    and innate immune response (e.g. its authors state the effect is not voluntary or not shown).
+  falsifiable_by_ru: Запись неверна, если статья Kox и др. в PNAS не утверждает произвольного влияния на симпатическую и врождённую
+    иммунную реакцию (например, авторы заявляют, что эффект не произвольный или не показан).
+  alternatives_en:
+  - The paper shows a trained-breathing and cold effect on adrenaline and cytokines, not a general 'control of the autonomic
+    nervous system by consciousness'.
+  alternatives_ru:
+  - 'Свободное прочтение: работа показала эффект тренированных методов, а не общий контроль сознанием.'
+  assumptions_en:
+  - The article's retelling matches the paper (the paper was not opened).
+  assumptions_ru:
+  - Пересказ статьи совпадает с работой (работа не открывалась).
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-kox-adrenaline-cytokines
+  claim_en: Per the article, healthy volunteers who practised the methods learnt in a short training programme (Wim Hof's)
+    showed a significant rise in adrenaline release, more anti-inflammatory mediators, and a weaker pro-inflammatory cytokine
+    response to intravenous bacterial endotoxin.
+  claim_ru: По статье, здоровые добровольцы, практиковавшие методы краткой программы обучения (Вима Хофа), показали значимый
+    рост выброса адреналина, больше противовоспалительных медиаторов и более слабый провоспалительный цитокиновый ответ на
+    внутривенно введённый бактериальный эндотоксин.
+  type: observation
+  polarity: positive
+  scope_en: Trained healthy volunteers; sample size and control arm not given in the article.
+  scope_ru: Обученные здоровые добровольцы; размер выборки и контроль в статье не указаны.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kox-2014-pnas
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:17
+    quote: Healthy volunteers practicing the studied methods showed a significant increase in the release of
+    relation: supports
+  - source: kox-2014-pnas
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:17
+    quote: practicing methods studied in a short-term training program
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The record is wrong if the paper reports no rise in adrenaline, no anti-inflammatory mediator increase
+    or no attenuated cytokine response to endotoxin in trained volunteers.
+  falsifiable_by_ru: Запись неверна, если в работе не сообщается о росте адреналина, росте противовоспалительных медиаторов
+    или ослаблении цитокинового ответа на эндотоксин у обученных добровольцев.
+  alternatives_en:
+  - The effects may reflect the breathing manoeuvre itself rather than the whole training programme.
+  alternatives_ru:
+  - Эффекты могут отражать сам дыхательный приём, а не всю программу обучения.
+  assumptions_en:
+  - The article's retelling matches the paper (not opened); volunteers were trained.
+  assumptions_ru:
+  - Пересказ статьи совпадает с работой (не открывалась); добровольцы были обучены.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-hof-method-from-training
+  claim_en: The article names Wim Hof's methods as what the volunteers were trained in, and says Hof himself attributes his
+    cold tolerance to years of practice including meditation, prolonged exposure to cold and hyperventilation.
+  claim_ru: 'Статья называет методы Вима Хофа тем, чему обучали добровольцев, и говорит, что сам Хоф объясняет свою устойчивость
+    к холоду годами практик: медитацией, длительным пребыванием на холоде и гипервентиляцией.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: hof-method
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:17
+    quote: Wim Hof's
+    relation: supports
+  - source: hof-method
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:47
+    quote: this was achieved through years of practices, including
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Merges two statements from different lines (line 17: volunteers trained in Wim Hof''s methods; line 47: Hof''s
+      own attribution of his tolerance to years of practice); the quote ''Wim Hof''s'' alone does not state the claim and
+      Hof''s own attribution is a separate speaker statement.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-muzik-cold-brain-glucose
+  claim_en: The article says American scientists found that avoiding hypothermia in very low temperatures is due to higher
+    activity in brain areas for pain perception and control and to higher glucose uptake by the intercostal muscle, in a study
+    with Wim Hof reported in NeuroImage.
+  claim_ru: 'Статья говорит, что американские учёные нашли: способность не переохлаждаться при очень низких температурах связана
+    с повышенной активностью областей мозга, отвечающих за восприятие и контроль боли, и с повышенным поглощением глюкозы
+    межрёберной мышцей; исследование с участием Вима Хофа опубликовано в NeuroImage.'
+  type: observation
+  polarity: positive
+  scope_en: One named subject (Hof) compared with 20 controls, per the article.
+  scope_ru: Один названный испытуемый (Хоф) в сравнении с 20 контрольными, по статье.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: muzik-2018-neuroimage
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:23
+    quote: this ability is due, on the one hand, to increased activity in certain areas of the brain involved in the perception
+      and control of
+    relation: supports
+  - source: muzik-2018-neuroimage
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:23
+    quote: was conducted with the participation of the Dutchman
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The record is wrong if the NeuroImage paper does not report higher activity in pain-related brain areas
+    and higher intercostal-muscle glucose uptake in Hof during cold exposure.
+  falsifiable_by_ru: Запись неверна, если в статье NeuroImage нет сообщения о повышенной активности болевых зон мозга и повышенном
+    захвате глюкозы межрёберными мышцами у Хофа при охлаждении.
+  alternatives_en:
+  - 'One subject: a Hof-specific trait or adaptation rather than a trainable skill.'
+  alternatives_ru:
+  - 'Один испытуемый: особенность или адаптация Хофа, а не обучаемый навык.'
+  assumptions_en:
+  - The article's retelling matches the paper (not opened).
+  assumptions_ru:
+  - Пересказ статьи совпадает с работой (не открывалась).
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-muzik-design
+  claim_en: 'The article describes the Wayne State study design: Hof wore a suit with water tubes that cooled him to mild
+    hypothermia, during fMRI and PET scans with two radioactive tracers (11C-hydroxyephedrine for sympathetic function, 18F-fluorodeoxyglucose
+    for glucose uptake), and his data were compared with 20 control participants who underwent the same scans.'
+  claim_ru: 'Статья описывает схему исследования Wayne State: Хоф в костюме с водяными трубками, охлаждавшем его до лёгкой
+    гипотермии, во время фМРТ и ПЭТ с двумя радиоактивными индикаторами (11C-гидроксиэфедрин для функции симпатической системы,
+    18F-фтордезоксиглюкоза для захвата глюкозы); данные сравнивали с 20 участниками контрольной группы с теми же сканированиями.'
+  type: method
+  polarity: positive
+  scope_en: Single expert subject versus 20 controls.
+  scope_ru: Один эксперт-испытуемый против 20 контролей.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: muzik-2018-neuroimage
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:47
+    quote: 11C-hydroxyephedrine
+    relation: supports
+  - source: muzik-2018-neuroimage
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:47
+    quote: 20 participants in the control group
+    relation: supports
+  - source: muzik-2018-neuroimage
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:47
+    quote: they dressed
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-muzik-pag-insula
+  claim_en: The article reports that under cold exposure Hof's brain showed more activation of the periventricular grey matter
+    (pain regulation) and the insular cortex (sensory information).
+  claim_ru: Статья сообщает, что при холоде у Хофа сильнее активировались околожелудочковое серое вещество (регуляция боли)
+    и островковая кора (сенсорная информация).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: muzik-2018-neuroimage
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:53
+    quote: shows increased activation of the
+    relation: supports
+  - source: muzik-2018-neuroimage
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:53
+    quote: an area of the brain covering, which is involved in pain sensitivity regulation, and the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-muzik-bat-intercostal-glucose
+  claim_en: The article says increased glucose uptake was noted in brown adipose tissue and in Hof, and that intentional hyperventilation
+    improves sympathetic function and glucose uptake by the intercostal muscles, enhancing pulmonary circulation and removing
+    the negative effects of hypothermia.
+  claim_ru: Статья говорит, что отмечено повышенное поглощение глюкозы бурой жировой тканью и у Хофа, а намеренная гипервентиляция
+    улучшает работу симпатической системы и поглощение глюкозы межрёберными мышцами, усиливает кровообращение малого круга
+    и устраняет негативные последствия гипотермии.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: muzik-2018-neuroimage
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:59
+    quote: In addition, scientists have noted increased glucose uptake by
+    relation: supports
+  - source: muzik-2018-neuroimage
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:59
+    quote: leads to improved function of the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-hof-2014-hyperventilation
+  claim_en: The article says the 2014 study by 'American scientists' showed that Hof, through hyperventilation, raises heart
+    rate and adrenaline and so prevents hypothermia. The same study is elsewhere in the article given a Dutch address (Radboud
+    University Medical Centre, Nijmegen), so 'American' conflicts with the article's own citation.
+  claim_ru: 'Статья говорит, что исследование 2014 года «американских учёных» показало: Хоф за счёт гипервентиляции повышает
+    пульс и адреналин и тем предотвращает гипотермию. В той же статье это исследование приведено с нидерландским адресом (Radboud
+    University Medical Centre, Неймеген), так что «американских» противоречит собственной ссылке статьи.'
+  type: observation
+  polarity: positive
+  scope_en: Internal inconsistency in who ran the PNAS study; not resolved against the paper.
+  scope_ru: Внутреннее противоречие в том, кто выполнил исследование PNAS; с самой работой не сверено.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kox-2014-pnas
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:47
+    quote: by American scientists mentioned above
+    relation: supports
+  - source: kox-2014-pnas
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:9
+    quote: Radboud University Medical Centre, Geert Grooteplein 10, 6500 HB, Nijmegen, The Netherlands
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Merges the article's retelling (2014 study shows Hof raises heart rate and adrenaline via hyperventilation) with
+      the verifier-visible internal inconsistency (American vs Dutch address); the first quote does not state the retelling
+      and the inconsistency must be its own internal-inconsistency finding.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-thermo-thresholds
+  claim_en: 'The article gives generic physiology: cooling begins at about 35 degrees Celsius (shivering, numbness, skin colour
+    change), below 30 degrees it is critically dangerous (slower heart rate, falling blood pressure, loss of consciousness,
+    high chance of death).'
+  claim_ru: 'Статья даёт общую физиологию: охлаждение начинается примерно при 35 градусах Цельсия (дрожь, онемение, изменение
+    цвета кожи), ниже 30 градусов критически опасно (замедление пульса, падение давления, потеря сознания, высокая вероятность
+    смерти).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-hypothermia
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:41
+    quote: For humans, the threshold for the onset of body cooling is approximately
+    relation: supports
+  - source: wikipedia-hypothermia
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:41
+    quote: becomes
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-cold-water-times
+  claim_en: The article says in water at about 10 degrees acute hypothermia and then death can occur within an hour, and near
+    freezing within 15 minutes, yet some people can stay in very cold water for hours without significant consequences.
+  claim_ru: Статья говорит, что в воде около 10 градусов острая гипотермия и затем смерть возможны в течение часа, а при близкой
+    к нулю температуре за 15 минут, однако некоторые люди могут часами находиться в очень холодной воде без существенных последствий.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-hypothermia
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:47
+    quote: when in water with a temperature of about 10 degrees, acute hypothermia (and then death) can occur within an hour
+    relation: supports
+  - source: wikipedia-hypothermia
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:47
+    quote: they can stay in very cold water for several hours without any significant consequences for the body
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-hof-feats
+  claim_en: The article says Wim Hof, 58, can spend over an hour in icy water and in 2008 climbed Mount Everest in shorts.
+  claim_ru: Статья говорит, что 58-летний Вим Хоф может провести больше часа в ледяной воде, а в 2008 году взошёл на Эверест
+    в шортах.
+  type: observation
+  polarity: positive
+  scope_en: Biographical claims, not checked here; no primary record cited beyond a Wikipedia link.
+  scope_ru: Биографические утверждения, здесь не проверялись; кроме ссылки на Википедию первичных записей нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-wim-hof
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:47
+    quote: he can spend over an hour in icy water
+    relation: supports
+  - source: wikipedia-wim-hof
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:47
+    quote: climbed Mount Everest
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-central-not-peripheral
+  claim_en: The article says the authors of the cold study concluded that such extreme thermoregulation is controlled not
+    by peripheral mechanisms of the body but by the autonomic and central nervous systems.
+  claim_ru: 'Статья говорит, что авторы исследования холода заключили: такая экстремальная терморегуляция управляется не периферическими
+    механизмами тела, а вегетативной и центральной нервной системой.'
+  type: review-statement
+  polarity: positive
+  scope_en: Conclusion attributed to the authors; the article does not say the authors speak of consciousness.
+  scope_ru: Вывод приписан авторам; статья не говорит, что авторы упоминают сознание.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: muzik-2018-neuroimage
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:65
+    quote: that such extreme thermoregulation is controlled by
+    relation: supports
+  - source: muzik-2018-neuroimage
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:65
+    quote: of the body, but the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The record is wrong if the paper's authors do not conclude that the thermoregulation is controlled by
+    the autonomic and central nervous systems rather than peripheral mechanisms.
+  falsifiable_by_ru: Запись неверна, если авторы работы не делают вывода, что терморегуляция управляется вегетативной и центральной
+    нервной системами, а не периферическими механизмами.
+  alternatives_en:
+  - The authors' wording may be weaker than the article's retelling.
+  alternatives_ru:
+  - Формулировка авторов может быть слабее пересказа статьи.
+  assumptions_en:
+  - The article quotes the authors' conclusion faithfully (paper not opened).
+  assumptions_ru:
+  - Статья верно передаёт вывод авторов (работа не открывалась).
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-ans-becomes-controllable
+  claim_en: 'The article''s central step: the cold study is ''a direct indication'' that the autonomic nervous system can
+    under certain conditions be subject to consciousness and become a controlled rather than autonomous nervous system.'
+  claim_ru: 'Центральный шаг статьи: исследование холода — «прямое указание», что вегетативная нервная система при определённых
+    условиях может подчиняться сознанию и становиться не автономной, а управляемой.'
+  type: causal
+  polarity: positive
+  scope_en: Inference from one expert subject; the retold paper concludes central, not conscious, control.
+  scope_ru: Вывод из одного эксперта; пересказанная работа говорит о центральном, а не сознательном контроле.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: muzik-2018-neuroimage
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:65
+    quote: This is a direct indication that the
+    relation: supports
+  - source: muzik-2018-neuroimage
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:65
+    quote: belongs, under certain conditions can be subject to
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A controlled study in which trained participants show the same physiological response with and without
+    voluntary intent (or while distracted) would show the step from 'central-nervous control' to 'consciousness controls the
+    autonomic system' unsupported; or the studies' own authors stating that their results do not indicate conscious control.
+  falsifiable_by_ru: Контролируемое исследование, где обученные участники дают тот же физиологический ответ с намерением и
+    без него (или при отвлечении), показало бы, что шаг от «управления центральной нервной системой» к «сознание управляет
+    вегетативной системой» не подтверждён; либо прямое заявление авторов исследований, что их результаты не указывают на сознательный
+    контроль.
+  alternatives_en:
+  - The effect comes from trained breathing and cold adaptation (a conditioned physiological reflex) without any conscious
+    control of the autonomic system.
+  - Central nervous control (as the retold authors state) is not the same as conscious, voluntary control.
+  - One trained subject (Hof) and small trained groups do not generalise.
+  alternatives_ru:
+  - Эффект даёт тренированное дыхание и адаптация к холоду (условный физиологический рефлекс) без сознательного управления
+    вегетативной системой.
+  - Управление центральной нервной системой (как пишут пересказанные авторы) — не то же самое, что сознательное произвольное
+    управление.
+  - Один тренированный испытуемый (Хоф) и малые обученные группы не обобщаются.
+  assumptions_en:
+  - Their sources (Kox 2014, Muzik 2018) say what the article retells.
+  - Training effects equal 'voluntary' control of an autonomic function.
+  - The article's reading of 'central nervous system' as 'consciousness' is valid.
+  assumptions_ru:
+  - Источники (Kox 2014, Muzik 2018) говорят то, что пересказывает статья.
+  - Эффект тренировки равен «произвольному» управлению вегетативной функцией.
+  - Прочтение статьёй «центральной нервной системы» как «сознания» допустимо.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-pineal-in-ans
+  claim_en: The article states that the autonomic nervous system includes the pineal gland.
+  claim_ru: Статья утверждает, что к вегетативной нервной системе относится шишковидная железа (эпифиз).
+  type: definition
+  polarity: positive
+  scope_en: Anatomical classification stated without a source; the pineal gland is usually classed as an endocrine structure,
+    not part of the ANS (not checked here).
+  scope_ru: Анатомическая классификация без источника; эпифиз обычно относят к эндокринным структурам, а не к ВНС (здесь не
+    проверялось).
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:65
+    quote: belongs, under certain conditions can be subject to
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-hof-practice-changed-physiology
+  claim_en: The article says years of breathing practice and cold training helped Hof influence his own consciousness and
+    thereby his physiology.
+  claim_ru: Статья говорит, что годы дыхательных практик и закалки помогли Хофу влиять на собственное сознание и через него
+    на физиологию.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:65
+    quote: years of breathing practices, as well as training in cold atmospheres, have helped
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-ivanov-experiments-ww2
+  claim_en: The article says that during the German occupation of Krasny Sulin the Germans, hearing of Porfiry Ivanov's abilities,
+    conducted a series of cruel scientific experiments on his tolerance of cold.
+  claim_ru: Статья говорит, что во время немецкой оккупации Красного Сулина немцы, услышав о способностях Порфирия Иванова,
+    провели серию жестоких научных экспериментов над его переносимостью холода.
+  type: observation
+  polarity: positive
+  scope_en: No report of the experiments is cited beyond Wikipedia links.
+  scope_ru: Отчётов об экспериментах, кроме ссылок на Википедию, нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-ivanov
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:69
+    quote: the Germans conducted a series of cruel scientific experiments on him regarding the human body's cold and low temperature
+      tolerance
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-ivanov-way-of-life
+  claim_en: The article describes Ivanov as giving up clothing and shoes, going barefoot in shorts all year from about age
+    35, using cold-water ablutions and fasting, and concluding on 25 April 1933 that illness and death come from humans' detachment
+    from nature, which began a 50-year personal experiment.
+  claim_ru: Статья описывает, как Иванов примерно с 35 лет отказался от одежды и обуви, ходил круглый год босиком в трусах,
+    обливался холодной водой, голодал, и 25 апреля 1933 года пришёл к выводу, что болезни и смерть происходят от отрыва человека
+    от природы; это стало началом 50-летнего личного эксперимента.
+  type: observation
+  polarity: positive
+  scope_en: Based on Ivanov's own records as the article says; the health claim is his doctrine, not a tested result.
+  scope_ru: Со слов записей самого Иванова, как говорит статья; тезис о здоровье — его учение, а не проверенный результат.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-ivanov
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:69
+    quote: gradually gave up clothing and shoes until he was barefoot all year round, wearing only
+    relation: supports
+  - source: wikipedia-ivanov
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:69
+    quote: lies in the detachment of humans from nature
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Bundles several separate statements (barefoot from age 35, cold ablutions, fasting, the 1933 conclusion, the 50-year
+      experiment); the two quotes cover only part of the claim, nothing in them states fasting or ablutions or the 50-year
+      experiment. Also typed personal-account though it retells a biography.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-two-cases-one-essence
+  claim_en: 'The article generalises from Hof and Ivanov, ''different people, different destinies, different times, different
+    countries and regimes, but one essence'': consciousness is capable of controlling the autonomic nervous system.'
+  claim_ru: 'Статья обобщает случаи Хофа и Иванова: «разные люди, разные судьбы, разные времена, страны и режимы, но одна
+    суть» — сознание способно управлять вегетативной нервной системой.'
+  type: causal
+  polarity: positive
+  scope_en: Two individual cases, one with a controlled brain-imaging study and one with press and biographical sources.
+  scope_ru: 'Два отдельных случая: один с контролируемым нейровизуальным исследованием, второй с прессой и биографическими
+    источниками.'
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:87
+    quote: Such different people, different destinies, different times, different countries and regimes, but one essence,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A case of a person with the same documented practices and no measurable autonomic or thermoregulatory
+    change, or an account of Ivanov and Hof that explains their tolerance by non-conscious factors (brown fat, adaptation),
+    would show the generalisation unsupported.
+  falsifiable_by_ru: Случай человека с теми же документированными практиками без измеримых вегетативных или терморегуляторных
+    изменений, либо объяснение устойчивости Иванова и Хофа без участия сознания (бурый жир, адаптация) показало бы, что обобщение
+    не подтверждено.
+  alternatives_en:
+  - Cold tolerance is explained by physiological adaptation (brown fat, habituation) rather than consciousness.
+  - Two cases are anecdotal; one of them (Ivanov) rests on a biography, not on measurements.
+  alternatives_ru:
+  - Устойчивость к холоду объясняется физиологической адаптацией (бурый жир, привыкание), а не сознанием.
+  - Два случая анекдотичны; один из них (Иванов) опирается на биографию, а не на измерения.
+  assumptions_en:
+  - Both cases are accurately reported.
+  - Similar outcomes imply a common cause ('one essence').
+  - '''Consciousness'' controlling the autonomic system is a testable, meaningful cause.'
+  assumptions_ru:
+  - Оба случая переданы верно.
+  - Сходный исход означает общую причину («одна суть»).
+  - «Сознание» как причина управления вегетативной системой — проверяемая и осмысленная причина.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-no-default-access-to-reptilian
+  claim_en: The article states that in the default mode of brain function the neocortex has no access to the reptilian brain,
+    and that the keys to access the autonomic nervous system and the reptilian brain from the central nervous system are electrochemical.
+  claim_ru: Статья утверждает, что в обычном режиме работы мозга у неокортекса нет доступа к рептильному мозгу, а ключи доступа
+    к вегетативной нервной системе и рептильному мозгу из центральной нервной системы имеют электрохимическую природу.
+  type: mechanism
+  polarity: positive
+  scope_en: Relies on the triune-brain model, which the article does not name; two linked sources are not described.
+  scope_ru: Опирается на модель «триединого мозга», которую статья не называет; две приведённые ссылки не описаны.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: triune-brain-model
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:93
+    quote: That is, at the beginning, in the default mode of brain function, there is no access to the reptilian brain in
+      the
+    relation: supports
+  - source: elibrary-23817616
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:93
+    quote: The keys to access the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Imaging or neurophysiological evidence of direct neocortical access to brainstem autonomic centres in
+    untrained people in the default state, or evidence against a 'reptilian brain' layer as an access barrier, would show
+    the claim wrong.
+  falsifiable_by_ru: Данные визуализации или нейрофизиологии о прямом доступе неокортекса к стволовым вегетативным центрам
+    у неподготовленных людей в обычном состоянии, либо свидетельства против «рептильного мозга» как барьера доступа, показали
+    бы, что утверждение неверно.
+  alternatives_en:
+  - The triune-brain model is outdated in neuroscience; cortical-brainstem connections exist in the default state.
+  - Voluntary influence on autonomic function (e.g. via breathing) uses ordinary pathways, not a locked 'access'.
+  alternatives_ru:
+  - Модель триединого мозга устарела в нейронауке; связи коры со стволом существуют и в обычном состоянии.
+  - Произвольное влияние на вегетативные функции (например дыханием) идёт обычными путями, а не через закрытый «доступ».
+  assumptions_en:
+  - The triune-brain model (not named in the article) is accepted as a valid description.
+  - The linked elibrary item supports an 'electrochemical' key to access.
+  assumptions_ru:
+  - Модель триединого мозга (в статье не названа) принимается как верное описание.
+  - Связанный материал elibrary подтверждает «электрохимический» ключ доступа.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-access-via-ph-biochemistry
+  claim_en: The article says access becomes possible through changes in brain biochemistry that respond to changes in blood
+    pH caused by hyperventilation, hypothermia, breath-holding (apnea) and meditation.
+  claim_ru: Статья говорит, что доступ становится возможен через изменения биохимии мозга, отвечающие на изменения pH крови,
+    вызванные гипервентиляцией, переохлаждением, задержкой дыхания (апноэ) и медитацией.
+  type: mechanism
+  polarity: positive
+  scope_en: Mechanism asserted; the cited biochemistry presentation is not described and was not opened.
+  scope_ru: Механизм заявлен; приведённая презентация по биохимии не описана и не открывалась.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bsu-biochemistry-presentation
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:93
+    quote: Such access becomes possible with changes in the
+    relation: supports
+  - source: bsu-biochemistry-presentation
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:93
+    quote: which responds to changes in
+    relation: supports
+  - source: bsu-biochemistry-presentation
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:93
+    quote: breathing patterns, known as hyperventilation
+    relation: supports
+  - source: bsu-biochemistry-presentation
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:93
+    quote: body temperature changes, known as hypothermia
+    relation: supports
+  - source: bsu-biochemistry-presentation
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:93
+    quote: breath-holding, known as apnea
+    relation: supports
+  - source: bsu-biochemistry-presentation
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:93
+    quote: direct conscious work, known as meditation
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Measurements in people who change breathing, temperature, breath-hold or meditate showing no blood-pH
+    or brain-biochemistry change, or showing the autonomic effect without it, would show the mechanism wrong.
+  falsifiable_by_ru: Измерения у людей, меняющих дыхание, температуру, задержку дыхания или медитирующих, без сдвига pH крови
+    и биохимии мозга, либо вегетативный эффект без него, показали бы, что механизм неверен.
+  alternatives_en:
+  - The effect arises from sympathetic activation and adrenaline release (as in the retold Kox study), not from pH changes.
+  - Hyperventilation, cold, apnea and meditation act through different mechanisms, not one pH pathway.
+  alternatives_ru:
+  - Эффект возникает из симпатической активации и выброса адреналина (как в пересказанном исследовании Kox), а не из сдвига
+    pH.
+  - Гипервентиляция, холод, апноэ и медитация действуют разными механизмами, а не одним путём через pH.
+  assumptions_en:
+  - The linked BSU presentation supports the pH to brain-biochemistry step.
+  - All four triggers act through blood pH.
+  assumptions_ru:
+  - Связанная презентация БГУ подтверждает шаг от pH к биохимии мозга.
+  - Все четыре триггера действуют через pH крови.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-rediscovered-by-yogis-mystics
+  claim_en: The article says the mechanism of access to the reptilian brain has been known for a long time and is rediscovered
+    anew from civilization to civilization by yogis, mystics and ordinary people pushed to the brink of survival.
+  claim_ru: Статья говорит, что механизм доступа к рептильному мозгу давно известен и заново открывается из цивилизации в
+    цивилизацию йогами, мистиками и обычными людьми на грани выживания.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: yogic-tradition
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:93
+    quote: from civilization to civilization, from century to century, it is rediscovered anew by
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-practice-starts-with-pranayama
+  claim_en: The article says the practice begins with changing breathing towards so-called lung hyperventilation, in the yogic
+    tradition prana breathing or pranayama, a technique with a history in ancient yogic practices.
+  claim_ru: Статья говорит, что практика начинается с изменения дыхания в сторону так называемой лёгочной гипервентиляции,
+    в йогической традиции — праны-дыхания, или пранаямы, техники с историей в древних йогических практиках.
+  type: teaching
+  polarity: positive
+  scope_en: No safety statement or contraindications about hyperventilation are given.
+  scope_ru: Ни предупреждений о безопасности, ни противопоказаний к гипервентиляции не приведено.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: yogic-tradition
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:93
+    quote: This practice begins from the very first stage and element of this complex multi-level process
+    relation: supports
+  - source: yogic-tradition
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:93
+    quote: The application of this breathing technique has its history from ancient yogic practices.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: none — normative
+  falsifiable_by_ru: нет — нормативное утверждение
+  alternatives_en:
+  - Breathing practices of other traditions or protocols (not pranayama-style hyperventilation) are the entry point.
+  alternatives_ru:
+  - Точкой входа служат дыхательные практики других традиций или протоколов, а не гипервентиляция типа пранаямы.
+  assumptions_en:
+  - The teaching is offered as a course instruction, not as an empirical claim.
+  assumptions_ru:
+  - Учение подаётся как инструкция курса, а не как эмпирическое утверждение.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-course-offer
+  claim_en: 'The article offers the course ''The Art of Dreaming - the First Gates'': six weeks, group classes on Saturdays
+    and Sundays 11:00-13:00 with self-practice, individual lessons available, priced at 2.00 XAU (two troy ounces of gold)
+    or the freely convertible equivalent.'
+  claim_ru: 'Статья предлагает курс «Искусство сновидений — первые врата»: шесть недель, групповые занятия по субботам и воскресеньям
+    с 11:00 до 13:00 и самопрактика, возможны индивидуальные занятия, стоимость 2,00 XAU (две тройские унции золота) или эквивалент
+    в свободно конвертируемой валюте.'
+  type: observation
+  polarity: positive
+  scope_en: Commercial offer; money item, not for outside speech.
+  scope_ru: Коммерческое предложение; денежный пункт, не для внешней речи.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:99
+    quote: is six weeks.
+    relation: supports
+  - source: self
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:99
+    quote: The cost of the course is estimated at
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-ans-ctrl-no-limits-stated
+  claim_en: 'The article states its main conclusion without a caveat: it names no limits (one subject, no replication, no
+    statement about safety), and calls the opposing consensus ''foaming at the mouth''.'
+  claim_ru: 'Статья подаёт главный вывод без оговорок: не называет ограничений (один испытуемый, нет репликации, ничего о
+    безопасности) и называет противоположный консенсус «с пеной у рта».'
+  type: observation
+  polarity: negative
+  scope_en: Absence of self-limiting statements; recorded as a gap for the verifier.
+  scope_ru: Отсутствие самоограничивающих оговорок; записано как пробел для проверяющего.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:5
+    quote: showed that this is
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: A claim about absence of limits cannot be shown by the quote 'showed that this is'; it is the verifier-visible
+      inference of the writer, not a statement of the text.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208

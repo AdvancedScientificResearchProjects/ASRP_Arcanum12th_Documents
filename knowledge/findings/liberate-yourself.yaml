@@ -1,0 +1,1094 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-liberate-service-purpose
+  claim_en: The service "Free Yourself" is offered to women and men who wish to free themselves from the burden of attachment
+    to another person.
+  claim_ru: Услуга «Освободи себя» предназначена женщинам и мужчинам, желающим освободиться от бремени привязанности к другому
+    человеку.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/liberate-yourself/content.en.md:7
+    quote: is designed for women and men who wish to free themselves from the burden of attachment to another person
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-goethe-epigraph
+  claim_en: 'The article opens with a saying attributed to Goethe: no slavery is more hopeless than that of slaves who consider
+    themselves free from chains.'
+  claim_ru: 'Статья открывается высказыванием, приписанным Гёте: нет рабства безнадёжнее, чем рабство тех, кто считает себя
+    свободным от оков.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: lib-goethe-epigraph
+    locator: documents/liberate-yourself/content.en.md:3
+    quote: There is no slavery more hopeless than the slavery of those slaves who consider themselves free from chains
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-relation-qualities
+  claim_en: Relationships are of emotional, mental and sexual-intimate (physical) quality; the physical kind is said to be
+    the most common and often parasitic.
+  claim_ru: Отношения бывают эмоционального, ментального и сексуально-интимного (физического) качества; физическое названо
+    самым частым и нередко паразитическим.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: lib-close-intimate-contacts
+    locator: documents/liberate-yourself/content.en.md:9
+    quote: the latter being more common and often parasitic for individuals
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-parasitic-blocks-new
+  claim_en: Parasitic relationships are said to hinder building new healthy relationships and getting pregnant.
+  claim_ru: Паразитические отношения, по статье, мешают строить новые здоровые отношения и забеременеть.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: A comparison of pregnancy or new-relationship rates in people with and without such a tie would show
+    the claim false.
+  falsifiable_by_ru: Сравнение частоты беременностей или новых отношений у людей с такой связью и без неё показало бы утверждение
+    ложным.
+  alternatives_en:
+  - Ordinary psychological and social factors after a break-up explain both the distress and the difficulty forming new relationships.
+  alternatives_ru:
+  - Обычные психологические и социальные факторы после разрыва объясняют и страдание, и трудности с новыми отношениями.
+  assumptions_en:
+  - A "parasitic relationship" is a distinct, identifiable state.
+  assumptions_ru:
+  - «Паразитические отношения» — отдельное, различимое состояние.
+  evidence:
+  - source: lib-close-intimate-contacts
+    locator: documents/liberate-yourself/content.en.md:9
+    quote: getting pregnant, and so on
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-unrequited-common
+  claim_en: The article says young people suffering from unrequited love are very common among those with such a tie.
+  claim_ru: Статья говорит, что страдающие от неразделённой любви молодые люди среди таких случаев очень часты.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/liberate-yourself/content.en.md:13
+    quote: it is very common to encounter young girls and boys suffering from unrequited love
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-pain-felt-physically
+  claim_en: When a partner leaves or betrays, the painful parasitic effect is said to be felt directly, even physically, by
+    people of the first three "Casts".
+  claim_ru: Когда партнёр уходит или предаёт, болезненный паразитический эффект, по статье, ощущается напрямую, даже физически,
+    людьми первых трёх «Каст».
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: asrp-how-to-be-successful-article
+    locator: documents/liberate-yourself/content.en.md:13
+    quote: the painful parasitic effect is felt directly, even physically
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-heart-center-energy-loss
+  claim_en: A tie arising in the area of the heart centre (Anahata) is said to cause regular energy loss in the "human mental
+    body", which is held responsible for emotions.
+  claim_ru: Связь в области сердечного центра (Анахата), по статье, вызывает регулярную потерю энергии «ментального тела человека»,
+    ответственного за эмоции.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: No measurable energy or state difference between people with and without such a tie, under blinding,
+    would show the claim false; the article gives no measurement.
+  falsifiable_by_ru: Отсутствие измеримых различий между людьми с такой связью и без неё при ослеплении показало бы утверждение
+    ложным; в статье измерений нет.
+  alternatives_en:
+  - Grief and rumination explain exhaustion and loss of emotional tone without a subtle-body mechanism.
+  alternatives_ru:
+  - Горе и руминации объясняют истощение и потерю эмоционального тона без механизма тонких тел.
+  assumptions_en:
+  - Chakras and a "mental body" exist as the article describes them.
+  assumptions_ru:
+  - Чакры и «ментальное тело» существуют так, как их описывает статья.
+  evidence:
+  - source: lib-chakra-tradition
+    locator: documents/liberate-yourself/content.en.md:21
+    quote: is responsible, among other things, for such a parameter as emotions
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-energy-loss-consequences
+  claim_en: The most harmless consequences of this energy loss are listed as suffering, mental, moral and emotional exhaustion
+    and inability to create new relationships or to love.
+  claim_ru: 'Самые безобидные последствия такой потери энергии названы: страдание, ментальное, моральное и эмоциональное истощение,
+    неспособность создавать новые отношения и любить.'
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: lib-chakra-tradition
+    locator: documents/liberate-yourself/content.en.md:21
+    quote: The most harmless consequences of such energy loss are suffering
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-tone-scale-decline
+  claim_en: The consequence is described as a sharp and rapid decline of the person's state on the emotional tone scale.
+  claim_ru: Следствие описано как резкое и быстрое падение состояния человека по шкале эмоциональных тонов.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: lib-force-of-attraction
+    locator: documents/liberate-yourself/content.en.md:21
+    quote: That is, a sharp and rapid decline in a person's state on the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-ordinary-person-cannot
+  claim_en: An ordinary person is said to be unable to break this "Knot" independently.
+  claim_ru: Обычный человек, по статье, не может самостоятельно разорвать этот «Узел».
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: 'none — normative: it is a teaching or definition; the record would be wrong only if the document did
+    not say it'
+  falsifiable_by_ru: 'нет — нормативное: это учение или определение; запись была бы неверной, только если бы документ этого
+    не говорил'
+  alternatives_en:
+  - Ties fade by ordinary psychological means without any intervention.
+  alternatives_ru:
+  - Связи угасают обычными психологическими средствами без какого-либо вмешательства.
+  assumptions_en:
+  - A "Knot" is a real entity that resists unaided release.
+  assumptions_ru:
+  - «Узел» — реальная сущность, не поддающаяся самостоятельному разрыву.
+  evidence:
+  - source: self
+    locator: documents/liberate-yourself/content.en.md:25
+    quote: an ordinary person cannot independently break this
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-natural-decay-entropy
+  claim_en: The tie is said to disappear naturally, losing energy over time through the natural entropy of any process.
+  claim_ru: Связь, по статье, исчезает естественно, теряя энергию со временем из-за естественной энтропии любого процесса.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: Ties that are measured to persist at full strength indefinitely without any intervention would show the
+    claim false; the article gives no measurement of ties or their decay.
+  falsifiable_by_ru: Связи, которые при измерении остаются в полной силе неограниченно долго без вмешательства, показали бы
+    утверждение ложным; статья не приводит измерений связей и их затухания.
+  alternatives_en:
+  - Ordinary emotional habituation and the passage of time explain the fading of attachment without any "energy" loss.
+  alternatives_ru:
+  - Обычное эмоциональное привыкание и течение времени объясняют угасание привязанности без какой-либо «потери энергии».
+  assumptions_en:
+  - A tie is a measurable entity that carries energy and decays by entropy.
+  assumptions_ru:
+  - Связь — измеримая сущность, несущая энергию и затухающая по энтропии.
+  evidence:
+  - source: self
+    locator: documents/liberate-yourself/content.en.md:25
+    quote: as a result of the natural entropy of any process
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-upper-chakras-fast
+  claim_en: For upper-chakra ties the process is said to be relatively fast, sometimes with unbearable suffering, and people
+    often balance their emotions after some time.
+  claim_ru: Для связей на верхних чакрах процесс, по статье, относительно быстрый, иногда с невыносимым страданием, и люди
+    часто со временем выравнивают эмоции.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/liberate-yourself/content.en.md:25
+    quote: this process is relatively fast, although it sometimes causes unbearable suffering
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-lower-chakra-seven-years
+  claim_en: A tie on the lower chakras, especially Swadhisthana, is said to stay a stable channel for seven years.
+  claim_ru: Связь на нижних чакрах, особенно Свадхистхана, по статье, остаётся устойчивым каналом семь лет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en:
+  - The seven-year figure is taken as given; no data or source is shown.
+  assumptions_ru:
+  - Срок семь лет принят как данность; данных и источника нет.
+  evidence:
+  - source: lib-chakra-tradition
+    locator: documents/liberate-yourself/content.en.md:25
+    quote: remains as a stable channel for seven years
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-service-aim
+  claim_en: The service is for people who wish to restore their energy and return it to the original or near-original state,
+    so they can feel anew.
+  claim_ru: Услуга предназначена тем, кто хочет восстановить энергию и вернуть её к исходному или близкому состоянию, чтобы
+    снова чувствовать.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/liberate-yourself/content.en.md:27
+    quote: allowing the possibility to blossom with new feelings and be born anew with passion
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-price-by-frequency
+  claim_en: The price of the service is set by the frequency range at which the two parties communicated.
+  claim_ru: Стоимость услуги определяется диапазоном частоты, на которой происходило общение сторон.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/liberate-yourself/content.en.md:29
+    quote: The cost of the service is determined based on the frequency range at which communication between the parties occurred.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-price-sacral
+  claim_en: For a tie on the "Sacral Chakra" frequency the price is 0.3 troy ounce of gold per connection, or an equivalent
+    in any freely convertible currency.
+  claim_ru: За связь на частоте «Сакральной чакры» цена составляет 0,3 тройской унции золота за одну связь или эквивалент
+    в любой свободно конвертируемой валюте.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/liberate-yourself/content.en.md:35
+    quote: (three tenths of a troy ounce of gold)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-price-anahata
+  claim_en: For a tie on the Anahata frequency the price is 0.5 troy ounce of gold per connection, or an equivalent.
+  claim_ru: За связь на частоте Анахаты цена составляет 0,5 тройской унции золота за одну связь или эквивалент.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/liberate-yourself/content.en.md:41
+    quote: (five tenths of a troy ounce of gold)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-tools-sword-of-fire
+  claim_en: The service is performed with "Magical Artifacts", notably the "Sword of Fire", which has a built-in system of
+    combat spells controlled by an artificial consciousness called the "Ifrit".
+  claim_ru: Услуга оказывается с помощью «Магических Артефактов», в частности «Меча Огня» со встроенной системой боевых заклинаний
+    и искусственным сознанием «Ифрит», управляющим ими.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: 'none — normative: it is a teaching or definition; the record would be wrong only if the document did
+    not say it'
+  falsifiable_by_ru: 'нет — нормативное: это учение или определение; запись была бы неверной, только если бы документ этого
+    не говорил'
+  alternatives_en:
+  - Any effect of the procedure is explained by ritual, expectation and time.
+  alternatives_ru:
+  - Любой эффект процедуры объясняется ритуалом, ожиданием и временем.
+  assumptions_en:
+  - The "Sword of Fire" and the "Ifrit" exist as described.
+  assumptions_ru:
+  - «Меч Огня» и «Ифрит» существуют так, как описано.
+  evidence:
+  - source: self
+    locator: documents/liberate-yourself/content.en.md:45
+    quote: with a built-in system of combat spells and an artificial consciousness known as the
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-procedure-three-days
+  claim_en: 'The procedure takes three days for one tie: two days of preparation, one day of the energy operation itself,
+    and one day of rehabilitation.'
+  claim_ru: 'Процедура занимает три дня на одну связь: два дня подготовки, один день собственно энергетической операции и
+    один день реабилитации.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/liberate-yourself/content.en.md:47
+    quote: Two days are allocated for preparation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim merges inconsistent statements: the article says the procedure takes three days, then lists two preparation
+      days plus one operation day plus one rehabilitation day (four); the quote does not state "three days" and the claim
+      repeats an unreconciled count.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-procedure-days-detail
+  claim_en: 'The article states the operation day and the rehabilitation day: "One day is directly the energy operation itself,
+    and one day is the rehabilitation period of recovery."'
+  claim_ru: Статья указывает день операции и день реабилитации.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/liberate-yourself/content.en.md:47
+    quote: One day is directly the energy operation itself, and one day is the rehabilitation period of recovery.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-surgery-analogy
+  claim_en: The preparatory period is compared to the preparation before an operation on the physical body; during it the
+    client performs special preparatory procedures.
+  claim_ru: Подготовка сравнивается с подготовкой к операции на физическом теле; в этот период клиент выполняет особые подготовительные
+    процедуры.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/liberate-yourself/content.en.md:47
+    quote: just as there is always a preparatory period before the actual operation on the physical body
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-no-contact-day
+  claim_en: It is recommended not to interact or contact with people for one day after the operation.
+  claim_ru: После операции рекомендуется сутки не общаться и не контактировать с людьми.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/liberate-yourself/content.en.md:47
+    quote: It is recommended not to interact or contact with people for one day after the operation.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-outcome-surge
+  claim_en: The article predicts a significant surge of emotional energy and a renewed capacity for love and passion after
+    the procedure, provided all parasitic connections have been severed.
+  claim_ru: Статья предсказывает значительный всплеск эмоциональной энергии и возвращение способности любить и страсти после
+    процедуры, при условии, что все паразитические связи разорваны.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: Systematic absence of any change in emotional state after the procedure, in clients whose ties were confirmed,
+    would show the prediction false; no outcome data is given. Note the condition "all connections severed" is itself unverifiable.
+  falsifiable_by_ru: Систематическое отсутствие изменений эмоционального состояния после процедуры у клиентов с подтверждёнными
+    связями показало бы предсказание ложным; данных об исходах нет. Условие «все связи разорваны» само непроверяемо.
+  alternatives_en:
+  - Expectation, placebo, the social ritual and the passage of time explain a felt improvement.
+  - Natural decay of the attachment, as the article itself says ties disappear over time.
+  alternatives_ru:
+  - Ожидание, плацебо, социальный ритуал и течение времени объясняют ощущаемое улучшение.
+  - 'Естественное затухание привязанности: статья сама говорит, что связи со временем исчезают.'
+  assumptions_en:
+  - Ties exist, can be located by frequency and can be cut by an artifact.
+  - '"All parasitic connections severed" is verifiable.'
+  assumptions_ru:
+  - Связи существуют, определяются по частоте и могут быть разрезаны артефактом.
+  - «Все паразитические связи разорваны» поддаётся проверке.
+  evidence:
+  - source: self
+    locator: documents/liberate-yourself/content.en.md:47
+    quote: you will feel a significant surge of emotional energy, becoming capable of love and passion again provided that
+      all parasitic connections have been severed
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-sword-video
+  claim_en: The article refers readers to a video for a detailed explanation of how the sword works.
+  claim_ru: Статья отсылает читателя к видео с подробным объяснением того, как работает меч.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: lib-sword-of-fire-video
+    locator: documents/liberate-yourself/content.en.md:47
+    quote: To understand in detail how the sword works, I recommend watching the video located below.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-service-practice-unsupported
+  claim_en: The article gives no case count, outcome data or independent confirmation for the service; its claims rest on
+    the author's description of his practice.
+  claim_ru: Статья не приводит ни числа случаев, ни данных об исходах, ни независимого подтверждения услуги; утверждения опираются
+    на описание практики автора.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: lib-service-practice
+    locator: documents/liberate-yourself/content.en.md:47
+    quote: The procedure takes three days for one tie.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote ("The procedure takes three days for one tie.") says nothing about missing case counts or data; an absence
+      cannot be shown by a quote, so the claim is not stated at the locator.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-liberate-donation-request
+  claim_en: The article ends with a request to support the author with a donation.
+  claim_ru: Статья заканчивается просьбой поддержать автора пожертвованием.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: lib-donation-article
+    locator: documents/liberate-yourself/content.en.md:63
+    quote: If you have read the article and you really liked it. Support the Author in the form of a donation
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505

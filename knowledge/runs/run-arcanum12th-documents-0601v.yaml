@@ -1,0 +1,61 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0601v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate
+  sha256: null
+- path: documents/anatomy-of-a-phone-call
+  sha256: null
+outputs:
+- path: knowledge/findings/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.yaml
+  sha256: null
+- path: knowledge/findings/anatomy-of-a-phone-call.yaml
+  sha256: null
+counts:
+  findings_checked: 68
+  passed: 60
+  failed: 8
+  promoted_core: 22
+  sources_added: 2
+  links_removed: 0
+documents:
+- path: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate
+  findings_checked: 43
+  passed: 36
+  failed: 7
+  failed_ids:
+  - f-adreno-no-vector-entropy
+  - f-adreno-survival-nervous-system-new-modes
+  - f-adreno-adrenaline-definition-inconsistency
+  - f-adreno-adrenaline-cannot-cross-bbb
+  - f-adreno-lecture-on-magical-state
+  - f-adreno-belenichev-pointer
+  - f-adreno-stress-keeps-pineal-alive
+  promoted_core: 12
+  sources_added: 2
+  links_removed: 0
+  notes_en: 'Seven findings failed on merged or inferred statements. Quotes mechanically stand at their locators. The hub
+    link to the Lovelock finding was overstated as disputed_by and downgraded to same_topic (article names neither Lovelock
+    nor the study). Two Wikipedia caption sources were added. Own-text findings with a non-self source became study-text with
+    that source; two findings (Fringe prototype, endogenous vs synthetic) were set own-text/self because the cited series
+    or encyclopedic passage does not say them. Sensitive: the closing paragraph alleges crimes against children without a
+    source, left as a recorded personal-account finding for owner decision.'
+- path: documents/anatomy-of-a-phone-call
+  findings_checked: 25
+  passed: 24
+  failed: 1
+  failed_ids:
+  - f-call-anatomy-inbound-definition
+  promoted_core: 10
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'All quotes stand at their locators. One finding failed (merged definition plus record creation). The other 24
+    pass; those in rests_on were promoted to core. Series part four relation corrected to part_of_series. No research links
+    (none exist for a telephony engineering article). Normalised: enumerations n/a to words, asrp_affiliated yes, note_ru
+    and open_questions_ru added.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

@@ -1,0 +1,106 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-how-to-run-llms-locally-with-lm-studio-complete-guide-2026
+  path: documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026
+  title_en: 'How to Run LLMs Locally with LM Studio: Complete Guide 2026'
+  title_ru: 'Как запускать LLM локально с LM Studio: полное руководство 2026'
+  genre: practice-guide
+  topic: ai-and-software
+  thesis_en: LM Studio is a free, polished desktop app with CLI, OpenAI-compatible API and a headless daemon for running LLMs
+    locally and privately; the author, building a local AI stack independent of corporate APIs, finds it earns a place next
+    to Ollama, with GPU offloading and 4-bit quantisation making large models usable.
+  thesis_ru: LM Studio — бесплатное удобное настольное приложение с CLI, OpenAI-совместимым API и headless-демоном для локального
+    и приватного запуска LLM; автор, строящий локальный AI-стек вне зависимости от корпоративных API, считает, что оно достойно
+    места рядом с Ollama, а GPU offloading и 4-битная квантизация делают крупные модели пригодными для работы.
+  rests_on:
+  - finding: f-lmstudio-mission-local-ai-stack
+    relation: supports
+  - finding: f-lmstudio-cloud-vs-local-tradeoff
+    relation: supports
+  - finding: f-lmstudio-lmstudio-definition
+    relation: supports
+  - finding: f-lmstudio-llmster-headless-daemon
+    relation: supports
+  - finding: f-lmstudio-gpu-offloading-nvidia-blog
+    relation: supports
+  - finding: f-lmstudio-quantisation-near-fp16-testing
+    relation: supports
+  - finding: f-lmstudio-runs-offline-by-default
+    relation: supports
+  - finding: f-lmstudio-openai-compatible-api
+    relation: supports
+  - finding: f-lmstudio-free-for-home-and-work
+    relation: supports
+  - finding: f-lmstudio-open-source-status
+    relation: supports
+  - finding: f-lmstudio-verdict-keep-lmstudio
+    relation: supports
+  source_base_en: The article rests on the author's own first-person use of LM Studio, Ollama and related tools (no logs,
+    protocol or hardware list), on the vendor's site and documentation and on a few third-party pages, all printed as eight
+    numbered references but not tied to individual claims and not opened in this run. One NVIDIA blog example is the only
+    quantified result, and its figures are inconsistent inside the article. The benchmark table cites unspecified 'user reports'.
+    The funding statement (Element Labs Inc.) has no reference. The text marks itself a draft. No ASRP study is involved;
+    it is an ASRP-published technical article.
+  source_base_ru: Статья опирается на собственное использование LM Studio, Ollama и других инструментов от первого лица (логов,
+    протокола и списка железа нет), на сайт и документацию вендора и несколько сторонних страниц; всё это даёт восемь пронумерованных
+    ссылок, не привязанных к отдельным утверждениям и не открывавшихся в этом прогоне. Единственный количественный результат
+    — пример из блога NVIDIA, и его цифры внутри статьи расходятся. Таблица скоростей ссылается на неуточнённые «отчёты пользователей».
+    У данных о финансировании (Element Labs Inc.) ссылки нет. Текст сам называет себя черновиком. Исследований ASRP нет; это
+    технический материал, опубликованный ASRP.
+  author_en: Mykhailo Kapustin
+  series:
+    id: local-llm-path-to-independence-from-corporations
+    part: null
+    of: null
+  links_internal:
+  - document: documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026
+    relation: repeats_idea
+    note_en: A same-titled article in the corner with an RU version (the Russian-language counterpart); content not compared
+      line by line here.
+    evidence: thematic
+    note_ru: Статья с тем же названием в корнере с русским вариантом (русскоязычный двойник); построчно содержание не сравнивалось.
+  - document: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk
+    relation: related
+    note_en: Same author and theme of building agent infrastructure; no textual link.
+    evidence: thematic
+    note_ru: Тот же автор и тема построения инфраструктуры для агентов; текстовой ссылки нет.
+  links_research: []
+  links_other_hubs:
+  - target: 'article: 10 Lessons from My LM Studio Journey (same series, not located)'
+    relation: mentions
+    note_en: Named at line 437.
+    note_ru: Названа в строке 437.
+  - target: 'article: OpenHands and OpenCode (next in the series, not located)'
+    relation: mentions
+    note_en: Announced at line 439.
+    note_ru: Анонсирована в строке 439.
+  - target: 'product: LM Studio; Ollama; Open WebUI; LMDeploy'
+    relation: mentions
+    note_en: Tools compared.
+    note_ru: Сравниваемые инструменты.
+  open_questions_en:
+  - 'Open the NVIDIA blog: is the model Gemma 2 27B rather than ''Gemini 2-27B'', and which speeds does it give for GPU offloading
+    (12-15 or 8-12 tokens/s)?'
+  - Are the 'Team/Enterprise' plans currently sold or 'soon' (lines 396 and 430)?
+  - Does the RU counterpart (kak-zapuskat-...) differ in substance from this EN text?
+  - Where do the sibling articles ('10 Lessons', OpenHands/OpenCode) stand in the series, and which part number is this one?
+  - 'Route to owner: the author''s reading of LM Studio''s licence for ASRP use (line 411) is a legal-type interpretation,
+    not verified.'
+  shielding_en: null
+  shielding_ru: null
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+  open_questions_ru:
+  - 'Открыть блог NVIDIA: не Gemma 2 27B ли имеется в виду вместо «Gemini 2-27B» и какие скорости он даёт при выгрузке на
+    GPU (12-15 или 8-12 токенов/с)?'
+  - Тарифы Team/Enterprise продаются сейчас или «скоро» (строки 396 и 430)?
+  - Отличается ли русский двойник (kak-zapuskat-...) по существу от этого английского текста?
+  - Где стоят родственные статьи («10 Lessons», OpenHands/OpenCode) в серии и какая часть этой?
+  - 'Передать владельцу: трактовка автором лицензии LM Studio для использования в ASRP (строка 411) - интерпретация юридического
+    типа, не проверена.'
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    mechanical: pass
+  as_of: '2026-12-09'

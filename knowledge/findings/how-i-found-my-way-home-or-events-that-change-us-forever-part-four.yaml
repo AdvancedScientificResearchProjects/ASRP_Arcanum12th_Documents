@@ -1,0 +1,904 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-hm4-uk-took-aliens-seriously
+  claim_en: The article says the British government in the 1950s took the threat from extraterrestrials so seriously that
+    it was discussed at special meetings of intelligence heads, and cabinet members read weekly reports of the intelligence
+    committee on the subject, as shown by Ministry of Defence documents.
+  claim_ru: Статья говорит, что британское правительство в 1950-е так серьёзно относилось к угрозе со стороны инопланетян,
+    что вопрос обсуждали на специальных заседаниях руководителей спецслужб, а министры еженедельно читали доклады комитета
+    разведки по теме, как свидетельствуют документы министерства обороны.
+  type: observation
+  polarity: positive
+  scope_en: The documents concern UFO reports; 'threat from aliens' is the article's framing. No document identified.
+  scope_ru: Документы касаются сообщений об НЛО; «угроза со стороны инопланетян» — формулировка статьи. Документы не названы.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:3
+    quote: настолько серьезно относилось к угрозе со стороны инопланетян
+    relation: supports
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:3
+    quote: Об этом свидетельствуют документы, обнародованные министерством обороны страны.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm4-1957-weekly-reports
+  claim_en: Declassified material shows that in 1957 the Joint Intelligence Committee received reports describing encounters
+    with UFOs, on average one case a week, and there is evidence of a World War II meeting attended by Churchill.
+  claim_ru: Рассекреченные материалы показывают, что в 1957 году комитет получал сообщения с подробным описанием встреч с
+    НЛО, в среднем по одному случаю в неделю; есть также свидетельства заседания времён Второй мировой с участием Черчилля.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:9
+    quote: комитет получал сообщения, в которых детально описывались встречи с
+    relation: supports
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:9
+    quote: В среднем по одному случаю в неделю.
+    relation: supports
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:9
+    quote: Есть и свидетельства заседания времен
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm4-churchill-secrecy
+  claim_en: According to the author of a document about the meeting, Churchill ordered the evidence classified for at least
+    50 years to avoid mass panic; Nick Pope says most UFO documents of the time were destroyed and thinks the reason was Churchill's
+    belief it could cause panic and shake the population's religious views.
+  claim_ru: По словам автора документа о заседании, Черчилль приказал засекретить все свидетельства минимум на 50 лет, чтобы
+    не допустить массовой паники; Ник Поуп говорит, что большинство документов об НЛО того времени уничтожено, и полагает,
+    что причиной была вера Черчилля в возможную массовую панику и потрясение религиозных взглядов населения.
+  type: observation
+  polarity: positive
+  scope_en: 'Second-hand: the document''s author is not named; Pope''s view is his opinion as relayed.'
+  scope_ru: 'Из вторых рук: автор документа не назван; мнение Поупа передано как мнение.'
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:15
+    quote: засекретить все эти свидетельства минимум на 50 лет
+    relation: supports
+  - source: nick-pope-statements
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:15
+    quote: того времени было уничтожено
+    relation: supports
+  - source: nick-pope-statements
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:27
+    quote: Похоже, что причиной засекречивания была вера
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Merges three statements by different voices and sources: the document''s author on the 50-year secrecy order (line
+      15), Pope on most documents being destroyed (line 15) and Pope''s opinion on the reason (line 27). Each must be recorded
+      separately; as one claim it is not fully stated by any single quote.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm4-foi-requests
+  claim_en: Clarke says that since the Freedom of Information Act took effect in 2005, requests to the Ministry of Defence
+    about UFOs have steadily ranked third in popularity.
+  claim_ru: Кларк говорит, что с вступления в силу в 2005 году закона о свободе информации обращения в министерство обороны
+    по поводу НЛО прочно заняли третье место по популярности.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:21
+    quote: прочно заняло третью строчку по популярности
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+  speaker: david-clarke-statements
+- id: f-hm4-1996-peak
+  claim_en: According to these documents the peak of UFO encounters in Britain was in 1996.
+  claim_ru: Судя по этим документам, пик встреч с НЛО в Британии пришёлся на 1996 год.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:27
+    quote: пик встреч с
+    relation: supports
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:27
+    quote: Британии пришелся на 1996 год
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm4-1996-numbers
+  claim_en: In 1996 alone 600 reports of encounters with aliens or unidentified objects arrived (against an average of 240
+    a year in the previous five years), a special MoD department also received 343 letters, and British MPs sent 22 official
+    queries.
+  claim_ru: Только за 1996 год поступило 600 сообщений о встречах с инопланетянами или неопознанными объектами (в предыдущие
+    пять лет в среднем 240 в год), специальный отдел министерства обороны получил ещё 343 письма, а депутаты парламента направили
+    22 официальных запроса.
+  type: observation
+  polarity: positive
+  scope_en: Counts retold without document reference.
+  scope_ru: Числа пересказаны без ссылки на документ.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:33
+    quote: 600 сообщений о встречах с инопланетянами
+    relation: supports
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:33
+    quote: в предыдущие пять лет их количество составляло в среднем
+    relation: supports
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:33
+    quote: 240 сообщений в год
+    relation: supports
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:33
+    quote: 343 письма
+    relation: supports
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:33
+    quote: 22 официальных запроса
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm4-2009-closure-2010-release
+  claim_en: The article says the MoD special department handling UFO reports was closed in 2009, and 18 documents published
+    in 2010 were the last stage of a three-year joint project of the MoD and the National Archives.
+  claim_ru: Статья говорит, что специальный отдел министерства обороны по обращениям об НЛО закрыт в 2009 году, а 18 документов,
+    опубликованных в 2010 году, — последний этап трёхлетнего совместного проекта министерства и национального архива.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:33
+    quote: был закрыт
+    relation: supports
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:33
+    quote: 18 документов
+    relation: supports
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:33
+    quote: трехлетнего совместного проекта
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm4-clarke-why-publish
+  claim_en: 'Clarke explains the decision to publish: since 2005 people kept asking the MoD to publish particular documents
+    or secret papers on specific cases, so it was decided to open the documents fully.'
+  claim_ru: 'Кларк объясняет решение о публикации: с 2005 года люди просили министерство опубликовать конкретные документы
+    или секретные бумаги по отдельным случаям, поэтому решили полностью открыть документы.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:37
+    quote: Поэтому было принято решение полностью открыть эти документы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+  speaker: david-clarke-statements
+- id: f-hm4-april-1957-document
+  claim_en: One released document is a paper on an 'air phenomenon' prepared for a Joint Intelligence Committee meeting in
+    April 1957; per a note in the 'Red Book' weekly report, four UFO cases recorded by British aviation radar were considered
+    unexplained.
+  claim_ru: Один из опубликованных документов — справка о «воздушном явлении» к заседанию Объединённого разведывательного
+    комитета в апреле 1957 года; по пометке в «Красной книге» — еженедельном отчёте — четыре случая с НЛО, зафиксированных
+    радарами британской авиации, признаны необъяснимыми.
+  type: observation
+  polarity: positive
+  scope_en: Document not identified; no catalogue number.
+  scope_ru: Документ не назван; номера в каталоге нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:43
+    quote: зафиксированных радарами британской авиации, признаны
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm4-wales-1974
+  claim_en: The published material also mentions a so-called 'Roswell incident of 1974' when residents of a Welsh town saw
+    bright spots in the sky and felt the ground shake.
+  claim_ru: В опубликованных материалах также упомянут так называемый «розуэллский инцидент 1974 года», когда жители городка
+    в Уэльсе видели в небе яркие пятна и чувствовали дрожание земли.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:43
+    quote: Уэльсе видели в небе яркие пятна и чувствовали дрожание земли
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm4-uaptf-established
+  claim_en: A US Defense Department statement of 14 August 2020 says that on 4 August 2020 the Deputy Secretary of Defense
+    approved the creation of the Unidentified Aerial Phenomena Task Force (UAPTF), led by the Department of the Navy, whose
+    job is to detect, analyse and catalogue UAP that may threaten US national security.
+  claim_ru: В заявлении Минобороны США от 14 августа 2020 года сказано, что 4 августа 2020 года заместитель министра обороны
+    одобрил создание Целевой группы по неопознанным воздушным явлениям (UAPTF) под руководством Департамента ВМС; её задача
+    — обнаруживать, анализировать и каталогизировать UAP, способные угрожать национальной безопасности США.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: dod-uaptf-statement-2020
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:60
+    quote: одобрил создание
+    relation: supports
+  - source: dod-uaptf-statement-2020
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:62
+    quote: обнаруживать, анализировать и каталогизировать
+    relation: supports
+  - source: dod-uaptf-statement-2020
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:59
+    quote: АВГ. 14, 2020
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm4-official-recognition-claim
+  claim_en: The author reads the statement as the Defense Department officially recognising the existence of UFOs from 4 August
+    2020, replacing the term with 'unidentified aerial phenomena', introducing the terms 'progressive aerospace transport'
+    (PAT) and 'anomalous air phenomenon' (AVF), and officially studying the phenomena.
+  claim_ru: Автор читает заявление как официальное признание Минобороны США существования НЛО с 4 августа 2020 года, замену
+    термина на «неопознанные воздушные явления», введение терминов «прогрессивный аэрокосмический транспорт» (ПАТ) и «аномальный
+    воздушный феномен» (АВФ) и официальное изучение явлений.
+  type: opinion
+  polarity: positive
+  scope_en: The quoted statement on the page (lines 57-64) does not contain the terms PAT or AVF nor the word 'existence';
+    the interpretation is the author's.
+  scope_ru: Приведённое в статье заявление (строки 57–64) не содержит терминов ПАТ и АВФ и слова «существование»; толкование
+    принадлежит автору.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:66
+    quote: официально признаёт существование
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:66
+    quote: Прогрессивный аэрокосмический транспорт
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type opinion makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm4-term-change-matters
+  claim_en: The author says the change of name is one of the most important points, because using the old terms in search
+    engines makes it impossible to find current scientific and objective information.
+  claim_ru: Автор считает смену названия одним из важнейших моментов, поскольку по старым терминам в поисковых системах невозможно
+    найти актуальную научную и объективную информацию.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:66
+    quote: используя старые термины в поисковых системах невозможно будет найти актуальной научной и объективной информации
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm4-three-videos
+  claim_en: The Pentagon authorised release of three UFO videos that had leaked in 2007 and 2017; the US Navy officially recognised
+    their authenticity; one was recorded in November 2004 and two in January 2015.
+  claim_ru: Пентагон разрешил публикацию трёх видеозаписей НЛО, ранее попавших в открытый доступ без разрешения в 2007 и 2017
+    годах; их подлинность официально признана ВМС США; одна записана в ноябре 2004 года, две — в январе 2015.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: navair-ufo-videos
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:72
+    quote: Причина данного решения заключается в том, что все эти видео в
+    relation: supports
+  - source: navair-ufo-videos
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:72
+    quote: Их подлинность было официальна признана
+    relation: supports
+  - source: navair-ufo-videos
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:72
+    quote: Одна из них была записана в ноябре
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm4-video-names
+  claim_en: The three videos are named GOFAST, GIMBAL and FLIR and posted on the NAVAIR official site.
+  claim_ru: Три видео называются GOFAST, GIMBAL и FLIR и размещены на официальном сайте NAVAIR.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: navair-ufo-videos
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:74
+    quote: GOFAST—Официальное видео NAVAIR ВМС США
+    relation: supports
+  - source: navair-ufo-videos
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:80
+    quote: GIMBAL—Официальное видео NAVAIR ВМС США
+    relation: supports
+  - source: navair-ufo-videos
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:84
+    quote: FLIR—официальное видео NAVAIR ВМС США
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm4-objects-look-unknown
+  claim_en: The article says the videos filmed from military aircraft show flying objects that look like no known aircraft.
+  claim_ru: Статья говорит, что на видео с военных самолётов видны летающие объекты, внешне не похожие ни на какие известные
+    летательные аппараты.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:76
+    quote: Внешне они не похожи ни на какие известные летательные аппараты.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm4-still-unidentified
+  claim_en: The Defense Department's own statement, quoted in the article, says the phenomena seen in the videos remain characterised
+    as unidentified.
+  claim_ru: В процитированном статьёй заявлении Минобороны говорится, что наблюдаемые на видео явления по-прежнему характеризуются
+    как неопознанные.
+  type: observation
+  polarity: negative
+  scope_en: Limits the author's reading of 'official recognition'; the article does not reconcile the two.
+  scope_ru: Ограничивает толкование автора об «официальном признании»; статья их не сопоставляет.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: navair-ufo-videos
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:78
+    quote: Наблюдаемые на видеозаписях воздушные явления по-прежнему характеризуются как неопознанные
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm4-pilots-2014-2015
+  claim_en: In 2014-2015 US Navy pilots repeatedly met mysterious objects in the sky, one shaped like a 'spinning top moving
+    against the wind', another like a 'sphere enclosed in a cube'.
+  claim_ru: 'В 2014–2015 годах пилоты ВМС США неоднократно встречались с загадочными объектами в небе: один — в форме «волчка,
+    движущегося против ветра», другой — «сферы, заключённой в куб».'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: navair-ufo-videos
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:82
+    quote: неоднократно встречались с загадочными объектами, парящими в небе
+    relation: supports
+  - source: navair-ufo-videos
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:82
+    quote: волчка, который двигался против ветра
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm4-no-explanation-offered
+  claim_en: 'Neither the British nor the US material the article cites is said to explain any case: British cases are described
+    as ''unexplained'' and the US objects as ''unidentified''; the article offers no analysis of what they were.'
+  claim_ru: 'Ни в британских, ни в американских материалах, на которые ссылается статья, не говорится об объяснении какого-либо
+    случая: британские случаи названы «необъяснимыми», американские объекты — «неопознанными»; анализа, чем они были, статья
+    не даёт.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: Extractor's note anchored to the two places where the article says 'unexplained' and 'unidentified'.
+  scope_ru: Примечание составителя, привязанное к двум местам со словами «необъяснимыми» и «неопознанными».
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:43
+    quote: признаны
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:78
+    quote: по-прежнему характеризуются как неопознанные
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Absence claim ('neither the British nor the US material is said to explain any case', 'the article offers no analysis')
+      that no quote states. The quotes say only that four British radar cases were 'unexplained' (line 43) and that the US
+      phenomena remain 'unidentified' (line 78); the rest is inference.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216

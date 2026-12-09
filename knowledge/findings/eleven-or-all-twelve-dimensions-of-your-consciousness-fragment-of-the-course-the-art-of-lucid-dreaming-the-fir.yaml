@@ -1,0 +1,2940 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-lucid-dim-bluebrain-2015-column
+  claim_en: The article says IBM and EPFL researchers modelled in 2015 a small column of somatosensory cortex of 0.3 cubic
+    millimetres, recording the activity of 14 thousand neurons and describing 8 million connections.
+  claim_ru: Статья говорит, что исследователи IBM и EPFL в 2015 году смоделировали малую колонку соматосенсорной коры в 0,3
+    мм³, записав активность 14 тысяч нейронов и описав 8 миллионов связей.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of the Blue Brain Project; the article's own numbers, differing between passages.
+  scope_ru: Пересказ проекта Blue Brain; числа статьи различаются между фрагментами.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: reimann-2017
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:11
+    quote: they managed to model a small section of the
+    relation: supports
+  - source: reimann-2017
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:11
+    quote: scientists had to record the activity of 14 thousand neurons
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-bluebrain-number-mismatch
+  claim_en: 'The article gives two different model sizes: the opening caption says 31 thousand neurons and over 37 million
+    connections, a later passage says 31 thousand neurons and 8 million synaptic connections (and the column passage 14 thousand
+    neurons and 8 million connections).'
+  claim_ru: 'Статья даёт два разных размера модели: во вводной подписи 31 тысяча нейронов и свыше 37 млн связей, позже — 31
+    тысяча нейронов и 8 млн синаптических связей (а в абзаце о колонке — 14 тысяч нейронов и 8 млн связей).'
+  type: observation
+  polarity: negative
+  scope_en: Internal inconsistency of numbers inside one article; not checked against the paper.
+  scope_ru: Внутреннее расхождение чисел в одной статье; с работой не сверено.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:1
+    quote: The model includes 31 thousand neurons and over 37 million connections between them
+    relation: supports
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:43
+    quote: connected by 8 million synaptic connections
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-bluebrain-goal-human-model
+  claim_en: The caption says the rat-brain model is the first product of the Blue Brain project and brings scientists one
+    step closer to a full-scale computer model of the human brain for consciousness research.
+  claim_ru: Подпись говорит, что модель мозга крысы — первый продукт проекта Blue Brain и приближает учёных к полномасштабной
+    компьютерной модели мозга человека для исследований сознания.
+  type: review-statement
+  polarity: positive
+  scope_en: Caption text without citation; attributed to 'scientists'.
+  scope_ru: Подпись без ссылки; приписано «учёным».
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: lucid-dim-literature-implicit
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:1
+    quote: creating a full-scale computer model of the human brain
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-bluegene-barely-enough
+  claim_en: The article says the computing power of the Blue Gene supercomputer barely sufficed to simulate each synaptic
+    connection of the small model, while the human brain has 10^11 to 10^13 such connections.
+  claim_ru: Статья говорит, что мощности суперкомпьютера Blue Gene едва хватило для симуляции каждой синаптической связи малой
+    модели, тогда как в мозге человека таких связей от 10^11 до 10^13.
+  type: observation
+  polarity: positive
+  scope_en: Scale comparison given without source for the human figure.
+  scope_ru: Сравнение масштаба; источник числа для человека не указан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:17
+    quote: barely sufficed for
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-dimension-is-math-term
+  claim_en: 'The article explains that in the cited paper ''dimension'' is a mathematical term: the number of connections
+    each element of a structure has with other elements, so structures of four, five and even eleven dimensions exist in the
+    model while still sitting in three-dimensional space.'
+  claim_ru: 'Статья поясняет, что в цитируемой работе «размерность» — математический термин: число связей каждого элемента
+    структуры с другими, поэтому в модели есть структуры в четыре, пять и даже одиннадцать измерений, хотя они находятся в
+    трёхмерном пространстве.'
+  type: definition
+  polarity: positive
+  scope_en: Retelling of the clique/cavity result of Reimann et al.; the article says dimension is not spatial.
+  scope_ru: Пересказ результата Reimann et al. о кликах и полостях; статья подчёркивает, что размерность не пространственная.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: reimann-2017
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:43
+    quote: scientists discovered structures in the brain that exist in
+    relation: supports
+  - source: reimann-2017
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:43
+    quote: meaning the number of connections each element of a structure has with other elements
+    relation: supports
+  - source: reimann-2017
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:43
+    quote: but it still exists in three-dimensional space
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A reading of the cited paper showing that 'dimension' there means something other than the number of
+    connections of an element (for example, physical spatial dimensions of the brain).
+  falsifiable_by_ru: Прочтение цитируемой работы, показывающее, что «измерение» там означает не число связей элемента, а нечто
+    иное (например, физические пространственные измерения мозга).
+  alternatives_en:
+  - The article's gloss may simplify the paper's topological term (simplex dimension) and be only approximately right.
+  alternatives_ru:
+  - Объяснение статьи может упрощать топологический термин работы (размерность симплекса) и быть лишь приблизительно верным.
+  assumptions_en:
+  - The article's retelling of the paper is accurate.
+  assumptions_ru:
+  - Пересказ статьи точен.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+- id: f-lucid-dim-model-not-real-brain
+  claim_en: 'The article states a limit: the authors described not the structure of a real animal brain but a very complex
+    mathematical model, and the geometry of a real brain is different and much more complex.'
+  claim_ru: 'Статья признаёт предел: авторы описали не структуру реального мозга животного, а очень сложную математическую
+    модель; геометрия реального мозга иная и гораздо сложнее.'
+  type: observation
+  polarity: negative
+  scope_en: Self-limiting statement about the cited study; the same section opens a lecture titled 'dimensions of your consciousness'.
+  scope_ru: Самоограничение относительно цитируемой работы; тот же раздел открывает лекцию о «измерениях сознания».
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: reimann-2017
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:43
+    quote: authors of the study described not the structure of a real animal brain, but its mathematical model
+    relation: supports
+  - source: reimann-2017
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:43
+    quote: the geometry of a real brain differs from the structure
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The cited paper presenting its structures as measured features of a real animal brain rather than a mathematical
+    model.
+  falsifiable_by_ru: Цитируемая работа, представляющая свои структуры как измеренные особенности реального мозга животного,
+    а не как математическую модель.
+  alternatives_en:
+  - The paper's model is built from real reconstructed tissue data, so the article may understate how closely it reflects
+    a real brain.
+  alternatives_ru:
+  - Модель работы построена по реальным данным реконструированной ткани, поэтому статья может занижать, насколько она отражает
+    реальный мозг.
+  assumptions_en:
+  - The article's retelling of the paper is accurate.
+  assumptions_ru:
+  - Пересказ статьи точен.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+- id: f-lucid-dim-towers-process-signals
+  claim_en: The article says that by building and destroying 'towers' of such structures the brain processes incoming information
+    signals.
+  claim_ru: Статья говорит, что, строя и разрушая «башни» таких структур, мозг обрабатывает входящие информационные сигналы.
+  type: mechanism
+  polarity: positive
+  scope_en: One-sentence statement; no quote from the paper and no data.
+  scope_ru: Одно предложение; цитаты из работы и данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:43
+    quote: the brain processes incoming information signals
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-ans-outside-will
+  claim_en: The article defines the autonomic nervous system as the part of the nervous system that controls body processes
+    not under the conscious control of the individual.
+  claim_ru: Статья определяет вегетативную нервную систему как часть нервной системы, управляющую процессами тела, которые
+    не подчиняются сознательному контролю человека.
+  type: definition
+  polarity: positive
+  scope_en: Textbook-style definition; the next sentence frames it as a paradigm.
+  scope_ru: Определение учебникового типа; следующее предложение подаёт его как парадигму.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:49
+    quote: not under the conscious control of the individual
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-ans-paradigm-dated
+  claim_en: The article says the view that the autonomic system is outside will was officially accepted by science until recently
+    and is still held in some countries, thereby signalling that it is outdated.
+  claim_ru: Статья говорит, что взгляд на вегетативную систему как неподвластную воле официально принимался наукой до недавнего
+    времени и сохраняется в некоторых странах, тем самым давая понять, что он устарел.
+  type: opinion
+  polarity: positive
+  scope_en: Opinion in the lecturer's voice; no work or country named.
+  scope_ru: Мнение лектора; ни работа, ни страна не названы.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:49
+    quote: this paradigm was officially embraced by science and the academic community of scientists until recently
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds 'thereby signalling that it is outdated'; the text only says the paradigm was officially accepted
+      'until recently' and is still held in some countries. The inference is not stated.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+- id: f-lucid-dim-ans-two-divisions
+  claim_en: The article describes the sympathetic division as stimulating energy expenditure in stress or intense work, and
+    the parasympathetic division as restoring energy reserves during sleep and rest, both regulating the same organs oppositely.
+  claim_ru: Статья описывает симпатический отдел как стимулирующий расход энергии при стрессе и нагрузке, а парасимпатический
+    — как восстанавливающий запасы энергии во сне и покое; оба регулируют одни органы противоположно.
+  type: review-statement
+  polarity: positive
+  scope_en: Standard physiology summary with Wikipedia links.
+  scope_ru: Стандартная физиология со ссылками на Википедию.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:55
+    quote: Both of these divisions regulate the function of the same organs, but in opposite ways
+    relation: supports
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:57
+    quote: it stimulates energy expenditure
+    relation: supports
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:63
+    quote: to accumulate and restore energy reserves during sleep, rest, and relaxation
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-pineal-light-converter
+  claim_en: The article defines the pineal gland as an endocrine organ whose main function is to convert nerve signals about
+    external light, coming from the retina, into a hormonal response.
+  claim_ru: Статья определяет эпифиз как орган эндокринной системы, главная функция которого — преобразовывать нервные сигналы
+    о внешнем свете от сетчатки в гормональный ответ.
+  type: definition
+  polarity: positive
+  scope_en: Descriptive text without citation.
+  scope_ru: Описание без ссылки.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:71
+    quote: to convert nerve signals about external light levels
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-pineal-studied-late
+  claim_en: The article says the pineal gland was extensively studied in medicine only in the second half of the 20th century
+    because anatomists had considered it a rudimentary appendage.
+  claim_ru: Статья говорит, что эпифиз стали активно изучать в медицине лишь во второй половине XX века, поскольку анатомы
+    считали его рудиментарным придатком.
+  type: observation
+  polarity: positive
+  scope_en: Historical statement without a source.
+  scope_ru: Историческое утверждение без источника.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:77
+    quote: only in the second half of the 20th century
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-pineal-third-eye-tradition
+  claim_en: The article says esoterics and philosophers of ancient times considered the pineal gland the seat of the soul,
+    the 'eye of wisdom' and the 'third eye', and links this to its evolutionary form as a parietal eye in some reptiles, amphibians
+    and fish.
+  claim_ru: Статья говорит, что эзотерики и философы древности считали эпифиз вместилищем души, «глазом мудрости» и «третьим
+    глазом», и связывает это с его эволюционной формой теменного глаза у некоторых рептилий, амфибий и рыб.
+  type: review-statement
+  polarity: positive
+  scope_en: Traditions named in general; no text, author or period given.
+  scope_ru: Традиции названы обобщённо; текст, автор, эпоха не указаны.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: esoteric-third-eye
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:77
+    quote: In ancient times, esoterics and philosophers attributed great importance to the gland
+    relation: supports
+  - source: esoteric-third-eye
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:77
+    quote: still retain it as a third unpaired parietal eye
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-pineal-interaction-understudied
+  claim_en: The article admits that the interaction of the pineal gland with other brain structures and cerebrospinal fluid
+    is still insufficiently studied by modern science.
+  claim_ru: Статья признаёт, что взаимодействие эпифиза с другими структурами мозга и спинномозговой жидкостью до сих пор
+    недостаточно изучено современной наукой.
+  type: observation
+  polarity: negative
+  scope_en: Self-limiting statement.
+  scope_ru: Самоограничение.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:77
+    quote: is still insufficiently studied by modern science
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-pineal-brain-sand
+  claim_en: The article says the pineal gland often shows as a calcified formation on X-ray because mercury, phosphates and
+    calcium and phosphorus carbonates accumulate in it with age ('brain sand').
+  claim_ru: Статья говорит, что эпифиз на рентгене часто виден как кальцинированное образование, поскольку с возрастом в нём
+    накапливаются ртуть, фосфаты, карбонаты кальция и фосфора («мозговой песок»).
+  type: observation
+  polarity: positive
+  scope_en: Anatomical statement without citation; the mercury component is the article's own wording.
+  scope_ru: Анатомическое утверждение без ссылки; компонент «ртуть» — формулировка самой статьи.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:77
+    quote: as with age, mercury, phosphates, and calcium and phosphorus carbonates accumulate in this organ
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-pineal-development-calcification-age
+  claim_en: The article says the pineal gland develops progressively up to 4-5 years of age, that after 8 years a reverse
+    process begins leading to calcification, and that as the gland's function deteriorates with age the whole body ages.
+  claim_ru: Статья говорит, что эпифиз прогрессивно развивается до 4–5 лет, после 8 лет начинается обратный процесс с кальцификацией,
+    а с возрастом функция железы ухудшается и стареет весь организм.
+  type: observation
+  polarity: positive
+  scope_en: Developmental claims without citation; link to a Belarusian university repository on the diffuse endocrine system
+    is given for a neighbouring sentence.
+  scope_ru: Утверждения о развитии без ссылки; рядом дана ссылка на репозиторий белорусского университета о диффузной эндокринной
+    системе.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: bsmu-diffuse-endocrine
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:323
+    quote: children experience progressive development of the pineal gland
+    relation: supports
+  - source: bsmu-diffuse-endocrine
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:323
+    quote: a reverse process begins, leading to
+    relation: supports
+  - source: bsmu-diffuse-endocrine
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:329
+    quote: the entire body ages
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-fluoride-accumulates-pineal
+  claim_en: The article, retelling a study by a University of Surrey researcher, says fluoride easily accumulates in the aging
+    pineal gland and also in a child's pineal gland, where significant calcification has been found.
+  claim_ru: Статья, пересказывая исследование исследователя Университета Суррея, говорит, что фторид легко накапливается в
+    стареющем эпифизе, а также в эпифизе ребёнка, где найдена значительная кальцификация.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of 'Fluoride deposition in the aged human pineal gland' (PMID 11275672); the article does not give sample
+    size or method.
+  scope_ru: Пересказ «Fluoride deposition in the aged human pineal gland» (PMID 11275672); выборка и метод в статье не приведены.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: luke-pineal-fluoride
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:93
+    quote: fluoride easily accumulates in the aging pineal gland
+    relation: supports
+  - source: luke-pineal-fluoride
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:93
+    quote: as a significant amount of calcification has been found in the pineal gland of young children
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The cited study (or a replication) finding no fluoride accumulation in the pineal gland, or no calcification
+    in children's glands.
+  falsifiable_by_ru: Цитируемое исследование (или его повторение), не обнаруживающее накопления фторида в эпифизе или кальцификации
+    у детей.
+  alternatives_en:
+  - The study may report fluoride in a calcified gland of elderly donors only; the article's extension to children rests on
+    a single clause.
+  alternatives_ru:
+  - Исследование может сообщать о фториде лишь в кальцифицированной железе пожилых доноров; распространение на детей в статье
+    держится на одной фразе.
+  assumptions_en:
+  - The article's retelling of the Surrey study is accurate.
+  assumptions_ru:
+  - Пересказ суррейского исследования в статье точен.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+- id: f-lucid-dim-fluoride-child-open
+  claim_en: The article says research is ongoing to determine whether fluoride affects the physiology of the pineal gland
+    in childhood, in particular melatonin synthesis, so the effect on function is not yet established.
+  claim_ru: Статья говорит, что исследования продолжаются, чтобы определить, влияет ли фторид на физиологию эпифиза в детстве,
+    в частности на синтез мелатонина; значит, влияние на функцию пока не установлено.
+  type: observation
+  polarity: negative
+  scope_en: Self-limiting statement.
+  scope_ru: Самоограничение.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: luke-pineal-fluoride
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:93
+    quote: Research is currently being conducted to determine
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-fluoride-not-in-brain-pineal-outside-bbb
+  claim_en: The article says fluoride does not accumulate in the brain, which has the lowest fluoride concentration of body
+    tissues because the blood-brain barrier limits its entry, but the pineal gland lies outside the blood-brain barrier.
+  claim_ru: Статья говорит, что фторид не накапливается в мозге, где его концентрация наименьшая среди тканей из-за гематоэнцефалического
+    барьера, но эпифиз расположен вне этого барьера.
+  type: observation
+  polarity: positive
+  scope_en: Source named by PubMed id; no numbers given.
+  scope_ru: Источник указан номером PubMed; чисел нет.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: luke-pineal-fluoride
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:103
+    quote: Of all the body tissues, the brain has the lowest concentration of fluoride
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The text hedges: ''It is believed that the blood-brain barrier limits the penetration of fluoride''. The claim
+      states the barrier explanation (''because'') as the article''s plain assertion.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-pineal-free-blood-access
+  claim_en: The article says the pineal gland is one of the few brain areas where the blood-brain barrier is practically absent,
+    so pinealocytes have free access to fluoride in the bloodstream.
+  claim_ru: Статья говорит, что эпифиз — одна из немногих областей мозга, где гематоэнцефалический барьер практически отсутствует,
+    поэтому пинеалоциты имеют свободный доступ к фториду в крови.
+  type: mechanism
+  polarity: positive
+  scope_en: Mechanism step for the fluoride claim; no citation for the barrier statement beyond the PubMed link above and
+    the author's own article on the barrier.
+  scope_ru: Звено механизма для утверждения о фториде; кроме ссылки PubMed выше и собственной статьи автора о барьере, цитат
+    нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: theoretical
+  evidence:
+  - source: luke-pineal-fluoride
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:113
+    quote: the blood-brain barrier is practically absent
+    relation: supports
+  - source: luke-pineal-fluoride
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:117
+    quote: pinealocytes have free access to fluoride in the bloodstream
+    relation: supports
+  - source: banchenko-adrenochrome
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:113
+    quote: in another article formatted similarly to a fragment of the course
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Histology or tracer studies showing that pinealocytes are shielded from blood-borne fluoride, or that
+    blood fluoride does not reach them.
+  falsifiable_by_ru: Гистологические или трассерные исследования, показывающие, что пинеалоциты защищены от фторида крови
+    или что фторид крови до них не доходит.
+  alternatives_en:
+  - Accumulation in the pineal may reflect fluoride binding to hydroxyapatite deposits rather than free access of cells to
+    blood fluoride.
+  alternatives_ru:
+  - Накопление в эпифизе может отражать связывание фторида с отложениями гидроксиапатита, а не свободный доступ клеток к фториду
+    крови.
+  assumptions_en:
+  - Absence of a blood-brain barrier means unimpeded contact of cells with fluoride in blood.
+  - Blood fluoride levels are high enough to matter.
+  assumptions_ru:
+  - Отсутствие гематоэнцефалического барьера означает беспрепятственный контакт клеток с фторидом крови.
+  - Уровень фторида в крови достаточно высок, чтобы иметь значение.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+- id: f-lucid-dim-melatonin-synthesis-pathway
+  claim_en: 'The article describes melatonin synthesis in pinealocytes: tryptophan to serotonin, then acetylation by AANAT
+    to N-acetylserotonin, then conversion to melatonin by HIOMT (ASMT), with enzyme activity high at night.'
+  claim_ru: 'Статья описывает синтез мелатонина в пинеалоцитах: триптофан → серотонин → ацетилирование AANAT до N-ацетилсеротонина
+    → превращение в мелатонин ферментом HIOMT (ASMT); активность ферментов высока ночью.'
+  type: mechanism
+  polarity: positive
+  scope_en: Standard biochemistry with Wikipedia links.
+  scope_ru: Стандартная биохимия со ссылками на Википедию.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:117
+    quote: Pinealocytes synthesize the hormone melatonin
+    relation: supports
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:117
+    quote: N-acetylserotonin is converted into melatonin by the enzyme hydroxyindole-O-methyltransferase (HIOMT)
+    relation: supports
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:123
+    quote: The activity of these enzymes is high at night
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-pineal-may-isolate-fluoride
+  claim_en: The article says that, combined with the presence of hydroxyapatite (HA), the findings suggest the pineal gland
+    may isolate fluoride from the bloodstream; calcium was measured by atomic absorption spectroscopy.
+  claim_ru: Статья говорит, что вместе с наличием гидроксиапатита (HA) находки позволяют предположить, что эпифиз может изолировать
+    фторид из кровотока; кальций измеряли атомно-абсорбционной спектроскопией.
+  type: review-statement
+  polarity: positive
+  scope_en: Hedged ('suggests'); method named, no data.
+  scope_ru: Осторожная формулировка («предполагает»); метод назван, данных нет.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: luke-pineal-fluoride
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:123
+    quote: suggests that the pineal gland may isolate fluoride from the bloodstream
+    relation: supports
+  - source: luke-pineal-fluoride
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:123
+    quote: were determined using atomic absorption spectroscopy
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The text says 'This fact [enzyme activity high at night], combined with the presence of HA, suggests...'. The claim
+      says 'the findings' and expands HA to hydroxyapatite; neither is stated in the article.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-calcification-blocks-lucid-dreaming
+  claim_en: The article presents pineal calcification as the cause of the absence of lucid dreaming and of the loss of extrasensory
+    abilities, and lists the main reasons for the calcification.
+  claim_ru: Статья представляет кальцификацию эпифиза как причину отсутствия осознанных сновидений и утраты экстрасенсорных
+    способностей и перечисляет основные причины кальцификации.
+  type: causal
+  polarity: positive
+  scope_en: Section heading plus the sentence that follows; no study links calcification to lucid dreaming.
+  scope_ru: Заголовок раздела и следующее предложение; исследования связи кальцификации с осознанными сновидениями не приведено.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:129
+    quote: Reasons for the absence of lucid dreaming and loss of extrasensory abilities
+    relation: supports
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:131
+    quote: such a situation with the calcification of the
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A comparison of lucid-dream frequency (and any measured 'extrasensory' task) between people with imaging-confirmed
+    pineal calcification and people without, matched for age, sleep and practice, that finds no difference.
+  falsifiable_by_ru: Сравнение частоты осознанных сновидений (и любого измеримого «экстрасенсорного» задания) у людей с подтверждённой
+    визуализацией кальцификацией эпифиза и без неё при равных возрасте, сне и практике, не показывающее различия.
+  alternatives_en:
+  - Lucid dreaming depends mainly on training, sleep quality and dream recall, not on the state of the pineal gland.
+  - Age or sleep disorders lower both pineal function and dream recall without calcification being the cause.
+  alternatives_ru:
+  - Осознанные сновидения зависят прежде всего от тренировки, качества сна и запоминания снов, а не от состояния эпифиза.
+  - Возраст или нарушения сна снижают и функцию эпифиза, и запоминание снов, а кальцификация не является причиной.
+  assumptions_en:
+  - The pineal gland takes part in lucid dreaming (the article cites no study for this).
+  - Lucid dreaming and 'extrasensory abilities' can be measured.
+  - Pineal calcification is a measurable, relevant state.
+  assumptions_ru:
+  - Эпифиз участвует в осознанных сновидениях (статья не приводит исследований).
+  - Осознанные сновидения и «экстрасенсорные способности» поддаются измерению.
+  - Кальцификация эпифиза — измеримое и значимое состояние.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+- id: f-lucid-dim-mercury-main-toxin
+  claim_en: The article teaches that mercury and mercury-containing preparations are perhaps the most harmful toxin for the
+    pineal gland, that dental amalgams constantly poison it and should be replaced on a doctor's advice for anyone who wants
+    to progress in magic and lucid dreaming.
+  claim_ru: Статья учит, что ртуть и ртутьсодержащие препараты, пожалуй, самый вредный токсин для эпифиза, что зубные амальгамы
+    постоянно его отравляют и их стоит заменить по совету врача тому, кто хочет продвигаться в магии и осознанных сновидениях.
+  type: causal
+  polarity: positive
+  scope_en: Teaching in the lecturer's voice; medical advice without source.
+  scope_ru: Наставление голосом лектора; медицинский совет без источника.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:133
+    quote: Mercury and mercury-containing preparations are perhaps the most harmful and dangerous toxin for the pineal gland.
+    relation: supports
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:133
+    quote: Dental amalgams containing mercury are pineal toxins and constantly poison it.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A controlled study showing that pineal mercury load or removal of dental amalgam bears no relation to
+    pineal calcification, melatonin output or lucid-dream frequency.
+  falsifiable_by_ru: Контролируемое исследование, показывающее, что ртутная нагрузка эпифиза или удаление амальгамы не связаны
+    с кальцификацией эпифиза, выработкой мелатонина или частотой осознанных сновидений.
+  alternatives_en:
+  - Pineal calcification with age is driven by other factors; mercury from amalgam reaches the pineal in negligible amounts.
+  alternatives_ru:
+  - Кальцификация эпифиза с возрастом вызвана другими факторами; ртуть из амальгамы попадает в эпифиз в ничтожных количествах.
+  assumptions_en:
+  - Mercury from amalgam and food reaches the pineal gland in meaningful amounts.
+  - Mercury promotes calcification or impairs the gland.
+  - Progress in lucid dreaming depends on the gland.
+  assumptions_ru:
+  - Ртуть из амальгамы и пищи попадает в эпифиз в значимых количествах.
+  - Ртуть способствует кальцификации или нарушает работу железы.
+  - Успехи в осознанных сновидениях зависят от железы.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+- id: f-lucid-dim-vaccines-thiomersal
+  claim_en: The article says medical vaccines generally contain mercury derivatives, that the vaccine preservative thiomersal
+    is methylmercury which is hard to remove from the brain, and advises analysing vaccines carefully, especially for children.
+  claim_ru: Статья говорит, что медицинские вакцины в целом содержат производные ртути, что консервант вакцин тиомерсал —
+    это метилртуть, которую трудно вывести из мозга, и советует внимательно анализировать используемые вакцины, особенно детские.
+  type: causal
+  polarity: positive
+  scope_en: Health advice stated in the lecturer's voice with a Wikipedia link for thiomersal; the article itself equates
+    thiomersal with methylmercury.
+  scope_ru: Совет о здоровье голосом лектора со ссылкой на Википедию о тиомерсале; сама статья приравнивает тиомерсал к метилртути.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:133
+    quote: Medical vaccines generally also contain mercury derivatives.
+    relation: supports
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:133
+    quote: and it is very difficult to remove from the brain once it gets there
+    relation: supports
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:141
+    quote: Therefore, analyze very carefully the vaccines used, especially for children.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-mercury-food-lamps
+  claim_en: The article warns that large fish (tuna, dolphin), shrimp and oysters carry more mercury, and that energy-saving
+    and daylight lamps release mercury vapour when broken.
+  claim_ru: Статья предупреждает, что крупная рыба (тунец, дельфин), креветки и устрицы содержат больше ртути, а энергосберегающие
+    и люминесцентные лампы выделяют пары ртути при разбитии.
+  type: observation
+  polarity: positive
+  scope_en: Practical caution without source.
+  scope_ru: Практическое предостережение без источника.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:147
+    quote: the larger the fish, the higher the concentration of mercury in its tissues
+    relation: supports
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:147
+    quote: contain mercury vapors
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-fluoride-toothpaste-calcifies
+  claim_en: The article teaches that fluoride in toothpaste and tap water is a heavy poison for the pineal gland, calcifies
+    its tissue and encases it in a shell until it turns to stone, and that fluoride toothpaste should be avoided at all costs.
+  claim_ru: Статья учит, что фтор в зубной пасте и водопроводной воде — тяжёлый яд для эпифиза, кальцифицирует его ткань и
+    заключает железу в оболочку, пока она не превратится в камень, и что пасты с фторидом нужно избегать.
+  type: causal
+  polarity: positive
+  scope_en: Teaching with Wikipedia link on fluorine; contrasts with the article's own statement that the effect of fluoride
+    on pineal physiology is still being researched.
+  scope_ru: Наставление со ссылкой на Википедию о фторе; расходится с собственным утверждением статьи, что влияние фторида
+    на физиологию эпифиза ещё изучается.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:153
+    quote: Fluoride calcifies the tissues of the pineal gland and essentially encases the gland in a shell, after which it
+      turns into stone.
+    relation: supports
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:153
+    quote: Avoid at all costs toothpastes containing fluoride.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A comparison of pineal calcification and function between groups with and without exposure to fluoridated
+    toothpaste and water that finds the same calcification.
+  falsifiable_by_ru: Сравнение кальцификации и функции эпифиза в группах с использованием и без использования фторированной
+    зубной пасты и воды, показывающее одинаковую кальцификацию.
+  alternatives_en:
+  - Calcification is age-related; fluoride deposition is a marker, not a cause.
+  - Fluoride from toothpaste is too little to reach the pineal in effective doses.
+  alternatives_ru:
+  - Кальцификация связана с возрастом; отложение фторида — маркер, а не причина.
+  - Фторида из зубной пасты слишком мало, чтобы достичь эпифиза в действующих дозах.
+  assumptions_en:
+  - Fluoride from toothpaste and tap water reaches the pineal gland.
+  - Fluoride causes calcification rather than merely accumulating.
+  - A calcified gland loses function.
+  assumptions_ru:
+  - Фторид из зубной пасты и водопроводной воды достигает эпифиза.
+  - Фторид вызывает кальцификацию, а не просто накапливается.
+  - Кальцифицированная железа теряет функцию.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+- id: f-lucid-dim-other-toxins-list
+  claim_en: 'The article lists further pineal toxins: pesticides in food, alcohol and smoking regardless of price or appearance,
+    sugar and artificial sweeteners (aspartame), phenylalanine, E-numbers starting with 1, deodorants, cleaning agents, mouthwash
+    and air fresheners.'
+  claim_ru: 'Статья перечисляет прочие токсины для эпифиза: пестициды в еде, алкоголь и курение независимо от цены и вида,
+    сахар и подсластители (аспартам), фенилаланин, добавки E1xx, дезодоранты, чистящие средства, ополаскиватели и освежители
+    воздуха.'
+  type: observation
+  polarity: positive
+  scope_en: Bare list with Wikipedia links; no evidence for pineal toxicity.
+  scope_ru: Перечень со ссылками на Википедию; доказательств токсичности для эпифиза нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:163
+    quote: most pesticides used as elements to combat pests and plant diseases are found in food products and are toxic to
+      the pineal gland
+    relation: supports
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:167
+    quote: the harmful effect does not depend on the price and appearance
+    relation: supports
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:175
+    quote: Sugar and artificial sweeteners
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-mercury-removal-algae
+  claim_en: The article says mercury can be removed from the body within two years by daily use of chlorella, wheatgrass sprouts
+    and spirulina.
+  claim_ru: Статья говорит, что ртуть можно вывести из организма за два года ежедневным употреблением хлореллы, ростков пшеницы
+    и спирулины.
+  type: method
+  polarity: positive
+  scope_en: Teaching with Wikipedia links; no study named for the two-year figure.
+  scope_ru: Наставление со ссылками на Википедию; исследования для срока в два года нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:187
+    quote: Mercury can be removed from the body within two years
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: Measurements of body mercury load before and after two years of daily chlorella, wheatgrass and spirulina
+    showing no reduction against a control group.
+  falsifiable_by_ru: Измерения ртутной нагрузки тела до и после двух лет ежедневного приёма хлореллы, ростков пшеницы и спирулины,
+    не показывающие снижения по сравнению с контролем.
+  alternatives_en:
+  - Any fall in mercury comes from stopping exposure (fish, amalgam), not from the algae.
+  alternatives_ru:
+  - Любое снижение ртути связано с прекращением воздействия (рыба, амальгама), а не с водорослями.
+  assumptions_en:
+  - Mercury is stored in the body in a form these products can remove; two years is a sufficient period.
+  assumptions_ru:
+  - Ртуть хранится в организме в форме, которую эти продукты способны вывести; двух лет достаточно.
+- id: f-lucid-dim-cilantro-cocoa-detox
+  claim_en: The article says daily cilantro can help remove mercury from brain tissue, and raw cocoa in large doses removes
+    toxins from the pineal gland because of its antioxidants.
+  claim_ru: Статья говорит, что ежедневное употребление кинзы может помочь вывести ртуть из ткани мозга, а сырое какао в больших
+    дозах очищает эпифиз от токсинов благодаря антиоксидантам.
+  type: method
+  polarity: positive
+  scope_en: Teaching with Wikipedia links; no study named.
+  scope_ru: Наставление со ссылками на Википедию; исследований нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:247
+    quote: can help remove mercury from brain tissue
+    relation: supports
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:253
+    quote: from the pineal gland due to its high content of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: A controlled study showing that daily cilantro does not lower brain mercury and raw cocoa does not change
+    pineal toxin load.
+  falsifiable_by_ru: Контролируемое исследование, показывающее, что ежедневная кинза не снижает ртуть в мозге, а сырое какао
+    не меняет токсическую нагрузку эпифиза.
+  alternatives_en:
+  - Antioxidant content does not imply removal of toxins from a specific gland; any effect is general nutrition.
+  alternatives_ru:
+  - Содержание антиоксидантов не означает вывода токсинов из конкретной железы; любой эффект — общее питание.
+  assumptions_en:
+  - Cilantro and cocoa act on brain and pineal tissue in practice; the antioxidant explanation is the mechanism.
+  assumptions_ru:
+  - Кинза и какао на практике действуют на ткань мозга и эпифиза; механизм — антиоксидантное действие.
+- id: f-lucid-dim-chlorella-biology
+  claim_en: 'The article retells the biology of chlorella: Brandt and Entz independently recognised that zoochlorellae are
+    independent organisms, Beyerinck united free-living and symbiotic forms in one genus, and chlorella survives in a unicellular
+    host only if it enters the cortical plasma layer rather than the digesting endoplasm.'
+  claim_ru: 'Статья пересказывает биологию хлореллы: Брандт и Энц независимо признали зоохлореллы самостоятельными организмами,
+    Бейеринк объединил свободноживущие и симбиотические формы в один род, а хлорелла живёт в одноклеточном хозяине, лишь если
+    попадает в корковый слой плазмы, а не в переваривающую эндоплазму.'
+  type: review-statement
+  polarity: positive
+  scope_en: Historical-biological summary with Wikipedia links; no primary works named.
+  scope_ru: Историко-биологическая справка со ссылками на Википедию; первоисточники не названы.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:195
+    quote: independently of each other, first recognized their
+    relation: supports
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:203
+    quote: combined them into a single genus
+    relation: supports
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:203
+    quote: remains living in symbiosis with the animal
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-wheatgrass-claims
+  claim_en: The article says wheatgrass contains 400 live enzymes and 95 essential micro and macro elements, is hypoallergenic
+    and suitable for children, pregnant and lactating women, and supports blood regeneration via vitamins K and B12.
+  claim_ru: Статья говорит, что ростки пшеницы содержат 400 живых ферментов и 95 микро- и макроэлементов, гипоаллергенны и
+    подходят детям, беременным и кормящим, а витамины K и B12 способствуют обновлению крови.
+  type: observation
+  polarity: positive
+  scope_en: Nutritional claims with Wikipedia links; no study or analysis named.
+  scope_ru: Утверждения о питательности со ссылками на Википедию; исследований и анализов нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:211
+    quote: Wheatgrass contains 400 live enzymes
+    relation: supports
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:211
+    quote: The product is hypoallergenic, suitable for consumption by children, pregnant women, women during
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-wheat-gm-ancient-civilisations
+  claim_en: The article says cultivated wheat varieties are genetically modified products and that the modification was carried
+    out by previous highly advanced civilisations, with technologies far beyond ours, including for purposes described in
+    the course; it points to a video by Andrey Sklyarov.
+  claim_ru: Статья говорит, что культурные сорта пшеницы — генетически модифицированные продукты, а модификацию провели прежние
+    высокоразвитые цивилизации с технологиями, намного превосходящими нынешние, в том числе для целей, описанных в курсе;
+    приводится видео Андрея Склярова.
+  type: hypothesis
+  polarity: positive
+  scope_en: Esoteric/alternative-history claim presented as fact; supported only by a pointer to a video.
+  scope_ru: Эзотерическое/альтернативно-историческое утверждение подаётся как факт; опора — лишь ссылка на видео.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sklyarov-wheat-video
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:211
+    quote: and this modification was carried out by previous highly advanced civilizations including for purposes described
+      in this course
+    relation: supports
+  - source: sklyarov-wheat-video
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:213
+    quote: Andrey Sklyarov talks about 1200 stories of genetically modified wheat varieties.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-spirulina-history
+  claim_en: 'The article retells the history of spirulina: eaten by the Aztecs (tecuitlatl) from Lake Texcoco until the 16th
+    century, with no descriptions of daily use by neighbouring tribes afterwards, still harvested at Lake Chad (dihé) and
+    Lake Qinghai, and cultivated in Russia.'
+  claim_ru: 'Статья пересказывает историю спирулины: её ели ацтеки (текуитлатль) с озера Тескоко до XVI века, после чего описаний
+    ежедневного употребления соседними племенами нет; её по-прежнему собирают на озёрах Чад (дихе) и Цинхай и выращивают в
+    России.'
+  type: review-statement
+  polarity: positive
+  scope_en: Wikipedia-based historical summary; one explicit absence-of-evidence statement.
+  scope_ru: Историческая справка по Википедии; одно явное утверждение об отсутствии свидетельств.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:215
+    quote: was a food source for the
+    relation: supports
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:223
+    quote: descriptions of the use of spirulina as a daily food source by neighboring tribes after the 16th century are absent
+    relation: supports
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:239
+    quote: Spirulina is actively cultivated, including in Russia
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-decalcification-needs-ion-charge
+  claim_en: 'The article says removing calcification from the pineal gland is harder than avoiding toxins: blood pH and the
+    external charge of air ions must change, because pineal calcification is an interaction of fluoride-ion charge with the
+    charge of pineal cells.'
+  claim_ru: 'Статья говорит, что снять кальцификацию с эпифиза сложнее, чем избегать токсинов: нужно менять pH крови и внешний
+    заряд воздушных ионов, поскольку кальцификация эпифиза — взаимодействие заряда ионов фтора с зарядом клеток самого эпифиза.'
+  type: mechanism
+  polarity: positive
+  scope_en: Own mechanism claim; no source, no data.
+  scope_ru: Собственное утверждение о механизме; источника и данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:261
+    quote: things are more complicated
+    relation: supports
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:261
+    quote: fluorine ions and the charge of cells of the pineal gland itself
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A controlled measurement of pineal calcification before and after air-ion exposure or a change in blood
+    pH that finds no change.
+  falsifiable_by_ru: Контролируемое измерение кальцификации эпифиза до и после воздействия аэроионов или изменения pH крови,
+    не обнаруживающее изменения.
+  alternatives_en:
+  - Pineal calcification is a largely irreversible mineral deposit; charge interaction is not its mechanism.
+  alternatives_ru:
+  - Кальцификация эпифиза — в основном необратимое минеральное отложение; взаимодействие зарядов не является её механизмом.
+  assumptions_en:
+  - Calcification arises from the interaction of fluoride-ion charge with the charge of pineal cells.
+  - Blood pH and air-ion charge can be changed in a way that reaches the gland.
+  assumptions_ru:
+  - Кальцификация возникает из взаимодействия заряда ионов фтора с зарядом клеток эпифиза.
+  - pH крови и заряд аэроионов можно изменить так, что это достигнет железы.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+- id: f-lucid-dim-chizhevsky-kaluga-lab-1919
+  claim_en: The article says that in 1919 in Kaluga the young naturalist Alexander Chizhevsky, a student of Tsiolkovsky, began
+    experimental research on the influence of atmospheric electricity on living organisms, after reading in 1915 about the
+    experiments of Ivan Kiyanitsyn.
+  claim_ru: Статья говорит, что в 1919 году в Калуге молодой естествоиспытатель Александр Чижевский, ученик Циолковского,
+    начал экспериментальные исследования влияния атмосферного электричества на живые организмы, прочитав в 1915 году об опытах
+    Ивана Кияницына.
+  type: observation
+  polarity: positive
+  scope_en: Biographical retelling from Wikipedia and an encyclopedia; dates as printed.
+  scope_ru: Биографический пересказ по Википедии и энциклопедии; даты как напечатаны.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: chizhevsky-works
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:267
+    quote: began experimental research on the
+    relation: supports
+  - source: kiyanitsyn
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:267
+    quote: became acquainted with articles describing the experiments of military physician-hygienist Ivan Ivanovich Kiyanytsyn
+    relation: supports
+  - source: kiyanitsyn
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:269
+    quote: Ivan Ivanovich Kiyanytsyn
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-kiyanitsyn-cotton-air
+  claim_en: 'The article retells Kiyanitsyn''s experiment: animals in air filtered through cotton fell ill and died, controls
+    with ordinary air lived; Kiyanitsyn blamed missing ''oxidizing microorganisms'', but physicists and biologists did not
+    accept this, and Professors Skvortsov and Pilchikov blamed missing charged air particles.'
+  claim_ru: 'Статья пересказывает опыт Кияницына: животные в воздухе, пропущенном через вату, заболевали и погибали, контрольные
+    с обычным воздухом жили; Кияницын объяснял это отсутствием «окисляющих микроорганизмов», но физики и биологи это не приняли,
+    а профессора Скворцов и Пильчиков связали гибель с отсутствием заряженных частиц воздуха.'
+  type: observation
+  polarity: positive
+  scope_en: Retold experiment from an encyclopedia entry; no numbers.
+  scope_ru: Пересказ опыта по энциклопедической статье; чисел нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kiyanitsyn
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:271
+    quote: the test animals fell ill and died after a certain period of time
+    relation: supports
+  - source: kiyanitsyn
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:271
+    quote: this conclusion was not accepted by well-known physicists and biologists
+    relation: supports
+  - source: kiyanitsyn
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:271
+    quote: considered the absence of electrically charged air particles in the chambers
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-chizhevsky-aeroionizer
+  claim_en: The article says Chizhevsky coined the terms aeroion, aeroionisation and aeroionotherapy, built an aeroionizer
+    and in 1931 proposed the electroeffluvial chandelier that now bears his name.
+  claim_ru: Статья говорит, что Чижевский ввёл термины аэроион, аэроионизация, аэроионотерапия, создал аэроионизатор и в 1931
+    году предложил конструкцию электроэффлювиальной люстры, носящей теперь его имя.
+  type: observation
+  polarity: positive
+  scope_en: Historical summary based on Wikipedia.
+  scope_ru: Историческая справка по Википедии.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:277
+    quote: in 1931 proposed the design of an electroeffluvial chandelier
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The text reads 'The atmosphere ions were named [A. L. Chizhevsky] aeroions...' (link anchors, no 'by' or 'coined');
+      that Chizhevsky coined all three terms is an inference from garbled wording and cannot be shown from the text.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-chandelier-specs
+  claim_en: 'The article gives the chandelier''s specifications: needles up to 50 mm long and 1 mm thick on a grid, negative
+    voltage not below 25 kV, current below 0.03 mA with a 1 GOhm limiting resistor, and says the full build was published
+    in the magazine Radio in the January, February and May 1997 issues.'
+  claim_ru: 'Статья приводит параметры люстры: иглы до 50 мм длиной и 1 мм толщиной на сетке, отрицательное напряжение не
+    ниже 25 кВ, ток ниже 0,03 мА с ограничивающим резистором 1 ГОм; полное описание, по статье, вышло в журнале «Радио» в
+    январском, февральском и майском номерах 1997 года.'
+  type: method
+  polarity: positive
+  scope_en: Technical description with scans of the magazine pages; the numbers are those printed by the article.
+  scope_ru: Техническое описание со сканами страниц журнала; числа — те, что напечатаны в статье.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: radio-1997
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:283
+    quote: should not be less than 25 kV
+    relation: supports
+  - source: radio-1997
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:283
+    quote: the current on the chandelier should be below 0.03 mA
+    relation: supports
+  - source: radio-1997
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:283
+    quote: for independent creation of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-chizhevsky-only-light-oxygen-ions
+  claim_en: The article quotes Chizhevsky as saying that numerous ionizers proposed by various inventors cannot create the
+    light oxygen aeroions that benefit people, and that hydroions and ions from radioactive sources are unsuitable.
+  claim_ru: 'Статья цитирует Чижевского: многочисленные ионизаторы, предложенные изобретателями, не могут создавать лёгкие
+    кислородные аэроионы, полезные людям, а гидроионы и ионы от радиоактивных источников непригодны.'
+  type: review-statement
+  polarity: positive
+  scope_en: Quotation attributed to Chizhevsky without a work or page.
+  scope_ru: Цитата, приписанная Чижевскому, без указания труда и страницы.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: chizhevsky-works
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:299
+    quote: Numerous ionizers proposed by various inventors cannot be used under any circumstances to create light oxygen aeroions
+      in the air
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-chandelier-decalcifies-pineal
+  claim_en: The article says Chizhevsky chandeliers, which replace ordinary oxygen with negative aeroions in breathed air,
+    are needed for decalcification of the pineal gland, and cites a 1974 Polish book by Janusz Wojciechowski (Russian edition
+    1978) as describing how to make them.
+  claim_ru: Статья говорит, что люстры Чижевского, заменяющие в вдыхаемом воздухе обычный кислород на отрицательные аэроионы,
+    необходимы для декальцинации эпифиза, и ссылается на польскую книгу Януша Войцеховского 1974 года (русское издание 1978)
+    с описанием их изготовления.
+  type: causal
+  polarity: positive
+  scope_en: The decalcification claim is the lecturer's own; the book is cited only for the construction.
+  scope_ru: Утверждение о декальцинации — собственное лектора; книга приведена лишь для конструкции.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: wojciechowski-toys
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:303
+    quote: so necessary for
+    relation: supports
+  - source: wojciechowski-toys
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:303
+    quote: with those containing negative aerions
+    relation: supports
+  - source: wojciechowski-toys
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:303
+    quote: was described in the book by the
+    relation: supports
+  - source: wojciechowski-toys
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:303
+    quote: and then translated into Russian by the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A controlled trial of Chizhevsky-chandelier exposure against a sham device, with imaging of pineal calcification,
+    that finds no reduction.
+  falsifiable_by_ru: Контролируемое испытание воздействия люстры Чижевского против имитации с визуализацией кальцификации
+    эпифиза, не показывающее уменьшения.
+  alternatives_en:
+  - Any reported benefit comes from placebo, relaxation, ventilation or ozone effects, not from decalcification.
+  alternatives_ru:
+  - Любой сообщаемый эффект связан с плацебо, расслаблением, вентиляцией или озоном, а не с декальцинацией.
+  assumptions_en:
+  - Negative air ions reach the pineal gland by breathing.
+  - Pineal calcification is reversible.
+  - Air ions have a decalcifying effect.
+  assumptions_ru:
+  - Отрицательные аэроионы достигают эпифиза при дыхании.
+  - Кальцификация эпифиза обратима.
+  - Аэроионы оказывают декальцинирующий эффект.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+- id: f-lucid-dim-pineal-functions-list
+  claim_en: 'The article lists pineal functions: melatonin production, regulation of phosphorus, calcium and magnesium exchange
+    and of water-electrolyte balance, peptides that suppress sex hormones and thyroid hormones, and adrenoglomerulotropin
+    formed from melatonin.'
+  claim_ru: 'Статья перечисляет функции эпифиза: выработка мелатонина, регуляция обмена фосфора, кальция и магния и водно-электролитного
+    баланса, пептиды, подавляющие половые и тиреоидные гормоны, и адреногломерулотропин, образующийся из мелатонина.'
+  type: review-statement
+  polarity: positive
+  scope_en: Physiology list; one link to a military-academy dissertation for phosphorus/calcium/magnesium exchange.
+  scope_ru: Список функций; одна ссылка на диссертацию военной академии по обмену фосфора, кальция и магния.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: savelyeva-dissertation
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:339
+    quote: production of the hormone melatonin (not to be confused with melanin);
+    relation: supports
+  - source: savelyeva-dissertation
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:345
+    quote: phosphorus, calcium, and magnesium exchange;
+    relation: supports
+  - source: savelyeva-dissertation
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:369
+    quote: a hormone formed as a result of the biotransformation of melatonin
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-light-interrupts-melatonin
+  claim_en: The article says melatonin is produced at night and a short light pulse is enough to interrupt its production,
+    so it is important to keep a day-and-night schedule.
+  claim_ru: Статья говорит, что мелатонин вырабатывается ночью, а прервать его выработку достаточно коротким световым импульсом,
+    поэтому важно соблюдать режим дня и ночи.
+  type: observation
+  polarity: positive
+  scope_en: Common-physiology claim with a Wikipedia link.
+  scope_ru: Общее физиологическое утверждение со ссылкой на Википедию.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:375
+    quote: To interrupt the melatonin production process, a short light pulse is sufficient
+    relation: supports
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:381
+    quote: so it is important to maintain a day and night schedule
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-melatonin-age-cycle
+  claim_en: The article says melatonin secretion peaks at sexual maturation, declines with age (causing unexplained insomnia
+    in the elderly), and in women is highest during menstruation and lowest during ovulation.
+  claim_ru: Статья говорит, что секреция мелатонина максимальна в период полового созревания, с возрастом снижается (вызывая
+    необъяснимую бессонницу у пожилых), а у женщин максимальна при менструации и минимальна при овуляции.
+  type: observation
+  polarity: positive
+  scope_en: Physiology statement without citation.
+  scope_ru: Физиологическое утверждение без ссылки.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:389
+    quote: The peak of melatonin secretion is observed during the period of sexual maturation
+    relation: supports
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:389
+    quote: The highest level of melatonin in the blood is registered in women during menstruation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-pictogram-melatonin-2011
+  claim_en: The article says that on 23 July 2011 in Wiltshire, United Kingdom, a pictogram in the form of a spatial melatonin
+    molecule appeared in a wheat field, and that the author discusses how such pictograms appear in his series 'How I found
+    my way home' (two parts out, a third scheduled).
+  claim_ru: Статья говорит, что 23 июля 2011 года в Уилтшире (Великобритания) в пшеничном поле появилась пиктограмма в форме
+    пространственной молекулы мелатонина, и что автор рассматривает появление таких пиктограмм в цикле «Как я нашёл дорогу
+    домой» (вышли две части, третья планируется).
+  type: observation
+  polarity: positive
+  scope_en: Event stated with date and place; no photograph credit or source for the event; series status is a dated fact
+    about ASRP-adjacent publishing.
+  scope_ru: Событие названо с датой и местом; источника события и авторства снимка нет; статус цикла — датируемый факт о публикациях
+    автора.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-how-i-found-series
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:395
+    quote: On July 23, 2011, in Wiltshire, United Kingdom, a pictogram in the form of a spatial molecule of melatonin appeared
+      in a wheat field
+    relation: supports
+  - source: banchenko-how-i-found-series
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:395
+    quote: I extensively discuss where and for what reasons, and most importantly how, pictograms appear
+    relation: supports
+  - source: banchenko-how-i-found-series
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:395
+    quote: two parts of the series have been released, and the third is scheduled for publication
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-melatonin-functions-list
+  claim_en: 'The article lists melatonin functions: circadian rhythm support, immune activation, antioxidant effect, soothing
+    and stress reduction, and slowing metabolism and ageing; it qualifies the lifespan claim as demonstrated in laboratory
+    animals, and says an excess of melatonin is as harmful as deficiency.'
+  claim_ru: 'Статья перечисляет функции мелатонина: поддержка циркадных ритмов, активация иммунитета, антиоксидантное действие,
+    успокаивающее действие, замедление обмена и старения; продление жизни оговорено как показанное в лабораторных исследованиях
+    на животных, а избыток мелатонина назван столь же вредным, как недостаток.'
+  type: review-statement
+  polarity: positive
+  scope_en: Physiology list without citation; includes two self-limiting qualifications.
+  scope_ru: Список функций без ссылки; содержит две самоограничивающие оговорки.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:412
+    quote: activation of the immune system
+    relation: supports
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:439
+    quote: demonstrated in laboratory studies on the administration of melatonin in animals
+    relation: supports
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:441
+    quote: However, an excess of melatonin is also harmful
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-melatonin-medical-claims
+  claim_en: The article says the latest medical research shows melatonin helps prevent atherosclerosis and hypertension, that
+    a pathologically small pineal volume is linked to schizophrenia risk, that reduced pineal secretion is a factor in malignant
+    transformation, and that Epithalamin, an extract of cattle pineal gland, slows tumour growth.
+  claim_ru: 'Статья говорит, что новейшие медицинские исследования показывают: мелатонин помогает предотвращать атеросклероз
+    и гипертонию, патологически малый объём эпифиза связан с риском шизофрении, сниженная секреция эпифиза — фактор злокачественной
+    трансформации, а Эпиталамин (экстракт эпифиза крупного рогатого скота) замедляет рост опухолей.'
+  type: review-statement
+  polarity: positive
+  scope_en: '''Latest medical research'' is not named; medical claims including a cancer drug.'
+  scope_ru: «Новейшие исследования» не названы; медицинские утверждения, включая препарат при раке.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: lucid-dim-literature-implicit
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:447
+    quote: The latest medical research shows that
+    relation: supports
+  - source: lucid-dim-literature-implicit
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:447
+    quote: There is also a link between pathologically small pineal gland volume and an increased risk of developing schizophrenia
+    relation: supports
+  - source: lucid-dim-literature-implicit
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:447
+    quote: which slows the growth of malignant tumors
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-serotonin-functions
+  claim_en: The article says pineal serotonin is responsible for mood regulation, analgesia, prolactin synthesis, blood clotting
+    and inflammatory and allergic reactions, digestion, and egg-cell maturation.
+  claim_ru: Статья говорит, что серотонин эпифиза отвечает за регуляцию настроения, обезболивание, синтез пролактина, свёртывание
+    крови, воспалительные и аллергические реакции, пищеварение и созревание яйцеклеток.
+  type: review-statement
+  polarity: positive
+  scope_en: Physiology list without citation.
+  scope_ru: Список функций без ссылки.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:455
+    quote: 'Serotonin, produced by the pineal gland, is responsible for the following processes in the human body:'
+    relation: supports
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:457
+    quote: mood regulation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-dmt-pineal-rem
+  claim_en: The article says dimethyltryptamine (DMT) is an endogenous psychedelic specifically produced by the pineal gland,
+    acting during REM sleep as an agonist of 5-HT2A receptors, and that its brain synthesis was discovered half a century
+    ago, being most active in the pineal gland during REM sleep.
+  claim_ru: Статья говорит, что диметилтриптамин (DMT) — эндогенный психоделик, специально вырабатываемый эпифизом и действующий
+    в фазе быстрого сна как агонист рецепторов 5-HT2A; его синтез в мозге открыт полвека назад и наиболее активен в эпифизе
+    во время быстрого сна.
+  type: observation
+  polarity: positive
+  scope_en: Statement from a Wikipedia passage and the author's text; no measurement of pineal DMT in humans is cited.
+  scope_ru: Утверждение из статьи Википедии и текста автора; измерений DMT в эпифизе человека не приведено.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:468
+    quote: specifically produced by the
+    relation: supports
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:532
+    quote: Half a century ago, it was discovered that in small amounts
+    relation: supports
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:532
+    quote: or rapid eye movement sleep
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Direct sampling showing no DMT synthesis in the human pineal gland during REM sleep, or DMT levels unrelated
+    to sleep stage, would falsify it.
+  falsifiable_by_ru: Прямое измерение, показывающее отсутствие синтеза DMT в эпифизе человека во время быстрого сна или независимость
+    уровня DMT от фазы сна, опровергло бы утверждение.
+  alternatives_en:
+  - DMT is produced in various tissues (lung, brain) and the pineal source in humans is not established.
+  alternatives_ru:
+  - DMT образуется в разных тканях (лёгкие, мозг), и эпифиз как источник у человека не установлен.
+  assumptions_en:
+  - Trace endogenous DMT is physiologically relevant.
+  assumptions_ru:
+  - Следовые количества эндогенного DMT физиологически значимы.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+- id: f-lucid-dim-dmt-key-role-dreams
+  claim_en: The article says that, because DMT synthesis is most active in the pineal gland during REM sleep, an assumption
+    was made at once that DMT may play a key role in the occurrence of dreams.
+  claim_ru: Статья говорит, что поскольку синтез DMT наиболее активен в эпифизе во время быстрого сна, сразу было сделано
+    предположение, что DMT может играть ключевую роль в возникновении снов.
+  type: hypothesis
+  polarity: positive
+  scope_en: Presented by the article as an assumption; the lecture then ties it to its own course concepts.
+  scope_ru: Подано статьёй как предположение; затем лекция связывает его с понятиями собственного курса.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:532
+    quote: thus an assumption was immediately made
+    relation: supports
+  - source: self
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:532
+    quote: may play a key role in the occurrence of dreams
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Blocking or depleting endogenous DMT without changing dream occurrence or content would falsify the proposed
+    role.
+  falsifiable_by_ru: Блокада или истощение эндогенного DMT без изменения возникновения и содержания снов опровергли бы предполагаемую
+    роль.
+  alternatives_en:
+  - REM dreaming is explained by cholinergic and cortical activity without DMT.
+  alternatives_ru:
+  - Сновидения в быстром сне объясняются холинергической и корковой активностью без участия DMT.
+  assumptions_en:
+  - Endogenous DMT is present at active levels in REM sleep.
+  assumptions_ru:
+  - Эндогенный DMT присутствует на активных уровнях в быстром сне.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+- id: f-lucid-dim-dmt-history
+  claim_en: 'The article gives the history of DMT: first synthesised by Richard Manske in 1931; isolated by Gonçalves de Lima
+    in 1946 from Mimosa tenuiflora and named ''Nigerine''; psychoactivity first studied in the mid-1950s by Stephen Szára
+    after Sandoz refused to supply him LSD.'
+  claim_ru: 'Статья излагает историю DMT: впервые синтезирован Ричардом Манске в 1931 году; в 1946 году Гонсалвес де Лима
+    выделил его из корня Mimosa tenuiflora и назвал «Nigerine»; психоактивность в середине 1950-х впервые изучил Стивен Сара
+    после того, как Sandoz отказал ему в поставке ЛСД.'
+  type: observation
+  polarity: positive
+  scope_en: Historical retelling with Wikipedia links.
+  scope_ru: Историческая справка со ссылками на Википедию.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:486
+    quote: The first chemical synthesis
+    relation: supports
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:486
+    quote: were first studied in the mid-1950s by Hungarian doctor
+    relation: supports
+  - source: wikipedia-links
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:486
+    quote: refused to supply it due to the fear that
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-ayahuasca-tradition
+  claim_en: The article says tribes of South America use DMT-containing plants, with shamans conducting rituals on the basis
+    of the drink ayahuasca ('vine of the dead'), traditionally for communication with spirits, understanding one's mind and
+    insight into the body after death.
+  claim_ru: Статья говорит, что племена Южной Америки используют растения с DMT, шаманы проводят обряды на основе напитка
+    аяуаска («лоза мёртвых»), традиционно для общения с духами, понимания собственного разума и прозрения о теле после смерти.
+  type: observation
+  polarity: positive
+  scope_en: Ethnographic statement from a Wikipedia article; no fieldwork named.
+  scope_ru: Этнографическое утверждение из статьи Википедии; полевых работ не названо.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ayahuasca-tradition
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:490
+    quote: It is on the basis of this substance that shamans conduct rituals
+    relation: supports
+  - source: ayahuasca-tradition
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:490
+    quote: communication with spirits
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-ayahuasca-experience-reports
+  claim_en: The article says ayahuasca acts as a stimulant for a hormone already present in the brain, and that people who
+    underwent the ritual, including writer David Icke in his books, report a journey into the unknown, clear and lucid mind
+    and a 'realization of the infinitely eternal'.
+  claim_ru: Статья говорит, что аяуаска действует как стимулятор гормона, уже присутствующего в мозге, а прошедшие обряд,
+    включая писателя Дэвида Айка в его книгах, описывают путешествие в неизвестное, ясное сознание и «осознание бесконечно
+    вечного».
+  type: observation
+  polarity: positive
+  scope_en: Second-hand reports of subjective experience; Icke books are not specified; the article calls him a conspiracy-theory
+    enthusiast.
+  scope_ru: Пересказ субъективных переживаний; книги Айка не указаны; статья называет его энтузиастом теорий заговора.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: icke-books
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:502
+    quote: acts as a stimulant for a hormone that is already present in our brain in normal conditions
+    relation: supports
+  - source: icke-books
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:502
+    quote: extensively describes the experience of the Ayahuasca ceremony in his books
+    relation: supports
+  - source: icke-books
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:502
+    quote: realization of the infinitely eternal
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Merges separate statements (ayahuasca as stimulant of a brain hormone; what 'people' report; that the mind stays
+      clear) and attributes the reports to David Icke. The text only says Icke describes the ceremony in his books, not that
+      he reports these experiences.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-timmermann-dmt-eeg
+  claim_en: 'The article retells a placebo-controlled study in which 13 participants received intravenous DMT at a UK clinical
+    research facility: alpha waves were suppressed, theta increased, and brain activity became more chaotic and less predictable,
+    which the study authors call ''dreaming while awake''.'
+  claim_ru: 'Статья пересказывает плацебо-контролируемое исследование, где 13 участников получили внутривенно DMT в британском
+    клиническом центре: альфа-волны подавлялись, тета росли, а активность мозга становилась более хаотичной и менее предсказуемой;
+    авторы называют это состояние «сновидением наяву».'
+  type: observation
+  polarity: positive
+  scope_en: Retelling of Timmermann et al.; the article calls the journal Nature, the link points to Scientific Reports.
+  scope_ru: Пересказ Timmermann et al.; статья называет журнал Nature, ссылка ведёт на Scientific Reports.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: rct
+  evidence:
+  - source: timmermann-2019
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:524
+    quote: 13 participants received intravenous DMT infusion
+    relation: supports
+  - source: timmermann-2019
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:524
+    quote: caused a noticeable suppression of
+    relation: supports
+  - source: timmermann-2019
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:524
+    quote: overall brain activity became more chaotic and less predictable
+    relation: supports
+  - source: timmermann-2019
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:524
+    quote: dreaming while awake
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-dmt-fourth-mode-magical
+  claim_en: The article says the 'dreaming while awake' state corresponds, in the course's own terminology, to the fourth
+    mode of brain operation and consciousness, namely magical states.
+  claim_ru: Статья говорит, что состояние «сновидения наяву» соответствует, в терминах самого курса, четвёртому режиму работы
+    мозга и сознания — магическим состояниям.
+  type: definition
+  polarity: positive
+  scope_en: Mapping of a published result onto the course's own scheme; the scheme is not defined in this article.
+  scope_ru: Сопоставление опубликованного результата со схемой самого курса; схема в этой статье не определена.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: course-art-lucid-first-gate
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:524
+    quote: which according to our course relates to the
+    relation: supports
+  - source: course-art-lucid-first-gate
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:524
+    quote: MAGICAL STATES
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+- id: f-lucid-dim-dmt-sigma1
+  claim_en: The article says DMT binds to sigma-1 receptors and has no effect on mice with knocked-out sigma-1, and that one
+    function of sigma-1 is transmitting stress signals from mitochondria to the nucleus, pointing to a possible role of endogenous
+    DMT in cell protection.
+  claim_ru: Статья говорит, что DMT связывается с сигма-1 рецепторами и не действует на мышей с выключенным сигма-1, а одна
+    из функций сигма-1 — передача стрессовых сигналов от митохондрий к ядру, что указывает на возможную роль эндогенного DMT
+    в защите клеток.
+  type: observation
+  polarity: positive
+  scope_en: Two linked sources, a Science paper (volume 323, issue 5916) and a PubMed record, both unnamed in the text.
+  scope_ru: Два связанных источника — статья в Science (том 323, выпуск 5916) и запись PubMed; в тексте они не названы.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: science-sigma1-dmt-link
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:532
+    quote: and has no effect on mice with
+    relation: supports
+  - source: pubmed-24204710-sigma1
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:538
+    quote: transmitting stress signals from mitochondria to the cell nucleus
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-szabo-hypoxia-dmt
+  claim_en: 'The article retells experiments of Attila Szabo''s group in Oslo: neuron, macrophage and dendritic cell cultures
+    kept at 0.5 percent oxygen for 10 hours, where even small DMT doses increased survival and raised HIF and VEGF, and the
+    sigma-1 blocker BD1063 weakened the adaptation.'
+  claim_ru: 'Статья пересказывает опыты группы Аттилы Сабо в Осло: культуры нейронов, макрофагов и дендритных клеток при 0,5
+    % кислорода в течение 10 часов, где даже малые дозы DMT повышали выживаемость и уровни HIF и VEGF, а блокатор сигма-1
+    BD1063 ослаблял адаптацию.'
+  type: observation
+  polarity: positive
+  scope_en: In-vitro retelling; article cites the paper title and authors in captions.
+  scope_ru: Пересказ опытов in vitro; название работы и авторы указаны в подписях.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: szabo-2016-dmt
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:538
+    quote: New experiments by the group of
+    relation: supports
+  - source: szabo-2016-dmt
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:538
+    quote: although hypoxia caused massive cell death (apoptosis) in all types of tissues studied
+    relation: supports
+  - source: szabo-2016-dmt
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:538
+    quote: stress adaptation was noticeably weakened
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-dmt-future-therapy
+  claim_en: The article concludes that the results point to a new role of DMT in cell physiology and prospects for modulating
+    sigma-1 receptors in hypoxia and ischaemia, a drug useful for military pilots, and that DMT may in future go alongside
+    psilocybin, said to be effective in depression.
+  claim_ru: Статья заключает, что результаты указывают на новую роль DMT в физиологии клеток и перспективы модуляции сигма-1
+    рецепторов при гипоксии и ишемии, препарат был бы полезен военным лётчикам, а DMT, возможно, будет применяться наряду
+    с псилоцибином, названным эффективным при депрессии.
+  type: prediction
+  polarity: positive
+  scope_en: Speculative closing; two news links (nplus1.ru) for hypoxia and psilocybin.
+  scope_ru: Спекулятивное завершение; две новостные ссылки (nplus1.ru) о гипоксии и псилоцибине.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: szabo-2016-dmt
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:556
+    quote: These results point to a new and important role of DMT in human cell physiology
+    relation: supports
+  - source: nplus1-hypoxia-news
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:556
+    quote: suffering
+    relation: supports
+  - source: nplus1-psilocybin-news
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:556
+    quote: proven to be an effective treatment for depression
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-lucid-dim-course-provenance
+  claim_en: The article states it is a fragment of the final lecture of the fourth cycle ('Epiphysis reanimation') of the
+    online course 'The Art of Lucid Dreaming - First Gate', organised through a Facebook business profile by its author, and
+    it cites another course fragment, the first lecture of the first cycle (16 May 2020), 'What are dreams'.
+  claim_ru: Статья заявляет, что она — фрагмент заключительной лекции четвёртого цикла («Реанимация эпифиза») онлайн-курса
+    «Искусство сновидения — первые врата», организованного автором через бизнес-профиль Facebook, и ссылается на другой фрагмент
+    курса — первую лекцию первого цикла (16 мая 2020) «Что такое сны».
+  type: observation
+  polarity: positive
+  scope_en: Provenance statement by the author; links to Facebook are given.
+  scope_ru: Заявление автора о происхождении текста; даны ссылки на Facebook.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: course-art-lucid-first-gate
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:560
+    quote: FINAL LECTURE, FOURTH CYCLE - EPYPHYSIS REANIMATION
+    relation: supports
+  - source: banchenko-what-are-dreams
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:307
+    quote: May 16, 2020
+    relation: supports
+  - source: course-art-lucid-first-gate
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:558
+    quote: © Lord Denis Banchenko
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []

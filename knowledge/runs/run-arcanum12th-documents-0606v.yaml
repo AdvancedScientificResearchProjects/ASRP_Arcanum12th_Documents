@@ -1,0 +1,67 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0606v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/docling-in-working-with-texts-languages-and-knowledge
+  sha256: null
+- path: documents/electronics-and-microelectronics
+  sha256: null
+outputs:
+- path: knowledge/findings/docling-in-working-with-texts-languages-and-knowledge.yaml
+  sha256: null
+- path: knowledge/findings/electronics-and-microelectronics.yaml
+  sha256: null
+counts:
+  findings_checked: 69
+  passed: 56
+  failed: 13
+  promoted_core: 21
+  sources_added: 0
+  links_removed: 2
+documents:
+- path: documents/docling-in-working-with-texts-languages-and-knowledge
+  findings_checked: 48
+  passed: 37
+  failed: 11
+  failed_ids:
+  - f-docling-sample-output-printed
+  - f-docling-paper-as-knowledge-graph
+  - f-docling-interoperability-claims
+  - f-docling-sample-metadata-json
+  - f-docling-example-output-affiliations-gap
+  - f-docling-stored-docs-as-json-git
+  - f-docling-relation-types
+  - f-docling-multimodal-limit
+  - f-docling-mrkl-agent-prototype
+  - f-docling-manual-orchestration
+  - f-docling-ru-code-translated
+  promoted_core: 12
+  sources_added: 0
+  links_removed: 2
+  notes_en: 'All quotes stand at their locators. 11 findings failed (merged statements, claims exceeding the quotes, an inferred
+    recorder observation); the other 37 pass and the 12 in rests_on were promoted to core (llm-summary-test given falsifiability,
+    alternatives, assumptions). Own-text findings resting on a recorded ASRP source became study-text with that source; tool
+    sources used as evidence of the authors'' own practice were re-pointed to the ASRP pipeline source or to self; the Pydantic
+    evidence was re-pointed to docling. Two research links removed (DOI misattribution, name reuse: the article does not concern
+    them); the GFS link downgraded to thematic because its direct finding failed. other_hubs relations fixed to the closed
+    list, note_ru and open_questions_ru added, n/a enumerations turned into words.'
+- path: documents/electronics-and-microelectronics
+  findings_checked: 21
+  passed: 19
+  failed: 2
+  failed_ids:
+  - f-elec-shift-registers
+  - f-elec-no-source-no-data
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 0
+  notes_en: All quotes stand at the RU locators. 2 findings failed (shift-register capacity 'equals' vs 'depends on'; a recorder's
+    absence observation); the other 19 pass, own-text with source self are proven (the document says it), and the 9 in rests_on
+    were promoted to core. n/a enumerations turned into words, note_ru and open_questions_ru added. No research links exist
+    for this article.
+notes: Strict default-reject semantic verifier; not the writer of the records.

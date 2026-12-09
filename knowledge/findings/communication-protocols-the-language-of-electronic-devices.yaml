@@ -1,0 +1,542 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-comm-proto-fundamental-question
+  claim_en: The article opens with the question of how electronic devices understand each other and answers that the answer
+    is communication protocols.
+  claim_ru: Статья начинается с вопроса, как электронные устройства понимают друг друга, и отвечает, что ответ — протоколы
+    связи.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:1
+    quote: как эти устройства понимают друг друга
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-comm-proto-protocols-are-languages
+  claim_en: Communication protocols are languages in which electronic devices communicate.
+  claim_ru: Протоколы связи — это языки, на которых общаются электронные устройства.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 5 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 5 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - '''Language'' is a metaphor: a protocol is a formal rule set, not a language in the linguistic sense.'
+  alternatives_ru:
+  - '«Язык» — метафора: протокол — формальный набор правил, а не язык в лингвистическом смысле.'
+  assumptions_en:
+  - The unnamed source [1] says what the article attributes to it; it was not opened.
+  assumptions_ru:
+  - Неназванный источник [1] говорит то, что ему приписывает статья; он не открывался.
+  evidence:
+  - source: ref-1-unspecified
+    locator: documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:5
+    quote: протоколы связи — это такие языки, на которых общаются электронные устройства
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-comm-proto-same-protocol-required
+  claim_en: Effective data exchange between devices is possible only if the devices use the same protocols.
+  claim_ru: Эффективный обмен данными между устройствами возможен только в том случае, если они используют одинаковые протоколы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 7 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 7 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - Gateways and protocol converters let devices with different protocols exchange data, so 'only if' is stronger than practice.
+  alternatives_ru:
+  - Шлюзы и конвертеры протоколов позволяют обмениваться данными устройствам с разными протоколами, поэтому «только если»
+    сильнее практики.
+  assumptions_en:
+  - The unnamed source [1] says what the article attributes to it; it was not opened.
+  assumptions_ru:
+  - Неназванный источник [1] говорит то, что ему приписывает статья; он не открывался.
+  evidence:
+  - source: ref-1-unspecified
+    locator: documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:7
+    quote: возможен **только в том случае, если эти устройства используют одинаковые протоколы**
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-comm-proto-language-analogy
+  claim_en: By analogy with two people speaking different languages without an interpreter, data sent by one device is a meaningless
+    set of signals to another without a common protocol; protocols supply the 'grammar' and 'vocabulary' for mutual understanding.
+  claim_ru: По аналогии с двумя людьми, говорящими на разных языках без переводчика, без общего протокола данные одного устройства
+    — бессмысленный набор сигналов для другого; протоколы дают «грамматику» и «лексику» взаимопонимания.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:7
+    quote: без общего протокола, данные, отправленные одним устройством, будут бессмысленным набором сигналов для другого
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-comm-proto-serial-protocols-list
+  claim_en: Serial protocols that are widely used include SPI, ITC (which in most contexts means I2C), UART and RS485, and
+    they underlie communication between components inside electronic systems.
+  claim_ru: К широко используемым последовательным протоколам относятся SPI, ITC (в большинстве контекстов — I2C), UART и
+    RS485; они лежат в основе связи между компонентами внутри электронных систем.
+  type: observation
+  polarity: positive
+  scope_en: The text itself equates 'ITC' with I2C; ITC appears to be a transcription slip.
+  scope_ru: Текст сам приравнивает «ITC» к I2C; «ITC» выглядит как описка.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: ref-1-unspecified
+    locator: documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:11
+    quote: SPI, ITC (что в большинстве контекстов подразумевает I2C), UART и RS485
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges the [1]-marked list of protocols with the next sentence (the protocols are 'a cornerstone for communication
+      between components'), which carries no citation and is not in the quote.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-comm-proto-serial-one-bit-per-clock
+  claim_en: In serial communication one bit is transmitted per clock pulse, unlike parallel communication where several bits
+    go at once over different lines.
+  claim_ru: В последовательной связи один бит передаётся за один тактовый импульс, в отличие от параллельной, где несколько
+    бит передаются одновременно по разным линиям.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: ref-1-unspecified
+    locator: documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:15
+    quote: в последовательной связи один бит передаётся за один тактовый импульс
+    relation: supports
+  - source: author-explanation
+    locator: documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:15
+    quote: где несколько бит могут передаваться одновременно по разным линиям
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges the [1]-marked statement with the contrast to parallel communication (line 15), which the article
+      does not attribute to [1]; the second evidence item rests on the writer's 'author-explanation' source, not on a source
+      the article names.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-comm-proto-serial-fewer-io-lines
+  claim_en: Serial transmission reduces the number of input/output lines.
+  claim_ru: Последовательная передача уменьшает количество линий ввода-вывода.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 17 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 17 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - Serial links can need higher clock rates for the same throughput, so fewer lines can mean slower transfer.
+  alternatives_ru:
+  - Последовательным линиям для той же пропускной способности могут быть нужны более высокие частоты, поэтому меньше линий
+    может означать более медленную передачу.
+  assumptions_en:
+  - The unnamed source [1] says what the article attributes to it; it was not opened.
+  assumptions_ru:
+  - Неназванный источник [1] говорит то, что ему приписывает статья; он не открывался.
+  evidence:
+  - source: ref-1-unspecified
+    locator: documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:17
+    quote: уменьшает количество линий ввода-вывода
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-comm-proto-fewer-lines-consequences
+  claim_en: Fewer I/O lines mean simpler circuits, less board complexity, lower production cost, higher reliability through
+    fewer failure points, and microcontrollers with fewer pins that are smaller and cheaper.
+  claim_ru: Меньше линий ввода-вывода — проще схемы, меньше сложность печатных плат, ниже стоимость производства, выше надёжность
+    из-за меньшего числа точек отказа, возможность использовать компактные и дешёвые микроконтроллеры с меньшим числом выводов.
+  type: causal
+  polarity: positive
+  scope_en: Not marked with [1]; no figures.
+  scope_ru: Без пометки [1]; чисел нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:17
+    quote: приводит к упрощению схем, уменьшению сложности печатных плат, снижению затрат на производство
+    relation: supports
+  - source: self
+    locator: documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:17
+    quote: повышению надежности системы за счет меньшего количества потенциальных точек отказа
+    relation: supports
+  - source: self
+    locator: documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:17
+    quote: Это также позволяет использовать микроконтроллеры с меньшим количеством контактов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-comm-proto-serial-applications
+  claim_en: Serial protocols are found in flash memory, Wi-Fi chips, displays and various sensors, according to the source.
+  claim_ru: Последовательные протоколы встречаются во флеш-памяти, Wi-Fi чипах, дисплеях и различных датчиках — согласно источнику.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: ref-1-unspecified
+    locator: documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:21
+    quote: Согласно источнику, эти протоколы можно найти
+    relation: supports
+  - source: ref-1-unspecified
+    locator: documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:23
+    quote: '**Флеш-память** [1]'
+    relation: supports
+  - source: ref-1-unspecified
+    locator: documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:25
+    quote: '**Wi-Fi чипы** [1]'
+    relation: supports
+  - source: ref-1-unspecified
+    locator: documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:27
+    quote: '**Дисплеи** [1]'
+    relation: supports
+  - source: ref-1-unspecified
+    locator: documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:29
+    quote: '**различных датчиках** [1]'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-comm-proto-ubiquity-claim
+  claim_en: Serial protocols are called an integral part of virtually any modern electronic device, shown by their universality
+    and efficiency.
+  claim_ru: Последовательные протоколы названы неотъемлемой частью практически любого современного электронного устройства
+    — что демонстрирует их универсальность и эффективность.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:21
+    quote: неотъемлемой частью практически любого современного электронного устройства
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-comm-proto-understanding-fundamental
+  claim_en: Understanding communication protocols, and especially the principles of serial communication, is fundamental for
+    anyone who wants to go deeper into electronics, system design and embedded programming.
+  claim_ru: Понимание протоколов связи, особенно принципов последовательной связи, фундаментально для всех, кто хочет углубиться
+    в электронику, проектирование систем и программирование встроенных устройств.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: The record would be wrong if line 33 did not say this; as an opinion it is normative and no measurement
+    could show it false.
+  falsifiable_by_ru: Запись неверна, если строка 33 этого не говорит; как мнение утверждение нормативно, и никакое измерение
+    не покажет его ложным.
+  alternatives_en:
+  - The author's view is not a sourced claim; learners may start with application-level work and learn protocols later.
+  alternatives_ru:
+  - Это мнение автора, а не утверждение с источником; обучающиеся могут начинать с прикладной работы и изучать протоколы позже.
+  assumptions_en:
+  - The author's wording in content.ru.md means what it says.
+  assumptions_ru:
+  - Формулировка автора в content.ru.md означает то, что в ней сказано.
+  evidence:
+  - source: self
+    locator: documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:33
+    quote: является фундаментальным для любого, кто хочет углубиться в мир электроники
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-comm-proto-scope-limit
+  claim_en: 'The lesson stays at the level of concepts: it names SPI, I2C, UART and RS485 and describes serial transmission,
+    but gives no signals, speeds, wiring or protocol details for any of them.'
+  claim_ru: 'Урок остаётся на уровне понятий: называет SPI, I2C, UART и RS485 и описывает последовательную передачу, но не
+    даёт сигналов, скоростей, схем подключения и деталей протоколов.'
+  type: review-statement
+  polarity: negative
+  scope_en: Absence recorded from reading the whole text; the article does not state it.
+  scope_ru: Отсутствие зафиксировано по прочтению всего текста; статья этого не говорит.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:11
+    quote: SPI, ITC (что в большинстве контекстов подразумевает I2C), UART и RS485
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The absence claim (no signals, speeds, wiring or protocol details) is the writer's inference about the text; the
+      quote only lists the protocols, so the document does not say it.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301

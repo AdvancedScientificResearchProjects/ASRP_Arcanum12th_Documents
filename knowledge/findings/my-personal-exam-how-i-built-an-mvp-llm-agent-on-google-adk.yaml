@@ -1,0 +1,1649 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-adk-author-asrp
+  claim_en: The author, writing as CTO of ASRP for several years, describes ASRP as a company that develops educational projects
+    and explores new approaches in EdTech.
+  claim_ru: Автор, много лет CTO ASRP, описывает ASRP как компанию, развивающую образовательные проекты и исследующую новые
+    подходы в EdTech.
+  type: personal-account
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:1
+    quote: a company that develops educational projects and explores new approaches in EdTech
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-adk-prototype-goal
+  claim_en: The author says one ASRP focus area was testing Google ADK in educational scenarios and building a prototype of
+    an intelligent knowledge-assessment system (the 'exam'); his role was chief architect and engineer, from concept to key
+    modules.
+  claim_ru: Автор говорит, что одним из направлений ASRP было тестирование Google ADK в образовательных сценариях и создание
+    прототипа интеллектуальной системы оценки знаний («экзамена»); его роль — главный архитектор и инженер, от концепции до
+    ключевых модулей.
+  type: personal-account
+  polarity: positive
+  scope_en: No dates, users, scale or results of the prototype are given.
+  scope_ru: Нет дат, пользователей, масштаба и результатов прототипа.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-adk-prototype
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:1
+    quote: building a prototype of an intelligent knowledge assessment system
+    relation: supports
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:1
+    quote: my role was to act as the chief architect and engineer
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-why-adk
+  claim_en: The author chose Google ADK, described as a framework for building LLM-agent systems, and says its documentation
+    presents LlmAgent as the 'thinking part' of the application (reasoning, language understanding, decisions, responses).
+  claim_ru: Автор выбрал Google ADK — фреймворк для систем с LLM-агентами — и говорит, что в документации LlmAgent назван
+    «думающей частью» приложения (рассуждение, понимание языка, решения, ответы).
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: adk-agent-patterns-medium
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:5
+    quote: a framework specifically designed for building systems with LLM agents
+    relation: supports
+  - source: adk-agent-patterns-medium
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:5
+    quote: the “thinking part” of the application
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-sequential-agent
+  claim_en: SequentialAgent is described as a workflow agent that runs nested sub-agents in a fixed order, so tasks go step
+    by step as specified.
+  claim_ru: SequentialAgent описан как workflow-агент, выполняющий вложенные подагенты в фиксированном порядке — задачи идут
+    шаг за шагом, как заданы.
+  type: definition
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: adk-agent-patterns-medium
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:7
+    quote: the `SequentialAgent` is a workflow agent that executes nested sub-agents in a fixed order
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-v1-monolith
+  claim_en: In the first version the author put all business logic into one LlmAgent, relying on the LLM for calculations
+    and for evaluating student answers; it gave a working prototype quickly.
+  claim_ru: В первой версии автор уместил всю бизнес-логику в одном LlmAgent, поручив LLM и вычисления, и оценку ответов студента;
+    это быстро дало рабочий прототип.
+  type: personal-account
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:11
+    quote: I tried to fit all the business logic into a single `LlmAgent`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-monolith-limits
+  claim_en: The author reports that the single-agent version overloaded the model with long instructions and context, raised
+    token use per request, and was hard to debug; he cites [3].
+  claim_ru: Автор сообщает, что версия с одним агентом перегружала модель длинными инструкциями и контекстом, повышала расход
+    токенов и плохо отлаживалась; он ссылается на [3].
+  type: observation
+  polarity: positive
+  scope_en: Observation without measurements.
+  scope_ru: Наблюдение без измерений.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: adk-agent-patterns-medium
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:11
+    quote: the model became “overloaded” with lengthy instructions and context, token consumption per request grew, and debugging
+      such a “monolithic” solution proved difficult [3]
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-modular-architecture
+  claim_en: 'The author split the system into stages: one LlmAgent generates questions, another evaluates and analyses answers,
+    a third writes comments and hints, connected by SequentialAgent (order) and ParallelAgent (simultaneous independent tasks).'
+  claim_ru: 'Автор разделил систему на этапы: один LlmAgent генерирует вопросы, другой оценивает и анализирует ответы, третий
+    пишет комментарии и подсказки; связь через SequentialAgent (порядок) и ParallelAgent (параллельные независимые задачи).'
+  type: personal-account
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:13
+    quote: one `LlmAgent` was responsible for generating questions, another for evaluating and analyzing answers, and a third
+      for producing comments and hints
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-modular-benefit
+  claim_en: The author says the multi-agent split reduced load on each agent, made processes more reliable and made each module
+    easier to test; no comparison data is shown.
+  claim_ru: Автор говорит, что разделение на агентов снизило нагрузку на каждого, повысило надёжность процессов и упростило
+    тестирование модулей; данных сравнения нет.
+  type: causal
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:13
+    quote: This multi-agent approach helped reduce the load on each individual agent and made the processes more reliable.
+    relation: supports
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:13
+    quote: simplified the testing of each module
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A measured comparison of the single-agent and multi-agent versions showing no drop in per-agent load,
+    reliability or testing effort.
+  falsifiable_by_ru: Измеренное сравнение одноагентной и многоагентной версий, не показывающее снижения нагрузки на агента,
+    роста надёжности или упрощения тестирования.
+  alternatives_en:
+  - Reliability gains came from other changes made at the same time (validation, reviewer agent, prompt rewrites).
+  alternatives_ru:
+  - Рост надёжности дали другие одновременные изменения (валидация, агент-ревьюер, переписанные промпты).
+  assumptions_en:
+  - The author's recollection of the two versions is accurate; no logs or metrics are shown.
+  assumptions_ru:
+  - Воспоминания автора о двух версиях точны; журналов и метрик нет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-token-optimisation
+  claim_en: To cut growing cost the author stopped sending the whole chat history, kept key data in ctx.session.state and
+    ADK's memory service (e.g. InMemoryMemoryService), split tasks into smaller steps with shorter prompts, and says this
+    reduced token usage.
+  claim_ru: Чтобы снизить растущие затраты, автор перестал отправлять всю историю чата, хранил ключевые данные в ctx.session.state
+    и сервисе памяти ADK (например, InMemoryMemoryService), дробил задачи и сокращал промпты; по его словам, это снизило расход
+    токенов.
+  type: causal
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:19
+    quote: Instead of sending the entire chat history at every step, I began actively using memory features.
+    relation: supports
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:19
+    quote: I saved key information in ctx.session.state and in ADK’s memory service
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Token counts per request before and after moving state into ctx.session.state and the memory service
+    showing no reduction.
+  falsifiable_by_ru: Число токенов на запрос до и после переноса состояния в ctx.session.state и сервис памяти не показывает
+    снижения.
+  alternatives_en:
+  - Savings came from shorter prompts and smaller task steps rather than from the memory features.
+  alternatives_ru:
+  - Экономия получена за счёт коротких промптов и мелких шагов, а не от функций памяти.
+  assumptions_en:
+  - Token use was observed or billed by the author; no counts are printed.
+  assumptions_ru:
+  - Автор наблюдал расход токенов; чисел в тексте нет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-format-validation
+  claim_en: The model gave unexpected or incomplete answers, so the author added format checks (valid JSON or a clear schema)
+    on the evaluator agent's output and re-asked the model with clarifying prompts when the format was broken.
+  claim_ru: Модель иногда давала неожиданные или неполные ответы, поэтому автор добавил проверки формата (валидный JSON или
+    чёткая схема) для вывода агента-оценщика и переспрашивал модель уточняющими промптами при нарушении формата.
+  type: personal-account
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:23
+    quote: If the format was broken, the script “re-asked” the model with clarifying prompts.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-reviewer-agent
+  claim_en: A dedicated reviewer agent checked response quality before it reached the user; the author says this caught errors
+    early and significantly improved reliability, without data.
+  claim_ru: Отдельный агент-ревьюер проверял качество ответов до показа пользователю; по словам автора, это рано ловило ошибки
+    и значительно повысило надёжность, без данных.
+  type: personal-account
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:25
+    quote: a dedicated reviewer agent checked the quality of responses before presenting them to the user
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-agent-tool
+  claim_en: The author used ADK's AgentTool, turning one agent into a tool for another, so the main LlmAgent could call sub-agents
+    depending on the request and combine different models in one logic.
+  claim_ru: Автор использовал AgentTool из ADK, превращая одного агента в инструмент другого, чтобы главный LlmAgent вызывал
+    подагентов по запросу и сочетал разные модели в одной логике.
+  type: personal-account
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:27
+    quote: turning one agent into a tool for another
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-generation-params
+  claim_en: 'Technique: use streaming where appropriate, tune temperature and max_output_tokens, set temperature=0 on critical
+    steps for deterministic output, and keep results in the session via output_key to pass between agents without duplication.'
+  claim_ru: 'Приём: использовать streaming, настраивать temperature и max_output_tokens, ставить temperature=0 на критичных
+    шагах для детерминированного вывода и хранить результаты в сессии через output_key, чтобы передавать между агентами без
+    дублирования.'
+  type: teaching
+  polarity: positive
+  scope_en: Temperature 0 reduces but does not by itself guarantee identical outputs; the article does not qualify this.
+  scope_ru: Temperature 0 снижает, но сам по себе не гарантирует идентичность вывода; статья этого не оговаривает.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:29
+    quote: In critical steps, I set temperature=0 to enforce deterministic outputs.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-stability-outcome
+  claim_en: The author says the techniques saved tokens and made debugging easier, required extensive testing and fine-tuning,
+    and led to a much more stable system.
+  claim_ru: Автор говорит, что приёмы сэкономили токены и облегчили отладку, потребовали обширного тестирования и тонкой настройки
+    и привели к гораздо более стабильной системе.
+  type: observation
+  polarity: positive
+  scope_en: Self-reported; no metrics.
+  scope_ru: Сообщено самим автором; метрик нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:31
+    quote: It required extensive testing and fine-tuning, but ultimately led to a much more stable system.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-role-evolution
+  claim_en: 'As the project grew the author''s role shifted from engineering to management: building a development team, delegating,
+    project planning, aligning timelines with partners, managing the budget and training colleagues on new tools.'
+  claim_ru: 'По мере роста проекта роль автора сместилась от инженерии к управлению: набор команды разработки, делегирование,
+    планирование проекта, согласование сроков с партнёрами, управление бюджетом и обучение коллег новым инструментам.'
+  type: personal-account
+  polarity: positive
+  scope_en: Budget and partners are mentioned without names or sums.
+  scope_ru: Бюджет и партнёры упомянуты без имён и сумм.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:39
+    quote: as the project quickly grew, I had to shift toward management
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-kubernetes-api-stages
+  claim_en: The author mentions integrating new APIs and scaling the system on Kubernetes as stages that required mentoring
+    the team, distributing roles, documentation and coordination with the business side.
+  claim_ru: Автор упоминает интеграцию новых API и масштабирование системы на Kubernetes как этапы, потребовавшие наставничества,
+    распределения ролей, документации и согласования с бизнесом.
+  type: personal-account
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:41
+    quote: When integrating new APIs or scaling the system on Kubernetes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-cto-meaning
+  claim_en: 'Opinion: being a CTO means being technical architect, team leader and a bridge between developers and business,
+    sometimes mentor and coach, sometimes inspector of quality.'
+  claim_ru: 'Мнение: быть CTO — значит быть техническим архитектором, лидером команды и мостом между разработчиками и бизнесом,
+    иногда наставником и коучем, иногда контролёром качества.'
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:41
+    quote: being a CTO meant not only being a “technical architect,” but also a “team leader” and a “bridge” between developers
+      and business
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-agents-as-colleagues
+  claim_en: 'Opinion: working with LLM agents is a partnership; agents enter into dialogue and suggest ideas, so they should
+    be given clear tasks while leaving room for the model''s own ''thought process''.'
+  claim_ru: 'Мнение: работа с LLM-агентами — партнёрство; агенты вступают в диалог и предлагают идеи, поэтому им нужно ставить
+    ясные задачи, оставляя место «собственному ходу мысли» модели.'
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:49
+    quote: More and more, I see them not just as tools but as colleagues
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: none — normative
+  falsifiable_by_ru: нет — нормативное
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-edtech-prediction
+  claim_en: 'Prediction: LLM systems will undoubtedly transform education through personal tutors, instant feedback and adaptive
+    courses, making learning personalised.'
+  claim_ru: 'Прогноз: LLM-системы несомненно преобразуют образование через персональных тьюторов, мгновенную обратную связь
+    и адаптивные курсы, делая обучение персонализированным.'
+  type: prediction
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:51
+    quote: 'These systems will undoubtedly transform education: personal tutors, instant feedback, adaptive courses.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-arcanum-agents
+  claim_en: The author states that on ASRP's Arcanum12th platform LLM agents already support students with assignments, tests
+    and interactive dialogues.
+  claim_ru: Автор утверждает, что на платформе Arcanum12th (ASRP) LLM-агенты уже поддерживают студентов в заданиях, тестах
+    и интерактивных диалогах.
+  type: observation
+  polarity: positive
+  scope_en: Product statement by the author; no description of scale, dates or evaluation.
+  scope_ru: Утверждение автора о продукте; без масштаба, дат и оценки.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: arcanum12th-platform
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:51
+    quote: There, LLM agents already support students with assignments, tests, and interactive dialogues.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-arcanum-adk-foundation
+  claim_en: 'The author says the ADK prototype experience became a foundation for Arcanum12th: modularity, memory and dialogue
+    scenarios were integrated there. The text does not say whether ADK itself runs in Arcanum12th.'
+  claim_ru: 'Автор говорит, что опыт с ADK стал основой для Arcanum12th: модульность, память и диалоговые сценарии интегрированы
+    туда. Текст не говорит, работает ли в Arcanum12th сам ADK.'
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: arcanum12th-platform
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:51
+    quote: 'The experience with ADK became a foundation: modularity, memory, and dialogue scenarios have all been integrated
+      into Arcanum12th.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-human-central
+  claim_en: 'The author limits the role of agents: they are assistants that expand possibilities, while responsibility for
+    the result stays with people; an exam is always a test of knowledge and skills.'
+  claim_ru: 'Автор ограничивает роль агентов: они — помощники, расширяющие возможности, а ответственность за результат остаётся
+    на людях; экзамен всегда проверка знаний и навыков.'
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:53
+    quote: the human remains at the center of the process
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-lesson-delegate
+  claim_en: 'Lesson: do not pack all logic into one ''super-agent''; a team of specialised agents gives better accuracy and
+    scalability, so split the project into stages and wrap each function in its own agent.'
+  claim_ru: 'Урок: не упаковывать всю логику в одного «суперагента»; команда специализированных агентов даёт лучшую точность
+    и масштабируемость — делить проект на этапы и оборачивать функции в отдельных агентов.'
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:63
+    quote: Don’t try to pack all logic into one “super-agent”
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: none — normative
+  falsifiable_by_ru: нет — нормативное
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-lesson-tokens
+  claim_en: 'Lesson: design with tokens in mind: limit request and response size (max_output_tokens) and use session state
+    and memory services to avoid sending redundant context, which cuts cost and speeds up the system.'
+  claim_ru: 'Урок: проектировать с учётом токенов: ограничивать размер запросов и ответов (max_output_tokens) и использовать
+    состояние сессии и сервисы памяти, чтобы не слать лишний контекст — это снижает затраты и ускоряет систему.'
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:65
+    quote: Limit the size of requests and responses (configure `max_output_tokens`)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: none — normative
+  falsifiable_by_ru: нет — нормативное
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-lesson-adk-tools
+  claim_en: 'Lesson: beyond LlmAgent learn SequentialAgent and other workflow agents for reliability and predictability, and
+    turn agents into AgentTools so the main agent can call the right specialist.'
+  claim_ru: 'Урок: помимо LlmAgent освоить SequentialAgent и другие workflow-агенты для надёжности и предсказуемости и превращать
+    агентов в AgentTool, чтобы главный агент вызывал нужного специалиста.'
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:67
+    quote: Transform agents into AgentTools for flexible interaction
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-lesson-parallel
+  claim_en: 'Lesson: run independent steps in parallel with ParallelAgent, for example searching for information and checking
+    answers simultaneously, saving time without compromising quality.'
+  claim_ru: 'Урок: независимые шаги запускать параллельно через ParallelAgent, например поиск информации и проверку ответов
+    одновременно, экономя время без потери качества.'
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:69
+    quote: ADK offers `ParallelAgent` for this
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-lesson-session-state
+  claim_en: 'Lesson: keep essential data in ctx.session.state and define output_key explicitly to pass data between agents
+    without duplication.'
+  claim_ru: 'Урок: хранить важные данные в ctx.session.state и явно задавать output_key, чтобы передавать данные между агентами
+    без дублирования.'
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:71
+    quote: Store essential data (temporary results, counters, output keys) in `ctx.session.state`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-lesson-feedback
+  claim_en: 'Lesson: add feedback and validation: a separate reviewer agent ensures quality before the final result and allows
+    iterative refinement (e.g. returning ''failure'' and requesting a retry).'
+  claim_ru: 'Урок: добавлять обратную связь и валидацию: отдельный агент-ревьюер проверяет качество до финального результата
+    и позволяет итеративно улучшать (например, вернуть «failure» и запросить доработку).'
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:73
+    quote: A good agent double-checks its work
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-lesson-logging
+  claim_en: 'Lesson: implement callbacks and logging (AgentOps, Phoenix or custom) to understand agent interaction and resource
+    use for optimisation and stability.'
+  claim_ru: 'Урок: внедрять колбэки и логирование (AgentOps, Phoenix или собственные решения), чтобы понимать взаимодействие
+    агентов и расход ресурсов — для оптимизации и стабильности.'
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: agentops-phoenix-named
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:75
+    quote: Implement callbacks and logging (e.g., **AgentOps**, **Phoenix**, or custom solutions).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-lesson-experiment
+  claim_en: 'Lesson: working with AI is continuous experiment; models can surprise, so patience and adaptability are needed,
+    and even failed attempts teach something.'
+  claim_ru: 'Урок: работа с ИИ — непрерывный эксперимент; модели могут удивлять, поэтому нужны терпение и гибкость, а даже
+    неудачные попытки чему-то учат.'
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:77
+    quote: Working with AI is a continuous experiment.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-lesson-collaboration
+  claim_en: 'Lesson: treat LLMs as colleagues (clear tasks, verified results, combined ideas); development culture shifts
+    from purely human-driven to a hybrid ''human + AI'' approach.'
+  claim_ru: 'Урок: относиться к LLM как к коллегам (ясные задачи, проверка результатов, объединение идей); культура разработки
+    смещается от чисто человеческой к гибридной «человек + ИИ».'
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:79
+    quote: Collaboration with AI is the new standard.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-lesson-learning
+  claim_en: 'Lesson: invest in knowledge and knowledge-sharing; the exam as a project teaches developers as well as students,
+    and continuous learning and the ability to teach others keep one in step with technology.'
+  claim_ru: 'Урок: инвестировать в знания и обмен знаниями; экзамен как проект учит не только студентов, но и разработчиков,
+    а непрерывное обучение и умение учить других помогают держаться в ногу с технологиями.'
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:81
+    quote: The future belongs to learning.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-course-promo
+  claim_en: The article invites readers to the author's own course, which the author says teaches practical development experience,
+    Google ADK capabilities and applying the described techniques.
+  claim_ru: Статья приглашает читателей на авторский курс автора, где, по его словам, разбирается практический опыт разработки,
+    возможности Google ADK и применение описанных приёмов.
+  type: observation
+  polarity: positive
+  scope_en: Promotion; the article is a lead-in to the course (course id equals metadata course_id).
+  scope_ru: Реклама; статья подводит к курсу (id курса совпадает с course_id в метаданных).
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: author-course-adk
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:83
+    quote: I invite everyone interested in creating LLM agents to join my author’s
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-adk-citation-mismatch
+  claim_en: The text cites [1] as ADK documentation, [2] as ADK sequential agents and [3] as a pattern article, but the three
+    Sources entries have different titles and the same Medium URL (Agent Patterns with ADK, 1 agent 5 ways); so documentation
+    claims are traced only to a Medium post.
+  claim_ru: Текст ссылается на [1] как на документацию ADK, [2] как на sequential agents и [3] как на статью о паттернах,
+    но три записи в Sources имеют разные названия и один и тот же URL Medium («Agent Patterns with ADK»); утверждения о документации
+    прослеживаются лишь до поста на Medium.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Stated in the article's own voice.
+  scope_ru: Сказано от лица статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:87
+    quote: Agent Development Kit — LLM agents
+    relation: undermines
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:89
+    quote: Agent Development Kit — Sequential agents
+    relation: undermines
+  - source: self
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:91
+    quote: Agent Patterns with ADK (1 Agent, 5 Ways!)
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305

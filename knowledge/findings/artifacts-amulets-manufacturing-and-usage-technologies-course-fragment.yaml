@@ -1,0 +1,1751 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-amulets-definition-of-artifact
+  claim_en: In Magic an "Artifact" is defined as a super-high-tech device made by a Mage or a person using a Magical technology,
+    able to exert a registrable influence on human consciousness, physiology or the noosphere of Earth, causing actual changes
+    in social or macroscopic processes.
+  claim_ru: В Магии «Артефакт» определён как сверхвысокотехнологичное устройство, изготовленное Магом или человеком по Магической
+    технологии, способное оказывать регистрируемое влияние на сознание человека, его физиологию или ноосферу Земли и вызывать
+    фактические изменения в социальных или макроскопических процессах.
+  type: definition
+  polarity: positive
+  scope_en: A definition taught in the course; "registrable" is not tied to any instrument or protocol.
+  scope_ru: Определение из курса; «регистрируемое» не привязано к прибору или протоколу.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:11
+    quote: или человеком по Магической технологии, способное оказывать регистрируемое влияние на сознание человека
+    relation: supports
+  - source: self
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:11
+    quote: вызывая фактические изменения в протекающих социальных или макроскопических процессах и явлениях
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if line 11 did not define an Artifact in these words; as a definition it is
+    normative and makes no empirical claim.
+  falsifiable_by_ru: Запись была бы неверна, если бы строка 11 не определяла Артефакт этими словами; как определение она нормативна
+    и не делает эмпирического утверждения.
+  alternatives_en:
+  - The definition is the course's own term, not a standard definition from a cited work.
+  alternatives_ru:
+  - Определение — собственный термин курса, а не принятое определение из названной работы.
+  assumptions_en:
+  - The author defines the term for the course; "registrable influence" is left without an instrument or protocol.
+  assumptions_ru:
+  - Автор задаёт термин для курса; «регистрируемое влияние» оставлено без прибора и протокола.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-noosphere-origin-le-roy
+  claim_en: The concept of the noosphere was proposed by the Sorbonne mathematics professor Edouard Le Roy as a "thinking
+    envelope" formed by human consciousness; he stressed that he reached it with his friend Teilhard de Chardin, building
+    on Vernadsky's 1922/1923 Sorbonne geochemistry lectures.
+  claim_ru: Понятие ноосферы предложил профессор математики Сорбонны Эдуар Леруа как «мыслящую оболочку», формируемую человеческим
+    сознанием; он подчёркивал, что пришёл к идее вместе с другом Тейяром де Шарденом, опираясь на лекции Вернадского по геохимии,
+    читавшиеся в Сорбонне в 1922/1923 годах.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of a work or reference page as printed in the article; the work was not opened.
+  scope_ru: Пересказ работы или справочной страницы так, как он напечатан в статье; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: noosphere-le-roy-teilhard
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:17
+    quote: было предложено профессором математики
+    relation: supports
+  - source: noosphere-le-roy-teilhard
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:17
+    quote: мыслящую оболочку
+    relation: supports
+  - source: noosphere-le-roy-teilhard
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:17
+    quote: пришёл к этой идее совместно со своим другом
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-noosphere-term-and-vernadsky-quote
+  claim_en: 'The article quotes Vernadsky: in the biosphere there is a great geological, perhaps cosmic force whose planetary
+    action is usually not taken into account, and this force is the human mind and organised will of a social being; the noosphere
+    is a supposed new, higher stage of biosphere evolution.'
+  claim_ru: 'Статья цитирует Вернадского: в биосфере существует великая геологическая, быть может, космическая сила, чьё планетное
+    действие обычно не учитывается, и эта сила — разум человека и организованная воля его как существа общественного; ноосфера
+    — предположительно новая высшая стадия эволюции биосферы.'
+  type: definition
+  polarity: positive
+  scope_en: Retelling of a work or reference page as printed in the article; the work was not opened.
+  scope_ru: Пересказ работы или справочной страницы так, как он напечатан в статье; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: vernadsky-biosphere-noosphere
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:25
+    quote: в биосфере существует великая геологическая, быть может, космическая сила
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-vernadsky-nuclear-claims
+  claim_en: The article claims that in 1913 Vernadsky tried to stop the First World War by initiating a nuclear-weapons programme
+    funded by the Academy of Sciences, the Ryabushinsky millionaires and later the General Staff, and that he later advised
+    Stalin's government and laid foundations of the military-industrial system.
+  claim_ru: Статья утверждает, что в 1913 году Вернадский пытался остановить Первую мировую войну, инициировав программу создания
+    ядерного оружия на деньги Академии наук, миллионеров Рябушинских, затем Главного штаба, а позже консультировал правительство
+    Сталина и закладывал основы ВПК.
+  type: observation
+  polarity: positive
+  scope_en: Historical claim without a reference.
+  scope_ru: Историческое утверждение без ссылки.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: amulets-literature-implicit
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:33
+    quote: по его инициативе была начата программа создания ядерного оружия
+    relation: supports
+  - source: amulets-literature-implicit
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:33
+    quote: ученый предпринял попытку остановить Первую Мировую войну
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-noosphere-theory-priority-task
+  claim_en: The article says that building a noosphere theory (a philosophical platform for social control of destructive
+    forces) is the first-priority task of 21st-century science.
+  claim_ru: Статья считает создание теории ноосферы (философской основы социального контроля над разрушительными силами) первоочередной
+    задачей науки XXI века.
+  type: opinion
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:33
+    quote: Создание такой теории—первоочередная задача науки 21-го столетия
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-gaia-1970-lovelock-margulis
+  claim_en: The article says that in 1970 the British climatologist James Lovelock, with the American microbiologist Lynn
+    Margulis, put forward the concept of the Earth as a living being with a super-consciousness.
+  claim_ru: Статья говорит, что в 1970 году британский климатолог Джеймс Лавлок совместно с американским микробиологом Линн
+    Маргулис выдвинул концепцию Земли как живого существа со сверхсознанием.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of a work or reference page as printed in the article; the work was not opened.
+  scope_ru: Пересказ работы или справочной страницы так, как он напечатан в статье; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lovelock-margulis-gaia
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:33
+    quote: в сотрудничестве с
+    relation: supports
+  - source: lovelock-margulis-gaia
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:33
+    quote: Британский климатолог Джеймс Лавлоком
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-gaia-pseudoscience-then-confirmed-2017
+  claim_en: The article says the "Gaia Hypothesis" was held pseudoscientific by many academics for about fifty years, but
+    in 2017 a multi-university study led by Professor Tim Lenton confirmed it.
+  claim_ru: Статья говорит, что «гипотезу Геи» около пятидесяти лет многие академики считали псевдонаучной, но в 2017 году
+    её подтвердили результаты исследования нескольких университетов под руководством профессора Тима Лентона.
+  type: observation
+  polarity: positive
+  scope_en: The cited paper is a theoretical selection model, not an observation of the whole Earth; "confirmed" is the article's
+    word.
+  scope_ru: Приведённая работа — теоретическая модель отбора, а не наблюдение Земли в целом; «подтвердили» — слово статьи.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lenton-2018-selection-for-gaia
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:37
+    quote: Но в 2017 году её подтвердили результаты исследования нескольких университетов под руководством профессора Тима
+      Лентона
+    relation: supports
+  - source: lenton-2018-selection-for-gaia
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:37
+    quote: считалась псевдонаучной
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-gaia-confirm-year-2017-vs-2018
+  claim_en: The article dates the confirmation of the Gaia hypothesis to 2017 (line 37) but says the work was published in
+    2018 (line 45); it also names the venue both as "Cell Press" and as the journal "Ecology and Evolution", while the linked
+    paper is in Trends in Ecology & Evolution.
+  claim_ru: Статья датирует подтверждение гипотезы Геи 2017 годом (строка 37), но говорит, что работа опубликована в 2018
+    году (строка 45); издание названо и как «Cell Press», и как журнал «Ecology and Evolution», тогда как ссылка ведёт на
+    Trends in Ecology & Evolution.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Dates and venue names inside one article.
+  scope_ru: Даты и названия издания внутри одной статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:37
+    quote: но в 2017 году её подтвердили результаты исследования нескольких университетов под руководством профессора Тима
+      Лентона
+    relation: supports
+  - source: self
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:45
+    quote: Данная научная работа и исследование были опубликованы в
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim presents a study confirmed in 2017 and published in 2018 as an inconsistency, but the text does not contradict
+      itself (a study can be led in 2017 and published in 2018). The venue part (the linked paper is in Trends in Ecology
+      & Evolution) is not stated at the quoted lines; the claim merges unquoted facts and an inference. Not an internal inconsistency
+      shown by the quotes.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-lenton-two-selections-model
+  claim_en: 'Per the article, the central problem of the Gaia hypothesis was that natural selection could not explain how
+    the planet gained stabilising properties over 3.5 billion years, and Lenton''s team explained it with a two-selection
+    model: "sequential selection" and "survival-alone selection".'
+  claim_ru: 'По статье, центральная проблема гипотезы Геи состояла в том, что естественный отбор не объяснял, как планета
+    обрела стабилизирующие свойства за 3,5 миллиарда лет, и команда Лентона объяснила это моделью двух отборов: «последовательный
+    отбор» и «отбор по выживанию в одиночку».'
+  type: mechanism
+  polarity: positive
+  scope_en: Retold from a 2018 theoretical paper; the article does not state that the model is a model.
+  scope_ru: Пересказ теоретической работы 2018 года; статья не говорит, что это модель.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lenton-2018-selection-for-gaia
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:45
+    quote: Профессор Тим Лентон и его команда нашли этому объяснение с помощью модели двух отборов
+    relation: supports
+  - source: lenton-2018-selection-for-gaia
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:45
+    quote: эволюция посредством естественного отбора не могла объяснить
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A demonstration that the two-selection model, run with realistic parameters, does not produce self-stabilising
+    planetary states, or an observation of Earth history that contradicts its predictions.
+  falsifiable_by_ru: Показ того, что модель двух отборов при реалистичных параметрах не даёт самостабилизирующихся состояний
+    планеты, либо наблюдение истории Земли, противоречащее её предсказаниям.
+  alternatives_en:
+  - Stability could arise from physical feedbacks without any selection-like process.
+  - 'Anthropic effects: only stable planets keep observers.'
+  alternatives_ru:
+  - Устойчивость может возникать из физических обратных связей без процесса, подобного отбору.
+  - 'Антропный эффект: наблюдатели сохраняются только на устойчивых планетах.'
+  assumptions_en:
+  - The article retells the paper faithfully.
+  - The paper claims an explanation, not a proof of Gaia.
+  assumptions_ru:
+  - Статья пересказывает работу верно.
+  - Работа предлагает объяснение, а не доказательство Геи.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-selection-processes-defined
+  claim_en: In the two-selection model unstable systems vanish and reappear until some settle in stable states ("sequential
+    selection"); local stability gives time to acquire traits that raise survival ("survival-alone selection"); together they
+    give the planet self-stabilising properties for sustaining life.
+  claim_ru: В модели двух отборов нестойкие системы исчезают и появляются вновь, пока некоторые не окажутся в устойчивых состояниях
+    («последовательный отбор»); локальная устойчивость даёт время приобрести признаки, повышающие выживаемость («отбор по
+    выживанию в одиночку»); вместе они дают планете самостабилизирующие свойства для поддержания жизни.
+  type: definition
+  polarity: positive
+  scope_en: Retelling of a work or reference page as printed in the article; the work was not opened.
+  scope_ru: Пересказ работы или справочной страницы так, как он напечатан в статье; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lenton-2018-selection-for-gaia
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:71
+    quote: Выход на такую локальную стабильность, в свою очередь, дает системе больше времени для приобретения дополнительных
+      признаков, повышающих стойкость, выносливость и выживаемость
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-lenton-latour-gaia-2-conclusion
+  claim_en: The article says Lenton and Latour, in a Science paper "Gaia 2.0", concluded that the evolution of humans and
+    of their technologies adds a new level of "self-awareness" to Earth's self-regulation.
+  claim_ru: 'Статья говорит, что Лентон и Латур в работе «Гея 2.0» в журнале Science пришли к выводу: эволюция людей и их
+    технологий добавляет новый уровень «самосознания» к саморегуляции Земли.'
+  type: observation
+  polarity: positive
+  scope_en: The linked paper's title is a question ("Could humans add ..."); the article states it as a conclusion.
+  scope_ru: Заглавие приведённой работы — вопрос («Could humans add ...»); статья подаёт его как вывод.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lenton-latour-2018-gaia-2
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:71
+    quote: так и их технологий добавляет новый уровень “самосознания” к “Саморегуляции Земли”
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A reading of the paper showing that it only poses the question or argues the opposite; or evidence that
+    human networks do not behave as self-regulating planetary feedback.
+  falsifiable_by_ru: Прочтение работы, показывающее, что она лишь ставит вопрос или утверждает обратное; либо данные, что
+    человеческие сети не работают как саморегулирующая планетарная обратная связь.
+  alternatives_en:
+  - The paper offers a framing and a research agenda, not a finding.
+  - '"Self-awareness" is used metaphorically.'
+  alternatives_ru:
+  - Работа предлагает рамку и повестку исследований, а не результат.
+  - «Самосознание» употреблено метафорически.
+  assumptions_en:
+  - The paper was written by Lenton and Latour as named.
+  - Its claim is empirical rather than conceptual.
+  assumptions_ru:
+  - Работа написана Лентоном и Латуром, как названо.
+  - Её утверждение эмпирическое, а не концептуальное.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-gaia-2-caption-is-a-question
+  claim_en: The article reports the Gaia 2.0 paper as a conclusion ("the scientists concluded"), while its own caption gives
+    the paper's title as a question.
+  claim_ru: Статья излагает работу «Гея 2.0» как вывод («учёные сделали вывод»), тогда как её же подпись приводит название
+    работы в виде вопроса.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Wording mismatch between text and caption within one article.
+  scope_ru: Расхождение формулировок между текстом и подписью внутри статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:71
+    quote: Учёные сделали вывод
+    relation: supports
+  - source: self
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:83
+    quote: Gaia 2.0 Could humans add some level of self-awareness to Earth’s self-regulation?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim asserts an inconsistency between reporting the Gaia 2.0 paper as a conclusion and a caption that gives
+      its title as a question. A paper with a question title can still draw a conclusion; the two quotes do not contradict
+      each other. The inconsistency is the writer's inference, not stated by the text.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-gaia-2-anthropocene-points
+  claim_en: 'Retelling Gaia 2.0: the era when life alone maintained conditions on Earth is over and the Anthropocene has begun;
+    humans form adaptive networks that exchange materials, electrons and information; the key change is a move from hierarchies
+    to heterarchies. The article calls the original Gaia hypothesis "proven".'
+  claim_ru: 'Пересказ «Геи 2.0»: эпоха, когда условия на Земле поддерживала только жизнь, закончилась и наступил антропоцен;
+    люди образуют адаптивные сети, обменивающиеся веществом, электронами и информацией; ключевое изменение — переход от иерархий
+    к гетерархиям. Исходную гипотезу Геи статья называет «доказанной».'
+  type: observation
+  polarity: positive
+  scope_en: Retelling of a work or reference page as printed in the article; the work was not opened.
+  scope_ru: Пересказ работы или справочной страницы так, как он напечатан в статье; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lenton-latour-2018-gaia-2
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:78
+    quote: Оригинальная доказанная “Гипотеза Геи”
+    relation: supports
+  - source: lenton-latour-2018-gaia-2
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:79
+    quote: Помимо изменения
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-magic-advanced-science-2000-years
+  claim_en: The author states that Magic is an advanced higher-order science of the physics of multidimensional spaces and
+    interactions, and that modern academic science is only a special case of it, lagging behind Magic by about 2000 years
+    of continuous development.
+  claim_ru: Автор утверждает, что Магия — продвинутая наука высшего порядка о физике многомерных пространств и взаимодействий,
+    современная академическая наука — лишь её частный случай, отстающий от Магии примерно на 2000 лет непрерывного развития.
+  type: opinion
+  polarity: positive
+  scope_en: Stated as an established fact; the same author gives 8000 years in "For the chosen ones, part one".
+  scope_ru: Подано как установленный факт; тот же автор называет 8000 лет в «Для избранных, часть первая».
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:91
+    quote: Магия является продвинутой наукой высшего порядка изучающей физику многомерных пространств и взаимодействий
+    relation: supports
+  - source: self
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:91
+    quote: отстающем в развитии от Магии примерно на 2000 лет непрерывного развития
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: 'Only the record can be shown wrong (the text does not say this). The claim itself is not testable as
+    stated: no measure of "development" or of the 2000-year lag is given; part one of the series says 8000 years.'
+  falsifiable_by_ru: 'Неверной можно показать только запись (текст так не говорит). Само утверждение в таком виде непроверяемо:
+    меры «развития» и отставания на 2000 лет нет; первая часть серии говорит о 8000 лет.'
+  alternatives_en:
+  - Magic is a symbolic tradition, not a science in the academic sense.
+  - The lag figure is rhetorical.
+  alternatives_ru:
+  - Магия — символическая традиция, а не наука в академическом смысле.
+  - Цифра отставания риторическая.
+  assumptions_en:
+  - Magic is a science of multidimensional physics.
+  - The author's earlier articles establish this.
+  assumptions_ru:
+  - Магия — наука о физике многомерных пространств.
+  - Прежние статьи автора это устанавливают.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-mages-knew-always-not-hypothesis
+  claim_en: The article says that for Mages who preserved their consciousness after previous civilisations perished, the fact
+    that Earth is a thinking super-being into which human minds are included as elements was always obvious and never a hypothesis;
+    modern science needed about 100 years to accept it.
+  claim_ru: Статья говорит, что для Магов, сохранивших сознание после гибели прежних цивилизаций, факт, что Земля — мыслящее
+    сверхсущество, в которое сознания людей включены как элементы, был очевиден всегда и не был гипотезой; современной науке
+    понадобилось около 100 лет, чтобы его принять.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: Places the planet-consciousness claim outside the status of a hypothesis; there is no way to test the claim about
+    Mages in the text.
+  scope_ru: Выводит утверждение о сознании планеты из статуса гипотезы; проверить утверждение о Магах по тексту нельзя.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: amulets-literature-implicit
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:91
+    quote: был очевиден всегда, это не было гипотезой
+    relation: supports
+  - source: amulets-literature-implicit
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:91
+    quote: Магов сумевших сохранить своё сознание после гибели предыдущих цивилизаций
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: 'The record would be wrong if the text did not say this. The claim itself cannot be tested: it is placed
+    outside hypothesis and rests on the unrecorded knowledge of Mages who survived earlier civilisations.'
+  falsifiable_by_ru: 'Запись была бы неверна, если бы текст так не говорил. Само утверждение проверить нельзя: оно выведено
+    из статуса гипотезы и держится на незаписанном знании Магов, переживших прежние цивилизации.'
+  alternatives_en:
+  - Earth being a thinking being is a metaphor or a belief of the tradition, not a known fact.
+  - Earlier civilisations and surviving Mages are not documented.
+  alternatives_ru:
+  - Земля как мыслящее существо — метафора или вера традиции, а не известный факт.
+  - Прежние цивилизации и уцелевшие Маги не задокументированы.
+  assumptions_en:
+  - Earlier civilisations existed and perished.
+  - Some Mages preserved consciousness through the loss.
+  assumptions_ru:
+  - Прежние цивилизации существовали и погибли.
+  - Некоторые Маги сохранили сознание после гибели.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-artifact-technology-thousands-of-years
+  claim_en: The article says that the technology of Artifacts and in particular Amulets works inside the planetary consciousness
+    system and has been available to Mages for many thousands of years.
+  claim_ru: Статья говорит, что технология Артефактов и, в частности, Амулетов работает внутри системы сознания планеты и
+    доступна Магам многие тысячи лет.
+  type: observation
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: amulets-literature-implicit
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:91
+    quote: доступна Магам на протяжении многих тысяч лет
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-artifact-ordinary-meaning-etymology
+  claim_en: In the ordinary sense an artifact is any artificially made object, a product of human activity; the word came
+    into Russian from English artifact/artefact, from Latin ars + factum, and entered archaeology from biology and medicine;
+    a Magical Artifact is not the same as an archaeological one, though they can coincide.
+  claim_ru: В обычном понимании артефакт — любой искусственно созданный объект, продукт человеческой деятельности; слово пришло
+    в русский из английского artifact/artefact, от латинских ars + factum, и попало в археологию из биологии и медицины; Магический
+    Артефакт — не то же, что археологический, хотя они могут совпадать.
+  type: definition
+  polarity: positive
+  scope_en: Retelling of a work or reference page as printed in the article; the work was not opened.
+  scope_ru: Пересказ работы или справочной страницы так, как он напечатан в статье; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-artifact
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:91
+    quote: это любой искусственно созданный объект
+    relation: supports
+  - source: wikipedia-artifact
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:95
+    quote: которое в свою очередь происходит от латинских слов
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-traditions-use-artifacts-differently
+  claim_en: 'The article says mystical traditions differ in their use of artifacts: Western schools use them very intensively
+    (with a developed artifact market), while the Yogic tradition, among the Magical schools of the East, uses them extremely
+    rarely or not at all, and then only artifacts of very high level.'
+  claim_ru: 'Статья говорит, что мистические традиции по-разному используют артефакты: западные школы — очень интенсивно (с
+    развитым рынком артефактов), а йогическая традиция, относящаяся к магическим школам Востока, — крайне редко или вовсе
+    не использует, и тогда только артефакты очень высокого уровня.'
+  type: observation
+  polarity: positive
+  scope_en: Comparison of traditions asserted without a reference.
+  scope_ru: Сравнение традиций без ссылки.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: yoga-tradition
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:103
+    quote: крайне редко или не использует их вообще
+    relation: supports
+  - source: western-magic-tradition
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:109
+    quote: использует артефакты очень интенсивно
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-course-in-western-tradition
+  claim_en: The author says that the course is part of an extensive section of secret (occult) knowledge and will be taught
+    within a Western-tradition school of Magic, which uses artifacts intensively and has a developed market for them.
+  claim_ru: Автор говорит, что курс — часть обширного раздела тайных (оккультных) знаний и будет вестись в рамках школы Магии
+    западной традиции, которая интенсивно использует артефакты и имеет развитый их рынок.
+  type: personal-account
+  polarity: positive
+  scope_en: The tradition is named; no teacher or lineage is given.
+  scope_ru: Традиция названа; учитель или линия передачи не указаны.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: western-magic-tradition
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:109
+    quote: внутри которой существует достаточно развитый рынок этих самых артефактов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-charon-as-energy-info-flow
+  claim_en: The course teaches that, unlike the Greek myth of a ferryman across the Styx, in Magical, occult and esoteric
+    sciences Charon is an energy-information flow inside the "Gaia consciousness system" running from the present into the
+    Limb (from Sephirah Malkuth to Sephirah Hod, the "world of the dead"), which carries away soul-monads of the dead.
+  claim_ru: Курс учит, что в отличие от греческого мифа о перевозчике через Стикс, в магических, оккультных и эзотерических
+    науках Хароном называется энергоинформационный поток внутри «системы сознания Геи», идущий из настоящего в Лимб (из Сефиры
+    Малкут в Сефиру Ход, «мир мёртвых»), который уносит души-монады умерших.
+  type: definition
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: western-magic-tradition
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:129
+    quote: эзотерических науках Хароном называется энергоинформационный поток
+    relation: supports
+  - source: western-magic-tradition
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:135
+    quote: этот поток непрерывно существует и движется по направлению в прошлое
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the text did not teach this. As a definition within a tradition it is normative;
+    no measurement could detect the flow as described.
+  falsifiable_by_ru: Запись была бы неверна, если бы текст этого не учил. Как определение внутри традиции оно нормативно;
+    измерить описанный поток нельзя.
+  alternatives_en:
+  - Charon is a figure of Greek myth and the flow is a later reading of it.
+  alternatives_ru:
+  - Харон — фигура греческого мифа, а поток — позднейшее прочтение.
+  assumptions_en:
+  - The "Gaia consciousness system" and the Limb exist as described.
+  assumptions_ru:
+  - «Система сознания Геи» и Лимб существуют так, как описано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-earth-consciousness-structure-sephiroth
+  claim_en: 'The article teaches that, unlike the Gaia hypothesis in academic science (whose feedback mechanisms and structure
+    of planetary consciousness are poorly understood), Magic knows this structure and its mechanisms: the structure of Earth''s
+    consciousness is the Tree of Sephiroth, the Limb is part of it, and Tarot cards, chakras and planes of being are elements
+    of one global system.'
+  claim_ru: 'Статья учит, что в отличие от гипотезы Геи в академической науке (механизмы обратных связей и структура сознания
+    планеты слабо понятны), Магия знает эту структуру и механизмы: структура сознания Земли описана Древом Сефирот, Лимб —
+    её часть, а карты Таро, чакры и планы бытия — элементы единой глобальной системы.'
+  type: mechanism
+  polarity: positive
+  scope_en: Taught as known and well studied; no study, text or measurement is cited.
+  scope_ru: Подано как известное и хорошо изученное; исследование, текст или измерение не названы.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: western-magic-tradition
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:141
+    quote: являются элементами глобальной системы
+    relation: supports
+  - source: western-magic-tradition
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:141
+    quote: мало понятны и слабо описаны механизмы обратных связей
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A specified, pre-stated test in which predictions drawn from the Tree-of-Sephiroth / Tarot / chakra map
+    about planetary or individual states are scored blind and do not beat a simple baseline.
+  falsifiable_by_ru: Заранее заданная проверка, в которой предсказания по карте Древа Сефирот / Таро / чакр о состояниях планеты
+    или человека оцениваются вслепую и не превосходят простой базовый уровень.
+  alternatives_en:
+  - The map is a symbolic system whose fit is produced by interpretation.
+  - Fit with Gaia theory is metaphorical.
+  alternatives_ru:
+  - Карта — символическая система, соответствие которой создаётся истолкованием.
+  - Соответствие теории Геи метафорично.
+  assumptions_en:
+  - Planetary consciousness exists as a structured system.
+  - Symbolic systems from Western tradition describe it.
+  assumptions_ru:
+  - Сознание планеты существует как структурированная система.
+  - Символические системы западной традиции его описывают.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-ether-in-mendeleev-table
+  claim_en: The article says Mendeleev's original periodic table included an element lighter than hydrogen belonging to the
+    ether plane, called "Ether", and that there is now a large body of evidence and an extensive experimental base for ether;
+    the 1906 table (Fundamentals of Chemistry, 8th ed.) is shown as the "undistorted" one.
+  claim_ru: Статья говорит, что в исходной таблице Менделеева был элемент легче водорода, относящийся к эфирному плану, —
+    «Эфир», и что сейчас есть огромное количество доказательств и обширная экспериментальная база; таблица 1906 года («Основы
+    химии», 8-е изд.) показана как «неискажённая».
+  type: observation
+  polarity: positive
+  scope_en: The evidence for ether is referred to the author's other article; none is given here.
+  scope_ru: Доказательства существования эфира отнесены к другой статье автора; здесь их нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-gaia-6th-channel-article
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:141
+    quote: огромное количество доказательств и обширная
+    relation: supports
+  - source: mendeleev-fundamentals-1906
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:223
+    quote: от 1906 года опубликованная в учебнике
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-limb-as-monad-store-reincarnation
+  claim_en: The Limb is taught as the structure that stores consciousnesses (monads) circulating in the system of rebirths
+    inside the mental fields of Earth; the author says he writes about reincarnation, with scientific publications on the
+    phenomenon, in a Facebook article.
+  claim_ru: Лимб учат как структуру, хранящую сознания (монады), циркулирующие в системе перерождений внутри ментальных полей
+    Земли; автор говорит, что о реинкарнации, с приложением научных публикаций об этом феномене, пишет в статье на Facebook.
+  type: definition
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-mummy-facebook-article
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:147
+    quote: структура осуществляющее хранение сознаний или правильней сказать монад
+    relation: supports
+  - source: banchenko-mummy-facebook-article
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:147
+    quote: с приложением научных публикаций исследующих данный феномен
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-two-paths-malkuth-hod-yesod
+  claim_en: Malkuth and Hod are joined by at least two paths (the direct 21st system channel, and the 22nd channel via Yesod,
+    which borders the physical and astral planes and is the "world of forms"); the physical body is built on an "etheric matrix",
+    and in the womb cells differentiate strictly by function according to position in this geometric structure.
+  claim_ru: Малкут и Ход соединены минимум двумя путями (прямой 21-й системный канал и 22-й канал через Есод, пограничный
+    между физическим и астральным планами — «мир форм»); физическое тело строится по «эфирной матрице», и в утробе клетки
+    строго дифференцируются по функции в зависимости от положения в этой геометрической структуре.
+  type: mechanism
+  polarity: positive
+  scope_en: A claim about embryonic cell differentiation stated without data or a reference.
+  scope_ru: Утверждение о дифференцировке клеток в эмбриогенезе без данных и ссылки.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: western-magic-tradition
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:157
+    quote: соединяются как минимум двумя путями
+    relation: supports
+  - source: western-magic-tradition
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:157
+    quote: клетки от своего положения внутри этой геометрической пространственной структуры строго дифференцируются по своему
+      функциональному назначению
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-data-centre-analogy-hod
+  claim_en: 'By analogy: Sephirah Hod is a data centre whose servers record the parameters of all personalities ever incarnated
+    by a human Monad; the "system channels" described by the Great Arcana are data trunk lines (primitively, radio channels);
+    Yesod with Malkuth works like a 3D printer at birth and a backup server at death.'
+  claim_ru: 'По аналогии: Сефира Ход — центр хранения данных, серверы которого хранят параметры всех когда-либо воплощавшихся
+    личностей Монады человека; «системные каналы», описываемые Великими Арканами, — магистрали передачи данных (в грубом приближении
+    радиоканалы); Есод вместе с Малкутом работает как 3D-принтер при рождении и сервер резервного копирования при смерти.'
+  type: definition
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:163
+    quote: расположены сервера на которых записаны параметры всех когда-либо воплощаемых личностей Монады человека
+    relation: supports
+  - source: self
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:163
+    quote: представляют собой магистрали передачи данных
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-dying-person-bonds-example
+  claim_en: 'As an example the article describes a person who created many bonds in life and cannot die although the body
+    is spent: the bonds keep feeding him, the monad does not detach from the physical plane and he suffers severe pain.'
+  claim_ru: 'В качестве примера статья описывает человека, создавшего в жизни много связей и не могущего умереть, хотя тело
+    непригодно: связи продолжают его питать, монада не отделяется от физического плана, он страдает от сильных болей.'
+  type: observation
+  polarity: positive
+  scope_en: A teaching example, with no case or number behind it.
+  scope_ru: Учебный пример, без случая или числа за ним.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:175
+    quote: который в процессе своей жизни создал или установил много связей и никак не может умереть
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-coin-artifact-13th-channel-use
+  claim_en: The course teaches that a coin-artifact made by a special technology and tuned by the structure of its matter
+    to the 13th system channel (stopping of time), when a dying person interacts with it, switches off all his energy-information
+    and socio-psychic ties, his pain subsides as the astral body separates, and the Charon flow then carries his monad to
+    the Limb.
+  claim_ru: Курс учит, что монета-артефакт, изготовленная по особой технологии и настроенная структурой вещества на 13-й системный
+    канал (остановка времени), при взаимодействии с умирающим отключает все его энергоинформационные и социально-психические
+    связи; боли стихают из-за отделения астрального тела, и поток Харона уносит монаду в Лимб.
+  type: causal
+  polarity: positive
+  scope_en: A practical claim about the dying; no case, measurement or outcome is reported.
+  scope_ru: Практическое утверждение об умирающих; ни случая, ни измерения, ни исхода не приведено.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: western-magic-tradition
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:183
+    quote: монетой-артефактом изготовленной по специальной технологии и сопряженной-настроенной своей структурой своего вещества
+    relation: supports
+  - source: western-magic-tradition
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:183
+    quote: При этом у человека стихают боли
+    relation: supports
+  - source: western-magic-tradition
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:183
+    quote: потоком Харон Монаду такого человека уносит в Лимб
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A blinded comparison of dying patients given a coin-artifact versus an identical ordinary coin that shows
+    no difference in pain reports or time of death; or no recorded effect when the claimed attunement is absent.
+  falsifiable_by_ru: Слепое сравнение умирающих пациентов, получивших монету-артефакт и идентичную обычную монету, не показывающее
+    различий в жалобах на боль и времени смерти; либо отсутствие эффекта при отсутствии заявленной настройки.
+  alternatives_en:
+  - Placebo and expectancy effects on pain and distress.
+  - Natural course of dying and palliative care.
+  alternatives_ru:
+  - Эффекты плацебо и ожидания на боль и страдание.
+  - Естественное течение умирания и паллиативная помощь.
+  assumptions_en:
+  - The 13th system channel exists and is physically coupled to a coin.
+  - The astral body is integrated into the peripheral nervous system.
+  assumptions_ru:
+  - 13-й системный канал существует и физически связан с монетой.
+  - Астральное тело встроено в периферическую нервную систему.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-obol-legend-origin-and-two-coins
+  claim_en: The article says the famous legend of paying Charon an obol grew out of this practice; coins were put under the
+    tongue or on the eyes, and two coins form a more complex artifact linked to the left hemisphere (interface to the mental
+    body) and the right hemisphere (interface to the "super-human" mental body that integrates past incarnations).
+  claim_ru: Статья говорит, что знаменитая легенда об оплате Харону возникла из этой практики; монеты клали под язык или на
+    глаза, а две монеты — более сложный артефакт, связанный с левым полушарием (интерфейс ментального тела) и правым полушарием
+    (интерфейс «сверхчеловеческого» ментального тела, интегрирующего личности прошлых воплощений).
+  type: observation
+  polarity: positive
+  scope_en: The custom as described in the article is retold from Wikipedia; the explanation of its origin is the author's
+    own.
+  scope_ru: Обычай описан по Википедии; объяснение его происхождения — авторское.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: greek-myth-charon-obol
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:189
+    quote: Отсюда и возникла очень знаменитая легенда об оплате Харону
+    relation: supports
+  - source: greek-myth-charon-obol
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:189
+    quote: интегрирует множество личностей прошлых воплощений
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-copper-coin-fast-charging
+  claim_en: The answer to why Charon needed money, per the Western tradition, is that a copper coin was the most accessible
+    object for quickly charging as an artifact and binding the Charon flow to it.
+  claim_ru: 'Ответ на вопрос, зачем Харону деньги, по западной традиции: медная монета была самым доступным предметом для
+    быстрой зарядки в качестве артефакта и привязывания к ней потока Харона.'
+  type: causal
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: western-magic-tradition
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:195
+    quote: в первую очередь, была самым доступным предметом для быстрой зарядки в качестве артефакта и привязывания к ней
+      потока
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Archaeological or textual evidence that coins in burials were chosen for a reason unrelated to charging
+    (e.g. as ordinary currency in all graves), or a test showing copper coins carry no distinct effect from other objects.
+  falsifiable_by_ru: Археологические или текстовые данные, что монеты в погребениях выбирались по причине, не связанной с
+    зарядкой (например, как обычные деньги во всех могилах), либо проверка, показывающая, что медные монеты не действуют иначе,
+    чем другие предметы.
+  alternatives_en:
+  - Coins were ordinary valuables or symbolic fares in a funerary custom.
+  - Copper was cheap and common.
+  alternatives_ru:
+  - Монеты были обычной ценностью или символической платой в погребальном обычае.
+  - Медь была дешёвой и распространённой.
+  assumptions_en:
+  - Subtle energy can be bound to objects ("charging").
+  - The Western tradition is the source of the custom.
+  assumptions_ru:
+  - Тонкую энергию можно привязывать к предметам («зарядка»).
+  - Источник обычая — западная традиция.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-ar-analogy-binding-subtle-to-object
+  claim_en: 'To explain binding a subtle component to a physical object, the article offers augmented reality (Google Glass,
+    the game Ingress) as the closest analogy: AR exists only in the virtual computer world, as the subtle planes exist on
+    another plane of multidimensional reality.'
+  claim_ru: 'Чтобы пояснить привязывание тонкой составляющей к физическому предмету, статья предлагает как ближайшую аналогию
+    дополненную реальность (Google Glass, игра Ingress): AR существует лишь в виртуальном компьютерном мире, а тонкие планы
+    — на другом плане многомерной реальности.'
+  type: definition
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ar-google-glass-ingress
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:195
+    quote: Самый близкий пример—это дополненная реальность
+    relation: supports
+  - source: ar-google-glass-ingress
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:213
+    quote: существуют и находятся на другом плане многомерной реальности которую изучает Магия
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-ingress-caption-facts
+  claim_en: 'A caption on the game Ingress (Niantic Labs, Google) gives facts: officially launched on 14 December 2013, over
+    two million players in February 2014 and about seven million players and over ten million installs in 2015.'
+  claim_ru: 'Подпись об игре Ingress (Niantic Labs, Google) даёт факты: официально запущена 14 декабря 2013 года, более двух
+    миллионов игроков в феврале 2014 года и около семи миллионов игроков и более десяти миллионов установок в 2015 году.'
+  type: observation
+  polarity: positive
+  scope_en: Retelling of a work or reference page as printed in the article; the work was not opened.
+  scope_ru: Пересказ работы или справочной страницы так, как он напечатан в статье; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ar-google-glass-ingress
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:201
+    quote: Официально запущена 14 декабря 2013 года
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-virtual-and-subtle-planes-act-on-physical
+  claim_en: The article states that, as with augmented reality, the subtle planes exist on another plane of multidimensional
+    reality studied by Magic (virtual relative to the physical world), both realities can noticeably influence the physical
+    3D world, and on these mechanisms the technology of creating, using and managing Artifacts is built.
+  claim_ru: 'Статья утверждает: как и дополненная реальность, тонкие планы существуют на другом плане многомерной реальности,
+    изучаемой Магией (виртуальном по отношению к физическому миру), обе реальности ощутимо влияют на физический трёхмерный
+    мир, и на этих механизмах строится технология создания, использования и управления Артефактами.'
+  type: mechanism
+  polarity: positive
+  scope_en: The analogy proves nothing about the subtle planes; AR's influence is through devices and people.
+  scope_ru: Аналогия ничего не доказывает о тонких планах; влияние AR идёт через устройства и людей.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:213
+    quote: обе эти реальности способны оказывать ощутимое влияние на физический трёхмерный мир
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A pre-specified, blinded test in which an artifact's claimed registrable effect on consciousness, physiology
+    or social processes does not exceed that of an identical inert object.
+  falsifiable_by_ru: Заранее заданная слепая проверка, в которой заявленное регистрируемое влияние артефакта на сознание,
+    физиологию или социальные процессы не превосходит влияния идентичного нейтрального предмета.
+  alternatives_en:
+  - Effects arise from expectation, suggestion and social context, with no second plane involved.
+  - AR influences the world only via human perception and devices.
+  alternatives_ru:
+  - Эффекты возникают из ожидания, внушения и социального контекста без какого-либо второго плана.
+  - AR влияет на мир только через восприятие человека и устройства.
+  assumptions_en:
+  - Subtle planes exist and interact with the physical world.
+  - AR is a valid analogy for them.
+  assumptions_ru:
+  - Тонкие планы существуют и взаимодействуют с физическим миром.
+  - AR — корректная аналогия для них.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-copper-highest-frequency-yang-metal
+  claim_en: The article claims that in the table of nuclear magnetic resonance copper absorbs the highest-frequency band of
+    electromagnetic radiation among metals, whatever the strength of the constant magnetic field, and that this makes copper
+    the strongest "Yang" metal, not gold; silver is the strongest "Yin" metal.
+  claim_ru: Статья утверждает, что в таблице ядерного магнитного резонанса медь поглощает самый высокочастотный диапазон электромагнитного
+    излучения среди металлов независимо от величины постоянного магнитного поля, и поэтому медь — самый сильный «янский» металл,
+    а не золото; серебро — самый сильный «иньский» металл.
+  type: observation
+  polarity: positive
+  scope_en: A checkable physics statement tied to a linked NMR table; the table was not opened and the ranking is not shown
+    in the text.
+  scope_ru: Проверяемое физическое утверждение, привязанное к таблице ЯМР по ссылке; таблица не открывалась, ранжирование
+    в тексте не показано.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-nmr-table
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:221
+    quote: медь всегда будет поглощать наиболее высокочастотный спектр электромагнитного излучения среди металлов
+    relation: supports
+  - source: wikipedia-nmr-table
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:227
+    quote: Серебро же является самым сильным Иньским металлом
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A published table of NMR frequencies at 2.3488 T in which a metal other than copper has a higher absorption
+    frequency would show the claim false; and no source links NMR frequency to "Yang".
+  falsifiable_by_ru: Опубликованная таблица частот ЯМР при 2,3488 Тл, где у другого металла частота поглощения выше, чем у
+    меди, показала бы утверждение ложным; а источника, связывающего частоту ЯМР с «Ян», нет.
+  alternatives_en:
+  - Absorption frequency depends on the isotope's gyromagnetic ratio, so another metal isotope may exceed copper.
+  - '"Yang" is a label that does not follow from the table.'
+  alternatives_ru:
+  - Частота поглощения зависит от гиромагнитного отношения изотопа, поэтому изотоп другого металла может превышать медь.
+  - «Ян» — ярлык, который из таблицы не следует.
+  assumptions_en:
+  - The table the article shows lists the metals compared.
+  - '"High frequency" can be read as "Yang".'
+  assumptions_ru:
+  - Таблица в статье содержит сравниваемые металлы.
+  - «Высокая частота» может читаться как «Ян».
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-yin-yang-radiating-giving
+  claim_en: Yang is defined as radiating or giving relative to external elements and objects (the Sun to Earth, but Earth
+    to the Moon, since energy flows from the hotter to the colder object); the author says he explains this in his own Tarot
+    course on Udemy.
+  claim_ru: Ян определяется как излучающее или отдающее начало по отношению к внешним элементам и предметам (Солнце по отношению
+    к Земле, но Земля по отношению к Луне, ведь энергия течёт от более горячего объекта к более холодному); автор говорит,
+    что объясняет это в своём курсе «Таро» на Udemy.
+  type: definition
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-tarot-udemy-course
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:227
+    quote: Ян является излучающим или отдающим абстрактным понятием по отношению к внешним элементам
+    relation: supports
+  - source: banchenko-tarot-udemy-course
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:227
+    quote: Подробно об этом я рассказываю в своём авторском курсе
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-amulets-course-basic-four-weeks-price
+  claim_en: The basic (not extended) course "Artifacts | Amulets" lasts four weeks, with group classes on Saturdays and Sundays
+    11:00-13:00, lecture and practice, individual lessons possible; the price is two troy ounces of gold or an equivalent,
+    and readers are asked to donate.
+  claim_ru: Базовый (не расширенный) курс «Артефакты | Амулеты» длится четыре недели, групповые занятия по субботам и воскресеньям
+    с 11:00 до 13:00, лекции и практика, возможны индивидуальные уроки; цена — две тройские унции золота или эквивалент, читателей
+    просят о донатах.
+  type: personal-account
+  polarity: positive
+  scope_en: Format and price of a public offer; money item for the coordinator.
+  scope_ru: Формат и цена публичной оферты; денежный пункт для координатора.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:235
+    quote: составляет четыре недели
+    relation: supports
+  - source: self
+    locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:235
+    quote: эквивалент в любой свободно конвертируемой валюте мира
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310

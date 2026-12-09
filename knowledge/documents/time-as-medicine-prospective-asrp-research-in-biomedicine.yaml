@@ -1,0 +1,148 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-time-as-medicine-prospective-asrp-research-in-biomedicine
+  path: documents/time-as-medicine-prospective-asrp-research-in-biomedicine
+  title_en: 'Time as Medicine: Prospective ASRP Research in Biomedicine'
+  title_ru: 'Время как лекарство: перспективные исследования ASRP в биомедицине'
+  genre: hypothesis-essay
+  topic: asrp-research
+  thesis_en: ASRP's biomedical department proposes a new class of therapy in which the active factor is a locally modulated
+    rhythm of biological time, imprinted on cells, plasma or concentrates by hyperbolically modulated fields, on the hypothesis
+    that disease involves desynchronisation of the pace of processes; the article itself calls this early-stage and hypothetical.
+  thesis_ru: Биомедицинский отдел ASRP предлагает новый класс терапии, где действующий фактор — локально модулированный ритм
+    биологического времени, «записываемый» в клетки, плазму или концентраты гиперболически модулированными полями, исходя
+    из гипотезы, что болезнь связана с десинхронизацией темпа процессов; сама статья называет это ранней стадией и гипотезой.
+  rests_on:
+  - finding: f-time-med-local-rhythm-of-time-as-active-agent
+    relation: hypothesis_source
+  - finding: f-time-med-pace-not-uniform-assumption
+    relation: hypothesis_source
+  - finding: f-time-med-disease-as-desynchronisation
+    relation: hypothesis_source
+  - finding: f-time-med-hyperbolic-fields-processing
+    relation: hypothesis_source
+  - finding: f-time-med-claims-real-experiments
+    relation: supports
+  - finding: f-time-med-pilot-tests-striking
+    relation: supports
+  - finding: f-time-med-kozyrev-anisotropy-of-time
+    relation: hypothesis_source
+  - finding: f-time-med-speed-of-time-not-measurable
+    relation: qualifies
+  - finding: f-time-med-hypothetical-status-reservation
+    relation: qualifies
+  - finding: f-time-med-needs-controlled-trials
+    relation: qualifies
+  source_base_en: The article rests almost entirely on its own voice. It names two outside authors (Kozyrev, Chernobrov),
+    both without a reference and both described by the article itself as controversial or speculative. 'Modern biophysics',
+    tissue thermodynamics and the role of cell concentrates in angiogenesis are stated as common knowledge without any citation.
+    The only 'data' are unreferenced 'real experiments' and 'pilot tests' of the ASRP department; no numbers, protocol, date
+    or repository are given. The text mixes a promotional register ('we are writing history', 'striking') with explicit caveats
+    (hypothetical status, needs controlled trials, speed of time not directly measurable).
+  source_base_ru: Статья опирается почти целиком на собственный голос. Названы два внешних автора (Козырев, Чернобров) — оба
+    без ссылки, и оба описаны самой статьёй как спорные или умозрительные. «Современная биофизика», термодинамика тканей и
+    роль клеточных концентратов в ангиогенезе поданы как общеизвестное без цитат. Единственные «данные» — не имеющие ссылок
+    «реальные эксперименты» и «пилотные тесты» отдела ASRP; ни чисел, ни протокола, ни даты, ни репозитория. Текст смешивает
+    рекламный регистр («пишем историю», «поразительные») с явными оговорками (гипотетический статус, нужны контролируемые
+    испытания, скорость времени напрямую не измеряется).
+  links_internal:
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight
+    relation: related
+    note_en: The memoir part names Nikolai Kozyrev's works on the nature of time as an influence (line 29); this article uses
+      Kozyrev as a theoretical root. Same named author, no textual link.
+    evidence: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:29
+    note_ru: Часть мемуаров называет работы Николая Козырева о природе времени как влияние (строка 29); эта статья берёт Козырева
+      как теоретический корень. Тот же названный автор, текстовой связи нет.
+  - document: documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif
+    relation: related
+    note_en: 'Tension of stance only: this article builds a therapy on hyperbolic fields, while the crystals article says
+      claims about hyperbolic fields lack stable experimental support. Neither names the other, so this is not a contradiction.
+      Both articles assign the same unverified status (crystals line 105 vs line 74 here).'
+    evidence: thematic
+    note_ru: 'Лишь расхождение позиций: эта статья строит терапию на гиперболических полях, а статья о кристаллах говорит,
+      что утверждения о гиперболических полях не имеют устойчивой экспериментальной поддержки. Ни одна не называет другую,
+      поэтому это не противоречие. Обе статьи присваивают один и тот же непроверенный статус (у статьи о кристаллах строка
+      105, здесь строка 74).'
+    debate:
+      id: B
+      at: '2026-12-09'
+      note: relation is 'related', not contradicts (debate-B §6 item 8)
+  links_research:
+  - target: research-hub:c-hfield-shifts-kinetics-across-substrates
+    relation: same_topic
+    strength: thematic
+    note_en: The article's idea that hyperbolic fields change the rate of processes in plasma and cells is the same topic
+      as the hub claim tested across substrates; the article names the field class and plasma but no study. Date order is
+      not shown, so hypothesis_source is not established.
+    finding: f-time-med-hyperbolic-fields-processing
+    note_ru: Идея статьи, что гиперболические поля меняют скорость процессов в плазме и клетках, совпадает по теме с утверждением
+      хаба, проверяемым на разных субстратах; статья называет класс полей и плазму, но не исследование. Порядок дат не показан,
+      поэтому hypothesis_source не подтверждён.
+  - target: research-hub:c-channel19-accelerates-channel21-decelerates
+    relation: same_topic
+    strength: thematic
+    note_en: '''Accelerated or slowed down'' rhythm of processes concerns the same topic as the programme''s CH19-faster /
+      CH21-slower claim; channels are not named and date order is not shown.'
+    finding: f-time-med-hyperbolic-fields-processing
+    note_ru: «Ускоренный или замедленный» ритм процессов соответствует по теме утверждению программы CH19-быстрее / CH21-медленнее;
+      каналы в статье не названы; порядок дат не показан.
+  - target: hyperbolic-blood-plasma:t-main
+    relation: same_topic
+    strength: thematic
+    note_en: Blood plasma is named as a carrier; the plasma pilot is the nearest ASRP study, but the article does not cite
+      it and date order is not shown.
+    finding: f-time-med-carrier-types
+    note_ru: Плазма крови названа как носитель; плазменный пилот - ближайшее исследование ASRP, но статья его не цитирует
+      и порядок дат не показан.
+  - target: research-hub:c-all-asrp-results-preliminary-not-confirmatory
+    relation: same_topic
+    strength: thematic
+    note_en: The article claims 'striking' pilots without naming a study; the hub records all hyperbolic-field results as
+      preliminary. The article does not name the hub's pilots.
+    finding: f-time-med-pilot-tests-striking
+    note_ru: Статья говорит о «поразительных» пилотах без названия исследования; хаб считает все результаты гиперболических
+      полей предварительными. Связь с конкретными пилотами хаба статьёй не названа.
+  - target: research-hub:c-no-direct-primary-endpoint-measured
+    relation: same_topic
+    strength: thematic
+    note_en: The article reports local effects as 'observed'; the hub finds no direct primary endpoint measured under the
+      emitter. The article does not name the hub study.
+    finding: f-time-med-local-effect-observed
+    note_ru: Статья сообщает о локальных эффектах как «наблюдаемых»; хаб не находит прямой первичной конечной точки под излучателем.
+      Статья не называет исследование хаба.
+  - target: research-hub:c-hyperbolic-field-theory-supports-biological-effect
+    relation: same_topic
+    strength: thematic
+    note_en: The article leans on gravitational-relativistic effects enhanced by hyperbolic fields without naming the Pavlov-Kokarev
+      theory.
+    finding: f-time-med-extrapolation-from-gravitational-relativistic
+    note_ru: Статья опирается на гравитационно-релятивистские эффекты, усиленные гиперболическими полями, не называя теорию
+      Павлова-Кокарева.
+  - target: research-hub:c-asrp-self-published-work-is-not-independent-validation
+    relation: qualifies
+    strength: thematic
+    note_en: The article is ASRP's own text with no outside validation.
+    finding: f-time-med-claims-real-experiments
+    note_ru: Статья - собственный текст ASRP без внешней валидации.
+  links_other_hubs:
+  - target: 'person: the Director of the Department of Biomedical Research (named in the text)'
+    relation: mentions
+    note_en: Public ASRP role named in the text; the name's spelling differs between paragraphs.
+    note_ru: Публичная роль в ASRP, названная в тексте; написание имени различается между абзацами.
+  open_questions_en:
+  - Which ASRP study or protocol are the 'real experiments' and 'pilot tests' (is it the research-hub hyperbolic plasma pilot)?
+  - Which published work by Kozyrev and which Chernobrov hypothesis are meant (no reference)?
+  - Is the 'autologous concentrates' set documented anywhere (composition, classification by tissue rhythm)?
+  - Do the 'radioactive agents' of paragraph 1 appear anywhere else in ASRP material? (legal/safety, for owner)
+  origin: agent:2026-12-09:run-arcanum12th-documents-0102
+  open_questions_ru:
+  - Какое исследование или протокол ASRP - «реальные эксперименты» и «пилотные тесты» (это гиперболический плазменный пилот
+    хаба?)
+  - Какая опубликованная работа Козырева и какая гипотеза Черноброва имеются в виду (ссылок нет)?
+  - Задокументирован ли где-либо набор аутологичных концентратов (состав, классификация по ритмам тканей)?
+  - Встречаются ли «радиоактивные агенты» первого абзаца где-либо ещё в материалах ASRP? (юридическое/безопасность, для владельца)
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'

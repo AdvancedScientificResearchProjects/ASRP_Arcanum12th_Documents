@@ -1,0 +1,80 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-ai-agent-infrastructure-three-paths
+  path: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam
+  title_en: 'Building AI Agent Infrastructure: Three Paths from Chaos to Scalable Systems'
+  title_ru: 'Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам'
+  genre: explainer
+  topic: ai-and-software
+  thesis_en: 'A client''s monorepo of agents and tools stopped scaling, and the ASRP author offers three paths: AgentOps infrastructure
+    on MCP and A2A, a package manager with modular tools, or a local file registry with lazy loading; every agent ecosystem,
+    he says, passes from simplified chaos through controlled order toward AgentOps.'
+  thesis_ru: 'Монорепозиторий агентов и инструментов у клиента перестал масштабироваться, и автор из ASRP предлагает три пути:
+    инфраструктуру AgentOps на MCP и A2A, пакетный менеджер с модульными тулзами или локальный файловый реестр с ленивой загрузкой;
+    любая экосистема агентов, по его словам, идёт от упрощённого хаоса через контролируемый порядок к AgentOps.'
+  rests_on:
+  - finding: f-aiinfra-client-case
+    relation: supports
+  - finding: f-aiinfra-monorepo-does-not-scale
+    relation: supports
+  - finding: f-aiinfra-three-paths
+    relation: supports
+  - finding: f-aiinfra-mcp-definition
+    relation: supports
+  - finding: f-aiinfra-a2a-definition
+    relation: supports
+  - finding: f-aiinfra-agentops-benefits
+    relation: supports
+  - finding: f-aiinfra-package-manager-path
+    relation: supports
+  - finding: f-aiinfra-file-registry-method
+    relation: supports
+  - finding: f-aiinfra-three-stages
+    relation: hypothesis_source
+  - finding: f-aiinfra-agentops-cost
+    relation: qualifies
+  - finding: f-aiinfra-file-registry-limits
+    relation: qualifies
+  source_base_en: One unnamed ASRP client engagement retold from the author's side, plus two named but uncited protocols (MCP,
+    A2A) and the npm/PyPI analogy. There are no citations, versions, measurements or outcomes; the article does not say which
+    path the client chose. The text states the costs of AgentOps and the limits of the file registry openly.
+  source_base_ru: Один безымянный проект ASRP для клиента, пересказанный со стороны автора, два названных, но не процитированных
+    протокола (MCP, A2A) и аналогия с npm/PyPI. Нет цитат, версий, измерений и итогов; статья не говорит, какой путь выбрал
+    клиент. Издержки AgentOps и ограничения файлового реестра названы открыто.
+  author_en: Mykhailo Kapustin, Co-Founder & CTO of ASRP (as printed, line 1); a colleague is credited as helper
+  series: null
+  links_internal:
+  - document: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk
+    relation: related
+    note_en: Same course_id and author voice; the other piece covers agent architecture on Google ADK.
+    evidence: thematic
+    note_ru: Те же course_id и авторский голос; другой материал об архитектуре агентов на Google ADK.
+  - document: documents/google-adk-and-startup-technical-guide-ai-agents
+    relation: related
+    note_en: Both treat AgentOps and agent infrastructure.
+    evidence: thematic
+    note_ru: Обе статьи рассматривают AgentOps и инфраструктуру агентов.
+  links_research: []
+  links_other_hubs:
+  - target: 'course: author''s LLM agents course (course id 8ca42d7c-962e-40bb-98ae-00bc8cb34ea1)'
+    relation: part_of
+    note_en: Metadata course_id; the text itself names no course.
+    note_ru: Course_id из метаданных; сам текст курс не называет.
+  - target: 'standards: MCP, A2A; registries npm, PyPI'
+    relation: mentions
+    note_en: Named protocols and package registries.
+    note_ru: Названные протоколы и реестры пакетов.
+  shielding_en: null
+  shielding_ru: null
+  open_questions_en:
+  - Which of the three paths did the client choose, and what was the result? The article does not say.
+  - Is the 'three stages of any agent ecosystem' claim meant as a general rule or only as the author's reading of this case?
+  - Which versions of MCP and A2A are meant? No specification is cited.
+  - The article has no English text; an EN version would need a translation step.
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+  open_questions_ru:
+  - Какой из трёх путей выбрал клиент и каков результат? Статья не говорит.
+  - «Три стадии любой экосистемы агентов» — общее правило или лишь прочтение автором этого случая?
+  - Какие версии MCP и A2A имеются в виду? Спецификация не процитирована.
+  - Английского текста у статьи нет; для EN-версии нужен перевод.

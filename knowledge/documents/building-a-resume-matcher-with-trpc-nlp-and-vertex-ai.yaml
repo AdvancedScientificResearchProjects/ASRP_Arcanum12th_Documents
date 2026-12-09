@@ -1,0 +1,78 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-building-a-resume-matcher-with-trpc-nlp-and-vertex-ai
+  path: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai
+  title_en: Building a Resume Matcher with tRPC, NLP, and Vertex AI
+  title_ru: Создание сопоставителя резюме с использованием tRPC, NLP и Vertex AI
+  genre: practice-guide
+  topic: ai-and-software
+  author_en: null
+  series: null
+  thesis_en: A small TypeScript resume matcher shows that tRPC gives a fast, end-to-end typesafe MVP, simple NLP heuristics
+    extract skills adequately, and a hosted LLM (Gemini 1.5 Flash on Vertex AI) can do the matching, at the price of coupling
+    and of trusting the model.
+  thesis_ru: Небольшой сопоставитель резюме на TypeScript показывает, что tRPC даёт быстрый MVP со сквозной типобезопасностью,
+    простые NLP-эвристики приемлемо извлекают навыки, а облачная LLM (Gemini 1.5 Flash на Vertex AI) выполняет сопоставление
+    — ценой жёсткой связности и доверия модели.
+  rests_on:
+  - finding: f-resume-trpc-built-matcher
+    relation: supports
+  - finding: f-resume-trpc-trpc-definition
+    relation: supports
+  - finding: f-resume-trpc-trpc-sped-development
+    relation: supports
+  - finding: f-resume-trpc-skills-extraction-method
+    relation: supports
+  - finding: f-resume-trpc-gemini-for-matching
+    relation: supports
+  - finding: f-resume-trpc-ai-magic-outsourced
+    relation: supports
+  - finding: f-resume-trpc-tradeoffs-for-demo
+    relation: qualifies
+  - finding: f-resume-trpc-black-box-comparator
+    relation: qualifies
+  - finding: f-resume-trpc-no-silver-bullet
+    relation: qualifies
+  source_base_en: A first-person build report. Evidence is the author's own experience of one small project (code linked in
+    a repository) plus two named blog posts and the tRPC site, all cited at the end. Tool claims about tRPC are restated from
+    those sources; claims about Gemini and the libraries are uncited. No matching accuracy, timing, cost or user data is reported;
+    caveats about trust, caching and coupling are stated by the author.
+  source_base_ru: Отчёт от первого лица. Опора — собственный опыт одного небольшого проекта (код по ссылке в репозитории),
+    два блог-поста и сайт tRPC, указанные в конце. Утверждения о tRPC пересказаны из этих источников; о Gemini и библиотеках
+    — без ссылок. Точность сопоставления, время, стоимость и данные пользователей не приведены; оговорки о доверии, кэше и
+    связности автор делает сам.
+  links_internal:
+  - document: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk
+    relation: related
+    note_en: Also a build report on an LLM-backed prototype on Google tooling (Google ADK); no textual link.
+    note_ru: Тоже отчёт о создании прототипа на основе LLM на инструментах Google (Google ADK); текстовой связи нет.
+    evidence: thematic
+  - document: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples
+    relation: related
+    note_en: Practical guide that also deploys on Vertex AI and uses a Gemini model; no textual link.
+    note_ru: Практическое руководство, которое тоже разворачивается на Vertex AI и использует модель Gemini; текстовой связи
+      нет.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'code: github.com/Kapustin2000/wolf-cv-matcher-technical-task-trpc'
+    relation: cites
+    note_en: Repository of the described app.
+    note_ru: Репозиторий описанного приложения.
+  shielding_en: null
+  shielding_ru: null
+  open_questions_en:
+  - Is there any measure of how well the matcher scored real CV and vacancy pairs?
+  - Does the repository match the code excerpts (not opened)?
+  - Are the two linked blog posts' statements about tRPC as the article describes (not opened)?
+  open_questions_ru:
+  - Есть ли какая-либо оценка того, насколько хорошо сопоставитель оценил реальные пары резюме и вакансий?
+  - Соответствует ли репозиторий фрагментам кода (не открывался)?
+  - Говорят ли два указанных поста о tRPC то, что описывает статья (не открывались)?
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301

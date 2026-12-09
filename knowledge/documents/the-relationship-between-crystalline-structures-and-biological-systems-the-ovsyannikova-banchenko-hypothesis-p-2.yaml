@@ -1,0 +1,105 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-ovsyannikova-banchenko-hypothesis-p2
+  path: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2
+  title_en: 'The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis.
+    Part II'
+  title_ru: 'Связь кристаллических структур с биологическими системами: гипотеза Овсянниковой–Банченко. Часть II'
+  genre: hypothesis-essay
+  topic: asrp-research
+  thesis_en: Crystals, especially those grown to complex morphology, may act as geometrically and fractally active structural
+    mediators that align the states of a living organism through resonance, morphogenetic and coherent field processes. The
+    article admits this needs experimental validation.
+  thesis_ru: Кристаллы, особенно выращенные до сложной морфологии, могут быть геометрически и фрактально активными структурными
+    посредниками, согласующими состояния живого организма через резонанс, морфогенетические и когерентные полевые процессы.
+    Статья признаёт, что это требует экспериментальной проверки.
+  rests_on:
+  - finding: f-ovs-p2-complex-crystals-resonate-with-biology
+    relation: hypothesis_source
+  - finding: f-ovs-p2-crystal-as-geometric-structure
+    relation: hypothesis_source
+  - finding: f-ovs-p2-shape-effect-definition
+    relation: supports
+  - finding: f-ovs-p2-crystal-stores-regime-not-emits
+    relation: hypothesis_source
+  - finding: f-ovs-p2-crystal-mediator-not-agent
+    relation: hypothesis_source
+  - finding: f-ovs-p2-morphogenetic-fields-concept
+    relation: hypothesis_source
+  - finding: f-ovs-p2-distant-interaction-via-coherent-em-and-water
+    relation: hypothesis_source
+  - finding: f-ovs-p2-resonance-definition
+    relation: supports
+  - finding: f-ovs-p2-approaches-debated-need-validation
+    relation: qualifies
+  - finding: f-ovs-p2-spin-no-direct-confirmation-in-biology
+    relation: qualifies
+  source_base_en: 'The article''s own theoretical construction. It leans on named but uncited fields (physics, materials science,
+    topological physics, fractal physiology, morphogenetic fields, coherent electromagnetic emission, nonequilibrium water,
+    spin frameworks) and on Part I''s preparation idea. Not one author, work, DOI or datum is given. The text is unusually
+    explicit about its limits: it calls the spin and morphogenetic mechanisms debated, says direct biological confirmation
+    is limited and validation is needed, and denies that the crystal is an active source.'
+  source_base_ru: 'Собственная теоретическая конструкция статьи. Опирается на названные, но не процитированные области (физика,
+    материаловедение, топологическая физика, фрактальная физиология, морфогенетические поля, когерентное электромагнитное
+    излучение, неравновесная вода, спиновые подходы) и на идею подготовки из части I. Нет ни одного автора, работы, DOI или
+    факта. О своих границах текст говорит прямо: спиновые и морфогенетические механизмы дискуссионны, прямое биологическое
+    подтверждение ограничено, нужна проверка, кристалл — не активный источник.'
+  links_internal:
+  - document: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p
+    relation: part_of_series
+    note_en: Continues Part I (Introduction, Chapter I) by title and chapter numbering; Part II does not name Part I.
+    evidence: 'thematic: continuation by title and chapter numbering'
+    note_ru: Продолжает часть I (введение, глава I) по заголовку и нумерации глав; часть II часть I не называет.
+  - document: documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif
+    relation: related
+    note_en: 'Same corner, same theme: crystals as structural elements and neuro-endocrine ''centres''. Neither text names
+      the other.'
+    evidence: thematic
+    note_ru: 'Тот же уголок и та же тема: кристаллы как структурные элементы и нейроэндокринные «центры». Ни один текст не
+      называет другой.'
+  links_research:
+  - target: hyperbolic-daat-crystal:t-main
+    relation: same_topic
+    strength: thematic
+    note_en: The study tests a crystal grown under the hyperbolic emitter and worn at a neuroendocrine centre; this article
+      argues in general that complex-morphology crystals act as mediators on organism states. The article names neither the
+      emitter, the DAAT crystal nor the study, so no direct link; the study could be a later test of the idea, but the text
+      does not say so.
+    finding: f-ovs-p2-complex-crystals-resonate-with-biology
+    note_ru: Исследование проверяет кристалл, выращенный под гиперболическим излучателем и носимый у нейроэндокринного центра;
+      статья в общем виде утверждает, что кристаллы сложной морфологии действуют как посредники для состояний организма. Статья
+      не называет ни излучатель, ни кристалл DAAT, ни исследование, поэтому связь только тематическая.
+  - target: research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects
+    relation: same_topic
+    strength: thematic
+    note_en: The hub claim concerns reported crystal effects on the organism and the need for blinding. The article makes
+      the kind of claim that claim addresses (crystals alter organism states) but does not mention expectation, placebo or
+      any test; thematic only.
+    finding: f-ovs-p2-complex-crystals-resonate-with-biology
+    note_ru: Утверждение хаба касается сообщаемых эффектов кристаллов на организм и необходимости ослепления. Статья делает
+      именно такое утверждение (кристаллы меняют состояния организма), но не упоминает ожидание, плацебо или проверку; связь
+      только тематическая.
+  links_other_hubs: []
+  open_questions_en:
+  - Who are Ovsyannikova and Banchenko in relation to the text? Metadata has author_id null; the title calls it their hypothesis.
+  - Is the 'complex morphology' crystal the DAAT crystal grown under the hyperbolic emitter? The text does not say; ask the
+    author or check the study's chain link 1.
+  - Which works stand behind 'morphogenetic fields', 'nonequilibrium water structures' and 'shape effect'? Needed before any
+    source can be resolved.
+  - Is there any measurable criterion for 'state alignment' or 'resonance' as defined on line 23? No operational definition
+    is given.
+  - The RU text splits the same content into different paragraphs; no statement was found only in RU.
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  open_questions_ru:
+  - Кто такие Овсянникова и Банченко по отношению к тексту? В метаданных author_id пуст; заголовок называет это их гипотезой.
+  - Является ли кристалл «сложной морфологии» кристаллом DAAT, выращенным под гиперболическим излучателем? Текст не говорит;
+    спросить автора или проверить звено 1 цепочки исследования.
+  - Какие работы стоят за «морфогенетическими полями», «неравновесными структурами воды» и «эффектом формы»? Нужно прежде,
+    чем разрешать источники.
+  - Есть ли измеримый критерий «согласования состояний» или «резонанса» в смысле строки 23? Операционного определения нет.
+  - RU-текст делит то же содержание на другие абзацы; утверждений только в RU не найдено.
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'

@@ -1,0 +1,95 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-my-personal-exam-llm-agent-google-adk
+  path: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk
+  title_en: 'My Personal Exam: How I Built an MVP LLM Agent on Google ADK'
+  title_ru: 'Мой личный экзамен: как я создал MVP LLM-агента на Google ADK'
+  genre: memoir
+  topic: ai-and-software
+  thesis_en: Building an MVP exam-assessment LLM agent on Google ADK taught the author, ASRP's CTO, that reliable agent systems
+    are modular (specialised agents, session state, token budgeting, a reviewer agent), that the CTO role grows into management
+    and mentoring, and that LLM agents should be treated as colleagues while people keep responsibility; the lessons were
+    carried into Arcanum12th.
+  thesis_ru: Создание MVP-агента для проверки знаний на Google ADK научило автора, CTO ASRP, что надёжные агентные системы
+    строятся модульно (специализированные агенты, состояние сессии, бюджет токенов, агент-ревьюер), что роль CTO вырастает
+    в управление и наставничество и что LLM-агентов нужно считать коллегами, оставляя ответственность за людьми; уроки перенесены
+    в Arcanum12th.
+  rests_on:
+  - finding: f-adk-adk-prototype-goal
+    relation: supports
+  - finding: f-adk-monolith-limits
+    relation: supports
+  - finding: f-adk-modular-benefit
+    relation: supports
+  - finding: f-adk-token-optimisation
+    relation: supports
+  - finding: f-adk-role-evolution
+    relation: supports
+  - finding: f-adk-agents-as-colleagues
+    relation: supports
+  - finding: f-adk-arcanum-agents
+    relation: supports
+  - finding: f-adk-arcanum-adk-foundation
+    relation: supports
+  - finding: f-adk-lesson-delegate
+    relation: supports
+  - finding: f-adk-lesson-tokens
+    relation: supports
+  - finding: f-adk-citation-mismatch
+    relation: undermines
+  source_base_en: The author's first-person experience of one ASRP prototype, with no code, logs, token counts or test results
+    shown. Technical statements about ADK lean on one Medium post cited three times under three titles, and on the unopened
+    ADK documentation. Statements about ASRP, Arcanum12th and the author's CTO role are personal account without dates or
+    figures.
+  source_base_ru: Рассказ автора от первого лица об одном прототипе ASRP; код, журналы, числа токенов и результаты тестов
+    не показаны. Технические утверждения об ADK опираются на один пост Medium, процитированный трижды под тремя названиями,
+    и неоткрытую документацию ADK. Утверждения об ASRP, Arcanum12th и роли CTO — личный рассказ без дат и цифр.
+  author_en: null
+  series: null
+  links_internal:
+  - document: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples
+    relation: related
+    note_en: Same framework (Google ADK) and same school topic.
+    evidence: thematic
+    note_ru: Тот же фреймворк (Google ADK) и та же школьная тема.
+  - document: documents/google-adk-and-startup-technical-guide-ai-agents
+    relation: related
+    note_en: Same framework and the AgentOps theme; not cited here.
+    evidence: thematic
+    note_ru: Тот же фреймворк и тема AgentOps; в этой статье не цитируется.
+  - document: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam
+    relation: related
+    note_en: Same course_id (8ca42d7c...) in metadata; this article is about agent infrastructure.
+    evidence: thematic
+    note_ru: Тот же course_id (8ca42d7c...) в метаданных; сама статья об инфраструктуре агентов.
+  links_research: []
+  links_other_hubs:
+  - target: 'course: author''s LLM agents / Google ADK course (arcanum12th.education)'
+    relation: promotes
+    note_en: Line 83.
+    note_ru: 'Строка 83: приглашение на авторский курс.'
+  - target: 'product: Arcanum12th platform'
+    relation: mentions
+    note_en: 'Line 51: LLM agents support students.'
+    note_ru: 'Строка 51: LLM-агенты поддерживают студентов.'
+  shielding_en: null
+  shielding_ru: null
+  open_questions_en:
+  - When was the ADK prototype built, who used it, and what was its outcome? No dates or results are printed.
+  - Does Arcanum12th run Google ADK, or only reuse its design ideas (line 51)?
+  - Is there a repository or report for the prototype that could support the token and reliability claims?
+  - The 'exam' is both the prototype's subject and a metaphor for the author's growth; no separate result is given for the
+    metaphor.
+  - The RU text (80 lines) was not compared line by line; no difference of substance was looked for beyond list numbering.
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+  open_questions_ru:
+  - Когда построен прототип на ADK, кто им пользовался и каков результат? Дат и результатов в тексте нет.
+  - Работает ли Arcanum12th на Google ADK или лишь повторяет его идеи (строка 51)?
+  - Есть ли репозиторий или отчёт по прототипу, подтверждающий утверждения о токенах и надёжности?
+  - «Экзамен» — и предмет прототипа, и метафора роста автора; отдельного результата для метафоры нет.
+  - RU-текст (80 строк) не сверялся построчно; различий по существу, кроме нумерации списка, не искали.
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'

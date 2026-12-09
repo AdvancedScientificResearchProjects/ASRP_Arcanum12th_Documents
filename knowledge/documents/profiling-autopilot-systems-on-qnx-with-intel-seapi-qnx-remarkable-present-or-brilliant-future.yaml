@@ -1,0 +1,93 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-qnx-intel-seapi-autopilot-profiling
+  path: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future
+  title_en: 'Profiling Autopilot Systems on QNX with Intel SEAPI: QNX – Remarkable Present or Brilliant Future?'
+  title_ru: 'Профилирование систем автоматического пилотирования на QNX с помощью Intel SEAPI: QNX невероятное настоящее или
+    блестящее будущее'
+  genre: explainer
+  topic: ai-and-software
+  thesis_en: The real-time OS QNX is a certified base for autopilot, robotics, medical and aerospace systems, and the open
+    IntelSEAPI instrumentation library, although discontinued by Intel, could give QNX and NVIDIA partners low-overhead tracing
+    combined with QNX kernel traces; the article recommends early instrumentation and joint open profiling tools, and adds
+    an openly hypothetical section on QNX and unidentified aerial phenomena.
+  thesis_ru: ОСРВ QNX — сертифицированная основа для автопилотов, робототехники, медицинских и аэрокосмических систем, а открытая
+    библиотека инструментирования IntelSEAPI, хотя и прекращена Intel, могла бы дать партнёрам QNX и NVIDIA трассировку с
+    малыми накладными расходами в сочетании с трассами ядра QNX; статья рекомендует раннее инструментирование и совместные
+    открытые инструменты профилирования и добавляет открыто гипотетический раздел о QNX и неопознанных воздушных явлениях.
+  rests_on:
+  - finding: f-qnx-qnx-definition
+    relation: supports
+  - finding: f-qnx-thor-integration
+    relation: supports
+  - finding: f-qnx-seapi-definition
+    relation: supports
+  - finding: f-qnx-seapi-low-overhead
+    relation: supports
+  - finding: f-qnx-tracelogger-combination
+    relation: supports
+  - finding: f-qnx-early-instrumentation
+    relation: supports
+  - finding: f-qnx-seapi-purpose
+    relation: qualifies
+  - finding: f-qnx-seapi-discontinued
+    relation: qualifies
+  - finding: f-qnx-uap-qnx-hypothesis
+    relation: hypothesis_source
+  - finding: f-qnx-uap-classified-stance
+    relation: qualifies
+  source_base_en: Mostly inline links to vendor pages (QNX, BlackBerry, NVIDIA-related news), a GitHub repository, QNX and
+    Intel documentation, and some weak links (forums, a stock-forum thread, a blockchain-news site, a job-search page). The
+    cited QNX IDE pages describe QNX tools, not IntelSEAPI on QNX; no port, run or trace is shown. The article states several
+    limits itself (no confirmation for Amentum, for the BlackBerry-NVIDIA deal, for UAP; IntelSEAPI discontinued) and mixes
+    up the UAV acronym.
+  source_base_ru: В основном встроенные ссылки на страницы вендоров (QNX, BlackBerry, новости вокруг NVIDIA), репозиторий
+    GitHub, документацию QNX и Intel и слабые ссылки (форумы, ветка форума акций, сайт блокчейн-новостей, страница поиска
+    вакансий). Цитируемые страницы QNX IDE описывают инструменты QNX, а не IntelSEAPI на QNX; ни порта, ни запуска, ни трассы
+    не показано. Часть ограничений статья называет сама (нет подтверждения по Amentum, сделке BlackBerry-NVIDIA, UAP; IntelSEAPI
+    прекращена) и путает расшифровку UAV.
+  author_en: null
+  series: null
+  links_internal:
+  - document: documents/electronics-and-microelectronics
+    relation: related
+    note_en: Same electronics/systems topic area in the school; no textual link.
+    evidence: thematic
+    note_ru: Та же область электроники и систем в школе; текстовой ссылки нет.
+  links_research: []
+  links_other_hubs:
+  - target: 'course: course_id c827c08d-429a-40ff-8443-0dafaa19c935 (metadata)'
+    relation: part_of
+    note_en: Course not named in the text.
+    note_ru: Курс в тексте не назван.
+  - target: 'vendors/tools: QNX, BlackBerry, NVIDIA DRIVE AGX Thor, IntelSEAPI, VTune, Nsight'
+    relation: mentions
+    note_en: Third-party products named throughout.
+    note_ru: Сторонние продукты, названные по всему тексту.
+  shielding_en: The UAP section explains the lack of evidence by saying official data are classified or unavailable, which
+    keeps the hypothesis from being tested.
+  shielding_ru: Раздел об UAP объясняет отсутствие доказательств тем, что официальные данные засекречены или недоступны, и
+    тем самым ограждает гипотезу от проверки.
+  open_questions_en:
+  - Has IntelSEAPI actually been built and run on QNX 8 / ARM64? The article shows no port or trace.
+  - Which of the cited pages truly cover IntelSEAPI, and which only cover QNX IDE tools (lines 47, 51)?
+  - Is the Boston Dynamics claim supported by any vendor or company statement beyond forum links?
+  - Does the research hub's UAP study have any connection to this article's UAP section? None is stated; the section concerns
+    QNX, not objects studied there.
+  - Metadata author_id is null; no author is printed. The inline credit to the tool's original developer rests on a LinkedIn
+    link.
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+  open_questions_ru:
+  - Собирали ли и запускали ли IntelSEAPI на QNX 8 / ARM64? В статье нет ни порта, ни трассы.
+  - Какие из цитируемых страниц действительно описывают IntelSEAPI, а какие только инструменты QNX IDE (строки 47, 51)?
+  - Подтверждено ли утверждение про Boston Dynamics заявлением вендора или компании, кроме ссылок на форумы?
+  - Связано ли исследование UAP из научного хаба с разделом об UAP в этой статье? Связь не названа; раздел о QNX, а не об
+    изучаемых там объектах.
+  - В метаданных author_id пуст; автор не указан. Указание создателя инструмента опирается на ссылку LinkedIn.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] links_other_hubs relation ''names'' → ''mentions'' (closed list) for target ''vendors/tools: QNX, BlackBerry,
+      NVIDIA DRIVE AGX Thor, IntelSEAPI, VTune, Nsight''.'

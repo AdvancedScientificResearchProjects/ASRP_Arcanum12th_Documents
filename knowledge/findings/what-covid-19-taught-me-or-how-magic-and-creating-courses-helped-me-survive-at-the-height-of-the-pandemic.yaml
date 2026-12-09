@@ -1,0 +1,2011 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-covid-be-healthy-article
+  claim_en: On 25 March 2020 the author published an article 'Be Healthy' on his business Facebook profile; it drew both a
+    sensation and much criticism.
+  claim_ru: 25 марта 2020 года автор опубликовал в деловом профиле Facebook статью «Будь здоров»; она вызвала и сенсацию,
+    и много критики.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: author-fb-covid-articles-2020
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:10
+    quote: The article caused both a sensation and a lot of criticism
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-critic-asks-verified-info
+  claim_en: A friend wrote privately that the author likes to speculate and that what is needed now is good verified information.
+  claim_ru: Знакомый написал автору в личном сообщении, что тот любит много рассуждать, а сейчас нужна хорошая проверенная
+    информация.
+  type: observation
+  polarity: positive
+  scope_en: A quoted private message; the sender is a private person and is not named in this record.
+  scope_ru: Цитата личного сообщения; отправитель — частное лицо, в записи не назван.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: covid-author-experience
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:12
+    quote: I think you like to speculate a lot. At the moment what we need is good verified information.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-article-content-stats-and-model
+  claim_en: The author states that the March article gave worldwide infection statistics, the official treatment scheme, the
+    drugs then available, links to a mathematical forecast model and the virus's origin and structure.
+  claim_ru: Автор утверждает, что мартовская статья содержала мировую статистику заражений, официальную схему лечения, доступные
+    препараты, ссылки на математическую модель прогноза, происхождение и строение вируса.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: author-fb-covid-articles-2020
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:24
+    quote: I not only provided an objective statistics on the number of infected people worldwide
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-jedi-article-goal-masks
+  claim_en: On 28 March 2020 the author published a second article meant to prevent infection and contain spread; he says
+    he was printing masks on a home 3D printer and that some readers set up their own mask production.
+  claim_ru: 28 марта 2020 года автор опубликовал вторую статью, чтобы предотвратить заражение и сдержать распространение;
+    он говорит, что печатал маски на домашнем 3D-принтере и что некоторые читатели организовали своё производство масок.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: author-fb-covid-articles-2020
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:28
+    quote: Some people, after reading this article, organized their own mask production
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-sapsan-temperature-checks
+  claim_en: The author says that on the Sapsan train in February 2020 announcements said federal medical agency staff were
+    checking temperatures and removing feverish people, and cites a St. Petersburg TV item of 25 February 2020.
+  claim_ru: Автор говорит, что в феврале 2020 в «Сапсане» объявляли о проверке температуры сотрудниками федерального медицинского
+    агентства и снятии лихорадящих, и ссылается на сюжет петербургского ТВ от 25 февраля 2020.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: topspb-sapsan-temperature-news
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:34
+    quote: News of such actions was broadcast on ***St. Petersburg Channel on February 25, 2020***
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-seminar-attendees-and-role
+  claim_en: The author says he went to Moscow to lecture on 'Fundamentals of Extrasensory Perception' at a three-day seminar
+    attended by medical and psychology professionals and business people, at the invitation of a Moscow psychotherapist.
+  claim_ru: Автор говорит, что ехал в Москву читать лекции по «Основам экстрасенсорного восприятия» на трёхдневном семинаре
+    с участием медиков, психологов и бизнесменов, по приглашению московского психотерапевта.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:38
+    quote: The seminar was scheduled for three days.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-train-incident-virus-changes-behaviour
+  claim_en: On the train a coughing man refused a mask; the author concluded that the virus can change people's behaviour,
+    saying he had read about this before in scientific literature.
+  claim_ru: В поезде кашляющий мужчина отказался надеть маску; автор заключил, что вирус может менять поведение людей, добавив,
+    что читал об этом в научной литературе.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: covid-literature-implicit
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:42
+    quote: I realized that the virus can change people's behavior. I had read about this before in scientific literature and
+      seen examples.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-corsac-rabies-incident
+  claim_en: The author describes a wild corsac fox in Baikonur showing signs of probable rabies, an example he uses for infections
+    changing host behaviour.
+  claim_ru: Автор описывает дикого корсака в Байконуре с признаками вероятного бешенства — пример, который он использует для
+    изменения поведения хозяина инфекцией.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:50
+    quote: this one showed clear signs of likely rabies
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-rabies-light-hydrophobia-claim
+  claim_en: The article states that the rabies virus dies from water and bright light of a certain spectrum, which is why
+    it produces fear of light and water in its carrier, and makes the carrier aggressive so that it bites as many people as
+    possible.
+  claim_ru: Статья утверждает, что вирус бешенства погибает от воды и яркого света определённого спектра, поэтому вызывает
+    у носителя боязнь света и воды, а агрессия заставляет его кусать как можно больше людей.
+  type: mechanism
+  polarity: positive
+  scope_en: Stated as fact with no reference.
+  scope_ru: Приведено как факт без ссылки.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: covid-literature-implicit
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:58
+    quote: rabies virus dies from water and from bright light of a certain spectrum
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-sapolsky-parasites-manipulate
+  claim_en: The author points to an embedded interview of Robert Sapolsky by Joe Rogan as showing that viruses and parasites
+    can manipulate the behaviour and perception of reality of a human or animal carrier.
+  claim_ru: Автор указывает на встроенное интервью Роберта Сапольски с Джо Роганом как на показывающее, что вирусы и паразиты
+    способны манипулировать поведением и восприятием реальности носителя.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sapolsky-rogan-interview
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:58
+    quote: how viruses and parasites are capable of manipulating the behavior and perception of reality of their carrier
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-earth-living-organism
+  claim_en: The author states that the planet is a living organism with consciousness that fully manages the individual consciousnesses
+    of its elements, humans included.
+  claim_ru: Автор утверждает, что планета — живой организм с сознанием, полностью управляющий отдельными сознаниями своих
+    элементов, включая людей.
+  type: teaching
+  polarity: positive
+  scope_en: Presented as the author's repeated teaching; earlier articles are linked as the place where it is argued.
+  scope_ru: Подано как повторяющееся учение автора; прежние статьи указаны как место аргументации.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: author-earth-consciousness-articles
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:72
+    quote: a living organism with consciousness
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — the record says only that the document states this; it would be wrong if the quote were absent
+    at the locator.
+  falsifiable_by_ru: нет — запись говорит лишь, что документ это утверждает; была бы неверна, если бы цитаты по локатору не
+    было.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-earth-controls-all-life
+  claim_en: The article says this super-organism completely controls viruses, bacteria, plants, animals and human populations
+    in its mental space, through a complex system of hierarchies.
+  claim_ru: Статья говорит, что этот сверхорганизм полностью контролирует в своём ментальном пространстве вирусы, бактерии,
+    растения, животных и популяции людей через сложную систему иерархий.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magical-tradition-system
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:78
+    quote: completely controls in its mental space
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-links-claim-scientific-evidence
+  claim_en: The author says the linked articles contain 'scientific evidence' and 'voiced facts' for his view of the Earth
+    as a super-organism; this article names none.
+  claim_ru: Автор говорит, что в связанных статьях есть «научные доказательства» и «озвученные факты» в пользу его взгляда
+    на Землю как сверхорганизм; в этой статье они не названы.
+  type: opinion
+  polarity: positive
+  scope_en: 'Self-limiting: the support is delegated to other articles and not shown here.'
+  scope_ru: 'Самоограничение: обоснование отнесено к другим статьям и здесь не показано.'
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: author-earth-consciousness-articles
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:78
+    quote: including ***scientific evidence***, ***voiced facts***
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-egregor-hierarchy
+  claim_en: 'The article teaches a hierarchy: each animal species has a ''Species Egregore'' called a ''Totem'' (an organism
+    of the third order); higher consciousness systems of the planet interact with such egregores, as in a chain of command
+    in a state.'
+  claim_ru: 'Статья учит иерархии: у каждого вида животных есть «Видовой Эгрегор», называемый «Тотемом» (организм третьего
+    порядка); высшие системы сознания планеты взаимодействуют с эгрегорами, как в цепочке подчинения в государстве.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magical-tradition-system
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:84
+    quote: this egregore, or super organism, or organism of the third order is called ***"Totem"***
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-plant-egregore-ollie-castaneda
+  claim_en: For plants the 'Species Egregore' is called 'Ollie', and the author says much about it is explained in the books
+    of Carlos Castaneda.
+  claim_ru: Для растений «Видовой Эгрегор» называется «Олли», и, по словам автора, многое о нём объяснено в книгах Карлоса
+    Кастанеды.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: castaneda-books-covid
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:84
+    quote: in the books of ***Carlos Castaneda***
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-childhood-earthquake-1992
+  claim_en: The author recounts a 1992 earthquake (epicentre in the Susamyr basin, Kyrgyzstan, 162 km from Bishkek) that he
+    lived through as a child in Kazakhstan, after his cat had vanished a week earlier and dogs had barked all night.
+  claim_ru: Автор рассказывает о землетрясении 1992 года (эпицентр в Сусамырской впадине, Кыргызстан, в 162 км от Бишкека),
+    пережитом в детстве в Казахстане, после того как за неделю пропал кот, а ночью лаяли собаки.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:88
+    quote: in ***1992***, ***162 km*** from the capital of ***Kyrgyzstan***
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-earthquake-numbers-inconsistent
+  claim_en: One sentence gives the epicentre as '9 points' and the strength on reaching Kazakhstan as a 'magnitude of 6 points',
+    with no scale named; points and magnitude are mixed.
+  claim_ru: Одно предложение даёт эпицентр как «9 баллов», а силу при подходе к Казахстану как «магнитуду 6 баллов», шкала
+    не названа; баллы и магнитуда смешаны.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: The record keeps the sentence as printed.
+  scope_ru: Запись сохраняет предложение как напечатано.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: covid-author-experience
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:88
+    quote: with the epicenter registering ***9 points*** before reaching ***Kazakhstan*** with a magnitude of ***6 points***
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote is one sentence with one set of numbers ('9 points' at the epicentre, '6 points' on reaching Kazakhstan);
+      it does not give two different values for the same quantity, so no internal inconsistency is shown. Mixing 'points'
+      and 'magnitude' is loose wording, not a contradiction stated by the text. / Одно предложение с одним набором чисел («9
+      баллов» в эпицентре, «6 баллов» при подходе к Казахстану); двух разных значений одной величины нет, внутреннего противоречия
+      текст не показывает.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-animals-predict-earthquakes-almaty
+  claim_en: The author says Almaty scientists continue research on animals' ability to predict earthquakes and cites an Azattyq
+    TV report of 27 May 2015.
+  claim_ru: Автор говорит, что учёные Алматы продолжают исследования способности животных предсказывать землетрясения, и ссылается
+    на репортаж Azattyq TV от 27 мая 2015 года.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: azattyq-almaty-animals-2015
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:88
+    quote: scientists continue research on the ability of animals to predict earthquakes
+    relation: supports
+  - source: azattyq-almaty-animals-2015
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:88
+    quote: Azattyq TV*** on ***May 27, 2015
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-totem-suspended-animation
+  claim_en: 'Taught: a Totem that receives a signal in the System of an upcoming event such as an earthquake puts the animals
+    of that sector into a state like suspended animation, so that its consciousness is not in the body at death and the animal
+    does not suffer.'
+  claim_ru: 'Учение: Тотем, получив в Системе сигнал о грядущем событии вроде землетрясения, переводит животных этого сектора
+    в состояние, подобное анабиозу, чтобы при гибели в теле не было сознания Тотема и животное не страдало.'
+  type: teaching
+  polarity: positive
+  scope_en: The author says he learned this while studying in the tradition; no text or teacher is named.
+  scope_ru: Автор говорит, что узнал это, обучаясь в традиции; ни текст, ни учитель не названы.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magical-tradition-system
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:92
+    quote: I learned that the ***"Totem"***
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — the record says only that the document states this; it would be wrong if the quote were absent
+    at the locator.
+  falsifiable_by_ru: нет — запись говорит лишь, что документ это утверждает; была бы неверна, если бы цитаты по локатору не
+    было.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-behaviour-change-by-consciousness-type
+  claim_en: 'Taught: the way behaviour changes on an egregore''s signal depends on the type of consciousness; birds fly to
+    safety and deer and moose flee fires instead of freezing. The author says this was discussed in conversations with established
+    Mages.'
+  claim_ru: 'Учение: способ смены поведения по сигналу эгрегора зависит от типа сознания; птицы улетают в безопасное место,
+    олени и лоси уходят от пожаров, а не замирают. Автор говорит, что это обсуждалось в беседах с признанными Магами.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magical-tradition-system
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:92
+    quote: In conversations with established ***Mages***
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-mage-types-move-toward-away
+  claim_en: The article states that, in social catastrophes, strong Battle Mages move towards the centre, Healers, Wizards
+    and Scouts move away, and Demonologists and Necromancers may do either depending on their tasks.
+  claim_ru: Статья утверждает, что при социальных катастрофах сильные Боевые Маги идут к центру, Целители, Волшебники и Разведчики
+    уходят, а Демонологи и Некроманты — в зависимости от задач в обе стороны.
+  type: teaching
+  polarity: positive
+  scope_en: Role types are the tradition's own classification; no source text is given.
+  scope_ru: Типы ролей — собственная классификация традиции; текст-источник не указан.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magical-tradition-system
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:92
+    quote: strong Battle Mages
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-anxiety-in-russia-egregor-signal
+  claim_en: The author says that over several years he felt strong anxiety whenever in Russia and calmer elsewhere, and attributes
+    it to the signal of an 'Egregor' that squeezed him out of Baikonur to Saint Petersburg.
+  claim_ru: Автор говорит, что в последние годы в России чувствовал сильную тревогу, а за её пределами — спокойнее, и объясняет
+    это сигналом «Эгрегора», вытеснившим его из Байконура в Санкт-Петербург.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:92
+    quote: I felt a terrible sense of anxiety
+    relation: supports
+  - source: self
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:92
+    quote: it was as if I was being expelled
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-tarot-answer-external-force
+  claim_en: The author says he asked the 'System' through Tarot about the expulsion and the answer was that an external force
+    was dragging him against his will.
+  claim_ru: Автор говорит, что спросил «Систему» через Таро о вытеснении, и ответом было, что внешняя сила тянет его против
+    воли.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magical-tradition-system
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:92
+    quote: I turned to the ***"System"*** using ***Tarot***
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-usa-trip-unease
+  claim_en: The author describes a trip through the USA during which he felt tension and wanted to leave although invited
+    to lecture; he mentions having heard of a 'battle of the Wizards' for an artifact on Manhattan, which then seemed fiction
+    to him.
+  claim_ru: Автор описывает поездку по США, в ходе которой чувствовал напряжение и хотел уехать, хотя его приглашали читать
+    лекции; он упоминает, что слышал о «битве Волшебников» за артефакт на Манхэттене, что тогда казалось ему вымыслом.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:96
+    quote: I had heard about the battle of the ***Wizards*** for the artifact of grace on ***Manhattan Island***
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-london-egregorial-connection
+  claim_en: In London the author says he felt through the 'Egregorial connection from the cathedral' (Westminster Abbey) that
+    all energy levels of the country were severely depleted.
+  claim_ru: В Лондоне автор, по его словам, через «Эгрегориальную связь от собора» (Вестминстерское аббатство) почувствовал
+    сильное истощение всех энергетических уровней страны.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magical-tradition-system
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:120
+    quote: all energy levels were severely depleted
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-mage-advice-choose-safe-place
+  claim_en: The author says the Mage he studied under advised him, since Magic had become his primary profession, to choose
+    a safe place, settle there and perform Magical work from it.
+  claim_ru: Автор говорит, что Маг, у которого он учился, посоветовал ему, раз Магия стала основной профессией, выбрать безопасное
+    место, обосноваться и вести Магическую работу оттуда.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magic-teacher-mage
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:120
+    quote: you need to choose a safe place, settle there, and perform ***Magical work*** from there
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-daat-artifact-sold-and-kept
+  claim_en: The author says he had sold one powerful crystal artifact at auction and kept one, wanting the remaining crystal
+    to go to the most motivated students; an auction post is linked.
+  claim_ru: Автор говорит, что один сильный кристаллический артефакт он продал на аукционе, а один оставил, желая, чтобы кристалл
+    достался самым мотивированным студентам; дана ссылка на пост аукциона.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:132
+    quote: I had already sold one of my very powerful crystal artifacts at an auction, but one still remained with me
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-daat-sephira-channels-15-17
+  claim_en: 'Taught: the artificial ''Sefira Daat'' created in the author''s place carries the frequencies of two ''Earth
+    Genius'' channels, the seventeenth (life energy for the physical body) and the fifteenth (the ''Silver Thread'' holding
+    the subtle bodies in sync with the physical body), which sustains life.'
+  claim_ru: 'Учение: искусственная «Сефира Даат», созданная автором, несёт частоты двух каналов «Гения Земли» — семнадцатого
+    (энергия жизни для физического тела) и пятнадцатого («Серебряная Нить», удерживающая тонкие тела в синхронизации с физическим),
+    что поддерживает жизнь.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magical-tradition-system
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:136
+    quote: contains the frequencies of two channels
+    relation: supports
+  - source: magical-tradition-system
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:136
+    quote: but also to sustain life within it
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The text says 'one of them carries the energy of life... the other is responsible for the Silver Thread' without
+      saying which is the seventeenth and which the fifteenth; the claim assigns 17=life energy, 15=Silver Thread, which is
+      inferred, not stated. / Текст говорит «один из них ... другой ...», не указывая, какой из каналов семнадцатый, а какой
+      пятнадцатый; в утверждении назначено 17 = энергия жизни, 15 = Серебряная нить, это вывод, а не сказанное.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-artifact-helped-me-survive
+  claim_en: The author says the Daat artifact 'helped me a lot' during the illness; the article gives no measurement of the
+    effect.
+  claim_ru: Автор говорит, что артефакт Даат «очень помог» ему во время болезни; измерений эффекта в статье нет.
+  type: personal-account
+  polarity: positive
+  scope_en: Subjective account; no data, no control.
+  scope_ru: Субъективный рассказ; данных и контроля нет.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:136
+    quote: This artifact helped me a lot, now I'll explain why.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — the record says only that the document states this; it would be wrong if the quote were absent
+    at the locator.
+  falsifiable_by_ru: нет — запись говорит лишь, что документ это утверждает; была бы неверна, если бы цитаты по локатору не
+    было.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-mage-advice-15th-channel-taoist-circle
+  claim_en: On the author's account, the Mage he studied under advised him in private correspondence that fighting a virus
+    is healers' Magic and needs a strong, active immune system, achieved by regularly conducting the fifteenth channel in
+    a direct Taoist circle through the body.
+  claim_ru: 'По рассказу автора, Маг, у которого он учился, посоветовал в личной переписке: борьба с вирусом — раздел магии
+    целителей и требует сильной активной иммунной системы, для чего нужно регулярно проводить пятнадцатый канал по прямому
+    даосскому кругу через тело.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magic-teacher-mage
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:136
+    quote: it is necessary to regularly conduct the fifteenth channel in a direct Taoist circle through one's body
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — the record says only that the document states this; it would be wrong if the quote were absent
+    at the locator.
+  falsifiable_by_ru: нет — запись говорит лишь, что документ это утверждает; была бы неверна, если бы цитаты по локатору не
+    было.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-practice-effective-included-in-course
+  claim_en: The author says he began the fifteenth-channel practice and, 'after confirming the effectiveness of this practice',
+    included it in the 'Artifacts' course; he does not say how effectiveness was confirmed.
+  claim_ru: Автор говорит, что начал практику пятнадцатого канала и «после подтверждения её эффективности» включил её в курс
+    «Артефакты»; как подтверждена эффективность, он не говорит.
+  type: personal-account
+  polarity: positive
+  scope_en: 'Self-limiting gap: the confirmation method is not described.'
+  scope_ru: 'Пробел: способ подтверждения не описан.'
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:136
+    quote: after confirming the effectiveness of this practice, I included it in the course
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-adrenaline-adrenochrome-pineal-restart
+  claim_en: 'The author explains his improvement thus: adrenaline in large amounts in a paralysed body oxidised quickly to
+    adrenochrome, which crossed the blood-brain barrier, acted on the pineal gland and restarted the immune system; it took
+    him several months to analyse, and the mechanism is described in his adrenochrome article.'
+  claim_ru: 'Своё улучшение автор объясняет так: адреналин в больших количествах в обездвиженном теле быстро окислился до
+    адренохрома, прошёл гематоэнцефалический барьер, подействовал на эпифиз и перезапустил иммунную систему; на анализ ушло
+    несколько месяцев, механизм описан в его статье об адренохроме.'
+  type: hypothesis
+  polarity: positive
+  scope_en: An explanation after the event; no measurement of adrenaline, adrenochrome or immune markers is given.
+  scope_ru: Объяснение постфактум; измерений адреналина, адренохрома или иммунных маркеров нет.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-adrenochrome-article
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:136
+    quote: it affected the brain, or rather the pineal gland, restarting the immune system
+    relation: supports
+  - source: asrp-adrenochrome-article
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:136
+    quote: I write in detail about this mechanism in the article linked below.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A documented, reproducible case in which the same practice, state or mechanism is tried under controlled
+    conditions and shows no effect on the stated outcome; for the record itself, the quote not standing in the document.
+  falsifiable_by_ru: Документированный воспроизводимый случай, где та же практика, состояние или механизм проверены в контролируемых
+    условиях и не дают заявленного результата; для самой записи — отсутствие цитаты в документе.
+  alternatives_en:
+  - The reported change would have happened anyway (natural course of the illness, placebo, expectation).
+  - Other factors acted at the same time (rest, fluids, diet, medication).
+  alternatives_ru:
+  - Описанное изменение произошло бы и так (естественное течение, плацебо, ожидание).
+  - Одновременно действовали другие факторы (отдых, питьё, диета, лекарства).
+  assumptions_en:
+  - The author's description of the episode is accurate and complete.
+  - The named mechanism or state exists as described.
+  assumptions_ru:
+  - Описание автора точно и полно.
+  - Названный механизм или состояние существует так, как описано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-plan-to-invoke-state-next-time
+  claim_en: The author says that the next time he fights the virus he will deliberately invoke this state to prevent severe
+    consequences.
+  claim_ru: Автор говорит, что в следующий раз при борьбе с вирусом он намеренно вызовет это состояние, чтобы предотвратить
+    тяжёлые последствия.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:140
+    quote: I will invoke this state sincerely, thus being able to prevent severe consequences
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-others-careless-denial-opinion
+  claim_en: The author states that people around him did not wear masks or disinfect hands and shoes, and that Facebook was
+    full of 'inadequate nonsense' claiming the virus does not exist.
+  claim_ru: Автор утверждает, что окружающие не носили маски и не дезинфицировали руки и обувь, а в Facebook было много «неадекватной
+    ерунды» о том, что вируса нет.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:144
+    quote: Many mistakes were made.
+    relation: supports
+  - source: self
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:144
+    quote: I read a lot of different inadequate nonsense about how the virus doesn't exist
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-sahasrara-data-channel
+  claim_en: The author says that while writing course lectures he felt data coming through the Sahasrara chakra which he had
+    to turn into text, and could not stop working.
+  claim_ru: Автор говорит, что при написании лекций чувствовал, как данные приходят через чакру Сахасрару, и он должен был
+    превратить их в текст, не мог прерваться.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:144
+    quote: as if some data were coming through the ***Sahasrara chakra***
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-pineal-degenerates-by-25
+  claim_en: The author states that after 'a full-scale scientific study' he found that the pineal gland degenerates in most
+    people by age twenty-five, looked for the reasons and began developing a technique to reanimate the pineal gland in students.
+  claim_ru: Автор утверждает, что после «полномасштабного научного исследования» обнаружил, что у большинства людей эпифиз
+    деградирует к двадцати пяти годам, искал причины и начал разрабатывать технику «реанимации» эпифиза у студентов.
+  type: observation
+  polarity: positive
+  scope_en: No method, sample, data or reference is given for the study.
+  scope_ru: Метод, выборка, данные и ссылка на исследование не приведены.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: author-pineal-study-unnamed
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:148
+    quote: by the age of twenty-five, it degenerates in most people
+    relation: supports
+  - source: author-pineal-study-unnamed
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:148
+    quote: I had to conduct a full-scale scientific study
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — the record says only that the document states this; it would be wrong if the quote were absent
+    at the locator.
+  falsifiable_by_ru: нет — запись говорит лишь, что документ это утверждает; была бы неверна, если бы цитаты по локатору не
+    было.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-virus-has-consciousness-white-hat
+  claim_en: The author says he felt that the virus had consciousness and was controllable, and that its intention was not
+    to kill but to point out weak spots, like a security engineer or 'white hat hacker'.
+  claim_ru: 'Автор говорит, что почувствовал: у вируса есть сознание, и он управляем; его намерение не убить, а указать на
+    слабые места, как инженер по безопасности или «белый хакер».'
+  type: hypothesis
+  polarity: positive
+  scope_en: Based on subjective feeling during illness.
+  scope_ru: Основано на субъективном ощущении во время болезни.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:148
+    quote: I felt that this virus actually had consciousness and was controllable
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A documented, reproducible case in which the same practice, state or mechanism is tried under controlled
+    conditions and shows no effect on the stated outcome; for the record itself, the quote not standing in the document.
+  falsifiable_by_ru: Документированный воспроизводимый случай, где та же практика, состояние или механизм проверены в контролируемых
+    условиях и не дают заявленного результата; для самой записи — отсутствие цитаты в документе.
+  alternatives_en:
+  - The reported change would have happened anyway (natural course of the illness, placebo, expectation).
+  - Other factors acted at the same time (rest, fluids, diet, medication).
+  alternatives_ru:
+  - Описанное изменение произошло бы и так (естественное течение, плацебо, ожидание).
+  - Одновременно действовали другие факторы (отдых, питьё, диета, лекарства).
+  assumptions_en:
+  - The author's description of the episode is accurate and complete.
+  - The named mechanism or state exists as described.
+  assumptions_ru:
+  - Описание автора точно и полно.
+  - Названный механизм или состояние существует так, как описано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-melatonin-bed-before-nine
+  claim_en: The article says the practices of the dreaming course require going to bed by nine in the evening because melatonin
+    is produced at certain hours.
+  claim_ru: Статья говорит, что практики курса сновидения требуют ложиться до девяти вечера, поскольку мелатонин вырабатывается
+    в определённые часы.
+  type: teaching
+  polarity: positive
+  scope_en: The melatonin timing is asserted without a reference.
+  scope_ru: Время выработки мелатонина утверждается без ссылки.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: art-of-dreaming-course-covid
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:148
+    quote: the hormone melatonin, essential for this practice, is strictly produced at certain hours
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The text says it was ''crucial to go to bed before ten, preferably by nine''; the claim says the practices ''require
+      going to bed by nine'', which overstates a preference as a requirement. / В тексте: «важно лечь до десяти, лучше к девяти»;
+      в утверждении «требуют лечь к девяти» — предпочтение подано как требование.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-cough-vessel-damage-medical-studies
+  claim_en: The author states that the persistent cough was, as he read in medical studies at the time of writing, caused
+    by virus damage to blood vessels and alveoli that needs time to recover.
+  claim_ru: Автор утверждает, что стойкий кашель, как он прочитал в медицинских исследованиях на момент написания, вызван
+    повреждением вирусом сосудов и альвеол и требует времени на восстановление.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of unnamed studies; no title or link.
+  scope_ru: Пересказ неназванных исследований; названия и ссылки нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: covid-literature-implicit
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:148
+    quote: as I read from medical studies conducted at the time of writing this article
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-smell-loss-nerve-endings
+  claim_en: The author says scientific research explained loss of smell and taste by the virus attacking sensitive nerve endings
+    in the nose.
+  claim_ru: Автор говорит, что научные исследования объясняют потерю обоняния и вкуса тем, что вирус поражает чувствительные
+    нервные окончания в носу.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: covid-literature-implicit
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:148
+    quote: this happens because the virus primarily attacks the sensitive nerve endings in the nose
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-illness-transformed-courses
+  claim_en: The author says both encounters with Covid-19 'completely transformed' student education and the content of his
+    two Magic courses, and points to student reviews on Facebook (linked, not quoted).
+  claim_ru: Автор говорит, что обе встречи с Covid-19 «полностью преобразили» обучение студентов и содержание двух его курсов
+    по Магии, и указывает на отзывы студентов на Facebook (ссылки, без цитат).
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: art-of-dreaming-course-covid
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:148
+    quote: completely transformed the nature of student education and the content of the two courses on ***Magic***
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none — the record says only that the document states this; it would be wrong if the quote were absent
+    at the locator.
+  falsifiable_by_ru: нет — запись говорит лишь, что документ это утверждает; была бы неверна, если бы цитаты по локатору не
+    было.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-reviews-linked-not-shown
+  claim_en: Student reviews of the 'Artifacts' and 'Dreaming' courses are given only as links to Facebook posts; their content
+    is not shown in the article.
+  claim_ru: Отзывы студентов о курсах «Артефакты» и «Сновидение» даны только ссылками на посты Facebook; их содержание в статье
+    не показано.
+  type: observation
+  polarity: positive
+  scope_en: The reviews are the only outside evidence offered for the courses and are not quoted.
+  scope_ru: Отзывы — единственное внешнее свидетельство о курсах, они не цитируются.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: art-of-dreaming-course-covid
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:150
+    quote: Student reviews about the course 'Artifacts'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-dreaming-course-format
+  claim_en: The article describes the course 'The Art of Dreaming - the First Gates' as six weeks of weekend classes, lectures
+    plus practice, with payment possible per cycle.
+  claim_ru: Статья описывает курс «Искусство сновидения — Первые Врата» как шесть недель занятий по выходным, лекции и практика,
+    с оплатой по циклам.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: art-of-dreaming-course-covid
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:162
+    quote: is six weeks
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-artifacts-course-format
+  claim_en: The article describes the course 'Artifacts | Amulets' as four weeks of weekend classes, lectures plus practice,
+    with payment possible per week.
+  claim_ru: Статья описывает курс «Артефакты | Амулеты» как четыре недели занятий по выходным, лекции и практика, с оплатой
+    по неделям.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: art-of-dreaming-course-covid
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:166
+    quote: is four weeks
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-course-prices-stated
+  claim_en: Prices of both courses are stated in gold weight and in pounds sterling (figures in the text of record; not copied
+    here).
+  claim_ru: Цены обоих курсов указаны в массе золота и в фунтах стерлингов (цифры в тексте записи; здесь не копируются).
+  type: observation
+  polarity: positive
+  scope_en: Money item; see the text of record.
+  scope_ru: Денежный пункт; см. текст записи.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: art-of-dreaming-course-covid
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:162
+    quote: The cost of the course is estimated at
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509
+- id: f-covid-donation-appeal
+  claim_en: The article closes with an appeal to support the author by donation, with a link to his explanation of the philosophy
+    of donation.
+  claim_ru: Статья заканчивается призывом поддержать автора пожертвованием со ссылкой на объяснение его философии пожертвования.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:168
+    quote: Support the Author in the form of a donation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0609x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0509

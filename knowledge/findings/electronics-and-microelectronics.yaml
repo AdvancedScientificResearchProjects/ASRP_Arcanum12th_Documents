@@ -1,0 +1,1128 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-elec-breadboard-no-soldering
+  claim_en: 'A breadboard is a tool for quickly assembling electronic circuits without soldering: components'' leads are pushed
+    into holes and joined with wires.'
+  claim_ru: 'Макетная плата — инструмент для быстрой сборки электронных схем без пайки: выводы компонентов вставляются в отверстия
+    и соединяются проводами.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:3
+    quote: Макетная плата — это инструмент, который позволяет быстро и удобно собирать электронные схемы без необходимости
+      пайки.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-elec-resistor-capacitor
+  claim_en: A resistor limits current in a circuit and is characterised by resistance in ohms; a capacitor stores and releases
+    electrical energy and its capacitance is measured in farads.
+  claim_ru: Резистор ограничивает ток в цепи и характеризуется сопротивлением в омах; конденсатор накапливает и высвобождает
+    электрическую энергию, ёмкость измеряется в фарадах.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:7
+    quote: Используются для ограничения тока в цепи.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:9
+    quote: Применяются для накопления и высвобождения электрической энергии.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-elec-diode-transistor-power
+  claim_en: A diode lets current flow in only one direction, mainly for rectifying alternating to direct current; a transistor
+    amplifies or switches electronic signals and power; power sources supply the needed voltage.
+  claim_ru: Диод пропускает ток только в одном направлении, в основном для выпрямления переменного тока в постоянный; транзистор
+    усиливает или переключает сигналы и мощность; источники питания дают нужное напряжение.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:11
+    quote: Позволяют току течь только в одном направлении.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:13
+    quote: Используются для усиления или переключения электронных сигналов и электрической мощности.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:15
+    quote: Обеспечивают необходимым напряжением собранную схему.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-elec-breadboard-workflow
+  claim_en: 'The article gives a five-step workflow: plan the circuit on paper or in Fritzing or Tinkercad, place components
+    with the right orientation, connect wires securely, check connections for short circuits, then apply power and test.'
+  claim_ru: 'Статья даёт процедуру из пяти шагов: спланировать схему на бумаге или в Fritzing или Tinkercad, разместить компоненты
+    в правильной ориентации, надёжно подключить провода, проверить соединения на короткие замыкания, затем подать питание
+    и проверить работу.'
+  type: method
+  polarity: positive
+  scope_en: The list is numbered 2, 4, 6, 8, 10 in the source (formatting artefact).
+  scope_ru: Список пронумерован 2, 4, 6, 8, 10 в источнике (артефакт форматирования).
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:19
+    quote: Перед началом сборки нарисуйте схему на бумаге или используйте программное обеспечение для моделирования, такое
+      как Fritzing или Tinkercad.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:21
+    quote: Убедитесь, что все компоненты правильно ориентированы.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:25
+    quote: проверьте все соединения и убедитесь, что нет коротких замыканий
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:27
+    quote: Подключите источник питания и проверьте работу схемы.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-elec-ne555-timer
+  claim_en: 'The NE555 is a timer integrated circuit used to generate precise time delays or oscillations and can work in
+    one of three modes: monostable, astable and bistable.'
+  claim_ru: 'NE555 — интегральная схема таймера для генерации точных временных задержек или колебаний; работает в одном из
+    трёх режимов: моностабильном, астабильном и бистабильном.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:33
+    quote: NE555 — это интегральная схема таймера, которая используется для генерации точных временных задержек или колебаний.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:33
+    quote: 'Он может работать в одном из трех режимов: моностабильном, астабильном и бистабильном.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-elec-ne555-modes
+  claim_en: In monostable mode the NE555 gives a single pulse of set length on an input signal (a delay); in astable mode
+    a continuous pulse train whose frequency and duration are set by external resistors and capacitors; in bistable mode it
+    acts as a trigger switching between two states.
+  claim_ru: В моностабильном режиме NE555 даёт одиночный импульс заданной длительности по входному сигналу (задержка); в астабильном
+    — непрерывную последовательность импульсов, частота и длительность которых задаются внешними резисторами и конденсаторами;
+    в бистабильном работает как триггер, переключаясь между двумя состояниями.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:35
+    quote: генерирует одиночный импульс заданной длительности при подаче входного сигнала
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:37
+    quote: Частота и длительность импульсов могут быть настроены с помощью внешних резисторов и конденсаторов.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:39
+    quote: таймер работает как триггер, переключаясь между двумя состояниями
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-elec-resonant-circuits-lc
+  claim_en: Resonant circuits generate or filter signals at a given frequency using resonance; an LC circuit made of an inductor
+    and a capacitor has resonant frequency f = 1/(2π√LC).
+  claim_ru: Резонансные схемы генерируют или фильтруют сигналы определённой частоты на основе резонанса; LC-контур из катушки
+    индуктивности и конденсатора имеет резонансную частоту f = 1/(2π√LC).
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:43
+    quote: Резонансные схемы используются для генерации или фильтрации сигналов определенной частоты.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:45
+    quote: Резонансная частота LC-контура определяется формулой f = 1/(2π√LC).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-elec-quartz-resonators-oscillators
+  claim_en: Quartz resonators give stable high-precision oscillations (clocks, radio transmitters); quartz oscillators use
+    the piezoelectric effect of quartz and are used in microcontrollers, computers and clocks for accurate timing and synchronisation,
+    with high frequency stability, low phase noise and durability.
+  claim_ru: Кварцевые резонаторы дают стабильные колебания высокой точности (часы, радиопередатчики); кварцевые генераторы
+    используют пьезоэлектрический эффект кварца и применяются в микроконтроллерах, компьютерах и часах для точного времени
+    и синхронизации, имеют высокую стабильность частоты, низкий фазовый шум и долговечность.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:47
+    quote: Используются для генерации стабильных колебаний высокой точности.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:51
+    quote: Кварцевые генераторы используют пьезоэлектрический эффект кварца для генерации стабильных колебаний.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:55
+    quote: Высокая стабильность частоты, низкий уровень фазового шума и долговечность.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-elec-binary-logic-boolean
+  claim_en: Binary logic is the basis of digital electronics, with information represented as zeros and ones and logical operations
+    done by Boolean algebra built on AND, OR and NOT.
+  claim_ru: 'Двоичная логика — основа цифровой электроники: информация представляется нулями и единицами, а логические операции
+    выполняются булевой алгеброй на основе И, ИЛИ и НЕ.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:61
+    quote: Двоичная логика — это основа цифровой электроники, где информация представляется в виде двоичных чисел, состоящих
+      из нулей и единиц.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:63
+    quote: 'Основана на трех базовых операциях: И (AND), ИЛИ (OR) и НЕ (NOT).'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-elec-logic-gates
+  claim_en: 'Logic gates are circuits that perform logical operations: AND outputs 1 only if all inputs are 1; OR outputs
+    1 if at least one input is 1; NOT inverts; NAND and NOR are AND and OR followed by inversion.'
+  claim_ru: 'Логические элементы — схемы, выполняющие логические операции: И даёт 1, только если все входы равны 1; ИЛИ даёт
+    1, если хотя бы один вход равен 1; НЕ инвертирует; И-НЕ и ИЛИ-НЕ — И и ИЛИ с последующей инверсией.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:69
+    quote: Выходной сигнал равен 1, только если все входные сигналы равны 1.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:71
+    quote: Выходной сигнал равен 1, если хотя бы один из входных сигналов равен 1.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:75
+    quote: Комбинации базовых логических элементов, которые выполняют операции И и ИЛИ с последующей инверсией результата.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-elec-flip-flops
+  claim_en: Flip-flops are circuits that store one bit and are the building blocks of registers and counters; the RS flip-flop
+    has Set and Reset inputs, the D flip-flop follows its data input only on a clock signal, and the JK flip-flop removes
+    the RS ambiguity when both inputs are 1.
+  claim_ru: Триггеры — схемы, хранящие один бит и служащие основой регистров и счётчиков; у RS-триггера входы Set и Reset,
+    D-триггер меняет выход по входу данных только по тактовому сигналу, JK-триггер устраняет неопределённость RS при единицах
+    на обоих входах.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:79
+    quote: Триггеры — это электронные схемы, способные хранить один бит информации.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:83
+    quote: Состояние выхода триггера изменяется в соответствии с входом данных только при подаче тактового сигнала.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:85
+    quote: Улучшенная версия RS-триггера, которая устраняет неопределенность при подаче единиц на оба входа.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-elec-shift-registers
+  claim_en: Shift registers temporarily store and transfer data; they are a chain of flip-flops through which data moves left
+    or right under a clock signal, and the number of stored bits equals the number of flip-flops.
+  claim_ru: Сдвиговые регистры временно хранят и передают данные; это цепочка триггеров, по которой данные сдвигаются влево
+    или вправо по тактовому сигналу, а число хранимых битов равно числу триггеров.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:91
+    quote: Они состоят из цепочки триггеров, соединенных таким образом, что данные могут перемещаться (сдвигаться) по регистру
+      под управлением тактового сигнала.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:95
+    quote: Количество бит, которые может хранить регистр, зависит от количества триггеров в цепочке.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Text says the number of bits a register can store 'depends on' the number of flip-flops; the claim says it equals
+      it.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-elec-74hc595
+  claim_en: The 74HC595 is a popular 8-bit shift register with serial input and parallel output, used to increase the number
+    of microcontroller outputs, to pass data serially between devices and to build delays.
+  claim_ru: 74HC595 — популярный 8-битный сдвиговый регистр с последовательным входом и параллельным выходом, применяемый
+    для увеличения числа выходов микроконтроллеров, последовательной передачи данных между устройствами и создания задержек.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:101
+    quote: 74HC595 — это популярный 8-битный сдвиговый регистр с последовательным входом и параллельным выходом.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:113
+    quote: Позволяют микроконтроллерам управлять большим количеством выходов, чем физически доступно на самом микроконтроллере.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:117
+    quote: Могут использоваться для создания временных задержек в цифровых схемах.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-elec-spi
+  claim_en: SPI is a synchronous serial protocol for microcontrollers and peripherals using four lines (MOSI, MISO, SCK, SS);
+    its advantages are high speed and simplicity, its drawback is more lines than I2C.
+  claim_ru: SPI — синхронный последовательный протокол обмена между микроконтроллерами и периферией по четырём линиям (MOSI,
+    MISO, SCK, SS); достоинства — высокая скорость и простота, недостаток — больше линий, чем у I2C.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:127
+    quote: SPI — это синхронный последовательный протокол связи, который используется для обмена данными между микроконтроллерами
+      и периферийными устройствами.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:129
+    quote: 'Использует четыре линии связи: MOSI (Master Out Slave In), MISO (Master In Slave Out), SCK (Serial Clock) и SS
+      (Slave Select).'
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:133
+    quote: Требует больше линий связи по сравнению с другими протоколами, такими как I2C.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-elec-i2c
+  claim_en: I2C is a synchronous serial protocol between integrated circuits using two lines (SDA, SCL); it needs fewer lines
+    and supports many devices on one bus, but is harder to implement and slower than SPI.
+  claim_ru: I2C — синхронный последовательный протокол между интегральными схемами по двум линиям (SDA, SCL); требует меньше
+    линий и поддерживает много устройств на одной шине, но сложнее в реализации и медленнее SPI.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:139
+    quote: 'Использует две линии связи: SDA (Serial Data) и SCL (Serial Clock).'
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:141
+    quote: Требует меньше линий связи, поддерживает множество устройств на одной шине.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:143
+    quote: Более сложная реализация по сравнению с SPI, меньшая скорость передачи данных.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-elec-uart
+  claim_en: UART is an asynchronous serial protocol using two lines (TX, RX) without a clock, so both devices must agree on
+    the data rate; it is simple but slower than synchronous protocols and needs precise rate matching.
+  claim_ru: UART — асинхронный последовательный протокол по двум линиям (TX, RX) без тактового сигнала, поэтому устройства
+    должны согласовать скорость передачи; он прост, но медленнее синхронных протоколов и требует точного согласования скорости.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:147
+    quote: UART — это асинхронный последовательный протокол связи, который используется для обмена данными между устройствами.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:149
+    quote: Данные передаются асинхронно без тактового сигнала, что требует согласования скорости передачи данных между устройствами.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:153
+    quote: Меньшая скорость передачи данных по сравнению с синхронными протоколами, требует точного согласования скорости
+      передачи данных.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-elec-protocol-uses
+  claim_en: SPI, I2C and UART are widely used for reliable data transfer between microcontrollers and peripherals, for controlling
+    sensors and displays, and for building device networks.
+  claim_ru: SPI, I2C и UART широко применяются для надёжной передачи данных между микроконтроллерами и периферией, управления
+    датчиками и дисплеями и создания сетей устройств.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:157
+    quote: 'Протоколы SPI, I2C и UART широко применяются в электронных системах для:'
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:161
+    quote: Позволяют микроконтроллерам управлять различными периферийными устройствами, такими как датчики, дисплеи и другие
+      модули.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-elec-logic-analyzers
+  claim_en: Logic analyzers capture and analyse digital signals; they capture signals at high precision and frequency, show
+    timing diagrams to find faults, and decode SPI, I2C and UART.
+  claim_ru: 'Логические анализаторы захватывают и анализируют цифровые сигналы: захватывают сигналы с высокой точностью и
+    частотой, показывают временные диаграммы для поиска ошибок и декодируют SPI, I2C и UART.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:173
+    quote: Анализаторы логики — это инструменты, которые используются для захвата и анализа цифровых сигналов.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:179
+    quote: Предоставляют возможность анализа временных диаграмм для выявления проблем и ошибок в цифровых схемах.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:181
+    quote: Поддерживают декодирование различных протоколов связи, таких как SPI, I2C и UART, что упрощает анализ данных.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-elec-prototyping-process
+  claim_en: 'The prototyping process has five steps: planning (requirements, schemes), assembly (breadboards), testing with
+    a logic analyzer, debugging by analysing timing diagrams, and documenting results.'
+  claim_ru: 'Процесс прототипирования состоит из пяти шагов: планирование (требования, схемы), сборка (макетные платы), тестирование
+    логическим анализатором, отладка анализом временных диаграмм и документирование результатов.'
+  type: method
+  polarity: positive
+  scope_en: The list is numbered 2, 4, 6, 8, 10 in the source (formatting artefact).
+  scope_ru: Список пронумерован 2, 4, 6, 8, 10 в источнике (артефакт форматирования).
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:185
+    quote: Определение требований и спецификаций для прототипа.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:187
+    quote: Использование макетных плат и других инструментов для сборки электронных схем.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:189
+    quote: Использование анализаторов логики для захвата и анализа сигналов.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:193
+    quote: Запись результатов тестирования и отладки.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-elec-prototyping-uses
+  claim_en: Prototyping with logic analyzers is used in electronic device development, in education for teaching digital electronics,
+    and in research laboratories.
+  claim_ru: Прототипирование с логическими анализаторами применяется при разработке электронных устройств, в образовании для
+    обучения цифровой электронике и в исследовательских лабораториях.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:199
+    quote: Позволяет быстро и эффективно тестировать и отлаживать цифровые схемы.
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:201
+    quote: Используется в учебных заведениях для обучения студентов основам цифровой электроники и отладки схем.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-elec-no-source-no-data
+  claim_en: The article names no author, source, datasheet, worked circuit, component value or measurement; every statement
+    is a general textbook-style description, and the structure (topic lists at lines 29, 57, 87, 119, 165) reads like a course
+    outline or generated summary.
+  claim_ru: Статья не называет автора, источника, даташита, разобранной схемы, номиналов компонентов или измерений; каждое
+    утверждение — общее описание учебникового типа, а структура (списки тем в строках 29, 57, 87, 119, 165) похожа на программу
+    курса или сгенерированный конспект.
+  type: observation
+  polarity: negative
+  scope_en: Absence of sources; recorded as a gap for the verifier. The statements checked by eye are standard electronics
+    facts.
+  scope_ru: Отсутствие источников; записано как пробел для проверяющего. Проверенные на глаз утверждения — стандартные факты
+    электроники.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:29
+    quote: Таймер NE555, резонансные схемы, кварцевые генераторы
+    relation: supports
+  - source: self
+    locator: documents/electronics-and-microelectronics/content.ru.md:57
+    quote: Двоичная логика, логические элементы, триггеры
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim is an absence the quotes (two topic-list lines) cannot show; a recorder's observation, not a statement by
+      the document.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208

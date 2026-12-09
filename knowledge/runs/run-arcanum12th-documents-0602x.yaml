@@ -1,0 +1,36 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0602x
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one
+  sha256: null
+outputs:
+- path: knowledge/findings/for-the-chosen-ones-or-does-magic-really-exist-part-one.yaml
+  sha256: null
+counts:
+  findings_checked: 43
+  passed: 42
+  failed: 1
+  promoted_core: 12
+  sources_added: 0
+  links_removed: 0
+documents:
+- path: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one
+  findings_checked: 43
+  passed: 42
+  failed: 1
+  failed_ids:
+  - f-chosen1-two-frequent-questions
+  promoted_core: 12
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'One finding failed (claim inferred from the title: second question not stated in the text). 19 own-text findings
+    set to proven; 12 promoted to core (two with falsifiability fields added). asrp_affiliated set to yes for the author-affiliated
+    video series and unknown for the interviews; one internal link added (caste article, line 179), market link note corrected.
+    Sources checked, unchanged. No research links: the article names none of the catalogue studies.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

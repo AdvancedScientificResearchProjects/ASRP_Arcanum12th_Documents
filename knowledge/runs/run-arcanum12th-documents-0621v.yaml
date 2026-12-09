@@ -1,0 +1,95 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0621v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/totem-or-magical-animal-of-power
+  sha256: null
+- path: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya
+  sha256: null
+- path: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics
+  sha256: null
+- path: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue
+  sha256: null
+outputs:
+- path: knowledge/findings/totem-or-magical-animal-of-power.yaml
+  sha256: null
+- path: knowledge/findings/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.yaml
+  sha256: null
+- path: knowledge/findings/understanding-the-i-c-bus-principles-wiring-and-communication-basics.yaml
+  sha256: null
+- path: knowledge/findings/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue.yaml
+  sha256: null
+counts:
+  findings_checked: 113
+  passed: 106
+  failed: 7
+  promoted_core: 35
+  sources_added: 0
+  links_removed: 1
+documents:
+- path: documents/totem-or-magical-animal-of-power
+  findings_checked: 36
+  passed: 33
+  failed: 3
+  failed_ids:
+  - f-totem-framing-magic
+  - f-totem-everyone-has-totem
+  - f-totem-films-as-illustrations
+  promoted_core: 10
+  sources_added: 0
+  links_removed: 1
+  notes_en: 'Tradition-based teaching essay by a named author. 3 findings failed (framing-magic: inferred presentation claim;
+    everyone-has-totem: merged teaching and personal statements; films-as-illustrations: X-Men not in text); 1 finding deleted
+    as sensitive (a private person''s background and dream account). The rest pass, all quotes stand. Findings leaning on
+    named sources or on the Magic tradition were switched from own-text to study-text. 10 core promoted. The weak same_topic
+    research link to the dream-forecasting claim was removed (the article never concerns forecasting). The Closed Market link
+    at line 132 now resolved by title to market-of-magical-forms-objects-and-technologies. Source shamanic-teacher removed.'
+- path: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya
+  findings_checked: 34
+  passed: 32
+  failed: 2
+  failed_ids:
+  - f-tron-itron-embedded-spec
+  - f-tron-ahead-by-architecture
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Russian-only technology explainer with many web links that were not opened. 32 of 34 findings pass; every quote
+    stands at its locator. Failed: itron-embedded-spec (spec versus implementation date merged) and ahead-by-architecture
+    (inferred causal link). Findings whose sentence carries no inline link were switched from study-text with a web source
+    to own-text/self (origin, open-architecture goal, invisible consumer use); the QNX comparison and 60 percent API-share
+    findings lean on named sources and became study-text. 9 core promoted (two added to rests_on: ubiquitous-computing base
+    and still-used-in-Japan). Other-hub relations replaced by mentions; one thematic internal link to the QNX article added.'
+- path: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics
+  findings_checked: 15
+  passed: 14
+  failed: 1
+  failed_ids:
+  - f-i2c-citations-unnamed
+  promoted_core: 8
+  sources_added: 0
+  links_removed: 0
+  notes_en: Technical lesson in Russian only. 14 of 15 findings pass; all quotes stand at their locators. One meta-finding
+    about the missing reference list failed because the quote shows only a [1] marker, not the absence of a list. 8 core findings
+    promoted (purpose, two wires, master-slave, pull-ups, speed, length, addressing, capacitance). Sources [1] and [2] stay
+    unidentified. Added note_ru and open_questions_ru to the document record; shared_authors n/a replaced by no/unknown.
+- path: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue
+  findings_checked: 28
+  passed: 27
+  failed: 1
+  failed_ids:
+  - f-jambonz-dream-greeting-example
+  promoted_core: 8
+  sources_added: 0
+  links_removed: 0
+  notes_en: Author-voiced telecom tutorial. 27 of 28 findings pass; every quote stands at its locator. The dream-greeting
+    finding failed (merged and inferred absence). Fifteen findings that leaned on named but uncited sources (Jambonz, SIP/PSTN,
+    LLM providers, Popov history) were switched from own-text to study-text with that source; four personal-experience findings
+    were kept own-text with source self. 8 core promoted. Series links are stated in sibling articles, so evidence is thematic;
+    the relation author_role was replaced by mentions.
+notes: Strict default-reject semantic verifier; not the writer of the records.

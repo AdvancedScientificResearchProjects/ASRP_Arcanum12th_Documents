@@ -1,0 +1,74 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-electronics-and-microelectronics
+  path: documents/electronics-and-microelectronics
+  title_en: Electronics and Microelectronics
+  title_ru: Электроника и микроэлектроника
+  genre: reference
+  topic: electronics-and-systems
+  author_en: null
+  series: null
+  thesis_en: An introductory outline of working with a breadboard and basic components, the NE555 timer, resonant and quartz
+    circuits, binary logic, flip-flops and shift registers (74HC595), the SPI, I2C and UART protocols, and debugging prototypes
+    with a logic analyzer.
+  thesis_ru: Вводный конспект о работе с макетной платой и базовыми компонентами, таймере NE555, резонансных и кварцевых схемах,
+    двоичной логике, триггерах и сдвиговых регистрах (74HC595), протоколах SPI, I2C и UART и отладке прототипов логическим
+    анализатором.
+  rests_on:
+  - finding: f-elec-breadboard-no-soldering
+    relation: supports
+  - finding: f-elec-breadboard-workflow
+    relation: supports
+  - finding: f-elec-ne555-timer
+    relation: supports
+  - finding: f-elec-resonant-circuits-lc
+    relation: supports
+  - finding: f-elec-binary-logic-boolean
+    relation: supports
+  - finding: f-elec-flip-flops
+    relation: supports
+  - finding: f-elec-74hc595
+    relation: supports
+  - finding: f-elec-logic-analyzers
+    relation: supports
+  - finding: f-elec-prototyping-process
+    relation: supports
+  source_base_en: No source is named. The text is a general course-style outline of standard electronics and digital-logic
+    facts (components, NE555, LC resonance with the formula f = 1/(2π√LC), quartz oscillators, Boolean gates, flip-flops,
+    74HC595, SPI/I2C/UART, logic analyzers). What was checked by eye matches textbook knowledge, but there is no author, datasheet,
+    example circuit or measurement, and no ASRP material.
+  source_base_ru: Источники не названы. Текст — общий конспект в стиле курса по стандартным фактам электроники и цифровой
+    логики (компоненты, NE555, LC-резонанс с формулой f = 1/(2π√LC), кварцевые генераторы, логические элементы, триггеры,
+    74HC595, SPI/I2C/UART, логические анализаторы). Проверенное на глаз совпадает с учебными знаниями, но нет ни автора, ни
+    даташита, ни примера схемы, ни измерений, ни материала ASRP.
+  links_internal:
+  - document: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms
+    relation: related
+    note_en: Bit and byte basics behind binary logic, flip-flops (one bit) and shift registers.
+    evidence: thematic
+    note_ru: Основы битов и байтов за двоичной логикой, триггерами (один бит) и сдвиговыми регистрами.
+  - document: documents/communication-protocols-the-language-of-electronic-devices
+    relation: related
+    note_en: Same protocols (SPI, I2C, UART) are covered there in a dedicated article.
+    evidence: thematic
+    note_ru: Те же протоколы (SPI, I2C, UART) разобраны там в отдельной статье.
+  links_research: []
+  links_other_hubs:
+  - target: 'course: school electronics course (course id c9af9eab, name not given in the text)'
+    relation: part_of
+    note_en: The metadata links this article to a course; the text itself names none.
+    note_ru: Метаданные связывают статью с курсом; сам текст курс не называет.
+  open_questions_en:
+  - Which course is this the outline of, and who wrote it?
+  - Is the text generated from a syllabus (headings at lines 29, 57, 87, 119, 165 look like syllabus lines)?
+  shielding_en: null
+  shielding_ru: null
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+  open_questions_ru:
+  - Конспектом какого курса является текст и кто его написал?
+  - Создан ли текст по учебной программе (заголовки в строках 29, 57, 87, 119, 165 похожи на строки программы)?
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'

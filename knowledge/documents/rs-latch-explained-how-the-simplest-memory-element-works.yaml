@@ -1,0 +1,66 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-rs-latch-simplest-memory-element
+  path: documents/rs-latch-explained-how-the-simplest-memory-element-works
+  title_en: 'RS Latch Explained: How the Simplest Memory Element Works'
+  title_ru: 'RS-триггер: как работает простейший элемент памяти'
+  genre: explainer
+  topic: ai-and-software
+  thesis_en: An RS latch stores one bit through positive feedback in cross-coupled gates (NAND or NOR), responds to voltage
+    levels with a forbidden-state limitation, and is the ancestor of the D, JK and T flip-flops, so understanding it is a
+    key step in learning digital memory.
+  thesis_ru: RS-триггер хранит один бит благодаря положительной обратной связи в перекрёстно соединённых элементах (NAND или
+    NOR), реагирует на уровни напряжения и имеет ограничение запрещённого состояния; он предок D-, JK- и T-триггеров, поэтому
+    его понимание — ключевой шаг в изучении цифровой памяти.
+  rests_on:
+  - finding: f-rslatch-definition
+    relation: supports
+  - finding: f-rslatch-purpose-inputs
+    relation: supports
+  - finding: f-rslatch-positive-feedback
+    relation: supports
+  - finding: f-rslatch-level-sensitive
+    relation: supports
+  - finding: f-rslatch-async-forbidden-state
+    relation: qualifies
+  source_base_en: General textbook teaching of digital logic with no citation, no circuit diagram, no truth table and no equation.
+    The text is short and cautious about the forbidden state, but simplifies the origin of the D flip-flop and the scope of
+    'digital memory'.
+  source_base_ru: Общее учебное изложение цифровой логики без ссылок, схем, таблицы истинности и уравнения. Текст короткий
+    и осторожный в части запрещённого состояния, но упрощает происхождение D-триггера и объём понятия «цифровая память».
+  author_en: null
+  series: null
+  links_internal:
+  - document: documents/electronics-and-microelectronics
+    relation: repeats_idea
+    note_en: That article also describes the RS flip-flop as the simplest type with Set and Reset inputs, and the D and JK
+      types.
+    evidence: documents/electronics-and-microelectronics/content.ru.md:81
+    note_ru: Та статья тоже описывает RS-триггер как простейший тип с входами Set и Reset, а также D- и JK-триггеры.
+  - document: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms
+    relation: related
+    note_en: Same electronics topic (bits and digital information); no textual link.
+    evidence: thematic
+    note_ru: Та же тема электроники (биты и цифровая информация); текстовой ссылки нет.
+  links_research: []
+  links_other_hubs: []
+  shielding_en: null
+  shielding_ru: null
+  open_questions_en:
+  - Which input combination is forbidden for NAND and for NOR latches? The article says only 'S and R at the same time'.
+  - Does the article's source course (course_id in metadata) include a diagram or truth table that the text lost?
+  - Is 'RS-триггер' used here in the sense of latch (as the English title) or flip-flop?
+  - The article has no English text; an EN version would need translation.
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+  open_questions_ru:
+  - Какая комбинация входов запрещена для защёлок на NAND и на NOR? В статье сказано лишь «S и R одновременно».
+  - Есть ли в исходном курсе (course_id в метаданных) схема или таблица истинности, потерянная в тексте?
+  - Употреблено ли «RS-триггер» в смысле защёлки (как в английском заголовке) или триггера?
+  - Английского текста у статьи нет; для EN-версии нужен перевод.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] links_internal evidence content.ru.md:81 is past the end of this document''s file; it is a line of
+      the linked document (documents/electronics-and-microelectronics).'

@@ -1,0 +1,1813 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-vagent-demo-vs-production
+  claim_en: 'Demos and production are different worlds: in a demo there is one agent and one call, and a failure is simply
+    retried; in a real call centre the agent sits inside a live stream of calls.'
+  claim_ru: 'Демо и production — разные миры: в демо один агент и один звонок, и сбой просто повторяют; в реальном колл-центре
+    агент встроен в живой поток звонков.'
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:5
+    quote: But demos and production are different worlds.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-ivr-defined
+  claim_en: An IVR is a voice menu such as 'press 1 to talk to an operator' that a caller passes through before hearing a
+    real person.
+  claim_ru: IVR — голосовое меню вроде «нажмите 1, чтобы поговорить с оператором», которое звонящий проходит, прежде чем услышать
+    живого человека.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:5
+    quote: an IVR — a voice menu like "press 1 to talk to an operator" that a caller goes through before hearing a real person
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-series-part-four
+  claim_en: The article is part four of a series; parts one and two (Jambonz voice AI; how a call works in programmable telephony)
+    cover the Jambonz/SIP layer and Leg A/Leg B, and part three covers the PBX queue and state reconciliation.
+  claim_ru: Статья — четвёртая часть серии; части 1–2 (Jambonz и voice AI; как устроен звонок в программируемой телефонии)
+    описывают слой Jambonz/SIP и Leg A/Leg B, часть 3 — очередь PBX и сверку состояний.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: series-part-1
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:9
+    quote: This is part four of the series.
+    relation: supports
+  - source: series-part-3
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:9
+    quote: Part three
+    relation: supports
+  - source: series-part-1
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:9
+    quote: 'cover the basic Jambonz/SIP layer: how a call enters the system at all, and what Leg A/Leg B mean'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-pre-ai-enrichment
+  claim_en: 'Before any AI, the platform already enriched a call: it checked the caller''s number against its databases, checked
+    whether it was tied to a known partner company, and ran the caller through a classic IVR menu (''enter your reference
+    number'') before a live operator.'
+  claim_ru: 'До всякого ИИ платформа уже обогащала звонок: сверяла номер звонящего со своими базами, проверяла связь с известной
+    компанией-партнёром и вела через классическое IVR-меню («введите номер обращения») до живого оператора.'
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:15
+    quote: ran them through a classic IVR menu — "enter your reference number" — before handing the call to a live operator
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-operator-lacks-why
+  claim_en: By the time the operator picked up, they knew who was calling and which record was in question, but not why the
+    person had called.
+  claim_ru: К моменту ответа оператор знал, кто звонит и о какой записи речь, но не знал, зачем человек позвонил.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:17
+    quote: but not **why** the person had called at all
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-menu-no-memory
+  claim_en: The rigid menu did not remember previous calls and could not ask a follow-up if the caller described the situation
+    in their own words instead of giving the exact number.
+  claim_ru: Жёсткое меню не помнило прошлых звонков и не могло уточнить, если звонящий описывал ситуацию своими словами, а
+    не называл точный номер.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:17
+    quote: the rigid menu didn't remember previous calls
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-agent-task-framing
+  claim_en: The AI agent's task was framed not as replacing the operator but as establishing the missing facts before the
+    operator joins and carrying the collected context through the handoff.
+  claim_ru: Задача ИИ-агента была сформулирована не как замена оператора, а как установление недостающих фактов до подключения
+    оператора и передача собранного контекста при переключении.
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:19
+    quote: not to replace the operator, but to establish the missing facts **before** the operator joins the conversation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-model-is-participant
+  claim_en: The voice model lives with a separate external speech-AI provider, not in the platform backend; the backend connects
+    it to an existing call as one more conversational partner with narrow authority, not as the owner of the conversation.
+  claim_ru: Голосовая модель живёт у отдельного внешнего провайдера речевого ИИ, а не в бэкенде платформы; бэкенд подключает
+    её к существующему звонку как ещё одного собеседника с узкими полномочиями, а не как владельца разговора.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:23
+    quote: it lives with a separate, external speech-AI provider
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-four-channels
+  claim_en: 'The voice-AI provider and the backend communicate over four independent channels, each with its own role: audio,
+    tool calls, lifecycle webhooks and a data connection.'
+  claim_ru: 'Провайдер voice AI и бэкенд общаются по четырём независимым каналам со своей ролью: аудио, вызовы инструментов,
+    вебхуки жизненного цикла и канал данных.'
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:25
+    quote: they talk over **four independent channels**, each with its own role
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-channel-audio
+  claim_en: Channel 1 is a bidirectional WebSocket audio stream at 8 kHz between the telephony gateway and the AI.
+  claim_ru: Канал 1 — двунаправленный аудиопоток по WebSocket с частотой 8 кГц между телефонным шлюзом и ИИ.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:40
+    quote: 1 · Audio — WebSocket, 8 kHz,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-channel-tools-hooks-data
+  claim_en: Channel 2 is HTTP tool calls from the model (look up data, report events); channel 3 is HTTP lifecycle events
+    (started, joined, ended); channel 4 is a WebSocket for transcripts and control messages.
+  claim_ru: Канал 2 — HTTP-вызовы инструментов от модели (поиск данных, сообщение о событиях); канал 3 — HTTP-события жизненного
+    цикла (начат, подключён, завершён); канал 4 — WebSocket для транскриптов и управляющих сообщений.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:46
+    quote: The second is HTTP requests from the model to the backend
+    relation: supports
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:46
+    quote: The third is separate HTTP events about the call's lifecycle (started, joined, ended)
+    relation: supports
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:46
+    quote: The fourth is another WebSocket connection, this one for transcripts and control messages
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-why-split-channels
+  claim_en: Splitting traffic into separate channels makes each failure localise itself, whereas one shared connection makes
+    any failure impossible to diagnose.
+  claim_ru: Разделение трафика по каналам позволяет локализовать каждый сбой; при одном общем соединении любой сбой невозможно
+    диагностировать.
+  type: causal
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:48
+    quote: mix everything into one connection, and any failure becomes impossible to diagnose
+    relation: supports
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:48
+    quote: Split into channels, and every failure localizes itself
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A comparison of fault diagnosis on a single-connection and a four-channel build showing no difference
+    in time to locate a failure.
+  falsifiable_by_ru: Сравнение диагностики сбоев на сборке с одним соединением и с четырьмя каналами, не показывающее разницы
+    во времени локализации сбоя.
+  alternatives_en:
+  - Failures may localise because of logging and monitoring practice, not because of channel separation.
+  alternatives_ru:
+  - Сбои могут локализоваться из-за практики логирования и мониторинга, а не из-за разделения каналов.
+  assumptions_en:
+  - The channels are really independent in monitoring and error handling.
+  assumptions_ru:
+  - Каналы действительно независимы в мониторинге и обработке ошибок.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-ownership-rule
+  claim_en: 'Architectural rule: the telephony gateway owns the call leg and the audio stream, the voice model owns the dialogue,
+    the backend owns session state, policy and routing.'
+  claim_ru: 'Архитектурное правило: телефонный шлюз владеет плечом звонка и аудиопотоком, голосовая модель — диалогом, бэкенд
+    — состоянием сессии, политикой и маршрутизацией.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:53
+    quote: The telephony gateway owns the call leg and the audio stream.
+    relation: supports
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:54
+    quote: The voice model owns the dialogue.
+    relation: supports
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:55
+    quote: The backend owns session state, policy, and routing.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None - normative. The record would be wrong only if the article did not say this.
+  falsifiable_by_ru: Нет - нормативное утверждение. Запись была бы неверна только если бы статья этого не говорила.
+  alternatives_en:
+  - A different split of ownership (for example the model owning routing) could work in another platform.
+  alternatives_ru:
+  - Другое разделение ответственности (например, модель владеет маршрутизацией) могло бы работать на другой платформе.
+  assumptions_en:
+  - The rule describes the one unnamed platform of the author, not a general law.
+  assumptions_ru:
+  - Правило описывает единственную безымянную платформу автора, а не общий закон.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-backend-decides
+  claim_en: The model's tools are deliberately narrow (search a business object, report what happened); the decision to continue,
+    transfer to the operator queue or hang up is always made by the backend, never by the model.
+  claim_ru: Инструменты модели намеренно узки (поиск бизнес-объекта, сообщение о ходе разговора); решение продолжать, перевести
+    в очередь оператора или завершить всегда принимает бэкенд, а не модель.
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:58
+    quote: The decision — continue the conversation, transfer the call to the operator queue, or hang up — is always made
+      by the backend, never by the model.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None - normative. The record would be wrong only if the article did not say this.
+  falsifiable_by_ru: Нет - нормативное утверждение. Запись была бы неверна только если бы статья этого не говорила.
+  alternatives_en:
+  - Letting the model decide handoff could be acceptable with a stricter validator.
+  alternatives_ru:
+  - Передача решения модели могла бы быть приемлема при более строгом валидаторе.
+  assumptions_en:
+  - The backend has complete and correct state; the model only reports.
+  assumptions_ru:
+  - У бэкенда полное и верное состояние; модель только сообщает.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-silent-terminal-tool
+  claim_en: At a terminal point the model calls the tool silently and goes quiet; everything the caller hears afterwards is
+    spoken by the backend.
+  claim_ru: В терминальной точке модель вызывает инструмент молча и замолкает; всё, что звонящий слышит дальше, произносит
+    бэкенд.
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:58
+    quote: the model calls the tool **silently** and goes quiet
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-voice-data-planes
+  claim_en: 'Voice and data are kept on separate planes: what the model says and what the system decides must never be the
+    same step.'
+  claim_ru: 'Голос и данные разведены по разным плоскостям: то, что говорит модель, и то, что решает система, никогда не должно
+    быть одним шагом.'
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:58
+    quote: what the model says and what the system decides must never be the same step
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-v1-narrow-agent
+  claim_en: 'The first version was a narrow agent with two tools that did one thing: find the right record by voice.'
+  claim_ru: 'Первая версия — узкий агент с двумя инструментами, делавший одно: находил нужную запись по голосу.'
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:64
+    quote: At first there was a narrow agent with two tools
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-v2-large-agent
+  claim_en: The team then expanded it into one large agent that classified eight types of caller intent, identified who was
+    calling and on whose behalf, and tracked record status.
+  claim_ru: Затем команда расширила его до одного большого агента, который классифицировал восемь типов намерений звонящего,
+    определял, кто звонит и от чьего имени, и отслеживал статус записи.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:64
+    quote: a single large agent emerged that simultaneously classified eight types of caller intent
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-scope-growth-quality-drop
+  claim_en: 'As one agent''s scope grew, the quality of each individual task declined: it confused intents more often, held
+    focus worse and made errors it had not made when it did one thing. No metric is given.'
+  claim_ru: 'С ростом зоны ответственности одного агента качество каждой отдельной задачи падало: он чаще путал намерения,
+    хуже держал фокус и делал ошибки, которых не делал, пока занимался одним делом. Метрик не приводится.'
+  type: causal
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:66
+    quote: As one agent's scope of responsibility grew, the quality of every individual task started to **decline**.
+    relation: supports
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:66
+    quote: it confused intents more often, held focus worse
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A controlled comparison of the narrow and the large agent on the same calls showing no decline in intent,
+    focus or error rates.
+  falsifiable_by_ru: Контролируемое сравнение узкого и большого агента на одних и тех же звонках, не показывающее падения
+    по интентам, фокусу и ошибкам.
+  alternatives_en:
+  - The decline may come from a longer prompt, changed tools or changed call mix, not from scope as such.
+  alternatives_ru:
+  - Падение может объясняться более длинным промптом, изменёнными инструментами или другим составом звонков, а не самим расширением
+    зоны.
+  assumptions_en:
+  - The observed decline is real; the article gives no metric to show it.
+  assumptions_ru:
+  - Наблюдаемое падение реально; метрики, которая его показывала бы, статья не даёт.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-decompose-decision
+  claim_en: The system was decomposed into several narrow agents, each owning one task and able to hand the call to the next
+    agent until it reaches a human, instead of tuning one giant prompt further.
+  claim_ru: Систему разделили на несколько узких агентов, каждый из которых владеет одной задачей и передаёт звонок следующему,
+    пока он не дойдёт до человека, вместо дальнейшей подстройки одного гигантского промпта.
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:77
+    quote: instead of continuing to "tune" one giant prompt further, the system was decomposed
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None - normative. The record would be wrong only if the article did not say this.
+  falsifiable_by_ru: Нет - нормативное утверждение. Запись была бы неверна только если бы статья этого не говорила.
+  alternatives_en:
+  - Further prompt tuning or a stronger model might have restored quality without decomposition.
+  alternatives_ru:
+  - Дальнейшая настройка промпта или более сильная модель могли вернуть качество без декомпозиции.
+  assumptions_en:
+  - Decomposition was actually decided; only the first slice shipped, so its effect is untested.
+  assumptions_ru:
+  - Декомпозиция действительно была решена; выпущен только первый срез, поэтому её эффект не проверен.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-only-first-slice-shipped
+  claim_en: 'What shipped to production was only the first, narrowest slice of the decomposed system: an agent that does one
+    thing.'
+  claim_ru: 'В production ушёл только первый, самый узкий срез декомпозированной системы: агент, делающий одно дело.'
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:77
+    quote: What actually shipped to production was exactly the first, narrowest slice of that system
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-lesson-split-not-tune
+  claim_en: 'Lesson: when an agent''s quality metrics creep down as its capabilities grow, the cause is sometimes that the
+    task needs to be cut into several agents, not that the prompt needs another tuning.'
+  claim_ru: 'Урок: если метрики качества агента ползут вниз по мере роста его возможностей, иногда причина в том, что задачу
+    нужно разрезать на нескольких агентов, а не в том, что промпт нужно ещё раз подстроить.'
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:79
+    quote: Sometimes it's a signal that the task needs to be cut into several agents, rather than tuned further as one.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None - normative. The record would be wrong only if the article did not say this.
+  falsifiable_by_ru: Нет - нормативное утверждение. Запись была бы неверна только если бы статья этого не говорила.
+  alternatives_en:
+  - Falling quality may instead signal a prompt defect, data drift or a tool bug.
+  alternatives_ru:
+  - Падение качества может означать дефект промпта, дрейф данных или ошибку инструмента.
+  assumptions_en:
+  - The lesson generalises beyond the one project.
+  assumptions_ru:
+  - Урок обобщается за пределы одного проекта.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-c-no-end-call
+  claim_en: 'Constraint: the agent cannot end the call; that is always the backend''s decision.'
+  claim_ru: 'Ограничение: агент не может завершить звонок; это всегда решение бэкенда.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:85
+    quote: The agent **can't end the call** itself
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-c-no-memory
+  claim_en: 'Constraint: the agent cannot keep found data in its own memory; everything is handed to the backend and re-fetched
+    through the same tool chain.'
+  claim_ru: 'Ограничение: агент не может хранить найденные данные в собственной памяти; всё передаётся бэкенду и снова получается
+    через ту же цепочку инструментов.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:85
+    quote: It **can't store found data in its own memory**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-c-stated-only
+  claim_en: 'Constraint: the agent cannot introduce facts the caller never stated; a strict ''use only what was explicitly
+    said'' policy applies field by field.'
+  claim_ru: 'Ограничение: агент не может вводить факты, которых звонящий не называл; действует строгая политика «используй
+    только сказанное явно», поле за полем.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:85
+    quote: It **can't introduce facts the caller never stated**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-c-rest-lookup
+  claim_en: 'Constraint: the search for the relevant object goes through an ordinary REST call to the platform''s database,
+    not the model''s own vector store, so the result is deterministic and verifiable.'
+  claim_ru: 'Ограничение: поиск нужного объекта идёт через обычный REST-вызов к базе платформы, а не через векторное хранилище
+    модели, поэтому результат детерминирован и проверяем.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:85
+    quote: '**not** through the model''s own vector store'
+    relation: supports
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:85
+    quote: the result is deterministic and verifiable
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-no-hallucination-by-structure
+  claim_en: '''The agent doesn''t hallucinate'' is not a property of the model but a consequence of never giving it room to
+    make things up, through the four structural constraints.'
+  claim_ru: «Агент не галлюцинирует» — не свойство модели, а следствие того, что ей не дают места выдумывать, через четыре
+    структурных ограничения.
+  type: causal
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-platform
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:87
+    quote: that's not a property of the model itself, but a consequence of it simply never being given the room to make things
+      up
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An observed case in which the agent invented a fact despite the four constraints, or a deployment without
+    the constraints showing no invention.
+  falsifiable_by_ru: Наблюдённый случай, когда агент выдумал факт при четырёх ограничениях, либо внедрение без ограничений,
+    где выдумок нет.
+  alternatives_en:
+  - Low hallucination may come from the model, the narrow scope or the prompt, not from structure alone.
+  alternatives_ru:
+  - Малое число выдумок может быть заслугой модели, узкой зоны или промпта, а не одной структуры.
+  assumptions_en:
+  - The four constraints are actually enforced in code; the article itself says one smaller invention (a destination) did
+    occur.
+  assumptions_ru:
+  - Четыре ограничения действительно реализованы в коде; сама статья признаёт, что мелкая выдумка (пункт назначения) всё же
+    случалась.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-four-problems-demo-blind
+  claim_en: Four real-world problems never show up in a demo, because demos are recorded in a quiet room, with clear diction
+    and no time pressure.
+  claim_ru: Четыре реальные проблемы никогда не видны в демо, потому что демо записывают в тихой комнате, с чёткой дикцией
+    и без дефицита времени.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:91
+    quote: simply because demos are usually recorded in a quiet room, with clear diction, and no time pressure
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-digits-lost
+  claim_en: 'Numeric identifiers do not survive the phone line: when a person reads out a long string of digits over an imperfect
+    connection, something is dropped or transposed; analysis of real calls flagged this as recurring.'
+  claim_ru: 'Числовые идентификаторы не переживают телефонную линию: когда человек зачитывает длинную строку цифр по несовершенной
+    связи, что-то теряется или переставляется; анализ реальных звонков отметил это как повторяющийся сбой.'
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: real-call-analysis
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:93
+    quote: numeric identifiers don't survive the phone line
+    relation: supports
+  - source: real-call-analysis
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:93
+    quote: Analysis of real calls flagged this as a recurring failure
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Call analysis showing digit identifiers recognised as reliably as other fields on the same lines.
+  falsifiable_by_ru: Анализ звонков, показывающий, что цифровые идентификаторы распознаются так же надёжно, как другие поля
+    на тех же линиях.
+  alternatives_en:
+  - Errors may come from speech recognition settings rather than from the phone line.
+  alternatives_ru:
+  - Ошибки могут идти от настроек распознавания речи, а не от телефонной линии.
+  assumptions_en:
+  - The real-call analysis exists as described; no counts or error rates are given.
+  assumptions_ru:
+  - Анализ реальных звонков существует как описан; числа звонков и долей ошибок не приведены.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-digits-shaped-narrow-agent
+  claim_en: The digit failure directly shaped the decision to keep the production agent narrow, rather than asking one broad
+    classifier to recognise an identifier, an intent and an object in one pass.
+  claim_ru: Сбой с цифрами напрямую повлиял на решение оставить production-агента узким, а не просить одного широкого классификатора
+    распознавать идентификатор, намерение и объект за один проход.
+  type: causal
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: real-call-analysis
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:93
+    quote: 'it directly shaped the decision from the previous section: keep the production agent narrow'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-digits-fix-ask-again
+  claim_en: 'The fix for digits was behavioural, not technical: if confidence in a recognised number falls below a threshold,
+    the agent asks again instead of guessing. The threshold value is not given.'
+  claim_ru: 'Исправление для цифр было поведенческим, а не техническим: если уверенность в распознанном номере ниже порога,
+    агент переспрашивает, а не гадает. Значение порога не приводится.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: real-call-analysis
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:93
+    quote: if confidence in a recognized number falls below a threshold, the agent honestly asks again instead of guessing
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-dates-parse
+  claim_en: Natural-language dates such as 'tomorrow' or 'next Friday' are ambiguous to a model unless anchored; an earlier
+    version sometimes passed the caller's words straight into a tool call, or resolved a relative date against the wrong reference
+    point.
+  claim_ru: Даты на естественном языке («завтра», «в следующую пятницу») неоднозначны для модели без привязки; ранняя версия
+    иногда передавала слова звонящего в вызов инструмента как есть или считала относительную дату от неверной точки отсчёта.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: real-call-analysis
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:95
+    quote: An earlier version sometimes passed the caller's words straight into a tool call as-is
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-dates-fix-anchor
+  claim_en: 'The date fix: the prompt got an explicit anchor to the call''s actual date and a conversion table (for example
+    ''tomorrow'' to today plus one day, with a date printed), with correct and incorrect examples; normalisation became a
+    hard rule applied before a value reaches a tool.'
+  claim_ru: 'Исправление для дат: в промпт добавили явную привязку к фактической дате звонка и таблицу преобразований (например,
+    «завтра» = сегодня плюс день, с напечатанной датой), с примерами верного и неверного разбора; нормализация стала жёстким
+    правилом до передачи значения в инструмент.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: real-call-analysis
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:95
+    quote: an explicit anchor to the call's actual date was added to the prompt
+    relation: supports
+  - source: real-call-analysis
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:95
+    quote: Date normalization became a hard rule that fires before the value ever reaches a tool
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-invented-fields
+  claim_en: The agent sometimes filled in a field the caller had not mentioned, such as a destination, by inference from context;
+    the fix was the blunt policy to populate only explicitly stated fields even when the missing value seems obvious.
+  claim_ru: Агент иногда заполнял поле, о котором звонящий не говорил (например, пункт назначения), по догадке из контекста;
+    исправление — жёсткая политика заполнять только явно названные поля, даже если пропущенное значение кажется очевидным.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: real-call-analysis
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:97
+    quote: the agent would sometimes fill in a field itself, say a destination, that the caller hadn't actually said
+    relation: supports
+  - source: real-call-analysis
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:97
+    quote: populate only the fields that were explicitly stated
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-latency-dead-air
+  claim_en: Every tool call is a network round trip, and even a few hundred milliseconds of silence on a live call sounds
+    to a human like a dropped connection.
+  claim_ru: Каждый вызов инструмента — сетевой круг, и даже несколько сотен миллисекунд тишины в живом звонке звучат для человека
+    как обрыв связи.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:99
+    quote: even a few hundred milliseconds of silence on a live phone call sounds to a human like a dropped connection
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-latency-fix-parallel
+  claim_en: 'The latency fix was behavioural: the agent says a short bridging phrase (''found it, one second'') at the same
+    time as it fires the tool call, not after; silently calling first and speaking after the response is flagged as incorrect
+    in the prompt''s own examples.'
+  claim_ru: 'Исправление задержки было поведенческим: агент произносит короткую связующую фразу («нашёл, секунду») одновременно
+    с вызовом инструмента, а не после; молчаливый вызов с речью после ответа помечен в примерах промпта как неверный.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: real-call-analysis
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:99
+    quote: the agent says a short bridging phrase — something like "found it, one second" — **at the same time** it fires
+      off the tool call, not after
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-problems-only-on-real-calls
+  claim_en: None of the four problems showed up against prepared scenarios; all four turned up only against real calls.
+  claim_ru: Ни одна из четырёх проблем не проявилась на подготовленных сценариях; все четыре обнаружились только на реальных
+    звонках.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: real-call-analysis
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:101
+    quote: None of these four problems were visible while the system was run against prepared scenarios.
+    relation: supports
+  - source: real-call-analysis
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:101
+    quote: All four only turned up once it was tested against real calls.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A prepared-scenario test that surfaces the digit, date, invention or latency problems.
+  falsifiable_by_ru: Тест на подготовленных сценариях, выявляющий проблемы с цифрами, датами, выдумками или задержкой.
+  alternatives_en:
+  - Prepared scenarios may simply have been too clean; richer scenarios could catch the problems.
+  alternatives_ru:
+  - Подготовленные сценарии могли быть слишком чистыми; более богатые сценарии могли бы поймать проблемы.
+  assumptions_en:
+  - The article's own later statement that the first two problems came from the self-test corpus is set aside here (see the
+    internal-inconsistency finding).
+  assumptions_ru:
+  - Позднее утверждение самой статьи, что первые две проблемы выявил корпус самотестов, здесь отложено (см. finding о внутреннем
+    противоречии).
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-manual-iteration-slow
+  claim_en: Iterating on a voice agent by hand (call, talk, guess, tweak the prompt, call again) is slow and tedious.
+  claim_ru: Итерация голосового агента вручную (позвонить, поговорить, догадаться, поправить промпт, позвонить снова) медленна
+    и утомительна.
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:107
+    quote: Iterating on a voice agent by hand is slow and tedious
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-self-test-framework
+  claim_en: A separate testing framework lets the agent call itself, either directly to the voice-AI provider (bypassing the
+    telephony gateway, fast for debugging) or through the platform's full cycle (closer to real behaviour), with live monitoring
+    of what the agent 'thinks' and which tools fire.
+  claim_ru: Отдельный фреймворк тестирования позволяет агенту звонить самому себе — напрямую провайдеру voice AI (мимо телефонного
+    шлюза, быстро для отладки) или через полный цикл платформы (ближе к реальности) — с мониторингом в реальном времени того,
+    что агент «думает» и какие инструменты срабатывают.
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self-test-framework
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:119
+    quote: The practice that closes this loop is a separate testing framework that lets the agent, in a sense, develop itself.
+    relation: supports
+  - source: self-test-framework
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:119
+    quote: either directly to the voice-AI provider, bypassing the telephony gateway
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None - normative. The record would be wrong only if the article did not say this.
+  falsifiable_by_ru: Нет - нормативное утверждение. Запись была бы неверна только если бы статья этого не говорила.
+  alternatives_en:
+  - Real-call monitoring or human QA could serve the same purpose.
+  alternatives_ru:
+  - Ту же цель могли бы выполнять мониторинг реальных звонков или ручной QA.
+  assumptions_en:
+  - The framework exists as described; it is unnamed and shows no results table.
+  assumptions_ru:
+  - Фреймворк существует как описан; он безымянен и не показывает таблицы результатов.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-self-test-expectations
+  claim_en: 'After a session the framework checks it against pre-defined expectations: which intent should have been recognised,
+    which fields extracted, which tools fired, and whether the agent went quiet after the terminal event.'
+  claim_ru: 'После сессии фреймворк сверяет её с заранее заданными ожиданиями: какое намерение должно быть распознано, какие
+    поля извлечены, какие инструменты сработали и замолк ли агент после терминального события.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self-test-framework
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:119
+    quote: the session is checked against pre-defined expectations
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-self-test-proposes-changes
+  claim_en: Based on results, a prompt or tool-set change can be proposed programmatically.
+  claim_ru: По результатам изменение промпта или набора инструментов может быть предложено программно.
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self-test-framework
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:119
+    quote: a prompt or tool-set change can be proposed programmatically
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-corpus-found-digits-dates
+  claim_en: The corpus of test sessions surfaced the first two problems (digit errors and date-parsing errors); manual QA
+    would most likely never have caught them, while on real calls they were quietly eating into quality metrics.
+  claim_ru: Корпус тестовых сессий выявил первые две проблемы (ошибки цифр и разбора дат); ручное QA их, скорее всего, не
+    нашло бы, а на реальных звонках они тихо снижали метрики качества.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-data
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self-test-framework
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:121
+    quote: It was exactly this corpus of test sessions that surfaced the first two problems from the list above
+    relation: supports
+  - source: self-test-framework
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:121
+    quote: Manual QA would most likely never have caught them
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-internal-tension-where-found
+  claim_en: The article says all four problems turned up only on real calls, and also that the first two were surfaced by
+    the corpus of self-test sessions; the text does not reconcile the two statements.
+  claim_ru: Статья говорит, что все четыре проблемы обнаружились только на реальных звонках, и также что первые две выявил
+    корпус сессий самотестирования; текст эти два утверждения не согласует.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Reader's note on two statements of the article; both quotes are the article's own.
+  scope_ru: Заметка читателя о двух утверждениях статьи; обе цитаты — слова самой статьи.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: real-call-analysis
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:101
+    quote: All four only turned up once it was tested against real calls.
+    relation: qualifies
+  - source: self-test-framework
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:121
+    quote: It was exactly this corpus of test sessions that surfaced the first two problems from the list above
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-takeaway-architecture
+  claim_en: A production voice AI agent is useful not because the talking model is good but because of the architecture around
+    it, where every participant's role is defined and the channels are split by purpose.
+  claim_ru: Production-агент voice AI полезен не потому, что говорящая модель хороша, а благодаря архитектуре вокруг неё,
+    где роль каждого участника определена, а каналы разделены по назначению.
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:125
+    quote: A production voice AI agent is useful not because "the talking model is good," but because there's an architecture
+      built around it
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None - normative. The record would be wrong only if the article did not say this.
+  falsifiable_by_ru: Нет - нормативное утверждение. Запись была бы неверна только если бы статья этого не говорила.
+  alternatives_en:
+  - Model quality may matter more than the article admits.
+  alternatives_ru:
+  - Качество модели может значить больше, чем признаёт статья.
+  assumptions_en:
+  - The author's one integration is representative.
+  assumptions_ru:
+  - Единственная интеграция автора репрезентативна.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-takeaway-testing-only-way
+  claim_en: The only truly reliable way to know a system works is not a demo or a manual check but rigorous self-testing,
+    which may show that the problem was not the model's intelligence but digits not surviving the phone line.
+  claim_ru: Единственный по-настоящему надёжный способ узнать, что система работает, — не демо и не ручная проверка, а строгое
+    самотестирование, которое может показать, что проблема была не в уме модели, а в том, что цифры не пережили телефонную
+    линию.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:125
+    quote: the only truly reliable way to know a system works isn't a demo or a manual check — it's rigorous self-testing
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None - normative. The record would be wrong only if the article did not say this.
+  falsifiable_by_ru: Нет - нормативное утверждение. Запись была бы неверна только если бы статья этого не говорила.
+  alternatives_en:
+  - Staged rollouts and production monitoring can also show that a system works.
+  alternatives_ru:
+  - Поэтапный выпуск и мониторинг в продакшене тоже могут показать, что система работает.
+  assumptions_en:
+  - '''Rigorous self-testing'' is the framework described in the article.'
+  assumptions_ru:
+  - «Строгое самотестирование» - это описанный в статье фреймворк.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-vagent-takeaway-four-rules
+  claim_en: 'Closing rules: let the voice model talk but not own the call; when one agent''s scope grows, split it; test it
+    as rigorously as the rest of production code.'
+  claim_ru: 'Заключительные правила: пусть голосовая модель говорит, но не владеет звонком; когда зона одного агента растёт
+    — делите её; тестируйте так же строго, как остальной production-код.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:129
+    quote: Don't let it own the call.
+    relation: supports
+  - source: self
+    locator: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:130
+    quote: When one agent's scope grows, split it — don't just rewrite the prompt.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306

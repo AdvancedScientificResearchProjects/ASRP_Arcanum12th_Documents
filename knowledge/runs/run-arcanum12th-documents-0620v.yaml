@@ -1,0 +1,37 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0620v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m
+  sha256: null
+outputs:
+- path: knowledge/findings/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m.yaml
+  sha256: null
+counts:
+  findings_checked: 30
+  passed: 29
+  failed: 1
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 1
+documents:
+- path: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m
+  findings_checked: 30
+  passed: 29
+  failed: 1
+  failed_ids:
+  - f-asmpt-no-evidence-for-ap
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 1
+  notes_en: 'One finding failed: the writer''s assessment that the article offers no evidence is not stated by the quoted
+    line. Basis fixed to study-text where a recorded source is leaned on (Castaneda, hiropon account, film); evidence source
+    set to self where the quote is the article''s own text. Two research links reviewed: one downgraded to same_topic, one
+    (pr-programme-claims) removed as unrelated. Enumerations normalised; core falsifiability fields filled for five hypothesis/mechanism/causal
+    findings.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

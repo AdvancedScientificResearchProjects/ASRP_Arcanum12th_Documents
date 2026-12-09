@@ -1,0 +1,1004 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-hm7-knapp-role
+  claim_en: George Knapp is described as a Las Vegas media contributor at KLAS-TV and a frequent host of the syndicated radio
+    show Coast to Coast AM, known for investigating UFO reports.
+  claim_ru: Джордж Кнапп описан как автор лас-вегасских СМИ на телеканале KLAS-TV и частый ведущий радиошоу Coast to Coast
+    AM, известный расследованиями сообщений об НЛО.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: george-knapp-profile
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:5
+    quote: is a regular contributor to
+    relation: supports
+  - source: george-knapp-profile
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:5
+    quote: working for the television channel
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm7-documentary-source
+  claim_en: The article presents a Discovery Channel documentary in which Knapp tells about the interview with Lazar, his
+    polygraph test and other facts, as the basis for what follows.
+  claim_ru: Статья приводит документальный фильм Discovery Channel, в котором Кнапп рассказывает об интервью с Лазаром, его
+    полиграфе и других фактах, как основу дальнейшего изложения.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: discovery-ufos-down-to-earth
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:9
+    quote: Documentary film from the television channel Discovery Channel
+    relation: supports
+  - source: discovery-ufos-down-to-earth
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:9
+    quote: his polygraph test, and many other important facts
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says the film is presented 'as the basis for what follows'; the text only describes the film in a caption.
+      That role is inferred.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm7-s4-location
+  claim_en: According to Lazar's interview with Knapp, as an experienced nuclear physicist he was directed to the specially
+    protected S-4 facility with several underground levels, located 14 kilometres south of Rancho Paradise near the dried-up
+    Lake Papoose.
+  claim_ru: По интервью Лазара Кнаппу, как опытного физика-ядерщика его направили на особо охраняемый объект S-4 с несколькими
+    подземными уровнями в 14 километрах к югу от Rancho Paradise, возле пересохшего озера Папуз.
+  type: observation
+  polarity: positive
+  scope_en: Retold claim of a single witness; the article does not give a place name for the 14 km start point other than
+    Rancho Paradise.
+  scope_ru: Пересказанное утверждение одного свидетеля.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lazar-claims-interviews-hm7
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:11
+    quote: he was directed to a specially protected facility
+    relation: supports
+  - source: lazar-claims-interviews-hm7
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:11
+    quote: which has several underground levels and is located
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Maps or site records placing S-4 elsewhere; the record is wrong only if the text does not say it.
+  falsifiable_by_ru: Карты или документы, помещающие S-4 в другое место; запись неверна лишь если текста нет.
+  alternatives_en:
+  - Lazar mislocated or misnamed the facility.
+  alternatives_ru:
+  - Лазар ошибся в расположении или названии объекта.
+  assumptions_en:
+  - The article reports its source faithfully; the source was not opened.
+  assumptions_ru:
+  - Статья верно передаёт источник; источник не открывался.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm7-career-path
+  claim_en: Lazar claimed, and continues to claim, that he met Edward Teller at Los Alamos, was recommended by him for work
+    at EG&G, moved to Las Vegas and was taken to Area 51, where a hangar held nine disc-shaped aircraft.
+  claim_ru: Лазар утверждал и продолжает утверждать, что встретил Эдварда Теллера в Лос-Аламосе, тот рекомендовал его в EG&G,
+    он переехал в Лас-Вегас и был доставлен в зону 51, где в ангаре стояло девять дисковидных аппаратов.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lazar-claims-interviews-hm7
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:17
+    quote: claimed, and continues to claim, that he met
+    relation: supports
+  - source: lazar-claims-interviews-hm7
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:17
+    quote: where there were nine disc-shaped
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Employment, Los Alamos or EG&G records contradicting Lazar's account as retold; the record itself is
+    wrong only if the text does not say it.
+  falsifiable_by_ru: Кадровые, лос-аламосские или EG&G-записи, противоречащие рассказу Лазара; запись неверна лишь если текста
+    нет.
+  alternatives_en:
+  - Lazar's career account is inaccurate or embellished.
+  alternatives_ru:
+  - Рассказ Лазара о карьере неточен или приукрашен.
+  assumptions_en:
+  - The article reports its source faithfully; the source was not opened.
+  assumptions_ru:
+  - Статья верно передаёт источник; источник не открывался.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm7-worked-on-one
+  claim_en: Lazar says he worked with one of the discs and took part in experimental flights; the craft had three levels inside
+    and he had no access to the top one.
+  claim_ru: Лазар говорит, что работал с одним из дисков и участвовал в экспериментальных полётах; внутри было три уровня,
+    к верхнему доступа не было.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lazar-claims-interviews-hm7
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:17
+    quote: mentioned that he worked with one of them and participated in
+    relation: supports
+  - source: lazar-claims-interviews-hm7
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:17
+    quote: and he did not have access to the top one
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm7-reverse-engineering-task
+  claim_en: Lazar was tasked with building an antigravity engine by reverse engineering a disc-shaped craft obtained through
+    archaeological excavations.
+  claim_ru: Лазару поручили создать антигравитационный двигатель обратным инжинирингом дисковидного аппарата, полученного
+    в результате археологических раскопок.
+  type: observation
+  polarity: positive
+  scope_en: The 'archaeological excavations' origin is stated by the article in its own voice and is not tied to a quote of
+    Lazar.
+  scope_ru: Происхождение «из раскопок» подано голосом статьи без цитаты Лазара.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lazar-claims-interviews-hm7
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:23
+    quote: was tasked with building an
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm7-element-115-engine
+  claim_en: According to Lazar the disc's engine worked on the decay of element 115, and the craft was made of a metal with
+    properties similar to stainless steel.
+  claim_ru: По Лазару, двигатель диска работал на распаде элемента 115, а аппарат был сделан из металла со свойствами, схожими
+    с нержавеющей сталью.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lazar-claims-interviews-hm7
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:29
+    quote: operated on the
+    relation: supports
+  - source: lazar-claims-interviews-hm7
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:29
+    quote: with physical properties similar to
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: 'None for the record beyond the text: it records Lazar''s claim as retold; the claim itself is untested
+    (the research hub classes it unfalsifiable with public evidence).'
+  falsifiable_by_ru: 'Помимо текста нет: запись фиксирует заявление Лазара в пересказе; само заявление не проверено (исследование
+    хаба считает его непроверяемым публичными данными).'
+  alternatives_en:
+  - Lazar's account is false, mistaken or invented.
+  alternatives_ru:
+  - Рассказ Лазара ложен, ошибочен или выдуман.
+  assumptions_en:
+  - The article reports its source faithfully; the source was not opened.
+  assumptions_ru:
+  - Статья верно передаёт источник; источник не открывался.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm7-element-115-synthesised
+  claim_en: The article says element 115 was synthesised only later, in 2003 at an accelerator, named moscovium in 2015, and
+    currently has only short-lived isotopes.
+  claim_ru: Статья говорит, что элемент 115 был синтезирован лишь позже, в 2003 году на ускорителе, назван московием в 2015
+    году и пока имеет только короткоживущие изотопы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: moscovium-naming-2015
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:35
+    quote: The paradox of the situation is that much later after the statements of
+    relation: supports
+  - source: moscovium-naming-2015
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:35
+    quote: it currently only has
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Records of the 2003 synthesis, the 2015 naming and the known isotopes of moscovium that differ from what
+    the article says.
+  falsifiable_by_ru: Записи о синтезе 2003 года, названии 2015 года и известных изотопах московия, расходящиеся со сказанным
+    в статье.
+  alternatives_en:
+  - The article's dates or names are wrong.
+  alternatives_ru:
+  - Даты или названия в статье неверны.
+  assumptions_en:
+  - The article reports its source faithfully; the source was not opened.
+  assumptions_ru:
+  - Статья верно передаёт источник; источник не открывался.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm7-dubna-experiment
+  claim_en: The article says experiments from 14 July to 10 August 2003 at the Joint Institute for Nuclear Research in Dubna
+    (U-400 cyclotron, DGFRS), in collaboration with Lawrence Livermore National Laboratory, were published in February 2004
+    and led to the discovery of element 115.
+  claim_ru: Статья говорит, что эксперименты с 14 июля по 10 августа 2003 года в ОИЯИ (Дубна, циклотрон У-400, DGFRS) совместно
+    с Ливерморской национальной лабораторией были опубликованы в феврале 2004 года и привели к открытию элемента 115.
+  type: observation
+  polarity: positive
+  scope_en: Paper not cited by title or authors.
+  scope_ru: Статья по названию и авторам не указана.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: dubna-element-115-2003-2004
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:35
+    quote: were published, resulting in the discovery of the
+    relation: supports
+  - source: dubna-element-115-2003-2004
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:35
+    quote: The research was carried out at the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The published 2004 paper showing different dates, apparatus or partner laboratory.
+  falsifiable_by_ru: Опубликованная статья 2004 года с другими датами, установкой или партнёрской лабораторией.
+  alternatives_en:
+  - The article mixes details of several experiments.
+  alternatives_ru:
+  - Статья смешивает детали нескольких экспериментов.
+  assumptions_en:
+  - The article reports its source faithfully; the source was not opened.
+  assumptions_ru:
+  - Статья верно передаёт источник; источник не открывался.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm7-two-claims-confirmed
+  claim_en: 'The article concludes that at least two statements by Lazar have been confirmed: the existence of Area 51 and
+    the existence of element 115.'
+  claim_ru: 'Статья заключает, что подтверждены по меньшей мере два утверждения Лазара: существование зоны 51 и существование
+    элемента 115.'
+  type: review-statement
+  polarity: positive
+  scope_en: Confirms existence of a facility and of an element, not Lazar's claims about the craft, a stable isotope or his
+    own work there.
+  scope_ru: Подтверждает существование объекта и элемента, но не утверждения о аппарате, стабильном изотопе или собственной
+    работе Лазара.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: dubna-element-115-2003-2004
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:35
+    quote: Thus, at least two statements by
+    relation: supports
+  - source: dubna-element-115-2003-2004
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:35
+    quote: have been confirmed
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Independent confirmation or refutation that Area 51 and element 115 exist as the article says; or showing
+    that the Dubna element is not the element Lazar named.
+  falsifiable_by_ru: Независимое подтверждение или опровержение существования зоны 51 и элемента 115, как говорит статья;
+    либо показ, что дубненский элемент не тот, о котором говорил Лазар.
+  alternatives_en:
+  - The two confirmed facts do not confirm Lazar's account of the craft, propulsion or employment.
+  alternatives_ru:
+  - Два подтверждённых факта не подтверждают рассказ Лазара об аппарате, двигателе или работе.
+  assumptions_en:
+  - The article's reading of 'confirmed' is limited to existence of the base and of the element.
+  assumptions_ru:
+  - Прочтение статьёй слова «подтверждены» ограничено существованием базы и элемента.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm7-stable-isotope-gap
+  claim_en: The article reports Lazar's claim that element 115 has a stable isotope, is an orange metal in certain states
+    and powers the craft, while also noting the synthesised element has only short-lived isotopes.
+  claim_ru: Статья приводит утверждение Лазара, что у элемента 115 есть стабильный изотоп, в определённых состояниях он —
+    оранжевый металл и питает аппарат, и сама отмечает, что синтезированный элемент имеет лишь короткоживущие изотопы.
+  type: observation
+  polarity: negative
+  scope_en: The article does not draw the consequence for its own 'confirmed' conclusion.
+  scope_ru: Статья не делает вывода для собственного «подтверждено».
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lazar-claims-interviews-hm7
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:35
+    quote: It has an orange color and is a
+    relation: qualifies
+  - source: moscovium-naming-2015
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:35
+    quote: it currently only has
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm7-craft-interior
+  claim_en: 'Lazar is said to have found three small chairs moulded as part of the structure and, below, an antigravity reactor
+    with an energy source unknown to science at the time: a very heavy stable element with atomic number 115.'
+  claim_ru: 'Лазар, как говорится, обнаружил три маленьких кресла, выполненных как часть конструкции, а ниже — антигравитационный
+    реактор с неизвестным науке на тот момент источником энергии: очень тяжёлым стабильным элементом с атомным номером 115.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lazar-claims-interviews-hm7
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:35
+    quote: three small chairs that were part of the structure, as if they were molded in one form.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm7-gravity-lens
+  claim_en: Lazar says the craft's gravitational generators could bend light around the object so strongly that, standing
+    under it at night, one would see only the starry sky and not the object.
+  claim_ru: Лазар говорит, что гравитационные генераторы аппарата могли так сильно искривлять свет вокруг объекта, что, стоя
+    под ним ночью, был бы виден лишь звёздный небосвод, а не сам объект.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lazar-claims-interviews-hm7
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:41
+    quote: the gravitational generators of the object were capable of creating a strong gravitational distortion
+    relation: supports
+  - source: lazar-claims-interviews-hm7
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:41
+    quote: So strong that light would begin to bend around the object.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm7-not-earthly
+  claim_en: Lazar first thought the discs with US flags were of earthly origin but concluded during his work that humanity
+    at this stage cannot create anything similar, not even individual components.
+  claim_ru: Лазар сначала считал диски с флагами США земными, но в ходе работы пришёл к выводу, что человечество на данном
+    этапе не способно создать ничего подобного, даже отдельных компонентов.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lazar-claims-interviews-hm7
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:47
+    quote: is unable to create anything similar, not even individual components of these devices.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: 'None for the record beyond the text: it records Lazar''s conclusion as retold; the conclusion is untested.'
+  falsifiable_by_ru: 'Помимо текста нет: запись фиксирует вывод Лазара в пересказе; вывод не проверен.'
+  alternatives_en:
+  - The craft was an unknown earthly programme; Lazar's conclusion is mistaken.
+  alternatives_ru:
+  - Аппарат был неизвестной земной программой; вывод Лазара ошибочен.
+  assumptions_en:
+  - The article reports its source faithfully; the source was not opened.
+  assumptions_ru:
+  - Статья верно передаёт источник; источник не открывался.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm7-zeta-contacts-docs
+  claim_en: Lazar says he read documents mentioning millennia-old contacts with inhabitants of the Zeta Reticuli planetary
+    system.
+  claim_ru: Лазар говорит, что читал документы, где упоминаются тысячелетние контакты с жителями планетной системы Дзета Сетки.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lazar-claims-interviews-hm7
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:53
+    quote: he familiarized himself with documents mentioning
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm7-threats-went-public
+  claim_en: Lazar says he hated his job because of intimidation and life threats, took close friends near Area 51 to watch
+    night test flights, was detained by security, and concluded that the only way to save his life was to speak publicly through
+    the media.
+  claim_ru: Лазар говорит, что ненавидел работу из-за запугиваний и угроз жизни, привёл близких друзей к зоне 51 смотреть
+    ночные испытательные полёты, был задержан охраной и решил, что единственный способ спасти жизнь — публично заявить через
+    СМИ.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lazar-claims-interviews-hm7
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:53
+    quote: hated his job due to constant intimidation and life threats
+    relation: supports
+  - source: lazar-claims-interviews-hm7
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:53
+    quote: the only way to save his life was to speak out through the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm7-express-2018
+  claim_en: On 5 December 2018 the Sunday Express published an article the author calls substantial evidence for Lazar's words,
+    with photos of a biometric hand scanner for access to secure facilities; the article admits that in the first interviews
+    there was no evidence for this scanner.
+  claim_ru: 5 декабря 2018 года Sunday Express опубликовала статью, которую автор называет существенным подтверждением слов
+    Лазара, с фото биометрического сканера руки для доступа на охраняемые объекты; статья признаёт, что в первых интервью
+    доказательств этого сканера не было.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: express-hand-scanner-2018
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:58
+    quote: December 5, 2018
+    relation: supports
+  - source: express-hand-scanner-2018
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:58
+    quote: published an article with substantial evidence
+    relation: supports
+  - source: express-hand-scanner-2018
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:58
+    quote: but at that time there was no evidence
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm7-corbell-photo
+  claim_en: Director Jeremy Corbell found a photo of such a scanner from another secret programme of the US government at
+    nearby Nellis Air Force Base.
+  claim_ru: Режиссёр Джереми Корбелл нашёл фото такого сканера из другой секретной программы правительства США на соседней
+    авиабазе Неллис.
+  type: observation
+  polarity: positive
+  scope_en: The scanner photo comes from a different programme, so it is indirect support at best.
+  scope_ru: Фото относится к другой программе, то есть поддержка в лучшем случае косвенная.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: express-hand-scanner-2018
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:58
+    quote: managed to find a photo from another
+    relation: supports
+  - source: express-hand-scanner-2018
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:56
+    quote: '''Area 51 worker''s alien story CONFIRMED'' by shock photo of SECRET hand scanner'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm7-larry-king-2019
+  claim_en: In 2019 Lazar and director Jeremy Corbell gave an interview to Larry King in which they detailed their story and
+    plans.
+  claim_ru: В 2019 году Лазар и режиссёр Джереми Корбелл дали интервью Ларри Кингу, где подробно рассказали свою историю и
+    планы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lazar-corbell-larry-king-2019
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:64
+    quote: in which they detailed their story and plans.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm7-banchenko-podcast
+  claim_en: The article embeds a podcast of Lord Denis Banchenko, an interview with a psychologist about higher and extraterrestrial
+    civilisations, part two.
+  claim_ru: Статья вставляет подкаст Лорда Дениса Банченко — интервью с психологом о высших и внеземных цивилизациях, часть
+    вторая.
+  type: observation
+  polarity: positive
+  scope_en: Pointer only; the discussion's content is not summarised.
+  scope_ru: Только отсылка; содержание беседы не пересказано.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-podcast-extraterrestrial-part-two
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:66
+    quote: Podcast Lord Denis Banchenko
+    relation: supports
+  - source: banchenko-podcast-extraterrestrial-part-two
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:66
+    quote: interview with psychologist
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm7-testimony-reported-not-tested
+  claim_en: The article reports Lazar's account as 'claimed' and 'according to', but then states that two statements 'have
+    been confirmed' and does not test the craft, flight or gravity claims; no evidence for the craft is offered beyond the
+    testimony and the scanner photo.
+  claim_ru: Статья подаёт рассказ Лазара как «утверждал» и «по его словам», но затем заявляет, что два утверждения «подтверждены»,
+    и не проверяет утверждения об аппарате, полётах и гравитации; кроме показаний и фото сканера доказательств аппарата нет.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: Extractor's note anchored to the article's own wording.
+  scope_ru: Примечание составителя, привязанное к формулировкам статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:17
+    quote: claimed, and continues to claim, that he met
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:35
+    quote: have been confirmed
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim asserts what the article does not do (does not test the craft, flight or gravity claims; no evidence beyond
+      testimony and the scanner photo). The quotes show only the words 'claimed' and 'have been confirmed'; the negative is
+      the writer's inference, not stated in the text.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216

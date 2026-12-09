@@ -1,0 +1,37 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0608x
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped
+  sha256: null
+outputs:
+- path: knowledge/findings/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped.yaml
+  sha256: null
+counts:
+  findings_checked: 38
+  passed: 35
+  failed: 3
+  promoted_core: 10
+  sources_added: 0
+  links_removed: 0
+documents:
+- path: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped
+  findings_checked: 38
+  passed: 35
+  failed: 3
+  failed_ids:
+  - f-mummy-lenin-mummy-artifact
+  - f-mummy-memory-preservation-session
+  - f-mummy-societies-studied-magical-tech
+  promoted_core: 10
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Enumerations already quoted words; no sensitive findings. links_research empty: no catalog entry fits. Failed:
+    one quote does not state participation; two claims attributed to the Magical-tradition source though the text is the author''s
+    own assertion. Own-text self findings set to proven (document says it only).'
+notes: Strict default-reject semantic verifier; not the writer of the records.

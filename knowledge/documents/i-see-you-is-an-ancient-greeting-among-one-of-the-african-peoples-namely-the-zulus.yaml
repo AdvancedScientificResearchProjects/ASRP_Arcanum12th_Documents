@@ -1,0 +1,133 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-i-see-you-greeting-zulus
+  path: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus
+  title_en: '"I See You" is an ancient greeting among one of the African peoples, namely the Zulus.'
+  title_ru: «Я вижу тебя» — древнее приветствие одного из африканских народов, а именно зулусов.
+  genre: practice-guide
+  topic: reference-and-misc
+  author_en: Lord Denis Banchenko
+  series: null
+  thesis_en: '"Vision" is the Mage''s perception of the multidimensional energetic plane; it becomes accessible as the assembly
+    point rises (phantom sensations at Anahata, "True Vision" at Ajna via the pineal gland, the "organ of multidimensional
+    vision" encoded in the Egyptian Eye), a knowledge the author traces to Atlantis and Egypt.'
+  thesis_ru: «Видение» — восприятие Магом многомерного энергетического плана; оно становится доступным по мере подъёма точки
+    сборки (фантомные ощущения на Анахате, «Истинное Видение» на Аджне через шишковидную железу, «орган многомерного зрения»,
+    закодированный в египетском Оке), знание, которое автор возводит к Атлантиде и Египту.
+  rests_on:
+  - finding: f-iseeyou-vision-definition
+    relation: supports
+  - finding: f-iseeyou-vision-accessible-above-anahata
+    relation: supports
+  - finding: f-iseeyou-anahata-first-extrasensory-channel
+    relation: supports
+  - finding: f-iseeyou-drivers-are-energy-structures
+    relation: supports
+  - finding: f-iseeyou-true-vision-ajna
+    relation: supports
+  - finding: f-iseeyou-pineal-organ-multidim
+    relation: hypothesis_source
+  - finding: f-iseeyou-eye-of-horus-is-pineal
+    relation: supports
+  - finding: f-iseeyou-atlantis-biogenic
+    relation: supports
+  - finding: f-iseeyou-set-founded-egypt
+    relation: supports
+  - finding: f-iseeyou-seen-twice
+    relation: supports
+  - finding: f-iseeyou-vision-hard-to-describe
+    relation: qualifies
+  - finding: f-iseeyou-ap-position-brain-activity
+    relation: supports
+  source_base_en: A teaching piece from the author's esoteric system. It rests on his own earlier articles, courses and lectures
+    (listed by link, loosely cited), on Wikipedia pages linked as illustrations, and on his own two experiences of "Ajna vision".
+    Several cosmological statements (Mu, Omo, Gaia, Atlantis, SET) are given with no source at all; the physical analogies
+    (electromagnetic spectrum, satellite antenna, brain metabolism) name no study. The text admits the experience is hard
+    to describe. Course prices are in XAU.
+  source_base_ru: Учительская статья из эзотерической системы автора. Опирается на его прежние статьи, курсы и лекции (даны
+    ссылками, цитируются свободно), на ссылки на Википедию как иллюстрации и на два собственных опыта «видения Аджны». Ряд
+    космологических утверждений (Му, Омо, Гайя, Атлантида, СЕТ) даны вовсе без источника; физические аналогии (спектр, спутниковая
+    антенна, метаболизм мозга) не называют исследований. Текст признаёт, что опыт трудно описать. Цены курсов указаны в XAU.
+  shielding_en: The author says the vision is "incredibly difficult to describe", which puts the experience beyond ordinary
+    comparison; no test is offered.
+  shielding_ru: Автор говорит, что видение «невероятно трудно описать», что выводит опыт за пределы обычного сопоставления;
+    проверки не предлагается.
+  links_internal:
+  - document: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment
+    relation: cites
+    note_en: Linked for the concept of the Gaia and artifacts.
+    note_ru: Приведена ссылкой для понятий Гайи и артефактов.
+    evidence: content.en.md:41
+  - document: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-
+    relation: cites
+    note_en: Linked together with the artifacts fragment.
+    note_ru: Приведена ссылкой вместе с фрагментом об артефактах.
+    evidence: content.en.md:43
+  - document: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes
+    relation: cites
+    note_en: One of three "Castes" articles linked.
+    note_ru: Одна из трёх ссылок на статьи о «Кастах».
+    evidence: content.en.md:73
+  - document: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi
+    relation: cites
+    note_en: Linked as a course fragment.
+    note_ru: Приведена как фрагмент курса.
+    evidence: content.en.md:83
+  - document: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir
+    relation: cites
+    note_en: Linked as a course fragment.
+    note_ru: Приведена как фрагмент курса.
+    evidence: content.en.md:85
+  - document: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate
+    relation: cites
+    note_en: Linked as a course fragment.
+    note_ru: Приведена как фрагмент курса.
+    evidence: content.en.md:87
+  - document: documents/what-is-cocoon-the-art-of-dreaming-first-gate
+    relation: related
+    note_en: This article uses the "Cocoon" and assembly point that the Cocoon article explains; not linked by name.
+    note_ru: Статья использует «Кокон» и точку сборки, которые объясняет статья о Коконе; по имени не названа.
+    evidence: thematic
+  - document: documents/the-society-of-magi-a-fragment-of-the-artifacts-course
+    relation: cites
+    note_en: Linked ("Socium Magov").
+    note_ru: Приведена ссылкой («Социум Магов»).
+    evidence: content.en.md:221
+  links_research:
+  - target: hyperbolic-daat-crystal:p-5-centre-to-assembly-point
+    relation: same_topic
+    strength: thematic
+    note_en: Both discuss raising the assembly point through the Anahata centre; this article is a teaching, the study tests
+      a device hypothesis. No textual link.
+    note_ru: Обе говорят о подъёме точки сборки через центр Анахата; эта статья — учение, исследование проверяет гипотезу
+      об устройстве. Текстовой связи нет.
+  links_other_hubs:
+  - target: 'course: The Art of Dreaming - The First Gates'
+    relation: promotes
+    note_en: Duration and price given.
+    note_ru: Указаны срок и цена.
+  - target: 'course: Artifacts | Amulets'
+    relation: promotes
+    note_en: Duration and price given.
+    note_ru: Указаны срок и цена.
+  - target: 'course: Basics of Extrasensory Perception'
+    relation: mentions
+    note_en: Past event with reviews.
+    note_ru: Прошедшее событие с отзывами.
+  open_questions_en:
+  - The block presented as a Wikipedia citation on the Zulus (line 11) and the "Pacificida (Mu)" page (line 27) were not compared
+    with the pages; check that they say what the article attributes to them.
+  - What would count as a test of "True Vision" or of the assembly point position?
+  - The Russian text may differ in places; not compared in full.
+  open_questions_ru:
+  - Блок, оформленный как цитата из Википедии о зулусах (строка 11), и страница «Pacificida (Mu)» (строка 27) не сверены со
+    страницами; нужно проверить, что они говорят то, что им приписывает статья.
+  - Что считать проверкой «Истинного Видения» или положения точки сборки?
+  - Русский текст может местами отличаться; полностью не сверялся.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505

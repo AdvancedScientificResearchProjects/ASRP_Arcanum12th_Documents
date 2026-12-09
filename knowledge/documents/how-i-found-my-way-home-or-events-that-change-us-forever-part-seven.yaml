@@ -1,0 +1,137 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  title_en: How I found my way home or events that change us forever - part seven
+  title_ru: Как я нашёл дорогу домой, или События, которые меняют нас навсегда — часть седьмая
+  genre: memoir
+  topic: memoir-and-reflections
+  author_en: null
+  series:
+    id: how-i-found-my-way-home
+    part: 7
+    of: 10
+  thesis_en: Retelling Bob Lazar's account of working on a disc-shaped craft at S-4 near Area 51 (element 115, gravity generators,
+    threats, going public), the article argues that at least two of his statements, Area 51 and element 115, have been confirmed.
+  thesis_ru: Пересказывая рассказ Боба Лазара о работе над дисковидным аппаратом на S-4 возле зоны 51 (элемент 115, гравитационные
+    генераторы, угрозы, выход к СМИ), статья утверждает, что как минимум два его утверждения — о зоне 51 и об элементе 115
+    — подтверждены.
+  rests_on:
+  - finding: f-hm7-two-claims-confirmed
+    relation: supports
+  - finding: f-hm7-element-115-synthesised
+    relation: supports
+  - finding: f-hm7-dubna-experiment
+    relation: supports
+  - finding: f-hm7-element-115-engine
+    relation: hypothesis_source
+  - finding: f-hm7-career-path
+    relation: supports
+  - finding: f-hm7-s4-location
+    relation: supports
+  - finding: f-hm7-not-earthly
+    relation: hypothesis_source
+  - finding: f-hm7-express-2018
+    relation: supports
+  - finding: f-hm7-stable-isotope-gap
+    relation: qualifies
+  source_base_en: 'The whole article retells one person''s testimony (Lazar) taken from embedded videos and interviews, with
+    the narrator''s own commentary; no quotation of Lazar is given. External support is offered in two places: the 2003-2004
+    Dubna synthesis of element 115 (institute and dates named, paper not cited) and a 2018 newspaper article about a hand-scanner
+    photo. The article itself notes that element 115 is known only with short-lived isotopes, which does not match Lazar''s
+    stable isotope, and the scanner photo comes from a different programme. No first-person experience of the author appears
+    in this part.'
+  source_base_ru: 'Вся статья пересказывает показания одного человека (Лазара) по встроенным видео и интервью с собственными
+    комментариями рассказчика; цитат Лазара нет. Внешняя поддержка дана в двух местах: синтез элемента 115 в Дубне в 2003–2004
+    годах (институт и даты названы, статья не указана) и газетная статья 2018 года о фото сканера руки. Сама статья отмечает,
+    что у элемента 115 известны лишь короткоживущие изотопы, что не совпадает со стабильным изотопом Лазара, а фото сканера
+    относится к другой программе. Личного опыта автора в этой части нет.'
+  links_internal:
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five
+    relation: expands
+    note_en: Part five invokes Lazar's craft as identical to the object the author saw; part seven supplies Lazar's story.
+    evidence: thematic
+    note_ru: Часть пять приводит аппарат Лазара как идентичный объекту, который видел автор; часть семь излагает рассказ Лазара.
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine
+    relation: continues
+    note_en: Part nine continues the Lazar thread and notes that Lazar mentions a disc obtained through archaeological excavations,
+      as here.
+    evidence: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:3
+    note_ru: Часть девять продолжает линию Лазара и отмечает, что Лазар упоминает диск, полученный при археологических раскопках,
+      как и здесь.
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six
+    relation: part_of_series
+    note_en: Previous part of the series (navigation list at the end of part seven).
+    evidence: content.en.md:75
+    note_ru: Предыдущая часть цикла (список навигации в конце части семь).
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight
+    relation: part_of_series
+    note_en: Next part of the series.
+    evidence: content.en.md:79
+    note_ru: Следующая часть цикла.
+  links_research:
+  - target: uap-reverse-engineering:t-main
+    relation: same_topic
+    strength: thematic
+    finding: f-hm7-two-claims-confirmed
+    note_en: The hub study has archive tracks on Lazar and on Dubna/Element 115; the article retells the same story but does
+      not name the study.
+    note_ru: В исследовании есть архивные треки по Лазару и по Дубне/элементу 115; статья пересказывает ту же историю, но
+      исследование не называет.
+  - target: uap-reverse-engineering:p-archives-record-not-validate
+    relation: same_topic
+    strength: thematic
+    finding: f-hm7-two-claims-confirmed
+    note_en: The study says its archive tracks record claims without validating them; the article reports Lazar's claims and
+      calls two of them confirmed. Same subject; no direct contradiction (downgraded from disputed_by).
+    note_ru: Исследование говорит, что архивные треки фиксируют заявления без проверки; статья излагает заявления Лазара и
+      считает два из них подтверждёнными. Та же тема, прямого противоречия нет (понижено с disputed_by).
+  - target: uap-reverse-engineering:f-dubna-element115-refs-no-antigravity-observed
+    relation: same_topic
+    strength: thematic
+    finding: f-hm7-element-115-synthesised
+    note_en: The study finds only standard superheavy-decay signatures for element 115 and no anti-gravity entry; the article
+      does not name the study (downgraded from qualifies/direct).
+    note_ru: Исследование находит для элемента 115 только обычные признаки распада сверхтяжёлых ядер и никаких антигравитационных
+      записей; статья исследование не называет (понижено с qualifies/direct).
+  - target: uap-reverse-engineering:f-lazar-chernobrov-core-lazar-unfalsifiable-with-public-evidence
+    relation: same_topic
+    strength: thematic
+    finding: f-hm7-element-115-engine
+    note_en: The study classes the craft, stable isotope and gravity-wave propulsion as unfalsifiable with public evidence;
+      the article reports them as Lazar's claims and does not name the study (downgraded from disputed_by).
+    note_ru: Исследование относит аппарат, стабильный изотоп и гравитационно-волновую тягу к непроверяемому публичными данными;
+      статья излагает их как заявления Лазара и исследование не называет (понижено с disputed_by).
+  links_other_hubs:
+  - target: 'person: Bob (Robert Scott) Lazar; director Jeremy Corbell'
+    relation: mentions
+    note_en: The article's subject; public figures.
+    note_ru: Предмет статьи; публичные лица.
+  - target: 'podcast: Lord Denis Banchenko, interview on extraterrestrial civilisations, part two'
+    relation: mentions
+    note_en: Embedded in the article.
+    note_ru: Встроен в статью.
+  shielding_en: null
+  shielding_ru: null
+  open_questions_en:
+  - Which interview carries each claim (Knapp, Rogan, 'Lazar Tape', King)?
+  - Which paper is the 'Dubna 2004' publication, and does it say anything about the claims attributed to Lazar? (the hub study
+    reads it from the abstract only)
+  - The article calls 'the existence of Area 51' confirmed; Lazar's claims were about S-4 and the craft. Which claim does
+    the 2018 scanner photo support?
+  - Part five calls the craft 'identical' to the author's sighting; this part only reports Lazar's claims.
+  id: d-how-i-found-my-way-home-part-seven
+  path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+  open_questions_ru:
+  - Какое интервью (Кнапп, Роган, «Lazar Tape», Кинг) содержит какое утверждение?
+  - Какая статья — публикация «Дубна 2004» и говорит ли она что-нибудь об утверждениях Лазара? (исследование хаба читало только
+    аннотацию)
+  - Статья называет подтверждённым «существование зоны 51», тогда как утверждения Лазара касались S-4 и аппарата. Какое утверждение
+    подтверждает фото сканера 2018 года?
+  - Часть пять называет аппарат «идентичным» увиденному автором; эта часть лишь излагает заявления Лазара.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] document id d-how-i-found-my-way-home-or-events-that-change-us-forever-p → d-how-i-found-my-way-home-part-seven
+      (unique, at most 60 characters after d-).'

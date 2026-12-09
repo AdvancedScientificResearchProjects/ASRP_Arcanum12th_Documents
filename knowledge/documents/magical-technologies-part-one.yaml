@@ -1,0 +1,130 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-magical-technologies-part-one
+  path: documents/magical-technologies-part-one
+  title_en: Magical technologies - part one
+  title_ru: Магические технологии - часть первая
+  author_en: null
+  genre: hypothesis-essay
+  topic: magic-and-artifacts
+  series:
+    id: magical-technologies
+    part: 1
+    of: null
+  thesis_en: Influencing people's consciousness at a distance by radiating recorded psycho-emotional states through broadcast
+    towers is, the author says, a real 'Magical technology' that he met in childhood in a Kazakh district with a TV tower,
+    that science-fiction and a few scientists describe, and whose ancestor was the ancient 'Helm of Ra' (Reading Machine of
+    the Atlanteans) for direct recording of knowledge and control of the masses; sceptics are told to verify by watching the
+    attached videos.
+  thesis_ru: 'Воздействие на сознание людей на расстоянии путём излучения записанных психоэмоциональных состояний через вещательные
+    башни, по словам автора, — реальная «магическая технология»: он столкнулся с ней в детстве в казахстанском районе с телебашней,
+    её описывают фантастика и некоторые учёные, а её предком был древний «шлем Ра» (читающая машина атлантов) для прямой записи
+    знаний и управления массами; сомневающимся предлагается проверить по приложенным видео.'
+  rests_on:
+  - finding: f-magtech-district-as-polygon
+    relation: supports
+  - finding: f-magtech-tower-linked-to-behaviour
+    relation: supports
+  - finding: f-magtech-reverse-process-influence
+    relation: supports
+  - finding: f-magtech-mechanism-record-and-broadcast
+    relation: supports
+  - finding: f-magtech-human-ir-100-watt
+    relation: supports
+  - finding: f-magtech-smirnov-known-for-mind-control
+    relation: supports
+  - finding: f-magtech-smirnov-no-law-against-influence
+    relation: supports
+  - finding: f-magtech-reading-machine-helm-of-ra
+    relation: supports
+  - finding: f-magtech-helm-direct-recording-purpose
+    relation: supports
+  - finding: f-magtech-helm-mass-control-danger
+    relation: supports
+  - finding: f-magtech-invitation-to-verify
+    relation: supports
+  - finding: f-magtech-disbelievers-brainwashed
+    relation: qualifies
+  source_base_en: The article rests on the author's own childhood experience in a Soviet district with a TV tower (personal-experience,
+    no data), on an unnamed teaching about ancient super-advanced civilizations and the Helm of Ra (E0 tradition, only Efremov's
+    novel and a spin textbook page are named beside it), on a TV programme episode and two videos about academician Smirnov
+    that were not opened, on the film and novel 'The Inhabited Island' as an analogy, and on about a dozen Wikipedia pages
+    (Gordon programme, Smirnov, Ornaldo, Efremov, Neuralink, MK-Ultra, Barchenko, Gurdjieff). The retold history of MK-Ultra
+    and the biographies are cited and checkable; the central claims (the district as a testing ground, broadcast of recorded
+    states, the ancient helm and its storage bars) have no source, no data and no named measurement.
+  source_base_ru: Статья опирается на личный опыт автора из детства в советском районе с телебашней (личный опыт, без данных),
+    на безымянное учение о сверхвысокоразвитых цивилизациях прошлого и шлеме Ра (традиция, E0; рядом названы лишь роман Ефремова
+    и учебная страница о спине электрона), на выпуск телепередачи и два видео об академике Смирнове, которые не открывались,
+    на фильм и повесть «Обитаемый остров» как аналогию и на около дюжины страниц Википедии (передача Гордона, Смирнов, Орнальдо,
+    Ефремов, Neuralink, МК-Ультра, Барченко, Гурджиев). Пересказ истории МК-Ультра и биографии подкреплены ссылками и проверяемы;
+    центральные утверждения (район как полигон, трансляция записанных состояний, древний шлем и его бруски памяти) без источника,
+    данных и названных измерений.
+  shielding_en: Doubting readers are told to watch the attached videos and read to the end, and those who do not understand
+    are described as people with washed brains living in pens, which puts disbelief itself down to the influence the article
+    describes.
+  shielding_ru: Сомневающимся предлагается посмотреть приложенные видео и дочитать до конца, а не понимающих описывают как
+    людей с промытыми мозгами в загонах, то есть само неверие относится на счёт описываемого воздействия.
+  links_internal:
+  - document: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice
+    relation: part_of_series
+    note_en: Its line 20 says it continues the series about 'Magical Technologies' that this article opens.
+    note_ru: В его строке 20 сказано, что он продолжает серию о «магических технологиях», которую открывает эта статья.
+    evidence: thematic
+  - document: documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens
+    relation: related
+    note_en: 'Same theme: influence of Soviet television and broadcasting on the minds of citizens, treated there as a ''spell''.'
+    note_ru: 'Та же тема: воздействие советского телевидения и вещания на сознание граждан, там названное «заклинанием».'
+    evidence: thematic
+  - document: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids
+    relation: related
+    note_en: Same named technology (Neuralink) described there as an invasive neurointerface; this article compares it with
+      the Helm of Ra.
+    note_ru: Та же названная технология (Neuralink), описанная там как инвазивный нейроинтерфейс; здесь её сравнивают со шлемом
+      Ра.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'media: Gordon programme ''Physical fields of a person'' (NTV)'
+    relation: cites
+    note_en: Episode named at line 91 and embedded as the main video to watch.
+    note_ru: Выпуск назван в строке 91 и приведён как главное видео к просмотру.
+  - target: 'media: film ''The Inhabited Island'' (2009) and the Strugatsky novella'
+    relation: cites
+    note_en: Used as the analogy for the broadcast-tower technology (lines 55-69, 113-127).
+    note_ru: Использованы как аналогия технологии вещательных башен (строки 55-69, 113-127).
+  - target: 'media: article ''New methods in teaching'' by the author (Facebook)'
+    relation: cites
+    note_en: Linked at line 19 as the earlier article about an event in the Tonkurush district.
+    note_ru: Приведена в строке 19 как прежняя статья о событии в районе Тонкуруш.
+  - target: 'media: documentaries ''Riddles of the Century - Psychotronic Weapon'' (Zvezda) and ''Hitler, Stalin and Gurdjieff''
+      (Rossiya)'
+    relation: mentions
+    note_en: Embedded in captions at lines 171 and 257.
+    note_ru: Приведены в подписях в строках 171 и 257.
+  open_questions_en:
+  - Which book, teacher or school stands behind the Helm of Ra, the Reading Machine of the Atlanteans and the spin-recorded
+    bars, if any beyond the author's own teaching?
+  - Which exact episode, guests and statements of the Gordon programme and which Smirnov videos carry the claims on radiation
+    and influence; the article does not separate the guests' words from its own?
+  - Is there any measurement, document or witness for the Tonkurush district being a testing ground and for its tower equipment?
+  - Does the Wikipedia page on Gurdjieff or the film support the statement that Stalin and Hitler were his pupils?
+  - The article retells genealogical links of the scientist Smirnov (not recorded here as personal and family data); a human
+    should decide whether any belongs in the record.
+  - The article exists only in Russian (the English text in index.md is a machine translation); this record quotes content.ru.md.
+  open_questions_ru:
+  - Какая книга, учитель или школа стоит за шлемом Ра, читающей машиной атлантов и брусками со спиновой записью, если есть
+    что-то помимо учения самого автора?
+  - Какой именно выпуск, гости и высказывания передачи Гордона и какие видео о Смирнове несут утверждения об излучении и воздействии;
+    статья не отделяет слова гостей от собственных?
+  - Есть ли измерение, документ или свидетель того, что район Тонкуруш был полигоном и что на его телебашне стояло такое оборудование?
+  - Подтверждает ли страница Википедии о Гурджиеве или фильм, что Сталин и Гитлер были его учениками?
+  - Статья пересказывает родственные связи учёного Смирнова (здесь не записаны как личные и семейные данные); человек должен
+    решить, нужно ли что-то из этого в записи.
+  - Статья есть только на русском (английский текст в index.md — машинный перевод); эта запись цитирует content.ru.md.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506

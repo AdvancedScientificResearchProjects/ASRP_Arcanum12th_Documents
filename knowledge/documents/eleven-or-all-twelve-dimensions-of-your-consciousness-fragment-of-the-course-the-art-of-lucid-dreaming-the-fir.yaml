@@ -1,0 +1,133 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-eleven-or-all-twelve-dimensions-of-your-consciousness
+  path: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir
+  title_en: Eleven or all twelve dimensions of your consciousness—fragment of the course 'The Art of Lucid Dreaming—The First
+    Gate'
+  title_ru: Одиннадцать или всё двенадцать измерений Вашего сознания—фрагмент курса «Искусство сновиденья—первые врата»
+  genre: course-fragment
+  topic: dreaming-and-consciousness
+  author_en: Lord Denis Banchenko (as printed in the closing credit)
+  series: null
+  thesis_en: A lecture of the lucid-dreaming course presents the pineal gland as the organ of 'multidimensional perception'
+    whose calcification, caused by fluoride, mercury and other toxins, is said to block lucid dreaming and 'extrasensory abilities',
+    and teaches avoiding the toxins, detoxing with algae, cilantro and cocoa, and decalcifying with negative air ions (the
+    Chizhevsky chandelier); the opening 'eleven dimensions' of the Blue Brain model is a mathematical term for a model that,
+    the article itself says, does not describe a real brain.
+  thesis_ru: Лекция курса об осознанных сновидениях представляет эпифиз как орган «многомерного восприятия», кальцификация
+    которого из-за фторида, ртути и других токсинов, как утверждается, блокирует осознанные сновидения и «экстрасенсорные
+    способности»; лекция учит избегать токсинов, делать детокс водорослями, кинзой и какао и декальцинировать железу отрицательными
+    аэроионами (люстра Чижевского); вводные «одиннадцать измерений» модели Blue Brain — математический термин для модели,
+    которая, по словам самой статьи, не описывает реальный мозг.
+  rests_on:
+  - finding: f-lucid-dim-dimension-is-math-term
+    relation: qualifies
+  - finding: f-lucid-dim-model-not-real-brain
+    relation: qualifies
+  - finding: f-lucid-dim-fluoride-accumulates-pineal
+    relation: supports
+  - finding: f-lucid-dim-pineal-free-blood-access
+    relation: supports
+  - finding: f-lucid-dim-calcification-blocks-lucid-dreaming
+    relation: supports
+  - finding: f-lucid-dim-mercury-main-toxin
+    relation: supports
+  - finding: f-lucid-dim-fluoride-toothpaste-calcifies
+    relation: supports
+  - finding: f-lucid-dim-decalcification-needs-ion-charge
+    relation: hypothesis_source
+  - finding: f-lucid-dim-chandelier-decalcifies-pineal
+    relation: hypothesis_source
+  - finding: f-lucid-dim-mercury-removal-algae
+    relation: supports
+  - finding: f-lucid-dim-cilantro-cocoa-detox
+    relation: supports
+  source_base_en: 'The article is a teaching lecture that braids three layers. Outside science is cited explicitly and can
+    be located: the Blue Brain paper (DOI), the Surrey pineal-fluoride paper (PMID/DOI), the Timmermann DMT EEG paper and
+    the Szabo hypoxia paper (title and authors in captions), the 1997 ''Radio'' pieces and a Polish book for the chandelier.
+    Most physiology, chemistry and history is Wikipedia-level summary with links. The central teaching (calcification blocks
+    lucid dreaming; avoid fluoride, mercury, vaccines; detox with algae, cilantro, cocoa; decalcify with air ions) is the
+    lecturer''s own voice and cites no study that links pineal calcification to lucid dreaming, so it stays at E0. The article
+    partly limits itself: the Blue Brain structures are a model, fluoride effects on pineal function are still under research,
+    and pineal interactions are understudied.'
+  source_base_ru: 'Статья — обучающая лекция, сплетающая три слоя. Внешняя наука процитирована явно и находима: работа Blue
+    Brain (DOI), работа Суррейского университета о фториде в эпифизе (PMID/DOI), ЭЭГ-исследование DMT Timmermann и работа
+    Szabo о гипоксии (название и авторы в подписях), материалы журнала «Радио» 1997 года и польская книга для люстры. Большая
+    часть физиологии, химии и истории — пересказ уровня Википедии со ссылками. Центральное наставление (кальцификация блокирует
+    осознанные сновидения; избегать фторида, ртути, вакцин; детокс водорослями, кинзой, какао; декальцинация воздушными ионами)
+    — собственный голос лектора и не цитирует ни одного исследования, связывающего кальцификацию эпифиза с осознанными сновидениями,
+    поэтому остаётся на E0. Статья отчасти ограничивает себя: структуры Blue Brain — модель, влияние фторида на функцию эпифиза
+    ещё изучается, взаимодействия эпифиза малоизучены.'
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate
+    relation: cites
+    note_en: The article refers to this piece for its account of the blood-brain barrier.
+    evidence: content.en.md:113
+    note_ru: Статья отсылает к этому материалу за рассказом о гематоэнцефалическом барьере.
+  - document: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi
+    relation: cites
+    note_en: Cites the first lecture of the first cycle of the same course, 'What are dreams', dated 16 May 2020; the corner
+      has a similarly titled document.
+    evidence: content.en.md:307
+    note_ru: Цитирует первую лекцию первого цикла того же курса «Что такое сны» от 16 мая 2020 года.
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one
+    relation: cites
+    note_en: Linked for the author's account of how pictograms appear in fields (the melatonin pictogram).
+    evidence: content.en.md:397
+    note_ru: Дана ссылка на рассказ автора о том, как пиктограммы появляются на полях (пиктограмма мелатонина).
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two
+    relation: cites
+    note_en: Second linked part of the same series (the link label repeats 'part one').
+    evidence: content.en.md:399
+    note_ru: Вторая ссылка на часть той же серии (подпись ссылки повторяет «часть первая»).
+  - document: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm
+    relation: related
+    note_en: Another course fragment on the autonomic nervous system and control of the body; this article covers the same
+      subject in its opening part.
+    evidence: thematic
+    note_ru: Другой фрагмент курса о вегетативной нервной системе и управлении телом; тема пересекается с вводной частью этой
+      статьи.
+  - document: documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens
+    relation: related
+    note_en: Mentions the pineal gland in connection with a substance acting on it.
+    evidence: thematic
+    note_ru: Упоминает эпифиз в связи с веществом, действующим на него.
+  links_research: []
+  links_other_hubs:
+  - target: 'course: The Art of Lucid Dreaming - The First Gate (Facebook event)'
+    relation: part_of
+    note_en: The article is the final lecture of the fourth cycle, 'Epiphysis reanimation'.
+    note_ru: Курс «Искусство осознанных сновидений — первые врата» (событие в Facebook), завершающая лекция четвёртого цикла
+      «Реанимация эпифиза».
+  - target: 'external: Blue Brain Project / Frontiers in Computational Neuroscience paper (DOI 10.3389/fncom.2017.00048)'
+    relation: cites
+    note_en: Used as an opener on 'dimensions'.
+    note_ru: Использована как зачин о «измерениях».
+  open_questions_en:
+  - The title promises twelve dimensions of consciousness, but the text never explains the twelfth or links the mathematical
+    'dimensions' to consciousness; a human should check the RU text and the course.
+  - Is there any study that links pineal calcification to lucid dreaming or to 'extrasensory abilities'? None is cited.
+  - The Timmermann paper is called a Nature paper in the text, while the link points to Scientific Reports; the later run
+    that fetches full texts should confirm.
+  - Health advice (dental amalgam removal, vaccines, fluoride, detox, cancer drug) is sensitive; a human should decide how
+    the corner may state it outside.
+  origin: agent:2026-12-09:run-arcanum12th-documents-0303
+  author_ru: Лорд Денис Банченко (как напечатано в заключительной подписи)
+  open_questions_ru:
+  - Название обещает двенадцать измерений сознания, но текст не объясняет двенадцатое и не связывает математические «измерения»
+    с сознанием; человеку стоит проверить RU-текст и курс.
+  - Есть ли исследование, связывающее кальцификацию эпифиза с осознанными сновидениями или «экстрасенсорными способностями»?
+    Ни одного не приведено.
+  - Работа Timmermann названа в тексте статьёй из Nature, а ссылка ведёт на Scientific Reports; поздний запуск с загрузкой
+    полных текстов должен подтвердить.
+  - Медицинские советы (удаление амальгамы, вакцины, фторид, детокс, препарат против рака) чувствительны; человек должен решить,
+    как уголок может говорить об этом наружу.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] links_other_hubs relation ''fragment_of'' → ''part_of'' (closed list) for target ''course: The Art
+      of Lucid Dreaming - The First Gate (Facebook event)''.'

@@ -1,0 +1,1131 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-hm9-vimana-terminology
+  claim_en: The article says 'Vimana' is the ancient name for what is now called progressive aerospace transport (PAT), from
+    Sanskrit, and that Lazar mentioned at least one disc-shaped craft obtained from archaeological excavations, a very ancient
+    artifact.
+  claim_ru: Статья говорит, что «вимана» — древнее название того, что теперь называют прогрессивным аэрокосмическим транспортом
+    (ПАТ), от санскрита, и что Лазар упоминал хотя бы один дисковидный аппарат, полученный из археологических раскопок, —
+    очень древний артефакт.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:3
+    quote: were called in ancient times, precisely the same as that
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:3
+    quote: this name came from Sanskrit
+    relation: supports
+  - source: lazar-claims-interviews
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:3
+    quote: mentions that at least one of the
+    relation: supports
+  - source: lazar-claims-interviews
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:3
+    quote: and essentially is a very ancient
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Merges two statements by different voices and sources: the author''s own naming/etymology claim (Vimanas = PAT,
+      from Sanskrit) and his reading of what Lazar mentions about a craft from excavations; the quotes tagged to Lazar are
+      the author''s paraphrase, and the first claim is the author''s own assertion, not a source retelling.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-received-bracelet
+  claim_en: The author says that during his 'scientific research period', at a relatively closed educational institution called
+    the Tradition, right after returning from London to Russia and meeting a mentor, he was given a device called a Genetic
+    Bracelet.
+  claim_ru: Автор говорит, что в «научный период», обучаясь в относительно закрытом учебном заведении, называемом Традицией,
+    сразу после возвращения из Лондона в Россию и встречи с наставником, получил устройство под названием «Генетический браслет».
+  type: personal-account
+  polarity: positive
+  scope_en: No dates, institution name or people named; the mentor is not identified.
+  scope_ru: Ни дат, ни названия учреждения, ни имён; наставник не назван.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:9
+    quote: and meeting one of my mentors and teachers there, I was provided with a device called a
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:9
+    quote: relatively closed educational institutions
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:9
+    quote: referred to among the
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-bracelet-description
+  claim_en: The bracelet is described as a very sophisticated high-tech device with a high-density silicon-based information
+    store.
+  claim_ru: Браслет описан как очень сложное высокотехнологичное устройство с высокоплотным накопителем информации на основе
+    кремния.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:9
+    quote: It contains a high-density information storage based on silicon.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-stored-sequences
+  claim_en: The bracelet stored genetic sequences apparently obtained by sequencing the genome of representatives of other
+    highly developed civilisations.
+  claim_ru: Браслет хранил генетические последовательности, по-видимому полученные секвенированием генома представителей других
+    высокоразвитых цивилизаций.
+  type: personal-account
+  polarity: positive
+  scope_en: The author says how the sequences were obtained is unknown to him.
+  scope_ru: Автор говорит, что как последовательности были получены, ему неизвестно.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:9
+    quote: apparently obtained after
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-origin-unknown
+  claim_en: 'The author says he does not know how the sequences came into the possession of the Tradition''s scientific collective
+    and can only speculate: by analogy with mammoths frozen in Antarctic ice and archaeological finds, possibly from crashed
+    ships whose material was preserved.'
+  claim_ru: 'Автор говорит, что не знает, как последовательности попали в распоряжение научного коллектива Традиции, и лишь
+    предполагает: по аналогии с мамонтами во льдах Антарктики и археологическими находками, возможно, из разбившихся кораблей
+    с сохранившимся материалом.'
+  type: hypothesis
+  polarity: negative
+  scope_en: 'Self-limiting: explicitly speculation.'
+  scope_ru: 'Самоограничение: прямо названо предположением.'
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:9
+    quote: is truly unknown to me
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:9
+    quote: I can only speculate that
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:9
+    quote: genetic material obtained from the discovery of mammoths frozen in the Antarctic ice and other animals
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:9
+    quote: Perhaps as a result of the crash of their ships
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A documented provenance of the sequences showing a terrestrial or ordinary origin, or sequencing showing
+    they match known terrestrial organisms.
+  falsifiable_by_ru: Документированное происхождение последовательностей, показывающее земное или обычное, либо секвенирование,
+    показывающее совпадение с известными земными организмами.
+  alternatives_en:
+  - The sequences are of terrestrial organisms or are fabricated.
+  - The description is a story and no sequences were stored.
+  alternatives_ru:
+  - Последовательности принадлежат земным организмам или сфабрикованы.
+  - Описание — рассказ, и никаких последовательностей не хранилось.
+  assumptions_en:
+  - The sequences exist on the bracelet as the author was told.
+  - The crash-and-excavation analogy is only the author's speculation.
+  assumptions_ru:
+  - Последовательности есть на браслете, как автору говорили.
+  - Аналогия с крушениями и раскопками — лишь предположение автора.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-encryption-access
+  claim_en: The sequences were stored in an encrypted database with access for only a few employees, using a key so long that,
+    as the author understood, even a quantum computer would need enormous time to break it.
+  claim_ru: Последовательности хранились в зашифрованной базе с доступом лишь у нескольких сотрудников, с ключом столь длинным,
+    что, как понял автор, даже квантовому компьютеру взлом потребовал бы огромного времени.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:9
+    quote: even on a quantum computer, breaking it would take an enormous amount of time
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:9
+    quote: as far as I know, in encrypted form
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-worn-continuously
+  claim_en: The bracelets were worn continuously day and night on the left wrist so that the wearer's blood near the skin
+    constantly contacted the device's technological part, described as transferring epigenetic information.
+  claim_ru: Браслеты носили непрерывно днём и ночью на левом запястье, чтобы кровь носителя близ кожи постоянно контактировала
+    с технологической частью устройства, описанной как передающая эпигенетическую информацию.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:9
+    quote: were worn continuously, day and night, in such a way that the
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:9
+    quote: constantly made contact with the technological part of the device for transferring epigenetic information
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-zeta-sequence
+  claim_en: One of the sequences on the bracelet, the author says, belonged to a representative of the Zeta Reticuli civilisation,
+    the one Bob Lazar tells about; at the time the author knew nothing about Lazar and found this very funny.
+  claim_ru: Одна из последовательностей на браслете, по словам автора, принадлежала представителю цивилизации Дзета Сетки
+    — той, о которой рассказывает Боб Лазар; тогда автор о Лазаре ничего не знал и счёл это очень смешным.
+  type: personal-account
+  polarity: positive
+  scope_en: How the author knew whose sequence it was is not stated.
+  scope_ru: Откуда автор знал, чья это последовательность, не сказано.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:15
+    quote: belonged, precisely, to a representative of the
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:21
+    quote: and I found it very funny
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-epigenetic-activation
+  claim_en: The Tradition's main concept, as the author understood it, was that the device epigenetically activates any inherited
+    sequences of ancient highly developed civilisations, however minimal, and that an activated sequence would allow direct
+    control of a Vimana and above all its navigation computer.
+  claim_ru: Главная идея сообщества Традиции, как понял автор, состояла в том, что устройство эпигенетически активирует любые
+    унаследованные от древних высокоразвитых цивилизаций последовательности, пусть и минимальные, а активированная последовательность
+    позволит напрямую управлять вимана и прежде всего её навигационным компьютером.
+  type: mechanism
+  polarity: positive
+  scope_en: Hedged 'if I understood correctly'; single-source recollection.
+  scope_ru: С оговоркой «если я правильно понял»; воспоминание одного источника.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: the-tradition-unnamed
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:21
+    quote: The device worked in such a way that if there were any
+    relation: supports
+  - source: the-tradition-unnamed
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:21
+    quote: The main concept of the scientific community
+    relation: supports
+  - source: the-tradition-unnamed
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:21
+    quote: the activated
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A genetic or epigenetic study of bracelet wearers showing no activation or expression change of any inherited
+    sequence, or documentation that no such device or sequence database exists.
+  falsifiable_by_ru: Генетическое или эпигенетическое исследование носителей браслета, не показывающее ни активации, ни изменения
+    экспрессии унаследованных последовательностей, либо документ, что такого устройства или базы последовательностей не существует.
+  alternatives_en:
+  - The 'Tradition' concept is a narrative or training story with no biological mechanism.
+  - Sensations reported by wearers are suggestion or contact effects, not epigenetic activation.
+  alternatives_ru:
+  - Концепция «Традиции» — повествование или учебная легенда без биологического механизма.
+  - Ощущения носителей — внушение или эффект контакта, а не эпигенетическая активация.
+  assumptions_en:
+  - The author understood the Tradition's concept correctly.
+  - The device and sequences exist as described.
+  assumptions_ru:
+  - Автор верно понял концепцию Традиции.
+  - Устройство и последовательности существуют так, как описано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-navigation-computer-definition
+  claim_en: 'A navigation (astro-navigation) computer is defined as a device within the Vimana that performs the mathematical
+    calculations needed for navigating through hyperspace: destination, route and number of hyperspace jumps.'
+  claim_ru: 'Навигационный (астро-навигационный) компьютер определён как устройство внутри вимана, выполняющее расчёты для
+    навигации через гиперпространство: пункт назначения, маршрут и число гиперпрыжков.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: navigation-computer-quotation
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:23
+    quote: which performs meticulous mathematical calculations necessary for navigating through
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-no-vimana-control
+  claim_en: The author says that despite excavations and crashes, the scientific community and closed government agencies
+    of the USA, USSR, Russia and China were unable to fully control the craft, and that carriers of the bracelets did not
+    know why they needed it without a Vimana.
+  claim_ru: Автор говорит, что, несмотря на раскопки и крушения, научное сообщество и закрытые государственные структуры США,
+    СССР, России и Китая не смогли полностью управлять аппаратами, а носители браслетов не понимали, зачем он им без вимана.
+  type: personal-account
+  polarity: positive
+  scope_en: No source for what the agencies could or could not do.
+  scope_ru: Источника сведений о возможностях ведомств нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:29
+    quote: were unable to fully control them
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:29
+    quote: But it was still completely unclear to all of us, the carriers of
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Merges two separate statements: that scientists and agencies of several states could not fully control the craft,
+      and that the bracelet carriers did not understand why they needed it; the first is an unsourced assertion the evidence
+      labels with a catch-all source while the second is first-person.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-psychokinetic-control
+  claim_en: The author says Vimanas and their navigation computer are controlled through the integration of the humanoid nervous
+    system and the ship, that is psychokinetically, which became possible after full activation of the epigenome.
+  claim_ru: Автор говорит, что виманы и их навигационный компьютер управляются через интеграцию нервной системы гуманоида
+    и корабля, то есть психокинетически, что стало возможным после полной активации эпигенома.
+  type: mechanism
+  polarity: positive
+  scope_en: '''As it turned out'' / ''as I understood it''; no data, device or test.'
+  scope_ru: «Как выяснилось» / «как я понял»; ни данных, ни устройства, ни испытания.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: the-tradition-unnamed
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:29
+    quote: integration of the humanoid nervous system and the ship
+    relation: supports
+  - source: the-tradition-unnamed
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:29
+    quote: This became possible after the full
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A reproducible demonstration that no psychokinetic or nervous-system coupling to any craft exists, or
+    documented tests of wearers failing to control any device; the claim is untested as stated.
+  falsifiable_by_ru: Воспроизводимая демонстрация отсутствия психокинетической или нервной связи с любым аппаратом, либо документированные
+    испытания носителей, не управляющих никаким устройством; как сформулировано, утверждение не проверялось.
+  alternatives_en:
+  - No such craft exists in this form.
+  - Reports of psychokinesis reflect expectancy or fiction (the article's own films).
+  alternatives_ru:
+  - Подобных аппаратов в таком виде нет.
+  - Сообщения о психокинезе отражают ожидания или вымысел (фильмы, о которых говорит статья).
+  assumptions_en:
+  - Psychokinesis exists.
+  - Vimanas exist and use a navigation computer coupled to nervous tissue.
+  assumptions_ru:
+  - Психокинез существует.
+  - Виманы существуют и используют навигационный компьютер, связанный с нервной тканью.
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Inferred link: the text says access to the navigation computer became possible after full epigenome activation,
+      and separately that craft are controlled by integrating the nervous system with the ship; the claim fuses them into
+      ''control psychokinetically became possible after activation'', which line 29 does not state.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-wore-it-a-year
+  claim_en: The author says he ate, slept, lived and worked with the bracelet for about a year; it did not cause him discomfort
+    but he always felt it working, while many others who wore similar bracelets took them off, and all agreed on the sensations.
+  claim_ru: Автор говорит, что около года ел, спал, жил и работал с браслетом; дискомфорта он не вызывал, но работу автор
+    ощущал всегда, тогда как многие другие носители подобных браслетов снимали их; все сходились в ощущениях.
+  type: personal-account
+  polarity: positive
+  scope_en: Sensations not described; no measurements; other wearers not named or counted.
+  scope_ru: Ощущения не описаны; измерений нет; другие носители не названы и не посчитаны.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:29
+    quote: With this bracelet, I ate, slept, lived, and worked for about a year.
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:29
+    quote: Everyone I spoke to who had similar bracelets at some point always agreed on the sensations.
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:29
+    quote: It didn't cause me discomfort, but I always felt its operation.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-camouflage
+  claim_en: The bracelet was camouflaged with a rubber casing as an ordinary flash-drive bracelet, so it raised no questions
+    from others, including family members.
+  claim_ru: Браслет был замаскирован резиновым чехлом под обычный браслет для флешек, поэтому не вызывал вопросов у окружающих,
+    в том числе у членов семьи.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:29
+    quote: well camouflaged with a rubber casing as a regular bracelet for carrying flash drives
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-own-interest-psychic
+  claim_en: The author says the alien-sequence aspect interested him least personally; he was focused on human psychic abilities.
+  claim_ru: Автор говорит, что инопланетная последовательность интересовала его меньше всего; он был сосредоточен на психических
+    способностях человека.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:29
+    quote: interested me the least personally, and I was focused on
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-closed-market
+  claim_en: The author says the anomalous aerial phenomenon is not a secret to initiated people and agencies of various countries,
+    who are well informed about the technologies and actively trade them in a closed market where value is expressed not even
+    in money.
+  claim_ru: 'Автор говорит, что аномальный воздушный феномен не секрет для посвящённых и ведомств разных стран: они хорошо
+    информированы о технологиях и активно ими торгуют на закрытом рынке, где стоимость выражена не только в деньгах.'
+  type: observation
+  polarity: positive
+  scope_en: No source, market, party or transaction is named.
+  scope_ru: Источник, рынок, стороны и сделки не названы.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: literature-implicit-hm9
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:29
+    quote: is not a secret
+    relation: supports
+  - source: literature-implicit-hm9
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:29
+    quote: in this market, the value of certain technologies is expressed not even in monetary terms
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-couldnt-link-stories
+  claim_en: The author says that for a long time he could not tie the stories of the series into a coherent picture, until
+    two films came out.
+  claim_ru: Автор говорит, что долго не мог связать истории цикла в цельную картину, пока не вышли два фильма.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:33
+    quote: For a long time, I couldn't tie together all the stories described in this series of articles into a coherent picture.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-district9-plot
+  claim_en: 'The article retells the plot of ''District 9'': a protagonist exposed to a black liquid from an alien cylinder
+    develops a mutated alien arm and gains the ability to control the aliens'' weapon systems.'
+  claim_ru: 'Статья пересказывает сюжет «Района 9»: герой, облитый чёрной жидкостью из инопланетного цилиндра, получает мутировавшую
+    инопланетную руку и способность управлять оружейными системами пришельцев.'
+  type: observation
+  polarity: positive
+  scope_en: Fictional film; used as a parallel to the genetic-bracelet idea.
+  scope_ru: Художественный фильм; используется как параллель идее генетического браслета.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: district-9-film
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:33
+    quote: This eventually leads to Wikus gaining the ability to control the alien weapons systems.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-taken-plot
+  claim_en: The article says the miniseries 'Taken' (Sci-Fi Channel, 2-13 December 2002, script by Leslie Bohem) shows US
+    forces failing to launch a crashed disc craft, establishing that it is controlled psychokinetically and searching for
+    people with a very specific genome.
+  claim_ru: Статья говорит, что в мини-сериале «Захваченные» (Sci-Fi Channel, 2–13 декабря 2002, сценарий Лесли Бохема) военные
+    США безуспешно пытаются запустить разбившийся дисковидный аппарат, устанавливают психокинетическое управление и ищут людей
+    с особым геномом.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: taken-miniseries-2002
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:37
+    quote: the script was written by
+    relation: supports
+  - source: taken-miniseries-2002
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:37
+    quote: Ultimately, they establish the fact that the craft is controlled
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-fiction-near-truth
+  claim_en: 'The article states that such a state of affairs is ''not far from the truth'' and that we do not know where in
+    the DNA of certain individuals the sequences are present: either from genetic experiments by other civilisations or because
+    humanity descends from earlier advanced civilisations that made flying saucers found in excavations.'
+  claim_ru: 'Статья утверждает, что такое положение дел «недалеко от истины» и что неизвестно, где в ДНК отдельных людей есть
+    эти последовательности: либо из-за генетических экспериментов других цивилизаций, либо потому, что человечество происходит
+    от прежних высокоразвитых цивилизаций, создавших летающие тарелки, найденные при раскопках.'
+  type: hypothesis
+  polarity: positive
+  scope_en: 'Self-limiting phrase: ''we genuinely do not know''.'
+  scope_ru: 'Самоограничение: «мы действительно не знаем».'
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:43
+    quote: In fact, such a state of affairs is not far from the truth, we genuinely do not know where in
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:43
+    quote: genetic experiments conducted by representatives of other highly developed civilizations
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:43
+    quote: humanity being descendants of previous highly developed civilizations
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Sequencing showing no non-human or unexplained advanced-civilisation sequences in the DNA of any person,
+    or evidence that the two films' plots come from screenwriters' invention without any real source.
+  falsifiable_by_ru: Секвенирование, не показывающее в ДНК ни одного человека нечеловеческих или необъяснимых последовательностей
+    передовых цивилизаций, либо свидетельство, что сюжеты двух фильмов — выдумка сценаристов без реального источника.
+  alternatives_en:
+  - The films are fiction and resemble the author's account by coincidence or by shared popular tropes.
+  - The author's account was shaped by the films.
+  alternatives_ru:
+  - Фильмы — вымысел и совпадают с рассказом автора случайно или из-за общих популярных мотивов.
+  - Рассказ автора сложился под влиянием фильмов.
+  assumptions_en:
+  - The Bezrukov remark about Hollywood applies to these films.
+  - Sequences exist in human DNA as the article suggests.
+  assumptions_ru:
+  - Замечание Безрукова о Голливуде относится к этим фильмам.
+  - Последовательности в ДНК человека существуют, как предполагает статья.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-bezrukov-hollywood
+  claim_en: Citing an interview with Andrey Bezrukov, a retired Russian foreign-intelligence colonel who lived in the USA,
+    the article says Hollywood has long stopped being a dream factory and is a venture company adapting quite real stories
+    or the likely real development of future events.
+  claim_ru: Ссылаясь на интервью Андрея Безрукова, полковника СВР в отставке, жившего в США, статья говорит, что Голливуд
+    давно перестал быть фабрикой грёз и стал венчурной компанией, адаптирующей вполне реальные истории или вероятное реальное
+    развитие событий.
+  type: observation
+  polarity: positive
+  scope_en: Interview not identified; the statement is the article's retelling.
+  scope_ru: Интервью не названо; утверждение — пересказ статьи.
+  tier: core
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bezrukov-interview
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:43
+    quote: have long ceased to be a factory of dreams in the classical sense of the term.
+    relation: supports
+  - source: bezrukov-interview
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:43
+    quote: is a venture company that adapts quite real stories, or the probable real development of future events in certain
+      situations
+    relation: supports
+  - source: bezrukov-interview
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:43
+    quote: It has long ceased to be solely the fantasy of screenwriters.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-term-discrepancy
+  claim_en: 'Terminology differs between parts: part nine uses ''Anomalous Aerial Threat Phenomenon (AATP)'' and ''progressive
+    aerospace transport (PAT)'', whereas part four attributes the term ''Anomalous Air Phenomenon (AVF)'' and PAT to a US
+    Defense Department statement.'
+  claim_ru: 'Терминология различается между частями: часть девятая использует «Anomalous Aerial Threat Phenomenon (AATP)»
+    и «прогрессивный аэрокосмический транспорт (ПАТ)», а часть четвёртая приписывает термины «аномальный воздушный феномен
+    (АВФ)» и ПАТ заявлению Минобороны США.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Cross-article note; the second quote is in this part, the part-four wording is at documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:66.
+  scope_ru: Межстатейное замечание; формулировка части четвёртой — в content.ru.md:66 той части.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:29
+    quote: Anomalous Aerial Threat Phenomenon
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:3
+    quote: progressive aerospace transport PAT
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The inconsistency is between two different articles (part four, not quoted here) and the quotes show only the terms
+      used in part nine; an internal-inconsistency must quote both contradicting places in this piece. Cross-article comparison
+      is inferred, not stated.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm9-author-credit
+  claim_en: The article credits the photograph of its author as Lord Banchenko Denis Yurievich.
+  claim_ru: Статья указывает автором фотографии автора статьи Лорда Банченко Дениса Юрьевича.
+  type: observation
+  polarity: positive
+  scope_en: Author named only in an image credit.
+  scope_ru: Автор назван только в подписи к фото.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:62
+    quote: Photo of the author of this article
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216

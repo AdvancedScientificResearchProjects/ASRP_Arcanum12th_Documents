@@ -1,0 +1,89 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-lm-studio-local-llm-guide-2026
+  path: documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026
+  title_en: 'How to Run LLMs Locally with LM Studio: Complete Guide 2026'
+  title_ru: 'Как запускать LLM локально с LM Studio: полное руководство 2026'
+  genre: practice-guide
+  topic: ai-and-software
+  thesis_en: LM Studio is a polished, free desktop tool with OpenAI-compatible API and a headless mode that deserves a place
+    in a fully local, corporation-independent AI stack, next to Ollama and Open WebUI; the guide teaches installation, CLI
+    and API use and compares alternatives. The article is declared a draft.
+  thesis_ru: LM Studio — отполированный бесплатный настольный инструмент с OpenAI-совместимым API и headless-режимом, достойный
+    места в полностью локальном ИИ-стеке без зависимости от корпораций рядом с Ollama и Open WebUI; руководство учит установке,
+    CLI и API и сравнивает альтернативы. Статья объявлена черновиком.
+  rests_on:
+  - finding: f-lms-goal-local-stack
+    relation: supports
+  - finding: f-lms-cloud-vs-local
+    relation: supports
+  - finding: f-lms-definition
+    relation: supports
+  - finding: f-lms-llmster-daemon
+    relation: supports
+  - finding: f-lms-openai-compatible-api
+    relation: supports
+  - finding: f-lms-offline-by-default
+    relation: supports
+  - finding: f-lms-gpu-offload-nvidia
+    relation: supports
+  - finding: f-lms-quant-near-fp16
+    relation: supports
+  - finding: f-lms-verdict
+    relation: supports
+  - finding: f-lms-series-draft
+    relation: qualifies
+  source_base_en: A practitioner's guide. It rests on the author's own use and testing (no numbers), on vendor documentation
+    and an NVIDIA blog (URLs given in References, not opened here), and on competitor repositories. The performance table
+    and the 'user reports' behind it are unsourced, the model name 'Gemini 2-27B' is probably a slip, and the text contradicts
+    itself on a 27B speed and on enterprise features. Comparison cells and licence statements carry no per-cell source.
+  source_base_ru: Практическое руководство. Опирается на собственное использование и тестирование автора (без чисел), документацию
+    вендора и блог NVIDIA (URL в списке, здесь не открывались) и репозитории конкурентов. Таблица скоростей и «отчёты пользователей»
+    без источника, название «Gemini 2-27B», вероятно, оговорка, текст противоречит себе в скорости 27B и в корпоративных функциях.
+    У ячеек сравнения и лицензий нет отдельных источников.
+  author_en: Mykhailo Kapustin (as printed in the text, line 9)
+  series:
+    id: local-llm-path-to-independence
+    part: 1
+    of: null
+  links_internal:
+  - document: documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026
+    relation: repeats_idea
+    note_en: Near-identical English article with different markup; same slug family (index 102 vs 103).
+    evidence: thematic
+    note_ru: Почти идентичная английская статья с другой разметкой; то же семейство slug (индексы 102 и 103).
+  links_research: []
+  links_other_hubs:
+  - target: 'media/series article: 10 Lessons from My LM Studio Journey'
+    relation: mentions
+    note_en: Named at line 460; not located.
+    note_ru: Названа в строке 460; не найдена.
+  - target: 'external tools: Ollama, Open WebUI, LMDeploy, llama.cpp, Apple MLX, Hugging Face'
+    relation: mentions
+    note_en: Named as alternatives and components.
+    note_ru: Названы как альтернативы и компоненты.
+  shielding_en: null
+  shielding_ru: null
+  open_questions_en:
+  - Is 'Gemini 2-27B' meant to be an open-weight model (probably Gemma 2 27B)? Check against the NVIDIA blog.
+  - Do the printed lms commands, SDK calls and 'llmster' daemon match the current LM Studio release (v0.4+)?
+  - Which 'user reports' and NVIDIA benchmarks stand behind the throughput table?
+  - Which of the two 27B speeds (8-12 or 12-15 tokens/s) is right, and on what quantisation?
+  - Are RBAC and audit logs available now or only planned?
+  - Is the claim about free internal use of the proprietary app consistent with the actual licence terms (route to owner)?
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+  open_questions_ru:
+  - Имеется ли в виду под «Gemini 2-27B» открытая модель (вероятно, Gemma 2 27B)? Сверить с блогом NVIDIA.
+  - Соответствуют ли напечатанные команды lms, вызовы SDK и демон «llmster» текущему релизу LM Studio (v0.4+)?
+  - Какие «user reports» и бенчмарки NVIDIA стоят за таблицей пропускной способности?
+  - Какая из двух скоростей для 27B (8-12 или 12-15 токенов/с) верна и при какой квантизации?
+  - RBAC и журналы аудита доступны сейчас или только планируются?
+  - Согласуется ли утверждение о свободном внутреннем использовании проприетарного приложения с реальными условиями лицензии
+    (передать владельцу)?
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    mechanical: pass
+  as_of: '2026-12-09'

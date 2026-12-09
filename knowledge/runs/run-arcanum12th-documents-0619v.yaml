@@ -1,0 +1,77 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0619v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/the-society-of-magi-a-fragment-of-the-artifacts-course
+  sha256: null
+- path: documents/the-voice-ai-agent-that-doesnt-own-the-call
+  sha256: null
+- path: documents/time-as-medicine-prospective-asrp-research-in-biomedicine
+  sha256: null
+outputs:
+- path: knowledge/findings/the-society-of-magi-a-fragment-of-the-artifacts-course.yaml
+  sha256: null
+- path: knowledge/findings/the-voice-ai-agent-that-doesnt-own-the-call.yaml
+  sha256: null
+- path: knowledge/findings/time-as-medicine-prospective-asrp-research-in-biomedicine.yaml
+  sha256: null
+counts:
+  findings_checked: 101
+  passed: 96
+  failed: 5
+  promoted_core: 29
+  sources_added: 0
+  links_removed: 0
+documents:
+- path: documents/the-society-of-magi-a-fragment-of-the-artifacts-course
+  findings_checked: 27
+  passed: 22
+  failed: 5
+  failed_ids:
+  - f-magi-society-mages-different-beings
+  - f-magi-society-satori-practice-association
+  - f-magi-society-samadhi-near-coma
+  - f-magi-society-body-of-light-instead-of-body
+  - f-magi-society-itigelov-case-in-scientific-literature
+  promoted_core: 7
+  sources_added: 0
+  links_removed: 0
+  notes_en: Teaching text with no data; 5 findings failed (inference beyond the quote, wrong attribution to Wikipedia glosses,
+    two merged claims). 7 core promoted with normative falsifiability. All links_internal targets exist and the evidence lines
+    name them; links_research is empty. Thesis rewritten to drop the failed 'different beings' idea. English file is truncated
+    at line 48; several findings quote the Russian file.
+- path: documents/the-voice-ai-agent-that-doesnt-own-the-call
+  findings_checked: 46
+  passed: 46
+  failed: 0
+  failed_ids: []
+  promoted_core: 12
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'All findings quote the article verbatim and state the claim in context. Normalised: ''n/a'' shared_authors to
+    ''yes'', own-text findings that lean on recorded sources (production-platform, real-call-analysis, self-test-framework,
+    series parts) converted to study-text, the self-contradiction finding retyped internal-inconsistency/negative. 12 core
+    promoted with falsifiability, alternatives and assumptions. links_internal targets exist and line 9 names them; links_research
+    empty (no research link holds). The thesis rests on unmeasured practice lessons; core claims about quality drop and hallucination
+    have no metrics.'
+- path: documents/time-as-medicine-prospective-asrp-research-in-biomedicine
+  findings_checked: 28
+  passed: 28
+  failed: 0
+  failed_ids: []
+  promoted_core: 10
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'All 28 findings quote the article and state the claim in context; none failed. Normalised: own-text findings
+    leaning on recorded sources converted to study-text, asrp_affiliated set to ''yes'', the speed-of-time concession retyped
+    from null-result to epistemic-stance. 10 core promoted (all in rests_on) with falsifiability, alternatives and assumptions.
+    Links: the two links_internal were downgraded to related (the contradiction link names neither article; the memoir link
+    shares only the named author Kozyrev); five links_research were downgraded to same_topic because the article names no
+    hub study and date order for hypothesis_source is not shown; none removed. Source asrp-hyperbolic-field-tech is a probable,
+    unconfirmed match to hyperbolic-platform. Radioactive agents are mentioned in the text (legal/safety for owner).'
+notes: Strict default-reject semantic verifier; not the writer of the records.

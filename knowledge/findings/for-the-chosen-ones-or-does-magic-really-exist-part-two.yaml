@@ -1,0 +1,1530 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-chosen2-two-frequent-questions
+  claim_en: The author says that in his practice of communicating with people, teaching and writing, the two most frequent
+    questions are the one answered in part one and "does Magic really exist?".
+  claim_ru: 'Автор говорит, что в его практике общения, преподавания и авторской работы чаще всего задают два вопроса: тот,
+    на который отвечает первая часть, и «существует ли Магия на самом деле?».'
+  type: personal-account
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:3
+    quote: наиболее частыми и интересными являются два вопроса
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-people-ask-if-invented
+  claim_en: Many people he has worked with, not deeply immersed in esotericism, periodically ask whether it is all invented.
+  claim_ru: Многие люди, с которыми он работал и которые не сильно погружены в эзотерику, периодически спрашивают, не выдумка
+    ли всё это.
+  type: personal-account
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:5
+    quote: Переодически задаются вопросом, не выдумка ли это всё
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-world-surrounded-by-magic
+  claim_en: 'Core claim: the world is surrounded on all sides by Magic, so doubt about its existence is surprising.'
+  claim_ru: 'Основное утверждение: мир окружён Магией со всех сторон, поэтому сомнения в её существовании удивительны.'
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:7
+    quote: в мире окружённом со всех сторон
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The record is wrong if the article does not say, in its own voice, that the world is surrounded by Magic
+    and that doubt about it surprises the author.
+  falsifiable_by_ru: Запись неверна, если статья не говорит от своего лица, что мир окружён Магией, а сомнения в ней удивляют
+    автора.
+  alternatives_en:
+  - The author uses 'Magic' as a broad label for everyday phenomena, so the statement may be a definition rather than a claim.
+  alternatives_ru:
+  - Автор использует «Магию» как широкую метку для повседневных явлений, поэтому утверждение может быть определением, а не
+    тезисом.
+  assumptions_en:
+  - The reader shares the author's definition of Magic (line 111).
+  assumptions_ru:
+  - Читатель принимает определение Магии автора (строка 111).
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-electricity-analogy
+  claim_en: 'Core analogy: 99 percent of people, even those professionally connected with it, have no idea what electricity
+    is, yet no one doubts it exists; people see only its derivatives (light, lightning). The author says nobody has a real
+    understanding of the phenomenon. No data behind the figure.'
+  claim_ru: 'Основная аналогия: 99 процентов людей, даже профессионально связанных с электричеством, не знают, что это такое,
+    но никто не сомневается в его существовании; видны лишь его производные (свет, молния). Автор говорит, что реального понимания
+    нет ни у кого. Цифра ничем не подтверждена.'
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:11
+    quote: 99% людей понятия не имеют, что такое электричество
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim merges statements from lines 9 and 11 (nobody doubts electricity exists; people see only its derivatives);
+      the quote at line 11 states only that 99% of people do not know what electricity is.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-author-electronics-background
+  claim_en: The author says he speaks as a person who for a long time worked directly with electronics, electricity and power
+    engineering in the official academic sense.
+  claim_ru: Автор говорит, что высказывается как человек, долгое время непосредственно связанный с электроникой, электричеством
+    и энергетикой в официальном академическом понимании.
+  type: personal-account
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:11
+    quote: Это я говорю, как человек который долгое время имел непосредственное отношение к электронике и электричеству
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-magic-seen-only-through-derivatives
+  claim_en: 'Core claim: nobody has ever observed Magic directly, with rare exceptions; what is seen are its derivatives:
+    predictions, effects on situations, people, relations, weather and other biological objects, telepathy, clairvoyance and,
+    rarely, telekinesis.'
+  claim_ru: 'Основное утверждение: напрямую Магию никто не наблюдал, за редким исключением; видны лишь производные: предсказания,
+    воздействия на ситуации, людей, отношения, погоду и другие биологические объекты, телепатия, ясновидение, редко телекинез.'
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:13
+    quote: никто никогда не наблюдал
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The record is wrong if the article says Magic has been observed directly; it says no one has, with rare
+    exceptions.
+  falsifiable_by_ru: Запись неверна, если статья говорит, что Магию наблюдали напрямую; она говорит, что никто, за редкими
+    исключениями.
+  alternatives_en:
+  - The listed 'derivatives' (predictions, effects on people, weather) may have ordinary explanations; the article does not
+    discuss them.
+  alternatives_ru:
+  - Перечисленные «производные» (предсказания, воздействие на людей, погоду) могут иметь обычные объяснения; статья их не
+    обсуждает.
+  assumptions_en:
+  - That the listed effects occur and are attributable to Magic is assumed, not shown.
+  assumptions_ru:
+  - Что перечисленные эффекты происходят и связаны с Магией, принято как данность, не показано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-experience-does-not-change-belief
+  claim_en: None of these derivative phenomena has ever changed people's belief in Magic; the author calls it a paradox and
+    says most people reach no moment of insight.
+  claim_ru: Ничто из этих производных явлений ещё не повлияло на веру людей в Магию; автор называет это парадоксом и говорит,
+    что у большинства не наступает момента инсайта.
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:19
+    quote: Но ничего из этого никогда ещё не повлияло на веру
+    relation: supports
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:23
+    quote: Но тем не менее у большинства не наступает момент инсайта и просветления
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-magic-is-not-about-belief
+  claim_en: 'Epistemic stance: Magic has nothing to do with questions of belief at all. Disbelief of non-believers is treated
+    as no argument against it.'
+  claim_ru: 'Эпистемическая позиция: Магия вообще не имеет отношения к вопросам веры. Неверие неверящих не считается доводом
+    против неё.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:31
+    quote: Магия*** не имеет никакого отношения к вопросам веры в принципе
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote states that Magic has nothing to do with belief; the second sentence of the claim (disbelief treated
+      as no argument against it) is an inference not stated in the text.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-tarot-is-precise-technology
+  claim_en: 'Core teaching: the Tarot system has a definite technology and is a very precise science; the accuracy of tarologists''
+    forecasts only looks incomprehensible or like a game of probabilities. No accuracy figure is given.'
+  claim_ru: 'Основное учение: у системы Таро есть определённая технология, и это очень точная наука; точность прогнозов Тарологов
+    лишь кажется непостижимой или игрой в вероятности. Показателей точности нет.'
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:35
+    quote: у системы Таро есть определённая технология, и это очень точнаянаука
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The record is wrong if the caption does not say that Tarot has a definite technology and is a very precise
+    science; no accuracy figure exists to test the claim itself.
+  falsifiable_by_ru: Запись неверна, если подпись не говорит, что у Таро есть определённая технология и это очень точная наука;
+    цифр точности нет, сам тезис проверить нечем.
+  alternatives_en:
+  - Accurate-looking forecasts may come from vague wording or chance; the article does not address this.
+  alternatives_ru:
+  - Точные на вид прогнозы могут объясняться расплывчатыми формулировками или случаем; статья этого не рассматривает.
+  assumptions_en:
+  - Forecasts of tarologists are accurate; no data is shown.
+  assumptions_ru:
+  - Прогнозы тарологов точны; данных не показано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-radio-waves-analogy
+  claim_en: 'Core analogy: nobody doubts radio waves though no one has seen or touched them directly, so the objection "I
+    cannot touch Magic" is not valid.'
+  claim_ru: 'Основная аналогия: никто не сомневается в радиоволнах, хотя никто не видел и не трогал их напрямую, поэтому довод
+    «Магию нельзя потрогать» несостоятелен.'
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:37
+    quote: никто не сомневается в существовании
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The record is wrong if the article does not use radio waves as an argument against the objection 'I cannot
+    touch Magic'.
+  falsifiable_by_ru: Запись неверна, если статья не использует радиоволны как довод против возражения «Магию нельзя потрогать».
+  alternatives_en:
+  - Radio waves are measurable by instruments and Magic, as the article says, is not; the analogy may fail on that point.
+  alternatives_ru:
+  - Радиоволны измеряются приборами, а Магия, как говорит статья, нет; аналогия может не работать именно здесь.
+  assumptions_en:
+  - That untouchability is the only reason people doubt Magic.
+  assumptions_ru:
+  - Что недоступность для прикосновения — единственная причина сомнений в Магии.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-tarot-reading-examples-listed
+  claim_en: As examples of a tarologist's work the article lists 35 dated posts "Work with tarot" from 20 October 2019 to
+    6 May 2021. It shows no content of the posts, no forecast and no check of any outcome.
+  claim_ru: В качестве примеров работы Таролога статья перечисляет 35 датированных постов «Работа с таро» с 20 октября 2019
+    по 6 мая 2021. Содержание постов, прогнозы и проверка исходов не показаны.
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tarot-readings-posts
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:37
+    quote: Ниже по ссылкам можно найти примеры работы
+    relation: supports
+  - source: tarot-readings-posts
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:39
+    quote: Работа с таро от 20 октября 2019 года
+    relation: supports
+  - source: tarot-readings-posts
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:107
+    quote: Работа с таро от 06 мая 2021 года
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-magic-definition
+  claim_en: 'Core definition (the author''s own): Magic is a complex of natural sciences studying the abilities of individual
+    or collective consciousness, of biological, field and other forms of existence, to influence objective reality, including
+    other consciousnesses, and the mechanisms of their interaction, especially perception and awareness.'
+  claim_ru: 'Основное определение (авторское): Магия — комплекс естественных наук, изучающий возможности индивидуального или
+    коллективного сознания биологических, полевых и иных форм существования влиять на объективную реальность, включая другие
+    сознания, и механизмы их взаимодействия, особенно акты восприятия и осознания.'
+  type: definition
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:111
+    quote: Магия**—это комплекс наук естествознания изучающий возможности и способности индивидуального или коллективного
+      сознания
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The record is wrong if line 111 does not define Magic as the author does; as a definition it is not testable
+    by data.
+  falsifiable_by_ru: Запись неверна, если строка 111 не определяет Магию так, как сказано; как определение она не проверяется
+    данными.
+  alternatives_en:
+  - Other usages treat Magic as ritual practice or belief, not as a complex of natural sciences.
+  alternatives_ru:
+  - Другие употребления понимают Магию как ритуальную практику или веру, а не как комплекс естественных наук.
+  assumptions_en:
+  - That consciousness can influence objective reality, which the definition presupposes.
+  assumptions_ru:
+  - Что сознание может влиять на объективную реальность, что определение предполагает.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-people-meet-radio-and-magic-daily
+  claim_en: Every day the same people meet phenomena and objects directly connected both with radio waves and with Magic.
+  claim_ru: Ежедневно эти люди сталкиваются с явлениями и объектами, непосредственно связанными и с радиоволнами, и с Магией.
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:109
+    quote: Ежедневно эти люди сталкиваются с явлениями и объектами непосредственно связанными
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-schumann-synchronises-brains
+  claim_en: The article says the Schumann resonance is a radio wave that synchronises the work of the brain of biological
+    beings across the whole planet. Named only; no source cited.
+  claim_ru: Статья говорит, что резонанс Шумана — радиоволна, синхронизирующая работу мозга биологических существ на всей
+    планете. Только назван; источник не указан.
+  type: causal
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: theoretical
+  evidence:
+  - source: schumann-resonance
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:115
+    quote: резонанс ***Шумана*** радиоволна которая синхронизирует работу головного мозга
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-spectrum-mostly-not-touchable
+  claim_en: Most of the electromagnetic spectrum cannot be touched or seen; we see only the part for which we have sense organs
+    (the optical range).
+  claim_ru: Большую часть электромагнитного спектра нельзя ни потрогать, ни увидеть; мы видим лишь часть, для которой есть
+    органы восприятия (оптический диапазон).
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:119
+    quote: большую часть электромагнитного спектра тоже нельзя потрогать
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-belief-rests-on-scientists-books
+  claim_en: 'The author says all belief rests on a number of scientists (more developed people with more structured consciousness)
+    writing Books, teaching others and creating production, research and instruments, which finally give the masses a finished
+    product: education, structured knowledge and ready devices.'
+  claim_ru: 'Автор говорит, что вся вера основана на том, что некоторое число учёных (более развитых людей с более структурированным
+    сознанием) написали книги, обучили других и создали производство, исследования и приборы, выдав массам готовый продукт:
+    образование, структурированное знание и готовые устройства.'
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:119
+    quote: вся вера основана на том, что некоторое количество учёных
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-chernobyl-fishermen-story
+  claim_en: 'Retold from a documentary the author recalls: at the time of the Chernobyl accident fishermen tens of kilometres
+    away saw the fire, and on returning home their skin was charred and they did not understand why. Film not named.'
+  claim_ru: 'Пересказ документального фильма, который автор вспоминает: во время аварии на ЧАЭС рыбаки в десятках километров
+    увидели пожар, а вернувшись домой, обнаружили обугленную кожу и не понимали причины. Фильм не назван.'
+  type: observation
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: chernobyl-documentary
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:121
+    quote: в момент аварии за десятки километров рыбаки увидели пожар
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-unlearned-reject-new-fear-lower-castes
+  claim_en: 'Epistemic stance: disbelief is explained by the attitude of the uneducated in any field, who reject the new because
+    the unknown is frightening; fear mostly rules the lower Castes. Doubt is thus put down to ignorance and fear, not to lack
+    of evidence.'
+  claim_ru: 'Эпистемическая позиция: неверие объясняется отношением людей, не знающих область, которые отвергают новое, потому
+    что неизвестное страшно; в нижних кастах в основном правит страх. Сомнение относится к невежеству и страху, а не к недостатку
+    доказательств.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:123
+    quote: в нижних Кастах правит страх в основном
+    relation: supports
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:123
+    quote: они всегда отвергали инновации и изменение и все новое
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quotes state that the unlearned reject the new and that fear rules the lower Castes; the added conclusion that
+      doubt is put down to ignorance and fear 'not to lack of evidence' is an inference, not stated.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-few-real-magi
+  claim_en: 'Core claim: people do not understand Magic and fear it because there are too few real Magi who know Magic as
+    a science and can create structured material and teach it as school teaches geometry, mathematics and physics.'
+  claim_ru: 'Основное утверждение: люди не понимают Магию и боятся её, потому что слишком мало настоящих Магов, знающих Магию
+    как науку и способных создать структурированный материал и преподавать его, как в школе преподают геометрию, математику
+    и физику.'
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:139
+    quote: Всё дело в слишком маленьком количестве настоящих Магов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The record is wrong if the article does not give the small number of real Magi who can teach Magic as
+    a science as the reason people misunderstand and fear it.
+  falsifiable_by_ru: Запись неверна, если статья не называет малое число настоящих Магов, способных учить Магии как науке,
+    причиной непонимания и страха людей.
+  alternatives_en:
+  - People may reject Magic for lack of evidence, not for lack of teachers; the article does not consider this.
+  alternatives_ru:
+  - Люди могут отвергать Магию из-за отсутствия доказательств, а не учителей; статья этого не рассматривает.
+  assumptions_en:
+  - That 'real Magi' exist and can be told from others.
+  assumptions_ru:
+  - Что «настоящие Маги» существуют и их можно отличить от других.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-magi-must-build-machines-and-artifacts
+  claim_en: 'Core claim: too few Magi who really have magical abilities can also build Magical Machines, create Artifacts
+    and Magical instruments, and without them nothing can be studied, as bacteria cannot be studied without a microscope.'
+  claim_ru: 'Основное утверждение: слишком мало Магов, которые действительно обладают магическими способностями и при этом
+    могут строить Магические Машины, создавать Артефакты и магические приборы; без них ничего не изучить, как бактерий без
+    микроскопа.'
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:145
+    quote: Слишком мало Магов, действительно обладающих Магическими способностями и при этом способными
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The record is wrong if the article does not say that Magi need Machines, Artifacts and instruments to
+    study Magic, as microscopes are needed for bacteria.
+  falsifiable_by_ru: Запись неверна, если статья не говорит, что Магам нужны Машины, Артефакты и приборы для изучения Магии,
+    как микроскоп для бактерий.
+  alternatives_en:
+  - Study of consciousness effects may need no special devices; the microscope comparison is an analogy, not evidence.
+  alternatives_ru:
+  - Изучение воздействий сознания может не требовать особых приборов; сравнение с микроскопом — аналогия, а не довод.
+  assumptions_en:
+  - That Magical Machines and Artifacts work as the article describes (see its other posts, not shown).
+  assumptions_ru:
+  - Что Магические Машины и Артефакты работают так, как описано в статье (см. её другие посты, здесь не показаны).
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-semmelweis-rejection-story
+  claim_en: 'Retold: a man was placed in a psychiatric hospital for recommending thorough hand washing before medical procedures;
+    the author names him as Ignaz Philipp Semmelweis, born 1818 near Vienna, an obstetrician who later headed a hospital and
+    taught in Budapest.'
+  claim_ru: 'Пересказ: человека поместили в психбольницу за рекомендацию тщательно мыть руки перед врачебными манипуляциями;
+    автор называет его Игнац Филипп Земмельвейс, родился в 1818 году близ Вены, врач-акушер, позже руководил больницей и преподавал
+    в Будапеште.'
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: semmelweis-history
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:161
+    quote: Когда то жил человек, которого поместили в психбольницу
+    relation: supports
+  - source: semmelweis-history
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:163
+    quote: Игнац Филипп Земмельвейс. Родился в 1818 году
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The record is wrong if the article does not retell this story; its facts are unsourced and could be checked
+    against a biography of Semmelweis.
+  falsifiable_by_ru: Запись неверна, если статья не пересказывает эту историю; факты в ней без источника и сверяются с биографией
+    Земмельвейса.
+  alternatives_en:
+  - The story may be used as an analogy only, with details differing from the historical record.
+  alternatives_ru:
+  - История может быть лишь аналогией, а детали — отличаться от исторических.
+  assumptions_en:
+  - That the retold facts (birth year, hospital posts) are accurate.
+  assumptions_ru:
+  - Что пересказанные факты (год рождения, должности) точны.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-semmelweis-mortality-numbers
+  claim_en: 'Retold: maternity-ward mortality was about 30-50 percent; after Semmelweis ordered staff to disinfect hands with
+    chlorinated lime solution it fell more than sevenfold, to 2.5 percent. No source or table is given.'
+  claim_ru: 'Пересказ: смертность в родильных домах составляла около 30-50 процентов; после того как Земмельвейс обязал персонал
+    обеззараживать руки раствором хлорной извести, она упала более чем в 7 раз, до 2,5 процента. Источник и таблицы не приведены.'
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: semmelweis-history
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:167
+    quote: удалось снизить смертность у рожениц и новорожденных более чем в 7 раз
+    relation: supports
+  - source: semmelweis-history
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:165
+    quote: составляла порядка 30–50%
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-semmelweis-rejection-and-death
+  claim_en: 'Retold: the medical community rejected and sharply criticised the finding, forbade publishing the statistics
+    and dismissed him; a colleague''s suicide (Gustav Michaelis) did not move it; Semmelweis was deceived into an asylum,
+    beaten, put in a strait-jacket and died two weeks later.'
+  claim_ru: 'Пересказ: врачебное сообщество отвергло и резко критиковало открытие, запретило публиковать статистику и уволило
+    врача; самоубийство коллеги (Густава Михаэлиса) не убедило сообщество; Земмельвейса обманом привезли в психбольницу, избили,
+    надели смирительную рубашку, и он умер через две недели.'
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: semmelweis-history
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:169
+    quote: в том числе и в адрес самого врача
+    relation: supports
+  - source: semmelweis-history
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:173
+    quote: самоубийство другого врача—Густава Михаэлиса
+    relation: supports
+  - source: semmelweis-history
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:177
+    quote: Земмельвейс умер через 2 недели после такого лечения
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The article hedges the asylum episode ('Есть информация о том, что...', line 175); the claim states it as fact,
+      and its details (deceived, beaten, strait-jacket) are not covered by any quote.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-semmelweis-reflex
+  claim_en: 'Retold: recognition of Semmelweis as founder of asepsis came only after his death; in psychology the "Semmelweis
+    reflex" denotes rejecting new data because it contradicts established views.'
+  claim_ru: 'Пересказ: признание Земмельвейса основоположником асептики состоялось лишь после его смерти; в психологии «рефлекс
+    Земмельвейса» означает отрицание новых данных из-за противоречия устоявшимся представлениям.'
+  type: definition
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: semmelweis-history
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:179
+    quote: Рефлекс Земмельвейса
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-monkey-world-same-as-middle-ages
+  claim_en: 'Core claim drawn from the story: the world is more a world of monkeys; despite impressive results in Magic the
+    attitude to it is the same as in the Middle Ages, and not seeing radiation or microbes does not mean they cannot kill
+    you.'
+  claim_ru: 'Основной вывод из истории: наш мир скорее мир обезьян; несмотря на внушительные результаты в Магии, отношение
+    к ней как в средние века, а то, что радиацию или микробов не видно, не значит, что они не могут убить.'
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:181
+    quote: не смотря на внушительные результаты в Магии отношение к ней всё такое же, как в средние века
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The record is wrong if the article does not say that attitude to Magic is unchanged since the Middle
+    Ages despite impressive results; no data is given.
+  falsifiable_by_ru: Запись неверна, если статья не говорит, что отношение к Магии не изменилось со Средних веков, несмотря
+    на внушительные результаты; данных нет.
+  alternatives_en:
+  - Present scepticism may rest on lack of reproducible evidence, unlike medieval persecution.
+  alternatives_ru:
+  - Нынешний скепсис может опираться на отсутствие воспроизводимых данных, в отличие от средневековых гонений.
+  assumptions_en:
+  - That the 'impressive results' in Magic exist; none are shown.
+  assumptions_ru:
+  - Что «внушительные результаты» в Магии существуют; они не показаны.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-magi-persecuted-prediction
+  claim_en: 'Prediction: persecution of esotericism, Magic and the occult will go on until Magi appear so strong that they
+    instantly call lightning and stop inadequate people with a look, and their number passes a critical value. Elsewhere the
+    author says people always burned scientists and Magi.'
+  claim_ru: 'Прогноз: гонения на эзотерику, Магию и оккультизм продолжатся, пока не появятся Маги, способные мгновенно вызывать
+    молнии и взглядом останавливать неадекватных людей, и пока их число не превысит критическое. Ранее автор говорит, что
+    людей всегда сжигали учёных и Магов.'
+  type: prediction
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:185
+    quote: Гонения на Эзотерику, Магию и Оккультизм продолжаться
+    relation: supports
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:183
+    quote: стремились сжигать и уничтожать всеми доступными способами ученных всех мастей
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-castaneda-evolution-path
+  claim_en: 'The article closes with a quotation from Castaneda that it says reflects the evolutionary path of a person: fear,
+    then clarity, then power.'
+  claim_ru: 'Статья завершается цитатой из Кастанеды, которая, по её словам, отражает эволюционный путь человека: страх, затем
+    ясность, затем сила.'
+  type: teaching
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: castaneda-teachings-of-don-juan-chosen2
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:187
+    quote: цитатой из книги Карлоса Кастанеды
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-castaneda-four-enemies
+  claim_en: 'Quoted teaching (Don Juan): a learner meets four natural enemies in turn: fear, clarity, power and old age. Fear
+    is beaten only by not running away; clarity by seeing it as an illusion and using it only to see and wait; power by understanding
+    that it never belongs to him and by self-control; old age cannot be beaten, only its victory delayed.'
+  claim_ru: 'Цитируемое учение (Дон Хуан): ученик по очереди встречает четырёх природных врагов: страх, ясность, силу и старость.
+    Страх побеждается лишь тем, что не убегаешь; ясность — пониманием, что она иллюзорна, и использованием её лишь чтобы видеть
+    и ждать; сила — пониманием, что она ему не принадлежит, и самообладанием; старость победить нельзя, можно лишь отсрочить
+    поражение.'
+  type: teaching
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: castaneda-teachings-of-don-juan-chosen2
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:201
+    quote: Ужасный враг, коварный, неумолимый
+    relation: supports
+  - source: castaneda-teachings-of-don-juan-chosen2
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:205
+    quote: Чтобы одолеть страх, нужно всего лишь не убегать
+    relation: supports
+  - source: castaneda-teachings-of-don-juan-chosen2
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:229
+    quote: Чтобы избежать поражения, нужно победить ясность
+    relation: supports
+  - source: castaneda-teachings-of-don-juan-chosen2
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:251
+    quote: Победить третьего врага нужно пониманием
+    relation: supports
+  - source: castaneda-teachings-of-don-juan-chosen2
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:263
+    quote: Это самый жестокий враг, которого нельзя победить
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-learn-via-book-and-course
+  claim_en: For those who decide to learn, the author recommends as first steps his book "A short course on fortune-telling
+    with Tarot cards for beginners" (Litres) or a course on Udemy.
+  claim_ru: 'Желающим учиться автор рекомендует первые шаги: свою книгу «Краткий курс по гаданию на картах Таро для начинающих»
+    (ЛитРес) или курс на Udemy.'
+  type: method
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:273
+    quote: Для тех из Вас решит учиться, добро пожаловать на путь знания
+    relation: supports
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:275
+    quote: Краткий курс по гаданию на картах Таро для начинающих
+    relation: supports
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:277
+    quote: или пройти курс
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chosen2-donation-request
+  claim_en: 'Reader request: if the article was liked, support the author with a donation; this gives incentive to write further
+    articles. A link explains the philosophy of donation.'
+  claim_ru: 'Просьба к читателю: если статья понравилась, поддержать автора донатом; это даёт стимул писать дальше. Ссылка
+    объясняет философию доната.'
+  type: method
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:285
+    quote: Поддержите Автора в виде donation
+    relation: supports
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:289
+    quote: Это позволит иметь стимул к дальнейшему развитию
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211

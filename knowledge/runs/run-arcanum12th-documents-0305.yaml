@@ -1,0 +1,32 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0305
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026
+  sha256: null
+- path: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk
+  sha256: null
+- path: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam
+  sha256: null
+- path: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future
+  sha256: null
+- path: documents/rs-latch-explained-how-the-simplest-memory-element-works
+  sha256: null
+outputs:
+- path: knowledge/findings/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026.yaml
+  sha256: null
+- path: knowledge/findings/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk.yaml
+  sha256: null
+- path: knowledge/findings/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam.yaml
+  sha256: null
+- path: knowledge/findings/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future.yaml
+  sha256: null
+- path: knowledge/findings/rs-latch-explained-how-the-simplest-memory-element-works.yaml
+  sha256: null
+counts:
+  findings: 135
+notes: Writer run; the model is not recorded in `origin`.

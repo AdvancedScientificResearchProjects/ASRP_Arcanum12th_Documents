@@ -1,0 +1,2430 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-iseeyou-greeting-zulus
+  claim_en: The article states that "I See You" is an ancient greeting among one African people, the Zulus.
+  claim_ru: Статья утверждает, что «Я вижу тебя» — древнее приветствие одного из африканских народов, зулусов.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-wiki-zulus
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:7
+    quote: this is an ancient greeting among one of the African peoples, specifically the Zulus
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-zulu-legend-other-system
+  claim_en: A block presented as a Wikipedia citation says Zulus number about 10 million, live mainly in KwaZulu-Natal, and
+    by their legend arrived on Earth from another solar system.
+  claim_ru: Блок, оформленный как цитата из Википедии, говорит, что зулусов около 10 млн, живут они главным образом в Квазулу-Натал
+    и по их легенде прибыли на Землю из другой солнечной системы.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-wiki-zulus
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:11
+    quote: According to their legend, they arrived on Earth from another solar system.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-deeper-meaning-mu
+  claim_en: The greeting is said to have a deeper meaning and African peoples are said to descend from the indigenous inhabitants
+    of Earth, the civilization "Mu".
+  claim_ru: Приветствие, по статье, имеет более глубокий смысл, а африканские народы происходят от коренных обитателей Земли
+    — цивилизации «Му».
+  type: teaching
+  polarity: positive
+  scope_en: Cosmological claim of the author; the Wikipedia page cited for it is titled Pacificida (Mu); not opened.
+  scope_ru: Космологическое утверждение автора; страница Википедии, приведённая для него, называется Pacificida (Mu); не открывалась.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-chakra-tradition
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:13
+    quote: from the indigenous inhabitants of planet Earth
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Two statements merged (the greeting has a deeper meaning; African peoples originate from the civilization "Mu")
+      and the quote carries only part of the second; the cited source (esoteric tradition) is not what the text points to
+      for Mu.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-omo-civilization
+  claim_en: The article says the "Omo" were part of a highly advanced civilization that arrived from deep space and whose
+    biology was shaped for aquatic life.
+  claim_ru: Статья говорит, что «Омо» были частью высокоразвитой цивилизации, прибывшей из дальнего космоса, чья биология
+    была приспособлена к водной среде.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:19
+    quote: were part of a highly advanced civilization that arrived from deep space to
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-omo-aquatic-biology
+  claim_en: Their biology and physiology are said to have been shaped for living in aquatic environments.
+  claim_ru: Их биология и физиология, по статье, были сформированы для жизни в водной среде.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:19
+    quote: their biology and physiology were shaped for living in aquatic environments
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-omo-revered-as-gods
+  claim_en: The Omo are said to have shared knowledge with the indigenous inhabitants of Gaia, who revered them as gods.
+  claim_ru: Омо, по статье, делились знаниями с коренными обитателями Гайи, которые почитали их как богов.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:19
+    quote: They shared knowledge with the local indigenous inhabitants of
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-omo-prevented-war
+  claim_en: The presence of the Omo and their high-tech weaponry is said to have prevented full-scale war on Earth during
+    its colonization and the genetic experiments of the civilization "Yo Tu".
+  claim_ru: Присутствие Омо и их высокотехнологичное оружие, по статье, помешали полномасштабной войне на Земле во время колонизации
+    и генетических экспериментов цивилизации «Йо Ту».
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:19
+    quote: during its colonization and genetic experiments with the local inhabitants by the civilization
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-voodoo-based-on-omo
+  claim_en: All "Voodoo Magic" is said to be based on the consciousness of the representatives of the Omo civilization.
+  claim_ru: Вся «магия вуду», по статье, основана на сознании представителей цивилизации Омо.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:19
+    quote: is based on the consciousness of the representatives of the
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-gai-spirits-contact-africa
+  claim_en: The Omo are said to survive as "Spirits" inside the structure of Gaia and to have been in very close contact with
+    Africans, sharing their "Magical Technologies".
+  claim_ru: Омо, по статье, существуют как «Духи» в структуре Гайи и были в очень тесном контакте с африканцами, делясь «Магическими
+    Технологиями».
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:25
+    quote: They have been in very close contact with representatives of the African continent, sharing their
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The text says "the Gai who lived before ... they" survive as spirits; it never says the subject is the "Omo". The
+      claim names the Omo, which is an inference.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-no-full-rebirth
+  claim_en: The article says that, owing to the loss of bodies and unique genetics, they could not fully enter the planetary
+    cycle of rebirth.
+  claim_ru: Статья говорит, что из-за потери тел и уникальной генетики они не смогли полностью войти в цикл перерождения планеты.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:25
+    quote: due to the loss of bodies and the unique genetics
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-film-illustration
+  claim_en: The creature from the film "The Shape of Water" is offered as the authors' attempt to depict a representative
+    of "Omo".
+  claim_ru: Существо из фильма «Форма воды» предложено как попытка авторов изобразить представителя «Омо».
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-wiki-shape-of-water
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:31
+    quote: Attempt of the authors to depict a representative of an ancient advanced civilization "Omo"
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-scope-not-origins
+  claim_en: 'The article limits its scope: the origin of civilizations is "a separate story that requires its own article".'
+  claim_ru: 'Статья ограничивает объём: происхождение цивилизаций — «отдельная история, требующая отдельной статьи».'
+  type: definition
+  polarity: positive
+  scope_en: Self-limiting scope statement.
+  scope_ru: Самоограничение объёма.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:19
+    quote: is a separate story that requires its own article
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote says the connection of African peoples to Omo and Voodoo is a separate story; the claim says the origin
+      of civilizations is the separate story (a different statement; line 35 says the talk is not about origins).
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-vision-not-hallucination
+  claim_en: '"Vision" is said to be a special concept that should not be confused with visions or hallucinations, although
+    there is a connection between these phenomena.'
+  claim_ru: «Видение», по статье, — особое понятие, которое не следует путать с видениями и галлюцинациями, хотя связь между
+    этими явлениями есть.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:35
+    quote: should not be confused with visions, hallucinations, and the like, although there is certainly a connection between
+      these phenomena
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-lecture-la-2019
+  claim_en: The author says he gave a lecture on the history of the origin of civilizations and of "Homo" in Los Angeles,
+    USA, in 2019, and that its recording is available.
+  claim_ru: Автор говорит, что прочёл в Лос-Анджелесе (США) в 2019 году лекцию об истории происхождения цивилизаций и «Homo»
+    и что запись доступна.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-la-lecture
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:37
+    quote: a lecture given by Lord Denis Banchenko in Los Angeles , USA in 2019
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-vision-definition
+  claim_en: '"Vision" is defined as the Mage''s ability to see the energetic aspect of the universe, the multidimensional
+    energetic plane where the geometry of perfect forms reigns.'
+  claim_ru: «Видение» определено как способность Мага видеть энергетический аспект вселенной, многомерный энергетический план,
+    где царит геометрия совершенных форм.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: 'none — normative: it is a teaching or definition; the record would be wrong only if the document did
+    not say it'
+  falsifiable_by_ru: 'нет — нормативное: это учение или определение; запись была бы неверной, только если бы документ этого
+    не говорил'
+  alternatives_en:
+  - '"Vision" is imagination or hallucination, not perception of an energetic plane.'
+  alternatives_ru:
+  - «Видение» — воображение или галлюцинация, а не восприятие энергетического плана.
+  assumptions_en:
+  - A multidimensional energetic plane exists and a Mage can see it.
+  assumptions_ru:
+  - Многомерный энергетический план существует, и Маг может его видеть.
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:45
+    quote: '***“Vision”*** means the ability of ***“Mage”*** ***to see the energetic aspect of the universe***'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-fractal-looks-like
+  claim_en: The image of a 3D fractal is offered as approximately what "Vision" looks like at the frequency of the Ajna chakra.
+  claim_ru: Изображение 3D-фрактала предложено как примерный вид «Видения» на частоте чакры Аджна.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-wiki-fractal
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:49
+    quote: 3D Fractal Geometry, approximately what 'Vision' looks like at the frequency of Ajna chakra
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-vision-accessible-above-anahata
+  claim_en: Vision is said to become relatively accessible once the "Assembly Point" occupies a fixed position at any level
+    above the Anahata chakra.
+  claim_ru: Видение, по статье, становится относительно доступным, когда «Точка Сборки» закрепляется на любом уровне выше
+    чакры Анахата.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: 'none — normative: it is a teaching or definition; the record would be wrong only if the document did
+    not say it'
+  falsifiable_by_ru: 'нет — нормативное: это учение или определение; запись была бы неверной, только если бы документ этого
+    не говорил'
+  alternatives_en:
+  - Vision, if reported, follows from suggestion, trance or practice, not from an assembly point position.
+  alternatives_ru:
+  - Видение, если оно сообщается, следует из внушения, транса или практики, а не из положения точки сборки.
+  assumptions_en:
+  - The assembly point has levels and can be fixed above Anahata.
+  assumptions_ru:
+  - У точки сборки есть уровни, и её можно зафиксировать выше Анахаты.
+  evidence:
+  - source: isee-assembly-point-article
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:53
+    quote: starts to occupy a fixed position on any of the levels above
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-fourth-caste-focus
+  claim_en: The article says three earlier articles on "Castes" covered only the first three castes and that this one touches
+    the 4th caste with the assembly point in the "Cocoon" at the Anahata area.
+  claim_ru: Статья говорит, что три прежние статьи о «Кастах» охватывали только первые три касты, а эта касается 4-й касты
+    с точкой сборки в «Коконе» в области Анахаты.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: asrp-how-to-be-successful-article
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:65
+    quote: today's conversation will immediately touch upon the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-cocoon-in-dreaming-course
+  claim_en: The article says details of "the Cocoon" are found in the course "The Art of Dreaming" and its published fragments.
+  claim_ru: Статья говорит, что подробности о «Коконе» изложены в курсе «Искусство сновидения» и опубликованных фрагментах.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-art-of-dreaming-course
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:81
+    quote: can be found in the course on
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-course-dates-dreaming
+  claim_en: A past run of "The Art of Dreaming - The First Gates" is dated 27 June to 8 August 2020.
+  claim_ru: Прошедший запуск «Искусства сновидения — Первых врат» датирован 27 июня — 8 августа 2020.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-art-of-dreaming-course
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:89
+    quote: from June 27, 2020, to August 08, 2020
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-tc-reaches-anahata-phantom
+  claim_en: When the assembly point ("TC") reaches the start of the Anahata range, sensations of another plane or "phantom
+    sensations" are said to begin.
+  claim_ru: Когда точка сборки («ТС») достигает начала диапазона Анахата, по статье, начинаются ощущения другого плана или
+    «фантомные ощущения».
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-chakra-tradition
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:97
+    quote: you can start talking about sensations of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-ap-position-brain-activity
+  claim_en: Depending on the assembly point position, the activity of brain areas, their oxygen supply and nutrients such
+    as glucose are said to vary, so overall computational capability differs.
+  claim_ru: В зависимости от положения точки сборки, по статье, меняются активность областей мозга, их снабжение кислородом
+    и питательными веществами, например глюкозой, а значит и общие вычислительные возможности.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: Measured brain activity, oxygen and glucose supply showing no covariation with any independent marker
+    of "assembly point position" would show the claim false; the article gives no measurement and no way to measure the position.
+  falsifiable_by_ru: Измерения активности мозга, кислорода и глюкозы, не коррелирующие ни с каким независимым маркёром «положения
+    точки сборки», показали бы утверждение ложным; в статье измерений и способа измерить положение нет.
+  alternatives_en:
+  - Attention, arousal and practice effects change brain activity without an "assembly point".
+  alternatives_ru:
+  - Внимание, возбуждение и эффекты практики меняют активность мозга без «точки сборки».
+  assumptions_en:
+  - The assembly point has a position that can be changed and that determines brain activity.
+  assumptions_ru:
+  - У точки сборки есть положение, которое можно менять и которое определяет активность мозга.
+  evidence:
+  - source: isee-literature-implicit
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:101
+    quote: varies, as well as the level of their oxygen supply, nutrients such as for example
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-anahata-first-extrasensory-channel
+  claim_en: With the assembly point on Anahata the brain is said to begin processing information from the subtle bodies nearest
+    the physical plane, the "first extrasensory channel".
+  claim_ru: При точке сборки на Анахате мозг, по статье, начинает обрабатывать информацию от ближайших к физическому плану
+    тонких тел — «первый экстрасенсорный канал».
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: 'none — normative: it is a teaching or definition; the record would be wrong only if the document did
+    not say it'
+  falsifiable_by_ru: 'нет — нормативное: это учение или определение; запись была бы неверной, только если бы документ этого
+    не говорил'
+  alternatives_en:
+  - Bodily sensations and interoception explain the effect without any signal from subtle bodies.
+  alternatives_ru:
+  - Телесные ощущения и интероцепция объясняют эффект без сигнала от тонких тел.
+  assumptions_en:
+  - Subtle bodies exist and send signals the brain can process.
+  assumptions_ru:
+  - Тонкие тела существуют и посылают сигналы, которые мозг может обрабатывать.
+  evidence:
+  - source: isee-chakra-tradition
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:107
+    quote: the brain becomes capable of starting to process information coming from the subtle bodies closest to the physical
+      plane
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-wifi-driver-analogy
+  claim_en: The article compares this to a Wi-Fi adapter or TV set-top box that exists physically but does not work until
+    drivers are installed.
+  claim_ru: Статья сравнивает это с Wi-Fi-адаптером или ТВ-приставкой, которые физически есть, но не работают, пока не установлены
+    драйверы.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:107
+    quote: Until the drivers are installed, physically these modules, devices continue to exist
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-drivers-are-energy-structures
+  claim_en: The "drivers" are said to be enough accumulated energy and structures in consciousness, after which the brain
+    area for low-frequency sensation signals activates and "phantom sensations" start.
+  claim_ru: «Драйверы», по статье, — это достаточно накопленные энергия и структуры в сознании, после чего активируется область
+    мозга, обрабатывающая низкочастотные сигналы ощущений, и начинаются «фантомные ощущения».
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: No difference in somatosensory or neural measures between practitioners claimed to be at this stage and
+    controls would show the claim false.
+  falsifiable_by_ru: Отсутствие различий в соматосенсорных или нейронных показателях между практиками на «этой стадии» и контролем
+    показало бы утверждение ложным.
+  alternatives_en:
+  - Heightened interoception and suggestion produce vivid bodily sensations without any subtle-body signal.
+  alternatives_ru:
+  - Усиленная интероцепция и внушение дают яркие телесные ощущения без сигнала тонких тел.
+  assumptions_en:
+  - Subtle bodies emit signals the brain could receive.
+  assumptions_ru:
+  - Тонкие тела излучают сигналы, которые мозг может принять.
+  evidence:
+  - source: isee-chakra-tradition
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:107
+    quote: a person accumulates enough energy and structures in consciousness—our drivers
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-clairvoyants-use-hands
+  claim_en: Sensing is said to be the main attribute of extrasensory people, some shamans and novice dreamers; most extrasensory
+    people are said to work with their hands.
+  claim_ru: Ощущение, по статье, — главный признак экстрасенсов, некоторых шаманов и начинающих сновидящих; большинство экстрасенсов
+    работают руками.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:115
+    quote: they use their hands
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-read-without-visual-control
+  claim_en: They are said to read information from an object with the subtle body, without visual control of the object.
+  claim_ru: Они, по статье, считывают информацию с объекта тонким телом без визуального контроля объекта.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-chakra-tradition
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:115
+    quote: Reading information from the object with their subtle body, which they do not visually see with their physical
+      eyes
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-psychic-builds-database
+  claim_en: Through regular diagnostics an extrasensory person is said to accumulate a library of sensations and build a database
+    linking sensations to objects, processes and phenomena.
+  claim_ru: Благодаря регулярной диагностике экстрасенс, по статье, накапливает библиотеку ощущений и строит базу данных,
+    связывающую ощущения с объектами, процессами и явлениями.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: Blinded identification tests in which such practitioners do no better than chance would show that the
+    "database" does not carry information about objects.
+  falsifiable_by_ru: Слепые тесты опознавания, в которых такие практики не лучше случая, показали бы, что «база данных» не
+    несёт информации об объектах.
+  alternatives_en:
+  - Cold reading, ideomotor effects and confirmation bias produce apparent accuracy.
+  alternatives_ru:
+  - Холодное чтение, идеомоторные эффекты и склонность к подтверждению дают кажущуюся точность.
+  assumptions_en:
+  - The practitioner receives real information from subtle bodies that can be learned.
+  assumptions_ru:
+  - Практик получает реальную информацию от тонких тел, которой можно научиться.
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:115
+    quote: builds a database linking specific sensations to objects
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-training-neural-network
+  claim_en: This training is said to train the brain's neural network and fix the structures in consciousness and the assembly
+    point in the Anahata area.
+  claim_ru: Такая тренировка, по статье, обучает нейросеть мозга и закрепляет структуры в сознании и точку сборки в области
+    Анахаты.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:121
+    quote: Training in this way their neural network in the brain
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-fingers-project-ranges
+  claim_en: Hands are used because each finger is said to project onto the range of perception and relate to a specific subtle
+    body and chakra, with strictly defined energy channels between them.
+  claim_ru: Руки используются, поскольку каждый палец, по статье, имеет проекцию на диапазон восприятия и относится к определённому
+    тонкому телу и чакре, со строго определёнными энергетическими каналами между ними.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-chakra-tradition
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:121
+    quote: each finger has a projection on the range of perception
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-extrasensory-course-taught
+  claim_en: The article says students learn this in the course "Fundamentals of extrasensory perception", held 7-9 February
+    2020, with reviews available.
+  claim_ru: Статья говорит, что этому учат в курсе «Основы экстрасенсорного восприятия», прошедшем 7–9 февраля 2020, отзывы
+    доступны.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-extrasensory-course
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:121
+    quote: Fundamentals of extrasensory perception
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote is only the course title; it does not say that students learn this there, and the dates and reviews in
+      the claim stand at line 123, not in the quote.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-hand-radar-analogy
+  claim_en: The hand is likened to a directed radar or directional microphone with many resonant tubes and channels.
+  claim_ru: Рука уподоблена направленному радару или направленному микрофону с множеством резонансных трубок и каналов.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:129
+    quote: is like a directed radar
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-stonehenge-scan
+  claim_en: A photo caption says the author is scanning the site of power "Stonehenge".
+  claim_ru: Подпись к фото говорит, что автор сканирует место силы «Стоунхендж».
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:133
+    quote: Lord Denis Banchenko in the moment of scanning the site of power "Stonehenge"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-shaman-hand-eye
+  claim_en: Images of shamans and mystical creatures with an eye on the hand are said to imply that a clairvoyant or shaman
+    sees (feels) with the hands.
+  claim_ru: Изображения шаманов и мистических существ с глазом на руке, по статье, означают, что ясновидящий или шаман видит
+    (чувствует) руками.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:135
+    quote: It is for this reason that in images of shamans and various mystical creatures, their hand is depicted with an
+      eye.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-piknik-lyric
+  claim_en: The article reads the lyric "On the palms, golden Eyes are drawn" of the band Piknik song "Shaman with Three Hands"
+    as saying the same thing.
+  claim_ru: Статья читает строку «На ладонях золотые Глаза нарисованы» песни группы «Пикник» «Шаман с тремя руками» как говорящую
+    о том же.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-piknik-song
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:141
+    quote: On the palms, golden Eyes are drawn
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-moscow-seminar
+  claim_en: The author says he gave a lecture on the basics of extrasensory perception in Moscow within a three-day practical
+    seminar, with video posted.
+  claim_ru: Автор говорит, что прочёл в Москве лекцию об основах экстрасенсорного восприятия в рамках трёхдневного практического
+    семинара, видео выложено.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-moscow-seminar-video
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:149
+    quote: the lecture on the basics of extrasensory perception that I gave in Moscow, as part of a three-day practical seminar
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-true-vision-ajna
+  claim_en: '"True Vision" is said to be possible only when the assembly point is at the Ajna chakra (blue range); as it rises,
+    higher-frequency brain areas activate and sounds and images arrive from subtle-multidimensional bodies.'
+  claim_ru: «Истинное Видение», по статье, возможно только когда точка сборки на чакре Аджна (синий диапазон); по мере подъёма
+    активируются более высокочастотные области мозга и приходят звуки и образы от тонко-многомерных тел.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: 'none — normative: it is a teaching or definition; the record would be wrong only if the document did
+    not say it'
+  falsifiable_by_ru: 'нет — нормативное: это учение или определение; запись была бы неверной, только если бы документ этого
+    не говорил'
+  alternatives_en:
+  - Reported images and sounds are generated by the brain (imagery, hypnagogia), not transmitted from subtle bodies.
+  alternatives_ru:
+  - Сообщаемые образы и звуки порождаются мозгом (образное мышление, гипнагогия), а не передаются от тонких тел.
+  assumptions_en:
+  - Subtle-multidimensional bodies transmit sounds and images.
+  assumptions_ru:
+  - Тонко-многомерные тела передают звуки и образы.
+  evidence:
+  - source: isee-chakra-tradition
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:161
+    quote: Sounds and images begin to appear, transmitted from
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-pineal-organ-multidim
+  claim_en: The pineal gland is said to take part in True Vision as an organ of multidimensional vision.
+  claim_ru: Шишковидная железа, по статье, участвует в Истинном Видении как орган многомерного зрения.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: Pineal lesion or calcification studies showing no effect on claimed vision, or no verified perception
+    beyond the senses, would show the claim false.
+  falsifiable_by_ru: Исследования поражения или кальцификации шишковидной железы без влияния на заявленное видение, либо отсутствие
+    проверенного восприятия вне чувств показали бы утверждение ложным.
+  alternatives_en:
+  - The pineal regulates melatonin and circadian rhythm; no sensory-perceptual function beyond light-dark signalling is established.
+  alternatives_ru:
+  - Шишковидная железа регулирует мелатонин и суточный ритм; иной сенсорной функции, кроме сигнала свет-темнота, не установлено.
+  assumptions_en:
+  - Multidimensional perception exists and needs an organ.
+  assumptions_ru:
+  - Многомерное восприятие существует и требует органа.
+  evidence:
+  - source: isee-chakra-tradition
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:161
+    quote: ORGAN OF MULTIDIMENSIONAL VISION
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-atlantis-biogenic
+  claim_en: The extinct civilization of Atlantis is said to have been entirely biogenic, with all resources directed at self-exploration
+    of human consciousness.
+  claim_ru: Исчезнувшая цивилизация Атлантиды, по статье, была целиком биогенной, все ресурсы направлялись на исследование
+    человека и его сознания.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: 'none — normative: it is a teaching or definition; the record would be wrong only if the document did
+    not say it'
+  falsifiable_by_ru: 'нет — нормативное: это учение или определение; запись была бы неверной, только если бы документ этого
+    не говорил'
+  alternatives_en:
+  - Atlantis is a myth with no established civilization behind it.
+  alternatives_ru:
+  - Атлантида — миф, за которым нет установленной цивилизации.
+  assumptions_en:
+  - Atlantis was a real civilization with a known research focus.
+  assumptions_ru:
+  - Атлантида была реальной цивилизацией с известным направлением исследований.
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:161
+    quote: All resources were directed precisely at this, in self-exploration.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-set-full-consciousness
+  claim_en: After Atlantis perished, a Mage named SET is said to have been born in a tribe of wild people, with "Full Consciousness",
+    retaining the memory of all his previous incarnations.
+  claim_ru: После гибели Атлантиды в одном из племён диких людей, по статье, родился Маг по имени СЕТ с «Полным Сознанием»,
+    сохранявший память обо всех прошлых воплощениях.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:167
+    quote: retaining the memory of all his previous incarnations
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-set-founded-egypt
+  claim_en: SET is said to have founded the Egyptian civilization and the "Egyptian School of Magic".
+  claim_ru: СЕТ, по статье, основал египетскую цивилизацию и «Египетскую Школу Магии».
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: 'none — normative: it is a teaching or definition; the record would be wrong only if the document did
+    not say it'
+  falsifiable_by_ru: 'нет — нормативное: это учение или определение; запись была бы неверной, только если бы документ этого
+    не говорил'
+  alternatives_en:
+  - Egyptology attributes the origin of Egyptian civilization to documented historical processes, not to one mage.
+  alternatives_ru:
+  - Египтология возводит возникновение египетской цивилизации к документированным историческим процессам, а не к одному магу.
+  assumptions_en:
+  - A person named SET with full memory of past incarnations existed.
+  assumptions_ru:
+  - Существовал человек по имени СЕТ с полной памятью прошлых воплощений.
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:167
+    quote: It was ***SET*** who founded the ***Egyptian civilization*** and the ***“Egyptian School of Magic”***
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-mandala-flat-projection
+  claim_en: In the "Mandal System" all flat, seemingly primitive images are said to be flat projections of multidimensional
+    processes.
+  claim_ru: В «Мандальной Системе» все плоские, на вид примитивные изображения, по статье, — плоские проекции многомерных
+    процессов.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-chakra-tradition
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:175
+    quote: all flat and seemingly primitive images are a flat projection of multidimensional processes
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-pentagram-pyramid
+  claim_en: The pentagram is said to be a projection of a pyramid in a special position onto a plane; runes are said to reflect
+    multidimensional processes of a planetary consciousness other than Gaia.
+  claim_ru: Пентаграмма, по статье, — проекция пирамиды в особом положении на плоскость; руны отражают многомерные процессы
+    иного планетарного сознания, нежели Гайя.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-chakra-tradition
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:175
+    quote: represent a projection of a pyramid in a special position on a plane
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-egyptian-school-knew-projections
+  claim_en: The Egyptian School of Magic, taught by the Atlanteans, is said to have known which organ projections were fixation
+    points for subtle-multidimensional bodies.
+  claim_ru: Египетская Школа Магии, получившая знания от Атлантов, по статье, знала, какие проекции органов служат точками
+    фиксации тонко-многомерных тел.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:181
+    quote: was well informed about which projections of physical organs and structures were
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-eye-of-horus-is-pineal
+  claim_en: The hieroglyph of the Egyptian "All-Seeing Eye" or "Mountain Eye" is said to be a plane projection of the pineal
+    gland and adjacent areas.
+  claim_ru: Иероглиф египетского «Всевидящего Ока» или «Горного Ока», по статье, — плоская проекция шишковидной железы и соседних
+    областей.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: Egyptological sources documenting a different referent and origin of the symbol (for example its attested
+    mythological meaning) would show the identification unsupported.
+  falsifiable_by_ru: Египтологические источники, документирующие иной референт и происхождение символа (например его засвидетельствованное
+    мифологическое значение), показали бы идентификацию необоснованной.
+  alternatives_en:
+  - The standard reading connects the symbol to a mythological eye (Horus), not the pineal gland.
+  alternatives_ru:
+  - Общепринятое прочтение связывает символ с мифологическим оком (Гора), а не шишковидной железой.
+  assumptions_en:
+  - The ancient symbol was drawn to encode anatomy.
+  assumptions_ru:
+  - Древний символ создавался для кодирования анатомии.
+  evidence:
+  - source: isee-chakra-tradition
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:181
+    quote: you can see that the hieroglyph itself is a projection onto a plane of a multidimensional organ of perception
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-why-one-eye
+  claim_en: Why one eye and not two is said to relate to the properties and frequency of space.
+  claim_ru: Почему глаз один, а не два, по статье, связано со свойствами и частотой пространства.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:195
+    quote: This is related to the properties and frequency of space
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-optical-narrow-strip
+  claim_en: The optical range is said to be a narrow strip of the whole electromagnetic spectrum.
+  claim_ru: Оптический диапазон, по статье, — лишь узкая полоса всего спектра электромагнитных волн.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-literature-implicit
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:197
+    quote: And in the overall spectrum of all electromagnetic waves
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-antenna-analogy
+  claim_en: Antennas for different ranges are said to look different and rarely like a dipole; the single satellite-antenna
+    head is offered as a direct analogy to the pineal gland.
+  claim_ru: Антенны для разных диапазонов, по статье, выглядят по-разному и редко как диполь; одиночная головка спутниковой
+    антенны предложена как прямая аналогия шишковидной железы.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-wiki-microwave-antenna
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:203
+    quote: It is capable of receiving a signal from a satellite hanging in space, while being a
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-skull-as-reflector
+  claim_en: The skull is likened to the focusing reflector of the "All-Seeing Eye", its shape, material and openings forming
+    a focusing signal system.
+  claim_ru: Череп уподоблен фокусирующему отражателю «Всевидящего Ока», его форма, материал и отверстия образуют фокусирующую
+    сигнальную систему.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:207
+    quote: a focusing deflector in the case of the "All-Seeing Eye"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-pineal-left-right
+  claim_en: The article says scientists, under a special microscope, found the pineal gland divided into left and right parts
+    like the hemispheres.
+  claim_ru: Статья говорит, что учёные под специальным микроскопом обнаружили деление шишковидной железы на левую и правую
+    части, подобные полушариям.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-literature-implicit
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:209
+    quote: scientists still found a division into left and right parts, similar to the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-magi-saw-through
+  claim_en: Thanks to the All-Seeing Eye the gaze of ancient Magi is said to have penetrated walls, mountains, oceans, time,
+    space and dimensions, and the organ is also said to emit.
+  claim_ru: Благодаря Всевидящему Оку взгляд древних Магов, по статье, проникал сквозь стены, горы, океаны, время, пространство
+    и измерения, а орган способен ещё и излучать.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:209
+    quote: penetrated not only through walls, the thickness of mountains or oceans, but also through time
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-vision-hard-to-describe
+  claim_en: The author says it is incredibly difficult to describe what "Vision" of energy structures looks like with the
+    assembly point at Ajna.
+  claim_ru: Автор говорит, что невероятно трудно описать, как выглядит «Видение» энергетических структур при точке сборки
+    в области Аджны.
+  type: personal-account
+  polarity: negative
+  scope_en: Self-limiting statement.
+  scope_ru: Самоограничение.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: none — the record is wrong only if the document does not say it
+  falsifiable_by_ru: нет — запись была бы неверной, только если бы документ этого не говорил
+  alternatives_en:
+  - The difficulty of description may reflect a lack of any definite experience.
+  alternatives_ru:
+  - Трудность описания может отражать отсутствие определённого переживания.
+  assumptions_en:
+  - The author did have the experience he reports.
+  assumptions_ru:
+  - У автора действительно был описываемый опыт.
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:215
+    quote: It is incredibly difficult to describe what the 'Vision' of any energy structures looks like
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-seen-twice
+  claim_en: The author says he has seen something similar twice.
+  claim_ru: Автор говорит, что видел нечто подобное дважды.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: none — a private experience; nothing outside the author can show it false
+  falsifiable_by_ru: нет — личный опыт; ничто вне автора не может показать его ложным
+  alternatives_en:
+  - The experiences were hallucinations or altered states, not perception of an energetic plane.
+  alternatives_ru:
+  - Переживания были галлюцинациями или изменёнными состояниями, а не восприятием энергетического плана.
+  assumptions_en:
+  - The author correctly identifies the experiences as the same kind of "Vision".
+  assumptions_ru:
+  - Автор верно относит оба опыта к одному виду «Видения».
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:215
+    quote: I have seen something similar twice
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-ajna-with-artifacts
+  claim_en: The second time, he says, there were no substances, only "Artifacts" and "Magical Machines".
+  claim_ru: Во второй раз, по его словам, веществ не было, только «Артефакты» и «Магические Машины».
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:215
+    quote: the second time, without any substances at all, but with the use of 'Artifacts' and 'Magical Machines'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-both-hard-to-describe
+  claim_en: He says that in both cases it is hard to describe what was seen, but he found examples to try to describe it.
+  claim_ru: Он говорит, что в обоих случаях трудно описать увиденное, но он нашёл примеры, чтобы попытаться описать.
+  type: personal-account
+  polarity: negative
+  scope_en: Self-limiting statement.
+  scope_ru: Самоограничение.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:223
+    quote: In both cases, it is difficult to describe what was seen
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-artifacts-course-format
+  claim_en: The basic "Artifacts | Amulets" course lasts four weeks, with weekend group classes 11:00-13:00, lectures and
+    practice; individual lessons are possible.
+  claim_ru: Базовый курс «Артефакты | Амулеты» длится четыре недели, групповые занятия по выходным 11:00–13:00, лекции и практика;
+    возможны индивидуальные занятия.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-artifacts-course
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:231
+    quote: The duration of the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-artifacts-course-price
+  claim_en: The basic Artifacts course is priced at 1.00 XAU (one troy ounce of gold) or an equivalent in a freely convertible
+    currency.
+  claim_ru: Базовый курс «Артефакты» оценён в 1,00 XAU (одна тройская унция золота) или эквивалент в свободно конвертируемой
+    валюте.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-artifacts-course
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:231
+    quote: '***(one troy ounce of gold)***'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505
+- id: f-iseeyou-dreaming-course-format
+  claim_en: '"The Art of Dreaming - the First Gates" lasts six weeks, with weekend group classes 11:00-13:00 and individual
+    lessons; the price is 1.00 XAU.'
+  claim_ru: «Искусство сновидения — Первые врата» длится шесть недель, групповые занятия по выходным 11:00–13:00, есть индивидуальные;
+    цена 1,00 XAU.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: isee-art-of-dreaming-course
+    locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:233
+    quote: is six weeks
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505

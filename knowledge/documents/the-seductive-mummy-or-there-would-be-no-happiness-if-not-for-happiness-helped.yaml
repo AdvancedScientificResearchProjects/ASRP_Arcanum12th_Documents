@@ -1,0 +1,118 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-the-seductive-mummy-or-there-would-be-no-happiness-if-not
+  path: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped
+  title_en: The seductive mummy, or there would be no happiness, if not for happiness helped
+  title_ru: Мумия совратительница, или не было бы счастья, да не счастье помогло
+  genre: memoir
+  topic: magic-and-artifacts
+  author_en: null
+  series: null
+  thesis_en: A news story about a mummy leads the author to retell a Magical-tradition teaching that ancient civilizations
+    preserved the memory of great minds by mummification and a ritual rebirth, and to present a 2012 rat study (later withdrawn
+    for retraction and sharply criticised) and secret-society history as signs that ancient science led the modern one.
+  thesis_ru: Новость о мумии подводит автора к пересказу учения Магической традиции о том, что древние цивилизации сохраняли
+    память великих умов через мумификацию и ритуальное перерождение, и к тому, чтобы выдать исследование 2012 года на крысах
+    (позднее отозванное для ретракции и резко раскритикованное) и историю тайных обществ за признаки того, что древняя наука
+    опережала современную.
+  rests_on:
+  - finding: f-mummy-euthanasia-mummification-for-carriers
+    relation: supports
+  - finding: f-mummy-decompression-ritual
+    relation: supports
+  - finding: f-mummy-conception-restores-memory
+    relation: supports
+  - finding: f-mummy-hod-limbo-demons-purify
+    relation: supports
+  - finding: f-mummy-ancient-science-ahead
+    relation: supports
+  - finding: f-mummy-sudakov-paper-reincarnation
+    relation: supports
+  - finding: f-mummy-paper-retraction
+    relation: undermines
+  - finding: f-mummy-saveliev-critique
+    relation: undermines
+  - finding: f-mummy-extrasensory-scan-mummy
+    relation: supports
+  - finding: f-mummy-vril-pseudohistory-caption
+    relation: qualifies
+  - finding: f-mummy-black-mass-image-caveat
+    relation: qualifies
+  source_base_en: 'The core is a teaching from an unnamed Magical tradition (E0) and the author''s own extrasensory reading
+    of a photo. It is placed beside real, cited material: a 2012 rat study in a named journal (identified by authors, title
+    and URL, and reported in the text as withdrawn for retraction and criticised by Professor Saveliev), Wikipedia pages on
+    secret societies and a 2005 film. The outside material is used as illustration; none of it states the teaching, and the
+    article itself notes that its Vril caption calls the sources pseudohistorical and that the Black Mass picture is far from
+    the original. Courses and series by the same author are linked for the rest.'
+  source_base_ru: 'Основа — учение безымянной Магической традиции (E0) и собственное экстрасенсорное «считывание» фото. Рядом
+    приведены настоящие, названные материалы: исследование на крысах 2012 года в журнале с названием (опознано по авторам,
+    заглавию и URL; по тексту статьи отозвано для ретракции и раскритиковано профессором Савельевым), страницы Википедии о
+    тайных обществах и фильм 2005 года. Внешний материал служит иллюстрацией; ни один не излагает само учение, а подпись о
+    «Врил» называет источники псевдоисторическими, рисунок «Чёрной мессы» далёк от оригинала. Курсы и серии того же автора
+    указаны ссылками.'
+  links_internal:
+  - document: documents/magical-technologies-part-one
+    relation: part_of_series
+    note_en: The author says this article belongs to his series "Magical Technologies" and links its first part.
+    note_ru: Автор говорит, что статья входит в его серию «Магические технологии», и даёт ссылку на первую часть.
+    evidence: content.en.md:94
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one
+    relation: cites
+    note_en: Recommended for secret societies and "promising aerospace transport".
+    note_ru: Рекомендована для тем тайных обществ и «перспективного аэрокосмического транспорта».
+    evidence: content.en.md:98
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two
+    relation: cites
+    note_en: Part Two of the same series is linked too.
+    note_ru: Также дана ссылка на вторую часть той же серии.
+    evidence: content.en.md:98
+  - document: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment
+    relation: cites
+    note_en: Links the course fragment "Artifacts | Amulets" for the fifteenth systemic channel; that article in turn cites
+      this one.
+    note_ru: Даёт ссылку на фрагмент курса «Артефакты | Амулеты» для пятнадцатого системного канала; та статья, в свою очередь,
+      ссылается на эту.
+    evidence: content.en.md:13
+  - document: documents/the-society-of-magi-a-fragment-of-the-artifacts-course
+    relation: related
+    note_en: Another fragment of the same course "Artifacts"; this article names the course.
+    note_ru: Другой фрагмент того же курса «Артефакты»; эта статья называет курс.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'course: Artifacts'
+    relation: promotes
+    note_en: Points to the course for the fifteenth systemic channel and links a fragment.
+    note_ru: Отсылает к курсу за пятнадцатым системным каналом и даёт ссылку на фрагмент.
+  - target: 'media: UralPolitik.ru news item on the mummy'
+    relation: cites
+    note_en: The starting point of the article; headline only.
+    note_ru: Отправная точка статьи; только заголовок.
+  - target: 'media: Medium series "Magical Technologies" and "How I found my way home"'
+    relation: cites
+    note_en: Own series linked at the end.
+    note_ru: Собственные серии, ссылки в конце.
+  shielding_en: 'The article invites reading the original paper but also says its retraction may already be done, and it keeps
+    the teaching apart from any test: the mummy is "scanned extrasensorily" and the capture ritual is placed in an ancient
+    civilization.'
+  shielding_ru: 'Статья предлагает прочесть оригинал работы, но тут же говорит, что ретракция, возможно, уже завершена, и
+    держит учение вне проверки: мумию «сканируют экстрасенсорно», а ритуал захвата отнесён к древней цивилизации.'
+  open_questions_en:
+  - Is the Sudakov et al. paper retracted, and on what grounds? The article only says it is withdrawn for retraction on eLibrary.
+  - Which published argument of Professor Saveliev is meant? The show is named, no link or date is given.
+  - Which Magical tradition teaches the Hod/Limbo memory-preservation scheme? None is named.
+  - Does the UralPolitik item exist as described? Not opened.
+  - 'Sensitive: a sexual-assault headline and a described sexual ritual are retold; no person is named.'
+  open_questions_ru:
+  - Отозвана ли работа Судакова и др. и на каком основании? Статья говорит лишь об отзыве для ретракции на eLibrary.
+  - Какой именно опубликованный довод профессора Савельева имеется в виду? Названа передача, ссылки и даты нет.
+  - Какая Магическая традиция учит схеме Ход/Лимб и сохранения памяти? Не названа.
+  - Существует ли новость UralPolitik в описанном виде? Не открывалась.
+  - 'Чувствительное: пересказаны заголовок о сексуальном насилии и описанный ритуал близости; ни одно лицо не названо.'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508

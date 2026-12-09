@@ -1,0 +1,1216 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-jambonz-telephony-digital-infrastructure
+  claim_en: Telephony has become a digital infrastructure where calls can be analysed, managed programmatically and connected
+    to AI, turning a conversation into a dialogue between a person and a system.
+  claim_ru: Телефония стала цифровой инфраструктурой, где звонки можно анализировать, программно управлять ими и подключать
+    к ИИ, превращая разговор в диалог человека и системы.
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:1
+    quote: Telephony has long ceased to be just voice communication.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None — an opinion; the record is wrong only if the article does not say this in the quoted opening.
+  falsifiable_by_ru: Нет — мнение; запись ошибочна, только если статья не говорит этого в цитируемом начале.
+  alternatives_en:
+  - Telephony infrastructure may still be mostly analogue-era PSTN carriage with programmable layers only at the edges.
+  alternatives_ru:
+  - Телефонная инфраструктура может оставаться в основном наследием PSTN с программируемыми слоями лишь на периферии.
+  assumptions_en:
+  - The author's description of programmable telephony is a general trend, not a measured one.
+  assumptions_ru:
+  - Описание программируемой телефонии автором — общая тенденция, а не измеренный факт.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-jambonz-author-education
+  claim_en: The author graduated from the Odesa National Academy of Telecommunications named after A. S. Popov, where he studied
+    signal physics, frequencies and switching principles.
+  claim_ru: Автор окончил Одесскую национальную академию связи имени А. С. Попова, где изучал физику сигналов, частоты и принципы
+    коммутации.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:3
+    quote: I graduated **from the Odesa National Academy of Telecommunications named after A. S. Popov**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-jambonz-same-principles
+  claim_en: The principles he studied then (signals, frequencies, switching) underlie Voice AI systems today, where voice
+    turns into a stream of data and communication logic into code.
+  claim_ru: Принципы, которые он изучал тогда (сигналы, частоты, коммутация), лежат в основе Voice AI-систем сегодня, где
+    голос превращается в поток данных, а логика связи — в код.
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:3
+    quote: the same principles underlie **Voice AI systems**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None — normative; the record is wrong only if the quoted line does not state it.
+  falsifiable_by_ru: Нет — нормативно; запись ошибочна, только если цитируемая строка этого не утверждает.
+  alternatives_en:
+  - Modern Voice AI rests on new principles (statistical models, packet networks) rather than the signal-physics course content.
+  alternatives_ru:
+  - Современный Voice AI может опираться на новые принципы (статистические модели, пакетные сети), а не на содержание курса
+    физики сигналов.
+  assumptions_en:
+  - The author's comparison of his coursework and modern Voice AI is an analogy, not a derivation.
+  assumptions_ru:
+  - Сравнение автором учебного курса и современного Voice AI — аналогия, а не вывод.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-jambonz-author-role-asrp
+  claim_en: The author describes himself as CTO and co-founder of the 'transatlantic holding Advanced Scientific Research
+    Projects', which conducts applied research in AI, brain-computer interfaces and cognitive technologies, including dream
+    analysis and modelling of human perception.
+  claim_ru: Автор называет себя CTO и сооснователем «трансатлантического холдинга Advanced Scientific Research Projects»,
+    который ведёт прикладные исследования в области ИИ, нейроинтерфейсов (BCI) и когнитивных технологий, включая анализ снов
+    и моделирование восприятия.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:9
+    quote: I am the Chief Technical Officer (**CTO**) and co-founder **of the transatlantic holding Advanced Scientific Research
+      Projects**
+    relation: supports
+  - source: self
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:9
+    quote: We conduct applied research in the field of artificial intelligence, neurointerfaces (BCI), and cognitive technologies,
+      including dream analysis and modeling human perception.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-jambonz-bci-era-prediction
+  claim_en: The author says we are approaching the era of neurointerfaces (BCI) where communication can occur directly from
+    mind to mind.
+  claim_ru: Автор говорит, что мы приближаемся к эре нейроинтерфейсов (BCI), где общение может происходить напрямую — от разума
+    к разуму.
+  type: prediction
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:11
+    quote: Today we are approaching the era **neurointerfaces (BCI)**, where communication can occur directly — **from mind
+      to mind**.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-jambonz-digital-telepathy-speculation
+  claim_en: The author admits that digital telepathy systems transmitting thoughts into an interlocutor's memory may appear,
+    or that humans may evolve the ability themselves.
+  claim_ru: Автор допускает, что в будущем появятся системы цифровой телепатии, передающие мысли прямо в память собеседника,
+    либо человек сам разовьёт эту способность.
+  type: hypothesis
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:12
+    quote: I admit that in the future there will be systems of digital telepathy that transmit thoughts directly into the
+      memory of the interlocutor
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-jambonz-essence-unchanged
+  claim_en: 'The essence of communication will not change: it remains the transmission of meanings and routing of signals
+    between minds; telephony does this today with voice, protocols and code.'
+  claim_ru: 'Суть общения не изменится: это по-прежнему передача смыслов и маршрутизация сигналов между разумами; телефония
+    делает это сегодня с помощью голоса, протоколов и кода.'
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:14
+    quote: it will still be based on **the transmission of meanings and routing of signals between minds**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-jambonz-popov-history
+  claim_en: Alexander Stepanovich Popov is called the inventor of radio and one of the founders of modern communication; the
+    caption places the first radio receiver demonstration on May 7, 1895.
+  claim_ru: А. С. Попов назван изобретателем радио и одним из основателей современной связи; подпись относит демонстрацию
+    первого радиоприёмника к 7 мая 1895 года.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: popov-radio
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:19
+    quote: Alexander Stepanovich Popov — the inventor of radio and one of the founders of modern communication.
+    relation: supports
+  - source: popov-radio
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:19
+    quote: the first radio receiver demonstrated **May 7, 1895**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-jambonz-pstn-def
+  claim_en: PSTN is the classic telephone network for regular calls; it gives a stable connection but is not suited to direct
+    integration with digital systems.
+  claim_ru: PSTN — классическая телефонная сеть для обычных звонков; даёт стабильное соединение, но не подходит для прямой
+    интеграции с цифровыми системами.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:29
+    quote: the classic telephone network through which regular calls are made
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-jambonz-sip-def
+  claim_en: SIP is a protocol that converts voice into digital format and carries it over the internet (Voice over IP), managing
+    call set-up, routing and termination.
+  claim_ru: SIP — протокол, который преобразует голос в цифровой формат и передаёт его по интернету (Voice over IP), управляя
+    установлением, маршрутизацией и завершением звонков.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rfc-3261
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:30
+    quote: a protocol that converts voice into digital format and allows it to be transmitted over the internet
+    relation: supports
+  - source: rfc-3261
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:30
+    quote: It manages the establishment, routing, and termination of calls.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-jambonz-sip-trunk-def
+  claim_en: A SIP trunk is a virtual channel through which calls from the telephone network enter an internet system such
+    as Jambonz; it receives the call, converts it into a SIP session and passes control to Jambonz.
+  claim_ru: SIP-транк — виртуальный канал, по которому звонки из телефонной сети попадают в интернет-систему вроде Jambonz;
+    он принимает звонок, преобразует в SIP-сессию и передаёт управление Jambonz.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rfc-3261
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:32
+    quote: This is a virtual channel through which calls from the telephone network enter the internet system
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-jambonz-five-stage-flow
+  claim_en: 'The path of a voice call has five stages: caller; SIP trunk; Jambonz receiving the call and sending a webhook;
+    the backend returning JSON with verbs; Jambonz executing the verbs (speech synthesis, audio collection, routing).'
+  claim_ru: 'Путь голосового звонка состоит из пяти этапов: звонящий; SIP-транк; Jambonz принимает звонок и шлёт вебхук; бэкенд
+    возвращает JSON с глаголами; Jambonz исполняет глаголы (синтез речи, сбор аудио, маршрутизация).'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:60
+    quote: Receives the call, creates a session, and sends a webhook to your application.
+    relation: supports
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:68
+    quote: Processes the event and returns JSON with instructions (verbs).
+    relation: supports
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:82
+    quote: This sequence reflects the entire path of the voice call
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The Jambonz documentation (for the version in use) describing a different call flow, event model or verb
+    set than the article gives.
+  falsifiable_by_ru: Документация Jambonz (для используемой версии), описывающая иной поток звонка, модель событий или набор
+    глаголов, чем в статье.
+  alternatives_en:
+  - A real call may pass through more stages (media gateways, SBCs, recording) than the five listed.
+  alternatives_ru:
+  - Реальный звонок может проходить больше этапов (медиашлюзы, SBC, запись), чем пять перечисленных.
+  assumptions_en:
+  - The five-stage table is a simplified model of a Jambonz call, taken from unnamed documentation.
+  assumptions_ru:
+  - Таблица из пяти этапов — упрощённая модель звонка Jambonz из неназванной документации.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-jambonz-jambonz-def
+  claim_en: Jambonz is a platform that makes phone calls programmatically controlled; it is used to build Voice AI applications
+    where calls are received, routed, converted to text, voiced through TTS and connected to external AI models.
+  claim_ru: Jambonz — платформа, делающая телефонные звонки программно управляемыми; на ней строят Voice AI-приложения, где
+    звонки принимаются, маршрутизируются, переводятся в текст, озвучиваются через TTS и связываются с внешними ИИ-моделями.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:90
+    quote: a platform that makes phone calls programmatically controlled
+    relation: supports
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:91
+    quote: Jambonz is used to create  **Voice AI applications**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The Jambonz project describing itself as something other than a programmable voice/CPaaS platform.
+  falsifiable_by_ru: Проект Jambonz описывает себя иначе, чем программируемую голосовую/CPaaS-платформу.
+  alternatives_en:
+  - Jambonz may be better described as an open-source CPaaS or SBC-based media layer than as a Voice AI platform.
+  alternatives_ru:
+  - Jambonz точнее описывать как открытый CPaaS или медиаслой на базе SBC, чем как платформу Voice AI.
+  assumptions_en:
+  - The unnamed platform documentation is the basis of the article and the described version is current.
+  assumptions_ru:
+  - Основой статьи служит неназванная документация платформы, а описанная версия актуальна.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-jambonz-jambonz-open-flexible
+  claim_en: 'The platform is open and flexible: it supports any SIP trunks, STT/TTS services and LLM providers, so users can
+    build their own voice pipelines.'
+  claim_ru: 'Платформа открыта и гибка: поддерживает любые SIP-транки, STT/TTS-сервисы и LLM-провайдеров, позволяя строить
+    собственные голосовые конвейеры.'
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:93
+    quote: it supports any SIP trunks, STT/TTS services, and LLM providers
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-jambonz-webhook-json-model
+  claim_en: 'Jambonz and the application interact over webhooks or WebSocket: the system sends call events and the application
+    answers with JSON instructions, a sequence of commands that defines the conversation logic.'
+  claim_ru: 'Jambonz и приложение взаимодействуют через вебхуки или WebSocket: система присылает события звонка, а приложение
+    отвечает JSON-инструкциями — последовательностью команд, задающей логику разговора.'
+  type: mechanism
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:94
+    quote: Interaction between Jambonz and the application occurs via **webhooks or WebSocket connections**.
+    relation: supports
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:94
+    quote: the application responds **with JSON instructions.**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The Jambonz documentation (for the version in use) describing a different call flow, event model or verb
+    set than the article gives.
+  falsifiable_by_ru: Документация Jambonz (для используемой версии), описывающая иной поток звонка, модель событий или набор
+    глаголов, чем в статье.
+  alternatives_en:
+  - Some Jambonz integrations use other transports or application models (for example a WebSocket-only session) than the webhook/JSON
+    picture.
+  alternatives_ru:
+  - Часть интеграций Jambonz использует иные транспорты или модели приложения (например, только WebSocket), чем картина вебхук/JSON.
+  assumptions_en:
+  - The unnamed platform documentation is the basis of the article and the described version is current.
+  assumptions_ru:
+  - Основой статьи служит неназванная документация платформы, а описанная версия актуальна.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-jambonz-lab-memory
+  claim_en: 'Early in his studies, telephony resembled work with analogue measuring instruments: signals recorded with millivoltmeters,
+    distorted waveforms analysed, switching diagrams drawn on large sheets; cloud APIs did not exist, but the principles (measure,
+    transmit, process, interpret) were the same.'
+  claim_ru: 'Когда автор начинал изучать телефонию, она напоминала работу с аналоговыми измерительными приборами: сигналы
+    записывали милливольтметрами, анализировали искажённые формы, схемы коммутации рисовали на больших листах; облачных API
+    не было, но принципы (измерить, передать, обработать, интерпретировать) те же.'
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:96
+    quote: In laboratories, we recorded signals using **millivoltmeters**, analyzed distorted waveforms, and drew switching
+      diagrams on large sheets.
+    relation: supports
+  - source: self
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:96
+    quote: 'the principles were the same: measure, transmit, process, interpret'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-jambonz-lab-photo-captions
+  claim_en: Photo captions name a laboratory millivoltmeter B3-38A at the Odessa Academy of Communications and drawings of
+    circuit diagrams as a traditional engineering practice.
+  claim_ru: Подписи к фото называют лабораторный милливольтметр В3-38А Одесской академии связи и чертежи принципиальных схем
+    как традиционную инженерную практику.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:100
+    quote: 'Photo: laboratory millivoltmeter B3-38A, Odessa Academy of Communications'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-jambonz-verbs-declarative
+  claim_en: Jambonz describes call processes with declarative commands called verbs, which determine the behaviour of the
+    call (when to answer, what to say, how to connect AI); combining verbs in a JSON scenario shapes the call from start to
+    finish.
+  claim_ru: Jambonz описывает процессы звонка декларативными командами — глаголами (verbs), задающими поведение звонка (когда
+    ответить, что сказать, как подключить ИИ); комбинируя глаголы в JSON-сценарии, разработчик формирует звонок от начала
+    до конца.
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:106
+    quote: declarative commands called *verbs*
+    relation: supports
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:110
+    quote: By combining verbs in a JSON scenario, the developer shapes the call behavior from start to finish.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The Jambonz documentation (for the version in use) describing a different call flow, event model or verb
+    set than the article gives.
+  falsifiable_by_ru: Документация Jambonz (для используемой версии), описывающая иной поток звонка, модель событий или набор
+    глаголов, чем в статье.
+  alternatives_en:
+  - Call logic may require imperative handling in the application that verbs do not cover.
+  alternatives_ru:
+  - Логика звонка может требовать императивной обработки в приложении, которую глаголы не покрывают.
+  assumptions_en:
+  - The unnamed platform documentation is the basis of the article and the described version is current.
+  assumptions_ru:
+  - Основой статьи служит неназванная документация платформы, а описанная версия актуальна.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-jambonz-verb-catalogue
+  claim_en: 'The article''s verb catalogue: call management (answer, hangup, redirect, pause); speech and audio (say, play,
+    gather, listen, transcribe, synthesizer); AI/NLP (LLM, Dialogflow, Rasa); connections (dial, conference, enqueue, dequeue,
+    leave); SIP (sip-decline, sip-refer, sip-request); service (tag, config, alert).'
+  claim_ru: 'Каталог глаголов в статье: управление звонком (answer, hangup, redirect, pause); речь и аудио (say, play, gather,
+    listen, transcribe, synthesizer); ИИ/NLP (LLM, Dialogflow, Rasa); соединения (dial, conference, enqueue, dequeue, leave);
+    SIP (sip-decline, sip-refer, sip-request); служебные (tag, config, alert).'
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:120
+    quote: '`answer`, `hangup`, `redirect`, `pause`'
+    relation: supports
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:126
+    quote: '`say`, `play`, `gather`, `listen`, `transcribe`, `synthesizer`'
+    relation: supports
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:132
+    quote: '`LLM`, `Dialogflow`, `Rasa`'
+    relation: supports
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:138
+    quote: '`dial`, `conference`, `enqueue`, `dequeue`, `leave`'
+    relation: supports
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:144
+    quote: '`sip-decline`, `sip-refer`, `sip-request`'
+    relation: supports
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:150
+    quote: '`tag`, `config`, `alert`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-jambonz-verbs-cover-ivr-to-ai
+  claim_en: This set of commands describes voice logic completely declaratively, from simple IVR to complex AI dialogues.
+  claim_ru: Этот набор команд описывает голосовую логику полностью декларативно — от простого IVR до сложных ИИ-диалогов.
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:154
+    quote: This set of commands allows describing voice logic completely declaratively — from simple IVR to complex AI dialogues.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-jambonz-step1-incoming-webhook
+  claim_en: On an incoming call Jambonz receives it via SIP and sends the backend a webhook with the number, time, session
+    identifier (call_sid) and call direction; the backend answers with a JSON scenario, e.g. greet and start listening to
+    speech.
+  claim_ru: При входящем звонке Jambonz принимает его по SIP и шлёт бэкенду вебхук с номером, временем, идентификатором сессии
+    (call_sid) и направлением звонка; бэкенд отвечает JSON-сценарием, например поприветствовать и начать слушать речь.
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:162
+    quote: 'sending **webhook** with call information: number, time, session identifier (`call_sid`) and call direction'
+    relation: supports
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:168
+    quote: '{ verb: ''say'', text: ''Hello. Describe your dream.'' }'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-jambonz-say-gather-roles
+  claim_en: In the greeting example, say synthesises speech via TTS and gather turns on speech recognition (STT) and waits
+    for the user's reply.
+  claim_ru: В примере приветствия say синтезирует речь через TTS, а gather включает распознавание речи (STT) и ждёт ответа
+    пользователя.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:174
+    quote: '`say` — synthesizes speech via TTS;'
+    relation: supports
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:175
+    quote: '`gather` — includes speech recognition (STT) and waits for user response.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-jambonz-step2-llm-loop
+  claim_en: When the user speaks, Jambonz sends the recognised text to the backend via actionHook; any LLM (for example GPT
+    or Gemini) can generate the reply, and returning say plus gather again creates a dialogue cycle.
+  claim_ru: Когда пользователь говорит, Jambonz отправляет распознанный текст бэкенду через actionHook; ответ может сгенерировать
+    любая LLM (например, GPT или Gemini), а возврат say и gather снова создаёт цикл диалога.
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:179
+    quote: Jambonz sends the recognized text to your backend via  `actionHook`
+    relation: supports
+  - source: llm-providers
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:179
+    quote: You can then use any LLM model (e.g., GPT or Gemini) to generate a response
+    relation: supports
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:192
+    quote: '**a dialog cycle** where Jambonz responds with voice, and AI manages the content of the conversation'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A Jambonz setup where the recognised text does not reach the application via actionHook, or where gather
+    plus say does not loop, as documented.
+  falsifiable_by_ru: Конфигурация Jambonz, где распознанный текст не приходит в приложение через actionHook или связка gather
+    и say не образует цикл, как описано в документации.
+  alternatives_en:
+  - Voice AI can also be built with streaming speech-to-speech models without a text round-trip.
+  alternatives_ru:
+  - Голосовой ИИ можно строить и на потоковых моделях речь-в-речь без текстового круга.
+  assumptions_en:
+  - The article's code sketches reflect real Jambonz behaviour and the named LLM providers can be called this way.
+  assumptions_ru:
+  - Фрагменты кода отражают реальное поведение Jambonz, а названных провайдеров LLM можно вызывать так.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-jambonz-step3-hangup
+  claim_en: 'To end the conversation the application returns final commands: say a farewell and hangup.'
+  claim_ru: 'Для завершения разговора приложение возвращает финальные команды: попрощаться (say) и положить трубку (hangup).'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:200
+    quote: '{ verb: ''say'', text: ''Thank you for the conversation. Goodbye.'' },'
+    relation: supports
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:201
+    quote: '{ verb: ''hangup'' }'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-jambonz-components-protocols
+  claim_en: The components and protocols are SIP/RTP (signal and audio), HTTP/WebSocket (Jambonz to application), STT/TTS
+    (speech to text and back) and an LLM API (semantic part of the dialogue).
+  claim_ru: 'Компоненты и протоколы: SIP/RTP (сигнал и аудио), HTTP/WebSocket (Jambonz — приложение), STT/TTS (речь в текст
+    и обратно), LLM API (смысловая часть диалога).'
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rfc-3261
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:206
+    quote: '**SIP / RTP** — transmit signal and audio;'
+    relation: supports
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:207
+    quote: '**HTTP / WebSocket** — provide communication between Jambonz and the application;'
+    relation: supports
+  - source: llm-providers
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:209
+    quote: '**LLM API** — is responsible for the semantic part of the dialogue.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-jambonz-code-adaptable
+  claim_en: Because behaviour is described in code, communication logic can be adapted to tasks such as consultations, customer
+    support, interviews and research sessions.
+  claim_ru: 'Поскольку поведение описано кодом, логику общения можно адаптировать под задачи: консультации, поддержку клиентов,
+    интервью, исследовательские сессии.'
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:211
+    quote: consultations, customer support, interviews, research sessions
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-jambonz-conclusion-radio-to-json
+  claim_en: 'Today calls are managed as engineers once managed radio signals, only the scheme is in a JSON file and an LLM
+    works instead of an antenna; every communication technology from radio to neural interfaces solves the same problem: to
+    be heard and understood.'
+  claim_ru: 'Сегодня звонками управляют так же, как инженеры когда-то радиосигналами, — только схема лежит в JSON-файле, а
+    вместо антенны работает LLM; любая технология связи, от радио до нейроинтерфейсов, решает одну задачу: быть услышанным
+    и понятым.'
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:215
+    quote: Today we manage calls just as engineers once managed radio signals
+    relation: supports
+  - source: self
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:217
+    quote: solves the same problem — to be heard and to be understood
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None — an opinion and an analogy; the record is wrong only if the quoted closing lines do not say this.
+  falsifiable_by_ru: Нет — мнение и аналогия; запись ошибочна, только если цитируемые заключительные строки этого не говорят.
+  alternatives_en:
+  - The radio-to-JSON analogy may hide that modern call control also handles state, billing and compliance not present in
+    radio.
+  alternatives_ru:
+  - Аналогия радио и JSON может скрывать, что современное управление звонками включает состояние, биллинг и регуляторику,
+    которых нет в радио.
+  assumptions_en:
+  - Engineers who managed radio signals and developers who write call scenarios solve comparable problems.
+  assumptions_ru:
+  - Инженеры, управлявшие радиосигналами, и разработчики сценариев звонков решают сопоставимые задачи.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-jambonz-dream-greeting-example
+  claim_en: The sample greeting in the article is 'Hello. Describe your dream.', and the author names research sessions among
+    the uses; the article does not link this example to any ASRP dream study.
+  claim_ru: Пример приветствия в статье — «Hello. Describe your dream.», а среди применений автор называет исследовательские
+    сессии; статья не связывает этот пример ни с каким исследованием снов ASRP.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:168
+    quote: '{ verb: ''say'', text: ''Hello. Describe your dream.'' }'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges the greeting sample (line 168) with the statement that research sessions are among the uses (line
+      211) and adds that the article does not link the example to any ASRP dream study; that last part is an inference, not
+      stated at the locator.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306

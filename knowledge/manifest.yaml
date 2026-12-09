@@ -1,0 +1,119 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+type: content-hub
+counts:
+  documents: 68
+  findings: 2235
+  sources: 799
+  sources_before_dedup: 842
+  sources_identified: 543
+  core: 618
+  runs: 63
+  record_status_proven: 920
+  record_status_stated: 1120
+  record_status_open: 195
+  record_status_refuted: 0
+assembled:
+  at: '2026-12-09'
+  by: agent:2026-12-09:assemble
+  tool: run/assemble.py
+not_extracted: []
+source_aliases:
+  anatomy-of-a-phone-call:
+    kapustin-jambonz-voice-ai: series-part-1
+  for-the-chosen-ones-or-does-magic-really-exist-part-one:
+    science-literature-implicit: science-literature-implicit-chosen1
+  for-the-chosen-ones-or-does-magic-really-exist-part-two:
+    castaneda-teachings-of-don-juan: castaneda-teachings-of-don-juan-chosen2
+    tarot-udemy-course: udemy-tarot-course
+  google-adk-and-startup-technical-guide-ai-agents:
+    author-experience: author-experience-adk-startup
+  how-i-found-my-way-home-or-events-that-change-us-forever-part-four:
+    literature-implicit: literature-implicit-hm4
+  how-i-found-my-way-home-or-events-that-change-us-forever-part-nine:
+    literature-implicit: literature-implicit-hm9
+  how-i-found-my-way-home-or-events-that-change-us-forever-part-one:
+    author-interpretation: author-interpretation-hm1
+  how-i-found-my-way-home-or-events-that-change-us-forever-part-seven:
+    lazar-claims-interviews: lazar-claims-interviews-hm7
+  how-i-found-my-way-home-or-events-that-change-us-forever-part-two:
+    wiki-arecibo-message: arecibo-message-1974
+  how-to-become-a-successful-person-or-what-am-i-doing-wrong:
+    banchenko-know-your-caste: asrp-art-know-caste
+    banchenko-sixth-channel-post: lib-force-of-attraction
+    extrasensory-fundamentals-course: extrasensory-fundamentals-course-succ
+    tarot-udemy-course: udemy-tarot-course
+  how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples:
+    author-experience: author-experience-adk-ui
+  i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus:
+    isee-artifacts-course-fragment: banchenko-artifacts-course
+    isee-castes-eagle-binoculars: lib-castes-eagle-binoculars
+    isee-castes-how-to-become-successful: asrp-how-to-be-successful-article
+    isee-castes-motivation-value-scale: asrp-art-motivation-scale
+  kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026:
+    lms-official-docs: lmstudio-docs
+    lmstudio-github: lmstudio-github-lms
+    nvidia-blog-lms: nvidia-blog
+  know-your-caste:
+    banchenko-castes-eagle-binoculars: lib-castes-eagle-binoculars
+    banchenko-tarot-book: banchenko-tarot-book-litres
+    esp-basics-course: extrasensory-fundamentals-course
+    gaia-hypothesis-wiki: lovelock-margulis-gaia
+    tarot-as-science-udemy-course: udemy-tarot-course
+  liberate-yourself:
+    lib-castes-how-to-become-successful: asrp-how-to-be-successful-article
+    lib-castes-motivation-value-scale: asrp-art-motivation-scale
+  market-of-magical-forms-objects-and-technologies:
+    banchenko-assembly-point: banchenko-assembly-point-market
+    banchenko-know-your-caste: banchenko-know-your-caste-market
+  motivation-and-value-scale-or-the-continuation-of-the-story-with-castes:
+    asrp-know-your-caste-service: asrp-art-know-caste
+    film-no-country-for-old-men: film-no-country-for-old-men-caste
+    udemy-tarot-as-science-course: udemy-tarot-course
+  philosophy-and-the-secret-meaning-donation:
+    asrp-artifacts-course-fragment: asrp-artifacts-course-fragment-don
+    asrp-eagle-binoculars-article: lib-castes-eagle-binoculars
+    asrp-motivation-value-scale-castes-article: asrp-art-motivation-scale
+    asrp-power-of-attraction-article: asrp-power-of-attraction-article-don
+  secret-spell-known-to-all-ussr-citizens-from-tv-screens:
+    banchenko-power-of-attraction: banchenko-power-of-attraction-spell
+    course-extrasensory-basics: extrasensory-fundamentals-course
+    literature-implicit: literature-implicit-spell
+  the-path-to-the-spirit-or-the-warrior-s-way:
+    author-experience: author-experience-warrior-path
+  the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-:
+    author-experience: author-experience-attraction-ch6
+    banchenko-tarot-short-course-book: banchenko-tarot-book
+    crowley-thoth-tarot: crowley-thoth-tarot-attraction-ch6
+    mendeleev-fundamentals-1906: mendeleev-fundamentals-1906-attraction-ch6
+    wikipedia-gaia-hypothesis: lovelock-margulis-gaia
+  tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m:
+    asrp-art-of-dreaming-course: asrp-art-of-dreaming-course-asmpt
+    castaneda-works: castaneda-works-asmpt
+    film-synchronic: film-synchronic-asmpt
+  totem-or-magical-animal-of-power:
+    gaia-hypothesis: lovelock-margulis-gaia
+    magic-tradition: magic-tradition-totem
+  voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue:
+    sip-pstn-standards: rfc-3261
+  what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi:
+    banchenko-art-of-dreaming-2020-course: isee-art-of-dreaming-course
+    kaznacheev-mikhailova-1981: kaznacheev-mikhailova-1981-dreams-bio
+    perov-rabbit-experiments-1965-67: perov-rabbit-experiments-1965-67-dreams-bio
+    wojciechowski-electronic-toys: wojciechowski-electronic-toys-dreams-bio
+  what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic:
+    art-of-dreaming-course: art-of-dreaming-course-covid
+    castaneda-books: castaneda-books-covid
+  what-is-cocoon-the-art-of-dreaming-first-gate:
+    asrp-art-of-dreaming-course: asrp-art-of-dreaming-course-cocoon
+    banchenko-6th-channel-article: lib-force-of-attraction
+    banchenko-castes-articles: banchenko-castes-articles-cocoon
+    banchenko-totem-article: banchenko-totem-article-cocoon
+    banchenko-udemy-tarot: udemy-tarot-course
+    castaneda-works: castaneda-works-cocoon
+    student-reviews-2020: isee-art-of-dreaming-course
+  why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird:
+    asrp-art-successful-person: asrp-how-to-be-successful-article
+    caste-interview-cycle: caste-interview-cycle-eagle
+notes_en: null
+notes_ru: null
