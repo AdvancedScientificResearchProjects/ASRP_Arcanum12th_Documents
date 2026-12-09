@@ -28,28 +28,48 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-magic-fear-of-new-lower-castes
     relation: same
-  notes_en: |-
-    kind: recurring-idea
-    documents (7): d-motivation-and-value-scale-or-the-continuation-of-the-story, d-how-to-become-a-successful-person-or-what-am-i-doin, d-know-your-caste, d-eagle-binoculars-caste-brain-structure, d-for-the-chosen-ones-part-one, d-philosophy-and-the-secret-meaning-donation, d-does-magic-exist
-    strength: 7 documents, direct statements; all own-text or the author's own caste articles.
+  notes_en: 'kind: recurring-idea
+
+    documents (7): d-motivation-and-value-scale-or-the-continuation-of-the-story, d-how-to-become-a-successful-person-or-what-am-i-doin,
+    d-know-your-caste, d-eagle-binoculars-caste-brain-structure, d-for-the-chosen-ones-part-one, d-philosophy-and-the-secret-meaning-donation,
+    d-does-magic-exist
+
+    strength: 7 documents, direct statements; all own-text or the author''s own caste articles.
+
     counter: none found
+
     research: no research link
-    note: The count of human castes is three everywhere; the fourth caste (Magi) is named in the motivation text and implied in the others.
-  notes_ru: |-
-    вид: повторяющаяся идея
-    документы (7): d-motivation-and-value-scale-or-the-continuation-of-the-story, d-how-to-become-a-successful-person-or-what-am-i-doin, d-know-your-caste, d-eagle-binoculars-caste-brain-structure, d-for-the-chosen-ones-part-one, d-philosophy-and-the-secret-meaning-donation, d-does-magic-exist
+
+    note: The count of human castes is three everywhere; the fourth caste (Magi) is named in the motivation text and implied
+    in the others.'
+  notes_ru: 'вид: повторяющаяся идея
+
+    документы (7): d-motivation-and-value-scale-or-the-continuation-of-the-story, d-how-to-become-a-successful-person-or-what-am-i-doin,
+    d-know-your-caste, d-eagle-binoculars-caste-brain-structure, d-for-the-chosen-ones-part-one, d-philosophy-and-the-secret-meaning-donation,
+    d-does-magic-exist
+
     сила: 7 документов, прямые утверждения; всё — собственный голос или собственные статьи автора о кастах.
+
     против: не найдено
+
     исследования: связи с исследованиями нет
-    примечание: Число человеческих каст везде три; четвёртая (Маги) названа в тексте о мотивации и подразумевается в остальных.
+
+    примечание: Число человеческих каст везде три; четвёртая (Маги) названа в тексте о мотивации и подразумевается в остальных.'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     content_level: E0
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Not carried as worded. ''Stated the same way in all of them'' and ''rests on no cited work'' are contradicted
+      by the registry itself: the eagle article retells Saveliev''s fortyfold brain variation (see c-caste-basis-axiom-vs-anatomy).
+      ''By birth'' is printed only in the motivation text (line 9, ''not equal from birth''); f-magic-fear-of-new-lower-castes
+      (fear rules in the lower castes) and f-don-unwilling-to-pay-lower-caste (payment and material position) do not carry
+      ''fixes field of activity, values and access to Magic''. Narrower wording that would hold: five documents (motivation,
+      how-to-become, know-your-caste, eagle, chosen-ones part one) say the caste sets a person''s field of activity or access,
+      in the author''s voice; two more (donation, does-magic-exist) mention lower castes in passing.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-caste-basis-axiom-vs-anatomy
@@ -74,27 +94,43 @@ claims:
     relation: qualifies
   - finding: arcanum12th-documents:f-eagle-science-veils-caste
     relation: qualifies
-  notes_en: |-
-    kind: basis
-    documents (3): d-motivation-and-value-scale-or-the-continuation-of-the-story, d-eagle-binoculars-caste-brain-structure, d-how-to-become-a-successful-person-or-what-am-i-doin
+  notes_en: 'kind: basis
+
+    documents (3): d-motivation-and-value-scale-or-the-continuation-of-the-story, d-eagle-binoculars-caste-brain-structure,
+    d-how-to-become-a-successful-person-or-what-am-i-doin
+
     strength: 3 documents; the anatomy basis rests on one retold video, not opened.
+
     counter: f-eagle-postmortem-only (qualifies); f-eagle-science-veils-caste (qualifies)
+
     research: no research link
-    note: Counter inside the same text: the eagle article admits brain structure can be measured only after death and says science speaks of castes only in a veiled way.
-  notes_ru: |-
-    вид: основание
-    документы (3): d-motivation-and-value-scale-or-the-continuation-of-the-story, d-eagle-binoculars-caste-brain-structure, d-how-to-become-a-successful-person-or-what-am-i-doin
+
+    note: Counter inside the same text: the eagle article admits brain structure can be measured only after death and says
+    science speaks of castes only in a veiled way.'
+  notes_ru: 'вид: основание
+
+    документы (3): d-motivation-and-value-scale-or-the-continuation-of-the-story, d-eagle-binoculars-caste-brain-structure,
+    d-how-to-become-a-successful-person-or-what-am-i-doin
+
     сила: 3 документа; анатомическое основание держится на одном пересказанном видео, которое не открывалось.
+
     против: f-eagle-postmortem-only (qualifies); f-eagle-science-veils-caste (qualifies)
+
     исследования: связи с исследованиями нет
-    примечание: Возражение внутри того же текста: статья об орле признаёт, что строение мозга измеримо только после смерти, и говорит, что наука говорит о кастах лишь завуалированно.
+
+    примечание: Возражение внутри того же текста: статья об орле признаёт, что строение мозга измеримо только после смерти,
+    и говорит, что наука говорит о кастах лишь завуалированно.'
   verification:
     record_status: stated
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried: three documents recounted (motivation: ''axioms and laws''; eagle: Saveliev fortyfold, species-level
+      difference, with its own qualifiers; how-to-become: twelve stages tied to zodiac signs). The counter-members are in
+      the eagle article. Note: the motivation text also says the division is ''purely physical'' and shown in brain structure,
+      so part of the ''shift'' lies inside one text.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-gaia-conscious-planet
@@ -128,28 +164,51 @@ claims:
     note_en: The research hub records the Gaia superorganism among untested mechanism hypotheses of ASRP forecasting papers.
     note_ru: Исследовательский хаб относит суперорганизм Гею к непроверенным гипотезам механизма в прогностических статьях
       ASRP.
-  notes_en: |-
-    kind: recurring-idea
-    documents (8): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-the-power-of-attraction-6th-systemic-channel-tarot, d-artifacts-amulets-manufacturing-and-usage-technologies-co, d-covid-19-taught-me-magic-courses-pandemic, d-for-the-chosen-ones-part-one, d-how-to-become-a-successful-person-or-what-am-i-doin, d-philosophy-and-the-secret-meaning-donation, d-know-your-caste
-    strength: 8 documents, direct statements; only the Artifacts fragment names outside papers (Lenton), which concern planetary self-regulation.
+  notes_en: 'kind: recurring-idea
+
+    documents (8): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-the-power-of-attraction-6th-systemic-channel-tarot,
+    d-artifacts-amulets-manufacturing-and-usage-technologies-co, d-covid-19-taught-me-magic-courses-pandemic, d-for-the-chosen-ones-part-one,
+    d-how-to-become-a-successful-person-or-what-am-i-doin, d-philosophy-and-the-secret-meaning-donation, d-know-your-caste
+
+    strength: 8 documents, direct statements; only the Artifacts fragment names outside papers (Lenton), which concern planetary
+    self-regulation.
+
     counter: research-hub:c-dream-forecasting-mechanism-hypotheses-untested (qualifies)
-    research: research-hub:c-dream-forecasting-mechanism-hypotheses-untested — qualifies — The research hub records the Gaia superorganism among untested mechanism hypotheses of ASRP forecasting papers.
-    note: Drift, not contradiction: 'proven' (adrenochrome, 2020-09) and 'axiom' (attraction, 2020-09) are two framings of the same teaching.
-  notes_ru: |-
-    вид: повторяющаяся идея
-    документы (8): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-the-power-of-attraction-6th-systemic-channel-tarot, d-artifacts-amulets-manufacturing-and-usage-technologies-co, d-covid-19-taught-me-magic-courses-pandemic, d-for-the-chosen-ones-part-one, d-how-to-become-a-successful-person-or-what-am-i-doin, d-philosophy-and-the-secret-meaning-donation, d-know-your-caste
-    сила: 8 документов, прямые утверждения; внешние статьи (Lenton) называет только фрагмент «Артефакты», и они о саморегуляции планеты.
+
+    research: research-hub:c-dream-forecasting-mechanism-hypotheses-untested — qualifies — The research hub records the Gaia
+    superorganism among untested mechanism hypotheses of ASRP forecasting papers.
+
+    note: Drift, not contradiction: ''proven'' (adrenochrome, 2020-09) and ''axiom'' (attraction, 2020-09) are two framings
+    of the same teaching.'
+  notes_ru: 'вид: повторяющаяся идея
+
+    документы (8): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-the-power-of-attraction-6th-systemic-channel-tarot,
+    d-artifacts-amulets-manufacturing-and-usage-technologies-co, d-covid-19-taught-me-magic-courses-pandemic, d-for-the-chosen-ones-part-one,
+    d-how-to-become-a-successful-person-or-what-am-i-doin, d-philosophy-and-the-secret-meaning-donation, d-know-your-caste
+
+    сила: 8 документов, прямые утверждения; внешние статьи (Lenton) называет только фрагмент «Артефакты», и они о саморегуляции
+    планеты.
+
     против: research-hub:c-dream-forecasting-mechanism-hypotheses-untested (qualifies)
-    исследования: research-hub:c-dream-forecasting-mechanism-hypotheses-untested — уточняет — Исследовательский хаб относит суперорганизм Гею к непроверенным гипотезам механизма в прогностических статьях ASRP.
-    примечание: Дрейф, а не противоречие: «доказана» (адренохром, 2020-09) и «аксиома» (притяжение, 2020-09) — две подачи одного учения.
+
+    исследования: research-hub:c-dream-forecasting-mechanism-hypotheses-untested — уточняет — Исследовательский хаб относит
+    суперорганизм Гею к непроверенным гипотезам механизма в прогностических статьях ASRP.
+
+    примечание: Дрейф, а не противоречие: «доказана» (адренохром, 2020-09) и «аксиома» (притяжение, 2020-09) — две подачи
+    одного учения.'
   verification:
     record_status: stated
     evidence_level: E1
     content_level: E0
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried: eight documents recounted from the members; ''proven'' (adrenochrome), ''not a hypothesis but an axiom''
+      (attraction, amulets), and the System/Gea as an agent over individual lives and payments (covid, donation, caste, succ).
+      The two earliest framings are in the same month, so ''drifts'' is a difference of framing, not a dated sequence. Research
+      link by catalog id: the research hub lists the Gaia superorganism among the mechanism hypotheses of the ASRP forecasting
+      papers; relation qualifies holds.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-gaia-peer-review-deferred
@@ -174,41 +233,55 @@ claims:
     relation: qualifies
   - finding: arcanum12th-documents:f-amulets-earth-consciousness-structure-sephiroth
     relation: qualifies
-  notes_en: |-
-    kind: gap
-    documents (6): d-know-your-caste, d-secret-spell-known-to-all-ussr-citizens-from-tv-screens, d-the-society-of-magi-artifacts-course-fragment, d-totem-or-magical-animal-of-power, d-motivation-and-value-scale-or-the-continuation-of-the-story, d-artifacts-amulets-manufacturing-and-usage-technologies-co
-    strength: 6 documents (5 pointing, 1 pointed to); the pointer chain is direct (named article), the papers are named with titles.
+  notes_en: 'kind: gap
+
+    documents (6): d-know-your-caste, d-secret-spell-known-to-all-ussr-citizens-from-tv-screens, d-the-society-of-magi-artifacts-course-fragment,
+    d-totem-or-magical-animal-of-power, d-motivation-and-value-scale-or-the-continuation-of-the-story, d-artifacts-amulets-manufacturing-and-usage-technologies-co
+
+    strength: 6 documents (5 pointing, 1 pointed to); the pointer chain is direct (named article), the papers are named with
+    titles.
+
     counter: f-amulets-lenton-two-selections-model (qualifies); f-amulets-earth-consciousness-structure-sephiroth (qualifies)
+
     research: no research link
-    note: The cocoon fragment makes the same pointer, but its record is open (verifier rejected), so it is not a member.
-  notes_ru: |-
-    вид: пробел
-    документы (6): d-know-your-caste, d-secret-spell-known-to-all-ussr-citizens-from-tv-screens, d-the-society-of-magi-artifacts-course-fragment, d-totem-or-magical-animal-of-power, d-motivation-and-value-scale-or-the-continuation-of-the-story, d-artifacts-amulets-manufacturing-and-usage-technologies-co
+
+    note: The cocoon fragment makes the same pointer, but its record is open (verifier rejected), so it is not a member.'
+  notes_ru: 'вид: пробел
+
+    документы (6): d-know-your-caste, d-secret-spell-known-to-all-ussr-citizens-from-tv-screens, d-the-society-of-magi-artifacts-course-fragment,
+    d-totem-or-magical-animal-of-power, d-motivation-and-value-scale-or-the-continuation-of-the-story, d-artifacts-amulets-manufacturing-and-usage-technologies-co
+
     сила: 6 документов (5 ссылаются, на 1 ссылаются); цепочка ссылок прямая (названа статья), статьи названы с заголовками.
+
     против: f-amulets-lenton-two-selections-model (qualifies); f-amulets-earth-consciousness-structure-sephiroth (qualifies)
+
     исследования: связи с исследованиями нет
-    примечание: Фрагмент о коконе делает ту же отсылку, но его запись open (отклонена проверяющим), поэтому он не член.
+
+    примечание: Фрагмент о коконе делает ту же отсылку, но его запись open (отклонена проверяющим), поэтому он не член.'
   verification:
     record_status: stated
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried: four documents (caste, spell, magi-society, totem) point to peer-reviewed material elsewhere and name
+      no journal; motivation points to the Artifacts article for ''scientific proofs''; the Artifacts article names Lenton''s
+      papers. The closing clause rests on the Artifacts article''s own statement that the academic Gaia hypothesis has poorly
+      described mechanisms and structure while Magic names the Sephiroth structure; Lenton''s papers were not opened, so it
+      is a statement about what the article says they lack.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-assembly-point-central
-  claim_en: 'Eight documents make the position of the assembly point the master variable of the teaching: it decides what
+  claim_en: 'Seven documents make the position of the assembly point the master variable of the teaching: it decides what
     a person perceives, which caste and abilities they have, and Magic is defined as its controlled movement by spells, artifacts
     and practice.'
-  claim_ru: 'Восемь документов делают положение точки сборки главной переменной учения: оно определяет, что человек воспринимает,
+  claim_ru: 'Семь документов делают положение точки сборки главной переменной учения: оно определяет, что человек воспринимает,
     какова его каста и способности, а Магия определяется как её управляемое смещение заклинаниями, артефактами и практикой.'
   members:
   - finding: arcanum12th-documents:f-asmpt-ap-determines-interaction-with-world
     relation: same
   - finding: arcanum12th-documents:f-asmpt-madness-vs-magic
-    relation: same
-  - finding: arcanum12th-documents:f-cocoon-living-vs-inanimate
     relation: same
   - finding: arcanum12th-documents:f-iseeyou-vision-accessible-above-anahata
     relation: same
@@ -222,26 +295,41 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-eagle-defilement-energy-loss
     relation: same
-  notes_en: |-
-    kind: recurring-idea
-    documents (8): d-tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-v, d-what-is-cocoon-the-art-of-dreaming-first-gate, d-i-see-you-greeting-zulus, d-secret-spell-known-to-all-ussr-citizens-from-tv-screens, d-when-everything-fell-into-place, d-market-of-magical-forms-objects-and-technologies, d-know-your-caste, d-eagle-binoculars-caste-brain-structure
-    strength: 8 documents (2020-2021), direct statements; teaching (E0).
+  notes_en: 'kind: recurring-idea
+
+    documents (7): d-tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-v, d-i-see-you-greeting-zulus, d-secret-spell-known-to-all-ussr-citizens-from-tv-screens,
+    d-when-everything-fell-into-place, d-market-of-magical-forms-objects-and-technologies, d-know-your-caste, d-eagle-binoculars-caste-brain-structure
+
+    strength: 7 documents (2020-2021), direct statements; teaching (E0).
+
     counter: none found
-    research: hyperbolic-daat-crystal:p-5-centre-to-assembly-point — same_topic — The DAAT crystal study takes 'raising the assembly point' as a premise to test (L1); no school text names the study.
-  notes_ru: |-
-    вид: повторяющаяся идея
-    документы (8): d-tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-v, d-what-is-cocoon-the-art-of-dreaming-first-gate, d-i-see-you-greeting-zulus, d-secret-spell-known-to-all-ussr-citizens-from-tv-screens, d-when-everything-fell-into-place, d-market-of-magical-forms-objects-and-technologies, d-know-your-caste, d-eagle-binoculars-caste-brain-structure
+
+    research: hyperbolic-daat-crystal:p-5-centre-to-assembly-point — same_topic — The DAAT crystal study takes ''raising the
+    assembly point'' as a premise to test (L1); no school text names the study.'
+  notes_ru: 'вид: повторяющаяся идея
+
+    документы (7): d-tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-v, d-i-see-you-greeting-zulus, d-secret-spell-known-to-all-ussr-citizens-from-tv-screens,
+    d-when-everything-fell-into-place, d-market-of-magical-forms-objects-and-technologies, d-know-your-caste, d-eagle-binoculars-caste-brain-structure
+
     сила: 8 документов (2020-2021), прямые утверждения; учение (E0).
+
     против: не найдено
-    исследования: hyperbolic-daat-crystal:p-5-centre-to-assembly-point — та же тема — Исследование кристалла DAAT берёт «подъём точки сборки» как проверяемую посылку (L1); ни один школьный текст не называет исследование.
+
+    исследования: hyperbolic-daat-crystal:p-5-centre-to-assembly-point — та же тема — Исследование кристалла DAAT берёт «подъём
+    точки сборки» как проверяемую посылку (L1); ни один школьный текст не называет исследование.'
   verification:
     record_status: stated
     evidence_level: E1
     content_level: E0
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried after one removal: f-cocoon-living-vs-inanimate (the assembly point exists only in living cocoons) does
+      not make it the master variable, so it and its document were removed; count corrected from eight to seven documents.
+      The remaining members carry perception (tochka-sborki), controlled movement as Magic (tochka-sborki, spell, market,
+      fellin), caste (know-your-caste, eagle). Research link same_topic to hyperbolic-daat-crystal:p-5-centre-to-assembly-point
+      holds (premise: raising the assembly point).'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-assembly-point-castaneda-plus-chakras
@@ -266,25 +354,37 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-succ-first-extrasensory-channel
     relation: same
-  notes_en: |-
-    kind: basis
-    documents (5): d-tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-v, d-what-is-cocoon-the-art-of-dreaming-first-gate, d-i-see-you-greeting-zulus, d-know-your-caste, d-how-to-become-a-successful-person-or-what-am-i-doin
+  notes_en: 'kind: basis
+
+    documents (5): d-tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-v, d-what-is-cocoon-the-art-of-dreaming-first-gate,
+    d-i-see-you-greeting-zulus, d-know-your-caste, d-how-to-become-a-successful-person-or-what-am-i-doin
+
     strength: 5 documents; Castaneda is quoted directly in 2, the chakra layer is stated in 3 without a source.
+
     counter: none found
-    research: no research link
-  notes_ru: |-
-    вид: основание
-    документы (5): d-tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-v, d-what-is-cocoon-the-art-of-dreaming-first-gate, d-i-see-you-greeting-zulus, d-know-your-caste, d-how-to-become-a-successful-person-or-what-am-i-doin
+
+    research: no research link'
+  notes_ru: 'вид: основание
+
+    документы (5): d-tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-v, d-what-is-cocoon-the-art-of-dreaming-first-gate,
+    d-i-see-you-greeting-zulus, d-know-your-caste, d-how-to-become-a-successful-person-or-what-am-i-doin
+
     сила: 5 документов; Кастанеда прямо цитируется в 2, слой чакр утверждается в 3 без источника.
+
     против: не найдено
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
     record_status: stated
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried: three Castaneda quotations (term, luminous point, threads of light) are in the findings; the chakra scale,
+      extrasensory channels and the caste link appear in iseeyou, know-your-caste and succ with no source printed and not
+      in the quoted Castaneda passages. ''Own additions'' is read as ''not from the quoted passages and no other source printed'',
+      not as proof of invention.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-assembly-point-gradual-vs-sudden
@@ -303,25 +403,35 @@ claims:
     relation: qualifies
   - finding: arcanum12th-documents:f-asmpt-dmt-strong-shift
     relation: qualifies
-  notes_en: |-
-    kind: tension
+  notes_en: 'kind: tension
+
     documents (3): d-secret-spell-known-to-all-ussr-citizens-from-tv-screens, d-when-everything-fell-into-place, d-tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-v
+
     strength: 3 documents; stance difference, not a contradiction (a shift over one night can still be gradual).
-    counter: f-fellin-read-book-all-night (qualifies); f-fellin-spell-moved-assemblage-point (qualifies); f-asmpt-dmt-strong-shift (qualifies)
-    research: no research link
-  notes_ru: |-
-    вид: напряжение
+
+    counter: f-fellin-read-book-all-night (qualifies); f-fellin-spell-moved-assemblage-point (qualifies); f-asmpt-dmt-strong-shift
+    (qualifies)
+
+    research: no research link'
+  notes_ru: 'вид: напряжение
+
     документы (3): d-secret-spell-known-to-all-ussr-citizens-from-tv-screens, d-when-everything-fell-into-place, d-tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-v
+
     сила: 3 документа; различие позиций, не противоречие (сдвиг за ночь может быть плавным).
-    против: f-fellin-read-book-all-night (qualifies); f-fellin-spell-moved-assemblage-point (qualifies); f-asmpt-dmt-strong-shift (qualifies)
-    исследования: связи с исследованиями нет
+
+    против: f-fellin-read-book-all-night (qualifies); f-fellin-spell-moved-assemblage-point (qualifies); f-asmpt-dmt-strong-shift
+    (qualifies)
+
+    исследования: связи с исследованиями нет'
   verification:
     record_status: stated
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried: three documents recounted; the claim itself says the stances are not shown to exclude each other, so
+      it does not assert a contradiction.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-seven-bodies
@@ -342,26 +452,36 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-totem-animal-mental-body-anahata
     relation: same
-  notes_en: |-
-    kind: recurring-idea
-    documents (4): d-how-to-call-the-other-side-electronic-voice, d-the-power-of-attraction-6th-systemic-channel-tarot, d-what-is-cocoon-the-art-of-dreaming-first-gate, d-totem-or-magical-animal-of-power
+  notes_en: 'kind: recurring-idea
+
+    documents (4): d-how-to-call-the-other-side-electronic-voice, d-the-power-of-attraction-6th-systemic-channel-tarot, d-what-is-cocoon-the-art-of-dreaming-first-gate,
+    d-totem-or-magical-animal-of-power
+
     strength: 4 documents, consistent wording; teaching (E0).
+
     counter: none found
-    research: no research link
-  notes_ru: |-
-    вид: повторяющаяся идея
-    документы (4): d-how-to-call-the-other-side-electronic-voice, d-the-power-of-attraction-6th-systemic-channel-tarot, d-what-is-cocoon-the-art-of-dreaming-first-gate, d-totem-or-magical-animal-of-power
+
+    research: no research link'
+  notes_ru: 'вид: повторяющаяся идея
+
+    документы (4): d-how-to-call-the-other-side-electronic-voice, d-the-power-of-attraction-6th-systemic-channel-tarot, d-what-is-cocoon-the-art-of-dreaming-first-gate,
+    d-totem-or-magical-animal-of-power
+
     сила: 4 документа, согласованные формулировки; учение (E0).
+
     против: не найдено
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
     record_status: stated
     evidence_level: E1
     content_level: E0
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried: four documents recounted (how-to-call, attraction, cocoon, totem); own-course source stated in two of
+      them; teaching wording is consistent.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-system-channels-fifteenth-drift
@@ -385,27 +505,43 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-amulets-coin-artifact-13th-channel-use
     relation: same
-  notes_en: |-
-    kind: drift
-    documents (6): d-the-power-of-attraction-6th-systemic-channel-tarot, d-the-seductive-mummy-or-there-would-be-no-happiness-if-not, d-covid-19-taught-me-magic-courses-pandemic, d-the-society-of-magi-artifacts-course-fragment, d-know-your-caste, d-artifacts-amulets-manufacturing-and-usage-technologies-co
+  notes_en: 'kind: drift
+
+    documents (6): d-the-power-of-attraction-6th-systemic-channel-tarot, d-the-seductive-mummy-or-there-would-be-no-happiness-if-not,
+    d-covid-19-taught-me-magic-courses-pandemic, d-the-society-of-magi-artifacts-course-fragment, d-know-your-caste, d-artifacts-amulets-manufacturing-and-usage-technologies-co
+
     strength: 6 documents; the 15th-channel functions come from 3 of them.
+
     counter: none found
+
     research: no research link
-    note: Different functions of one channel need not exclude each other; recorded as drift, not contradiction.
-  notes_ru: |-
-    вид: дрейф
-    документы (6): d-the-power-of-attraction-6th-systemic-channel-tarot, d-the-seductive-mummy-or-there-would-be-no-happiness-if-not, d-covid-19-taught-me-magic-courses-pandemic, d-the-society-of-magi-artifacts-course-fragment, d-know-your-caste, d-artifacts-amulets-manufacturing-and-usage-technologies-co
+
+    note: Different functions of one channel need not exclude each other; recorded as drift, not contradiction.'
+  notes_ru: 'вид: дрейф
+
+    документы (6): d-the-power-of-attraction-6th-systemic-channel-tarot, d-the-seductive-mummy-or-there-would-be-no-happiness-if-not,
+    d-covid-19-taught-me-magic-courses-pandemic, d-the-society-of-magi-artifacts-course-fragment, d-know-your-caste, d-artifacts-amulets-manufacturing-and-usage-technologies-co
+
     сила: 6 документов; функции 15-го канала — из трёх из них.
+
     против: не найдено
+
     исследования: связи с исследованиями нет
-    примечание: Разные функции одного канала не обязательно исключают друг друга; записано как дрейф, не противоречие.
+
+    примечание: Разные функции одного канала не обязательно исключают друг друга; записано как дрейф, не противоречие.'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Not carried as worded. Only three of six documents tie the channels to Tarot arcana (attraction, magi-society,
+      know-your-caste); the mummy and covid memoirs mention the 15th channel and the amulets article the 13th without Tarot.
+      The three jobs of the 15th channel are carried (attraction: complete interaction and deals, since the 15th arcanum layout
+      assesses completed deals; mummy: capture beam; covid: immunity practice). Narrower wording that would hold: six documents
+      number the system channels of the Genius of the Earth, three of them tie the numbers to Tarot arcana, and the 15th channel
+      gets three different jobs.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-tarot-precise-without-accuracy
@@ -423,25 +559,37 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-attraction-ch6-layout-purpose
     relation: same
-  notes_en: |-
-    kind: gap
+  notes_en: 'kind: gap
+
     documents (3): d-for-the-chosen-ones-part-two, d-know-your-caste, d-the-power-of-attraction-6th-systemic-channel-tarot
+
     strength: 3 documents; absence of accuracy data is recorded in the findings themselves.
+
     counter: none found
-    research: no research link
-  notes_ru: |-
-    вид: пробел
+
+    research: no research link'
+  notes_ru: 'вид: пробел
+
     документы (3): d-for-the-chosen-ones-part-two, d-know-your-caste, d-the-power-of-attraction-6th-systemic-channel-tarot
+
     сила: 3 документа; отсутствие данных о точности записано в самих находках.
+
     против: не найдено
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Generalises beyond the documents named: ''no document gives an accuracy figure or a checked outcome'' is a corpus-wide
+      absence, while the findings record the absence in three documents only (chosen-ones part two, know-your-caste; attraction-ch6-layout-purpose
+      does not carry precision or forecasting at all). ''Paid caste determination'' is carried only by the price finding of
+      know-your-caste, which is not a member. Narrower wording that would hold: in chosen-ones part two and know-your-caste
+      Tarot is called precise or used to determine caste and no accuracy figure is given; the only evidence offered is a list
+      of 35 dated posts without content.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-pineal-organ-of-magic
@@ -464,26 +612,42 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-lucid-dim-fluoride-accumulates-pineal
     relation: qualifies
-  notes_en: |-
-    kind: recurring-idea
-    documents (4): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-eleven-or-all-twelve-dimensions-of-your-consciousness, d-i-see-you-greeting-zulus, d-covid-19-taught-me-magic-courses-pandemic
-    strength: 4 documents (2020); the fluoride-accumulation paper is real and retold, but no cited work links the pineal gland to lucid dreaming; the 'full-scale scientific study' of degeneration is unnamed.
+  notes_en: 'kind: recurring-idea
+
+    documents (4): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-eleven-or-all-twelve-dimensions-of-your-consciousness,
+    d-i-see-you-greeting-zulus, d-covid-19-taught-me-magic-courses-pandemic
+
+    strength: 4 documents (2020); the fluoride-accumulation paper is real and retold, but no cited work links the pineal gland
+    to lucid dreaming; the ''full-scale scientific study'' of degeneration is unnamed.
+
     counter: f-lucid-dim-fluoride-accumulates-pineal (qualifies)
-    research: no research link
-  notes_ru: |-
-    вид: повторяющаяся идея
-    документы (4): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-eleven-or-all-twelve-dimensions-of-your-consciousness, d-i-see-you-greeting-zulus, d-covid-19-taught-me-magic-courses-pandemic
-    сила: 4 документа (2020); статья о накоплении фтора реальна и пересказана, но ни одна цитируемая работа не связывает эпифиз с осознанными снами; «полномасштабное научное исследование» о деградации не названо.
+
+    research: no research link'
+  notes_ru: 'вид: повторяющаяся идея
+
+    документы (4): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-eleven-or-all-twelve-dimensions-of-your-consciousness,
+    d-i-see-you-greeting-zulus, d-covid-19-taught-me-magic-courses-pandemic
+
+    сила: 4 документа (2020); статья о накоплении фтора реальна и пересказана, но ни одна цитируемая работа не связывает эпифиз
+    с осознанными снами; «полномасштабное научное исследование» о деградации не названо.
+
     против: f-lucid-dim-fluoride-accumulates-pineal (qualifies)
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     content_level: E0
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'The wording ''it produces adrenochrome for the Magical State'' is not carried by the listed members: the adrenochrome
+      member says adrenochrome accumulates in the pineal gland of a motionless body and raises its function. The finding that
+      says the pineal gland produces adrenochrome (f-adreno-adrenochrome-produced-in-pineal, same document) is not a member.
+      The other clauses are carried (calcification blocks lucid dreaming, organ of multidimensional vision and Egyptian eye,
+      degeneration by 25). Narrower wording that would hold: replace ''produces adrenochrome'' with ''accumulates adrenochrome'',
+      or add the produced-in-pineal finding as a member.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-adrenochrome-article-reused
@@ -500,25 +664,38 @@ claims:
     relation: supports
   - finding: arcanum12th-documents:f-covid-adrenaline-adrenochrome-pineal-restart
     relation: same
-  notes_en: |-
-    kind: chain
-    documents (3): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-eleven-or-all-twelve-dimensions-of-your-consciousness, d-covid-19-taught-me-magic-courses-pandemic
+  notes_en: 'kind: chain
+
+    documents (3): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-eleven-or-all-twelve-dimensions-of-your-consciousness,
+    d-covid-19-taught-me-magic-courses-pandemic
+
     strength: 3 documents; citation is explicit (named article).
+
     counter: none found
-    research: no research link
-  notes_ru: |-
-    вид: цепочка
-    документы (3): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-eleven-or-all-twelve-dimensions-of-your-consciousness, d-covid-19-taught-me-magic-courses-pandemic
+
+    research: no research link'
+  notes_ru: 'вид: цепочка
+
+    документы (3): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-eleven-or-all-twelve-dimensions-of-your-consciousness,
+    d-covid-19-taught-me-magic-courses-pandemic
+
     сила: 3 документа; ссылка явная (статья названа).
+
     против: не найдено
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried in part. The memoir reuse is carried (f-covid-adrenaline-adrenochrome-pineal-restart names the chain and
+      the article). The eleven-dimensions lecture does link to the adrenochrome lecture, but at line 115 it is cited for what
+      the blood-brain barrier is, not ''for the pineal gland''; the member f-lucid-dim-pineal-free-blood-access does not show
+      the citation. Narrower wording that would hold: the eleven-dimensions lecture points to the adrenochrome lecture for
+      the blood-brain barrier, and the covid memoir reuses its adrenaline-adrenochrome-pineal chain.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-breath-ph-opens-access
@@ -539,26 +716,42 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-lucid-dim-decalcification-needs-ion-charge
     relation: same
-  notes_en: |-
-    kind: recurring-idea
-    documents (3): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-consciousness-access-to-the-subconscious-and-direct-contro, d-eleven-or-all-twelve-dimensions-of-your-consciousness
+  notes_en: 'kind: recurring-idea
+
+    documents (3): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-consciousness-access-to-the-subconscious-and-direct-contro,
+    d-eleven-or-all-twelve-dimensions-of-your-consciousness
+
     strength: 3 documents of The Art of Dreaming course (2020); teaching plus retold physiology.
+
     counter: none found
-    research: research-hub:c-banchenko-papers-misstate-duane-kline-kox — same_topic — The hub records how Banchenko papers use Kox 2014 for breathing-induced catecholamines; the consciousness lecture names the same paper.
-  notes_ru: |-
-    вид: повторяющаяся идея
-    документы (3): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-consciousness-access-to-the-subconscious-and-direct-contro, d-eleven-or-all-twelve-dimensions-of-your-consciousness
+
+    research: research-hub:c-banchenko-papers-misstate-duane-kline-kox — same_topic — The hub records how Banchenko papers
+    use Kox 2014 for breathing-induced catecholamines; the consciousness lecture names the same paper.'
+  notes_ru: 'вид: повторяющаяся идея
+
+    документы (3): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-consciousness-access-to-the-subconscious-and-direct-contro,
+    d-eleven-or-all-twelve-dimensions-of-your-consciousness
+
     сила: 3 документа курса «Искусство сновидения» (2020); учение плюс пересказанная физиология.
+
     против: не найдено
-    исследования: research-hub:c-banchenko-papers-misstate-duane-kline-kox — та же тема — Хаб фиксирует, как статьи Банченко используют Kox 2014 о катехоламинах при дыхании; лекция о сознании называет ту же статью.
+
+    исследования: research-hub:c-banchenko-papers-misstate-duane-kline-kox — та же тема — Хаб фиксирует, как статьи Банченко
+    используют Kox 2014 о катехоламинах при дыхании; лекция о сознании называет ту же статью.'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     content_level: E0
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Not carried for the third lecture. The adrenochrome and consciousness lectures link a breathing practice to a
+      blood pH shift. The eleven-dimensions lecture (line 261) says only that blood pH and the charge of air ions must change
+      to remove pineal calcification; it does not mention a breathing practice. Narrower wording that would hold: two lectures
+      teach breathing that shifts blood pH opens access (adrenochrome, hidden states, autonomic control); a third states the
+      pH shift for pineal decalcification without breathing. Research link same_topic to research-hub:c-banchenko-papers-misstate-duane-kline-kox
+      holds by id (Kox 2014).'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-ans-control-stronger-than-sources
@@ -579,27 +772,41 @@ claims:
     relation: qualifies
   - finding: arcanum12th-documents:f-adreno-magical-state-effects
     relation: same
-  notes_en: |-
-    kind: stronger-than-source
+  notes_en: 'kind: stronger-than-source
+
     documents (2): d-consciousness-access-to-the-subconscious-and-direct-contro, d-adrenochrome-superhuman-art-of-dreaming-first-gate
+
     strength: 2 documents; the gap between paper and article is visible inside one article.
+
     counter: f-ans-ctrl-central-not-peripheral (qualifies)
+
     research: no research link
-    note: Neither paper was opened in this corner; the comparison is with the article's own retelling.
-  notes_ru: |-
-    вид: сильнее источника
+
+    note: Neither paper was opened in this corner; the comparison is with the article''s own retelling.'
+  notes_ru: 'вид: сильнее источника
+
     документы (2): d-consciousness-access-to-the-subconscious-and-direct-contro, d-adrenochrome-superhuman-art-of-dreaming-first-gate
+
     сила: 2 документа; разрыв между статьёй-источником и текстом виден внутри одного текста.
+
     против: f-ans-ctrl-central-not-peripheral (qualifies)
+
     исследования: связи с исследованиями нет
-    примечание: Ни одна из статей в этом уголке не открывалась; сравнение — с пересказом самого текста.
+
+    примечание: Ни одна из статей в этом уголке не открывалась; сравнение — с пересказом самого текста.'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'The wording ''their authors concluded central, not conscious, control'' is not carried: the member says the cold-study
+      authors concluded thermoregulation is controlled by the autonomic and central nervous systems rather than by peripheral
+      mechanisms, which is not a conclusion against conscious control. Neither paper was opened. Narrower wording that would
+      hold: the lecture reads the cold-exposure study as ''a direct indication'' that consciousness can control the autonomic
+      nervous system, although, per its own retelling, the authors concluded central rather than peripheral control; the adrenochrome
+      lecture states the same step without a paper.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-planet-wide-brain-sync
@@ -624,26 +831,39 @@ claims:
       hypothesis taken from outside literature.
     note_ru: Исследовательский хаб считает общий электромагнитный или шумановский канал синхронизации снов непроверенной гипотезой
       из внешней литературы.
-  notes_en: |-
-    kind: recurring-idea
-    documents (4): d-what-are-dreams-a-fragment-of-the-course-the-art-of-dream, d-psychokinesis-psionics-are-myths-and-charlatan-fabrications, d-does-magic-exist, d-for-the-chosen-ones-part-two
+  notes_en: 'kind: recurring-idea
+
+    documents (4): d-what-are-dreams-a-fragment-of-the-course-the-art-of-dream, d-psychokinesis-psionics-are-myths-and-charlatan-fabrications,
+    d-does-magic-exist, d-for-the-chosen-ones-part-two
+
     strength: 4 documents; two pairs of repeated wording.
+
     counter: research-hub:c-em-schumann-mechanism-is-hypothesis (qualifies)
-    research: research-hub:c-em-schumann-mechanism-is-hypothesis — qualifies — The research hub holds a shared electromagnetic or Schumann channel for dream synchronisation to be an untested hypothesis taken from outside literature.
-  notes_ru: |-
-    вид: повторяющаяся идея
-    документы (4): d-what-are-dreams-a-fragment-of-the-course-the-art-of-dream, d-psychokinesis-psionics-are-myths-and-charlatan-fabrications, d-does-magic-exist, d-for-the-chosen-ones-part-two
+
+    research: research-hub:c-em-schumann-mechanism-is-hypothesis — qualifies — The research hub holds a shared electromagnetic
+    or Schumann channel for dream synchronisation to be an untested hypothesis taken from outside literature.'
+  notes_ru: 'вид: повторяющаяся идея
+
+    документы (4): d-what-are-dreams-a-fragment-of-the-course-the-art-of-dream, d-psychokinesis-psionics-are-myths-and-charlatan-fabrications,
+    d-does-magic-exist, d-for-the-chosen-ones-part-two
+
     сила: 4 документа; две пары повторённых формулировок.
+
     против: research-hub:c-em-schumann-mechanism-is-hypothesis (qualifies)
-    исследования: research-hub:c-em-schumann-mechanism-is-hypothesis — уточняет — Исследовательский хаб считает общий электромагнитный или шумановский канал синхронизации снов непроверенной гипотезой из внешней литературы.
+
+    исследования: research-hub:c-em-schumann-mechanism-is-hypothesis — уточняет — Исследовательский хаб считает общий электромагнитный
+    или шумановский канал синхронизации снов непроверенной гипотезой из внешней литературы.'
   verification:
     record_status: stated
     evidence_level: E1
     content_level: E0
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried: four documents (two REM mainframe texts with near-identical wording, two Schumann texts); the findings
+      record no source for the Schumann statement. Research link to research-hub:c-em-schumann-mechanism-is-hypothesis (dream
+      synchronisation by a Schumann channel is an untested hypothesis from outside literature) holds as qualifies.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-soviet-biocommunication-shared-sources
@@ -667,31 +887,42 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-dreams-bio-rabbit-period-count-mismatch
     relation: qualifies
-  - finding: research-hub:c-percipient-and-psi-style-reports-unestablished
-    relation: qualifies
-    note_en: The hub treats psi-style reports at a distance as hypothesis generation only.
-    note_ru: Хаб считает пси-сообщения о передаче на расстоянии только источником гипотез.
-  notes_en: |-
-    kind: shared-source
+  notes_en: 'kind: shared-source
+
     documents (2): d-what-are-dreams-a-fragment-of-the-course-the-art-of-dream, d-psychokinesis-psionics-are-myths-and-charlatan-fabrications
+
     strength: 2 documents, explicit named sources (none opened here).
-    counter: f-dreams-bio-rabbit-period-count-mismatch (qualifies); research-hub:c-percipient-and-psi-style-reports-unestablished (qualifies)
-    research: research-hub:c-percipient-and-psi-style-reports-unestablished — qualifies — The hub treats psi-style reports at a distance as hypothesis generation only.
-    note: Dating drift, not contradiction: 'registered and published in 1981' can be read as two events.
-  notes_ru: |-
-    вид: общий источник
+
+    counter: f-dreams-bio-rabbit-period-count-mismatch (qualifies)
+
+    research: no research link (the link to c-percipient-and-psi-style-reports-unestablished was removed by the verifier)
+
+    note: Dating drift, not contradiction: ''registered and published in 1981'' can be read as two events.'
+  notes_ru: 'вид: общий источник
+
     документы (2): d-what-are-dreams-a-fragment-of-the-course-the-art-of-dream, d-psychokinesis-psionics-are-myths-and-charlatan-fabrications
+
     сила: 2 документа, явно названные источники (здесь не открывались).
-    против: f-dreams-bio-rabbit-period-count-mismatch (qualifies); research-hub:c-percipient-and-psi-style-reports-unestablished (qualifies)
-    исследования: research-hub:c-percipient-and-psi-style-reports-unestablished — уточняет — Хаб считает пси-сообщения о передаче на расстоянии только источником гипотез.
-    примечание: Дрейф датировки, не противоречие: «зарегистрированы и опубликованы в 1981» можно читать как два события.
+
+    против: f-dreams-bio-rabbit-period-count-mismatch (qualifies)
+
+    исследования: связи с исследованиями нет (связь с c-percipient-and-psi-style-reports-unestablished снята проверяющим)
+
+    примечание: Дрейф датировки, не противоречие: «зарегистрированы и опубликованы в 1981» можно читать как два события.'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Partly carried. Shared Perov rabbit experiments at 7 km, Kaznacheev and Mikhailova (1981) and CIA material are
+      in both texts, and the 525 vs 535 count is an internal inconsistency of the dreams lecture. ''The two texts date the
+      discovery differently'' is not carried: the psychokinesis text gives no registration year, only ''registered as a discovery
+      and published in 1981'', so there is no 1973 vs 1981 conflict (the claim''s own notes call it drift, not contradiction).
+      The research link to c-percipient-and-psi-style-reports-unestablished does not hold: that research claim is about percipient
+      or remote-viewing sessions (ECP, ESP neuroimaging, ganzfeld), not Soviet rabbit experiments; the member was removed.
+      Narrower wording that would hold: drop the dating clause.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-magic-exist-repeats-chosen-two
@@ -718,25 +949,35 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-chosen2-castaneda-four-enemies
     relation: same
-  notes_en: |-
-    kind: drift
+  notes_en: 'kind: drift
+
     documents (2): d-does-magic-exist, d-for-the-chosen-ones-part-two
+
     strength: 2 documents, five matched points; direct quotes on both sides.
+
     counter: none found
-    research: no research link
-  notes_ru: |-
-    вид: дрейф
+
+    research: no research link'
+  notes_ru: 'вид: дрейф
+
     документы (2): d-does-magic-exist, d-for-the-chosen-ones-part-two
+
     сила: 2 документа, пять совпадающих пунктов; прямые цитаты с обеих сторон.
+
     против: не найдено
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'The repetition is carried: electricity and radio waves, too few real Magi, fear and the lower castes, Semmelweis
+      and Castaneda''s four enemies appear in both texts (checked in documents). The closing inference ''so the corpus restates
+      one argument rather than developing it'' generalises from two documents to the corpus. Narrower wording that would hold:
+      ''Does Magic Exist'' (2023-02) repeats the argument of ''For the chosen ones, part two'' (2020-12) almost point by point.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-magic-is-science-definitions-drift
@@ -759,25 +1000,38 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-pk-magic-as-psionics-provided
     relation: qualifies
-  notes_en: |-
-    kind: drift
-    documents (6): d-for-the-chosen-ones-part-one, d-for-the-chosen-ones-part-two, d-artifacts-amulets-manufacturing-and-usage-technologies-co, d-the-power-of-attraction-6th-systemic-channel-tarot, d-does-magic-exist, d-psychokinesis-psionics-are-myths-and-charlatan-fabrications
+  notes_en: 'kind: drift
+
+    documents (6): d-for-the-chosen-ones-part-one, d-for-the-chosen-ones-part-two, d-artifacts-amulets-manufacturing-and-usage-technologies-co,
+    d-the-power-of-attraction-6th-systemic-channel-tarot, d-does-magic-exist, d-psychokinesis-psionics-are-myths-and-charlatan-fabrications
+
     strength: 6 documents; definitions quoted directly.
+
     counter: f-pk-magic-as-psionics-provided (qualifies)
-    research: no research link
-  notes_ru: |-
-    вид: дрейф
-    документы (6): d-for-the-chosen-ones-part-one, d-for-the-chosen-ones-part-two, d-artifacts-amulets-manufacturing-and-usage-technologies-co, d-the-power-of-attraction-6th-systemic-channel-tarot, d-does-magic-exist, d-psychokinesis-psionics-are-myths-and-charlatan-fabrications
+
+    research: no research link'
+  notes_ru: 'вид: дрейф
+
+    документы (6): d-for-the-chosen-ones-part-one, d-for-the-chosen-ones-part-two, d-artifacts-amulets-manufacturing-and-usage-technologies-co,
+    d-the-power-of-attraction-6th-systemic-channel-tarot, d-does-magic-exist, d-psychokinesis-psionics-are-myths-and-charlatan-fabrications
+
     сила: 6 документов; определения процитированы прямо.
+
     против: f-pk-magic-as-psionics-provided (qualifies)
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Not carried: ''six documents call Magic a science'' - only chosen-ones part two (complex of natural sciences),
+      amulets (advanced science of higher order) and attraction (a science far ahead of scientific communities) do; chosen-ones
+      part one defines Magic as what works but is unexplained, the psionics essay as a special case of psionic abilities ''provided
+      they exist'', and f-magic-not-faith says Magic is not about faith. ''A paradigm beyond science'' is not what attraction-ch6
+      says. Narrower wording that would hold: six documents define Magic in different ways, three of them as a science.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-magic-lead-2000-vs-8000-years
@@ -790,25 +1044,35 @@ claims:
     relation: supports
   - finding: arcanum12th-documents:f-chosen1-magic-ahead-8000-years
     relation: supports
-  notes_en: |-
-    kind: contradiction
+  notes_en: 'kind: contradiction
+
     documents (2): d-artifacts-amulets-manufacturing-and-usage-technologies-co, d-for-the-chosen-ones-part-one
+
     strength: 2 documents, both quotes verified (proven own-text); the document record already links them as contradicts.
+
     counter: none found
-    research: no research link
-  notes_ru: |-
-    вид: противоречие
+
+    research: no research link'
+  notes_ru: 'вид: противоречие
+
     документы (2): d-artifacts-amulets-manufacturing-and-usage-technologies-co, d-for-the-chosen-ones-part-one
+
     сила: 2 документа, обе цитаты проверены (proven own-text); запись документа уже связывает их как contradicts.
+
     против: не найдено
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
     record_status: stated
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried: amulets (2020-09): about 2000 years behind; chosen-ones part one (2020-12): ahead by 8000 years of continuous
+      development; both own-text. The figures answer the same question (how far Magic leads) with different numbers; the scopes
+      differ slightly (physics of multidimensional spaces vs all fields of knowledge), so ''incompatible'' means ''different
+      figures'', not a logical impossibility.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-critics-explained-by-suppression
@@ -841,28 +1105,46 @@ claims:
     relation: undermines
   - finding: arcanum12th-documents:f-market-unregulated-service-market-unverifiable
     relation: undermines
-  notes_en: |-
-    kind: recurring-idea
-    documents (10): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-the-path-to-the-spirit-or-the-warrior-s-way, d-how-to-call-the-other-side-electronic-voice, d-how-i-found-my-way-home-part-three, d-magical-technologies-part-one, d-psychokinesis-psionics-are-myths-and-charlatan-fabrications, d-eagle-binoculars-caste-brain-structure, d-qnx-intel-seapi-autopilot-profiling, d-how-i-found-my-way-home-part-five, d-market-of-magical-forms-objects-and-technologies
+  notes_en: 'kind: recurring-idea
+
+    documents (10): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-the-path-to-the-spirit-or-the-warrior-s-way, d-how-to-call-the-other-side-electronic-voice,
+    d-how-i-found-my-way-home-part-three, d-magical-technologies-part-one, d-psychokinesis-psionics-are-myths-and-charlatan-fabrications,
+    d-eagle-binoculars-caste-brain-structure, d-qnx-intel-seapi-autopilot-profiling, d-how-i-found-my-way-home-part-five,
+    d-market-of-magical-forms-objects-and-technologies
+
     strength: 8 documents assert it (2020-2025: magic, memoir and one technical article); 2 documents are counter.
+
     counter: f-hm5-seek-earthly-origin (undermines); f-market-unregulated-service-market-unverifiable (undermines)
+
     research: no research link
-    note: Counter: the UFO memoir seeks an earthly explanation, and the Market fragment admits magical services cannot be verified.
-  notes_ru: |-
-    вид: повторяющаяся идея
-    документы (10): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-the-path-to-the-spirit-or-the-warrior-s-way, d-how-to-call-the-other-side-electronic-voice, d-how-i-found-my-way-home-part-three, d-magical-technologies-part-one, d-psychokinesis-psionics-are-myths-and-charlatan-fabrications, d-eagle-binoculars-caste-brain-structure, d-qnx-intel-seapi-autopilot-profiling, d-how-i-found-my-way-home-part-five, d-market-of-magical-forms-objects-and-technologies
+
+    note: Counter: the UFO memoir seeks an earthly explanation, and the Market fragment admits magical services cannot be
+    verified.'
+  notes_ru: 'вид: повторяющаяся идея
+
+    документы (10): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-the-path-to-the-spirit-or-the-warrior-s-way, d-how-to-call-the-other-side-electronic-voice,
+    d-how-i-found-my-way-home-part-three, d-magical-technologies-part-one, d-psychokinesis-psionics-are-myths-and-charlatan-fabrications,
+    d-eagle-binoculars-caste-brain-structure, d-qnx-intel-seapi-autopilot-profiling, d-how-i-found-my-way-home-part-five,
+    d-market-of-magical-forms-objects-and-technologies
+
     сила: 8 документов утверждают это (2020-2025: магия, мемуары и одна техническая статья); 2 документа — против.
+
     против: f-hm5-seek-earthly-origin (undermines); f-market-unregulated-service-market-unverifiable (undermines)
+
     исследования: связи с исследованиями нет
-    примечание: Против: мемуар об НЛО ищет земное объяснение, а фрагмент о Рынке признаёт, что магические услуги нельзя проверить.
+
+    примечание: Против: мемуар об НЛО ищет земное объяснение, а фрагмент о Рынке признаёт, что магические услуги нельзя проверить.'
   verification:
     record_status: stated
     evidence_level: E1
     content_level: E0
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried: eight asserting documents recounted (adrenochrome, warrior-path, evp, hm3, magtech, psychokinesis, eagle,
+      qnx) and two counters (hm5, market). ''Shields the claims from ordinary objection'' is the claim''s reading of the pattern;
+      the qnx statement is a mild case (hypothesis labelled as such because data are classified).'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-irreproducibility-shield-persists
@@ -881,25 +1163,37 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-ovs-p1-preparation-hypothesis
     relation: same
-  notes_en: |-
-    kind: presentation
+  notes_en: 'kind: presentation
+
     documents (3): d-for-the-chosen-ones-part-one, d-for-the-chosen-ones-part-two, d-ovsyannikova-banchenko-hypothesis-p1
+
     strength: 3 documents, 2020 and 2026; direct quotes.
+
     counter: none found
-    research: no research link
-  notes_ru: |-
-    вид: подача
+
+    research: no research link'
+  notes_ru: 'вид: подача
+
     документы (3): d-for-the-chosen-ones-part-one, d-for-the-chosen-ones-part-two, d-ovsyannikova-banchenko-hypothesis-p1
+
     сила: 3 документа, 2020 и 2026; прямые цитаты.
+
     против: не найдено
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried for chosen-ones part one (absence of experience is not absence of the technology) and the Ovsyannikova-Banchenko
+      part one hypothesis (lack of reproducibility is not counter-evidence). Not carried for chosen-ones part two: f-chosen2-magic-seen-only-through-derivatives
+      says Magic is never observed directly, which explains missing observation rather than argues that failed reproduction
+      is no evidence. ''The 2020 Magic essays'' (plural) is therefore two documents, not three. Narrower wording that would
+      hold: chosen-ones part one (2020-12) and the Ovsyannikova-Banchenko hypothesis (2026-01) both argue that not meeting
+      or not reproducing a phenomenon is no evidence against it.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-closed-elite-markets
@@ -922,26 +1216,39 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-pk-market-billions
     relation: qualifies
-  notes_en: |-
-    kind: recurring-idea
-    documents (4): d-market-of-magical-forms-objects-and-technologies, d-how-i-found-my-way-home-part-nine, d-how-to-call-the-other-side-electronic-voice, d-psychokinesis-psionics-are-myths-and-charlatan-fabrications
+  notes_en: 'kind: recurring-idea
+
+    documents (4): d-market-of-magical-forms-objects-and-technologies, d-how-i-found-my-way-home-part-nine, d-how-to-call-the-other-side-electronic-voice,
+    d-psychokinesis-psionics-are-myths-and-charlatan-fabrications
+
     strength: 4 documents; the only figure (a public psychics market) concerns an open market, not the closed one.
+
     counter: f-pk-market-billions (qualifies)
-    research: no research link
-  notes_ru: |-
-    вид: повторяющаяся идея
-    документы (4): d-market-of-magical-forms-objects-and-technologies, d-how-i-found-my-way-home-part-nine, d-how-to-call-the-other-side-electronic-voice, d-psychokinesis-psionics-are-myths-and-charlatan-fabrications
+
+    research: no research link'
+  notes_ru: 'вид: повторяющаяся идея
+
+    документы (4): d-market-of-magical-forms-objects-and-technologies, d-how-i-found-my-way-home-part-nine, d-how-to-call-the-other-side-electronic-voice,
+    d-psychokinesis-psionics-are-myths-and-charlatan-fabrications
+
     сила: 4 документа; единственная цифра (публичный рынок экстрасенсов) относится к открытому рынку, а не к закрытому.
+
     против: f-pk-market-billions (qualifies)
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     content_level: E0
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: '''No market data or witness is given'' is a universal negative that no member states for the closed market; the
+      one figure in the findings (billions, 30 billion dollars, from lenta.ru) concerns the open market and is a counter-member.
+      Elite or closed trade is carried in four documents (market, hm9, evp, psychokinesis counter). Narrower wording that
+      would hold: four documents describe technologies as held by initiated elites and traded on closed markets, and the findings
+      show no data for it.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-ancient-civilisations-ahead
@@ -966,26 +1273,39 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-hm8-inference-vimana-research
     relation: same
-  notes_en: |-
-    kind: recurring-idea
-    documents (5): d-i-see-you-greeting-zulus, d-magical-technologies-part-one, d-the-seductive-mummy-or-there-would-be-no-happiness-if-not, d-artifacts-amulets-manufacturing-and-usage-technologies-co, d-how-i-found-my-way-home-part-eight
+  notes_en: 'kind: recurring-idea
+
+    documents (5): d-i-see-you-greeting-zulus, d-magical-technologies-part-one, d-the-seductive-mummy-or-there-would-be-no-happiness-if-not,
+    d-artifacts-amulets-manufacturing-and-usage-technologies-co, d-how-i-found-my-way-home-part-eight
+
     strength: 5 documents; own-text or an implicit tradition, no named source.
+
     counter: none found
-    research: no research link
-  notes_ru: |-
-    вид: повторяющаяся идея
-    документы (5): d-i-see-you-greeting-zulus, d-magical-technologies-part-one, d-the-seductive-mummy-or-there-would-be-no-happiness-if-not, d-artifacts-amulets-manufacturing-and-usage-technologies-co, d-how-i-found-my-way-home-part-eight
+
+    research: no research link'
+  notes_ru: 'вид: повторяющаяся идея
+
+    документы (5): d-i-see-you-greeting-zulus, d-magical-technologies-part-one, d-the-seductive-mummy-or-there-would-be-no-happiness-if-not,
+    d-artifacts-amulets-manufacturing-and-usage-technologies-co, d-how-i-found-my-way-home-part-eight
+
     сила: 5 документов; собственный голос или неявная традиция, без названного источника.
+
     против: не найдено
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     content_level: E0
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Not carried as worded. Only f-mummy-ancient-science-ahead states that ancient science was ahead of ours, and f-magtech-reading-machine-helm-of-ra
+      implies an advanced technology. The Atlantis (biogenic, self-exploration), Set (founder of Egyptian school), amulets
+      (mages kept memory) and hm8 (Vimana research) members do not say the science was ahead of today''s. ''On the authority
+      of an unnamed tradition'' is carried by no member. Narrower wording that would hold: two documents (mummy, magical-technologies)
+      say or imply ancient civilisations had technology or science ahead of today''s; three others only mention earlier civilisations.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-artifacts-necessary-not-measured
@@ -1018,25 +1338,45 @@ claims:
       separate.
     note_ru: Хаб считает, что сообщаемые эффекты кристаллов, биополя и устройств следуют ожиданиям и требуют ослепления для
       разделения.
-  notes_en: |-
-    kind: gap
-    documents (7): d-artifacts-amulets-manufacturing-and-usage-technologies-co, d-market-of-magical-forms-objects-and-technologies, d-for-the-chosen-ones-part-two, d-secret-spell-known-to-all-ussr-citizens-from-tv-screens, d-liberate-yourself, d-covid-19-taught-me-magic-courses-pandemic, d-totem-or-magical-animal-of-power
+  notes_en: 'kind: gap
+
+    documents (7): d-artifacts-amulets-manufacturing-and-usage-technologies-co, d-market-of-magical-forms-objects-and-technologies,
+    d-for-the-chosen-ones-part-two, d-secret-spell-known-to-all-ussr-citizens-from-tv-screens, d-liberate-yourself, d-covid-19-taught-me-magic-courses-pandemic,
+    d-totem-or-magical-animal-of-power
+
     strength: 7 documents; absence of measurement is stated in the findings.
-    counter: f-market-unregulated-service-market-unverifiable (qualifies); research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects (qualifies)
-    research: research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects — qualifies — The hub holds that reported effects of crystals, biofield and devices follow expectation and need blinding to separate.
-  notes_ru: |-
-    вид: пробел
-    документы (7): d-artifacts-amulets-manufacturing-and-usage-technologies-co, d-market-of-magical-forms-objects-and-technologies, d-for-the-chosen-ones-part-two, d-secret-spell-known-to-all-ussr-citizens-from-tv-screens, d-liberate-yourself, d-covid-19-taught-me-magic-courses-pandemic, d-totem-or-magical-animal-of-power
+
+    counter: f-market-unregulated-service-market-unverifiable (qualifies); research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects
+    (qualifies)
+
+    research: research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects — qualifies — The hub holds that
+    reported effects of crystals, biofield and devices follow expectation and need blinding to separate.'
+  notes_ru: 'вид: пробел
+
+    документы (7): d-artifacts-amulets-manufacturing-and-usage-technologies-co, d-market-of-magical-forms-objects-and-technologies,
+    d-for-the-chosen-ones-part-two, d-secret-spell-known-to-all-ussr-citizens-from-tv-screens, d-liberate-yourself, d-covid-19-taught-me-magic-courses-pandemic,
+    d-totem-or-magical-animal-of-power
+
     сила: 7 документов; отсутствие измерений указано в находках.
-    против: f-market-unregulated-service-market-unverifiable (qualifies); research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects (qualifies)
-    исследования: research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects — уточняет — Хаб считает, что сообщаемые эффекты кристаллов, биополя и устройств следуют ожиданиям и требуют ослепления для разделения.
+
+    против: f-market-unregulated-service-market-unverifiable (qualifies); research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects
+    (qualifies)
+
+    исследования: research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects — уточняет — Хаб считает, что
+    сообщаемые эффекты кристаллов, биополя и устройств следуют ожиданиям и требуют ослепления для разделения.'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Not carried as worded. Only amulets defines an artifact by a ''registrable'' influence; only the covid finding
+      records that no measurement is given; for the other six documents the absence of any measurement is not stated in a
+      finding, and ''no document shows a registration'' is a corpus-wide negative. Research link to research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects
+      is weak (it concerns crystals, biofield and device effects on subjective outcomes; the covid artifact is the only such
+      case). Narrower wording that would hold: seven documents present artifacts as necessary tools; the amulets article calls
+      their effect ''registrable''; the covid memoir gives no measurement of the effect.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-daat-crystal-sold-before-study
@@ -1056,27 +1396,43 @@ claims:
       still to run.
     note_ru: Тезис исследования говорит, что данных на людях пока нет; его проверка — рандомизированный двойной слепой этап
       с плацебо, ещё не проведённый.
-  notes_en: |-
-    kind: stronger-than-study
+  notes_en: 'kind: stronger-than-study
+
     documents (2): d-market-of-magical-forms-objects-and-technologies, d-covid-19-taught-me-magic-courses-pandemic
+
     strength: 2 documents plus the study; the link is by object (the DAAT name), not by a citation.
+
     counter: hyperbolic-daat-crystal:t-main (qualifies)
-    research: hyperbolic-daat-crystal:t-main — qualifies — The study's thesis says no human data exist yet; its test is a randomised, double-blind sham-controlled stage still to run.
-    note: Whether the 2020 DAAT crystal is the crystal the study tests is not established; only the name is shared.
-  notes_ru: |-
-    вид: сильнее исследования
+
+    research: hyperbolic-daat-crystal:t-main — qualifies — The study''s thesis says no human data exist yet; its test is a
+    randomised, double-blind sham-controlled stage still to run.
+
+    note: Whether the 2020 DAAT crystal is the crystal the study tests is not established; only the name is shared.'
+  notes_ru: 'вид: сильнее исследования
+
     документы (2): d-market-of-magical-forms-objects-and-technologies, d-covid-19-taught-me-magic-courses-pandemic
+
     сила: 2 документа плюс исследование; связь по объекту (имя DAAT), а не по ссылке.
+
     против: hyperbolic-daat-crystal:t-main (qualifies)
-    исследования: hyperbolic-daat-crystal:t-main — уточняет — Тезис исследования говорит, что данных на людях пока нет; его проверка — рандомизированный двойной слепой этап с плацебо, ещё не проведённый.
-    примечание: Является ли кристалл DAAT 2020 года тем кристаллом, который проверяет исследование, не установлено; общее только имя.
+
+    исследования: hyperbolic-daat-crystal:t-main — уточняет — Тезис исследования говорит, что данных на людях пока нет; его
+    проверка — рандомизированный двойной слепой этап с плацебо, ещё не проведённый.
+
+    примечание: Является ли кристалл DAAT 2020 года тем кристаллом, который проверяет исследование, не установлено; общее
+    только имя.'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Facts carried (market 2020-10-21: DAAT Ver. 2.0 grown in the ''Magic Machine'', auction among students; covid
+      2020-10-09: artifact ''helped me a lot''; research-hub catalog: the DAAT study has no human data yet). The claim joins
+      the two as one object, but the claim''s own notes say the identity is not established; only the name DAAT is shared.
+      Narrower wording that would hold: in 2020 texts a crystal named DAAT is auctioned and said to have helped, and a study
+      of a crystal named DAAT has no human data; the name is shared, identity not established.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-mechanisms-deferred-to-own-articles
@@ -1101,25 +1457,36 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-cocoon-seven-bodies-udemy
     relation: same
-  notes_en: |-
-    kind: basis
-    documents (6): d-for-the-chosen-ones-part-one, d-does-magic-exist, d-i-see-you-greeting-zulus, d-when-everything-fell-into-place, d-know-your-caste, d-what-is-cocoon-the-art-of-dreaming-first-gate
+  notes_en: 'kind: basis
+
+    documents (6): d-for-the-chosen-ones-part-one, d-does-magic-exist, d-i-see-you-greeting-zulus, d-when-everything-fell-into-place,
+    d-know-your-caste, d-what-is-cocoon-the-art-of-dreaming-first-gate
+
     strength: 6 documents; counts computed from sources.yaml (kind own-publication).
+
     counter: none found
-    research: no research link
-  notes_ru: |-
-    вид: основание
-    документы (6): d-for-the-chosen-ones-part-one, d-does-magic-exist, d-i-see-you-greeting-zulus, d-when-everything-fell-into-place, d-know-your-caste, d-what-is-cocoon-the-art-of-dreaming-first-gate
+
+    research: no research link'
+  notes_ru: 'вид: основание
+
+    документы (6): d-for-the-chosen-ones-part-one, d-does-magic-exist, d-i-see-you-greeting-zulus, d-when-everything-fell-into-place,
+    d-know-your-caste, d-what-is-cocoon-the-art-of-dreaming-first-gate
+
     сила: 6 документов; числа посчитаны по sources.yaml (kind own-publication).
+
     против: не найдено
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
     record_status: stated
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried: the six members rest on sources of kind own-publication (or the author''s own course and videos for the
+      seven-bodies member) and the counts recount: 102 own-publication sources, 36 documents. The deferral is carried by the
+      evidence source records, not by the finding wording itself.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-closed-citation-network
@@ -1146,27 +1513,51 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-totem-attraction-article-ref
     relation: same
-  notes_en: |-
-    kind: shared-source
-    documents (7): d-motivation-and-value-scale-or-the-continuation-of-the-story, d-eagle-binoculars-caste-brain-structure, d-how-to-become-a-successful-person-or-what-am-i-doin, d-i-see-you-greeting-zulus, d-for-the-chosen-ones-part-one, d-secret-spell-known-to-all-ussr-citizens-from-tv-screens, d-totem-or-magical-animal-of-power
+  notes_en: 'kind: shared-source
+
+    documents (7): d-motivation-and-value-scale-or-the-continuation-of-the-story, d-eagle-binoculars-caste-brain-structure,
+    d-how-to-become-a-successful-person-or-what-am-i-doin, d-i-see-you-greeting-zulus, d-for-the-chosen-ones-part-one, d-secret-spell-known-to-all-ussr-citizens-from-tv-screens,
+    d-totem-or-magical-animal-of-power
+
     strength: Counts are links_internal with relation cites; members are findings that retell a sibling text.
+
     counter: none found
+
     research: no research link
-    note: Relation 'explains' on four members is forced by the checker: their source records of the sibling texts carry asrp_ref; there it means 'retells another document of this corpus', not 'retells ASRP research'. The same sibling texts also appear under other, unmerged source ids without asrp_ref (e.g. lib-force-of-attraction, banchenko-attraction-article), so those members are 'same'.
-  notes_ru: |-
-    вид: общий источник
-    документы (7): d-motivation-and-value-scale-or-the-continuation-of-the-story, d-eagle-binoculars-caste-brain-structure, d-how-to-become-a-successful-person-or-what-am-i-doin, d-i-see-you-greeting-zulus, d-for-the-chosen-ones-part-one, d-secret-spell-known-to-all-ussr-citizens-from-tv-screens, d-totem-or-magical-animal-of-power
+
+    note: Relation ''explains'' on four members is forced by the checker: their source records of the sibling texts carry
+    asrp_ref; there it means ''retells another document of this corpus'', not ''retells ASRP research''. The same sibling
+    texts also appear under other, unmerged source ids without asrp_ref (e.g. lib-force-of-attraction, banchenko-attraction-article),
+    so those members are ''same''.'
+  notes_ru: 'вид: общий источник
+
+    документы (7): d-motivation-and-value-scale-or-the-continuation-of-the-story, d-eagle-binoculars-caste-brain-structure,
+    d-how-to-become-a-successful-person-or-what-am-i-doin, d-i-see-you-greeting-zulus, d-for-the-chosen-ones-part-one, d-secret-spell-known-to-all-ussr-citizens-from-tv-screens,
+    d-totem-or-magical-animal-of-power
+
     сила: Числа — links_internal с отношением cites; члены — находки, пересказывающие соседний текст.
+
     против: не найдено
+
     исследования: связи с исследованиями нет
-    примечание: Отношение explains у четырёх членов вынуждено проверкой: их записи источников для соседних текстов имеют asrp_ref; там оно значит «пересказывает другой документ корпуса», а не «пересказывает исследование ASRP». Те же соседние тексты встречаются и под другими, не слитыми id источников без asrp_ref (например lib-force-of-attraction, banchenko-attraction-article), поэтому эти члены — same.
+
+    примечание: Отношение explains у четырёх членов вынуждено проверкой: их записи источников для соседних текстов имеют asrp_ref;
+    там оно значит «пересказывает другой документ корпуса», а не «пересказывает исследование ASRP». Те же соседние тексты
+    встречаются и под другими, не слитыми id источников без asrp_ref (например lib-force-of-attraction, banchenko-attraction-article),
+    поэтому эти члены — same.'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'The count is right (Artifacts | Amulets and The Power of Attraction are each cited by 12 documents through links_internal)
+      but ''cite each other more than any outside work'' is not: Castaneda is named in 12 documents and Wikipedia-type pages
+      in 37, so 12 is not more. The ''explains'' relation of the members means ''retells a sibling document'' here (K22),
+      a known format limit. Narrower wording that would hold: the Artifacts | Amulets and Power of Attraction fragments are
+      each cited by 12 documents, as many as Castaneda is named in, and the caste articles point to one another and to the
+      paid caste service.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-castaneda-most-named-outside-author
@@ -1191,25 +1582,38 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-fellin-castaneda-claims-real-doubted
     relation: qualifies
-  notes_en: |-
-    kind: shared-source
-    documents (7): d-tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-v, d-what-is-cocoon-the-art-of-dreaming-first-gate, d-hard-in-learning-easy-in-space, d-the-society-of-magi-artifacts-course-fragment, d-for-the-chosen-ones-part-two, d-the-path-to-the-spirit-or-the-warrior-s-way, d-when-everything-fell-into-place
+  notes_en: 'kind: shared-source
+
+    documents (7): d-tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-v, d-what-is-cocoon-the-art-of-dreaming-first-gate,
+    d-hard-in-learning-easy-in-space, d-the-society-of-magi-artifacts-course-fragment, d-for-the-chosen-ones-part-two, d-the-path-to-the-spirit-or-the-warrior-s-way,
+    d-when-everything-fell-into-place
+
     strength: 7 documents in members, 12 by source count; quotes are from the books but no book was opened here.
+
     counter: f-fellin-castaneda-claims-real-doubted (qualifies)
-    research: no research link
-  notes_ru: |-
-    вид: общий источник
-    документы (7): d-tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-v, d-what-is-cocoon-the-art-of-dreaming-first-gate, d-hard-in-learning-easy-in-space, d-the-society-of-magi-artifacts-course-fragment, d-for-the-chosen-ones-part-two, d-the-path-to-the-spirit-or-the-warrior-s-way, d-when-everything-fell-into-place
+
+    research: no research link'
+  notes_ru: 'вид: общий источник
+
+    документы (7): d-tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-v, d-what-is-cocoon-the-art-of-dreaming-first-gate,
+    d-hard-in-learning-easy-in-space, d-the-society-of-magi-artifacts-course-fragment, d-for-the-chosen-ones-part-two, d-the-path-to-the-spirit-or-the-warrior-s-way,
+    d-when-everything-fell-into-place
+
     сила: 7 документов среди членов, 12 по числу источников; цитаты из книг, но ни одна книга здесь не открывалась.
+
     против: f-fellin-castaneda-claims-real-doubted (qualifies)
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
     record_status: stated
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried and recounted: 21 Castaneda source records in 12 documents; Castaneda is the most frequent outside author
+      (15 author entries; next is Google with 6, excluding the author himself). The doubt (fellin) and the confirmation (warrior-path)
+      are both in the findings.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-wikipedia-scaffold
@@ -1232,25 +1636,39 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-lucid-dim-cilantro-cocoa-detox
     relation: same
-  notes_en: |-
-    kind: shared-source
-    documents (6): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-the-power-of-attraction-6th-systemic-channel-tarot, d-how-i-found-my-way-home-part-six, d-how-i-found-my-way-home-part-two, d-does-magic-exist, d-eleven-or-all-twelve-dimensions-of-your-consciousness
-    strength: Count by id, title or URL containing 'wiki' in sources.yaml; members show the scaffold in 6 documents.
+  notes_en: 'kind: shared-source
+
+    documents (6): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-the-power-of-attraction-6th-systemic-channel-tarot,
+    d-how-i-found-my-way-home-part-six, d-how-i-found-my-way-home-part-two, d-does-magic-exist, d-eleven-or-all-twelve-dimensions-of-your-consciousness
+
+    strength: Count by id, title or URL containing ''wiki'' in sources.yaml; members show the scaffold in 6 documents.
+
     counter: none found
-    research: no research link
-  notes_ru: |-
-    вид: общий источник
-    документы (6): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-the-power-of-attraction-6th-systemic-channel-tarot, d-how-i-found-my-way-home-part-six, d-how-i-found-my-way-home-part-two, d-does-magic-exist, d-eleven-or-all-twelve-dimensions-of-your-consciousness
-    сила: Подсчёт по id, заголовку или URL с 'wiki' в sources.yaml; члены показывают каркас в 6 документах.
+
+    research: no research link'
+  notes_ru: 'вид: общий источник
+
+    документы (6): d-adrenochrome-superhuman-art-of-dreaming-first-gate, d-the-power-of-attraction-6th-systemic-channel-tarot,
+    d-how-i-found-my-way-home-part-six, d-how-i-found-my-way-home-part-two, d-does-magic-exist, d-eleven-or-all-twelve-dimensions-of-your-consciousness
+
+    сила: Подсчёт по id, заголовку или URL с ''wiki'' в sources.yaml; члены показывают каркас в 6 документах.
+
     против: не найдено
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Count carried and recounted (154 records matching wiki, 37 documents) but the contrast clause ''while the claims
+      that carry the teaching rest on the author''s voice'' is not carried by any member and one member contradicts it: f-adreno-gaia-proven,
+      a teaching claim, rests on the Wikipedia page Gaia hypothesis. Members show Wikipedia under definitions, history (Semmelweis,
+      Lazar, 1962 message) and physiology, and a detox method. Narrower wording that would hold: Wikipedia-type pages are
+      the most frequent outside support (154 records, 37 documents) and appear under definitions, history, physiology and
+      one detox method.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-real-papers-used-by-analogy
@@ -1275,25 +1693,40 @@ claims:
     relation: qualifies
   - finding: arcanum12th-documents:f-amulets-lenton-latour-gaia-2-conclusion
     relation: same
-  notes_en: |-
-    kind: stronger-than-source
-    documents (5): d-eleven-or-all-twelve-dimensions-of-your-consciousness, d-consciousness-access-to-the-subconscious-and-direct-contro, d-the-seductive-mummy-or-there-would-be-no-happiness-if-not, d-why-am-i-so-complicated, d-artifacts-amulets-manufacturing-and-usage-technologies-co
-    strength: 5 documents; the limits are the documents' own sentences.
-    counter: f-lucid-dim-model-not-real-brain (qualifies); f-lucid-dim-dimension-is-math-term (qualifies); f-ans-ctrl-central-not-peripheral (qualifies); f-mummy-paper-retraction (qualifies); f-complic-norway-criticised (qualifies)
-    research: no research link
-  notes_ru: |-
-    вид: сильнее источника
-    документы (5): d-eleven-or-all-twelve-dimensions-of-your-consciousness, d-consciousness-access-to-the-subconscious-and-direct-contro, d-the-seductive-mummy-or-there-would-be-no-happiness-if-not, d-why-am-i-so-complicated, d-artifacts-amulets-manufacturing-and-usage-technologies-co
+  notes_en: 'kind: stronger-than-source
+
+    documents (5): d-eleven-or-all-twelve-dimensions-of-your-consciousness, d-consciousness-access-to-the-subconscious-and-direct-contro,
+    d-the-seductive-mummy-or-there-would-be-no-happiness-if-not, d-why-am-i-so-complicated, d-artifacts-amulets-manufacturing-and-usage-technologies-co
+
+    strength: 5 documents; the limits are the documents'' own sentences.
+
+    counter: f-lucid-dim-model-not-real-brain (qualifies); f-lucid-dim-dimension-is-math-term (qualifies); f-ans-ctrl-central-not-peripheral
+    (qualifies); f-mummy-paper-retraction (qualifies); f-complic-norway-criticised (qualifies)
+
+    research: no research link'
+  notes_ru: 'вид: сильнее источника
+
+    документы (5): d-eleven-or-all-twelve-dimensions-of-your-consciousness, d-consciousness-access-to-the-subconscious-and-direct-contro,
+    d-the-seductive-mummy-or-there-would-be-no-happiness-if-not, d-why-am-i-so-complicated, d-artifacts-amulets-manufacturing-and-usage-technologies-co
+
     сила: 5 документов; ограничения — собственные фразы документов.
-    против: f-lucid-dim-model-not-real-brain (qualifies); f-lucid-dim-dimension-is-math-term (qualifies); f-ans-ctrl-central-not-peripheral (qualifies); f-mummy-paper-retraction (qualifies); f-complic-norway-criticised (qualifies)
-    исследования: связи с исследованиями нет
+
+    против: f-lucid-dim-model-not-real-brain (qualifies); f-lucid-dim-dimension-is-math-term (qualifies); f-ans-ctrl-central-not-peripheral
+    (qualifies); f-mummy-paper-retraction (qualifies); f-complic-norway-criticised (qualifies)
+
+    исследования: связи с исследованиями нет'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Not carried for Lenton: the amulets article does not print a limit of Lenton and Latour''s paper; f-amulets-lenton-latour-gaia-2-conclusion
+      only retells it, so ''in each case the article itself prints the limit'' fails for one of the five. The other four are
+      carried (Blue Brain model; central not peripheral; withdrawn rat paper; criticised Norwegian study) in four documents.
+      Narrower wording that would hold: four documents name real papers and then take a step the papers do not take, and the
+      article itself prints the limit.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-lazar-reference-point
@@ -1324,26 +1757,46 @@ claims:
       public evidence.
     note_ru: Исследование относит корабль S-4, стабильный изотоп элемента 115 и историю двигателя к неопровержимым публичными
       данными.
-  notes_en: |-
-    kind: recurring-idea
-    documents (5): d-how-i-found-my-way-home-part-five, d-how-i-found-my-way-home-part-six, d-how-i-found-my-way-home-part-seven, d-how-i-found-my-way-home-part-eight, d-how-i-found-my-way-home-part-nine
+  notes_en: 'kind: recurring-idea
+
+    documents (5): d-how-i-found-my-way-home-part-five, d-how-i-found-my-way-home-part-six, d-how-i-found-my-way-home-part-seven,
+    d-how-i-found-my-way-home-part-eight, d-how-i-found-my-way-home-part-nine
+
     strength: 5 documents of one series (2021-06); retold testimony, not shown.
-    counter: uap-reverse-engineering:p-archives-record-not-validate (qualifies); uap-reverse-engineering:f-lazar-chernobrov-core-lazar-unfalsifiable-with-public-evidence (qualifies)
-    research: uap-reverse-engineering:p-archives-record-not-validate — qualifies — The UAP study records Lazar-related testimony without validating it. | uap-reverse-engineering:f-lazar-chernobrov-core-lazar-unfalsifiable-with-public-evidence — qualifies — The study classes the S-4 craft, a stable element-115 isotope and the propulsion story as unfalsifiable with public evidence.
-  notes_ru: |-
-    вид: повторяющаяся идея
-    документы (5): d-how-i-found-my-way-home-part-five, d-how-i-found-my-way-home-part-six, d-how-i-found-my-way-home-part-seven, d-how-i-found-my-way-home-part-eight, d-how-i-found-my-way-home-part-nine
+
+    counter: uap-reverse-engineering:p-archives-record-not-validate (qualifies); uap-reverse-engineering:f-lazar-chernobrov-core-lazar-unfalsifiable-with-public-evidence
+    (qualifies)
+
+    research: uap-reverse-engineering:p-archives-record-not-validate — qualifies — The UAP study records Lazar-related testimony
+    without validating it. | uap-reverse-engineering:f-lazar-chernobrov-core-lazar-unfalsifiable-with-public-evidence — qualifies
+    — The study classes the S-4 craft, a stable element-115 isotope and the propulsion story as unfalsifiable with public
+    evidence.'
+  notes_ru: 'вид: повторяющаяся идея
+
+    документы (5): d-how-i-found-my-way-home-part-five, d-how-i-found-my-way-home-part-six, d-how-i-found-my-way-home-part-seven,
+    d-how-i-found-my-way-home-part-eight, d-how-i-found-my-way-home-part-nine
+
     сила: 5 документов одной серии (2021-06); пересказанное свидетельство, не показанное.
-    против: uap-reverse-engineering:p-archives-record-not-validate (qualifies); uap-reverse-engineering:f-lazar-chernobrov-core-lazar-unfalsifiable-with-public-evidence (qualifies)
-    исследования: uap-reverse-engineering:p-archives-record-not-validate — уточняет — Исследование НЛО фиксирует свидетельства, связанные с Лазаром, не подтверждая их. | uap-reverse-engineering:f-lazar-chernobrov-core-lazar-unfalsifiable-with-public-evidence — уточняет — Исследование относит корабль S-4, стабильный изотоп элемента 115 и историю двигателя к неопровержимым публичными данными.
+
+    против: uap-reverse-engineering:p-archives-record-not-validate (qualifies); uap-reverse-engineering:f-lazar-chernobrov-core-lazar-unfalsifiable-with-public-evidence
+    (qualifies)
+
+    исследования: uap-reverse-engineering:p-archives-record-not-validate — уточняет — Исследование НЛО фиксирует свидетельства,
+    связанные с Лазаром, не подтверждая их. | uap-reverse-engineering:f-lazar-chernobrov-core-lazar-unfalsifiable-with-public-evidence
+    — уточняет — Исследование относит корабль S-4, стабильный изотоп элемента 115 и историю двигателя к неопровержимым публичными
+    данными.'
   verification:
     record_status: stated
     evidence_level: E1
     content_level: E0
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried: five documents of the series (parts five to nine, 2021-06); the matches (identical object, soft-metal
+      craft described one to one, element 115, Zeta Reticuli on the bracelet) are the author''s statements. Research links
+      by catalog id hold as qualifies: the UAP study records Lazar testimony without validating it and classes the S-4 craft
+      and a stable element-115 isotope as unfalsifiable with public evidence.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-ufo-series-reads-sources-stronger
@@ -1366,25 +1819,42 @@ claims:
     relation: qualifies
     note_en: The study finds only standard superheavy decay signatures for element 115.
     note_ru: Исследование находит у элемента 115 только обычные сигнатуры распада сверхтяжёлых ядер.
-  notes_en: |-
-    kind: stronger-than-source
+  notes_en: 'kind: stronger-than-source
+
     documents (2): d-how-i-found-my-way-home-part-seven, d-how-i-found-my-way-home-part-four
+
     strength: 2 documents; both sides of each gap are quotes in the same document.
-    counter: f-hm7-element-115-synthesised (qualifies); f-hm4-still-unidentified (qualifies); uap-reverse-engineering:f-dubna-element115-refs-no-antigravity-observed (qualifies)
-    research: uap-reverse-engineering:f-dubna-element115-refs-no-antigravity-observed — qualifies — The study finds only standard superheavy decay signatures for element 115.
-  notes_ru: |-
-    вид: сильнее источника
+
+    counter: f-hm7-element-115-synthesised (qualifies); f-hm4-still-unidentified (qualifies); uap-reverse-engineering:f-dubna-element115-refs-no-antigravity-observed
+    (qualifies)
+
+    research: uap-reverse-engineering:f-dubna-element115-refs-no-antigravity-observed — qualifies — The study finds only standard
+    superheavy decay signatures for element 115.'
+  notes_ru: 'вид: сильнее источника
+
     документы (2): d-how-i-found-my-way-home-part-seven, d-how-i-found-my-way-home-part-four
+
     сила: 2 документа; обе стороны каждого разрыва — цитаты из одного документа.
-    против: f-hm7-element-115-synthesised (qualifies); f-hm4-still-unidentified (qualifies); uap-reverse-engineering:f-dubna-element115-refs-no-antigravity-observed (qualifies)
-    исследования: uap-reverse-engineering:f-dubna-element115-refs-no-antigravity-observed — уточняет — Исследование находит у элемента 115 только обычные сигнатуры распада сверхтяжёлых ядер.
+
+    против: f-hm7-element-115-synthesised (qualifies); f-hm4-still-unidentified (qualifies); uap-reverse-engineering:f-dubna-element115-refs-no-antigravity-observed
+    (qualifies)
+
+    исследования: uap-reverse-engineering:f-dubna-element115-refs-no-antigravity-observed — уточняет — Исследование находит
+    у элемента 115 только обычные сигнатуры распада сверхтяжёлых ядер.'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Not carried: (1) the series calls the existence of element 115 ''confirmed'' and notes it was later synthesised
+      with short-lived isotopes; that is consistent with existence being confirmed. The gap would be a stable isotope, which
+      is in the research study, not in these findings; (2) ''officially recognising the existence of UFOs'' and a statement
+      that the phenomena ''remain unidentified'' are not shown to differ (UFO means unidentified), so this is at most a difference
+      of reading. Narrower wording that would hold: the series reads a Defense Department statement as official recognition
+      and notes that the quoted statement says the phenomena remain unidentified; the element-115 step needs the study''s
+      stable-isotope point as a member.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-arecibo-reply-thread
@@ -1405,26 +1875,37 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-hm1-date-inconsistency
     relation: qualifies
-  notes_en: |-
-    kind: recurring-idea
+  notes_en: 'kind: recurring-idea
+
     documents (3): d-how-i-found-my-way-home-part-one, d-how-i-found-my-way-home-part-three, d-how-i-found-my-way-home-part-ten
+
     strength: 3 documents; decoding attributed to unnamed researchers or one named decoder without citation.
+
     counter: f-hm1-date-inconsistency (qualifies)
-    research: no research link
-  notes_ru: |-
-    вид: повторяющаяся идея
+
+    research: no research link'
+  notes_ru: 'вид: повторяющаяся идея
+
     документы (3): d-how-i-found-my-way-home-part-one, d-how-i-found-my-way-home-part-three, d-how-i-found-my-way-home-part-ten
+
     сила: 3 документа; расшифровка приписана неназванным исследователям или одному названному без ссылки.
+
     против: f-hm1-date-inconsistency (qualifies)
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     content_level: E0
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Not carried as worded: the decoding in part three is not attributed only to unnamed researchers (part three names
+      Paul Vigay); part one has ''researchers were surprised''. Dates carried (2001 in parts one and ten, ''the same year
+      2002'' in part three; 19 vs 14 August 2001 inside part one). Narrower wording that would hold: parts one, three and
+      ten treat the Chilbolton pictograms as a reply from another civilisation, citing unnamed researchers (part one) or one
+      named person without a reference (part three); part one gives two dates.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-personal-accounts-without-witness
@@ -1451,25 +1932,38 @@ claims:
     relation: qualifies
   - finding: arcanum12th-documents:f-hm9-origin-unknown
     relation: qualifies
-  notes_en: |-
-    kind: gap
-    documents (5): d-how-i-found-my-way-home-part-five, d-how-i-found-my-way-home-part-eight, d-how-i-found-my-way-home-part-nine, d-hard-in-learning-easy-in-space, d-when-everything-fell-into-place
+  notes_en: 'kind: gap
+
+    documents (5): d-how-i-found-my-way-home-part-five, d-how-i-found-my-way-home-part-eight, d-how-i-found-my-way-home-part-nine,
+    d-hard-in-learning-easy-in-space, d-when-everything-fell-into-place
+
     strength: 5 documents; personal-account findings capped at E1.
+
     counter: f-hard-chronology-uncertain (qualifies); f-hm9-origin-unknown (qualifies)
-    research: no research link
-  notes_ru: |-
-    вид: пробел
-    документы (5): d-how-i-found-my-way-home-part-five, d-how-i-found-my-way-home-part-eight, d-how-i-found-my-way-home-part-nine, d-hard-in-learning-easy-in-space, d-when-everything-fell-into-place
+
+    research: no research link'
+  notes_ru: 'вид: пробел
+
+    документы (5): d-how-i-found-my-way-home-part-five, d-how-i-found-my-way-home-part-eight, d-how-i-found-my-way-home-part-nine,
+    d-hard-in-learning-easy-in-space, d-when-everything-fell-into-place
+
     сила: 5 документов; находки personal-account ограничены уровнем E1.
+
     против: f-hard-chronology-uncertain (qualifies); f-hm9-origin-unknown (qualifies)
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Not carried as worded. For the 1998 object (hm8) the author says he and a friend saw it, so a witness is named,
+      though the friend''s account is retold by the author. ''Several texts admit gaps in that memory'' is carried by one
+      text (hard-in-learning: chronology unknown); f-hm9-origin-unknown is about the provenance of the sequences, not memory.
+      Narrower wording that would hold: the memoirs'' strongest events are told on the author''s recollection alone (a friend
+      is named for the 1998 sighting), and one text admits it does not remember the order of two episodes.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-research-register-hedges
@@ -1498,27 +1992,45 @@ claims:
     relation: undermines
   - finding: arcanum12th-documents:f-crystal-chakra-lai-2012-interpretation
     relation: undermines
-  notes_en: |-
-    kind: presentation
-    documents (5): d-crystals-chakras-energy-centers-scientific-justification, d-ovsyannikova-banchenko-hypothesis-p2, d-time-as-medicine-prospective-asrp-research-in-biomedicine, d-motivation-and-value-scale-or-the-continuation-of-the-story, d-the-power-of-attraction-6th-systemic-channel-tarot
+  notes_en: 'kind: presentation
+
+    documents (5): d-crystals-chakras-energy-centers-scientific-justification, d-ovsyannikova-banchenko-hypothesis-p2, d-time-as-medicine-prospective-asrp-research-in-biomedicine,
+    d-motivation-and-value-scale-or-the-continuation-of-the-story, d-the-power-of-attraction-6th-systemic-channel-tarot
+
     strength: 5 documents; dates from metadata published_at (Time as Medicine is undated).
+
     counter: f-time-med-pilot-tests-striking (undermines); f-crystal-chakra-lai-2012-interpretation (undermines)
+
     research: no research link
-    note: Counter: the same essays also carry stronger statements ('striking' pilots; crystal touch read as confirmation). This claim does not set the crystals article against Time as Medicine (memory hold B).
-  notes_ru: |-
-    вид: подача
-    документы (5): d-crystals-chakras-energy-centers-scientific-justification, d-ovsyannikova-banchenko-hypothesis-p2, d-time-as-medicine-prospective-asrp-research-in-biomedicine, d-motivation-and-value-scale-or-the-continuation-of-the-story, d-the-power-of-attraction-6th-systemic-channel-tarot
+
+    note: Counter: the same essays also carry stronger statements (''striking'' pilots; crystal touch read as confirmation).
+    This claim does not set the crystals article against Time as Medicine (memory hold B).'
+  notes_ru: 'вид: подача
+
+    документы (5): d-crystals-chakras-energy-centers-scientific-justification, d-ovsyannikova-banchenko-hypothesis-p2, d-time-as-medicine-prospective-asrp-research-in-biomedicine,
+    d-motivation-and-value-scale-or-the-continuation-of-the-story, d-the-power-of-attraction-6th-systemic-channel-tarot
+
     сила: 5 документов; даты из metadata published_at («Время как лекарство» без даты).
+
     против: f-time-med-pilot-tests-striking (undermines); f-crystal-chakra-lai-2012-interpretation (undermines)
+
     исследования: связи с исследованиями нет
-    примечание: Против: те же эссе содержат и более сильные утверждения («поразительные» пилоты; касание кристалла как подтверждение). Это утверждение не противопоставляет статью о кристаллах «Времени как лекарству» (запрет памяти B).
+
+    примечание: Против: те же эссе содержат и более сильные утверждения («поразительные» пилоты; касание кристалла как подтверждение).
+    Это утверждение не противопоставляет статью о кристаллах «Времени как лекарству» (запрет памяти B).'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Not carried as worded. Counter-members in the registry show the same essays state strong sentences (pilot tests
+      ''striking''; crystal touch read as confirmation), so ''label their central claims hypothetical'' is true only for some
+      claims; Time as Medicine is undated, so ''2025-2026'' does not cover it. The 2020 contrast rests on two findings (caste
+      axioms, Gaia axiom), not on ''the 2020 course texts'' as a class (some 2020 texts hedge). Narrower wording that would
+      hold: three essays (crystals, Ovsyannikova-Banchenko part two, Time as Medicine) label some claims hypothetical and
+      ask for validation while stating others strongly; two 2020 texts state their teachings as axioms.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-time-as-medicine-stronger-than-studies
@@ -1547,27 +2059,52 @@ claims:
     relation: qualifies
     note_en: The platform study holds no data of its own for a kinetics shift; the sub-studies hold it.
     note_ru: Платформенное исследование не имеет собственных данных о сдвиге кинетики; они в подисследованиях.
-  notes_en: |-
-    kind: stronger-than-study
+  notes_en: 'kind: stronger-than-study
+
     documents (1): d-time-as-medicine-prospective-asrp-research-in-biomedicine
-    strength: 1 document (pivotal: the only school text that retells the ASRP biomedical programme, with an asrp_ref source) against 3 research claims.
-    counter: research-hub:c-all-asrp-results-preliminary-not-confirmatory (undermines); research-hub:c-no-direct-primary-endpoint-measured (undermines); hyperbolic-platform:p-1 (qualifies)
-    research: research-hub:c-all-asrp-results-preliminary-not-confirmatory — undermines — All hyperbolic-field results are tier C, none confirmatory. | research-hub:c-no-direct-primary-endpoint-measured — undermines — No hyperbolic-field study measured its direct primary endpoint. | hyperbolic-platform:p-1 — qualifies — The platform study holds no data of its own for a kinetics shift; the sub-studies hold it. | research-hub:c-channel19-accelerates-channel21-decelerates — same_topic — 'Accelerated or slowed' matches the programme's channel claim; channels are not named and date order is not shown.
-    note: The article also hedges (hypothetical status, controlled trials needed); see c-research-register-hedges.
-  notes_ru: |-
-    вид: сильнее исследования
+
+    strength: 1 document (pivotal: the only school text that retells the ASRP biomedical programme, with an asrp_ref source)
+    against 3 research claims.
+
+    counter: research-hub:c-all-asrp-results-preliminary-not-confirmatory (undermines); research-hub:c-no-direct-primary-endpoint-measured
+    (undermines); hyperbolic-platform:p-1 (qualifies)
+
+    research: research-hub:c-all-asrp-results-preliminary-not-confirmatory — undermines — All hyperbolic-field results are
+    tier C, none confirmatory. | research-hub:c-no-direct-primary-endpoint-measured — undermines — No hyperbolic-field study
+    measured its direct primary endpoint. | hyperbolic-platform:p-1 — qualifies — The platform study holds no data of its
+    own for a kinetics shift; the sub-studies hold it. | research-hub:c-channel19-accelerates-channel21-decelerates — same_topic
+    — ''Accelerated or slowed'' matches the programme''s channel claim; channels are not named and date order is not shown.
+
+    note: The article also hedges (hypothetical status, controlled trials needed); see c-research-register-hedges.'
+  notes_ru: 'вид: сильнее исследования
+
     документы (1): d-time-as-medicine-prospective-asrp-research-in-biomedicine
-    сила: 1 документ (ключевой: единственный школьный текст, пересказывающий биомедицинскую программу ASRP, с источником asrp_ref) против 3 исследовательских утверждений.
-    против: research-hub:c-all-asrp-results-preliminary-not-confirmatory (undermines); research-hub:c-no-direct-primary-endpoint-measured (undermines); hyperbolic-platform:p-1 (qualifies)
-    исследования: research-hub:c-all-asrp-results-preliminary-not-confirmatory — подрывает — Все результаты по гиперболическим полям — уровень C, ни одного подтверждающего. | research-hub:c-no-direct-primary-endpoint-measured — подрывает — Ни одно исследование гиперболических полей не измерило прямую первичную конечную точку. | hyperbolic-platform:p-1 — уточняет — Платформенное исследование не имеет собственных данных о сдвиге кинетики; они в подисследованиях. | research-hub:c-channel19-accelerates-channel21-decelerates — та же тема — «Ускоренный или замедленный» совпадает с утверждением программы о каналах; каналы не названы, порядок дат не показан.
-    примечание: Статья также оговаривается (гипотетический статус, нужны контролируемые испытания); см. c-research-register-hedges.
+
+    сила: 1 документ (ключевой: единственный школьный текст, пересказывающий биомедицинскую программу ASRP, с источником asrp_ref)
+    против 3 исследовательских утверждений.
+
+    против: research-hub:c-all-asrp-results-preliminary-not-confirmatory (undermines); research-hub:c-no-direct-primary-endpoint-measured
+    (undermines); hyperbolic-platform:p-1 (qualifies)
+
+    исследования: research-hub:c-all-asrp-results-preliminary-not-confirmatory — подрывает — Все результаты по гиперболическим
+    полям — уровень C, ни одного подтверждающего. | research-hub:c-no-direct-primary-endpoint-measured — подрывает — Ни одно
+    исследование гиперболических полей не измерило прямую первичную конечную точку. | hyperbolic-platform:p-1 — уточняет —
+    Платформенное исследование не имеет собственных данных о сдвиге кинетики; они в подисследованиях. | research-hub:c-channel19-accelerates-channel21-decelerates
+    — та же тема — «Ускоренный или замедленный» совпадает с утверждением программы о каналах; каналы не названы, порядок дат
+    не показан.
+
+    примечание: Статья также оговаривается (гипотетический статус, нужны контролируемые испытания); см. c-research-register-hedges.'
   verification:
     record_status: stated
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried: the three members of the Time as Medicine document quote ''real experiments'', ''striking'' pilots and
+      rate acceleration or slowing, with no data shown; the research catalog lists research-hub:c-all-asrp-results-preliminary-not-confirmatory
+      (all hyperbolic-field results tier C) and research-hub:c-no-direct-primary-endpoint-measured. Relations undermines and
+      qualifies hold. The article''s own hedges are recorded in c-research-register-hedges.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-crystal-eeg-two-works-overstated
@@ -1592,27 +2129,46 @@ claims:
     relation: qualifies
     note_en: Without sham or blinding, expectancy is not excluded.
     note_ru: Без плацебо и ослепления ожидание не исключено.
-  notes_en: |-
-    kind: stronger-than-study
+  notes_en: 'kind: stronger-than-study
+
     documents (1): d-crystals-chakras-energy-centers-scientific-justification
+
     strength: 1 document (pivotal: the only school text that offers crystal-EEG evidence) against the DAAT audit.
-    counter: f-crystal-chakra-vukovic-methodology-limited (qualifies); hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c6-crystals-change-eeg-one-weak-source (undermines); research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects (qualifies)
-    research: hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c6-crystals-change-eeg-one-weak-source — undermines — 'Crystals change EEG' rests on one uncontrolled study plus a dowsing preprint. | research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects — qualifies — Without sham or blinding, expectancy is not excluded.
-    note: Memory hold B: this claim does not say the Lai paper shows crystals affect EEG; Lai findings stay stated.
-  notes_ru: |-
-    вид: сильнее исследования
+
+    counter: f-crystal-chakra-vukovic-methodology-limited (qualifies); hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c6-crystals-change-eeg-one-weak-source
+    (undermines); research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects (qualifies)
+
+    research: hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c6-crystals-change-eeg-one-weak-source — undermines
+    — ''Crystals change EEG'' rests on one uncontrolled study plus a dowsing preprint. | research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects
+    — qualifies — Without sham or blinding, expectancy is not excluded.
+
+    note: Memory hold B: this claim does not say the Lai paper shows crystals affect EEG; Lai findings stay stated.'
+  notes_ru: 'вид: сильнее исследования
+
     документы (1): d-crystals-chakras-energy-centers-scientific-justification
+
     сила: 1 документ (ключевой: единственный школьный текст с данными о кристаллах и ЭЭГ) против аудита DAAT.
-    против: f-crystal-chakra-vukovic-methodology-limited (qualifies); hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c6-crystals-change-eeg-one-weak-source (undermines); research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects (qualifies)
-    исследования: hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c6-crystals-change-eeg-one-weak-source — подрывает — «Кристаллы меняют ЭЭГ» держится на одном неконтролируемом исследовании и препринте с лозоходством. | research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects — уточняет — Без плацебо и ослепления ожидание не исключено.
-    примечание: Запрет памяти B: утверждение не говорит, что статья Lai показывает влияние кристаллов на ЭЭГ; находки о Lai остаются stated.
+
+    против: f-crystal-chakra-vukovic-methodology-limited (qualifies); hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c6-crystals-change-eeg-one-weak-source
+    (undermines); research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects (qualifies)
+
+    исследования: hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c6-crystals-change-eeg-one-weak-source — подрывает
+    — «Кристаллы меняют ЭЭГ» держится на одном неконтролируемом исследовании и препринте с лозоходством. | research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects
+    — уточняет — Без плацебо и ослепления ожидание не исключено.
+
+    примечание: Запрет памяти B: утверждение не говорит, что статья Lai показывает влияние кристаллов на ЭЭГ; находки о Lai
+    остаются stated.'
   verification:
     record_status: stated
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried: the article''s two works are Lai 2012 and Vukovic 2023 (checked in the document); the DAAT audit finding
+      states that ''crystals change EEG'' rests on one uncontrolled study plus a dowsing preprint; the article itself calls
+      the Vukovic method subjective. The catalog says ''uncontrolled'', not ''before/after''; treat ''before/after'' as descriptive
+      only. Memory hold B respected: the claim does not say Lai shows crystals affect EEG.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-chakra-gland-map
@@ -1640,25 +2196,43 @@ claims:
     relation: qualifies
     note_en: The Sat-cakra-nirupana gives no glands or plexuses.
     note_ru: В Шат-чакра-нирупане нет желёз и сплетений.
-  notes_en: |-
-    kind: chain
+  notes_en: 'kind: chain
+
     documents (2): d-crystals-chakras-energy-centers-scientific-justification, d-i-see-you-greeting-zulus
+
     strength: 2 documents plus the DAAT audit.
-    counter: hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c7-gland-map-zero-empirical-sources (undermines); hyperbolic-daat-crystal:f-p3-model-catalog-literature-serpent-power-no-glands-plexuses (qualifies)
-    research: hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c7-gland-map-zero-empirical-sources — undermines — Zero empirical sources for the chakra-plexus-gland map; that 'the chakra article' there is this article is probable, not confirmed. | hyperbolic-daat-crystal:f-p3-model-catalog-literature-serpent-power-no-glands-plexuses — qualifies — The Sat-cakra-nirupana gives no glands or plexuses.
-  notes_ru: |-
-    вид: цепочка
+
+    counter: hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c7-gland-map-zero-empirical-sources (undermines);
+    hyperbolic-daat-crystal:f-p3-model-catalog-literature-serpent-power-no-glands-plexuses (qualifies)
+
+    research: hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c7-gland-map-zero-empirical-sources — undermines
+    — Zero empirical sources for the chakra-plexus-gland map; that ''the chakra article'' there is this article is probable,
+    not confirmed. | hyperbolic-daat-crystal:f-p3-model-catalog-literature-serpent-power-no-glands-plexuses — qualifies —
+    The Sat-cakra-nirupana gives no glands or plexuses.'
+  notes_ru: 'вид: цепочка
+
     документы (2): d-crystals-chakras-energy-centers-scientific-justification, d-i-see-you-greeting-zulus
+
     сила: 2 документа плюс аудит DAAT.
-    против: hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c7-gland-map-zero-empirical-sources (undermines); hyperbolic-daat-crystal:f-p3-model-catalog-literature-serpent-power-no-glands-plexuses (qualifies)
-    исследования: hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c7-gland-map-zero-empirical-sources — подрывает — Ноль эмпирических источников для карты; что «статья о чакрах» там — это эта статья, вероятно, но не подтверждено. | hyperbolic-daat-crystal:f-p3-model-catalog-literature-serpent-power-no-glands-plexuses — уточняет — В Шат-чакра-нирупане нет желёз и сплетений.
+
+    против: hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c7-gland-map-zero-empirical-sources (undermines);
+    hyperbolic-daat-crystal:f-p3-model-catalog-literature-serpent-power-no-glands-plexuses (qualifies)
+
+    исследования: hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c7-gland-map-zero-empirical-sources — подрывает
+    — Ноль эмпирических источников для карты; что «статья о чакрах» там — это эта статья, вероятно, но не подтверждено. |
+    hyperbolic-daat-crystal:f-p3-model-catalog-literature-serpent-power-no-glands-plexuses — уточняет — В Шат-чакра-нирупане
+    нет желёз и сплетений.'
   verification:
     record_status: stated
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried: the map is stated as a hypothesis in the crystals article; the iseeyou text ties True Vision to Ajna
+      and the pineal gland to multidimensional vision; the DAAT audit counts zero empirical sources and the Sanskrit source
+      has no glands or plexuses (catalog ids hold). The audit''s ''the chakra article'' is probably this article, not confirmed
+      (the claim''s own note).'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-gfs-motivates-app-review-signal
@@ -1677,25 +2251,39 @@ claims:
     relation: qualifies
     note_en: No aggregate forecast accuracy is stated for GFS.
     note_ru: Для GFS не указана совокупная точность прогнозов.
-  notes_en: |-
-    kind: chain
+  notes_en: 'kind: chain
+
     documents (1): d-building-an-app-store-review-analysis-pipeline-with-python
+
     strength: 1 document (pivotal: the only technical article that names GFS as its research frame).
+
     counter: global-forecasting-system:p-no-accuracy (qualifies)
-    research: global-forecasting-system:p-no-accuracy — qualifies — No aggregate forecast accuracy is stated for GFS. | global-forecasting-system:t-main — same_topic — The study documents GFS inputs and records no app-review stream.
-  notes_ru: |-
-    вид: цепочка
+
+    research: global-forecasting-system:p-no-accuracy — qualifies — No aggregate forecast accuracy is stated for GFS. | global-forecasting-system:t-main
+    — same_topic — The study documents GFS inputs and records no app-review stream.'
+  notes_ru: 'вид: цепочка
+
     документы (1): d-building-an-app-store-review-analysis-pipeline-with-python
+
     сила: 1 документ (ключевой: единственная техническая статья, называющая GFS своей исследовательской рамкой).
+
     против: global-forecasting-system:p-no-accuracy (qualifies)
-    исследования: global-forecasting-system:p-no-accuracy — уточняет — Для GFS не указана совокупная точность прогнозов. | global-forecasting-system:t-main — та же тема — Исследование описывает входы GFS и не фиксирует потока отзывов о приложениях.
+
+    исследования: global-forecasting-system:p-no-accuracy — уточняет — Для GFS не указана совокупная точность прогнозов. |
+    global-forecasting-system:t-main — та же тема — Исследование описывает входы GFS и не фиксирует потока отзывов о приложениях.'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'The first half is carried (the pipeline names GFS research as motivation and proposes cross-app sentiment as an
+      early indicator of social change). The second half is not: the catalog''s global-forecasting-system:p-no-accuracy concerns
+      forecast accuracy and has no bearing on an app-review pipeline, and the claim that the GFS study ''lists no app-review
+      input'' is not in the catalog text for t-main. Narrower wording that would hold: the App Store review pipeline names
+      GFS research as its motivation; the research hub records no aggregate forecast accuracy for GFS (no relation between
+      the two shown).'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-asrp-named-only-from-2025
@@ -1720,27 +2308,47 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-time-med-local-rhythm-of-time-as-active-agent
     relation: same
-  notes_en: |-
-    kind: presentation
-    documents (7): d-ai-agent-infrastructure-three-paths, d-voice-ai-systems-based-on-jambonz-from-telephony-to-human, d-lm-studio-local-llm-guide-2026, d-how-to-run-llms-locally-with-lm-studio-complete-guide-2026, d-my-personal-exam-llm-agent-google-adk, d-docling-in-working-with-texts-languages-and-knowledge, d-time-as-medicine-prospective-asrp-research-in-biomedicine
-    strength: Counts from a case-insensitive search for 'ASRP' (word) or 'Advanced Scientific Research Projects' in documents/*/content.*.md and published_at in metadata.yaml.
+  notes_en: 'kind: presentation
+
+    documents (7): d-ai-agent-infrastructure-three-paths, d-voice-ai-systems-based-on-jambonz-from-telephony-to-human, d-lm-studio-local-llm-guide-2026,
+    d-how-to-run-llms-locally-with-lm-studio-complete-guide-2026, d-my-personal-exam-llm-agent-google-adk, d-docling-in-working-with-texts-languages-and-knowledge,
+    d-time-as-medicine-prospective-asrp-research-in-biomedicine
+
+    strength: Counts from a case-insensitive search for ''ASRP'' (word) or ''Advanced Scientific Research Projects'' in documents/*/content.*.md
+    and published_at in metadata.yaml.
+
     counter: none found
+
     research: no research link
-    note: published_at values are CMS timestamps; the crystals article (2025) links asrp.media but does not name ASRP in prose.
-  notes_ru: |-
-    вид: подача
-    документы (7): d-ai-agent-infrastructure-three-paths, d-voice-ai-systems-based-on-jambonz-from-telephony-to-human, d-lm-studio-local-llm-guide-2026, d-how-to-run-llms-locally-with-lm-studio-complete-guide-2026, d-my-personal-exam-llm-agent-google-adk, d-docling-in-working-with-texts-languages-and-knowledge, d-time-as-medicine-prospective-asrp-research-in-biomedicine
-    сила: Числа — поиск без учёта регистра 'ASRP' (слово) или 'Advanced Scientific Research Projects' в documents/*/content.*.md и published_at в metadata.yaml.
+
+    note: published_at values are CMS timestamps; the crystals article (2025) links asrp.media but does not name ASRP in prose.'
+  notes_ru: 'вид: подача
+
+    документы (7): d-ai-agent-infrastructure-three-paths, d-voice-ai-systems-based-on-jambonz-from-telephony-to-human, d-lm-studio-local-llm-guide-2026,
+    d-how-to-run-llms-locally-with-lm-studio-complete-guide-2026, d-my-personal-exam-llm-agent-google-adk, d-docling-in-working-with-texts-languages-and-knowledge,
+    d-time-as-medicine-prospective-asrp-research-in-biomedicine
+
+    сила: Числа — поиск без учёта регистра ''ASRP'' (слово) или ''Advanced Scientific Research Projects'' в documents/*/content.*.md
+    и published_at в metadata.yaml.
+
     против: не найдено
+
     исследования: связи с исследованиями нет
-    примечание: Значения published_at — метки CMS; статья о кристаллах (2025) даёт ссылку на asrp.media, но не называет ASRP в тексте.
+
+    примечание: Значения published_at — метки CMS; статья о кристаллах (2025) даёт ссылку на asrp.media, но не называет ASRP
+    в тексте.'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'The counts recount from the files (8 documents name ASRP, all 2025 or later or undated; 43 documents dated 2020-2024
+      name it in none), but members carry seven of the eight documents (the Google ADK integration article has no member)
+      and the closing clause ''which there appears only as the author''s Magic school, courses and social-media series'' contradicts
+      ''none names ASRP'' and has no member. Narrower wording that would hold: delete the closing clause and add a member
+      for the eighth document.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-asrp-self-description-varies
@@ -1763,25 +2371,35 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-time-med-local-rhythm-of-time-as-active-agent
     relation: same
-  notes_en: |-
-    kind: presentation
-    documents (6): d-lm-studio-local-llm-guide-2026, d-ai-agent-infrastructure-three-paths, d-voice-ai-systems-based-on-jambonz-from-telephony-to-human, d-my-personal-exam-llm-agent-google-adk, d-docling-in-working-with-texts-languages-and-knowledge, d-time-as-medicine-prospective-asrp-research-in-biomedicine
+  notes_en: 'kind: presentation
+
+    documents (6): d-lm-studio-local-llm-guide-2026, d-ai-agent-infrastructure-three-paths, d-voice-ai-systems-based-on-jambonz-from-telephony-to-human,
+    d-my-personal-exam-llm-agent-google-adk, d-docling-in-working-with-texts-languages-and-knowledge, d-time-as-medicine-prospective-asrp-research-in-biomedicine
+
     strength: 6 documents; different facets, not contradictions.
+
     counter: none found
-    research: no research link
-  notes_ru: |-
-    вид: подача
-    документы (6): d-lm-studio-local-llm-guide-2026, d-ai-agent-infrastructure-three-paths, d-voice-ai-systems-based-on-jambonz-from-telephony-to-human, d-my-personal-exam-llm-agent-google-adk, d-docling-in-working-with-texts-languages-and-knowledge, d-time-as-medicine-prospective-asrp-research-in-biomedicine
+
+    research: no research link'
+  notes_ru: 'вид: подача
+
+    документы (6): d-lm-studio-local-llm-guide-2026, d-ai-agent-infrastructure-three-paths, d-voice-ai-systems-based-on-jambonz-from-telephony-to-human,
+    d-my-personal-exam-llm-agent-google-adk, d-docling-in-working-with-texts-languages-and-knowledge, d-time-as-medicine-prospective-asrp-research-in-biomedicine
+
     сила: 6 документов; разные грани, не противоречия.
+
     против: не найдено
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
     record_status: stated
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried: six documents with different descriptions (research infrastructure, holding, educational company, journal
+      builder, biomedical department); the claim lists facets and does not assert contradiction.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-asrp-products-running-vs-planned
@@ -1800,25 +2418,37 @@ claims:
     relation: qualifies
   - finding: arcanum12th-documents:f-docling-digital-inequality-hypothetical
     relation: qualifies
-  notes_en: |-
-    kind: presentation
+  notes_en: 'kind: presentation
+
     documents (2): d-my-personal-exam-llm-agent-google-adk, d-docling-in-working-with-texts-languages-and-knowledge
+
     strength: 2 documents, undated; no code, log or user figure is shown for either.
+
     counter: f-docling-planned-pilot-not-done (qualifies); f-docling-digital-inequality-hypothetical (qualifies)
-    research: no research link
-  notes_ru: |-
-    вид: подача
+
+    research: no research link'
+  notes_ru: 'вид: подача
+
     документы (2): d-my-personal-exam-llm-agent-google-adk, d-docling-in-working-with-texts-languages-and-knowledge
+
     сила: 2 документа, без даты; ни для одного не показаны код, журнал или данные о пользователях.
+
     против: f-docling-planned-pilot-not-done (qualifies); f-docling-digital-inequality-hypothetical (qualifies)
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Overstated in one place: ''rest on the ADK prototype'' - the member f-adk-arcanum-adk-foundation says the ADK
+      experience became a foundation and itself notes that the text does not say whether ADK runs in Arcanum12th. The Docling
+      plans and the imagined use case are carried. The two sides concern different products (Arcanum12th agents, the journal
+      pilot). Narrower wording that would hold: the ADK article says LLM agents already support students on Arcanum12th and
+      that the ADK experience became its foundation, while the Docling article says its journal pilot is a plan and its main
+      use case is imagined.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-commercial-frame
@@ -1841,25 +2471,36 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-amulets-course-basic-four-weeks-price
     relation: same
-  notes_en: |-
-    kind: presentation
-    documents (7): d-know-your-caste, d-liberate-yourself, d-i-see-you-greeting-zulus, d-market-of-magical-forms-objects-and-technologies, d-philosophy-and-the-secret-meaning-donation, d-consciousness-access-to-the-subconscious-and-direct-contro, d-artifacts-amulets-manufacturing-and-usage-technologies-co
+  notes_en: 'kind: presentation
+
+    documents (7): d-know-your-caste, d-liberate-yourself, d-i-see-you-greeting-zulus, d-market-of-magical-forms-objects-and-technologies,
+    d-philosophy-and-the-secret-meaning-donation, d-consciousness-access-to-the-subconscious-and-direct-contro, d-artifacts-amulets-manufacturing-and-usage-technologies-co
+
     strength: Count = documents with links_other_hubs relation promotes; members are offers in 7 documents.
+
     counter: none found
-    research: no research link
-  notes_ru: |-
-    вид: подача
-    документы (7): d-know-your-caste, d-liberate-yourself, d-i-see-you-greeting-zulus, d-market-of-magical-forms-objects-and-technologies, d-philosophy-and-the-secret-meaning-donation, d-consciousness-access-to-the-subconscious-and-direct-contro, d-artifacts-amulets-manufacturing-and-usage-technologies-co
+
+    research: no research link'
+  notes_ru: 'вид: подача
+
+    документы (7): d-know-your-caste, d-liberate-yourself, d-i-see-you-greeting-zulus, d-market-of-magical-forms-objects-and-technologies,
+    d-philosophy-and-the-secret-meaning-donation, d-consciousness-access-to-the-subconscious-and-direct-contro, d-artifacts-amulets-manufacturing-and-usage-technologies-co
+
     сила: Число = документы с links_other_hubs отношения promotes; члены — предложения в 7 документах.
+
     против: не найдено
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
     record_status: stated
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried and recounted: 25 documents with relation promotes in links_other_hubs; the seven member documents are
+      all dated 2020-2021 and five give prices in troy ounces of gold (caste 0.342, liberate 0.3, iseeyou 1.00, consciousness
+      2.00, amulets 2).'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-evidence-offered-is-own-media
@@ -1876,25 +2517,37 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-covid-illness-transformed-courses
     relation: same
-  notes_en: |-
-    kind: gap
-    documents (4): d-motivation-and-value-scale-or-the-continuation-of-the-story, d-magical-technologies-part-one, d-for-the-chosen-ones-part-two, d-covid-19-taught-me-magic-courses-pandemic
+  notes_en: 'kind: gap
+
+    documents (4): d-motivation-and-value-scale-or-the-continuation-of-the-story, d-magical-technologies-part-one, d-for-the-chosen-ones-part-two,
+    d-covid-19-taught-me-magic-courses-pandemic
+
     strength: 4 documents; none of the media was opened here.
+
     counter: none found
-    research: no research link
-  notes_ru: |-
-    вид: пробел
-    документы (4): d-motivation-and-value-scale-or-the-continuation-of-the-story, d-magical-technologies-part-one, d-for-the-chosen-ones-part-two, d-covid-19-taught-me-magic-courses-pandemic
+
+    research: no research link'
+  notes_ru: 'вид: пробел
+
+    документы (4): d-motivation-and-value-scale-or-the-continuation-of-the-story, d-magical-technologies-part-one, d-for-the-chosen-ones-part-two,
+    d-covid-19-taught-me-magic-courses-pandemic
+
     сила: 4 документа; ни один из материалов здесь не открывался.
+
     против: не найдено
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: '''Where a document offers evidence for a magical effect, it is the author''s own media'' is a rule over the corpus;
+      four documents carry four instances (flame video, video to watch, 35 tarot posts, student reviews). The student-review
+      link is not offered as evidence of a magical effect (f-covid-illness-transformed-courses is about education). Narrower
+      wording that would hold: in four documents the evidence offered is the author''s own media.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-architecture-not-model
@@ -1918,26 +2571,39 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-statesync-takeaway-rules
     relation: same
-  notes_en: |-
-    kind: recurring-idea
-    documents (5): d-the-voice-ai-agent-that-doesnt-own-the-call, d-my-personal-exam-llm-agent-google-adk, d-google-adk-and-startup-technical-guide-ai-agents, d-ai-agent-infrastructure-three-paths, d-why-production-telephony-breaks-not-on-the-api-but-on-stat
+  notes_en: 'kind: recurring-idea
+
+    documents (5): d-the-voice-ai-agent-that-doesnt-own-the-call, d-my-personal-exam-llm-agent-google-adk, d-google-adk-and-startup-technical-guide-ai-agents,
+    d-ai-agent-infrastructure-three-paths, d-why-production-telephony-breaks-not-on-the-api-but-on-stat
+
     strength: 5 documents (2025 and undated); practice lessons, no measured comparison.
+
     counter: none found
-    research: no research link
-  notes_ru: |-
-    вид: повторяющаяся идея
-    документы (5): d-the-voice-ai-agent-that-doesnt-own-the-call, d-my-personal-exam-llm-agent-google-adk, d-google-adk-and-startup-technical-guide-ai-agents, d-ai-agent-infrastructure-three-paths, d-why-production-telephony-breaks-not-on-the-api-but-on-stat
+
+    research: no research link'
+  notes_ru: 'вид: повторяющаяся идея
+
+    документы (5): d-the-voice-ai-agent-that-doesnt-own-the-call, d-my-personal-exam-llm-agent-google-adk, d-google-adk-and-startup-technical-guide-ai-agents,
+    d-ai-agent-infrastructure-three-paths, d-why-production-telephony-breaks-not-on-the-api-but-on-stat
+
     сила: 5 документов (2025 и без даты); уроки практики, без измеренного сравнения.
+
     против: не найдено
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     content_level: E0
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried for three documents (voice agent: architecture not the model; ADK exam: decomposition into narrow agents;
+      ADK startup guide: not just a model, disciplined engineering). Not carried for f-aiinfra-three-stages (stages of an
+      agent ecosystem) and f-statesync-takeaway-rules (design a convergence system around a PBX source of facts), which are
+      not about the reliability of AI agents versus the model. Narrower wording that would hold: three technical articles
+      say reliable AI agents come from architecture, not from a better model.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-decomposition-without-metric
@@ -1954,25 +2620,33 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-adk-modular-benefit
     relation: same
-  notes_en: |-
-    kind: gap
+  notes_en: 'kind: gap
+
     documents (2): d-the-voice-ai-agent-that-doesnt-own-the-call, d-my-personal-exam-llm-agent-google-adk
+
     strength: 2 documents; absence of metrics stated in the findings.
+
     counter: none found
-    research: no research link
-  notes_ru: |-
-    вид: пробел
+
+    research: no research link'
+  notes_ru: 'вид: пробел
+
     документы (2): d-the-voice-ai-agent-that-doesnt-own-the-call, d-my-personal-exam-llm-agent-google-adk
+
     сила: 2 документа; отсутствие метрик указано в находках.
+
     против: не найдено
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
     record_status: stated
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried: two documents; the findings state that no metric (voice agent) and no comparison data (ADK exam) are
+      given.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-telephony-series-one-model
@@ -1992,26 +2666,39 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-vagent-backend-decides
     relation: same
-  notes_en: |-
-    kind: recurring-idea
-    documents (4): d-voice-ai-systems-based-on-jambonz-from-telephony-to-human, d-anatomy-of-a-phone-call, d-why-production-telephony-breaks-not-on-the-api-but-on-stat, d-the-voice-ai-agent-that-doesnt-own-the-call
+  notes_en: 'kind: recurring-idea
+
+    documents (4): d-voice-ai-systems-based-on-jambonz-from-telephony-to-human, d-anatomy-of-a-phone-call, d-why-production-telephony-breaks-not-on-the-api-but-on-stat,
+    d-the-voice-ai-agent-that-doesnt-own-the-call
+
     strength: 4 documents of one series; consistent.
+
     counter: none found
-    research: no research link
-  notes_ru: |-
-    вид: повторяющаяся идея
-    документы (4): d-voice-ai-systems-based-on-jambonz-from-telephony-to-human, d-anatomy-of-a-phone-call, d-why-production-telephony-breaks-not-on-the-api-but-on-stat, d-the-voice-ai-agent-that-doesnt-own-the-call
+
+    research: no research link'
+  notes_ru: 'вид: повторяющаяся идея
+
+    документы (4): d-voice-ai-systems-based-on-jambonz-from-telephony-to-human, d-anatomy-of-a-phone-call, d-why-production-telephony-breaks-not-on-the-api-but-on-stat,
+    d-the-voice-ai-agent-that-doesnt-own-the-call
+
     сила: 4 документа одной серии; согласованно.
+
     против: не найдено
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     content_level: E0
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Not carried as worded. Each member is one rule from one part (legs stored separately in part 2, local mirror in
+      part 3, ownership and backend decisions in part 4, webhook JSON in part one); no idea recurs across parts, and the jambonz
+      member does not say that the gateway owns the legs. ''One model throughout'' is a synthesis not shown by the findings.
+      Narrower wording that would hold: parts 2 to 4 of Production Telephony Systems state compatible architecture rules (legs
+      stored separately; local mirror of PBX state; gateway owns the leg, backend decides).'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-production-experience-unnamed
@@ -2031,25 +2718,38 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-call-anatomy-model-not-universal
     relation: qualifies
-  notes_en: |-
-    kind: basis
-    documents (4): d-why-production-telephony-breaks-not-on-the-api-but-on-stat, d-the-voice-ai-agent-that-doesnt-own-the-call, d-ai-agent-infrastructure-three-paths, d-anatomy-of-a-phone-call
+  notes_en: 'kind: basis
+
+    documents (4): d-why-production-telephony-breaks-not-on-the-api-but-on-stat, d-the-voice-ai-agent-that-doesnt-own-the-call,
+    d-ai-agent-infrastructure-three-paths, d-anatomy-of-a-phone-call
+
     strength: 4 documents; personal-account and study-text findings at E1 at most.
+
     counter: f-call-anatomy-model-not-universal (qualifies)
-    research: no research link
-  notes_ru: |-
-    вид: основание
-    документы (4): d-why-production-telephony-breaks-not-on-the-api-but-on-stat, d-the-voice-ai-agent-that-doesnt-own-the-call, d-ai-agent-infrastructure-three-paths, d-anatomy-of-a-phone-call
+
+    research: no research link'
+  notes_ru: 'вид: основание
+
+    документы (4): d-why-production-telephony-breaks-not-on-the-api-but-on-stat, d-the-voice-ai-agent-that-doesnt-own-the-call,
+    d-ai-agent-infrastructure-three-paths, d-anatomy-of-a-phone-call
+
     сила: 4 документа; находки personal-account и study-text не выше E1.
+
     против: f-call-anatomy-model-not-universal (qualifies)
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: '''No vendor, date, call count, error rate or log is given'' is not recorded by any member (the findings give two
+      narrative personal accounts, a client case and an ''only on real calls'' stance); only f-call-anatomy-model-not-universal
+      records a simplification, and that article is a schema explainer, not a production lesson. ''One unnamed integration
+      or client each'' is carried only for aiinfra (a client) and statesync. Narrower wording that would hold: four articles
+      draw production lessons from unnamed experience, and the call-anatomy article says its record is a simplified form.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-lm-studio-guide-twice
@@ -2074,25 +2774,34 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-lms-series-draft
     relation: qualifies
-  notes_en: |-
-    kind: drift
+  notes_en: 'kind: drift
+
     documents (2): d-how-to-run-llms-locally-with-lm-studio-complete-guide-2026, d-lm-studio-local-llm-guide-2026
+
     strength: 2 documents; same text.
+
     counter: f-lms-series-draft (qualifies)
-    research: no research link
-  notes_ru: |-
-    вид: дрейф
+
+    research: no research link'
+  notes_ru: 'вид: дрейф
+
     документы (2): d-how-to-run-llms-locally-with-lm-studio-complete-guide-2026, d-lm-studio-local-llm-guide-2026
+
     сила: 2 документа; один и тот же текст.
+
     против: f-lms-series-draft (qualifies)
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
     record_status: stated
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried: two documents (English and Russian) with the same mission, the same ''own testing'' claim without measurements
+      and the same verdict. Note: both documents carry the Draft status line (English line 6, Russian line 6); the claim names
+      only the Russian one.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-electronics-lessons-unsourced
@@ -2117,25 +2826,36 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-elec-flip-flops
     relation: same
-  notes_en: |-
-    kind: gap
-    documents (5): d-bits-and-bytes-demystified-understanding-how-digital-info, d-communication-protocols-the-language-of-electronic-devices, d-understanding-the-i-c-bus-principles-wiring-and-communicat, d-rs-latch-simplest-memory-element, d-electronics-and-microelectronics
+  notes_en: 'kind: gap
+
+    documents (5): d-bits-and-bytes-demystified-understanding-how-digital-info, d-communication-protocols-the-language-of-electronic-devices,
+    d-understanding-the-i-c-bus-principles-wiring-and-communicat, d-rs-latch-simplest-memory-element, d-electronics-and-microelectronics
+
     strength: 5 documents; facts look standard, sources unresolved.
+
     counter: none found
-    research: no research link
-  notes_ru: |-
-    вид: пробел
-    документы (5): d-bits-and-bytes-demystified-understanding-how-digital-info, d-communication-protocols-the-language-of-electronic-devices, d-understanding-the-i-c-bus-principles-wiring-and-communicat, d-rs-latch-simplest-memory-element, d-electronics-and-microelectronics
+
+    research: no research link'
+  notes_ru: 'вид: пробел
+
+    документы (5): d-bits-and-bytes-demystified-understanding-how-digital-info, d-communication-protocols-the-language-of-electronic-devices,
+    d-understanding-the-i-c-bus-principles-wiring-and-communicat, d-rs-latch-simplest-memory-element, d-electronics-and-microelectronics
+
     сила: 5 документов; факты выглядят стандартными, источники не установлены.
+
     против: не найдено
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
     record_status: stated
     evidence_level: E1
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried: five lessons; the findings rest on source records that are numbered markers without a list (ref-1, ref-2),
+      a video file, an implicit textbook, or nothing (self). ''Standard textbook facts'' is the writer''s appraisal of simple
+      definitions (bit, I2C two wires, RS latch), not checked here.'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
 - id: c-totem-earthquake-consistent
@@ -2148,27 +2868,34 @@ claims:
     relation: same
   - finding: arcanum12th-documents:f-covid-totem-suspended-animation
     relation: same
-  - finding: arcanum12th-documents:f-totem-totem-controls-species
-    relation: same
-  notes_en: |-
-    kind: recurring-idea
+  notes_en: 'kind: recurring-idea
+
     documents (2): d-totem-or-magical-animal-of-power, d-covid-19-taught-me-magic-courses-pandemic
+
     strength: 2 documents, consistent; teaching (E0).
+
     counter: none found
-    research: no research link
-  notes_ru: |-
-    вид: повторяющаяся идея
+
+    research: no research link'
+  notes_ru: 'вид: повторяющаяся идея
+
     документы (2): d-totem-or-magical-animal-of-power, d-covid-19-taught-me-magic-courses-pandemic
+
     сила: 2 документа, согласованно; учение (E0).
+
     против: не найдено
-    исследования: связи с исследованиями нет
+
+    исследования: связи с исследованиями нет'
   verification:
     record_status: stated
     evidence_level: E1
     content_level: E0
     mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Carried after one removal: f-totem-totem-controls-species (one Totem controls a species, supported by bird flocks)
+      is not about the earthquake teaching and was removed; the other two members carry the same teaching in the covid memoir
+      (2020-10-09) and the Totem lecture (2021-03).'
   as_of: '2026-12-09'
   origin: agent:opus:run-arcanum12th-documents-0701
