@@ -42,6 +42,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): author-build-experience — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -91,6 +92,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): kuosmanen-2023 — supported, see f-chk-kuosmanen-2023-2.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): trpc-site — partly, see f-chk-trpc-site-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -136,6 +139,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): trpc-site — supported, see f-chk-trpc-site-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -894,7 +898,270 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): kuosmanen-2023 — supported, see f-chk-kuosmanen-2023-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): kuosmanen-2023 — supported, see f-chk-kuosmanen-2023-3.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): trpc-site — supported, see f-chk-trpc-site-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-chk-kuosmanen-2023-1
+  claim_en: 'Source check of f-resume-trpc-sources-leaned-on: what the article attributes to ''kuosmanen-2023'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-resume-trpc-sources-leaned-on: то, что статья приписывает «kuosmanen-2023», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Comparing REST, GraphQL & tRPC. One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Comparing REST, GraphQL & tRPC. Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kuosmanen-2023
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:107
+    quote: Comparing REST, GraphQL & tRPC
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-10, kuosmanen-2023 #1), verdict supported. Difference: none noted Verifier: pass — quote found verbatim
+      at the URL (or no quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"tRPC allows direct sharing of types between both the client and server, without relying on code generation."
+      — dev.to page, section ''tRPC'''
+    result: consistent
+- id: f-chk-kuosmanen-2023-2
+  claim_en: 'Source check of f-resume-trpc-trpc-definition: what the article attributes to ''kuosmanen-2023'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-resume-trpc-trpc-definition: то, что статья приписывает «kuosmanen-2023», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Comparing REST, GraphQL & tRPC. One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Comparing REST, GraphQL & tRPC. Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kuosmanen-2023
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:1
+    quote: it just exposes procedures (essentially functions) on the server
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-10, kuosmanen-2023 #2), verdict supported. Difference: The ASRP evidence quote (''it just exposes
+      procedures (essentially functions) on the server'') is the article author''s own wording, not a verbatim quote from
+      this source; the content matches. ''End-to-end typesafe'' is the tRPC site''s phrase, not in this post. Verifier: pass
+      — quote found verbatim at the URL (or no quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"tRPC doesn''t expose a standard machine-readable API schema to be consumed by clients, instead taking
+      a more straightforward approach of exposing endpoints or procedures, essentially "just functions"" — dev.to page, section
+      ''tRPC'''
+    result: consistent
+- id: f-chk-kuosmanen-2023-3
+  claim_en: 'Source check of f-resume-trpc-sources-leaned-on: what the article attributes to ''kuosmanen-2023'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-resume-trpc-sources-leaned-on: то, что статья приписывает «kuosmanen-2023», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Comparing REST, GraphQL & tRPC. One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Comparing REST, GraphQL & tRPC. Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kuosmanen-2023
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:107
+    quote: Comparing REST, GraphQL & tRPC
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-10, kuosmanen-2023 #3), verdict supported. Difference: Advantages (type sharing, speed for full-stack
+      teams) and one constraint (no machine-readable schema, less suited to reusable APIs) are both present. Verifier: pass
+      — quote found verbatim at the URL (or no quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"teams looking to build robust, re-usable APIs may better be served by the API design first approach
+      of GraphQL or OpenAPI." — dev.to page, section ''tRPC'''
+    result: consistent
+- id: f-chk-trpc-site-1
+  claim_en: 'Source check of f-resume-trpc-trpc-definition: what the article attributes to ''trpc-site'' is only partly supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-resume-trpc-trpc-definition: то, что статья приписывает «trpc-site», лишь частично подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: tRPC official site: ''Move Fast and Break Nothing. End-to-end typesafe APIs made easy.''. One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: tRPC official site: ''Move Fast and Break Nothing. End-to-end typesafe APIs made easy.''. Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: trpc-site
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:1
+    quote: tRPC is a TypeScript-first RPC framework that promises “end-to-end typesafe APIs”
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-17, trpc-site #1), verdict partly. Difference: Tagline and procedures-as-functions are on the page
+      ("Procedures are the functions we will use to build your backend"; "without requiring any code generation"). The page
+      does not mention OpenAPI or GraphQL SDL, and does not use the words "TypeScript-first", so those parts are the author
+      comparison, not the site claim. Verifier: pass — trpc.io reopened; tagline verbatim; no OpenAPI, GraphQL or TypeScript-first
+      on page (0 hits); partly is right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Move Fast and Break Nothing. End-to-end typesafe APIs made easy." — trpc.io home page, hero heading'
+    result: unconfirmed
+- id: f-chk-trpc-site-2
+  claim_en: 'Source check of f-resume-trpc-types-warn-client: what the article attributes to ''trpc-site'' is supported as
+    read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-resume-trpc-types-warn-client: то, что статья приписывает «trpc-site», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: tRPC official site: ''Move Fast and Break Nothing. End-to-end typesafe APIs made easy.''. One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: tRPC official site: ''Move Fast and Break Nothing. End-to-end typesafe APIs made easy.''. Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: trpc-site
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:3
+    quote: TypeScript will warn me on the client before I even send a request
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-17, trpc-site #2), verdict supported. Difference: The site says "before you even save the file"; the
+      article says "before I even send a request" (paraphrase, site claim is even earlier in the workflow). Verifier: pass
+      — Quote verbatim on trpc.io; supported.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Made a server side change? TypeScript will warn you of errors on your client before you even save the
+      file!" — trpc.io home page, "Features" > "Automatic typesafety"'
+    result: consistent
+- id: f-chk-trpc-site-3
+  claim_en: 'Source check of f-resume-trpc-sources-leaned-on: what the article attributes to ''trpc-site'' is supported as
+    read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-resume-trpc-sources-leaned-on: то, что статья приписывает «trpc-site», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: tRPC official site: ''Move Fast and Break Nothing. End-to-end typesafe APIs made easy.''. One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: tRPC official site: ''Move Fast and Break Nothing. End-to-end typesafe APIs made easy.''. Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: trpc-site
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:103
+    quote: I leaned on several resources while exploring this setup.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-17, trpc-site #3), verdict supported. Difference: That the author "leaned on" the site is a statement
+      about the author, not checkable here; the content description matches. Verifier: pass — Quote verbatim; supported for
+      the site content description.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Experience the full power of TypeScript inference to boost productivity for your full-stack application."
+      — trpc.io home page, hero text'
+    result: consistent

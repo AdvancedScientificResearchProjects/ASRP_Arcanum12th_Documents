@@ -30,6 +30,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): startup-guide — supported, see f-chk-startup-guide-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -185,6 +186,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): startup-guide — partly, see f-chk-startup-guide-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -288,6 +290,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): startup-guide — partly, see f-chk-startup-guide-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -371,7 +374,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21). | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      startup-guide — partly, see f-chk-startup-guide-4.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -411,6 +415,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): startup-guide — partly, see f-chk-startup-guide-4.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -493,7 +498,8 @@ findings:
     spot_checked: 'no'
     notes: 'Attribution not established: only ''The guide suggests building a secure product'' is the guide''s; the quoted
       sentence ''Competitors can copy your prompts...'' may be the author''s own elaboration. [assemble] evidence_level E1
-      → E0: type teaching makes no empirical claim (K21).'
+      → E0: type teaching makes no empirical claim (K21). | Source check 2026-12-11 (run-arcanum12th-documents-1101): startup-guide
+      — partly, see f-chk-startup-guide-5.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -580,6 +586,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): startup-guide — partly, see f-chk-startup-guide-6.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -619,6 +626,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): startup-guide — partly, see f-chk-startup-guide-7.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -654,6 +662,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): startup-guide — supported, see f-chk-startup-guide-8.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -759,6 +768,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): startup-guide — partly, see f-chk-startup-guide-9.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -816,6 +826,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): startup-guide — supported, see f-chk-startup-guide-10.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): startup-guide — supported, see f-chk-startup-guide-11.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1432,3 +1444,471 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-chk-startup-guide-1
+  claim_en: 'Source check of f-adk-startup-guide-64-pages: what the article attributes to ''startup-guide'' is supported as
+    read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-adk-startup-guide-64-pages: то, что статья приписывает «startup-guide», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Startup Technical Guide: AI Agents (Google Cloud). One attribution of the article, checked against the
+    source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Startup Technical Guide: AI Agents (Google Cloud). Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: startup-guide
+    locator: documents/google-adk-and-startup-technical-guide-ai-agents/content.en.md:3
+    quote: But this new guide is a different beast — **64 pages** covering the journey from idea to production.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, startup-guide #1), verdict supported. Difference: none noted Verifier: pass — PDF has 64 pages
+      (I counted). Note the ''quote'' field is a page marker, not source text, but the count is verified.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"=====PAGE 64 (last page of extracted PDF text)" — PDF page count'
+    result: consistent
+- id: f-chk-startup-guide-10
+  claim_en: 'Source check of f-adk-startup-agentops-four-layer-evaluation: what the article attributes to ''startup-guide''
+    is supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-adk-startup-agentops-four-layer-evaluation: то, что статья приписывает «startup-guide»,
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Startup Technical Guide: AI Agents (Google Cloud). One attribution of the article, checked against the
+    source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Startup Technical Guide: AI Agents (Google Cloud). Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: startup-guide
+    locator: documents/google-adk-and-startup-technical-guide-ai-agents/content.en.md:70
+    quote: each tool and function is validated in isolation.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, startup-guide #10), verdict supported. Difference: none noted Verifier: pass — ''Layer 1: Component-level
+      evaluation'' verbatim.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Layer 1: Component-level evaluation (deterministic unit tests)" — PDF AgentOps evaluation section'
+    result: consistent
+- id: f-chk-startup-guide-11
+  claim_en: 'Source check of f-adk-startup-agentops-four-layer-evaluation: what the article attributes to ''startup-guide''
+    is supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-adk-startup-agentops-four-layer-evaluation: то, что статья приписывает «startup-guide»,
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Startup Technical Guide: AI Agents (Google Cloud). One attribution of the article, checked against the
+    source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Startup Technical Guide: AI Agents (Google Cloud). Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: startup-guide
+    locator: documents/google-adk-and-startup-technical-guide-ai-agents/content.en.md:70
+    quote: each tool and function is validated in isolation.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, startup-guide #11), verdict supported. Difference: none noted Verifier: pass — ''Layer 2: Trajectory
+      evaluation'' and ''most critical layer for evaluating the agent''s reasoning process'' verbatim.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Layer 2: Trajectory evaluation (procedural correctness) ... This is the most critical layer for evaluating
+      the agent''s reasoning process." — PDF AgentOps evaluation section'
+    result: consistent
+- id: f-chk-startup-guide-2
+  claim_en: 'Source check of f-adk-startup-agents-pursue-goals-not-chat: what the article attributes to ''startup-guide''
+    is only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-adk-startup-agents-pursue-goals-not-chat: то, что статья приписывает «startup-guide»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Startup Technical Guide: AI Agents (Google Cloud). One attribution of the article, checked against the
+    source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Startup Technical Guide: AI Agents (Google Cloud). Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: startup-guide
+    locator: documents/google-adk-and-startup-technical-guide-ai-agents/content.en.md:16
+    quote: AI agents represent the next step — we no longer give the model a question but a
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, startup-guide #2), verdict partly. Difference: Idea and ''next frontier'' supported. The quoted
+      examples are paraphrased inside quote marks: the PDF says ''plan this product launch'' and ''resolve this supply chain
+      disruption''. Verifier: pass — ''agentive workflow is the next frontier'' and the Kurian examples (''plan this product
+      launch'', ''resolve this supply chain disruption'') verbatim; ASRP rewords inside quotes.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The agentive workflow is the next frontier. It''s not just about asking a question and getting an answer.
+      It''s about giving AI a complex goal" — PDF page 6, quote attributed to Thomas Kurian'
+    result: unconfirmed
+- id: f-chk-startup-guide-3
+  claim_en: 'Source check of f-adk-startup-turning-point-quote: what the article attributes to ''startup-guide'' is only partly
+    supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-adk-startup-turning-point-quote: то, что статья приписывает «startup-guide», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Startup Technical Guide: AI Agents (Google Cloud). One attribution of the article, checked against the
+    source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Startup Technical Guide: AI Agents (Google Cloud). Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: startup-guide
+    locator: documents/google-adk-and-startup-technical-guide-ai-agents/content.en.md:26
+    quote: The guide literally calls this moment a *“turning point in software engineering,”*
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, startup-guide #3), verdict partly. Difference: Phrase ''turning point'' does not occur in the
+      text; the guide says ''paradigm shift in software engineering''. Meaning is close but ''literally'' and the quotation
+      marks are inaccurate. Verifier: pass — ''paradigm shift in software engineering'' verbatim; ''turning point'' not in
+      the PDF text.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The development of AI agents represents a paradigm shift in software engineering" — PDF page 3 (introduction)'
+    result: unconfirmed
+- id: f-chk-startup-guide-4
+  claim_en: 'Source check of f-adk-startup-agent-core-components, f-adk-startup-one-llm-not-enough: what the article attributes
+    to ''startup-guide'' is only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-adk-startup-agent-core-components, f-adk-startup-one-llm-not-enough: то, что статья
+    приписывает «startup-guide», лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Startup Technical Guide: AI Agents (Google Cloud). One attribution of the article, checked against the
+    source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Startup Technical Guide: AI Agents (Google Cloud). Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: startup-guide
+    locator: documents/google-adk-and-startup-technical-guide-ai-agents/content.en.md:32
+    quote: orchestration logic (like the ReAct pattern), contextual memory, and session storage mechanisms
+    relation: supports
+  - source: startup-guide
+    locator: documents/google-adk-and-startup-technical-guide-ai-agents/content.en.md:32
+    quote: you can’t build a serious AI agent just by picking a large language model
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, startup-guide #4), verdict partly. Difference: First half supported. The component list matches
+      orchestration (ReAct), tools and context/memory; ''session storage'' as a named core component is not in that list (sessions
+      appear in the ADK and memory sections). Verifier: pass — ''Building production-grade AI agents requires more than selecting...''
+      verbatim.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Building production-grade AI agents requires more than selecting a large language model. A complete
+      solution demands scalable infrastructure, robust data integration tooling" — PDF page 5 (section 1.1)'
+    result: unconfirmed
+- id: f-chk-startup-guide-5
+  claim_en: 'Source check of f-adk-startup-workflows-not-conversations-moat: what the article attributes to ''startup-guide''
+    is only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-adk-startup-workflows-not-conversations-moat: то, что статья приписывает «startup-guide»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Startup Technical Guide: AI Agents (Google Cloud). One attribution of the article, checked against the
+    source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Startup Technical Guide: AI Agents (Google Cloud). Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: startup-guide
+    locator: documents/google-adk-and-startup-technical-guide-ai-agents/content.en.md:40
+    quote: Competitors can copy your prompts, but not your infrastructure or proprietary data.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, startup-guide #5), verdict partly. Difference: First quote and the moat idea are supported (''Build
+      a defensible product ... a real competitive moat''). ''secure product'' is not a phrase in the guide. The sentence about
+      competitors copying prompts is the author''s own gloss; the word ''competitors'' does not occur in the document. Verifier:
+      pass — ''Automate workflows, not just conversations'' and ''competitive moat'' verbatim; ''secure product'' as a phrase
+      and ''competitors'' absent.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Automate workflows, not just conversations: Implement multi-step orchestration logic" — PDF page 5-6
+      (''Why it matters for startups'')'
+    result: unconfirmed
+- id: f-chk-startup-guide-6
+  claim_en: 'Source check of f-adk-startup-grounding-not-finetuning: what the article attributes to ''startup-guide'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-adk-startup-grounding-not-finetuning: то, что статья приписывает «startup-guide», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Startup Technical Guide: AI Agents (Google Cloud). One attribution of the article, checked against the
+    source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Startup Technical Guide: AI Agents (Google Cloud). Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: startup-guide
+    locator: documents/google-adk-and-startup-technical-guide-ai-agents/content.en.md:48
+    quote: Training a model for a specific task doesn’t guarantee factual accuracy or up-to-date information.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, startup-guide #6), verdict partly. Difference: First quote is exact. The second quote is reworded
+      (real-time, verifiable ... factually accurate vs reliable, current ... remain factually correct) while presented in
+      quotation marks. Verifier: pass — Fine-tuning quote verbatim; second quote reworded by ASRP (''real-time, verifiable
+      ... accurate'').'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Fine-tuning is not grounding. Fine-tuning adapts a model''s style and refines its knowledge on a specific
+      task. Grounding connects the model to real-time, verifiable data sources to ensure its responses are factually accurate."
+      — PDF section 1.2 (grounding note)'
+    result: unconfirmed
+- id: f-chk-startup-guide-7
+  claim_en: 'Source check of f-adk-startup-rag-graphrag-agentic-rag: what the article attributes to ''startup-guide'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-adk-startup-rag-graphrag-agentic-rag: то, что статья приписывает «startup-guide», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Startup Technical Guide: AI Agents (Google Cloud). One attribution of the article, checked against the
+    source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Startup Technical Guide: AI Agents (Google Cloud). Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: startup-guide
+    locator: documents/google-adk-and-startup-technical-guide-ai-agents/content.en.md:50
+    quote: before generating a response, the agent performs a search or queries a knowledge base to retrieve relevant facts
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, startup-guide #7), verdict partly. Difference: Progression RAG, GraphRAG, Agentic RAG is supported.
+      The italic ''first step toward bringing the agent down to Earth'' is not in the text; the guide says ''RAG: A foundational
+      first step''. Verifier: pass — Agentic RAG quote verbatim; ''down to Earth'' not in PDF.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Agentic RAG, a technique that helps you transform the agent from a passive recipient of retrieved data
+      into an active, reasoning participant in the search for knowledge." — PDF section 1.2 ''Agentic RAG: Dynamic reasoning
+      and retrieval'''
+    result: unconfirmed
+- id: f-chk-startup-guide-8
+  claim_en: 'Source check of f-adk-startup-google-search-grounding-example: what the article attributes to ''startup-guide''
+    is supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-adk-startup-google-search-grounding-example: то, что статья приписывает «startup-guide»,
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Startup Technical Guide: AI Agents (Google Cloud). One attribution of the article, checked against the
+    source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Startup Technical Guide: AI Agents (Google Cloud). Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: startup-guide
+    locator: documents/google-adk-and-startup-technical-guide-ai-agents/content.en.md:56
+    quote: the model not only reads search results but also decides
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, startup-guide #8), verdict supported. Difference: none noted Verifier: pass — ''determines if
+      a Google Search can improve the answer'' verbatim.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"determines if a Google Search can improve the answer." — PDF section on Gemini with Google Search tool
+      (workflow list)'
+    result: consistent
+- id: f-chk-startup-guide-9
+  claim_en: 'Source check of f-adk-startup-multimodality-gemini-agentspace: what the article attributes to ''startup-guide''
+    is only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-adk-startup-multimodality-gemini-agentspace: то, что статья приписывает «startup-guide»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Startup Technical Guide: AI Agents (Google Cloud). One attribution of the article, checked against the
+    source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Startup Technical Guide: AI Agents (Google Cloud). Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: startup-guide
+    locator: documents/google-adk-and-startup-technical-guide-ai-agents/content.en.md:62
+    quote: supporting not only text but also images, tables, and audio
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, startup-guide #9), verdict partly. Difference: Agentspace quote supported in substance (capability
+      name ''multimodal data synthesis''). The ''images, tables, audio'' list and ''fully multimodal'' Gemini are not stated
+      in those words; the guide calls a model one with ''multimodal understanding'' only in the model table. Verifier: pass
+      — ''Multimodal data synthesis ... text, images, charts, and video'' verbatim.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Multimodal data synthesis: Understands and synthesizes information from text, images, charts, and video
+      while respecting data permissions." — PDF, Agentspace core capabilities'
+    result: unconfirmed

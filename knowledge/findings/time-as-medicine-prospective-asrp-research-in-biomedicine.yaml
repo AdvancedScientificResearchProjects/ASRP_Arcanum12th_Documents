@@ -88,6 +88,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): asrp-biomed-experiments — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -260,6 +261,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): asrp-biomed-experiments — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -367,6 +369,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): asrp-biomed-experiments — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -516,6 +519,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): asrp-biomed-experiments — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -551,6 +555,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): asrp-biomed-experiments — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -937,6 +942,10 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): kozyrev-time-work — partly, see f-chk-kozyrev-time-work-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): kozyrev-time-work — partly, see f-chk-kozyrev-time-work-2.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): kozyrev-time-work — not-in-text-read, see f-chk-kozyrev-time-work-3.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): kozyrev-time-work — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1153,3 +1162,141 @@ findings:
   - Controlled trials are possible for this concept; the article proposes none.
   assumptions_ru:
   - Контролируемые испытания для этой концепции возможны; статья ни одного не предлагает.
+- id: f-chk-kozyrev-time-work-1
+  claim_en: 'Source check of f-time-med-kozyrev-anisotropy-of-time: what the article attributes to ''kozyrev-time-work'' is
+    only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-time-med-kozyrev-anisotropy-of-time: то, что статья приписывает «kozyrev-time-work»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Nikolai Kozyrev''s work on time as a physical medium (anisotropy, ''time radiation''). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Nikolai Kozyrev''s work on time as a physical medium (anisotropy, ''time radiation''). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kozyrev-time-work
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:55
+    quote: Kozyrev assumed the anisotropy of time
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, kozyrev-time-work #1), verdict partly. Difference: The paper reports laboratory tests and treats
+      time as having physical properties ("time has energy"). The word ''medium'' is not used; the paper''s claim that time
+      has a measurable influence is Kozyrev''s own, not accepted physics. Verifier: pass — quote found verbatim at the URL
+      (or no quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Obviously, the density of time changes within broad limits, owing to the processes occurring in nature,
+      and our tests utilize a unique instrument to record these changes." — 1967 paper, Part 2 (experiments; near the Pulkovo
+      test description)'
+    result: unconfirmed
+- id: f-chk-kozyrev-time-work-2
+  claim_en: 'Source check of f-time-med-kozyrev-anisotropy-of-time: what the article attributes to ''kozyrev-time-work'' is
+    only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-time-med-kozyrev-anisotropy-of-time: то, что статья приписывает «kozyrev-time-work»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Nikolai Kozyrev''s work on time as a physical medium (anisotropy, ''time radiation''). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Nikolai Kozyrev''s work on time as a physical medium (anisotropy, ''time radiation''). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kozyrev-time-work
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:55
+    quote: Kozyrev assumed the anisotropy of time
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, kozyrev-time-work #2), verdict partly. Difference: The paper postulates a directivity (asymmetry)
+      of time, in a causal mechanics, and says each cause-effect link "has a certain spatial direction". The word ''anisotropy''
+      does not occur; ''unevenness under the influence of matter, entropy and energy'' is the article''s paraphrase, not a
+      quote. Closest: "density of time" varies. Verifier: pass — quote found verbatim at the URL (or no quote needed), ASRP
+      line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"attempt to introduce into theoretical mechanics the principle of causality and directivity of time.
+      Such a mechanics can be called "causal" or "asymmetrical" mechanics." — 1967 paper, Part 1 ''Theoretical Concepts'',
+      opening'
+    result: unconfirmed
+- id: f-chk-kozyrev-time-work-3
+  claim_en: 'Source check of f-time-med-kozyrev-anisotropy-of-time: what the article attributes to ''kozyrev-time-work'' is
+    not found in the part of the source that was read as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-time-med-kozyrev-anisotropy-of-time: то, что статья приписывает «kozyrev-time-work»,
+    не найдено в прочитанной части источника (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Nikolai Kozyrev''s work on time as a physical medium (anisotropy, ''time radiation''). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Nikolai Kozyrev''s work on time as a physical medium (anisotropy, ''time radiation''). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kozyrev-time-work
+    locator: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:55
+    quote: Kozyrev assumed the anisotropy of time
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, kozyrev-time-work #3), verdict not-in-text-read. Difference: Full text of this one paper was read:
+      no ''radiation'' or ''emission'' occurs. The paper in fact says time is not propagated. The phrase may come from other
+      Kozyrev works or from later popular accounts; this work does not contain it. Verifier: pass — Quote verbatim; full text
+      has no "radiat"; label not-in-text-read is right (full text of this one paper was reached).'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Time in the universe is not propagated but appears immediately everywhere." — 1967 paper, Part 1, passage
+      on instantaneous transfer'
+    result: unconfirmed

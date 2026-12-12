@@ -89,6 +89,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): volcani-silicon-biology — partly, see f-chk-volcani-silicon-biology-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -135,6 +136,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): volcani-silicon-biology — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -181,6 +183,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): volcani-silicon-biology — partly, see f-chk-volcani-silicon-biology-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -269,6 +272,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): hm10-series-part-one — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -416,6 +420,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): klushantsev-mars-1968 — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -465,7 +470,7 @@ findings:
     spot_checked: 'no'
     notes: 'Not stated by the quotes: the conclusion ''the film is a mix of 1960s data and fiction, not an evidence document''
       is an inference of the writer; the ''founder of that genre'' caption refers to the director''s genre and is merged with
-      a text statement.'
+      a text statement. | Source check 2026-12-11 (run-arcanum12th-documents-1101): klushantsev-mars-1968 — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -612,3 +617,94 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-chk-volcani-silicon-biology-1
+  claim_en: 'Source check of f-hm10-volcani-1969: what the article attributes to ''volcani-silicon-biology'' is only partly
+    supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm10-volcani-1969: то, что статья приписывает «volcani-silicon-biology», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Research of B. E. Volcani and colleagues at Scripps on silicon in biology (1969 and later; no paper cited).
+    One attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were
+    re-found by a second agent.'
+  scope_ru: 'Источник: Research of B. E. Volcani and colleagues at Scripps on silicon in biology (1969 and later; no paper
+    cited). Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты
+    заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: volcani-silicon-biology
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:5
+    quote: As early as
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-18, volcani-silicon-biology #1), verdict partly. Difference: Scope: the candidate 1969 work is about
+      one diatom species needing silicon for DNA synthesis, not about silicon underlying carbon-based life in general. Only
+      title read, so this is limited evidence. Verifier: pass — PubMed record reopened; title quote verbatim; diatom-only
+      scope; partly right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"A silicon requirement for deoxyribonucleic acid synthesis in the diatom Cylindrotheca fusiformis" —
+      PubMed 5404077, title of Darley and Volcani, Exp Cell Res 1969'
+    result: unconfirmed
+- id: f-chk-volcani-silicon-biology-3
+  claim_en: 'Source check of f-hm10-silicon-in-human-cells: what the article attributes to ''volcani-silicon-biology'' is
+    only partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm10-silicon-in-human-cells: то, что статья приписывает «volcani-silicon-biology», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Research of B. E. Volcani and colleagues at Scripps on silicon in biology (1969 and later; no paper cited).
+    One attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were
+    re-found by a second agent.'
+  scope_ru: 'Источник: Research of B. E. Volcani and colleagues at Scripps on silicon in biology (1969 and later; no paper
+    cited). Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты
+    заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: volcani-silicon-biology
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:11
+    quote: is crucial in various earthly life forms, as well as
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-18, volcani-silicon-biology #3), verdict partly. Difference: Abstract-only. Related work exists (Carlisle
+      1970 on bone calcification, 1972 on chicks) but the papers list Carlisle alone as author, not Volcani; the abstract
+      speaks of localization ''associated with calcium in an early stage'', not of ''crucial'' or of cartilage binding; ''Charles
+      Mechar'' is not identified; ''Scripps'' is listed as a person. Verifier: pass — Carlisle Science 1970 abstract quote
+      verbatim; Carlisle sole author; partly right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Silicon, a relatively unknown trace element in nutritional research, has been uniquely localized in
+      active calcification sites in young bone." — Carlisle EM, Science 167(3916):279-280, 1970, PubMed abstract 5410261'
+    result: unconfirmed

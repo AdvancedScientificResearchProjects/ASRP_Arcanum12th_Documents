@@ -146,6 +146,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): asrp-client-engagement — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -198,6 +199,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): asrp-client-engagement — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -249,6 +251,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): asrp-client-engagement — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -314,6 +317,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): asrp-client-engagement — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -368,6 +372,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): asrp-client-engagement — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -475,6 +480,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): mcp-standard — partly, see f-chk-mcp-standard-1. | Source
+      check 2026-12-11 (run-arcanum12th-documents-1101): mcp-standard — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -522,6 +529,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): mcp-standard — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -576,6 +584,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): a2a-protocol — supported, see f-chk-a2a-protocol-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): a2a-protocol — supported, see f-chk-a2a-protocol-2. | Source
+      check 2026-12-11 (run-arcanum12th-documents-1101): a2a-protocol — partly, see f-chk-a2a-protocol-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -793,6 +804,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): npm-pypi-named — supported, see f-chk-npm-pypi-named-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): npm-pypi-named — supported, see f-chk-npm-pypi-named-2.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): npm-pypi-named — partly, see f-chk-npm-pypi-named-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1278,3 +1292,301 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-chk-a2a-protocol-1
+  claim_en: 'Source check of f-aiinfra-a2a-definition: what the article attributes to ''a2a-protocol'' is supported as read
+    (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-aiinfra-a2a-definition: то, что статья приписывает «a2a-protocol», подтверждается источником
+    (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Agent-to-Agent (A2A) communication protocol. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Agent-to-Agent (A2A) communication protocol. Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: a2a-protocol
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:65
+    quote: один агент может делегировать задачу другому, выстраивать совместные цепочки действий и даже обращаться к агентам,
+      написанным на других фреймворках
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-01, a2a-protocol #1), verdict supported. Difference: "Joint chains of actions" is not stated in those
+      words; delegation and cross-framework use are. Verifier: pass — Both quotes found verbatim on what-is-a2a page; content.ru.md:65
+      says what asrp_says says.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"A2A supports "complex, multi-turn interactions where agents reason, plan, and delegate tasks."; gives
+      agents "a common language, whatever framework or vendor built them."" — what-is-a2a page, sections on delegation and
+      frameworks'
+    result: consistent
+- id: f-chk-a2a-protocol-2
+  claim_en: 'Source check of f-aiinfra-a2a-definition: what the article attributes to ''a2a-protocol'' is supported as read
+    (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-aiinfra-a2a-definition: то, что статья приписывает «a2a-protocol», подтверждается источником
+    (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Agent-to-Agent (A2A) communication protocol. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Agent-to-Agent (A2A) communication protocol. Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: a2a-protocol
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:65
+    quote: один агент может делегировать задачу другому, выстраивать совместные цепочки действий и даже обращаться к агентам,
+      написанным на других фреймворках
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-01, a2a-protocol #2), verdict supported. Difference: The financial-agent example is the article author''s
+      illustration, not in the source. Verifier: pass — ''connects agents across teams, projects, and companies'' verbatim;
+      content.ru.md:67 matches.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"A2A "connects agents across teams, projects, and companies."" — what-is-a2a page, section on organisations'
+    result: consistent
+- id: f-chk-a2a-protocol-3
+  claim_en: 'Source check of f-aiinfra-a2a-definition: what the article attributes to ''a2a-protocol'' is only partly supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-aiinfra-a2a-definition: то, что статья приписывает «a2a-protocol», лишь частично подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Agent-to-Agent (A2A) communication protocol. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Agent-to-Agent (A2A) communication protocol. Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: a2a-protocol
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:65
+    quote: один агент может делегировать задачу другому, выстраивать совместные цепочки действий и даже обращаться к агентам,
+      написанным на других фреймворках
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-01, a2a-protocol #3), verdict partly. Difference: Source frames the two as complementary and distinct,
+      not as successive levels. "Next level" is the article''s framing (strength/wording). Verifier: pass — ''A2A complements
+      MCP'' verbatim; ru lines 57 and 63 say ''next level''; partly is right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"A2A "complements MCP." (MCP connects agents to tools and data; A2A handles communication between agents.)"
+      — what-is-a2a page, MCP relationship section'
+    result: unconfirmed
+- id: f-chk-mcp-standard-1
+  claim_en: 'Source check of f-aiinfra-mcp-definition: what the article attributes to ''mcp-standard'' is only partly supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-aiinfra-mcp-definition: то, что статья приписывает «mcp-standard», лишь частично подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Model Context Protocol (MCP). One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Model Context Protocol (MCP). Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mcp-standard
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:59
+    quote: это открытый стандарт, который позволяет языковым моделям (LLMs) и агентам подключаться к внешним источникам данных,
+      инструментам и API
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-12, mcp-standard #1), verdict partly. Difference: Core is supported. The page names data sources,
+      tools and workflows, not "APIs"; the statement that the agent learns which functions exist and how to call them is not
+      on the page read (deeper pages not opened). Verifier: pass — Quote re-found verbatim in the re-opened source; ASRP line
+      read and matches asrp_says; verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"MCP (Model Context Protocol) is an open-source standard for connecting AI applications to external systems."
+      — https://modelcontextprotocol.io/ , first paragraph (and "data sources ... tools ... and workflows")'
+    result: unconfirmed
+- id: f-chk-npm-pypi-named-1
+  claim_en: 'Source check of f-aiinfra-package-manager-path: what the article attributes to ''npm-pypi-named'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-aiinfra-package-manager-path: то, что статья приписывает «npm-pypi-named», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: npm and PyPI package registries. One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: npm and PyPI package registries. Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: npm-pypi-named
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:109
+    quote: по тому же принципу, как это делают разработчики с `npm` или `PyPI`
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, npm-pypi-named #1), verdict supported. Difference: Private/internal registries are a documented
+      npm use. The recommendation itself (domain packages such as pdf-toolset) is the article''s design advice, not a claim
+      about npm. Verifier: pass — npm "about" page re-fetched; quote verbatim. ASRP line 109 matches.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"many organizations use npm to manage private development as well" — https://docs.npmjs.com/about-npm'
+    result: consistent
+- id: f-chk-npm-pypi-named-2
+  claim_en: 'Source check of f-aiinfra-package-manager-path: what the article attributes to ''npm-pypi-named'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-aiinfra-package-manager-path: то, что статья приписывает «npm-pypi-named», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: npm and PyPI package registries. One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: npm and PyPI package registries. Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: npm-pypi-named
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:109
+    quote: по тому же принципу, как это делают разработчики с `npm` или `PyPI`
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, npm-pypi-named #2), verdict supported. Difference: Accurate description of the two files. Verifier:
+      pass — package.json quote verbatim; the pip guide text "just a list of pip install arguments" also verbatim. Supported.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Dependencies are specified in a simple object that maps a package name to a version range." — https://docs.npmjs.com/cli/v10/configuring-npm/package-json
+      (npm); pip user guide: a requirements file is ''just a list of pip install arguments placed in a file'''
+    result: consistent
+- id: f-chk-npm-pypi-named-3
+  claim_en: 'Source check of f-aiinfra-package-manager-path: what the article attributes to ''npm-pypi-named'' is only partly
+    supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-aiinfra-package-manager-path: то, что статья приписывает «npm-pypi-named», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: npm and PyPI package registries. One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: npm and PyPI package registries. Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: npm-pypi-named
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:109
+    quote: по тому же принципу, как это делают разработчики с `npm` или `PyPI`
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, npm-pypi-named #3), verdict partly. Difference: The manifest files (package.json, requirements.txt)
+      are normally committed to Git; what stays out of Git are the installed packages (e.g. node_modules). The article''s
+      wording ''dependencies do not enter Git'' is true only for installed code, not for the dependency list. This is convention;
+      the docs pages do not state it as a rule (not-in-text for the Git claim). Verifier: pass — Docs do not say dependencies
+      stay out of Git; partly is fair and the reader explains it.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Dependencies are specified in a simple object that maps a package name to a version range." — https://docs.npmjs.com/cli/v10/configuring-npm/package-json'
+    result: unconfirmed

@@ -308,6 +308,11 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lmstudio-docs — supported, see f-chk-lmstudio-docs-3.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): lmstudio-docs — supported, see f-chk-lmstudio-docs-4. |
+      Source check 2026-12-11 (run-arcanum12th-documents-1101): lmstudio-docs — partly, see f-chk-lmstudio-docs-5. | Source
+      check 2026-12-11 (run-arcanum12th-documents-1101): lmstudio-docs — supported, see f-chk-lmstudio-docs-6. | Source check
+      2026-12-11 (run-arcanum12th-documents-1101): lmstudio-docs — supported, see f-chk-lmstudio-docs-7.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -522,6 +527,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): nvidia-blog — partly, see f-chk-nvidia-blog-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -562,6 +568,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): nvidia-blog — contradicted, see f-chk-nvidia-blog-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1202,7 +1209,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: '[assemble] evidence_level E1 → E0: type opinion makes no empirical claim (K21).'
+    notes: '[assemble] evidence_level E1 → E0: type opinion makes no empirical claim (K21). | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      nvidia-blog — partly, see f-chk-nvidia-blog-4.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1248,6 +1256,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lmstudio-docs — partly, see f-chk-lmstudio-docs-8.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1346,6 +1355,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lmstudio-github — supported, see f-chk-lmstudio-github-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): lmstudio-github — supported, see f-chk-lmstudio-github-2.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): lmstudio-github — supported, see f-chk-lmstudio-github-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1554,3 +1566,471 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-chk-lmstudio-docs-3
+  claim_en: 'Source check of f-lmstudio-lmstudio-capabilities: what the article attributes to ''lmstudio-docs'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-lmstudio-lmstudio-capabilities: то, что статья приписывает «lmstudio-docs», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: LM Studio official site and developer docs. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: LM Studio official site and developer docs. Одна атрибуция статьи, сверенная с текстом источника, полученным
+    через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lmstudio-docs
+    locator: documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:36
+    quote: Search and download models directly from Hugging Face
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-11, lmstudio-docs #3), verdict supported. Difference: Docs say "e.g. to huggingface.co", an example
+      rather than a statement that Hugging Face is the catalogue. Download-model page also mentions pasting Hugging Face URLs
+      into search. Not on the cited /docs/developer page. Verifier: pass — Quote re-found verbatim in the re-opened source;
+      ASRP line read and matches asrp_says; verdict follows from the differences stated. Quote verbatim on /docs/app/offline.
+      Note: /docs/app also says "Search & download functionality (via Hugging Face)", a stronger quote the reader could …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"When you search for models in the Discover tab, LM Studio makes network requests (e.g. to huggingface.co)."
+      — https://lmstudio.ai/docs/app/offline, "Operations that require connectivity"'
+    result: consistent
+- id: f-chk-lmstudio-docs-4
+  claim_en: 'Source check of f-lmstudio-lmstudio-capabilities: what the article attributes to ''lmstudio-docs'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-lmstudio-lmstudio-capabilities: то, что статья приписывает «lmstudio-docs», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: LM Studio official site and developer docs. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: LM Studio official site and developer docs. Одна атрибуция статьи, сверенная с текстом источника, полученным
+    через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lmstudio-docs
+    locator: documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:36
+    quote: Search and download models directly from Hugging Face
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-11, lmstudio-docs #4), verdict supported. Difference: none noted Verifier: pass — Quote re-found verbatim
+      in the re-opened source; ASRP line read and matches asrp_says; verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Tool calling and local agents with MCP" — https://lmstudio.ai/docs/developer, "What you can build"'
+    result: consistent
+- id: f-chk-lmstudio-docs-5
+  claim_en: 'Source check of f-lmstudio-lmstudio-capabilities: what the article attributes to ''lmstudio-docs'' is only partly
+    supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-lmstudio-lmstudio-capabilities: то, что статья приписывает «lmstudio-docs», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: LM Studio official site and developer docs. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: LM Studio official site and developer docs. Одна атрибуция статьи, сверенная с текстом источника, полученным
+    через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lmstudio-docs
+    locator: documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:36
+    quote: Search and download models directly from Hugging Face
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-11, lmstudio-docs #5), verdict partly. Difference: Docs confirm MLX on Apple Silicon. Vision models
+      are not mentioned on any of the pages read, and the docs system-requirements page lists M1-M4, not M1-M3. Vision-via-MLX
+      is unconfirmed here. Verifier: pass — Quote re-found verbatim in the re-opened source; ASRP line read and matches asrp_says;
+      verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"On Apple Silicon Macs, LM Studio also supports running LLMs using Apple''s MLX." — https://lmstudio.ai/docs/app,
+      "Run llama.cpp (GGUF) or MLX models"'
+    result: unconfirmed
+- id: f-chk-lmstudio-docs-6
+  claim_en: 'Source check of f-lmstudio-lmstudio-capabilities: what the article attributes to ''lmstudio-docs'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-lmstudio-lmstudio-capabilities: то, что статья приписывает «lmstudio-docs», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: LM Studio official site and developer docs. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: LM Studio official site and developer docs. Одна атрибуция статьи, сверенная с текстом источника, полученным
+    через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lmstudio-docs
+    locator: documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:36
+    quote: Search and download models directly from Hugging Face
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-11, lmstudio-docs #6), verdict supported. Difference: none noted Verifier: pass — Quote re-found verbatim
+      in the re-opened source; ASRP line read and matches asrp_says; verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"OpenAI-compatible Use chat, responses, embeddings, and other familiar OpenAI-style endpoints." — https://lmstudio.ai/docs/developer,
+      "Get to know the stack"; also "Structured output (JSON schema)", "TypeScript SDK: lmstudio-js"'
+    result: consistent
+- id: f-chk-lmstudio-docs-7
+  claim_en: 'Source check of f-lmstudio-lmstudio-capabilities: what the article attributes to ''lmstudio-docs'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-lmstudio-lmstudio-capabilities: то, что статья приписывает «lmstudio-docs», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: LM Studio official site and developer docs. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: LM Studio official site and developer docs. Одна атрибуция статьи, сверенная с текстом источника, полученным
+    через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lmstudio-docs
+    locator: documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:36
+    quote: Search and download models directly from Hugging Face
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-11, lmstudio-docs #7), verdict supported. Difference: none noted Verifier: pass — Quote re-found verbatim
+      in the re-opened source; ASRP line read and matches asrp_says; verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Chat with documents entirely offline on your computer" — https://lmstudio.ai/docs/app, links list'
+    result: consistent
+- id: f-chk-lmstudio-docs-8
+  claim_en: 'Source check of f-lmstudio-free-for-home-and-work: what the article attributes to ''lmstudio-docs'' is only partly
+    supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-lmstudio-free-for-home-and-work: то, что статья приписывает «lmstudio-docs», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: LM Studio official site and developer docs. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: LM Studio official site and developer docs. Одна атрибуция статьи, сверенная с текстом источника, полученным
+    через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lmstudio-docs
+    locator: documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:394
+    quote: Officially, "LM Studio is free for home and work use" with no usage limits on local models.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-11, lmstudio-docs #8), verdict partly. Difference: Free at home and at work is supported, but by a
+      blog post, not by the cited pages. The article puts "LM Studio is free for home and work use" in quotation marks: that
+      exact string is not on any page I read. "No usage limits on local models" is not stated anywhere I read; the Terms grant
+      the licence … Verifier: pass — Quote re-found verbatim in the re-opened source; ASRP line read and matches asrp_says;
+      verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Starting today, LM Studio is free to use both at home and at work." — https://lmstudio.ai/blog/free-for-work
+      (vendor blog, 2025-07-08)'
+    result: unconfirmed
+- id: f-chk-lmstudio-github-1
+  claim_en: 'Source check of f-lmstudio-open-source-status: what the article attributes to ''lmstudio-github'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-lmstudio-open-source-status: то, что статья приписывает «lmstudio-github», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: LM Studio GitHub organisation. One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: LM Studio GitHub organisation. Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lmstudio-github
+    locator: documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:406
+    quote: Proprietary (closed-source)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-11, lmstudio-github #1), verdict supported. Difference: Evidence is the Terms page, not the GitHub
+      source cited. Verifier: pass — Quote re-found verbatim in the re-opened source; ASRP line read and matches asrp_says;
+      verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Software and its structure, organization, and source code constitute valuable trade secrets and Confidential
+      information of Company" — https://lmstudio.ai/terms, "Restrictions On Use"; GitHub org has no app source repository
+      (only lmstudio-bug-tracker)'
+    result: consistent
+- id: f-chk-lmstudio-github-2
+  claim_en: 'Source check of f-lmstudio-open-source-status: what the article attributes to ''lmstudio-github'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-lmstudio-open-source-status: то, что статья приписывает «lmstudio-github», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: LM Studio GitHub organisation. One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: LM Studio GitHub organisation. Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lmstudio-github
+    locator: documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:406
+    quote: Proprietary (closed-source)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-11, lmstudio-github #2), verdict supported. Difference: none noted Verifier: pass — Quote re-found
+      verbatim in the re-opened source; ASRP line read and matches asrp_says; verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"MIT license" — https://github.com/lmstudio-ai/lms (sidebar "MIT license"); API license spdx_id MIT'
+    result: consistent
+- id: f-chk-lmstudio-github-3
+  claim_en: 'Source check of f-lmstudio-open-source-status: what the article attributes to ''lmstudio-github'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-lmstudio-open-source-status: то, что статья приписывает «lmstudio-github», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: LM Studio GitHub organisation. One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: LM Studio GitHub organisation. Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lmstudio-github
+    locator: documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:406
+    quote: Proprietary (closed-source)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-11, lmstudio-github #3), verdict supported. Difference: Model configs repo exists (MIT). The article
+      line 409 says "open source repositories" without a licence; true here. Verifier: pass — Quote re-found verbatim in the
+      re-opened source; ASRP line read and matches asrp_says; verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"MIT license" — https://github.com/lmstudio-ai/lmstudio-python (sidebar); API: lmstudio-js MIT, lmstudio-python
+      MIT, configs MIT, model-catalog Apache-2.0'
+    result: consistent
+- id: f-chk-nvidia-blog-1
+  claim_en: 'Source check of f-lmstudio-gpu-offloading-nvidia-blog: what the article attributes to ''nvidia-blog'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-lmstudio-gpu-offloading-nvidia-blog: то, что статья приписывает «nvidia-blog», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: NVIDIA Blog: Accelerate Larger LLMs Locally on RTX With LM Studio. One attribution of the article, checked
+    against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: NVIDIA Blog: Accelerate Larger LLMs Locally on RTX With LM Studio. Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: nvidia-blog
+    locator: documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:134
+    quote: An NVIDIA blog highlighted that LM Studio's GPU offloading can turn an unusably slow (2.1 tokens/s) run of Gemini
+      2-27B into interactive speed
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, nvidia-blog #1), verdict partly. Difference: Wrong model name (Gemma 2 27B, a Google model, not
+      ''Gemini''). 2.1 tok/s is the CPU-only (0% GPU) figure on a system with an RTX 4090; the blog says ''increasingly usable'',
+      and the table shows 2.5-8.2 tok/s at partial offload and 39 tok/s only at 100% GPU. ''Interactive speed'' is the article''s
+      phrase, not the blog''s. Verifier: pass — Blog text re-fetched; "anemic 2.1 tokens per second" verbatim. Table image
+      viewed: 2.1 at 100% CPU. ASRP line 134 says "Gemini", blog says Gemma. Partly is fair.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"For the Gemma 2 27B model, performance goes from an anemic 2.1 tokens per second to increasingly usable
+      speeds the more the GPU is used." — https://blogs.nvidia.com/blog/ai-decoded-lm-studio/ (text) and table image https://blogs.nvidia.com/wp-content/uploads/2024/10/LLM-inference-2-1280x336.png
+      (section on GPU offload results)'
+    result: unconfirmed
+- id: f-chk-nvidia-blog-4
+  claim_en: 'Source check of f-lmstudio-always-enable-gpu-offloading: what the article attributes to ''nvidia-blog'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-lmstudio-always-enable-gpu-offloading: то, что статья приписывает «nvidia-blog», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: NVIDIA Blog: Accelerate Larger LLMs Locally on RTX With LM Studio. One attribution of the article, checked
+    against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: NVIDIA Blog: Accelerate Larger LLMs Locally on RTX With LM Studio. Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: nvidia-blog
+    locator: documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:379
+    quote: 'NVIDIA''s blog demonstrated the dramatic impact of GPU offloading:'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, nvidia-blog #4), verdict partly. Difference: The blog is positive about offloading, but its own
+      data show little gain at low offload (1.2x at 25%) and the big jump only at 100% on a 4090. ''Always recommend'' is
+      the article author''s advice, not in the blog. Verifier: pass — Closing quote verbatim; "always recommend" is the author
+      advice. Partly is fair.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"LM Studio''s GPU offloading feature is a powerful tool for unlocking the full potential of LLMs designed
+      for the data center, like Gemma 2 27B, locally on RTX AI PCs." — https://blogs.nvidia.com/blog/ai-decoded-lm-studio/
+      (text) and table image https://blogs.nvidia.com/wp-content/uploads/2024/10/LLM-inference-2-1280x336.png (closing section
+      ''Achieving Optimal Balance'')'
+    result: unconfirmed

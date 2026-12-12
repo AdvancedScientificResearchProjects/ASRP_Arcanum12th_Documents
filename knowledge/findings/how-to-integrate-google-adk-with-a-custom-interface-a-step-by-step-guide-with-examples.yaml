@@ -712,6 +712,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): agent-engine-docs — partly, see f-chk-agent-engine-docs-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -841,6 +842,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): agent-engine-docs — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -888,6 +890,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): agent-engine-docs — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1128,6 +1131,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): adk-callbacks-docs — supported, see f-chk-adk-callbacks-docs-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): adk-callbacks-docs — partly, see f-chk-adk-callbacks-docs-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1414,3 +1419,130 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0304
+- id: f-chk-adk-callbacks-docs-1
+  claim_en: 'Source check of f-adk-ui-callbacks-update-state: what the article attributes to ''adk-callbacks-docs'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-adk-ui-callbacks-update-state: то, что статья приписывает «adk-callbacks-docs», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: ADK documentation: callbacks. One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: ADK documentation: callbacks. Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: adk-callbacks-docs
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:201
+    quote: functions that are triggered automatically after a response is generated or a tool is executed.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-01, adk-callbacks-docs #1), verdict supported. Difference: The page speaks of "key stages" and tool-execution
+      control points; the exact pairing "after a response / after a tool" is the article''s wording, not verified verbatim.
+      Verifier: pass — Quote verbatim at adk.dev/callbacks. Page lists after_model and after_tool callbacks, so the article''s
+      pairing is also supported. content.en.md:201 matches.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The ADK framework automatically calls your functions at key stages, letting you observe or intervene."
+      — adk.dev/callbacks, section "What are they?"'
+    result: consistent
+- id: f-chk-adk-callbacks-docs-2
+  claim_en: 'Source check of f-adk-ui-callbacks-update-state: what the article attributes to ''adk-callbacks-docs'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-adk-ui-callbacks-update-state: то, что статья приписывает «adk-callbacks-docs», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: ADK documentation: callbacks. One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: ADK documentation: callbacks. Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: adk-callbacks-docs
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:201
+    quote: functions that are triggered automatically after a response is generated or a tool is executed.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-01, adk-callbacks-docs #2), verdict partly. Difference: Updating session state is supported. The two
+      code samples are the author''s own code; not checked against the page. Verifier: pass — ''Read or dynamically update
+      the agent''s session state during execution.'' verbatim. Code samples not on the page; partly is fair.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Read or dynamically update the agent''s session state during execution." — adk.dev/callbacks, section
+      "Why use them?"'
+    result: unconfirmed
+- id: f-chk-agent-engine-docs-1
+  claim_en: 'Source check of f-adk-ui-author-chose-agent-engine: what the article attributes to ''agent-engine-docs'' is only
+    partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-adk-ui-author-chose-agent-engine: то, что статья приписывает «agent-engine-docs», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Vertex AI Agent Engine: use overview (official Agent Engine API documentation). One attribution of the
+    article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Vertex AI Agent Engine: use overview (official Agent Engine API documentation). Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: agent-engine-docs
+    locator: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:111
+    quote: Of the three options, I chose
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-01, agent-engine-docs #1), verdict partly. Difference: Current page uses the new name "Agent Runtime"
+      and says deploy and scale; "built specifically for production" not seen. Page has changed since the article. Verifier:
+      pass — Quote verbatim on current page; article line 111 says ''built specifically for ... production'', not on page.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Utilizing a fully managed Agent Runtime to deploy and scale agents efficiently" — docs.cloud.google.com
+      ... /agent-engine/use/overview, Overview (Serverless efficiency)'
+    result: unconfirmed

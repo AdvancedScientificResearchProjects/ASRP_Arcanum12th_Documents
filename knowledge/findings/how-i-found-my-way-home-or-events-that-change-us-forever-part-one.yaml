@@ -43,6 +43,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): arecibo-message-1974 — partly, see f-chk-arecibo-message-1974-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -231,6 +232,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): arecibo-message-1974 — supported, see f-chk-arecibo-message-1974-4.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -277,6 +279,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): chilbolton-crop-circle-2001 — partly, see f-chk-chilbolton-crop-circle-2001-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -369,6 +372,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): chilbolton-crop-circle-2001 — partly, see f-chk-chilbolton-crop-circle-2001-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -474,6 +478,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): unnamed-researchers-decoding — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -520,6 +525,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): unnamed-researchers-decoding — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -655,6 +661,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): unnamed-researchers-decoding — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -829,3 +836,186 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-chk-arecibo-message-1974-1
+  claim_en: 'Source check of f-hm1-arecibo-sent-1974: what the article attributes to ''arecibo-message-1974'' is only partly
+    supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm1-arecibo-sent-1974: то, что статья приписывает «arecibo-message-1974», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Arecibo message (Arecibo Observatory transmission of 16 Nov 1974 towards M13). One attribution of the
+    article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Arecibo message (Arecibo Observatory transmission of 16 Nov 1974 towards M13). Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arecibo-message-1974
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:3
+    quote: November 16, 1974
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-01, arecibo-message-1974 #1), verdict partly. Difference: Date, M13 and distance supported (Cornell:
+      "25,000 light-years away"). Composition: Cornell says "The content of the message was developed by Frank Drake" with
+      Isaacman, May, Walker and Sagan contributing; "composed by Drake and Sagan" overstates two people. "169 seconds" not
+      on the English page or Cornell (only "less than three" / "about three" minutes); it appears on the Russian page. … Verifier:
+      pass — ''The total broadcast was less than three minutes.'' verbatim on en page. Cornell confirms 25,000 light-years,
+      ''developed by Frank Drake'' plus others, ''about three minutes''. en page has no ''169 seconds'' or ''12.6 cm'' (uses
+      126 mm); ru page has …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The total broadcast was less than three minutes." — en.wikipedia.org/wiki/Arecibo_message, transmission
+      section; Cornell: "over a period of about three minutes."'
+    result: unconfirmed
+- id: f-chk-arecibo-message-1974-4
+  claim_en: 'Source check of f-hm1-demonstration-not-contact: what the article attributes to ''arecibo-message-1974'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm1-demonstration-not-contact: то, что статья приписывает «arecibo-message-1974», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Arecibo message (Arecibo Observatory transmission of 16 Nov 1974 towards M13). One attribution of the
+    article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Arecibo message (Arecibo Observatory transmission of 16 Nov 1974 towards M13). Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arecibo-message-1974
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:37
+    quote: was a demonstration of humanity's capabilities, not a real attempt to make contact
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-01, arecibo-message-1974 #4), verdict supported. Difference: Travel time of at least 25,000 years
+      is on the English page. Verifier: pass — ''a demonstration of human technological achievement'' and ''at least 25,000
+      years'' verbatim; Cornell ''strictly a symbolic event'' confirmed.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"a demonstration of human technological achievement" — en.wikipedia.org/wiki/Arecibo_message, purpose;
+      Cornell quotes a project figure: "strictly a symbolic event, to show that we could do it"'
+    result: consistent
+- id: f-chk-chilbolton-crop-circle-2001-1
+  claim_en: 'Source check of f-hm1-crop-picture-2001: what the article attributes to ''chilbolton-crop-circle-2001'' is only
+    partly supported as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm1-crop-picture-2001: то, что статья приписывает «chilbolton-crop-circle-2001», лишь
+    частично подтверждается источником (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Chilbolton crop circle (August 2001 wheat-field pictogram near the Chilbolton telescope). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Chilbolton crop circle (August 2001 wheat-field pictogram near the Chilbolton telescope). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: chilbolton-crop-circle-2001
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:49
+    quote: was discovered, consisting just like the message from
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-06, chilbolton-crop-circle-2001 #1), verdict partly. Difference: Event, date (Aug 2001), place and
+      73 x 23 grid match the secondary works. The cited page itself does not exist (404), so the attribution to it cannot
+      be confirmed. The article omits that the SETI Institute called it a hoax and that the pictogram differs from the Arecibo
+      message (silicon for carbon, altered DNA and figure). Internal inconsistency: captions … Verifier: pass — Cited Wikipedia
+      page 404 confirmed. Quote ''undoubtedly perpetrated by the same people who had made crop circles in the same area during
+      the previous two years'' is verbatim in Universe Today. The same page says the Answer used the same …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"undoubtedly perpetrated by the same people who had made crop circles in the same area during the previous
+      two years" — Universe Today, "What is the Arecibo message", section Response Hoax (grid 73 x 23 and year 2001 are stated
+      there too; I could only see that via fetch-tool summary, not verbatim)'
+    result: unconfirmed
+- id: f-chk-chilbolton-crop-circle-2001-2
+  claim_en: 'Source check of f-hm1-aerial-photo-copy: what the article attributes to ''chilbolton-crop-circle-2001'' is only
+    partly supported as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm1-aerial-photo-copy: то, что статья приписывает «chilbolton-crop-circle-2001», лишь
+    частично подтверждается источником (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Chilbolton crop circle (August 2001 wheat-field pictogram near the Chilbolton telescope). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Chilbolton crop circle (August 2001 wheat-field pictogram near the Chilbolton telescope). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: chilbolton-crop-circle-2001
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:61
+    quote: 'When the picture was taken from the plane, there was no doubt: it was a copy of the message to'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-06, chilbolton-crop-circle-2001 #2), verdict partly. Difference: "Copy" overstates: the same sources
+      say it is near-copy with deliberate changes (silicon for carbon, altered figure, different telescope image). 1974 to
+      2001 is 27 years, so that number is right. The article attributes none of this to the cited page. Verifier: pass — Quote
+      ''The atomic code for carbon had been replaced with silicon.'' is verbatim in Skeptic UK (''Then, in 2001'' paragraph).
+      ASRP line 59 says ''a copy of the message''. ''Copy'' vs near-copy with changes: partly follows. Minor error in the
+      …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The atomic code for carbon had been replaced with silicon." — Skeptic (UK) article "The Arecibo Reply",
+      paragraph beginning "Then, in 2001" (via fetch-tool extraction)'
+    result: unconfirmed

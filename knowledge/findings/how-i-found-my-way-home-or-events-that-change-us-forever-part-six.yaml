@@ -49,6 +49,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wp-bob-lazar — partly, see f-chk-wp-bob-lazar-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -147,6 +148,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wp-area-51 — supported, see f-chk-wp-area-51-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -203,6 +205,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wp-area-51 — partly, see f-chk-wp-area-51-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -249,6 +252,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wp-lockheed-u2 — not-in-text-read, see f-chk-wp-lockheed-u2-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -300,6 +304,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wp-area-51 — not-in-text-read, see f-chk-wp-area-51-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -366,6 +371,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wp-lockheed-u2 — supported, see f-chk-wp-lockheed-u2-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -470,6 +476,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wp-lockheed-u2 — partly, see f-chk-wp-lockheed-u2-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -772,6 +779,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wp-aurora — partly, see f-chk-wp-aurora-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -834,6 +842,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): foreign-military-review-1984-8 — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -893,6 +902,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wp-aurora — partly, see f-chk-wp-aurora-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -945,6 +955,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): ufologists-unnamed-implicit — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1110,3 +1121,397 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chk-wp-area-51-1
+  claim_en: 'Source check of f-home6-area51-location: what the article attributes to ''wp-area-51'' is supported as read (full
+    text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-home6-area51-location: то, что статья приписывает «wp-area-51», подтверждается источником
+    (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Wikipedia: Area 51 (with Groom Lake and Groom Mine, linked in the text). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia: Area 51 (with Groom Lake and Groom Mine, linked in the text). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-area-51
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:5
+    quote: approximately ***135 kilometers north*** of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wp-area-51 #1), verdict supported. Difference: Rounded 134 -> 135 km; page says ''north-northwest''.
+      Wording about Nevada Test Site/nuclear tests also on the page. Verifier: pass — Quote verbatim (''83 miles (134 km)
+      north-northwest of Las Vegas''). supported follows (135 km rounding).'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"83 miles (134 km) north-northwest of Las Vegas" — en.wikipedia.org/wiki/Area_51, lead'
+    result: consistent
+- id: f-chk-wp-area-51-2
+  claim_en: 'Source check of f-home6-groom-lake-history-to-1942: what the article attributes to ''wp-area-51'' is only partly
+    supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-home6-groom-lake-history-to-1942: то, что статья приписывает «wp-area-51», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Wikipedia: Area 51 (with Groom Lake and Groom Mine, linked in the text). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia: Area 51 (with Groom Lake and Groom Mine, linked in the text). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-area-51
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:5
+    quote: silver and lead deposits were discovered there
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wp-area-51 #2), verdict partly. Difference: Discovery 1864 (mid-19th c.), English company, Osborne
+      and son, mining to 1918, 1942 airfield: all present. Differences: company ''Groome'' and it ''financed the Conception
+      Mines'', giving the district its name (not the lake, no founder named); Osborne appears as ''J. B. Osborne'' not ''Jonas''
+      (on this page); mining ''resumed after World War II and continued until the early 1950s''; 1942 … Verifier: pass — Quote
+      verbatim (History section). Differences stated in the reading (Groome, Conception Mines, no founder) are real. partly
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Lead and silver were discovered in the southern part of the Groom Range in 1864, and the English company
+      Groome Lead Mines Limited financed the Conception Mines in the 1870s" — en.wikipedia.org/wiki/Area_51, section History'
+    result: unconfirmed
+- id: f-chk-wp-area-51-3
+  claim_en: 'Source check of f-home6-radioactive-waste-legend: what the article attributes to ''wp-area-51'' is not found
+    in the part of the source that was read as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-home6-radioactive-waste-legend: то, что статья приписывает «wp-area-51», не найдено
+    в прочитанной части источника (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Wikipedia: Area 51 (with Groom Lake and Groom Mine, linked in the text). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia: Area 51 (with Groom Lake and Groom Mine, linked in the text). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-area-51
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:11
+    quote: outsiders spread the legend that the area was allegedly used to store radioactive waste
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wp-area-51 #3), verdict not-in-text-read. Difference: No radioactive-waste legend on the page.
+      Only partial overlap: ''The CIA asked the AEC to acquire the land ... and to add it to the Nevada Test Site'' and restricted
+      airspace R-4808N. (The word ''waste'' appears only for Yucca Mountain repository.) Verifier: pass — ''waste'' appears
+      only for Yucca Mountain; no waste legend. justified.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'no matching passage; read: en.wikipedia.org/wiki/Area_51 (full page)'
+    result: unconfirmed
+- id: f-chk-wp-aurora-1
+  claim_en: 'Source check of f-home6-aurora-discussion: what the article attributes to ''wp-aurora'' is only partly supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-home6-aurora-discussion: то, что статья приписывает «wp-aurora», лишь частично подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Wikipedia: Aurora (aircraft). One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia: Aurora (aircraft). Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-aurora
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:63
+    quote: the hypothetical Aurora project caused a wide discussion
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wp-aurora #1), verdict partly. Difference: Hypersonic (Mach 5) belief supported. ''Stealth'' and
+      ''reaching space''/suborbital are not on the page. Page opens with ''There is no substantial evidence that it was ever
+      built or flown and it has been termed a myth'', a caveat the ASRP statement omits. Verifier: pass — Quote verbatim;
+      ''no substantial evidence ... termed a myth'' is in the first sentence; ''stealth'' and ''space'' absent. partly follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"many aerospace industry observers believed that the U.S. had the technological capability to build a
+      Mach 5 (hypersonic speed) replacement for the aging Lockheed SR-71 Blackbird" — en.wikipedia.org/wiki/Aurora_(aircraft),
+      section Evidence'
+    result: unconfirmed
+- id: f-chk-wp-aurora-2
+  claim_en: 'Source check of f-home6-researchers-say-aurora-still-flies: what the article attributes to ''wp-aurora'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-home6-researchers-say-aurora-still-flies: то, что статья приписывает «wp-aurora», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Wikipedia: Aurora (aircraft). One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia: Aurora (aircraft). Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-aurora
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:79
+    quote: continues to fly, remaining ***classified
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wp-aurora #2), verdict partly. Difference: Scope/strength: one named writer (2006) says ''most
+      likely in active development'', not ''continues to fly''. Page says ''Nothing ever linked any of these observations
+      to any program or aircraft type''; a triangle-shaped aircraft sighting (1989, North Sea) is reported, and ''Black triangle
+      (UFO)'' appears only under See also. The B-2 explanation is attributed to Ben Rich''s 1994 book, and the … Verifier:
+      pass — Quote verbatim (Sweetman 2006). Page notes Rich 1994 called it a myth and ''Black triangle (UFO)'' appears only
+      under See also. partly follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Aurora is most likely in active development" — en.wikipedia.org/wiki/Aurora_(aircraft), lead (aviation
+      writer Bill Sweetman, 2006)'
+    result: unconfirmed
+- id: f-chk-wp-bob-lazar-1
+  claim_en: 'Source check of f-home6-lazar-claim-s4-reactor: what the article attributes to ''wp-bob-lazar'' is only partly
+    supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-home6-lazar-claim-s4-reactor: то, что статья приписывает «wp-bob-lazar», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Wikipedia: Bob Lazar. One attribution of the article, checked against the source text reached through
+    a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia: Bob Lazar. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент
+    загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-bob-lazar
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:3
+    quote: He claims that as a physicist and engineer, he worked on an anti-gravity flying saucer reactor
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wp-bob-lazar #1), verdict partly. Difference: Born 26 Jan 1959 (''reportedly''), S-4 near Area
+      51 and the ''claim'' framing are supported. Not on page: ''anti-gravity'' or ''reactor'' (page says the craft was fuelled
+      by Element 115); ''physicist'' is called ''self-proclaimed'' by the Smithsonian and others; jet cars: only ''a Honda
+      with a jet engine'' (1982), jet-powered vehicles at a festival; ''organizer of illegal races'' (line 3) … Verifier:
+      pass — Quote verbatim; S-4, ''physicist'' self-description and Honda with jet engine are on the page; ''reactor'' and
+      ''anti-gravity'' have 0 hits. I could not confirm the birth date 26 Jan 1959 (it is not in the plain-text extract);
+      that detail is …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Lazar said that his job was to help with the reverse engineering of one of nine flying saucers, which
+      he alleged were extraterrestrial in origin." — en.wikipedia.org/wiki/Bob_Lazar, section Claims'
+    result: unconfirmed
+- id: f-chk-wp-lockheed-u2-1
+  claim_en: 'Source check of f-home6-u2-site-1955: what the article attributes to ''wp-lockheed-u2'' is not found in the part
+    of the source that was read as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-home6-u2-site-1955: то, что статья приписывает «wp-lockheed-u2», не найдено в прочитанной
+    части источника (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Wikipedia: Lockheed U-2. One attribution of the article, checked against the source text reached through
+    a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia: Lockheed U-2. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент
+    загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-lockheed-u2
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:5
+    quote: In April ***1955***, when developers of the latest
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wp-lockheed-u2 #1), verdict not-in-text-read. Difference: Page has no April 1955 site search,
+      no Paradise Ranch, no power station. It says ''The aircraft was renamed the U-2 in July 1955, the same month the first
+      aircraft, Article 341, was delivered to Groom Lake.'' The Area 51 page has April 1955 and Paradise Ranch, but says Kelly
+      Johnson (Lockheed) named it, not CIA officers. Wrong page cited … Verifier: pass — Page has no April 1955 site search,
+      Paradise Ranch (only in a video title) or power station; Area 51 page has them (April 1955; Johnson named Paradise Ranch).
+      not-in-text-read justified; ASRP says CIA officers dubbed it, Area 51 page says …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'no matching passage; read: en.wikipedia.org/wiki/Lockheed_U-2 (full page)'
+    result: unconfirmed
+- id: f-chk-wp-lockheed-u2-2
+  claim_en: 'Source check of f-home6-u2-explains-sightings: what the article attributes to ''wp-lockheed-u2'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-home6-u2-explains-sightings: то, что статья приписывает «wp-lockheed-u2», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Wikipedia: Lockheed U-2. One attribution of the article, checked against the source text reached through
+    a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia: Lockheed U-2. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент
+    загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-lockheed-u2
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:11
+    quote: Most reports of the strange aircraft came from civilian airline pilots
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wp-lockheed-u2 #2), verdict supported. Difference: Minor numbers: page gives airliners at 10,000-20,000
+      ft (about 6 km) and U-2 ''above 60,000 feet'' (about 18 km; design altitude 70,000 ft = 21 km); ''silver wings'' reflect
+      the sun (not ''long''). Verifier: pass — Quote verbatim. supported follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Such reports were most prevalent in the early evening hours from pilots of airliners flying from east
+      to west." — en.wikipedia.org/wiki/Lockheed_U-2, section on UFO reports'
+    result: consistent
+- id: f-chk-wp-lockheed-u2-3
+  claim_en: 'Source check of f-home6-powers-u2-shootdown-1960: what the article attributes to ''wp-lockheed-u2'' is only partly
+    supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-home6-powers-u2-shootdown-1960: то, что статья приписывает «wp-lockheed-u2», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Wikipedia: Lockheed U-2. One attribution of the article, checked against the source text reached through
+    a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia: Lockheed U-2. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент
+    загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-lockheed-u2
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:17
+    quote: on May 1, 1960, one of them, piloted by Francis Powers, was shot down over the Soviet Union
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wp-lockheed-u2 #3), verdict partly. Difference: Shootdown 1 May 1960 over Sverdlovsk, capture,
+      trial from 17 Aug 1960 and ''all overflights had been canceled'' are supported. Baikonur: the planned route ''would
+      permit visits to Tyuratam'' (the Baikonur area); the page does not say he overflew it before being hit. The CIA effort
+      to keep the trial unlinked from Groom Lake is not on the page. Verifier: pass — Quote verbatim; page says the route
+      ''would permit visits to Tyuratam, Sverdlovsk ...'' and the hit was over Sverdlovsk; all overflights cancelled. Baikonur
+      overflight not stated. partly follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Powers survived the near miss and was quickly captured" — en.wikipedia.org/wiki/Lockheed_U-2, section
+      on the 1960 incident'
+    result: unconfirmed

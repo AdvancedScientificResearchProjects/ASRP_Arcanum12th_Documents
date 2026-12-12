@@ -107,6 +107,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): kox-2014-pnas — partly, see f-chk-kox-2014-pnas-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -165,6 +166,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): kox-2014-pnas — supported, see f-chk-kox-2014-pnas-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -277,6 +279,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): muzik-2018-neuroimage — partly, see f-chk-muzik-2018-neuroimage-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -333,6 +336,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): muzik-2018-neuroimage — partly, see f-chk-muzik-2018-neuroimage-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -383,6 +387,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): muzik-2018-neuroimage — partly, see f-chk-muzik-2018-neuroimage-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -435,6 +440,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): muzik-2018-neuroimage — contradicted, see f-chk-muzik-2018-neuroimage-4.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): muzik-2018-neuroimage — partly, see f-chk-muzik-2018-neuroimage-5.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -487,9 +494,11 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: Merges the article's retelling (2014 study shows Hof raises heart rate and adrenaline via hyperventilation) with
+    notes: 'Merges the article''s retelling (2014 study shows Hof raises heart rate and adrenaline via hyperventilation) with
       the verifier-visible internal inconsistency (American vs Dutch address); the first quote does not state the retelling
-      and the inconsistency must be its own internal-inconsistency finding.
+      and the inconsistency must be its own internal-inconsistency finding. | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      kox-2014-pnas — contradicted, see f-chk-kox-2014-pnas-3. | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      kox-2014-pnas — partly, see f-chk-kox-2014-pnas-4.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -697,6 +706,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): muzik-2018-neuroimage — supported, see f-chk-muzik-2018-neuroimage-6.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1085,6 +1095,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): elibrary-23817616 — not-checkable. | Source check 2026-12-11
+      (run-arcanum12th-documents-1101): triune-brain-model — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1162,6 +1174,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): bsu-biochemistry-presentation — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1208,6 +1221,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): yogic-tradition — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1262,6 +1276,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): yogic-tradition — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1366,3 +1381,469 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0208
+- id: f-chk-kox-2014-pnas-1
+  claim_en: 'Source check of f-ans-ctrl-kox-pnas-refutes: what the article attributes to ''kox-2014-pnas'' is only partly
+    supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-ans-ctrl-kox-pnas-refutes: то, что статья приписывает «kox-2014-pnas», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response
+    in humans. One attribution of the article, checked against the source text reached through a summarising fetch tool; quotes
+    were re-found by a second agent.'
+  scope_ru: 'Источник: Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response
+    in humans. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты
+    заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kox-2014-pnas
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:5
+    quote: showed that this is
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, kox-2014-pnas #1), verdict partly. Difference: Direction is the paper''s own conclusion. Strength
+      differs: the paper''s evidence is one randomized trial in 12 + 12 healthy young Dutch males, after training, with an
+      experimental endotoxin challenge, and shows an effect of a trained technique, not a general refutation ("NOT THE CASE
+      AT ALL"). The paper''s wording is "can indeed be voluntarily influenced". Verifier: pass — quote found verbatim at the
+      URL (or no quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The present study demonstrates that, through practicing techniques learned in a short-term training
+      program, the sympathetic nervous system and immune system can indeed be voluntarily influenced." — PMC4034215, ''Significance'''
+    result: unconfirmed
+- id: f-chk-kox-2014-pnas-2
+  claim_en: 'Source check of f-ans-ctrl-kox-adrenaline-cytokines: what the article attributes to ''kox-2014-pnas'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-ans-ctrl-kox-adrenaline-cytokines: то, что статья приписывает «kox-2014-pnas», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response
+    in humans. One attribution of the article, checked against the source text reached through a summarising fetch tool; quotes
+    were re-found by a second agent.'
+  scope_ru: 'Источник: Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response
+    in humans. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты
+    заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kox-2014-pnas
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:17
+    quote: Healthy volunteers practicing the studied methods showed a significant increase in the release of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, kox-2014-pnas #2), verdict supported. Difference: Wording is close to the source. The article''s
+      scope note (sample size and control arm not given) is correct: the paper gives n = 12 per group and an untrained control
+      group. Verifier: pass — quote found verbatim at the URL (or no quote needed), ASRP line says what asrp_says claims,
+      verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Healthy volunteers practicing the learned techniques exhibited profound increases in the release of
+      epinephrine, which in turn led to increased production of anti-inflammatory mediators and subsequent dampening of the
+      proinflammatory cytokine response" — PMC4034215, ''Significance'''
+    result: consistent
+- id: f-chk-kox-2014-pnas-3
+  claim_en: 'Source check of f-ans-ctrl-hof-2014-hyperventilation: what the article attributes to ''kox-2014-pnas'' is contradicted
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-ans-ctrl-hof-2014-hyperventilation: то, что статья приписывает «kox-2014-pnas», опровергается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source: Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response
+    in humans. One attribution of the article, checked against the source text reached through a summarising fetch tool; quotes
+    were re-found by a second agent.'
+  scope_ru: 'Источник: Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response
+    in humans. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты
+    заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kox-2014-pnas
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:47
+    quote: by American scientists mentioned above
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, kox-2014-pnas #3), verdict contradicted. Difference: The study was run in the Netherlands (Radboud
+      University Medical Centre), not by American scientists. The article''s own caption already prints the Dutch address.
+      Verifier: pass — Affiliation quote verbatim (Radboud, Nijmegen, The Netherlands); ASRP line 47 says "American scientists";
+      contradiction holds.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Radboud University Medical Centre, Geert Grooteplein 10, 6500 HB, Nijmegen, The Netherlands" — PMC4034215,
+      author affiliations (Dutch team; the paper also says volunteers were "Dutch male volunteers" in Methods)'
+    result: contradicted
+- id: f-chk-kox-2014-pnas-4
+  claim_en: 'Source check of f-ans-ctrl-hof-2014-hyperventilation: what the article attributes to ''kox-2014-pnas'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-ans-ctrl-hof-2014-hyperventilation: то, что статья приписывает «kox-2014-pnas», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response
+    in humans. One attribution of the article, checked against the source text reached through a summarising fetch tool; quotes
+    were re-found by a second agent.'
+  scope_ru: 'Источник: Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response
+    in humans. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты
+    заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kox-2014-pnas
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:47
+    quote: by American scientists mentioned above
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, kox-2014-pnas #4), verdict partly. Difference: Wrong subject and wrong outcome. The subjects were
+      trained volunteers, not Hof (he was the trainer). Heart rate and epinephrine rises are reported; the term ''hypothermia''
+      does not occur in the full text, and no cold-exposure or body-cooling outcome is reported. Prevention of hypothermia
+      is not a finding of this paper. Verifier: pass — Verdict partly is generous but defensible: ASRP line 47 says study
+      showed Hof raises heart rate and adrenaline to prevent hypothermia; the paper has trained volunteers (Hof was trainer),
+      heart rate/epinephrine rises, no hypothermia outcome. Could be read as contradicted.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"In the trained group, heart rate increased after commencing the breathing techniques and normalized
+      earlier compared with the control group" — PMC4034215, Results, ''Cardiorespiratory Parameters, Temperature, and Symptoms'''
+    result: unconfirmed
+- id: f-chk-muzik-2018-neuroimage-1
+  claim_en: 'Source check of f-ans-ctrl-muzik-cold-brain-glucose: what the article attributes to ''muzik-2018-neuroimage''
+    is only partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-ans-ctrl-muzik-cold-brain-glucose: то, что статья приписывает «muzik-2018-neuroimage»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: "Brain over body" - a study on the willful regulation of autonomic function during cold exposure. One
+    attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found
+    by a second agent.'
+  scope_ru: 'Источник: "Brain over body" - a study on the willful regulation of autonomic function during cold exposure. Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: muzik-2018-neuroimage
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:23
+    quote: this ability is due, on the one hand, to increased activity in certain areas of the brain involved in the perception
+      and control of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, muzik-2018-neuroimage #1), verdict partly. Difference: Brain-region and intercostal-muscle findings
+      are present. But the abstract ties the intercostal glucose uptake to forceful breathing (the Wim Hof Method), not to
+      cold exposure alone, and the subject is a single man. The abstract says the study evoked mild hypothermia; it does not
+      say the ability ''is due'' to these two mechanisms in general. Strength: causal ''due to'' stated … Verifier: pass —
+      Re-fetched PubMed XML (PMID 29438845). Quote on intercostal glucose is verbatim in the abstract. ASRP line 23 says brain
+      pain areas plus intercostal glucose; the abstract covers both, so partly (abstract only, no full text) is fair.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"forceful respiration results in increased sympathetic innervation and glucose consumption in intercostal
+      muscle, generating heat that dissipates to lung tissue and warms circulating blood" — PubMed 29438845 / Europe PMC abstract
+      of doi:10.1016/j.neuroimage.2018.01.067 (abstract)'
+    result: unconfirmed
+- id: f-chk-muzik-2018-neuroimage-2
+  claim_en: 'Source check of f-ans-ctrl-muzik-design: what the article attributes to ''muzik-2018-neuroimage'' is only partly
+    supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-ans-ctrl-muzik-design: то, что статья приписывает «muzik-2018-neuroimage», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: "Brain over body" - a study on the willful regulation of autonomic function during cold exposure. One
+    attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found
+    by a second agent.'
+  scope_ru: 'Источник: "Brain over body" - a study on the willful regulation of autonomic function during cold exposure. Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: muzik-2018-neuroimage
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:47
+    quote: 11C-hydroxyephedrine
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, muzik-2018-neuroimage #2), verdict partly. Difference: Tracers, fMRI and PET/CT are confirmed.
+      The abstract implies PET/CT was done only in Hof (''the Iceman also underwent''), while controls are mentioned only
+      for the fMRI paradigm (''a cohort of typical controls''). So ''controls underwent the same scans'' looks wrong for PET.
+      The number 20 and the suit-with-water-tubes detail are not in the abstract (not checkable at abstract level). … Verifier:
+      pass — HED and FDG PET/CT quote verbatim in the abstract. The abstract does not mention a water-tube suit or 20 controls,
+      so partly is right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"the Iceman also underwent a whole body PET/CT imaging session using the tracers C11-hydroxyephedrine
+      (HED) and 18F-fluorodeoxyglucose (FDG)" — PubMed 29438845 / Europe PMC abstract of doi:10.1016/j.neuroimage.2018.01.067
+      (abstract)'
+    result: unconfirmed
+- id: f-chk-muzik-2018-neuroimage-3
+  claim_en: 'Source check of f-ans-ctrl-muzik-pag-insula: what the article attributes to ''muzik-2018-neuroimage'' is only
+    partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-ans-ctrl-muzik-pag-insula: то, что статья приписывает «muzik-2018-neuroimage», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: "Brain over body" - a study on the willful regulation of autonomic function during cold exposure. One
+    attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found
+    by a second agent.'
+  scope_ru: 'Источник: "Brain over body" - a study on the willful regulation of autonomic function during cold exposure. Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: muzik-2018-neuroimage
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:53
+    quote: shows increased activation of the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, muzik-2018-neuroimage #3), verdict partly. Difference: PAG and insula are named. But activation
+      is attributed to the Wim Hof Method state (fMRI after practising the method vs a passive state), not to cold exposure
+      alone. The abstract describes the insula areas (left anterior, right middle) as associated with self-reflection and
+      sustained attention, not ''controlling sensory information''. Details of statistics not checkable. Verifier: pass —
+      PAG and insula passage verbatim in the abstract; ASRP line 53 matches in direction. Partly is fair (ASRP says periventricular
+      grey, abstract says PAG).'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"the WHM activates primary control centers for descending pain/cold stimuli modulation in the periaqueductal
+      gray (PAG)" — PubMed 29438845 / Europe PMC abstract of doi:10.1016/j.neuroimage.2018.01.067 (abstract)'
+    result: unconfirmed
+- id: f-chk-muzik-2018-neuroimage-4
+  claim_en: 'Source check of f-ans-ctrl-muzik-bat-intercostal-glucose: what the article attributes to ''muzik-2018-neuroimage''
+    is contradicted as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-ans-ctrl-muzik-bat-intercostal-glucose: то, что статья приписывает «muzik-2018-neuroimage»,
+    опровергается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source: "Brain over body" - a study on the willful regulation of autonomic function during cold exposure. One
+    attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found
+    by a second agent.'
+  scope_ru: 'Источник: "Brain over body" - a study on the willful regulation of autonomic function during cold exposure. Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: muzik-2018-neuroimage
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:59
+    quote: In addition, scientists have noted increased glucose uptake by
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, muzik-2018-neuroimage #4), verdict contradicted. Difference: Abstract says BAT activation was
+      unremarkable; it does not report increased BAT glucose uptake. (Only the abstract was read; the body text could contain
+      a detail, but the abstract''s summary points the other way.) Verifier: pass — Abstract says "the activation of brown
+      adipose tissue (BAT) was unremarkable"; ASRP line 59 says increased BAT glucose uptake. Contradicted is correct.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"However, the activation of brown adipose tissue (BAT) was unremarkable." — PubMed 29438845 / Europe
+      PMC abstract of doi:10.1016/j.neuroimage.2018.01.067 (abstract)'
+    result: contradicted
+- id: f-chk-muzik-2018-neuroimage-5
+  claim_en: 'Source check of f-ans-ctrl-muzik-bat-intercostal-glucose: what the article attributes to ''muzik-2018-neuroimage''
+    is only partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-ans-ctrl-muzik-bat-intercostal-glucose: то, что статья приписывает «muzik-2018-neuroimage»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: "Brain over body" - a study on the willful regulation of autonomic function during cold exposure. One
+    attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found
+    by a second agent.'
+  scope_ru: 'Источник: "Brain over body" - a study on the willful regulation of autonomic function during cold exposure. Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: muzik-2018-neuroimage
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:59
+    quote: In addition, scientists have noted increased glucose uptake by
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, muzik-2018-neuroimage #5), verdict partly. Difference: Mechanism matches. The abstract says heat
+      warms blood in lung capillaries; it does not say it ''eliminates the negative consequences of hypothermia''. ''Forceful
+      respiration'' is not shown to be the same as ''hyperventilation'' in the abstract wording. Single subject. Verifier:
+      pass — Intercostal sentence verbatim; ASRP adds "enhancing pulmonary circulation, removing negative effects of hypothermia",
+      which the abstract only partly supports. Partly is fair.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"forceful respiration results in increased sympathetic innervation and glucose consumption in intercostal
+      muscle, generating heat that dissipates to lung tissue and warms circulating blood in the pulmonary capillaries." —
+      PubMed 29438845 / Europe PMC abstract of doi:10.1016/j.neuroimage.2018.01.067 (abstract)'
+    result: unconfirmed
+- id: f-chk-muzik-2018-neuroimage-6
+  claim_en: 'Source check of f-ans-ctrl-central-not-peripheral: what the article attributes to ''muzik-2018-neuroimage'' is
+    supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-ans-ctrl-central-not-peripheral: то, что статья приписывает «muzik-2018-neuroimage»,
+    подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: "Brain over body" - a study on the willful regulation of autonomic function during cold exposure. One
+    attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found
+    by a second agent.'
+  scope_ru: 'Источник: "Brain over body" - a study on the willful regulation of autonomic function during cold exposure. Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: muzik-2018-neuroimage
+    locator: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:65
+    quote: that such extreme thermoregulation is controlled by
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, muzik-2018-neuroimage #6), verdict supported. Difference: Minor: the abstract names the CNS (brain);
+      ''autonomic'' is in the article''s rendering. Authors'' own wording is strong (''compelling evidence'') for one subject.
+      Verifier: pass — Quote "primacy of the brain (CNS) rather than the body (peripheral mechanisms)" verbatim; title and
+      abstract also name autonomic regulation. Supported.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Our results provide compelling evidence for the primacy of the brain (CNS) rather than the body (peripheral
+      mechanisms) in mediating the Iceman''s responses to cold exposure." — PubMed 29438845 / Europe PMC abstract of doi:10.1016/j.neuroimage.2018.01.067
+      (abstract)'
+    result: consistent

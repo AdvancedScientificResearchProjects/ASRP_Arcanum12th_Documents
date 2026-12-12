@@ -1,0 +1,246 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-1101
+date: '2026-12-11'
+corner: arcanum12th-documents
+step: sources
+models:
+  reader: subagent (role SCIENTIFIC_LITERATURE_SCOUT)
+  integrator: claude-opus-5-5
+prompt_version: source-reading/1.0 (run/deep; integrate/school/integrate.py)
+inputs:
+- path: run/deep/readings/src-01.yaml
+  sha256: null
+- path: run/deep/readings/src-02.yaml
+  sha256: null
+- path: run/deep/readings/src-03.yaml
+  sha256: null
+- path: run/deep/readings/src-04.yaml
+  sha256: null
+- path: run/deep/readings/src-05.yaml
+  sha256: null
+- path: run/deep/readings/src-06.yaml
+  sha256: null
+- path: run/deep/readings/src-07.yaml
+  sha256: null
+- path: run/deep/readings/src-08.yaml
+  sha256: null
+- path: run/deep/readings/src-09.yaml
+  sha256: null
+- path: run/deep/readings/src-10.yaml
+  sha256: null
+- path: run/deep/readings/src-11.yaml
+  sha256: null
+- path: run/deep/readings/src-12.yaml
+  sha256: null
+- path: run/deep/readings/src-13.yaml
+  sha256: null
+- path: run/deep/readings/src-14.yaml
+  sha256: null
+- path: run/deep/readings/src-15.yaml
+  sha256: null
+- path: run/deep/readings/src-16.yaml
+  sha256: null
+- path: run/deep/readings/src-17.yaml
+  sha256: null
+- path: run/deep/readings/src-18.yaml
+  sha256: null
+- path: run/deep/readings/src-19.yaml
+  sha256: null
+- path: run/deep/readings/src-20.yaml
+  sha256: null
+- path: run/deep/readings/src-21.yaml
+  sha256: null
+- path: knowledge/sources.yaml
+  sha256: null
+outputs:
+- path: knowledge/sources.yaml
+  sha256: null
+- path: knowledge/findings/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.yaml
+  sha256: null
+- path: knowledge/findings/anatomy-of-a-phone-call.yaml
+  sha256: null
+- path: knowledge/findings/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml
+  sha256: null
+- path: knowledge/findings/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids.yaml
+  sha256: null
+- path: knowledge/findings/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai.yaml
+  sha256: null
+- path: knowledge/findings/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm.yaml
+  sha256: null
+- path: knowledge/findings/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif.yaml
+  sha256: null
+- path: knowledge/findings/docling-in-working-with-texts-languages-and-knowledge.yaml
+  sha256: null
+- path: knowledge/findings/does-magic-exist.yaml
+  sha256: null
+- path: knowledge/findings/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir.yaml
+  sha256: null
+- path: knowledge/findings/for-the-chosen-ones-or-does-magic-really-exist-part-one.yaml
+  sha256: null
+- path: knowledge/findings/for-the-chosen-ones-or-does-magic-really-exist-part-two.yaml
+  sha256: null
+- path: knowledge/findings/google-adk-and-startup-technical-guide-ai-agents.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-four.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-one.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-six.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-three.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-two.yaml
+  sha256: null
+- path: knowledge/findings/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice.yaml
+  sha256: null
+- path: knowledge/findings/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples.yaml
+  sha256: null
+- path: knowledge/findings/how-to-run-llms-locally-with-lm-studio-complete-guide-2026.yaml
+  sha256: null
+- path: knowledge/findings/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026.yaml
+  sha256: null
+- path: knowledge/findings/magical-technologies-part-one.yaml
+  sha256: null
+- path: knowledge/findings/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk.yaml
+  sha256: null
+- path: knowledge/findings/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam.yaml
+  sha256: null
+- path: knowledge/findings/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future.yaml
+  sha256: null
+- path: knowledge/findings/psychokinesis-psionics-are-myths-and-charlatan-fabrications.yaml
+  sha256: null
+- path: knowledge/findings/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.yaml
+  sha256: null
+- path: knowledge/findings/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped.yaml
+  sha256: null
+- path: knowledge/findings/time-as-medicine-prospective-asrp-research-in-biomedicine.yaml
+  sha256: null
+- path: knowledge/findings/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.yaml
+  sha256: null
+- path: knowledge/findings/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue.yaml
+  sha256: null
+- path: knowledge/findings/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi.yaml
+  sha256: null
+- path: knowledge/findings/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic.yaml
+  sha256: null
+- path: knowledge/findings/why-am-i-so-complicated.yaml
+  sha256: null
+- path: knowledge/hub.md
+  sha256: null
+counts:
+  sources_read: 202
+  access_abstract_only: 14
+  access_full_text: 67
+  access_metadata_only: 30
+  access_not_found: 91
+  attributions: 681
+  passed: 630
+  failed: 49
+  not_verified: 2
+  verdict_supported: 96
+  verdict_partly: 145
+  verdict_contradicted: 12
+  verdict_not_in_text_read: 32
+  verdict_not_checkable: 345
+  claim_check_findings: 269
+  findings_noted: 591
+  placed_doc_line: 55
+  placed_doc_line_1: 1
+  placed_doc_line_2: 19
+  placed_named: 493
+  placed_same_as_previous: 4
+  placed_unplaced: 32
+  placed_yaml_line: 26
+  metadata_notes_open: 178
+notes: 'First opening of the corner''s sources (202 sources in batches src-01..src-21). Each reader recorded what was opened
+  and checked each attribution of the articles against the text reached (verdicts supported, partly, contradicted, not-in-text-read,
+  not-checkable). Only attributions that passed the second agent (run-arcanum12th-documents-1102) are recorded as results;
+  a verifier''s corrected verdict is used where it passed. Failed and unverified attributions stay open (listed below and
+  in run/deep/integrate/school/out/open.yaml), even when the verifier proposed another verdict: the reader''s quote and difference
+  note were not re-written for them. Placement: a passed check with a verdict other than not-checkable becomes a claim-check
+  finding next to the checked finding; every checked finding gets a short note. check.result has no ''partly'' value, so partly
+  is stored as result unconfirmed and named in the claim. Readers'' metadata corrections were not ruled on by the verifiers
+  and were not applied to bibliographic fields; they stay open. Pages were read through a fetch tool that returns summaries
+  with quotes, not raw HTML. Open: agent-engine-docs#4 (partly, fail, verifier proposes supported); arecibo-message-1974#2
+  (supported, fail, verifier proposes supported); arecibo-message-1974#3 (supported, fail, verifier proposes supported); arecibo-message-wikipedia#3
+  (contradicted, fail, verifier proposes not-in-text-read); author-earth-consciousness-articles#2 (not-in-text-read, fail,
+  verifier proposes not-in-text-read); bratsberg-rogeberg-flynn-reversal#2 (contradicted, fail, verifier proposes partly);
+  docling#2 (supported, fail, verifier proposes partly); docling#5 (partly, fail, verifier proposes supported); docling#6
+  (partly, fail, verifier proposes supported); frohlich-coherence-line#2 (not-checkable, fail, verifier proposes partly);
+  jambonz-platform#2 (supported, fail, verifier proposes partly); kaznacheev-mikhailova-1981#2 (not-checkable, fail, verifier
+  proposes partly); kaznacheev-mikhailova-1981-dreams-bio#2 (not-checkable, fail, verifier proposes partly); kaznacheev-mikhailova-1981-dreams-bio#3
+  (not-checkable, fail, verifier proposes supported); lazar-claims-interviews-hm7#2 (not-checkable, fail, verifier proposes
+  partly); lazar-claims-interviews-hm7#4 (not-checkable, fail, verifier proposes partly); lazar-claims-interviews-hm7#8 (not-checkable,
+  fail, verifier proposes partly); muzik-2018-neuroimage#7 (partly, missing); muzik-2018-neuroimage#8 (supported, missing);
+  nvidia-blog#3 (contradicted, fail, verifier proposes partly); nyt-1979-cia-ufo-papers#1 (not-checkable, fail, verifier proposes
+  partly); nyt-1979-cia-ufo-papers#2 (not-checkable, fail, verifier proposes partly); nyt-1979-cia-ufo-papers#3 (not-checkable,
+  fail, verifier proposes partly); perov-rabbit-experiments-1965-67-dreams-bio#5 (not-checkable, fail, verifier proposes partly);
+  reimann-2017#5 (supported, fail, verifier proposes partly); semmelweis-history#8 (contradicted, fail, verifier proposes
+  partly); semmelweis-wikipedia#2 (contradicted, fail, verifier proposes not-in-text-read); semmelweis-wikipedia#8 (contradicted,
+  fail, verifier proposes invalid-attribution); semmelweis-wikipedia#9 (supported, fail, verifier proposes partly); spiricom-history-account#1
+  (not-checkable, fail, verifier proposes unverified-open-copy-exists); spiricom-history-account#2 (not-checkable, fail, verifier
+  proposes unverified-open-copy-exists); spiricom-history-account#3 (not-checkable, fail, verifier proposes unverified-open-copy-exists);
+  spiricom-history-account#4 (not-checkable, fail, verifier proposes unverified-open-copy-exists); spiricom-history-account#5
+  (not-checkable, fail, verifier proposes unverified-open-copy-exists); spiricom-history-account#6 (not-checkable, fail, verifier
+  proposes partly); spiricom-history-account#7 (not-checkable, fail, verifier proposes partly); spiricom-history-account#8
+  (not-checkable, fail, verifier proposes unverified-open-copy-exists); sudakov-2012-noncontact-transmission-rats#3 (not-checkable,
+  fail, verifier proposes supported); uk-mod-released-ufo-files#4 (not-checkable, fail, verifier proposes partly); uk-mod-released-ufo-files#5
+  (not-checkable, fail, verifier proposes partly); uk-mod-released-ufo-files#8 (not-checkable, fail, verifier proposes partly);
+  wiki-evpatoria-center#1 (not-checkable, fail, verifier proposes supported); wiki-message-to-the-aliens#1 (not-checkable,
+  fail, verifier proposes partly); wiki-oleg-rzhiga#1 (not-checkable, fail, verifier proposes supported); wikipedia-links#2
+  (partly, fail, verifier proposes partly); wojciechowski-electronic-toys-dreams-bio#2 (not-checkable, fail, verifier proposes
+  partly); wojciechowski-electronic-toys-dreams-bio#3 (not-checkable, fail, verifier proposes partly); wojciechowski-toys#1
+  (not-checkable, fail, verifier proposes not-in-text-read); woodley-2013-victorians#3 (not-checkable, fail, verifier proposes
+  partly); woodley-2013-victorians#4 (not-checkable, fail, verifier proposes partly); wp-area-51#4 (contradicted, fail, verifier
+  proposes partly). Unplaced (no finding found for the attribution''s location; kept in the source appraisal only): adk-agent-patterns-medium#4
+  (not-checkable); arecibo-message-wikipedia#2 (not-in-text-read); asrp-docling-pipeline#1 (not-checkable); dod-uaptf-statement-2020#3
+  (partly); ethw-tron-milestone#2 (supported); gilletti-2006#3 (supported); gurwitsch-mitogenetic-radiation#3 (partly); intel-seapi-github#4
+  (partly); intel-seapi-github#5 (partly); intel-seapi-github#6 (supported); jambonz-docs#1 (supported); jambonz-platform#1
+  (not-checkable); kaznacheev-mikhailova-1981#1 (not-checkable); krasnogorskaya-em-fields-biosphere#1 (not-checkable); lenton-latour-2018-gaia-2#7
+  (supported); lmstudio-docs#1 (supported); lmstudio-docs#2 (supported); lynn-iq-decline#3 (not-checkable); magic-teacher-mage#1
+  (not-checkable); monoist-itmedia-tron-reports#4 (partly); perov-rabbit-experiments-1965-67#2 (not-checkable); production-platform#1
+  (not-checkable); reimann-2017#2 (partly); reimann-2017#3 (supported); science-literature-implicit#1 (not-checkable); the-tradition-unnamed#3
+  (not-checkable); ubin-t2as-page#2 (partly); vigay-crabwood-decoding#4 (not-checkable); vinokurov-gurtovoi-psychotronic-war#2
+  (not-checkable); watson-supernature#3 (not-checkable); western-magic-tradition#1 (not-checkable); western-magic-tradition#3
+  (not-checkable). Readers'' metadata notes (kind, year, venue, authors, URL moves) not applied, 178 sources; the text of
+  each note is in run/deep/readings/src-NN.yaml under metadata_corrections: a2a-protocol, adk-agent-patterns-medium, adk-callbacks-docs,
+  agent-engine-docs, amulets-literature-implicit, app-x-reviews, arcanum12th-platform, arecibo-message-1974, arecibo-message-wikipedia,
+  art-of-dreaming-course-covid, asrp-adk-prototype, asrp-adrenochrome-article, asrp-biomed-experiments, asrp-client-engagement,
+  asrp-courses-seven-bodies, asrp-docling-pipeline, asrp-science-journal, author-build-experience, author-earth-consciousness-articles,
+  author-experience, author-experience-warrior-path, author-flame-video, author-observations, author-personal-experience,
+  author-pineal-study-unnamed, automotiveworld-thor, bacci-sessions, banchenko-adrenochrome, banchenko-assembly-point, banchenko-caste-articles,
+  banchenko-esp-seminar-videos, banchenko-facebook-series, banchenko-gaia-articles, banchenko-magic-teaching-implicit, banchenko-medium-assemblage-point,
+  banchenko-medium-spell, bezrukov-interview, blackberry-investor-press, brain-science-literature-implicit, bratsberg-rogeberg-flynn-reversal,
+  campbell-wu-2018, castaneda-books, castaneda-eagles-gift, castaneda-power-of-silence, castaneda-tradition, castaneda-works-asmpt,
+  castaneda-works-cocoon, chakra-assembly-point-tradition, chakra-tradition, chilbolton-crop-circle-2001, cia-reading-room-stargate,
+  class-teacher, coherent-em-and-water, copyrus-deposit-certificate, course-art-of-dreaming-first-gate, crop-circle-literature-implicit,
+  crystal-chakra-literature-implicit, docling, dod-uaptf-statement-2020, dubna-element-115-2003-2004, eisenbud-1985-review,
+  ethw-tron-milestone, evp-enthusiast-literature-implicit, fbi-vault-tesla, films-illustrations, foreign-military-review-1984-8,
+  frohlich-coherence-line, gilletti-2006, gurwitsch-mitogenetic-radiation, hammerschlag-2015-biofield-physiology, hm10-series-part-one,
+  intel-seapi-github, investing-blackberry-qnx-nvidia, isee-assembly-point-article, isee-chakra-tradition, isee-literature-implicit,
+  jambonz-docs, jambonz-platform, kaznacheev-mikhailova-1981, kaznacheev-mikhailova-1981-dreams-bio, klushantsev-mars-1968,
+  kox-2014-pnas, kozyrev-time-work, kp-2005-tractor-plant-ufo, krasnogorskaya-em-fields-biosphere, kuosmanen-2023, lai-2012-eeg-energy-crystal,
+  lazar-account, lazar-account-earlier-part, lazar-claims-interviews-hm7, lehti-neovius-acta-astronautica, lenta-2013-30-billion,
+  lenton-2018-selection-for-gaia, lenton-latour-2018-gaia-2, lib-chakra-tradition, literature-implicit-hm9, llm-providers,
+  lmstudio-docs, lmstudio-github, luke-pineal-fluoride, lynn-iq-decline, magic-teacher-mage, magic-theory-asrp, magic-tradition,
+  magic-tradition-totem, magical-tradition-hod-reincarnation, magical-tradition-system, magtech-gordon-physical-fields-video,
+  magtech-magic-tradition-implicit, magtech-smirnov-videos, magtech-smirnov-wiki, mcp-standard, monoist-itmedia-tron-reports,
+  morphogenetic-fields, moscovium-naming-2015, muzik-2018-neuroimage, navair-ufo-videos, neovius-greatest-task-1876, npm-pypi-named,
+  nvidia-blog, nvidia-nsight-named, nyt-1979-cia-ufo-papers, ojp-ncj-144859-psychics-police, perov-rabbit-experiments-1965-67,
+  perov-rabbit-experiments-1965-67-dreams-bio, pnrjournal-correlates-review, polikov-2005, qnx-ide-docs, reimann-2017, safety-standards-named,
+  saveliev-coffee-break-critique, saveliev-video, semmelweis-history, semmelweis-reflex-article, semmelweis-wikipedia, sharf-2022,
+  spiricom-history-account, startup-guide, sudakov-2012-noncontact-transmission-rats, translator-testimony-omega-disc, triune-brain-model,
+  tron-forum-api-share, trujillo-2019, uap-forum-discussions, ubin-t2as-page, udemy-tarot-course, ufologists-unnamed-implicit,
+  uk-mod-released-ufo-files, vigay-crabwood-decoding, vinokurov-gurtovoi-psychotronic-war, volcani-silicon-biology, vukovic-2023-quartz-thought,
+  watson-supernature, western-magic-tradition, wiki-adrenochrome, wiki-afd-arecibo-reply, wiki-ascii, wiki-evpatoria-center,
+  wiki-gaia-hypothesis, wiki-message-to-the-aliens, wiki-meti, wiki-oleg-rzhiga, wiki-talk-arecibo-message, wikipedia-caus,
+  wikipedia-cosmopoisk, wikipedia-gravity, wikipedia-links, wikipedia-nmr-table, wikipedia-secret-societies, wojciechowski-electronic-toys-dreams-bio,
+  wojciechowski-toys, woodley-2013-victorians, wp-area-51, wp-aurora, wp-bob-lazar, wp-lockheed-u2, yogic-tradition, zodiac-astrology-tradition.'

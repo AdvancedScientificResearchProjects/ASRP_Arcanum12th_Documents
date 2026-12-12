@@ -45,6 +45,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): uk-mod-released-ufo-files — partly, see f-chk-uk-mod-released-ufo-files-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -95,6 +96,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): uk-mod-released-ufo-files — partly, see f-chk-uk-mod-released-ufo-files-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -149,7 +151,8 @@ findings:
     spot_checked: 'no'
     notes: 'Merges three statements by different voices and sources: the document''s author on the 50-year secrecy order (line
       15), Pope on most documents being destroyed (line 15) and Pope''s opinion on the reason (line 27). Each must be recorded
-      separately; as one claim it is not fully stated by any single quote.'
+      separately; as one claim it is not fully stated by any single quote. | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      uk-mod-released-ufo-files — partly, see f-chk-uk-mod-released-ufo-files-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -347,6 +350,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): uk-mod-released-ufo-files — partly, see f-chk-uk-mod-released-ufo-files-6.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -434,6 +438,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): uk-mod-released-ufo-files — partly, see f-chk-uk-mod-released-ufo-files-7.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -528,6 +533,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): dod-uaptf-statement-2020 — supported, see f-chk-dod-uaptf-statement-2020-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): dod-uaptf-statement-2020 — supported, see f-chk-dod-uaptf-statement-2020-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -671,6 +678,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): navair-ufo-videos — supported, see f-chk-navair-ufo-videos-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -719,6 +727,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): navair-ufo-videos — supported, see f-chk-navair-ufo-videos-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -802,6 +811,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): navair-ufo-videos — supported, see f-chk-navair-ufo-videos-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -848,6 +858,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): navair-ufo-videos — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -902,3 +913,445 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-chk-dod-uaptf-statement-2020-1
+  claim_en: 'Source check of f-hm4-uaptf-established: what the article attributes to ''dod-uaptf-statement-2020'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm4-uaptf-established: то, что статья приписывает «dod-uaptf-statement-2020», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: US Department of Defense statement of 14 August 2020 on the establishment of the Unidentified Aerial
+    Phenomena Task Force (printed with Russian translation). One attribution of the article, checked against the source text
+    reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: US Department of Defense statement of 14 August 2020 on the establishment of the Unidentified Aerial
+    Phenomena Task Force (printed with Russian translation). Одна атрибуция статьи, сверенная с текстом источника, полученным
+    через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: dod-uaptf-statement-2020
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:60
+    quote: одобрил создание
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-07, dod-uaptf-statement-2020 #1), verdict supported. Difference: none noted Verifier: pass — Wayback
+      copy opened. First-paragraph quote verbatim; Navy lead and "detect, analyze and catalog UAPs that could potentially
+      pose a threat to U.S. national security" present. RU text at content.ru.md:57-62 matches.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"On Aug. 4, 2020, Deputy Secretary of Defense David L. Norquist approved the establishment of an Unidentified
+      Aerial Phenomena (UAP) Task Force (UAPTF)." — Wayback copy, first paragraph; mission sentence in second paragraph: "detect,
+      analyze and catalog UAPs that could potentially pose a threat to U.S. national security"'
+    result: consistent
+- id: f-chk-dod-uaptf-statement-2020-2
+  claim_en: 'Source check of f-hm4-uaptf-established: what the article attributes to ''dod-uaptf-statement-2020'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm4-uaptf-established: то, что статья приписывает «dod-uaptf-statement-2020», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: US Department of Defense statement of 14 August 2020 on the establishment of the Unidentified Aerial
+    Phenomena Task Force (printed with Russian translation). One attribution of the article, checked against the source text
+    reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: US Department of Defense statement of 14 August 2020 on the establishment of the Unidentified Aerial
+    Phenomena Task Force (printed with Russian translation). Одна атрибуция статьи, сверенная с текстом источника, полученным
+    через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: dod-uaptf-statement-2020
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:60
+    quote: одобрил создание
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-07, dod-uaptf-statement-2020 #2), verdict supported. Difference: none noted Verifier: pass — Incursion
+      sentence verbatim; RU line matches (it also says "including those first reported as UAP").'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The Department of Defense and the military departments take any incursions by unauthorized aircraft
+      into our training ranges or designated airspace very seriously and examine each report." — Wayback copy, last paragraph'
+    result: consistent
+- id: f-chk-navair-ufo-videos-1
+  claim_en: 'Source check of f-hm4-three-videos: what the article attributes to ''navair-ufo-videos'' is supported as read
+    (only a catalogue or metadata record reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm4-three-videos: то, что статья приписывает «navair-ufo-videos», подтверждается источником
+    (прочитано 2026-12-11: найдена только запись каталога или метаданные).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Three US Navy videos GOFAST, GIMBAL, FLIR released through NAVAIR. One attribution of the article, checked
+    against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Three US Navy videos GOFAST, GIMBAL, FLIR released through NAVAIR. Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: navair-ufo-videos
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:72
+    quote: Причина данного решения заключается в том, что все эти видео в
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, navair-ufo-videos #1), verdict supported. Difference: ''Authenticity officially recognised'' is
+      a paraphrase of ''The U.S. Navy previously acknowledged that these videos ... were indeed Navy videos'' (that is, that
+      they are Navy footage, not that the objects are anything in particular). Source of the statement read second-hand. Verifier:
+      pass — Black Vault page re-fetched; the DoD sentence about three unclassified Navy videos (Nov 2004, Jan 2015; 2007
+      and 2017 leaks) is present. ASRP line 72 matches.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The Department of Defense has authorized the release of three unclassified Navy videos, one taken in
+      November 2004 and the other two in January 2015, which have been circulating in the public domain after unauthorized
+      releases in 2007 and 2017." — Black Vault reproduction of the DoD statement of 27 Apr 2020 (https://www.theblackvault.com/documentarchive/navy-officially-releases-ufo-uap-videos-calls-them-historical/)'
+    result: consistent
+- id: f-chk-navair-ufo-videos-2
+  claim_en: 'Source check of f-hm4-video-names: what the article attributes to ''navair-ufo-videos'' is supported as read
+    (only a catalogue or metadata record reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm4-video-names: то, что статья приписывает «navair-ufo-videos», подтверждается источником
+    (прочитано 2026-12-11: найдена только запись каталога или метаданные).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Three US Navy videos GOFAST, GIMBAL, FLIR released through NAVAIR. One attribution of the article, checked
+    against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Three US Navy videos GOFAST, GIMBAL, FLIR released through NAVAIR. Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: navair-ufo-videos
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:74
+    quote: GOFAST—Официальное видео NAVAIR ВМС США
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, navair-ufo-videos #2), verdict supported. Difference: NAVAIR page itself not opened (403). Verifier:
+      pass — Black Vault page contains the NAVAIR FOIA Reading Room sentence and the three file names. Supported at second
+      hand (reproduction of the DoD page).'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The released videos can be found at the Naval Air Systems Command FOIA Reading Room" — Black Vault reproduction
+      (file list: FLIR.mp4, GIMBAL.wmv, GOFAST.wmv)'
+    result: consistent
+- id: f-chk-navair-ufo-videos-3
+  claim_en: 'Source check of f-hm4-still-unidentified: what the article attributes to ''navair-ufo-videos'' is supported as
+    read (only a catalogue or metadata record reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm4-still-unidentified: то, что статья приписывает «navair-ufo-videos», подтверждается
+    источником (прочитано 2026-12-11: найдена только запись каталога или метаданные).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Three US Navy videos GOFAST, GIMBAL, FLIR released through NAVAIR. One attribution of the article, checked
+    against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Three US Navy videos GOFAST, GIMBAL, FLIR released through NAVAIR. Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: navair-ufo-videos
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:78
+    quote: Наблюдаемые на видеозаписях воздушные явления по-прежнему характеризуются как неопознанные
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, navair-ufo-videos #3), verdict supported. Difference: Wording in the article is a Russian translation
+      of the same sentence; the preceding sentence quoted in the article (''to clear up any misconceptions ... whether the
+      footage was real'') matches the reproduced statement. Verifier: pass — "remain characterized as unidentified" verbatim
+      in the Black Vault copy; ASRP line 78 quotes it.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The aerial phenomena observed in the videos remain characterized as "unidentified."" — Black Vault reproduction
+      of the DoD statement of 27 Apr 2020 (https://www.theblackvault.com/documentarchive/navy-officially-releases-ufo-uap-videos-calls-them-historical/)'
+    result: consistent
+- id: f-chk-uk-mod-released-ufo-files-1
+  claim_en: 'Source check of f-hm4-uk-took-aliens-seriously: what the article attributes to ''uk-mod-released-ufo-files''
+    is only partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm4-uk-took-aliens-seriously: то, что статья приписывает «uk-mod-released-ufo-files»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: UK Ministry of Defence UFO documents released 2010 (joint three-year project with the National Archives).
+    One attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were
+    re-found by a second agent.'
+  scope_ru: 'Источник: UK Ministry of Defence UFO documents released 2010 (joint three-year project with the National Archives).
+    Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново
+    найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:3
+    quote: настолько серьезно относилось к угрозе со стороны инопланетян
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-17, uk-mod-released-ufo-files #1), verdict partly. Difference: The guide supports JIC discussions
+      on two occasions (April 1957, March 1959). I found nothing on special meetings of intelligence heads, weekly reports,
+      or cabinet reading them; the Air Ministry also said "no tangible evidence" of extraterrestrial control (AIR 40/2769).
+      "Extraterrestrial threat" is the article framing, not the guide. Verifier: pass — TNA briefing guide reopened; JIC quote
+      verbatim (April 1957, March 1959); no weekly reports or cabinet reading found (0 hits weekly/Cabinet); partly right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The Joint Intelligence Committee (JIC) initiated inquiries into „aerial phenomena‟ on two occasions
+      during the late 1950s." — TNA briefing guide (briefing-guide-12-07-12.pdf), UFO records section on JIC'
+    result: unconfirmed
+- id: f-chk-uk-mod-released-ufo-files-2
+  claim_en: 'Source check of f-hm4-1957-weekly-reports: what the article attributes to ''uk-mod-released-ufo-files'' is only
+    partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm4-1957-weekly-reports: то, что статья приписывает «uk-mod-released-ufo-files», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: UK Ministry of Defence UFO documents released 2010 (joint three-year project with the National Archives).
+    One attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were
+    re-found by a second agent.'
+  scope_ru: 'Источник: UK Ministry of Defence UFO documents released 2010 (joint three-year project with the National Archives).
+    Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново
+    найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:9
+    quote: комитет получал сообщения, в которых детально описывались встречи с
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-17, uk-mod-released-ufo-files #2), verdict partly. Difference: One 1957 JIC item is confirmed (four
+      incidents). "One case a week" and the WWII Churchill meeting are not in the guide; the weekly figure may come from a
+      document I did not open. Verifier: pass — Quote verbatim; weekly/Churchill-WWII not in guide; partly right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"the Air Ministry informed the JIC it was unable to explain four recent incidents (CAB 157/27)" — TNA
+      briefing guide, JIC paragraph (April 1957, RAF West Freugh radar)'
+    result: unconfirmed
+- id: f-chk-uk-mod-released-ufo-files-3
+  claim_en: 'Source check of f-hm4-churchill-secrecy: what the article attributes to ''uk-mod-released-ufo-files'' is only
+    partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm4-churchill-secrecy: то, что статья приписывает «uk-mod-released-ufo-files», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: UK Ministry of Defence UFO documents released 2010 (joint three-year project with the National Archives).
+    One attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were
+    re-found by a second agent.'
+  scope_ru: 'Источник: UK Ministry of Defence UFO documents released 2010 (joint three-year project with the National Archives).
+    Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново
+    найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:15
+    quote: засекретить все эти свидетельства минимум на 50 лет
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-17, uk-mod-released-ufo-files #3), verdict partly. Difference: A 2010 release letter reporting this
+      is confirmed at news level only; I did not open the letter, and did not check the Nick Pope statements. Note: the TNA
+      guide says Churchill in 1952 asked "What is the truth?" about flying saucers, a different episode. Verifier: pass —
+      NBC page reopened; quote verbatim; letter-level news only; partly right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"a letter saying that Winston Churchill had ordered a 50-year cover-up of a wartime encounter between
+      an unidentified flying object and military pilot" — NBC News / msnbc.com, 2010-08-04, first paragraph'
+    result: unconfirmed
+- id: f-chk-uk-mod-released-ufo-files-6
+  claim_en: 'Source check of f-hm4-2009-closure-2010-release: what the article attributes to ''uk-mod-released-ufo-files''
+    is only partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm4-2009-closure-2010-release: то, что статья приписывает «uk-mod-released-ufo-files»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: UK Ministry of Defence UFO documents released 2010 (joint three-year project with the National Archives).
+    One attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were
+    re-found by a second agent.'
+  scope_ru: 'Источник: UK Ministry of Defence UFO documents released 2010 (joint three-year project with the National Archives).
+    Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново
+    найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:33
+    quote: был закрыт
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-17, uk-mod-released-ufo-files #6), verdict partly. Difference: Closure in November 2009 is confirmed
+      ("UFO desk ... closed in November 2009", TNA). But the programme ran 2008-2013 and the 2010 releases were not the last
+      stage; "three-year" and "18 documents" are not supported by what I opened. Verifier: pass — Highlights guide quote verbatim
+      ("tenth and final"); closure November 2009 found in the TNA 2013 press release; partly right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"the tenth and final tranche of UFO files." — TNA highlights guide 2013 (ufo-highlights-guide-2013.pdf),
+      first section'
+    result: unconfirmed
+- id: f-chk-uk-mod-released-ufo-files-7
+  claim_en: 'Source check of f-hm4-april-1957-document: what the article attributes to ''uk-mod-released-ufo-files'' is only
+    partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm4-april-1957-document: то, что статья приписывает «uk-mod-released-ufo-files», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: UK Ministry of Defence UFO documents released 2010 (joint three-year project with the National Archives).
+    One attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were
+    re-found by a second agent.'
+  scope_ru: 'Источник: UK Ministry of Defence UFO documents released 2010 (joint three-year project with the National Archives).
+    Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново
+    найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uk-mod-released-ufo-files
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:43
+    quote: зафиксированных радарами британской авиации, признаны
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-17, uk-mod-released-ufo-files #7), verdict partly. Difference: April 1957, JIC, four unexplained radar
+      incidents match. "Red Book" weekly report note not checked. Verifier: pass — Quote verbatim in briefing guide; Red Book
+      is mentioned there (DEFE 24/2013/1) but weekly note not checked; partly right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Following press reports of UFOs tracked by radars at RAF West Freugh, Scotland, in April 1957 the Air
+      Ministry informed the JIC it was unable to explain four recent incidents" — TNA briefing guide, JIC paragraph'
+    result: unconfirmed

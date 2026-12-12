@@ -298,6 +298,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lmstudio-docs — supported, see f-chk-lmstudio-docs-9.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -606,6 +607,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): nvidia-blog — contradicted, see f-chk-nvidia-blog-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -770,6 +772,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lmstudio-docs — partly, see f-chk-lmstudio-docs-10.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -822,6 +825,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lmstudio-docs — partly, see f-chk-lmstudio-docs-11.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1635,6 +1639,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lmstudio-docs — partly, see f-chk-lmstudio-docs-12.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1685,6 +1690,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lmstudio-docs — partly, see f-chk-lmstudio-docs-13.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -2091,3 +2097,265 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-chk-lmstudio-docs-10
+  claim_en: 'Source check of f-lms-sysreq: what the article attributes to ''lmstudio-docs'' is only partly supported as read
+    (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-lms-sysreq: то, что статья приписывает «lmstudio-docs», лишь частично подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: LM Studio official site and developer docs. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: LM Studio official site and developer docs. Одна атрибуция статьи, сверенная с текстом источника, полученным
+    через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lmstudio-docs
+    locator: documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/content.en.md:140
+    quote: 16GB+ recommended
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-11, lmstudio-docs #10), verdict partly. Difference: OS, AVX2, 16 GB RAM and 4 GB VRAM match. Differences:
+      the docs do not say the GPU is "optional" nor tie the VRAM figure to NVIDIA RTX; "4-40 GB per model" is not in the docs;
+      macOS 14.0+ and Ubuntu 20.04+ are in the docs but not in the article. Verifier: pass — Quote re-found verbatim in the
+      re-opened source; ASRP line read and matches asrp_says; verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"At least 16GB of RAM is recommended. GPU: at least 4GB of dedicated VRAM is recommended." — https://lmstudio.ai/docs/app/system-requirements,
+      Windows section; macOS: "Chip: Apple Silicon (M1/M2/M3/M4). macOS 14.0 or newer is required. 16GB+ RAM recommended."'
+    result: unconfirmed
+- id: f-chk-lmstudio-docs-11
+  claim_en: 'Source check of f-lms-offline-by-default: what the article attributes to ''lmstudio-docs'' is only partly supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-lms-offline-by-default: то, что статья приписывает «lmstudio-docs», лишь частично подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: LM Studio official site and developer docs. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: LM Studio official site and developer docs. Одна атрибуция статьи, сверенная с текстом источника, полученным
+    через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lmstudio-docs
+    locator: documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/content.en.md:144
+    quote: LM Studio runs entirely offline by default — no data is sent to external servers.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-11, lmstudio-docs #11), verdict partly. Difference: Docs say LM Studio "can operate entirely offline"
+      once models are on disk, and that chat and document processing stay local. They also list operations that need the internet
+      (model search, download, updates). "By default", "no data is sent to external servers" is stronger than the docs: model
+      search makes network requests. The current home page also advertises cloud services … Verifier: pass — Quote re-found
+      verbatim in the re-opened source; ASRP line read and matches asrp_says; verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Nothing you enter into LM Studio when chatting with LLMs leaves your device." — https://lmstudio.ai/docs/app/offline'
+    result: unconfirmed
+- id: f-chk-lmstudio-docs-12
+  claim_en: 'Source check of f-lms-licence-free: what the article attributes to ''lmstudio-docs'' is only partly supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-lms-licence-free: то, что статья приписывает «lmstudio-docs», лишь частично подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: LM Studio official site and developer docs. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: LM Studio official site and developer docs. Одна атрибуция статьи, сверенная с текстом источника, полученным
+    через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lmstudio-docs
+    locator: documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/content.en.md:402
+    quote: LM Studio is free for home and work use
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-11, lmstudio-docs #12), verdict partly. Difference: Same difference as the how-to-run article: quotation
+      not found verbatim; "no usage limits" not stated; the Terms restrict use to personal and/or internal business purposes.
+      Verifier: pass — Quote re-found verbatim in the re-opened source; ASRP line read and matches asrp_says; verdict follows
+      from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Starting today, LM Studio is free to use both at home and at work." — https://lmstudio.ai/blog/free-for-work'
+    result: unconfirmed
+- id: f-chk-lmstudio-docs-13
+  claim_en: 'Source check of f-lms-enterprise-plans: what the article attributes to ''lmstudio-docs'' is only partly supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-lms-enterprise-plans: то, что статья приписывает «lmstudio-docs», лишь частично подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: LM Studio official site and developer docs. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: LM Studio official site and developer docs. Одна атрибуция статьи, сверенная с текстом источника, полученным
+    через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lmstudio-docs
+    locator: documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/content.en.md:404
+    quote: 'The company offers Team/Enterprise plans with:'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-11, lmstudio-docs #13), verdict partly. Difference: A Team/Enterprise offering exists, with SSO, a
+      ZDR cloud, own-infrastructure deployment and SOC 2 Type 2. RBAC, audit logs and priority support are not mentioned on
+      the enterprise, pricing or home pages I read. Not checkable whether they exist on pages I did not open. Verifier: pass
+      — Quote re-found verbatim in the re-opened source; ASRP line read and matches asrp_says; verdict follows from the differences
+      stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Connect your team with single sign-on (SSO)." — https://lmstudio.ai/enterprise (also: "You don''t need
+      to talk to us, create a Team organization now")'
+    result: unconfirmed
+- id: f-chk-lmstudio-docs-9
+  claim_en: 'Source check of f-lms-capability-list: what the article attributes to ''lmstudio-docs'' is supported as read
+    (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-lms-capability-list: то, что статья приписывает «lmstudio-docs», подтверждается источником
+    (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: LM Studio official site and developer docs. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: LM Studio official site and developer docs. Одна атрибуция статьи, сверенная с текстом источника, полученным
+    через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lmstudio-docs
+    locator: documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/content.en.md:35
+    quote: Tool calls support** — MCP (Model Context Protocol) agents integration
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-11, lmstudio-docs #9), verdict supported. Difference: Same evidence as lines above. Verifier: pass
+      — Quote re-found verbatim in the re-opened source; ASRP line read and matches asrp_says; verdict follows from the differences
+      stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Tool calling and local agents with MCP" — https://lmstudio.ai/docs/developer'
+    result: consistent
+- id: f-chk-nvidia-blog-2
+  claim_en: 'Source check of f-lms-gpu-offload-nvidia, f-lmstudio-offloaded-speed-figures-differ: what the article attributes
+    to ''nvidia-blog'' is contradicted as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-lms-gpu-offload-nvidia, f-lmstudio-offloaded-speed-figures-differ: то, что статья приписывает
+    «nvidia-blog», опровергается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source: NVIDIA Blog: Accelerate Larger LLMs Locally on RTX With LM Studio. One attribution of the article, checked
+    against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: NVIDIA Blog: Accelerate Larger LLMs Locally on RTX With LM Studio. Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: nvidia-blog
+    locator: documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/content.en.md:121
+    quote: An NVIDIA blog highlighted that LM Studio's GPU offloading can turn an unusably slow (2.1 tokens/s) run of Gemini
+      2-27B into interactive speed
+    relation: supports
+  - source: nvidia-blog
+    locator: documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:382
+    quote: Interactive speed (~12-15 tokens/s)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, nvidia-blog #2), verdict contradicted. Difference: No 12-15 tok/s value appears in the blog text
+      or table (values are 2.1, 2.5, 3.8, 5.8, 8.2, 39). The number is not from this source. Verifier: pass — Table image
+      viewed: 2.1, 2.5, 3.8, 5.8, 8.2, 39. No 12-15 anywhere. Contradicted is acceptable (figure not in source and differs
+      from the table).'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"performance goes from an anemic 2.1 tokens per second to increasingly usable speeds the more the GPU
+      is used" — https://blogs.nvidia.com/blog/ai-decoded-lm-studio/ (text) and table image https://blogs.nvidia.com/wp-content/uploads/2024/10/LLM-inference-2-1280x336.png;
+      table: 90% GPU = 8.2 tok/s, 100% GPU = 39 tok/s'
+    result: contradicted

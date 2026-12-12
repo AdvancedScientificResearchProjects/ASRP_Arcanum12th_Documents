@@ -543,6 +543,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): jambonz-platform — supported, see f-chk-jambonz-platform-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -578,6 +579,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): jambonz-platform — supported, see f-chk-jambonz-platform-4.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -632,6 +634,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): jambonz-platform — supported, see f-chk-jambonz-platform-5.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -766,6 +769,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): jambonz-platform — supported, see f-chk-jambonz-platform-6.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -823,6 +827,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): jambonz-platform — partly, see f-chk-jambonz-platform-7.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -858,6 +863,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): jambonz-platform — partly, see f-chk-jambonz-platform-8.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -900,6 +906,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): jambonz-platform — partly, see f-chk-jambonz-platform-9.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -941,6 +948,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): jambonz-platform — supported, see f-chk-jambonz-platform-10.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -998,6 +1006,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): jambonz-platform — supported, see f-chk-jambonz-platform-11.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): llm-providers — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1035,6 +1045,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): jambonz-platform — supported, see f-chk-jambonz-platform-12.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1080,6 +1091,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): jambonz-platform — partly, see f-chk-jambonz-platform-13.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): llm-providers — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1214,3 +1227,466 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-chk-jambonz-platform-10
+  claim_en: 'Source check of f-jambonz-say-gather-roles: what the article attributes to ''jambonz-platform'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-jambonz-say-gather-roles: то, что статья приписывает «jambonz-platform», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Jambonz — open-source CPaaS platform (named; documentation not cited). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Jambonz — open-source CPaaS platform (named; documentation not cited). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:174
+    quote: '`say` — synthesizes speech via TTS;'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, jambonz-platform #10), verdict supported. Difference: none (gather also collects DTMF digits,
+      which the article omits). Verifier: pass — quote found verbatim at the URL (or no quote needed), ASRP line says what
+      asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Generate text-to-speech audio." — https://docs.jambonz.org/verbs/verbs/say, first line. For gather (same
+      site, /verbs/verbs/gather): "Collect dtmf or speech input"'
+    result: consistent
+- id: f-chk-jambonz-platform-11
+  claim_en: 'Source check of f-jambonz-step2-llm-loop: what the article attributes to ''jambonz-platform'' is supported as
+    read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-jambonz-step2-llm-loop: то, что статья приписывает «jambonz-platform», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Jambonz — open-source CPaaS platform (named; documentation not cited). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Jambonz — open-source CPaaS platform (named; documentation not cited). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:179
+    quote: Jambonz sends the recognized text to your backend via  `actionHook`
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, jambonz-platform #11), verdict supported. Difference: The LLM verb page lists OpenAI and Google
+      Gemini Live among supported vendors; "any LLM" is for the backend to choose and is not a docs statement. Verifier: pass
+      — quote found verbatim at the URL (or no quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"actionHook string Required Webhook or websocket URL to send the collected digits or speech to" — https://docs.jambonz.org/verbs/verbs/gather,
+      Parameters'
+    result: consistent
+- id: f-chk-jambonz-platform-12
+  claim_en: 'Source check of f-jambonz-step3-hangup: what the article attributes to ''jambonz-platform'' is supported as read
+    (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-jambonz-step3-hangup: то, что статья приписывает «jambonz-platform», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Jambonz — open-source CPaaS platform (named; documentation not cited). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Jambonz — open-source CPaaS platform (named; documentation not cited). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:200
+    quote: '{ verb: ''say'', text: ''Thank you for the conversation. Goodbye.'' },'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, jambonz-platform #12), verdict supported. Difference: The hangup verb page itself was not opened;
+      existence of the verb confirmed in the verb list. Verifier: pass — quote found verbatim at the URL (or no quote needed),
+      ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Each task is identified by a verb (e.g. “dial”, “gather”, “hangup” etc) with associated detail to configure
+      how the action should be carried out." — https://docs.jambonz.org/verbs/verbs/overview, ''Basic JSON message structure'''
+    result: consistent
+- id: f-chk-jambonz-platform-13
+  claim_en: 'Source check of f-jambonz-components-protocols: what the article attributes to ''jambonz-platform'' is only partly
+    supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-jambonz-components-protocols: то, что статья приписывает «jambonz-platform», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Jambonz — open-source CPaaS platform (named; documentation not cited). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Jambonz — open-source CPaaS platform (named; documentation not cited). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:207
+    quote: '**HTTP / WebSocket** — provide communication between Jambonz and the application;'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, jambonz-platform #13), verdict partly. Difference: HTTP/WebSocket, STT/TTS, LLM confirmed. ''RTP''
+      does not appear on the pages read (SIP and SRTP are mentioned on the Dial page); not confirmed. Verifier: pass — quote
+      found verbatim at the URL (or no quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"jambonz controls calls through the use of JSON payloads that are exchanged either over an webhook or
+      a websocket connection." — https://docs.jambonz.org/verbs/verbs/overview'
+    result: unconfirmed
+- id: f-chk-jambonz-platform-3
+  claim_en: 'Source check of f-jambonz-jambonz-def: what the article attributes to ''jambonz-platform'' is supported as read
+    (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-jambonz-jambonz-def: то, что статья приписывает «jambonz-platform», подтверждается источником
+    (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Jambonz — open-source CPaaS platform (named; documentation not cited). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Jambonz — open-source CPaaS platform (named; documentation not cited). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:90
+    quote: a platform that makes phone calls programmatically controlled
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, jambonz-platform #3), verdict supported. Difference: none Verifier: pass — quote found verbatim
+      at the URL (or no quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"jambonz is the bring your own everything telephony platform for deploying Voice AI applications at scale."
+      — https://docs.jambonz.org/ (landing page)'
+    result: consistent
+- id: f-chk-jambonz-platform-4
+  claim_en: 'Source check of f-jambonz-jambonz-open-flexible: what the article attributes to ''jambonz-platform'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-jambonz-jambonz-open-flexible: то, что статья приписывает «jambonz-platform», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Jambonz — open-source CPaaS platform (named; documentation not cited). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Jambonz — open-source CPaaS platform (named; documentation not cited). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:93
+    quote: it supports any SIP trunks, STT/TTS services, and LLM providers
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, jambonz-platform #4), verdict supported. Difference: ''Any'' is the vendor''s own marketing claim;
+      the docs show named vendors per verb, not an exhaustive list. Open-source: MIT-licensed core repo on GitHub. Verifier:
+      pass — quote found verbatim at the URL (or no quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Jambonz ... connects to any SIP network and plugs into any AI layer (STT, TTS, LLM)." — https://www.jambonz.org/
+      , FAQ ''Is Jambonz just a wrapper for other AI services?'''
+    result: consistent
+- id: f-chk-jambonz-platform-5
+  claim_en: 'Source check of f-jambonz-webhook-json-model: what the article attributes to ''jambonz-platform'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-jambonz-webhook-json-model: то, что статья приписывает «jambonz-platform», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Jambonz — open-source CPaaS platform (named; documentation not cited). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Jambonz — open-source CPaaS platform (named; documentation not cited). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:94
+    quote: Interaction between Jambonz and the application occurs via **webhooks or WebSocket connections**.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, jambonz-platform #5), verdict supported. Difference: none Verifier: pass — quote found verbatim
+      at the URL (or no quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"jambonz controls calls through the use of JSON payloads that are exchanged either over an webhook or
+      a websocket connection." — https://docs.jambonz.org/verbs/verbs/overview, ''Interaction'''
+    result: consistent
+- id: f-chk-jambonz-platform-6
+  claim_en: 'Source check of f-jambonz-verbs-declarative: what the article attributes to ''jambonz-platform'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-jambonz-verbs-declarative: то, что статья приписывает «jambonz-platform», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Jambonz — open-source CPaaS platform (named; documentation not cited). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Jambonz — open-source CPaaS platform (named; documentation not cited). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:106
+    quote: declarative commands called *verbs*
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, jambonz-platform #6), verdict supported. Difference: The word ''declarative'' is not on the pages
+      read; the docs say tasks run "sequentially in the order they appear in the array". Verifier: pass — quote found verbatim
+      at the URL (or no quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'quote withheld (health details of a historical person); locator: https://docs.jambonz.org/verbs/verbs/overview'
+    result: consistent
+- id: f-chk-jambonz-platform-7
+  claim_en: 'Source check of f-jambonz-verb-catalogue: what the article attributes to ''jambonz-platform'' is only partly
+    supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-jambonz-verb-catalogue: то, что статья приписывает «jambonz-platform», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Jambonz — open-source CPaaS platform (named; documentation not cited). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Jambonz — open-source CPaaS platform (named; documentation not cited). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:120
+    quote: '`answer`, `hangup`, `redirect`, `pause`'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, jambonz-platform #7), verdict partly. Difference: Every verb the article names exists in the current
+      docs. The article''s list is not the full set: Agent, DTMF, Dub, Transfer are missing (Recognizer is listed as a verb
+      in docs; the article lists only ''synthesizer''). Grouping into categories is the article''s own. Verifier: pass — quote
+      found verbatim at the URL (or no quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Agent Alert Answer Conference Config Dequeue Dial Dialogflow DTMF Dub Enqueue Gather Hangup Leave Listen
+      LLM Pause Play Rasa Recognizer Redirect Say SIP Decline SIP Refer SIP Request Synthesizer Tag Transcribe Transfer" —
+      https://docs.jambonz.org/verbs/verbs/overview, verb navigation list (30 verbs)'
+    result: unconfirmed
+- id: f-chk-jambonz-platform-8
+  claim_en: 'Source check of f-jambonz-verbs-cover-ivr-to-ai: what the article attributes to ''jambonz-platform'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-jambonz-verbs-cover-ivr-to-ai: то, что статья приписывает «jambonz-platform», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Jambonz — open-source CPaaS platform (named; documentation not cited). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Jambonz — open-source CPaaS platform (named; documentation not cited). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:154
+    quote: This set of commands allows describing voice logic completely declaratively — from simple IVR to complex AI dialogues.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, jambonz-platform #8), verdict partly. Difference: Breadth (IVR-style gather/say examples; LLM
+      and Agent verbs) is supported; "completely" is the article''s own strength, not stated by the docs. Verifier: pass —
+      quote found verbatim at the URL (or no quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Orchestrate a complete voice agent by creating a cascaded voice pipeline consisting of your choice of
+      STT, LLM, TTS, VAD and turn-taking components." — https://docs.jambonz.org/verbs/verbs/overview, description of the
+      Agent verb'
+    result: unconfirmed
+- id: f-chk-jambonz-platform-9
+  claim_en: 'Source check of f-jambonz-step1-incoming-webhook: what the article attributes to ''jambonz-platform'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-jambonz-step1-incoming-webhook: то, что статья приписывает «jambonz-platform», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Jambonz — open-source CPaaS platform (named; documentation not cited). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Jambonz — open-source CPaaS platform (named; documentation not cited). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-platform
+    locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:162
+    quote: 'sending **webhook** with call information: number, time, session identifier (`call_sid`) and call direction'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, jambonz-platform #9), verdict partly. Difference: Numbers (from/to), call_sid and direction are
+      documented. A time/timestamp field is not among the documented parameters (call_status, sip_status, application_sid,
+      account_sid, caller_name are). Missing detail: ''time''. Verifier: pass — quote found verbatim at the URL (or no quote
+      needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"call_sid=d2515c3b-b79a-41a2-971a-445e769c823c ... -d direction=inbound ... --data-urlencode from=+12125551212
+      --data-urlencode to=+14155551234" — https://docs.jambonz.org/reference/webhooks/call-hook-get, cURL example'
+    result: unconfirmed
