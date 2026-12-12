@@ -1687,6 +1687,6 @@ findings:
   checked: '2026-12-11'
   origin: agent:2026-12-11:run-arcanum12th-documents-1101
   check:
-    external_value: '"call_sid=d2515c3b-b79a-41a2-971a-445e769c823c ... -d direction=inbound ... --data-urlencode from=+12125551212
-      --data-urlencode to=+14155551234" — https://docs.jambonz.org/reference/webhooks/call-hook-get, cURL example'
+    external_value: '"call_sid=d2515c3b-b79a-41a2-971a-445e769c823c ... -d direction=inbound ... --data-urlencode from=<number>
+      --data-urlencode to=<number>" — https://docs.jambonz.org/reference/webhooks/call-hook-get, cURL example'
     result: unconfirmed
