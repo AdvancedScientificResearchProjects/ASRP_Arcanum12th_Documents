@@ -535,6 +535,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lab-acquaintance-oral-account — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -581,6 +582,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lab-acquaintance-oral-account — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -627,6 +629,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lazar-account-earlier-part — partly, see f-chk-lazar-account-earlier-part-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): lab-acquaintance-oral-account — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -677,6 +681,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lab-acquaintance-oral-account — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -723,6 +728,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lab-acquaintance-oral-account — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -866,6 +872,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lazar-account-earlier-part — partly, see f-chk-lazar-account-earlier-part-2.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): lab-acquaintance-oral-account — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -912,6 +920,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): kp-2005-tractor-plant-ufo — supported, see f-chk-kp-2005-tractor-plant-ufo-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): kp-2005-tractor-plant-ufo — supported, see f-chk-kp-2005-tractor-plant-ufo-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1072,6 +1082,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): translator-testimony-omega-disc — supported, see f-chk-translator-testimony-omega-disc-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1118,7 +1129,278 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): translator-testimony-omega-disc — partly, see f-chk-translator-testimony-omega-disc-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-chk-kp-2005-tractor-plant-ufo-1
+  claim_en: 'Source check of f-hm8-kp-2005-article: what the article attributes to ''kp-2005-tractor-plant-ufo'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm8-kp-2005-article: то, что статья приписывает «kp-2005-tractor-plant-ufo», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Komsomolskaya Pravda, 2005-08-24, ''Were UFOs built at the tractor plant?'' (working title). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Komsomolskaya Pravda, 2005-08-24, ''Were UFOs built at the tractor plant?'' (working title). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kp-2005-tractor-plant-ufo
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:39
+    quote: August 24, 2005 at 15:04
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, kp-2005-tractor-plant-ufo #1), verdict supported. Difference: Time of day differs (13:04 on the
+      archive copy vs 15:04 in ASRP). ''Working title'' is the article author''s wording; the page prints a plain headline.
+      Byline Svetlana Kuzina confirmed. Verifier: pass — Headline, date 24 August 2005, Kuzina found on archive copy; time
+      on archive is 13:04 versus 15:04 in ASRP, as the reading says.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"НЛО строили на тракторном заводе?" — Archived page https://web.archive.org/web/2020/https://www.kp.ru/daily/23571.3/43585/
+      , headline; date line "24 августа 2005"'
+    result: consistent
+- id: f-chk-kp-2005-tractor-plant-ufo-2
+  claim_en: 'Source check of f-hm8-kp-2005-article: what the article attributes to ''kp-2005-tractor-plant-ufo'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm8-kp-2005-article: то, что статья приписывает «kp-2005-tractor-plant-ufo», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Komsomolskaya Pravda, 2005-08-24, ''Were UFOs built at the tractor plant?'' (working title). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Komsomolskaya Pravda, 2005-08-24, ''Were UFOs built at the tractor plant?'' (working title). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kp-2005-tractor-plant-ufo
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:39
+    quote: August 24, 2005 at 15:04
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, kp-2005-tractor-plant-ufo #2), verdict supported. Difference: Quotation matches. The source itself
+      flags it as allegation ("Якобы"). The article presents UFOs as human-built (secret services invented the alien myth),
+      which is the interviewee''s thesis, not an established fact. Verifier: pass — quote found verbatim at the URL (or no
+      quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Он рассказал, что в 1980-х годах работал главным инженером на тракторном заводе в Павлодаре (Казахстан).
+      Якобы там был секретный, охраняемый военными цех" — Archived KP page, body text, third paragraph after the interview'
+    result: consistent
+- id: f-chk-lazar-account-earlier-part-1
+  claim_en: 'Source check of f-hm8-inside-description: what the article attributes to ''lazar-account-earlier-part'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm8-inside-description: то, что статья приписывает «lazar-account-earlier-part», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Earlier part of this series retelling Robert Lazar''s account of a craft interior. One attribution of
+    the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Earlier part of this series retelling Robert Lazar''s account of a craft interior. Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lazar-account-earlier-part
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+    quote: exactly the same, one to one, as
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-10, lazar-account-earlier-part #1), verdict partly. Difference: Part seven mentions molded chairs
+      and an antigravity reactor; it does not mention smooth forms, no monitors or no control levers. The ''one to one'' match
+      is therefore not shown by the previous part. Verifier: pass — quote found verbatim at the URL (or no quote needed),
+      ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"three small chairs that were part of the structure, as if they were molded in one form." — documents/...-part-seven/content.en.md:35'
+    result: unconfirmed
+- id: f-chk-lazar-account-earlier-part-2
+  claim_en: 'Source check of f-hm8-inference-vimana-research: what the article attributes to ''lazar-account-earlier-part''
+    is only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm8-inference-vimana-research: то, что статья приписывает «lazar-account-earlier-part»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Earlier part of this series retelling Robert Lazar''s account of a craft interior. One attribution of
+    the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Earlier part of this series retelling Robert Lazar''s account of a craft interior. Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lazar-account-earlier-part
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
+    quote: Like in the case of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-10, lazar-account-earlier-part #2), verdict partly. Difference: Part seven says Lazar''s craft was
+      obtained through archaeological excavations; the Vimana and USSR link is the author''s own inference, not stated in
+      the earlier part. Verifier: pass — quote found verbatim at the URL (or no quote needed), ASRP line says what asrp_says
+      claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"obtained through archaeological excavations" — documents/...-part-seven/content.en.md:23'
+    result: unconfirmed
+- id: f-chk-translator-testimony-omega-disc-1
+  claim_en: 'Source check of f-hm8-translator-testimony: what the article attributes to ''translator-testimony-omega-disc''
+    is supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm8-translator-testimony: то, что статья приписывает «translator-testimony-omega-disc»,
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Testimony of a technical translator who served captive German designers, retold with quotation. One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Testimony of a technical translator who served captive German designers, retold with quotation. Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: translator-testimony-omega-disc
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:49
+    quote: kept entrusted secret information for over half a century
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-17, translator-testimony-omega-disc #1), verdict supported. Difference: The wording is the magazine
+      narrator voice, not the translator speaking; the claim that this is his own testimony rests on the magazine. The magazine
+      says he was a lieutenant, a graduate of the Leningrad Air Force engineering academy; ASRP does not mention this. Verifier:
+      pass — Reopened techinsider.ru; quote verbatim; ASRP line 49 matches (1946, German exam, NDA, secret kept over half
+      a century); supported follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Технический переводчик команды Майера Михаил Юрьевич Дубик больше половины века хранил доверенную ему
+      секретную информацию" — TechInsider article, section "Охота пуще неволи", 2007-04-01 (https://www.techinsider.ru/weapon/6257-nlo-sovetskoy-sborki-po-trofeynym-tekhnologiyam/)'
+    result: consistent
+- id: f-chk-translator-testimony-omega-disc-2
+  claim_en: 'Source check of f-hm8-translator-build-decision: what the article attributes to ''translator-testimony-omega-disc''
+    is only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm8-translator-build-decision: то, что статья приписывает «translator-testimony-omega-disc»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Testimony of a technical translator who served captive German designers, retold with quotation. One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Testimony of a technical translator who served captive German designers, retold with quotation. Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: translator-testimony-omega-disc
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:55
+    quote: a decision was made from above to build a combat flying disc
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-17, translator-testimony-omega-disc #2), verdict partly. Difference: The TsAGI decision and secrecy
+      are in the magazine. The sentence that the drawings of Third Reich scientists were used is not in the quoted testimony
+      and I found no such sentence in the magazine text (searched for Reich/drawing terms); the magazine says instead that
+      a special design bureau SKB-08 was set up for captive German designers of Mayer group. … Verifier: pass — Quote verbatim.
+      ASRP line 55 puts the Third Reich drawings sentence inside the quoted testimony; the magazine text has no Reich/drawings
+      sentence (0 hits for Reich, Third), so partly is right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"После тщательного изучения документации в ЦАГИ «сверху» было спущено решение о постройке у нас полномасштабного
+      пилотируемого образца для проверки на практике уникальных летных качеств боевого диска" — TechInsider article, same
+      section (https://www.techinsider.ru/weapon/6257-nlo-sovetskoy-sborki-po-trofeynym-tekhnologiyam/)'
+    result: unconfirmed

@@ -244,6 +244,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): campbell-wu-2018 — supported, see f-chk-campbell-wu-2018-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): polikov-2005 — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -287,7 +289,7 @@ findings:
     spot_checked: 'no'
     notes: 'Attribution not shown: the sentence about reduced neuronal density, impedance and signal-to-noise ratio carries
       no citation (the Polikov and Campbell citation ends the previous sentence), so assigning it to Polikov et al. is an
-      inference.'
+      inference. | Source check 2026-12-11 (run-arcanum12th-documents-1101): polikov-2005 — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -336,6 +338,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): gilletti-2006 — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -378,7 +381,8 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Attribution not shown: ''As a result, natural micromotions ... chronic tissue trauma'' is the author''s uncited
-      consequence sentence; the Gilletti citation stands on the previous sentence.'
+      consequence sentence; the Gilletti citation stands on the previous sentence. | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      gilletti-2006 — partly, see f-chk-gilletti-2006-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -865,6 +869,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): sharf-2022 — partly, see f-chk-sharf-2022-1. | Source
+      check 2026-12-11 (run-arcanum12th-documents-1101): trujillo-2019 — partly, see f-chk-trujillo-2019-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1181,3 +1187,191 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-chk-campbell-wu-2018-1
+  claim_en: 'Source check of f-neuro-organoid-foreign-body-glial-scar: what the article attributes to ''campbell-wu-2018''
+    is supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-neuro-organoid-foreign-body-glial-scar: то, что статья приписывает «campbell-wu-2018»,
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Campbell & Wu, 2018 (chronic neural electrode response; exact work not given). One attribution of the
+    article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Campbell & Wu, 2018 (chronic neural electrode response; exact work not given). Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: campbell-wu-2018
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:15
+    quote: '[Polikov et al., 2005; Campbell & Wu, 2018]'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-05, campbell-wu-2018 #1), verdict supported. Difference: Small differences only. The review says "glial
+      encapsulation or sheath" and "glial scar" in a separate passage; it also notes that some groups suggest eliminating
+      the glial scar "may not be required" for long-term electrode stability (same review, section on impedance). "Any implanted
+      electrode" is a generalisation: the review speaks about intraparenchymal (penetrating) electrodes. Both are caveats,
+      not contradictions. Verifier: pass — Europe PMC PMC6187588 full text re-fetched; all three quoted strings (the ''Long-term
+      application...glial encapsulation or sheath'' quote, the caveat quote, and the microglia/astrocytes quote) are verbatim.
+      ASRP line 15 does say any electrode is perceived as foreign body, with microglial/astrocytic …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Long-term application of intraparenchymal electrodes is limited partly by a chronic tissue response
+      that consists of the foreign body reaction and sustained inflammation. This leads to the formation of a glial encapsulation
+      or sheath" — section 3.3 "Foreign Body Reaction and Sustained Inflammatory Response"; also section 3 text "The actions
+      of microglia and astrocytes after electrode implantation are key in both short and long-term responses to injury"'
+    result: consistent
+- id: f-chk-gilletti-2006-2
+  claim_en: 'Source check of f-neuro-organoid-micromotion-trauma: what the article attributes to ''gilletti-2006'' is only
+    partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-neuro-organoid-micromotion-trauma: то, что статья приписывает «gilletti-2006», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Brain micromotion around implants in the rodent somatosensory cortex. One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Brain micromotion around implants in the rodent somatosensory cortex. Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: gilletti-2006
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:15
+    quote: natural micromotions of the brain (breathing, vascular pulsation) lead to  chronic tissue trauma
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-08, gilletti-2006 #2), verdict partly. Difference: The paper measured the micromotion (respiration
+      and vascular pulsation) in anaesthetised rats. It does not show chronic tissue trauma: the abstract says the impact
+      on surrounding tissue ''is poorly understood'' and only that such micromotion ''can impact'' procedures involving implants.
+      Causal harm is presented as a finding in the article but is a possibility in the abstract. Verifier: pass — Quote verbatim
+      in PubMed XML; abstract says impact "is poorly understood" and micromotion "can impact" procedures. partly right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"pulsatile surface micromotion was observed to be in the order of 10-30 microm due to pressure changes
+      during respiration and 2-4 microm due to vascular pulsatility." — PubMed abstract, PMID 16921202'
+    result: unconfirmed
+- id: f-chk-sharf-2022-1
+  claim_en: 'Source check of f-neuro-organoid-organoids-oscillations: what the article attributes to ''sharf-2022'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-neuro-organoid-organoids-oscillations: то, что статья приписывает «sharf-2022», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Functional neuronal circuitry and oscillatory dynamics in human brain organoids. One attribution of the
+    article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Functional neuronal circuitry and oscillatory dynamics in human brain organoids. Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sharf-2022
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:35
+    quote: '[Trujillo et al., 2019; Sharf et al., 2022]'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, sharf-2022 #1), verdict partly. Difference: Supported: functional connectivity and oscillatory
+      (theta) dynamics in organoids. Not supported: ''comparable to that of the cortex''. The paper only says single features
+      ''resemble one facet of functional brain organization'' and compares benzodiazepine effects to human cortical EEG; it
+      makes no overall cortex-equivalence claim. The cited sentence''s following clause about transplantation is not covered
+      by this paper. Verifier: pass — Abstract sentence verbatim in PMC9338020; ''one facet of functional brain organization''
+      verbatim; no ''transplant'' in the paper. ASRP line 35 matches asrp_says.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"brain organoids contain neuronal assemblies of sufficient size and functional connectivity to co-activate
+      and generate field potentials from their collective transmembrane currents that phase-lock to spiking activity" — Sharf
+      et al. 2022, Abstract (Europe PMC / PMC9338020)'
+    result: unconfirmed
+- id: f-chk-trujillo-2019-1
+  claim_en: 'Source check of f-neuro-organoid-organoids-oscillations: what the article attributes to ''trujillo-2019'' is
+    only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-neuro-organoid-organoids-oscillations: то, что статья приписывает «trujillo-2019», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Trujillo et al., 2019 (cortical organoid oscillatory activity; exact work not given). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Trujillo et al., 2019 (cortical organoid oscillatory activity; exact work not given). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: trujillo-2019
+    locator: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:35
+    quote: have demonstrated the ability to form  functional neural networks with oscillatory activity comparable to that
+      of the cortex
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-17, trujillo-2019 #1), verdict partly. Difference: Oscillatory network activity is shown, but the
+      paper compares it with preterm infant EEG features, not with the (adult) cortex; it states the activity lacks adult
+      complexity and calls the organoid a model. "Comparable to that of the cortex" and "functional neural networks" overstate
+      the claim. The paper does not cover transplantation (later sentence of the article); that part is … Verifier: pass —
+      Full text via PMC XML (eutils) reopened; quote verbatim; paper compares to preterm EEG, not adult cortex; ASRP line
+      35 says comparable to cortex; partly is right. Sharf 2022 not in this paper, as expected.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"While network activity from cortical organoids does not exhibit the full temporal complexity seen in
+      adults, the pattern of alternating periods of quiescence and network-synchronized events resembles electrophysiological
+      signatures present in preterm human infant EEG." — PMC6778040, Results, section "Cortical organoid network development
+      resembles some preterm EEG features"'
+    result: unconfirmed

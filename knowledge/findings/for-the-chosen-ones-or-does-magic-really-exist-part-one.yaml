@@ -982,6 +982,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-gaia-articles — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1042,6 +1043,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-gaia-articles — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1826,6 +1828,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-caste-articles — partly, see f-chk-banchenko-caste-articles-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1870,6 +1873,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-caste-articles — partly, see f-chk-banchenko-caste-articles-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -2058,3 +2062,98 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chk-banchenko-caste-articles-1
+  claim_en: 'Source check of f-chosen1-caste-series-pointer: what the article attributes to ''banchenko-caste-articles'' is
+    only partly supported as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-chosen1-caste-series-pointer: то, что статья приписывает «banchenko-caste-articles»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Banchenko caste series: "Как стать успешным человеком...", "Мотивация и шкала ценностей...", "Для чего
+    орлу бинокль...". One attribution of the article, checked against the source text reached through a summarising fetch
+    tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Banchenko caste series: "Как стать успешным человеком...", "Мотивация и шкала ценностей...", "Для чего
+    орлу бинокль...". Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом;
+    цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-caste-articles
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:173
+    quote: не однократно
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-03, banchenko-caste-articles #1), verdict partly. Difference: Scope. Only the motivation article defines
+      and describes the castes in detail (a full section per caste). The how-to-become article describes castes 1-3 in the
+      context of success and refers readers to "one of my articles" for the definition (:13). The eagle article mentions castes
+      in passing (:47, :79, :113, :121) with no definition. So the "series" is two articles … Verifier: pass — Quote verbatim
+      at motivation content.ru.md:15. how-to-become :13 refers readers to another article for the definition (confirmed).
+      The eagle article uses castes more than ''in passing'' (about 27 mentions, lines 47, 79, 113, 121, 127) but gives no
+      definition and points …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Каст всего 4-ре. Три касты людей и одна Каста Магов или Мудрецов внутри которой она делится на четыре
+      подкасты" — corner copy of the motivation article, content.ru.md:15'
+    result: unconfirmed
+- id: f-chk-banchenko-caste-articles-2
+  claim_en: 'Source check of f-chosen1-magic-depends-on-caste: what the article attributes to ''banchenko-caste-articles''
+    is only partly supported as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-chosen1-magic-depends-on-caste: то, что статья приписывает «banchenko-caste-articles»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Banchenko caste series: "Как стать успешным человеком...", "Мотивация и шкала ценностей...", "Для чего
+    орлу бинокль...". One attribution of the article, checked against the source text reached through a summarising fetch
+    tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Banchenko caste series: "Как стать успешным человеком...", "Мотивация и шкала ценностей...", "Для чего
+    орлу бинокль...". Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом;
+    цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-caste-articles
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:173
+    quote: возможность её применения обусловлена
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-03, banchenko-caste-articles #2), verdict partly. Difference: The cited articles say there is a Caste
+      of Mages and that the fourth caste is separate from human castes. The motivation article mentions Gaia (:37, :171) but
+      I did not find the phrase "level of access inside Gaia" in any of the three copies (searched Гея/Gaia and "level of
+      access"). This is the author''s doctrine with no data; the … Verifier: pass — ASRP text at part-one :173 says ''уровнем
+      доступа внутри Геи''. Fragment quote verbatim. No ''level of access inside Gaia'' wording found in the motivation and
+      eagle copies by my grep; ''partly'' follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Каст всего 4-ре. Три касты людей и одна Каста Магов или Мудрецов" — corner copy of the motivation article,
+      content.ru.md:15'
+    result: unconfirmed

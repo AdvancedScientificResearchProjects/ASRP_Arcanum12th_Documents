@@ -93,6 +93,10 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): gurwitsch-mitogenetic-radiation — supported, see f-chk-gurwitsch-mitogenetic-radiation-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): gurwitsch-mitogenetic-radiation — partly, see f-chk-gurwitsch-mitogenetic-radiation-2.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): gurwitsch-mitogenetic-radiation — not-in-text-read, see
+      f-chk-gurwitsch-mitogenetic-radiation-4.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -139,6 +143,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): gurwitsch-mitogenetic-radiation — supported, see f-chk-gurwitsch-mitogenetic-radiation-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): gurwitsch-mitogenetic-radiation — partly, see f-chk-gurwitsch-mitogenetic-radiation-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -327,6 +333,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): krasnogorskaya-em-fields-biosphere — not-checkable.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): perov-rabbit-experiments-1965-67 — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -379,7 +387,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: '[assemble] evidence_level E1 → E0: type hypothesis makes no empirical claim (K21).'
+    notes: '[assemble] evidence_level E1 → E0: type hypothesis makes no empirical claim (K21). | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      krasnogorskaya-em-fields-biosphere — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -567,6 +576,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): cia-reading-room-stargate — partly, see f-chk-cia-reading-room-stargate-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -983,6 +993,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): ojp-ncj-144859-psychics-police — partly, see f-chk-ojp-ncj-144859-psychics-police-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): ojp-ncj-144859-psychics-police — supported, see f-chk-ojp-ncj-144859-psychics-police-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1119,6 +1131,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lenta-2013-30-billion — supported, see f-chk-lenta-2013-30-billion-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1357,3 +1370,330 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0312
+- id: f-chk-cia-reading-room-stargate-1
+  claim_en: 'Source check of f-pk-stargate-cia: what the article attributes to ''cia-reading-room-stargate'' is only partly
+    supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-pk-stargate-cia: то, что статья приписывает «cia-reading-room-stargate», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Declassified CIA documents (CIA Reading Room, CIA-RDP96-00789R002600190002-2) and the ''Stargate'' project.
+    One attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were
+    re-found by a second agent.'
+  scope_ru: 'Источник: Declassified CIA documents (CIA Reading Room, CIA-RDP96-00789R002600190002-2) and the ''Stargate''
+    project. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты
+    заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: cia-reading-room-stargate
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:73
+    quote: a scientific and military project on the use of people with pronounced
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-06, cia-reading-room-stargate #1), verdict partly. Difference: Document is genuine, declassified and
+      about STAR GATE. But it describes a parapsychology research and foreign-assessment programme, with intent to review
+      "potential intelligence applications" (p.2) and to learn "how to identify people with such talent" (p.5-6). It does
+      not use the words psychokinetic, psionic or extrasensory, and does not say people were used in collecting military intelligence
+      in cases where … Verifier: pass — Original URL now serves an HTML page (not a PDF); Wayback 2025-02-12 copy is a 6-page
+      PDF. OCR confirms the quote (OCR renders it with stray marks around ''parapsychological''; the words match), ''potential
+      intelligence applications'' and ''identify people with such …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Primary mission of the STAR GATE project is to pursue a broad range of parapsychological activities
+      to include external research and foreign assessments." — PDF page 2, section III (Mission/Objectives)'
+    result: unconfirmed
+- id: f-chk-gurwitsch-mitogenetic-radiation-1
+  claim_en: 'Source check of f-pk-first-publications-dates, f-pk-mgr-1923-gurwitsch: what the article attributes to ''gurwitsch-mitogenetic-radiation''
+    is supported as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-pk-first-publications-dates, f-pk-mgr-1923-gurwitsch: то, что статья приписывает «gurwitsch-mitogenetic-radiation»,
+    подтверждается источником (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Mitogenetic (mitogenic) radiation, discovered 1923 by A. G. Gurwitsch. One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Mitogenetic (mitogenic) radiation, discovered 1923 by A. G. Gurwitsch. Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: gurwitsch-mitogenetic-radiation
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:5
+    quote: dated back to
+    relation: supports
+  - source: gurwitsch-mitogenetic-radiation
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:5
+    quote: discovered
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-08, gurwitsch-mitogenetic-radiation #1), verdict supported. Difference: Supported by a secondary review,
+      not by the cited Wikipedia page (404) or the 1923 paper (not opened). ''Reported'' fits better than ''discovered'' given
+      the controversy. Verifier: pass — Abstract quote verbatim in PMC4561347 full text. It says "reported by Gurwitsch (1923)";
+      proxy source, as the reader said.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"the 90 years long controversial history of the so-called ''mitogenetic radiation,'' the first case of
+      non-chemical distant interactions, reported by Gurwitsch (1923)." — Volodyaev & Beloussov 2015, Front. Physiol., abstract
+      (PMC4561347)'
+    result: consistent
+- id: f-chk-gurwitsch-mitogenetic-radiation-2
+  claim_en: 'Source check of f-pk-first-publications-dates, f-pk-mgr-1923-gurwitsch: what the article attributes to ''gurwitsch-mitogenetic-radiation''
+    is only partly supported as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-pk-first-publications-dates, f-pk-mgr-1923-gurwitsch: то, что статья приписывает «gurwitsch-mitogenetic-radiation»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Mitogenetic (mitogenic) radiation, discovered 1923 by A. G. Gurwitsch. One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Mitogenetic (mitogenic) radiation, discovered 1923 by A. G. Gurwitsch. Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: gurwitsch-mitogenetic-radiation
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:5
+    quote: dated back to
+    relation: supports
+  - source: gurwitsch-mitogenetic-radiation
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:5
+    quote: discovered
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-08, gurwitsch-mitogenetic-radiation #2), verdict partly. Difference: Numbers differ: 190-240 nm in
+      the review, 190-325 nm in the ASRP text (the range matches the Russian Wikipedia summary style, whose wording ''предполагалось''
+      = ''was assumed'' is dropped in the ASRP sentence). Exothermic-reaction origin was not found in the text read. ASRP
+      states as fact what Wikipedia/review treat as proposed and disputed. ''In vitro in living systems'' is self-contradictory
+      … Verifier: pass — Review says "190-240 nm" (en dash) verbatim; "190-325" and "exotherm" have zero hits. ASRP line 5
+      states 190-325 nm and exothermic reactions as fact.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Mitogenetic radiation should belong to UV range (190–240 nm)." — Volodyaev & Beloussov 2015, section
+      on UPE vs mitogenetic radiation (PMC4561347)'
+    result: unconfirmed
+- id: f-chk-gurwitsch-mitogenetic-radiation-4
+  claim_en: 'Source check of f-pk-first-publications-dates: what the article attributes to ''gurwitsch-mitogenetic-radiation''
+    is not found in the part of the source that was read as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-pk-first-publications-dates: то, что статья приписывает «gurwitsch-mitogenetic-radiation»,
+    не найдено в прочитанной части источника (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Mitogenetic (mitogenic) radiation, discovered 1923 by A. G. Gurwitsch. One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Mitogenetic (mitogenic) radiation, discovered 1923 by A. G. Gurwitsch. Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: gurwitsch-mitogenetic-radiation
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:5
+    quote: dated back to
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-08, gurwitsch-mitogenetic-radiation #4), verdict not-in-text-read. Difference: The review (full text)
+      never connects mitogenetic radiation to psychokinesis; the 1966/1978/1984 dates and the psychokinesis link are not in
+      any text read. The corner finding already says the link is the author''s own. The cited Gurwitsch work (1923) cannot
+      be the 1966-1984 publications either. Verifier: pass — Review full text was reached; "psychokin", "telekin" and "biofield"
+      have zero hits. not-in-text-read is justified.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'no matching passage; read: Volodyaev & Beloussov 2015, full text searched: no mention of psychokinesis'
+    result: unconfirmed
+- id: f-chk-lenta-2013-30-billion-1
+  claim_en: 'Source check of f-pk-market-billions: what the article attributes to ''lenta-2013-30-billion'' is supported as
+    read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-pk-market-billions: то, что статья приписывает «lenta-2013-30-billion», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: lenta.ru, 20 March 2013: Russians spend 30 billion dollars on sorcerers and psychics. One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: lenta.ru, 20 March 2013: Russians spend 30 billion dollars on sorcerers and psychics. Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lenta-2013-30-billion
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:145
+    quote: truly functioning socio-economic structure with billions in turnover
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-10, lenta-2013-30-billion #1), verdict supported. Difference: Figure is per year and ''about'' (около),
+      given by one official via Interfax, not measured. The ''comparable to budgets of some countries'' comment and ''functioning
+      structure with billions in turnover'' are ASRP''s own, not in Lenta. Verifier: pass — Lenta quote verbatim (Interfax,
+      about 30 billion dollars per year, per Moscow chief cardiologist). ASRP line is at :144, not :145 (locator slip only).'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Россияне ежегодно тратят на колдунов и экстрасенсов около 30 миллиардов долларов, сообщает в среду,
+      20 марта, «Интерфакс» со ссылкой на главного кардиолога Москвы" — lenta.ru page, first paragraph'
+    result: consistent
+- id: f-chk-ojp-ncj-144859-psychics-police-1
+  claim_en: 'Source check of f-pk-allison-4000-cases: what the article attributes to ''ojp-ncj-144859-psychics-police'' is
+    only partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-pk-allison-4000-cases: то, что статья приписывает «ojp-ncj-144859-psychics-police»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: H. Rachlin, ''Psychics and police work'', Law and Order 41(9), September 1993, pp. 84-88 (NCJ 144859).
+    One attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were
+    re-found by a second agent.'
+  scope_ru: 'Источник: H. Rachlin, ''Psychics and police work'', Law and Order 41(9), September 1993, pp. 84-88 (NCJ 144859).
+    Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново
+    найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ojp-ncj-144859-psychics-police
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:140
+    quote: helped the police in more than
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, ojp-ncj-144859-psychics-police #1), verdict partly. Difference: The page is an index abstract
+      of a magazine article hosted in the NCJRS virtual library; it is a DOJ-hosted abstract, not an ''official document''
+      of the DOJ. Verifier: pass — Archived NCJRS page re-fetched; "NCJ Number 144859" present. It is a DOJ-hosted abstract
+      of a magazine article, not an official DOJ document. Partly is right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"NCJRS Virtual Library ... PSYCHICS AND POLICE WORK NCJ Number 144859" — NCJRS abstract of NCJ 144859
+      via https://web.archive.org/web/20260212122521/https://www.ojp.gov/ncjrs/virtual-library/abstracts/psychics-and-police-work
+      (page header)'
+    result: unconfirmed
+- id: f-chk-ojp-ncj-144859-psychics-police-2
+  claim_en: 'Source check of f-pk-allison-4000-cases: what the article attributes to ''ojp-ncj-144859-psychics-police'' is
+    supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-pk-allison-4000-cases: то, что статья приписывает «ojp-ncj-144859-psychics-police»,
+    подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: H. Rachlin, ''Psychics and police work'', Law and Order 41(9), September 1993, pp. 84-88 (NCJ 144859).
+    One attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were
+    re-found by a second agent.'
+  scope_ru: 'Источник: H. Rachlin, ''Psychics and police work'', Law and Order 41(9), September 1993, pp. 84-88 (NCJ 144859).
+    Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново
+    найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ojp-ncj-144859-psychics-police
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:140
+    quote: helped the police in more than
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, ojp-ncj-144859-psychics-police #2), verdict supported. Difference: Town misspelt in the article
+      (''Natalie'' vs Nutley). The claim is Rachlin''s report as summarised by NCJRS; it is a count of cases of involvement,
+      no outcomes. The abstract also states the other side, which the ASRP finding omits: ''Paul Kurtz ... dismisses psychics
+      outright, saying that much of their detection is actually wild guessing'' and ''31 of 50 large … Verifier: pass — Abstract
+      sentence "Dorothy Allison of Nutley, N.J. has assisted police in more than 4,000 investigations" verbatim; the caveat
+      (Kurtz, 31 of 50 agencies) is also there. Supported.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Dorothy Allison of Nutley, N.J. has assisted police in more than 4,000 investigations and has received
+      many letters from law enforcement agencies describing how she helped them." — NCJRS abstract of NCJ 144859 via https://web.archive.org/web/20260212122521/https://www.ojp.gov/ncjrs/virtual-library/abstracts/psychics-and-police-work
+      (abstract)'
+    result: consistent

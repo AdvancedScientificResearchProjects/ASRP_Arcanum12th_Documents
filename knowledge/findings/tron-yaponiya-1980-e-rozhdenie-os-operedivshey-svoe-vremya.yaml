@@ -185,6 +185,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): ethw-tron-milestone — partly, see f-chk-ethw-tron-milestone-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -954,6 +955,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): monoist-itmedia-tron-reports — partly, see f-chk-monoist-itmedia-tron-reports-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): monoist-itmedia-tron-reports — partly, see f-chk-monoist-itmedia-tron-reports-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1081,6 +1084,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): monoist-itmedia-tron-reports — supported, see f-chk-monoist-itmedia-tron-reports-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1169,6 +1173,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): tron-forum-api-share — partly, see f-chk-tron-forum-api-share-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1221,6 +1226,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): ubin-t2as-page — partly, see f-chk-ubin-t2as-page-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1492,3 +1498,273 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-chk-ethw-tron-milestone-1
+  claim_en: 'Source check of f-tron-ubiquitous-computing-base: what the article attributes to ''ethw-tron-milestone'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-tron-ubiquitous-computing-base: то, что статья приписывает «ethw-tron-milestone», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: IEEE Milestone: TRON Real-time Operating System Family, 1984 (ETHW). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: IEEE Milestone: TRON Real-time Operating System Family, 1984 (ETHW). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ethw-tron-milestone
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:5
+    quote: Архитектура TRON должна была стать базой для «вездесущих компьютеров» (повсеместных вычислений), задолго до того,
+      как термин стал модным
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-07, ethw-tron-milestone #1), verdict partly. Difference: Page ties TRON to ubiquitous computing but
+      says nothing about the term being fashionable later or TRON preceding it by long. Verifier: pass — Quote verbatim on
+      ETHW page; "officially started in June 1984" confirmed. Nothing on the term being fashionable later.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"has designed the TRON open computer system architecture which will be useful for ubiquitous computing
+      of the future." — ETHW page, Historical significance, biography of Sakamura; also "The TRON Project was officially started
+      in June 1984"'
+    result: unconfirmed
+- id: f-chk-monoist-itmedia-tron-reports-1
+  claim_en: 'Source check of f-tron-utkernel3-open-source: what the article attributes to ''monoist-itmedia-tron-reports''
+    is only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-tron-utkernel3-open-source: то, что статья приписывает «monoist-itmedia-tron-reports»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: MONOist (ITmedia) reports on the TRON Symposium and uT-Kernel (four linked pages, in Japanese). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: MONOist (ITmedia) reports on the TRON Symposium and uT-Kernel (four linked pages, in Japanese). Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: monoist-itmedia-tron-reports
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:44
+    quote: была опубликована как открытый код, и организаторами проводится конкурс в 2025 год
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-12, monoist-itmedia-tron-reports #1), verdict partly. Difference: Open-sourcing happened in October
+      2022, not announced at the 2023 symposium; what was announced there is a contest sponsored by four microcontroller makers
+      (Infineon, ST, NXP, Renesas). No "2025" appears anywhere on pages 1 or 2 of this article, so the 2025 date is not in
+      the source read. The page''s own date line for the symposium contains a typo … Verifier: pass — Quote re-found verbatim
+      in the re-opened source; ASRP line read and matches asrp_says; verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"最新版の「μT-Kernel 3.0」が2022年10月にオープンソースソフトウェアとして公開された" — news052.html page 1, section intro (second paragraph);
+      contest announcement in the lead paragraph: 「TRONプログラミングコンテスト」が発表された'
+    result: unconfirmed
+- id: f-chk-monoist-itmedia-tron-reports-2
+  claim_en: 'Source check of f-tron-still-widely-used-japan: what the article attributes to ''monoist-itmedia-tron-reports''
+    is supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-tron-still-widely-used-japan: то, что статья приписывает «monoist-itmedia-tron-reports»,
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: MONOist (ITmedia) reports on the TRON Symposium and uT-Kernel (four linked pages, in Japanese). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: MONOist (ITmedia) reports on the TRON Symposium and uT-Kernel (four linked pages, in Japanese). Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: monoist-itmedia-tron-reports
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:53
+    quote: до сих пор широко используется внутри Японии
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-12, monoist-itmedia-tron-reports #2), verdict supported. Difference: The sentence says "at least domestically"
+      and follows a list of commercial uITRON/uT-Kernel-based products and the uITRON-derived TOPPERS; it is the columnist''s
+      statement without figures. ASRP''s quotation marks enclose a translation. Verifier: pass — Quote re-found verbatim in
+      the re-opened source; ASRP line read and matches asrp_says; verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"少なくとも国内では現在も広く利用されている" — news038_3.html (page 3 of 3), near the end, after the list of uITRON/uT-Kernel-based
+      products and TOPPERS'
+    result: consistent
+- id: f-chk-monoist-itmedia-tron-reports-3
+  claim_en: 'Source check of f-tron-utkernel3-open-source: what the article attributes to ''monoist-itmedia-tron-reports''
+    is only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-tron-utkernel3-open-source: то, что статья приписывает «monoist-itmedia-tron-reports»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: MONOist (ITmedia) reports on the TRON Symposium and uT-Kernel (four linked pages, in Japanese). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: MONOist (ITmedia) reports on the TRON Symposium and uT-Kernel (four linked pages, in Japanese). Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: monoist-itmedia-tron-reports
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:44
+    quote: была опубликована как открытый код, и организаторами проводится конкурс в 2025 год
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-12, monoist-itmedia-tron-reports #3), verdict partly. Difference: The page says μT-Kernel targets
+      small CPUs without an MMU and the title says it "still lives" (今なお息づく). It does not say that implementations "continue
+      to be embedded in the smallest devices". The same page says T-Kernel 3.0 development ended. Verifier: pass — Quote re-found
+      verbatim in the re-opened source; ASRP line read and matches asrp_says; verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"μT-Kernelは、T-KernelをベースとしつつもMMU（メモリ管理ユニット）を搭載しないような小規模なCPU" — news038_2.html (page 2 of 3), paragraph
+      on μT-Kernel (released 2006)'
+    result: unconfirmed
+- id: f-chk-tron-forum-api-share-1
+  claim_en: 'Source check of f-tron-api-share-60-percent: what the article attributes to ''tron-forum-api-share'' is only
+    partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-tron-api-share-60-percent: то, что статья приписывает «tron-forum-api-share», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: TRON Forum statement on the share of TRON-RTOS API in embedded OS use in Japan (2025). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: TRON Forum statement on the share of TRON-RTOS API in embedded OS use in Japan (2025). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tron-forum-api-share
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:63
+    quote: более 60 % в Японии по состоянию на 2025 год
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-17, tron-forum-api-share #1), verdict partly. Difference: Strength and scope: source says about 60
+      percent, not more than 60; it is the share among respondents of a 99-person survey done in Nov 2024 (FY2024), not a
+      measured market share "as of 2025"; "in Japan" is implied by the venue but not stated in the snippet I read. Only a
+      secondary report was read. Verifier: pass — MONOist page reopened (Shift_JIS); quote verbatim in paragraph 3; source
+      says about 60 percent, 99 respondents, FY2024; ASRP says more than 60 percent as of 2025. partly is right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"約60％のシェアを占めることが分かった" — MONOist 2025-06-23, paragraph 3 (secondary report of the TRON Forum release)'
+    result: unconfirmed
+- id: f-chk-ubin-t2as-page-1
+  claim_en: 'Source check of f-tron-space-missions-hayabusa-epsilon: what the article attributes to ''ubin-t2as-page'' is
+    only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-tron-space-missions-hayabusa-epsilon: то, что статья приписывает «ubin-t2as-page», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: UBIN page on T2AS (T-Kernel 2.0 AeroSpace) and space use of TRON-family kernels. One attribution of the
+    article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: UBIN page on T2AS (T-Kernel 2.0 AeroSpace) and space use of TRON-family kernels. Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ubin-t2as-page
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:74
+    quote: включая подсистемы астероидного исследователя Hayabusa (MUSES-C), маленького робота MINERVA, преемника Hayabusa2,
+      орбитального спектроскопического спутника Hisaki (SPRINT-A) и подсистем ракеты-носителя Epsilon
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-17, ubin-t2as-page #1), verdict partly. Difference: The list of missions matches. The page says "TRON
+      specification real-time OS", not the kernel names uITRON/T-Kernel/uT-Kernel, and says "subsystems" nowhere; the article
+      added the kernel names and "subsystems" detail. Verifier: pass — ubin.jp page reopened; quote verbatim; mission list
+      matches; kernel names added by ASRP; partly is right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"the RTOS has been installed in the asteroid explorer, “Hayabusa, (MUSES-C),” its exploration robot,
+      “Minerva,” the Hayabusa’s successor, “Hayabusa2,” the spectroscopic planet observatory satellite, “Hisaki (SPRINT-A),”
+      and the satellite launch rocket, “Epsilon.”" — ubin.jp T2AS page, first paragraph'
+    result: unconfirmed

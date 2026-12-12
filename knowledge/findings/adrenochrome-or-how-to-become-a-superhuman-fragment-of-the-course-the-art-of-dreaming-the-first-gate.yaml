@@ -136,6 +136,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wiki-gaia-hypothesis — contradicted, see f-chk-wiki-gaia-hypothesis-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -971,7 +972,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: Claim merges two statements from different paragraphs (line 107 lecture pointer; line 189 list of four states).
+    notes: 'Claim merges two statements from different paragraphs (line 107 lecture pointer; line 189 list of four states).
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): course-art-of-dreaming-first-gate — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1028,6 +1030,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): course-art-of-dreaming-first-gate — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1113,6 +1116,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): course-art-of-dreaming-first-gate — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1552,6 +1556,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wiki-adrenochrome — partly, see f-chk-wiki-adrenochrome-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): wiki-adrenochrome — supported, see f-chk-wiki-adrenochrome-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -2059,6 +2065,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): course-art-of-dreaming-first-gate — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -2111,3 +2118,134 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0307
+- id: f-chk-wiki-adrenochrome-1
+  claim_en: 'Source check of f-adreno-adrenochrome-produced-in-pineal: what the article attributes to ''wiki-adrenochrome''
+    is only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-adreno-adrenochrome-produced-in-pineal: то, что статья приписывает «wiki-adrenochrome»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Adrenochrome — Wikipedia. One attribution of the article, checked against the source text reached through
+    a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Adrenochrome — Wikipedia. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент
+    загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-adrenochrome
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:165
+    quote: (this fact is the most important within the framework of the course being conducted)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-18, wiki-adrenochrome #1), verdict partly. Difference: Oxidation part is supported. The words adrenal
+      glands, pineal gland, pharmacies and laboratory synthesis do not appear in the Russian page (searched) and the English
+      page has no ''pineal''. The pineal-gland claim, which the article calls ''most important'', is missing; the nearest
+      sentence is that adrenochrome is formed as an intermediate in neuromelanin synthesis, with no citation. Verifier: pass
+      — ru.wikipedia reopened via API; quote verbatim (double space aside); no pineal, adrenal, pharmacy hits; partly right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Адренохром является одним из продуктов окисления адреналина свободными радикалами (хиноидное окисление)
+      при окислительном стрессе." — ru.wikipedia ''Адренохром'', section ''Биосинтез и метаболизм'''
+    result: unconfirmed
+- id: f-chk-wiki-adrenochrome-2
+  claim_en: 'Source check of f-adreno-adrenochrome-produced-in-pineal: what the article attributes to ''wiki-adrenochrome''
+    is supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-adreno-adrenochrome-produced-in-pineal: то, что статья приписывает «wiki-adrenochrome»,
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Adrenochrome — Wikipedia. One attribution of the article, checked against the source text reached through
+    a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Adrenochrome — Wikipedia. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент
+    загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-adrenochrome
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:165
+    quote: (this fact is the most important within the framework of the course being conducted)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-18, wiki-adrenochrome #2), verdict supported. Difference: The page exists and is the cited one, but
+      it does not back the whole paragraph (see line 165). Verifier: pass — Quote verbatim from the lead with ellipsis; the
+      page exists and is the cited one; supported.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Адренохром ... один из метаболитов (продукт окисления) адреналина." — ru.wikipedia ''Адренохром'', lead'
+    result: consistent
+- id: f-chk-wiki-gaia-hypothesis-1
+  claim_en: 'Source check of f-adreno-gaia-proven: what the article attributes to ''wiki-gaia-hypothesis'' is contradicted
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-adreno-gaia-proven: то, что статья приписывает «wiki-gaia-hypothesis», опровергается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source: Gaia hypothesis — Wikipedia. One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Gaia hypothesis — Wikipedia. Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-gaia-hypothesis
+    locator: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:9
+    quote: which is currently proven, the planet
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-19, wiki-gaia-hypothesis #1), verdict contradicted. Difference: The page calls it a ''предположение''
+      (supposition) from 1970 and says many scientists find it weakly supported or contradicted by evidence. ''Superorganism''
+      appears (lead: ''огромный суперорганизм'') but the page says it is one formulation and that the ''single living planetary
+      being'' reading is among the ''less commonly accepted, stronger'' versions. Nothing in the page says it is proven. Verifier:
+      pass — Quote is verbatim (only the first letter is capital in the reading; the page has lowercase ''гипотеза'' after
+      ''Несмотря на это,''). Page calls it ''предположение''; line 30 says the ''less common, stronger'' versions treat life
+      as one planetary being. Nothing …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Гипотеза Геи продолжает вызывать критику, и сегодня многие учёные считают, что она слабо подкреплена
+      имеющимися доказательствами или противоречит им" — ru.wikipedia.org/wiki/Гипотеза_Геи, lead, third paragraph'
+    result: contradicted

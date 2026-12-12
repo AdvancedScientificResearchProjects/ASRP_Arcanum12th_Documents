@@ -176,6 +176,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): arecibo-message-wikipedia — not-in-text-read, see f-chk-arecibo-message-wikipedia-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): crop-circle-literature-implicit — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -224,6 +226,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): crop-circle-literature-implicit — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -271,6 +274,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wiki-afd-arecibo-reply — partly, see f-chk-wiki-afd-arecibo-reply-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): wiki-talk-arecibo-message — partly, see f-chk-wiki-talk-arecibo-message-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -368,6 +373,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): crop-circle-literature-implicit — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -410,6 +416,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): crop-circle-literature-implicit — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -452,6 +459,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): vigay-crabwood-decoding — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -544,6 +552,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): vigay-crabwood-decoding — partly, see f-chk-vigay-crabwood-decoding-2.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): wiki-ascii — not-in-text-read, see f-chk-wiki-ascii-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -590,6 +600,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): vigay-crabwood-decoding — partly, see f-chk-vigay-crabwood-decoding-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -684,6 +695,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wiki-ascii — not-in-text-read, see f-chk-wiki-ascii-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -827,3 +839,307 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0504
+- id: f-chk-arecibo-message-wikipedia-1
+  claim_en: 'Source check of f-hm3-pictogram-caption: what the article attributes to ''arecibo-message-wikipedia'' is not
+    found in the part of the source that was read as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm3-pictogram-caption: то, что статья приписывает «arecibo-message-wikipedia», не найдено
+    в прочитанной части источника (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Arecibo message (Wikipedia page, linked through a vk.com redirect to the Russian-language page). One
+    attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found
+    by a second agent.'
+  scope_ru: 'Источник: Arecibo message (Wikipedia page, linked through a vk.com redirect to the Russian-language page). Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arecibo-message-wikipedia
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:3
+    quote: analogous to the image of the transmitting antennas of Earthlings encrypted in the message
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-01, arecibo-message-wikipedia #1), verdict not-in-text-read. Difference: The cited page has no Chilbolton,
+      crop-circle or reply content. English Wikipedia says of the formation: "Arecibo Answer crop circle hoax"; the SETI Institute:
+      "There is no evidence to suggest an other-than-earthly origin for these graphics." The caption states a contested interpretation
+      as fact. Verifier: pass — ru page has no Chilbolton or crop-circle text (fetched). Caption line 3 matches.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'no matching passage; read: ru.wikipedia.org/wiki/Послание_Аресибо'
+    result: unconfirmed
+- id: f-chk-vigay-crabwood-decoding-2
+  claim_en: 'Source check of f-hm3-message-structure: what the article attributes to ''vigay-crabwood-decoding'' is only partly
+    supported as read (only a catalogue or metadata record reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm3-message-structure: то, что статья приписывает «vigay-crabwood-decoding», лишь частично
+    подтверждается источником (прочитано 2026-12-11: найдена только запись каталога или метаданные).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Paul Vigay''s decoding of the Crabwood crop-circle message as binary ASCII. One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Paul Vigay''s decoding of the Crabwood crop-circle message as binary ASCII. Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: vigay-crabwood-decoding
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:27
+    quote: The sequence starts from the center of the image and continues counterclockwise.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-18, vigay-crabwood-decoding #2), verdict partly. Difference: Third-party page confirms a spiral ''compact
+      disc'' image, binary and 8-bit ASCII and extra digits; it gives 1368 digits, and ''counterclockwise'' and ''9-bit''
+      were not confirmed in what I read. Not Vigay''s own text. Verifier: pass — Quote verbatim; 8-bit ASCII and 1368 digits
+      confirmed; counterclockwise and 9-bit have 0 hits; partly right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"from 8-bit binary ASCII code" — cropcircleconnector.com/anasazi/time2007n.html'
+    result: unconfirmed
+- id: f-chk-vigay-crabwood-decoding-3
+  claim_en: 'Source check of f-hm3-decoded-text: what the article attributes to ''vigay-crabwood-decoding'' is only partly
+    supported as read (only a catalogue or metadata record reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm3-decoded-text: то, что статья приписывает «vigay-crabwood-decoding», лишь частично
+    подтверждается источником (прочитано 2026-12-11: найдена только запись каталога или метаданные).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Paul Vigay''s decoding of the Crabwood crop-circle message as binary ASCII. One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Paul Vigay''s decoding of the Crabwood crop-circle message as binary ASCII. Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: vigay-crabwood-decoding
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:29
+    quote: Beware the bearers of FALSE gifts & their BROKEN PROMISES.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-18, vigay-crabwood-decoding #3), verdict partly. Difference: Only the first two sentences were seen
+      on the third-party page; the rest was not verified; the page is not Vigay''s own. Verifier: pass — Quote verbatim. Note:
+      the page actually gives the whole message through "COnduit CLOSING", not just two sentences, but it is still a third-party
+      page, so partly stands.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Beware the bearers of FALSE gifts & their BROKEN PROMISES.Much PAIN but still time." — cropcircleconnector.com/anasazi/time2007n.html'
+    result: unconfirmed
+- id: f-chk-wiki-afd-arecibo-reply-1
+  claim_en: 'Source check of f-hm3-response-pages-deleted: what the article attributes to ''wiki-afd-arecibo-reply'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm3-response-pages-deleted: то, что статья приписывает «wiki-afd-arecibo-reply», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Wikipedia:Articles for deletion/Arecibo reply. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia:Articles for deletion/Arecibo reply. Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-afd-arecibo-reply
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:9
+    quote: and almost nothing about the response to it, Wikipedia pages dedicated specifically to the response are being deleted
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-18, wiki-afd-arecibo-reply #1), verdict partly. Difference: Scope and tense: one page was deleted
+      in 2008 on notability and original-research grounds (fringe guideline), not several pages ''being deleted'' now. The
+      page does not say the discussion was moved elsewhere; that claim is credited to another source (wiki-talk-arecibo-message),
+      not this one. Verifier: pass — AfD raw text reopened; quote verbatim; delete result 16 Nov 2008 by one admin; one page
+      only; partly right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Original research into a "crop circle" that has received NO notability outside of crop circle enthusiast
+      circles." — AfD page, nomination by ScienceApologist, 11 Nov 2008; result ''delete'', 16 Nov 2008'
+    result: unconfirmed
+- id: f-chk-wiki-ascii-1
+  claim_en: 'Source check of f-hm3-message-structure: what the article attributes to ''wiki-ascii'' is not found in the part
+    of the source that was read as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm3-message-structure: то, что статья приписывает «wiki-ascii», не найдено в прочитанной
+    части источника (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: ASCII (Wikipedia, as linked). One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: ASCII (Wikipedia, as linked). Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-ascii
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:27
+    quote: It was assumed that the message is encoded using a
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-19, wiki-ascii #1), verdict not-in-text-read. Difference: The page only defines ASCII. It says ASCII
+      is a seven-bit code: ''ASCII itself remained a seven-bit code'' (section 8-bit codes). It says nothing about the Crabwood
+      message or a 9-bit layout. The ASCII link supports only the background term, not the claim about the message. Verifier:
+      pass — Quote ''ASCII itself remained a seven-bit code'' is on the page. ''95 (English-language-focused) printable''
+      is in the lead. Crabwood, 9-bit and extraterrestrial do not occur (0 hits). ASRP line 27 says what asrp_says claims.
+      not-in-text-read is justified: the whole page …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'no matching passage; read: https://en.wikipedia.org/wiki/ASCII, whole page'
+    result: unconfirmed
+- id: f-chk-wiki-ascii-2
+  claim_en: 'Source check of f-hm3-creators-knew-english: what the article attributes to ''wiki-ascii'' is not found in the
+    part of the source that was read as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm3-creators-knew-english: то, что статья приписывает «wiki-ascii», не найдено в прочитанной
+    части источника (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: ASCII (Wikipedia, as linked). One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: ASCII (Wikipedia, as linked). Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-ascii
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:35
+    quote: those who created it were at least familiar with both the English language
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-19, wiki-ascii #2), verdict not-in-text-read. Difference: The inference is the article author''s.
+      The page''s only related statement is that ASCII has ''95 (English-language-focused) printable'' characters (lead),
+      which concerns the code, not who made the message. The page does not discuss message creators. Verifier: pass — ASRP
+      line 35 draws the inference itself; the ASCII page has nothing on message creators. Verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'no matching passage; read: https://en.wikipedia.org/wiki/ASCII, whole page'
+    result: unconfirmed
+- id: f-chk-wiki-talk-arecibo-message-1
+  claim_en: 'Source check of f-hm3-response-pages-deleted: what the article attributes to ''wiki-talk-arecibo-message'' is
+    only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm3-response-pages-deleted: то, что статья приписывает «wiki-talk-arecibo-message»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Talk:Arecibo message (Wikipedia). One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Talk:Arecibo message (Wikipedia). Одна атрибуция статьи, сверенная с текстом источника, полученным
+    через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-talk-arecibo-message
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:9
+    quote: The discussion of the message on Wikipedia has been moved to a separate thread
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-19, wiki-talk-arecibo-message #1), verdict partly. Difference: Supported only in part: one article
+      on the ''Arecibo reply'' was deleted in 2008 (and now redirects), not an ongoing series of deletions. A 2008 comment
+      also asks why the reply gets no mention in the article. No text on the talk page or Archives 1-2 says the discussion
+      ''was moved to a separate thread''. The ''quote'' in the finding … Verifier: pass — Quote verbatim in Archive 2 (14
+      Sep 2012 comment). partly is right: one 2008 deletion, not an ongoing series. Nuance the reading missed: the ASRP link
+      for ''moved to a separate thread'' points to the live Talk:Arecibo_message page, and the …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"An article was deleted in 2008 at Wikipedia:Articles for deletion/Arecibo reply. The current redirect
+      at Arecibo reply was created in 2011." — https://en.wikipedia.org/wiki/Talk:Arecibo_message/Archive_2, thread on the
+      ''Arecibo reply'' hoax heading (2012)'
+    result: unconfirmed

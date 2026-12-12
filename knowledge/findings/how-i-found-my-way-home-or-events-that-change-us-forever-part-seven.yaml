@@ -143,6 +143,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lazar-claims-interviews-hm7 — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -284,6 +285,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lazar-claims-interviews-hm7 — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -388,6 +390,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): moscovium-naming-2015 — contradicted, see f-chk-moscovium-naming-2015-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -439,6 +442,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): dubna-element-115-2003-2004 — supported, see f-chk-dubna-element-115-2003-2004-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -493,6 +497,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): dubna-element-115-2003-2004 — partly, see f-chk-dubna-element-115-2003-2004-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -539,6 +544,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lazar-claims-interviews-hm7 — not-checkable. | Source
+      check 2026-12-11 (run-arcanum12th-documents-1101): moscovium-naming-2015 — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -581,6 +588,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lazar-claims-interviews-hm7 — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -627,6 +635,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lazar-claims-interviews-hm7 — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -673,6 +682,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lazar-claims-interviews-hm7 — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1002,3 +1012,142 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-chk-dubna-element-115-2003-2004-1
+  claim_en: 'Source check of f-hm7-dubna-experiment: what the article attributes to ''dubna-element-115-2003-2004'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm7-dubna-experiment: то, что статья приписывает «dubna-element-115-2003-2004», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Dubna (JINR) and Lawrence Livermore experiments of 14 July - 10 August 2003 on element 115, published
+    February 2004. One attribution of the article, checked against the source text reached through a summarising fetch tool;
+    quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Dubna (JINR) and Lawrence Livermore experiments of 14 July - 10 August 2003 on element 115, published
+    February 2004. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом;
+    цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: dubna-element-115-2003-2004
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:35
+    quote: were published, resulting in the discovery of the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-07, dubna-element-115-2003-2004 #1), verdict supported. Difference: Paper says decay chains are "consistent
+      with" parent isotopes of the new element 115 (288115, 287115), i.e. observation of isotopes; formal recognition and
+      naming came later and are not in this source (not opened). Article gives no authors or title. Verifier: pass — JINR
+      preprint opened (12 pages, text extracted): quote verbatim; "consistent with ... parent isotopes of the new element
+      115" present; LLNL support acknowledged; Crossref issued 2004-02-02. Naming 2015 is not in this source, as the reader
+      said.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The experiments were performed between July 14 and August 10, 2003, at the U400 cyclotron with the Dubna
+      gas-filled recoil separator (DGFRS)." — JINR preprint, section II Experiment; abstract of PRC page; Crossref issued
+      2004-02-02; LLNL authors and support acknowledged in the preprint'
+    result: consistent
+- id: f-chk-dubna-element-115-2003-2004-2
+  claim_en: 'Source check of f-hm7-two-claims-confirmed: what the article attributes to ''dubna-element-115-2003-2004'' is
+    only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm7-two-claims-confirmed: то, что статья приписывает «dubna-element-115-2003-2004»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Dubna (JINR) and Lawrence Livermore experiments of 14 July - 10 August 2003 on element 115, published
+    February 2004. One attribution of the article, checked against the source text reached through a summarising fetch tool;
+    quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Dubna (JINR) and Lawrence Livermore experiments of 14 July - 10 August 2003 on element 115, published
+    February 2004. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом;
+    цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: dubna-element-115-2003-2004
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:35
+    quote: Thus, at least two statements by
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-07, dubna-element-115-2003-2004 #2), verdict partly. Difference: Source never mentions Lazar. It supports
+      only that element 115 nuclei were synthesised, and with lifetimes of seconds, which is the opposite of the "stable isotope"
+      the article attributes to Lazar. Area 51 is not in the source. Verifier: pass — APS abstract quote verbatim (checked
+      on the APS page and OpenAlex). "Lazar" and "Area 51" have zero hits in the preprint. partly is right; the ASRP text
+      at the finding says short-lived isotopes in a neighbouring sentence.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"we observed three similar decay chains consisting of five consecutive α decays, all detected in time
+      intervals of about 20 s" — Abstract (APS page)'
+    result: unconfirmed
+- id: f-chk-moscovium-naming-2015-1
+  claim_en: 'Source check of f-hm7-element-115-synthesised: what the article attributes to ''moscovium-naming-2015'' is contradicted
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm7-element-115-synthesised: то, что статья приписывает «moscovium-naming-2015», опровергается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source: Naming of element 115 as moscovium in 2015. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Naming of element 115 as moscovium in 2015. Одна атрибуция статьи, сверенная с текстом источника, полученным
+    через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: moscovium-naming-2015
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:35
+    quote: The paradox of the situation is that much later after the statements of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-12, moscovium-naming-2015 #1), verdict contradicted. Difference: The name was proposed in June 2016
+      and approved on 28 November 2016, not 2015. In 2015 (30 Dec) IUPAC only recognised the discovery, with the temporary
+      name ununpentium (Uup). The 2003 experiments and the short-lived isotopes were not checked against these pages. Verifier:
+      pass — Quote re-found verbatim in the re-opened source; ASRP line read and matches asrp_says; verdict follows from the
+      differences stated. IUPAC page confirms approval on 28 Nov 2016 and the 2015-12-30 page shows only temporary name ununpentium;
+      "June 2016" is on …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"On 28 November 2016, the International Union of Pure and Applied Chemistry (IUPAC) approved the name
+      and symbols" — iupac.org announcement of the names, first paragraph; permanent name moscovium (Mc) for element 115'
+    result: contradicted

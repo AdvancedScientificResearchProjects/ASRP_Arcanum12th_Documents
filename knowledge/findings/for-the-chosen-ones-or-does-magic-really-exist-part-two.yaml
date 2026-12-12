@@ -1048,6 +1048,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): semmelweis-history — not-checkable. | Source check 2026-12-11
+      (run-arcanum12th-documents-1101): semmelweis-history — partly, see f-chk-semmelweis-history-2. | Source check 2026-12-11
+      (run-arcanum12th-documents-1101): semmelweis-history — contradicted, see f-chk-semmelweis-history-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1098,6 +1101,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): semmelweis-history — partly, see f-chk-semmelweis-history-4.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): semmelweis-history — partly, see f-chk-semmelweis-history-5.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1154,8 +1159,12 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: The article hedges the asylum episode ('Есть информация о том, что...', line 175); the claim states it as fact,
-      and its details (deceived, beaten, strait-jacket) are not covered by any quote.
+    notes: 'The article hedges the asylum episode (''Есть информация о том, что...'', line 175); the claim states it as fact,
+      and its details (deceived, beaten, strait-jacket) are not covered by any quote. | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      semmelweis-history — partly, see f-chk-semmelweis-history-6. | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      semmelweis-history — partly, see f-chk-semmelweis-history-7. | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      semmelweis-history — partly, see f-chk-semmelweis-history-9. | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      semmelweis-history — supported, see f-chk-semmelweis-history-10.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1202,6 +1211,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): semmelweis-history — supported, see f-chk-semmelweis-history-11.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1528,3 +1538,405 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chk-semmelweis-history-10
+  claim_en: 'Source check of f-chosen2-semmelweis-rejection-and-death: what the article attributes to ''semmelweis-history''
+    is supported as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-chosen2-semmelweis-rejection-and-death: то, что статья приписывает «semmelweis-history»,
+    подтверждается источником (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Biography and history of Ignaz Philipp Semmelweis and childbed fever (retold, no source). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Biography and history of Ignaz Philipp Semmelweis and childbed fever (retold, no source). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-history
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:169
+    quote: в том числе и в адрес самого врача
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-15, semmelweis-history #10), verdict supported. Difference: Cause given by the source is sepsis from
+      wounds and the strait-jacket; the ASRP text implies the ''treatment'' itself. Verifier: pass — ''Badly abused, he died
+      from sepsis ... 2 weeks later'' verbatim.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'quote withheld (health details of a historical person); locator: Schreiner 2020, Wien Med Wochenschr,
+      summary / main text'
+    result: consistent
+- id: f-chk-semmelweis-history-11
+  claim_en: 'Source check of f-chosen2-semmelweis-reflex: what the article attributes to ''semmelweis-history'' is supported
+    as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-chosen2-semmelweis-reflex: то, что статья приписывает «semmelweis-history», подтверждается
+    источником (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Biography and history of Ignaz Philipp Semmelweis and childbed fever (retold, no source). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Biography and history of Ignaz Philipp Semmelweis and childbed fever (retold, no source). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-history
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:179
+    quote: Рефлекс Земмельвейса
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-15, semmelweis-history #11), verdict supported. Difference: ''Concept in psychology'' not checked;
+      the term is used in the history-of-medicine literature read. Verifier: pass — ''denying new results out of principle''
+      verbatim in Schreiner.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"a reaction that denotes denying new results out of principle" — Schreiner 2020, Wien Med Wochenschr,
+      section on harassment; Cureus 2024: ''It actually took until after he had died for Semmelweis to get the credit that
+      was his rightly due.'''
+    result: consistent
+- id: f-chk-semmelweis-history-2
+  claim_en: 'Source check of f-chosen2-semmelweis-rejection-story: what the article attributes to ''semmelweis-history'' is
+    only partly supported as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-chosen2-semmelweis-rejection-story: то, что статья приписывает «semmelweis-history»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Biography and history of Ignaz Philipp Semmelweis and childbed fever (retold, no source). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Biography and history of Ignaz Philipp Semmelweis and childbed fever (retold, no source). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-history
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:161
+    quote: Когда то жил человек, которого поместили в психбольницу
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-15, semmelweis-history #2), verdict partly. Difference: Causal simplification. He was committed to
+      an asylum in 1865; Schreiner 2020 links this to long-standing disappointment and ill health, not simply to advising
+      hand washing. Verifier: pass — Pittet 2018 (PMC6053623): ''Sadly, he was committed to a mental asylum in 1865...'' verbatim.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'quote withheld (health details of a historical person); locator: Pittet 2018, Eurosurveillance, paragraph
+      on Semmelweis'' later life'
+    result: unconfirmed
+- id: f-chk-semmelweis-history-3
+  claim_en: 'Source check of f-chosen2-semmelweis-rejection-story: what the article attributes to ''semmelweis-history'' is
+    contradicted as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-chosen2-semmelweis-rejection-story: то, что статья приписывает «semmelweis-history»,
+    опровергается источником (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source: Biography and history of Ignaz Philipp Semmelweis and childbed fever (retold, no source). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Biography and history of Ignaz Philipp Semmelweis and childbed fever (retold, no source). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-history
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:161
+    quote: Когда то жил человек, которого поместили в психбольницу
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-15, semmelweis-history #3), verdict contradicted. Difference: Birth year 1818 is right; birthplace
+      is wrong (Buda, not Oberdobling near Vienna). The 1851 St Rochus post is supported by an older reprint (PMC7945804:
+      took charge of the obstetric clinic of St. Rochus, May 20, 1851, as unpaid honorary senior physician). Verifier: pass
+      — Schreiner 2020 timeline ''born in Buda'' and Pittet ''Born on 1 July 1818 in Buda'' verbatim; ASRP line 163 says Oberdobling.
+      Contradiction on birthplace is correct.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"1818: Ignaz Philipp Semmelweis is born in Buda" — Schreiner 2020, Wien Med Wochenschr, timeline box
+      (also Pittet 2018: ''Born on 1 July 1818 in Buda, Hungary'')'
+    result: contradicted
+- id: f-chk-semmelweis-history-4
+  claim_en: 'Source check of f-chosen2-semmelweis-mortality-numbers: what the article attributes to ''semmelweis-history''
+    is only partly supported as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-chosen2-semmelweis-mortality-numbers: то, что статья приписывает «semmelweis-history»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Biography and history of Ignaz Philipp Semmelweis and childbed fever (retold, no source). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Biography and history of Ignaz Philipp Semmelweis and childbed fever (retold, no source). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-history
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:167
+    quote: удалось снизить смертность у рожениц и новорожденных более чем в 7 раз
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-15, semmelweis-history #4), verdict partly. Difference: Numbers. Sources read give up to 30% in some
+      hospitals, 11.4% (1846) and 18.27% (1847) in the Vienna First Clinic. A 50% figure and the home-birth comparison were
+      not found in the texts read. Verifier: pass — Cureus 2024 (PMC11568873): ''as high as 30% in some hospitals'' verbatim;
+      no 50% found.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The mortality rate of puerperal fever varied but was as high as 30% in some hospitals." — Cureus 2024
+      (PMC11568873), section ''The Scope of the Problem'''
+    result: unconfirmed
+- id: f-chk-semmelweis-history-5
+  claim_en: 'Source check of f-chosen2-semmelweis-mortality-numbers: what the article attributes to ''semmelweis-history''
+    is only partly supported as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-chosen2-semmelweis-mortality-numbers: то, что статья приписывает «semmelweis-history»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Biography and history of Ignaz Philipp Semmelweis and childbed fever (retold, no source). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Biography and history of Ignaz Philipp Semmelweis and childbed fever (retold, no source). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-history
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:167
+    quote: удалось снизить смертность у рожениц и новорожденных более чем в 7 раз
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-15, semmelweis-history #5), verdict partly. Difference: Numbers. Mechanism (autopsy contamination,
+      chlorinated lime from 15 May 1847) is supported by Pittet 2018. The reported end figure is 1.27% in 1848 for the First
+      Clinic, not 2.5%; ''7 times'' does not match 18.27 to 1.27 (about 14 times) either. 2.5% not found in texts read. Verifier:
+      pass — Cureus 18.27% to 1.27% verbatim; no 2.5% there.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"in 1847, the mortality rate of the First Clinic was 18.27%, whereas, in 1848, it had precipitously dropped
+      to 1.27%" — Cureus 2024 (PMC11568873), section on the handwashing intervention; PMC7939285 gives 1.27 per cent for 1848'
+    result: unconfirmed
+- id: f-chk-semmelweis-history-6
+  claim_en: 'Source check of f-chosen2-semmelweis-rejection-and-death: what the article attributes to ''semmelweis-history''
+    is only partly supported as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-chosen2-semmelweis-rejection-and-death: то, что статья приписывает «semmelweis-history»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Biography and history of Ignaz Philipp Semmelweis and childbed fever (retold, no source). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Biography and history of Ignaz Philipp Semmelweis and childbed fever (retold, no source). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-history
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:169
+    quote: в том числе и в адрес самого врача
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-15, semmelweis-history #6), verdict partly. Difference: Strength. Contract non-renewal and unpopularity
+      with colleagues are supported; a ban on publishing the statistics was not found in the texts read. Verifier: pass —
+      Pittet: ''his contract was not renewed in March 1849'' verbatim; no publishing ban in the texts.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"his contract was not renewed in March 1849" — Pittet 2018, Eurosurveillance, paragraph on interventions'
+    result: unconfirmed
+- id: f-chk-semmelweis-history-7
+  claim_en: 'Source check of f-chosen2-semmelweis-rejection-and-death: what the article attributes to ''semmelweis-history''
+    is only partly supported as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-chosen2-semmelweis-rejection-and-death: то, что статья приписывает «semmelweis-history»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Biography and history of Ignaz Philipp Semmelweis and childbed fever (retold, no source). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Biography and history of Ignaz Philipp Semmelweis and childbed fever (retold, no source). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-history
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:169
+    quote: в том числе и в адрес самого врача
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-15, semmelweis-history #7), verdict partly. Difference: Partly supported (limited acceptance in his
+      lifetime); ''no results at all'' is not shown, and the continuing deaths were not checked. Verifier: pass — Pittet quote
+      verbatim.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Semmelweis’ interventions proved effective in reducing maternal mortality, but they were unpopular among
+      students and colleagues" — Pittet 2018, Eurosurveillance'
+    result: unconfirmed
+- id: f-chk-semmelweis-history-9
+  claim_en: 'Source check of f-chosen2-semmelweis-rejection-and-death: what the article attributes to ''semmelweis-history''
+    is only partly supported as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-chosen2-semmelweis-rejection-and-death: то, что статья приписывает «semmelweis-history»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Biography and history of Ignaz Philipp Semmelweis and childbed fever (retold, no source). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Biography and history of Ignaz Philipp Semmelweis and childbed fever (retold, no source). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-history
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:169
+    quote: в том числе и в адрес самого врача
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-15, semmelweis-history #9), verdict partly. Difference: Detail. Deception, abuse and a strait-jacket
+      are supported. The cold-water/laxative treatment and a dark room were not found in the texts read; the source names
+      relatives and friends, not a single colleague. Verifier: pass — Schreiner ''led into a newly built asylum'' and ''Badly
+      abused'' verbatim; no cold-water or laxative in these texts; relatives, not one colleague.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'quote withheld (health details of a historical person); locator: Schreiner 2020, Wien Med Wochenschr,
+      same section (the text says relatives, his wife and friends took him from Budapest to Vienna; he tried to escape; ''Badly
+      abused'')'
+    result: unconfirmed

@@ -97,6 +97,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): asrp-adk-prototype — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -148,6 +149,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): adk-agent-patterns-medium — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -195,6 +197,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): adk-agent-patterns-medium — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -290,6 +293,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): adk-agent-patterns-medium — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -973,6 +977,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): arcanum12th-platform — not-in-text-read, see f-chk-arcanum12th-platform-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1021,6 +1026,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): arcanum12th-platform — not-in-text-read, see f-chk-arcanum12th-platform-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1647,3 +1653,89 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-chk-arcanum12th-platform-1
+  claim_en: 'Source check of f-adk-arcanum-agents: what the article attributes to ''arcanum12th-platform'' is not found in
+    the part of the source that was read as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-adk-arcanum-agents: то, что статья приписывает «arcanum12th-platform», не найдено в
+    прочитанной части источника (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Arcanum12th platform (ASRP learning platform). One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Arcanum12th platform (ASRP learning platform). Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum12th-platform
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:51
+    quote: There, LLM agents already support students with assignments, tests, and interactive dialogues.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-01, arcanum12th-platform #1), verdict not-in-text-read. Difference: Both pages read; neither mentions
+      AI, LLM agents, assistants or tutoring bots (a Telegram bot "Arcanum12thBot" is described as access to courses, not
+      as an AI tool). Absence on a marketing page does not refute the claim; it is simply not on the pages read. Verdict stays
+      not-in-text-read. Verifier: pass — arcanum12th.education/en fetched: no AI/LLM/assistant/tutor terms; ''Group consultations
+      with platform teachers'' is present (reader''s quote joins three list items with semicolons, fair). Both pages were
+      reached in full.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Group consultations with platform teachers; Guidance from curators; 24/7 Support" — arcanum12th.education/en
+      and root page, support section'
+    result: unconfirmed
+- id: f-chk-arcanum12th-platform-2
+  claim_en: 'Source check of f-adk-arcanum-adk-foundation: what the article attributes to ''arcanum12th-platform'' is not
+    found in the part of the source that was read as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-adk-arcanum-adk-foundation: то, что статья приписывает «arcanum12th-platform», не найдено
+    в прочитанной части источника (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Arcanum12th platform (ASRP learning platform). One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Arcanum12th platform (ASRP learning platform). Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum12th-platform
+    locator: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:51
+    quote: 'The experience with ADK became a foundation: modularity, memory, and dialogue scenarios have all been integrated
+      into Arcanum12th.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-01, arcanum12th-platform #2), verdict not-in-text-read. Difference: Internal engineering claim; nothing
+      on the public pages. Verifier: pass — Internal claim, nothing on the page.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'no matching passage; read: Both pages'
+    result: unconfirmed

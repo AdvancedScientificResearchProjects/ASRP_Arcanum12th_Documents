@@ -540,6 +540,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): jambonz-docs — supported, see f-chk-jambonz-docs-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -760,6 +761,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): jambonz-docs — partly, see f-chk-jambonz-docs-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1057,3 +1059,94 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-chk-jambonz-docs-2
+  claim_en: 'Source check of f-call-anatomy-jambonz-json-verbs: what the article attributes to ''jambonz-docs'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-call-anatomy-jambonz-json-verbs: то, что статья приписывает «jambonz-docs», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Jambonz documentation: Verbs overview, New Call webhook, Dial verb, Config verb, call:status websocket
+    event. One attribution of the article, checked against the source text reached through a summarising fetch tool; quotes
+    were re-found by a second agent.'
+  scope_ru: 'Источник: Jambonz documentation: Verbs overview, New Call webhook, Dial verb, Config verb, call:status websocket
+    event. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты
+    заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-docs
+    locator: documents/anatomy-of-a-phone-call/content.en.md:118
+    quote: In Jambonz, this is expressed through JSON verbs that the backend returns directly in the webhook response.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, jambonz-docs #2), verdict supported. Difference: Note the docs call them "tasks" identified by
+      a verb. The docs also show the same JSON exchanged over a websocket, not only in a webhook response. Verifier: pass
+      — quote found verbatim at the URL (or no quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The JSON payload that you provide in response to an HTTP request must be an array with each item describing
+      a task that the platform shall perform." — https://docs.jambonz.org/verbs/verbs/overview, section ''Basic JSON message
+      structure'''
+    result: consistent
+- id: f-chk-jambonz-docs-3
+  claim_en: 'Source check of f-call-anatomy-provider-ids-per-leg: what the article attributes to ''jambonz-docs'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-call-anatomy-provider-ids-per-leg: то, что статья приписывает «jambonz-docs», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Jambonz documentation: Verbs overview, New Call webhook, Dial verb, Config verb, call:status websocket
+    event. One attribution of the article, checked against the source text reached through a summarising fetch tool; quotes
+    were re-found by a second agent.'
+  scope_ru: 'Источник: Jambonz documentation: Verbs overview, New Call webhook, Dial verb, Config verb, call:status websocket
+    event. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты
+    заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-docs
+    locator: documents/anatomy-of-a-phone-call/content.en.md:238
+    quote: Leg A and Leg B are real calls in the telephony layer.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, jambonz-docs #3), verdict partly. Difference: Pages confirm call_sid is the call''s unique id.
+      The Dial page says dial creates "one new call, which is bridged to a parent call", so a second call exists, but none
+      of the five pages states that the outbound leg gets its own call_sid, nor any storage advice (that is the article''s
+      own design advice). Scope: per-leg ids implied, not … Verifier: pass — quote found verbatim at the URL (or no quote
+      needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"call_sid string Required a unique identifier for the call." — https://docs.jambonz.org/reference/webhooks/call-hook-get,
+      ''Query parameters'''
+    result: unconfirmed

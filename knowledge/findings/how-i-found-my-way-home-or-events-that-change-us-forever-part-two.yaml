@@ -321,6 +321,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wiki-meti — not-in-text-read, see f-chk-wiki-meti-1.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -367,6 +368,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): arecibo-message-1974 — not-in-text-read, see f-chk-arecibo-message-1974-5.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): arecibo-message-1974 — not-in-text-read, see f-chk-arecibo-message-1974-6.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -591,7 +594,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: '[assemble] evidence_level E1 → E0: type opinion makes no empirical claim (K21).'
+    notes: '[assemble] evidence_level E1 → E0: type opinion makes no empirical claim (K21). | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      neovius-greatest-task-1876 — partly, see f-chk-neovius-greatest-task-1876-1. | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      neovius-greatest-task-1876 — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -638,6 +643,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): neovius-greatest-task-1876 — not-checkable. | Source
+      check 2026-12-11 (run-arcanum12th-documents-1101): neovius-greatest-task-1876 — partly, see f-chk-neovius-greatest-task-1876-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -915,6 +922,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): neovius-greatest-task-1876 — supported, see f-chk-neovius-greatest-task-1876-4.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -955,6 +963,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): neovius-greatest-task-1876 — supported, see f-chk-neovius-greatest-task-1876-5.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -998,6 +1007,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): gindilis-statement — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1040,6 +1050,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): neovius-greatest-task-1876 — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1090,6 +1101,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lehti-neovius-acta-astronautica — not-checkable. | Source
+      check 2026-12-11 (run-arcanum12th-documents-1101): neovius-greatest-task-1876 — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1136,6 +1149,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): lehti-neovius-acta-astronautica — supported, see f-chk-lehti-neovius-acta-astronautica-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): lehti-neovius-acta-astronautica — not-checkable. | Source
+      check 2026-12-11 (run-arcanum12th-documents-1101): lehti-neovius-acta-astronautica — supported, see f-chk-lehti-neovius-acta-astronautica-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1177,7 +1193,399 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): neovius-greatest-task-1876 — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0504
+- id: f-chk-arecibo-message-1974-5
+  claim_en: 'Source check of f-hm2-arecibo-misattribution: what the article attributes to ''arecibo-message-1974'' is not
+    found in the part of the source that was read as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm2-arecibo-misattribution: то, что статья приписывает «arecibo-message-1974», не найдено
+    в прочитанной части источника (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Arecibo message (Arecibo Observatory transmission of 16 Nov 1974 towards M13). One attribution of the
+    article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Arecibo message (Arecibo Observatory transmission of 16 Nov 1974 towards M13). Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arecibo-message-1974
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:13
+    quote: many mistakenly attribute to
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-01, arecibo-message-1974 #5), verdict not-in-text-read. Difference: English page does not cover the
+      1962 transmission or call Arecibo the "first interstellar message" (the "Cosmic Call" entry is only a link). A web search
+      showed that the 1962 Evpatoria Morse transmission was aimed at Venus (radar) and later described as sent toward a star;
+      "first interstellar message" is a framing, not settled (search results only; no primary opened). … Verifier: pass —
+      en page has no 1962, Evpatoria or ''first interstellar message''. part-two line 13 actually calls the 1962 signal a
+      ''precursor'', and says many mistakenly attribute ''the first'' to Arecibo; asrp_says is slightly stronger than the
+      article. Verdict unaffected. Oleg Rzhiga …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'no matching passage; read: en.wikipedia.org/wiki/Arecibo_message'
+    result: unconfirmed
+- id: f-chk-arecibo-message-1974-6
+  claim_en: 'Source check of f-hm2-arecibo-misattribution: what the article attributes to ''arecibo-message-1974'' is not
+    found in the part of the source that was read as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm2-arecibo-misattribution: то, что статья приписывает «arecibo-message-1974», не найдено
+    в прочитанной части источника (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Arecibo message (Arecibo Observatory transmission of 16 Nov 1974 towards M13). One attribution of the
+    article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Arecibo message (Arecibo Observatory transmission of 16 Nov 1974 towards M13). Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arecibo-message-1974
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:13
+    quote: many mistakenly attribute to
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-01, arecibo-message-1974 #6), verdict not-in-text-read. Difference: Argument is the author''s own;
+      not on the page read. Verifier: pass — Author''s own argument; not on the page.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'no matching passage; read: en.wikipedia.org/wiki/Arecibo_message'
+    result: unconfirmed
+- id: f-chk-lehti-neovius-acta-astronautica-1
+  claim_en: 'Source check of f-hm2-lehti-paper: what the article attributes to ''lehti-neovius-acta-astronautica'' is supported
+    as read (only a catalogue or metadata record reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm2-lehti-paper: то, что статья приписывает «lehti-neovius-acta-astronautica», подтверждается
+    источником (прочитано 2026-12-11: найдена только запись каталога или метаданные).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Edvard Engelbert Neovius, an early proponent of interplanetary communication. One attribution of the
+    article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Edvard Engelbert Neovius, an early proponent of interplanetary communication. Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lehti-neovius-acta-astronautica
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:45
+    quote: published in English as a scientific paper in the peer-reviewed journal
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-10, lehti-neovius-acta-astronautica #1), verdict supported. Difference: Bibliographic details match
+      Crossref. Issue is ''10-12'' in Crossref. Peer review of this item is not verified. Verifier: pass — quote found verbatim
+      at the URL (or no quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Edvard Engelbert Neovius, an early proponent of interplanetary communication" — Crossref record: container
+      Acta Astronautica, volume 42, issue 10-12, pages 727-738'
+    result: consistent
+- id: f-chk-lehti-neovius-acta-astronautica-3
+  claim_en: 'Source check of f-hm2-lehti-paper: what the article attributes to ''lehti-neovius-acta-astronautica'' is supported
+    as read (only a catalogue or metadata record reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm2-lehti-paper: то, что статья приписывает «lehti-neovius-acta-astronautica», подтверждается
+    источником (прочитано 2026-12-11: найдена только запись каталога или метаданные).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Edvard Engelbert Neovius, an early proponent of interplanetary communication. One attribution of the
+    article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Edvard Engelbert Neovius, an early proponent of interplanetary communication. Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lehti-neovius-acta-astronautica
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:45
+    quote: published in English as a scientific paper in the peer-reviewed journal
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-10, lehti-neovius-acta-astronautica #3), verdict supported. Difference: Affiliation printed in the
+      ASRP text (Helsinki University of Technology) was not checked (Crossref has none). Verifier: pass — quote found verbatim
+      at the URL (or no quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Edvard Engelbert Neovius, an early proponent of interplanetary communication" — Crossref title field'
+    result: consistent
+- id: f-chk-neovius-greatest-task-1876-1
+  claim_en: 'Source check of f-hm2-russian-empire-tradition: what the article attributes to ''neovius-greatest-task-1876''
+    is only partly supported as read (only a catalogue or metadata record reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm2-russian-empire-tradition: то, что статья приписывает «neovius-greatest-task-1876»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: найдена только запись каталога или метаданные).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: The Greatest Task of Our Time (Swedish: Vår tids största uppgift). One attribution of the article, checked
+    against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: The Greatest Task of Our Time (Swedish: Vår tids största uppgift). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: neovius-greatest-task-1876
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:31
+    quote: In fact, traditions of such research were established back in
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, neovius-greatest-task-1876 #1), verdict partly. Difference: Finland was then a Grand Duchy of
+      the Russian Empire and Neovius served in St Petersburg-trained institutions (Hietala), so ''Russian Empire'' is geographically
+      true. One author and one pamphlet is not shown to be a ''tradition'' of research. Date: 1875 first edition, 1876 second
+      edition. Verifier: pass — Hietala PDF re-opened: pamphlet quote verbatim on p.361, and it says first pamphlet 1875.
+      ASRP "tradition" and 1876 are not supported as stated. Partly is fair.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"he published a pamphlet proposing both a method and a language for communicating with Martians, which
+      attracted significant attention." — Hietala, ''Edvard E. Neovius''s Star Map and Message to the Martians'', Culture
+      and Cosmos 29 (https://www.cultureandcosmos.org/pdfs/29/29-23_Hietala_Neovius_Map_Message.pdf), p.361 (section ''Message
+      to Martians'')'
+    result: unconfirmed
+- id: f-chk-neovius-greatest-task-1876-3
+  claim_en: 'Source check of f-hm2-neovius-book-1876: what the article attributes to ''neovius-greatest-task-1876'' is only
+    partly supported as read (only a catalogue or metadata record reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm2-neovius-book-1876: то, что статья приписывает «neovius-greatest-task-1876», лишь
+    частично подтверждается источником (прочитано 2026-12-11: найдена только запись каталога или метаданные).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: The Greatest Task of Our Time (Swedish: Vår tids största uppgift). One attribution of the article, checked
+    against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: The Greatest Task of Our Time (Swedish: Vår tids största uppgift). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: neovius-greatest-task-1876
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:43
+    quote: 'Translated from Swedish, Helsingfors: 1876 (cover 1877), 75 pages'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, neovius-greatest-task-1876 #3), verdict partly. Difference: 1876 is the second edition; first
+      edition 1875 (Hietala; SLS). The RNL catalogue details (75 pages, publisher ''G. V. Elund'', identifier) could not be
+      checked (403). Verifier: pass — Footnote 20 verbatim: "2nd edn ... 1876". The reader correctly notes first edition is
+      1875, so 1876 is a second edition. Partly is right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Edvard Neovius, Vår tids största uppgift, 2nd edn (Helsinki: Finska Litteratur-sällskapets tryckeri,
+      1876)" — Hietala, ''Edvard E. Neovius''s Star Map and Message to the Martians'', Culture and Cosmos 29 (https://www.cultureandcosmos.org/pdfs/29/29-23_Hietala_Neovius_Map_Message.pdf),
+      footnote 20'
+    result: unconfirmed
+- id: f-chk-neovius-greatest-task-1876-4
+  claim_en: 'Source check of f-hm2-neovius-book-content: what the article attributes to ''neovius-greatest-task-1876'' is
+    supported as read (only a catalogue or metadata record reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm2-neovius-book-content: то, что статья приписывает «neovius-greatest-task-1876», подтверждается
+    источником (прочитано 2026-12-11: найдена только запись каталога или метаданные).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: The Greatest Task of Our Time (Swedish: Vår tids största uppgift). One attribution of the article, checked
+    against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: The Greatest Task of Our Time (Swedish: Vår tids största uppgift). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: neovius-greatest-task-1876
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:37
+    quote: stated the necessity of establishing contact with
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, neovius-greatest-task-1876 #4), verdict supported. Difference: Second-hand (about the book, not
+      the book). Hietala also confirms the lamps/batteries plan and a signal language (pp.362-364). SLS: ''ett logiskt uppbyggt
+      universellt teckensystem'' (a logically built universal sign system), which also matches the article''s ''special language
+      based on mathematical logic'' (attributed there to Lev Gindilis, not checked). Verifier: pass — Quote verbatim (Hietala
+      p.361). Supported.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Neovius''s pamphlet ... begins with the idea that each era has its own task. The greatest task of our
+      time is to communicate with other inhabited worlds." — Hietala, ''Edvard E. Neovius''s Star Map and Message to the Martians'',
+      Culture and Cosmos 29 (https://www.cultureandcosmos.org/pdfs/29/29-23_Hietala_Neovius_Map_Message.pdf), p.361'
+    result: consistent
+- id: f-chk-neovius-greatest-task-1876-5
+  claim_en: 'Source check of f-hm2-neovius-translations: what the article attributes to ''neovius-greatest-task-1876'' is
+    supported as read (only a catalogue or metadata record reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm2-neovius-translations: то, что статья приписывает «neovius-greatest-task-1876», подтверждается
+    источником (прочитано 2026-12-11: найдена только запись каталога или метаданные).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: The Greatest Task of Our Time (Swedish: Vår tids största uppgift). One attribution of the article, checked
+    against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: The Greatest Task of Our Time (Swedish: Vår tids största uppgift). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: neovius-greatest-task-1876
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:37
+    quote: The book attracted significant attention and was translated into German, Russian, and French.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, neovius-greatest-task-1876 #5), verdict supported. Difference: Hietala says only that the second
+      edition ''was also translated into French and Russian'' (no German). SLS includes German. Both are secondary descriptions.
+      Verifier: pass — SLS archive page re-fetched; "översattes till ryska, franska och tyska" is verbatim. Supported (second-hand).
+      Hietala lists only French and Russian, which the reader noted.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"hans skrift diskuterades och översattes till ryska, franska och tyska" — SLS blog ''På bibliotekets
+      hyllor: Vår tids största uppgift'', 22 Apr 2016, via web.archive.org snapshot 20200902172343 of https://www.sls.fi/sv/blogg/pa-bibliotekets-hyllor-var-tids-storsta-uppgift'
+    result: consistent
+- id: f-chk-wiki-meti-1
+  claim_en: 'Source check of f-hm2-precursor-not-contact: what the article attributes to ''wiki-meti'' is not found in the
+    part of the source that was read as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm2-precursor-not-contact: то, что статья приписывает «wiki-meti», не найдено в прочитанной
+    части источника (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Messaging Extraterrestrial Intelligence (Wikipedia, as linked). One attribution of the article, checked
+    against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Messaging Extraterrestrial Intelligence (Wikipedia, as linked). Одна атрибуция статьи, сверенная с
+    текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-meti
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:13
+    quote: Although the experiment did not aim to communicate with extraterrestrial civilizations
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-19, wiki-meti #1), verdict not-in-text-read. Difference: Full page read. It lists the 1962 ''Morse
+      Message'' but gives no statement about its aim or about being a precursor. The matching sentence is in the ru page ''Послание
+      «Мир», «Ленин», «СССР»'' (''Хотя в ходе эксперимента не ставилось задачи передачи сообщения внеземным цивилизациям,
+      этот сигнал рассматривается как предшественник межзвёздных радиосообщений''). Wrong page linked for this sentence. Verifier:
+      pass — en METI page lists ''The Morse Message (1962)'' as a list item only; ''precursor'' does not occur. The sentence
+      is in the ru message page (both quotes verified verbatim). not-in-text-read is justified.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'no matching passage; read: https://en.wikipedia.org/wiki/Messaging_Extraterrestrial_Intelligence, whole
+      page (searched ''precursor'', ''Morse'', ''1962'', ''Lenin'')'
+    result: unconfirmed
