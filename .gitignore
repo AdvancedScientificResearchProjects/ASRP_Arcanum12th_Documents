@@ -1,3 +1,7 @@
 # macOS / editor noise
 .DS_Store
 *.swp
+
+# Python
+__pycache__/
+.pytest_cache/
