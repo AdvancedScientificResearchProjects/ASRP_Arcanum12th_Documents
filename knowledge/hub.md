@@ -1,6 +1,8 @@
 # Hub map — arcanum12th-documents
 # Карта хаба — arcanum12th-documents
 
+> Numbers on this page are as of 2026-12-09, before the source-opening runs of 2026-12-11 (findings were 2235, now more). Current counts: the generated blocks in [`README.md`](README.md) and [`../README.md`](../README.md); views of the corner: [`views/`](views/README.md). Topics here are the knowledge records' `topic`; the hub's shelves are set in [`../topics/topics.yaml`](../topics/topics.yaml) and differ for some texts (listed in [`../topics/README.md`](../topics/README.md)).
+
 What this body of 68 school documents says as a whole, what it rests on, and how it meets ASRP research. The claims
 live in `claims.yaml` (48 claims, 295 members); every number below is computed from the files of this corner
 (`documents/`, `findings/`, `sources.yaml`, `documents/*/metadata.yaml`) on 2026-12-09. Claims were written by one agent run (`agent:opus:run-arcanum12th-documents-0701`) and checked by a second one
