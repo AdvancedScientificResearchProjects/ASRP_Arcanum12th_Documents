@@ -65,13 +65,14 @@ class Figure:
     def __init__(self, title, subtitle_lines, desc, lang, height, width=WIDTH):
         self.w, self.h, self.title, self.desc, self.lang = width, height, title, desc, lang
         self.parts, self.boxes = [], []
+        self.min_font = getattr(self, "min_font", MIN_FONT)
         self.text(MARGIN, 52, title, 30, True, maxw=width - 2 * MARGIN)
         for i, line in enumerate(subtitle_lines):
             self.text(MARGIN, 82 + i * 22, line, 16, fill="muted", maxw=width - 2 * MARGIN)
 
     def text(self, x, y, s, size=16, bold=False, fill="ink", anchor="start", maxw=None):
-        if size < MIN_FONT:
-            raise SystemExit(f"svg font below {MIN_FONT}px: {s!r}")
+        if size < self.min_font:
+            raise SystemExit(f"svg font below {self.min_font}px: {s!r}")
         w = text_width(s, size, bold)
         if maxw is not None and w > maxw:
             raise SystemExit(f"svg text does not fit ({w:.0f} > {maxw:.0f}px): {s!r}")
@@ -108,6 +109,44 @@ class Figure:
                 f'<title id="t">{escape(self.title)}</title><desc id="d">{escape(self.desc)}</desc>\n'
                 f'<rect width="{self.w}" height="{self.h}" fill="{PALETTE["bg"]}"/>\n'
                 + "\n".join(self.parts) + "\n</svg>\n")
+
+
+# ------------------------------------------------------------------ phone canvas
+
+PHONE_WIDTH = 480      # the portrait twin's canvas; shown about 358-390 px wide on a phone
+PHONE_MARGIN = 24
+PHONE_MIN_FONT = 15    # 15 units at 480 wide is 12.2 px at 390 px and 11.2 px in a 358 px column
+
+
+class PhoneFigure(Figure):
+    """The same canvas drawn for a narrow screen: 480 wide, 24 px margins, the title and subtitle wrapped onto as many
+    lines as they need, text never below PHONE_MIN_FONT. The height is set at the end (fit()), once the layout below
+    the heading is known; text that would fall outside the final frame aborts the build, as on the desktop canvas."""
+
+    TITLE, SUB = 24, 15
+
+    def __init__(self, title, subtitles, desc, lang):
+        self.min_font = PHONE_MIN_FONT
+        self.w, self.h, self.title, self.desc, self.lang = PHONE_WIDTH, 10 ** 6, title, desc, lang
+        self.parts, self.boxes = [], []
+        inner = PHONE_WIDTH - 2 * PHONE_MARGIN
+        y = 40
+        for line in wrap(title, self.TITLE, inner, True):
+            self.text(PHONE_MARGIN, y, line, self.TITLE, True, maxw=inner)
+            y += 31
+        y += 2
+        for sub in subtitles:
+            for line in wrap(sub, self.SUB, inner):
+                self.text(PHONE_MARGIN, y, line, self.SUB, fill="muted", maxw=inner)
+                y += 21
+        self.top = y + 14
+
+    def fit(self, bottom, pad=20):
+        self.h = int(bottom + pad)
+        low = max((b[3] for b in self.boxes), default=0)
+        if low > self.h:
+            raise SystemExit(f"phone svg text below the frame ({low:.0f} > {self.h})")
+        return self
 
 
 def flow(title, subtitle, boxes, legend, note, width=1200):

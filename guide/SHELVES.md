@@ -6,7 +6,13 @@
 
 The 68 texts on 7 subject shelves. A text stands on one shelf; its folder stays in `documents/`. By year: [texts by year](CATALOG.md). The topic pages kept from before this guide: [topics/](../topics/README.md).
 
-![The shelf: every text of the hub as a book spine on its subject shelf. Spine height is the number of words; the left half is the Russian text, the right half the English text, a dashed outline means that language is missing.](../guide/figures/shelf.en.svg)
+<picture><source media="(max-width: 600px)" srcset="../guide/figures/phone/shelf-mobile.en.svg"><img src="../guide/figures/shelf.en.svg" alt="The shelf: every text of the hub as a book spine on its subject shelf. Spine height is the number of words; the left half is the Russian text, the right half the English text, a dashed outline means that language is missing."></picture>
+
+<details><summary>Figure description</summary>
+
+Every text of the hub drawn as a book spine on its subject shelf. Spine height is the number of words in the longer language version. The left half of a spine is the Russian text, the right half the English text; a filled half means the text exists in that language, a dashed outline means it does not.
+
+</details>
 
 | Shelf | Texts | RU and EN | Russian only | English only | What is on it |
 |---|---:|---:|---:|---:|---|

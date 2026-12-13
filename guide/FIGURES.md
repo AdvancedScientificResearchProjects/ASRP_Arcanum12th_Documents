@@ -16,8 +16,26 @@ pictures. Each figure is checked with the hierarchy's SVG instrument (`audit_svg
 | What the texts rest on | `guide/figures/evidence.en.svg · guide/figures/evidence.ru.svg` | `knowledge/findings/*.yaml` (tier, evidence level, record status), `knowledge/claims.yaml` |
 | Pictures of the articles (kept, unchanged) | `documents/*/images/*` | each picture's `metadata.yaml`; files that survived the export are `original.*` |
 
-![The shelf: every text of the hub as a book spine on its subject shelf. Spine height is the number of words; the left half is the Russian text, the right half the English text, a dashed outline means that language is missing.](../guide/figures/shelf.en.svg)
+<picture><source media="(max-width: 600px)" srcset="../guide/figures/phone/shelf-mobile.en.svg"><img src="../guide/figures/shelf.en.svg" alt="The shelf: every text of the hub as a book spine on its subject shelf. Spine height is the number of words; the left half is the Russian text, the right half the English text, a dashed outline means that language is missing."></picture>
 
-![When the texts were published: one square per text in its year of first publication, coloured by shelf, with a column for texts without a date.](../guide/figures/timeline.en.svg)
+<details><summary>Figure description</summary>
 
-![What the texts rest on: core findings by evidence level and shelf, and the claims about the whole corpus that are stated or open.](../guide/figures/evidence.en.svg)
+Every text of the hub drawn as a book spine on its subject shelf. Spine height is the number of words in the longer language version. The left half of a spine is the Russian text, the right half the English text; a filled half means the text exists in that language, a dashed outline means it does not.
+
+</details>
+
+<picture><source media="(max-width: 600px)" srcset="../guide/figures/phone/timeline-mobile.en.svg"><img src="../guide/figures/timeline.en.svg" alt="When the texts were published: one square per text in its year of first publication, coloured by shelf, with a column for texts without a date."></picture>
+
+<details><summary>Figure description</summary>
+
+One square per text in the year the school's site first published it (2020 to 2026), plus a column for texts with no date. Colour shows the shelf; the legend names each shelf with its count.
+
+</details>
+
+<picture><source media="(max-width: 600px)" srcset="../guide/figures/phone/evidence-mobile.en.svg"><img src="../guide/figures/evidence.en.svg" alt="What the texts rest on: core findings by evidence level and shelf, and the claims about the whole corpus that are stated or open."></picture>
+
+<details><summary>Figure description</summary>
+
+Evidence levels E0 to E4 of the 618 core findings, per shelf. Bars share one scale; empty levels are printed as 0. Below: the 51 claims about the whole corpus, stated or open.
+
+</details>
