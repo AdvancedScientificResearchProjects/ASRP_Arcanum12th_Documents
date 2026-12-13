@@ -1,0 +1,31 @@
+<!-- Создано скриптом `tools/showcase/build_pages.py` из файлов этого репозитория. Не править руками: менять скрипт или его входные данные и запускать заново. Источник: metadata.yaml папки текста и запись уголка знаний. -->
+
+# Как стать успешным человеком или что я делаю не так
+
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Воспоминания и размышления](../shelves/memoir-and-reflections.ru.md) · [English](../../documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/README.md) | Русский
+>
+> **Запись уголка знаний:** [how-to-become-a-successful-person-or-what-am-i-doing-wrong.yaml](../../knowledge/documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong.yaml) · [находок: 47](../../knowledge/findings/how-to-become-a-successful-person-or-what-am-i-doing-wrong.yaml), основных: 8, ни одна не выше E0.
+> **Тезис, как он записан** (что говорит текст, а не верно ли это): Успех относителен к «Касте» в теории Магии автора: удовлетворение приходит только от развития качеств своей Касты (Работник, Торговец, Воин), а человек, не знающий свою Касту, может узнать её у мага или на курсах автора.
+
+Успешность человека понятие относительное, когда люди задаются вопросом, как стать успешным, чаще всего, они говорят о деньгах.
+
+| Поле | Значение |
+|---|---|
+| Полка | [Воспоминания и размышления](../shelves/memoir-and-reflections.ru.md) |
+| Вид текста | практическое руководство |
+| Тип в выгрузке сайта | `article` |
+| Опубликован | 2020-11-03 |
+| Языки | русский и английский |
+| Изображения | записей: 17, файлов в хабе: 17, утеряно в источнике: 0 |
+| Слов в тексте | 5 160 |
+
+## Читать
+
+- [Текст на русском](../../documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.ru.md)
+- [Текст на английском](../../documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.en.md)
+- [Обе версии на одной странице](../../documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/index.md)
+
+## Файлы
+
+- [Запись из выгрузки сайта](../../documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/metadata.yaml)
+- [Изображения](../../documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/images/)
