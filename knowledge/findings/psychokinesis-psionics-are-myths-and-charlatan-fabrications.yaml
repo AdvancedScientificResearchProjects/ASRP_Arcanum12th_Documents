@@ -235,6 +235,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): gurwitsch-mitogenetic-radiation — partly, see f-chk-gurwitsch-mitogenetic-radiation-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1514,6 +1515,50 @@ findings:
   check:
     external_value: '"Mitogenetic radiation should belong to UV range (190–240 nm)." — Volodyaev & Beloussov 2015, section
       on UPE vs mitogenetic radiation (PMC4561347)'
+    result: unconfirmed
+- id: f-chk-gurwitsch-mitogenetic-radiation-3
+  claim_en: 'Source check of f-pk-biofield-morphogenesis: what the article attributes to ''gurwitsch-mitogenetic-radiation''
+    is only partly supported as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-pk-biofield-morphogenesis: то, что статья приписывает «gurwitsch-mitogenetic-radiation»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Mitogenetic (mitogenic) radiation, discovered 1923 by A. G. Gurwitsch. One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Mitogenetic (mitogenic) radiation, discovered 1923 by A. G. Gurwitsch. Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: elibrary-holographic-induction-morphogenesis
+    locator: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:21
+    quote: which governs ordered high-molecular non-equilibrium complexes during
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-08, gurwitsch-mitogenetic-radiation #3), verdict partly. Difference: Presented as fact; the review
+      documents a long controversy, and notes the view that ultraweak photon emission is a side effect of oxidative processes
+      with no biological role. A ''biological field'' reading is one interpretation (Gurwitsch''s morphogenetic field theory),
+      not an established result. Verifier: pass — Review documents controversy and the "side effect ... no biological roles"
+      view; ASRP line 21 asserts a biological field as fact.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"the 90 years long controversial history of the so-called ''mitogenetic radiation''" — Volodyaev & Beloussov
+      2015, abstract'
     result: unconfirmed
 - id: f-chk-gurwitsch-mitogenetic-radiation-4
   claim_en: 'Source check of f-pk-first-publications-dates: what the article attributes to ''gurwitsch-mitogenetic-radiation''

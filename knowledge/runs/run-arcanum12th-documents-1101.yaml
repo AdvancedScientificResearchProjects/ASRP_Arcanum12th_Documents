@@ -150,14 +150,16 @@ counts:
   verdict_contradicted: 12
   verdict_not_in_text_read: 32
   verdict_not_checkable: 345
-  claim_check_findings: 269
-  findings_noted: 591
+  claim_check_findings: 276
+  findings_noted: 597
   placed_doc_line: 55
   placed_doc_line_1: 1
   placed_doc_line_2: 19
+  placed_hand_placed: 5
+  placed_minimal_finding: 2
   placed_named: 493
   placed_same_as_previous: 4
-  placed_unplaced: 32
+  placed_unplaced: 25
   placed_yaml_line: 26
   metadata_notes_open: 178
 notes: 'First opening of the corner''s sources (202 sources in batches src-01..src-21). Each reader recorded what was opened
@@ -167,10 +169,13 @@ notes: 'First opening of the corner''s sources (202 sources in batches src-01..s
   in run/deep/integrate/school/out/open.yaml), even when the verifier proposed another verdict: the reader''s quote and difference
   note were not re-written for them. Placement: a passed check with a verdict other than not-checkable becomes a claim-check
   finding next to the checked finding; every checked finding gets a short note. check.result has no ''partly'' value, so partly
-  is stored as result unconfirmed and named in the claim. Readers'' metadata corrections were not ruled on by the verifiers
-  and were not applied to bibliographic fields; they stay open. Pages were read through a fetch tool that returns summaries
-  with quotes, not raw HTML. Open: agent-engine-docs#4 (partly, fail, verifier proposes supported); arecibo-message-1974#2
-  (supported, fail, verifier proposes supported); arecibo-message-1974#3 (supported, fail, verifier proposes supported); arecibo-message-wikipedia#3
+  is stored as result unconfirmed and named in the claim (current stored convention, ADR-0008 A13: all such records migrate
+  together later). Seven passed partly attributions were first left unplaced; on 2026-12-13 (partly-16) 5 were attached by
+  hand to findings that quote the cited line under another source id, and 2 got a minimal finding (raw, stated, semantic check
+  pending) because no finding quoted the line. Readers'' metadata corrections were not ruled on by the verifiers and were
+  not applied to bibliographic fields; they stay open. Pages were read through a fetch tool that returns summaries with quotes,
+  not raw HTML. Open: agent-engine-docs#4 (partly, fail, verifier proposes supported); arecibo-message-1974#2 (supported,
+  fail, verifier proposes supported); arecibo-message-1974#3 (supported, fail, verifier proposes supported); arecibo-message-wikipedia#3
   (contradicted, fail, verifier proposes not-in-text-read); author-earth-consciousness-articles#2 (not-in-text-read, fail,
   verifier proposes not-in-text-read); bratsberg-rogeberg-flynn-reversal#2 (contradicted, fail, verifier proposes partly);
   docling#2 (supported, fail, verifier proposes partly); docling#5 (partly, fail, verifier proposes supported); docling#6
@@ -201,37 +206,35 @@ notes: 'First opening of the corner''s sources (202 sources in batches src-01..s
   (not-checkable, fail, verifier proposes not-in-text-read); woodley-2013-victorians#3 (not-checkable, fail, verifier proposes
   partly); woodley-2013-victorians#4 (not-checkable, fail, verifier proposes partly); wp-area-51#4 (contradicted, fail, verifier
   proposes partly). Unplaced (no finding found for the attribution''s location; kept in the source appraisal only): adk-agent-patterns-medium#4
-  (not-checkable); arecibo-message-wikipedia#2 (not-in-text-read); asrp-docling-pipeline#1 (not-checkable); dod-uaptf-statement-2020#3
-  (partly); ethw-tron-milestone#2 (supported); gilletti-2006#3 (supported); gurwitsch-mitogenetic-radiation#3 (partly); intel-seapi-github#4
-  (partly); intel-seapi-github#5 (partly); intel-seapi-github#6 (supported); jambonz-docs#1 (supported); jambonz-platform#1
+  (not-checkable); arecibo-message-wikipedia#2 (not-in-text-read); asrp-docling-pipeline#1 (not-checkable); ethw-tron-milestone#2
+  (supported); gilletti-2006#3 (supported); intel-seapi-github#6 (supported); jambonz-docs#1 (supported); jambonz-platform#1
   (not-checkable); kaznacheev-mikhailova-1981#1 (not-checkable); krasnogorskaya-em-fields-biosphere#1 (not-checkable); lenton-latour-2018-gaia-2#7
   (supported); lmstudio-docs#1 (supported); lmstudio-docs#2 (supported); lynn-iq-decline#3 (not-checkable); magic-teacher-mage#1
-  (not-checkable); monoist-itmedia-tron-reports#4 (partly); perov-rabbit-experiments-1965-67#2 (not-checkable); production-platform#1
-  (not-checkable); reimann-2017#2 (partly); reimann-2017#3 (supported); science-literature-implicit#1 (not-checkable); the-tradition-unnamed#3
-  (not-checkable); ubin-t2as-page#2 (partly); vigay-crabwood-decoding#4 (not-checkable); vinokurov-gurtovoi-psychotronic-war#2
-  (not-checkable); watson-supernature#3 (not-checkable); western-magic-tradition#1 (not-checkable); western-magic-tradition#3
-  (not-checkable). Readers'' metadata notes (kind, year, venue, authors, URL moves) not applied, 178 sources; the text of
-  each note is in run/deep/readings/src-NN.yaml under metadata_corrections: a2a-protocol, adk-agent-patterns-medium, adk-callbacks-docs,
-  agent-engine-docs, amulets-literature-implicit, app-x-reviews, arcanum12th-platform, arecibo-message-1974, arecibo-message-wikipedia,
-  art-of-dreaming-course-covid, asrp-adk-prototype, asrp-adrenochrome-article, asrp-biomed-experiments, asrp-client-engagement,
-  asrp-courses-seven-bodies, asrp-docling-pipeline, asrp-science-journal, author-build-experience, author-earth-consciousness-articles,
-  author-experience, author-experience-warrior-path, author-flame-video, author-observations, author-personal-experience,
-  author-pineal-study-unnamed, automotiveworld-thor, bacci-sessions, banchenko-adrenochrome, banchenko-assembly-point, banchenko-caste-articles,
-  banchenko-esp-seminar-videos, banchenko-facebook-series, banchenko-gaia-articles, banchenko-magic-teaching-implicit, banchenko-medium-assemblage-point,
-  banchenko-medium-spell, bezrukov-interview, blackberry-investor-press, brain-science-literature-implicit, bratsberg-rogeberg-flynn-reversal,
-  campbell-wu-2018, castaneda-books, castaneda-eagles-gift, castaneda-power-of-silence, castaneda-tradition, castaneda-works-asmpt,
-  castaneda-works-cocoon, chakra-assembly-point-tradition, chakra-tradition, chilbolton-crop-circle-2001, cia-reading-room-stargate,
-  class-teacher, coherent-em-and-water, copyrus-deposit-certificate, course-art-of-dreaming-first-gate, crop-circle-literature-implicit,
-  crystal-chakra-literature-implicit, docling, dod-uaptf-statement-2020, dubna-element-115-2003-2004, eisenbud-1985-review,
-  ethw-tron-milestone, evp-enthusiast-literature-implicit, fbi-vault-tesla, films-illustrations, foreign-military-review-1984-8,
-  frohlich-coherence-line, gilletti-2006, gurwitsch-mitogenetic-radiation, hammerschlag-2015-biofield-physiology, hm10-series-part-one,
-  intel-seapi-github, investing-blackberry-qnx-nvidia, isee-assembly-point-article, isee-chakra-tradition, isee-literature-implicit,
-  jambonz-docs, jambonz-platform, kaznacheev-mikhailova-1981, kaznacheev-mikhailova-1981-dreams-bio, klushantsev-mars-1968,
-  kox-2014-pnas, kozyrev-time-work, kp-2005-tractor-plant-ufo, krasnogorskaya-em-fields-biosphere, kuosmanen-2023, lai-2012-eeg-energy-crystal,
-  lazar-account, lazar-account-earlier-part, lazar-claims-interviews-hm7, lehti-neovius-acta-astronautica, lenta-2013-30-billion,
-  lenton-2018-selection-for-gaia, lenton-latour-2018-gaia-2, lib-chakra-tradition, literature-implicit-hm9, llm-providers,
-  lmstudio-docs, lmstudio-github, luke-pineal-fluoride, lynn-iq-decline, magic-teacher-mage, magic-theory-asrp, magic-tradition,
-  magic-tradition-totem, magical-tradition-hod-reincarnation, magical-tradition-system, magtech-gordon-physical-fields-video,
+  (not-checkable); perov-rabbit-experiments-1965-67#2 (not-checkable); production-platform#1 (not-checkable); reimann-2017#3
+  (supported); science-literature-implicit#1 (not-checkable); the-tradition-unnamed#3 (not-checkable); vigay-crabwood-decoding#4
+  (not-checkable); vinokurov-gurtovoi-psychotronic-war#2 (not-checkable); watson-supernature#3 (not-checkable); western-magic-tradition#1
+  (not-checkable); western-magic-tradition#3 (not-checkable). Readers'' metadata notes (kind, year, venue, authors, URL moves)
+  not applied, 178 sources; the text of each note is in run/deep/readings/src-NN.yaml under metadata_corrections: a2a-protocol,
+  adk-agent-patterns-medium, adk-callbacks-docs, agent-engine-docs, amulets-literature-implicit, app-x-reviews, arcanum12th-platform,
+  arecibo-message-1974, arecibo-message-wikipedia, art-of-dreaming-course-covid, asrp-adk-prototype, asrp-adrenochrome-article,
+  asrp-biomed-experiments, asrp-client-engagement, asrp-courses-seven-bodies, asrp-docling-pipeline, asrp-science-journal,
+  author-build-experience, author-earth-consciousness-articles, author-experience, author-experience-warrior-path, author-flame-video,
+  author-observations, author-personal-experience, author-pineal-study-unnamed, automotiveworld-thor, bacci-sessions, banchenko-adrenochrome,
+  banchenko-assembly-point, banchenko-caste-articles, banchenko-esp-seminar-videos, banchenko-facebook-series, banchenko-gaia-articles,
+  banchenko-magic-teaching-implicit, banchenko-medium-assemblage-point, banchenko-medium-spell, bezrukov-interview, blackberry-investor-press,
+  brain-science-literature-implicit, bratsberg-rogeberg-flynn-reversal, campbell-wu-2018, castaneda-books, castaneda-eagles-gift,
+  castaneda-power-of-silence, castaneda-tradition, castaneda-works-asmpt, castaneda-works-cocoon, chakra-assembly-point-tradition,
+  chakra-tradition, chilbolton-crop-circle-2001, cia-reading-room-stargate, class-teacher, coherent-em-and-water, copyrus-deposit-certificate,
+  course-art-of-dreaming-first-gate, crop-circle-literature-implicit, crystal-chakra-literature-implicit, docling, dod-uaptf-statement-2020,
+  dubna-element-115-2003-2004, eisenbud-1985-review, ethw-tron-milestone, evp-enthusiast-literature-implicit, fbi-vault-tesla,
+  films-illustrations, foreign-military-review-1984-8, frohlich-coherence-line, gilletti-2006, gurwitsch-mitogenetic-radiation,
+  hammerschlag-2015-biofield-physiology, hm10-series-part-one, intel-seapi-github, investing-blackberry-qnx-nvidia, isee-assembly-point-article,
+  isee-chakra-tradition, isee-literature-implicit, jambonz-docs, jambonz-platform, kaznacheev-mikhailova-1981, kaznacheev-mikhailova-1981-dreams-bio,
+  klushantsev-mars-1968, kox-2014-pnas, kozyrev-time-work, kp-2005-tractor-plant-ufo, krasnogorskaya-em-fields-biosphere,
+  kuosmanen-2023, lai-2012-eeg-energy-crystal, lazar-account, lazar-account-earlier-part, lazar-claims-interviews-hm7, lehti-neovius-acta-astronautica,
+  lenta-2013-30-billion, lenton-2018-selection-for-gaia, lenton-latour-2018-gaia-2, lib-chakra-tradition, literature-implicit-hm9,
+  llm-providers, lmstudio-docs, lmstudio-github, luke-pineal-fluoride, lynn-iq-decline, magic-teacher-mage, magic-theory-asrp,
+  magic-tradition, magic-tradition-totem, magical-tradition-hod-reincarnation, magical-tradition-system, magtech-gordon-physical-fields-video,
   magtech-magic-tradition-implicit, magtech-smirnov-videos, magtech-smirnov-wiki, mcp-standard, monoist-itmedia-tron-reports,
   morphogenetic-fields, moscovium-naming-2015, muzik-2018-neuroimage, navair-ufo-videos, neovius-greatest-task-1876, npm-pypi-named,
   nvidia-blog, nvidia-nsight-named, nyt-1979-cia-ufo-papers, ojp-ncj-144859-psychics-police, perov-rabbit-experiments-1965-67,

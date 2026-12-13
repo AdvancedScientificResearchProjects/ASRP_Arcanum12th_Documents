@@ -83,6 +83,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): reimann-2017 — partly, see f-chk-reimann-2017-2.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -3125,6 +3126,50 @@ findings:
   check:
     external_value: 'quote withheld (health details of a historical person); locator: Reimann 2017, Introduction (digital
       reconstruction paragraph); Methods ''Each microcircuit contains ~31,000 neurons and ~8 million connections'''
+    result: unconfirmed
+- id: f-chk-reimann-2017-2
+  claim_en: 'Source check of f-lucid-dim-bluebrain-number-mismatch: what the article attributes to ''reimann-2017'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-lucid-dim-bluebrain-number-mismatch: то, что статья приписывает «reimann-2017», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Cliques of Neurons Bound into Cavities Provide a Missing Link between Structure and Function. One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Cliques of Neurons Bound into Cavities Provide a Missing Link between Structure and Function. Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: reimann-2017
+    locator: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:1
+    quote: The model includes 31 thousand neurons and over 37 million connections between them
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-15, reimann-2017 #2), verdict partly. Difference: 31 thousand neurons matches; the paper''s connection
+      count is ~8 million (graph edges). ''37 million'' is not in this paper (it is a synapse count from the earlier model
+      paper; not opened by me). The article itself uses both 37 million and 8 million. Verifier: pass — Quote verbatim; ''37
+      million'' absent from the paper text I opened.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"~8 million connections (edges) between ~31,000 neurons (vertices)" — Reimann 2017, Introduction'
     result: unconfirmed
 - id: f-chk-reimann-2017-4
   claim_en: 'Source check of f-lucid-dim-dimension-is-math-term: what the article attributes to ''reimann-2017'' is only partly
