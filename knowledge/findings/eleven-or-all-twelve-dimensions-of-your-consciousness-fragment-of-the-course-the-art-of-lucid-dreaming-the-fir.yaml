@@ -2954,7 +2954,8 @@ findings:
   check:
     external_value: '"Blood-brain barrier is virtually impermeable to Catecholamines— adrenaline, noradrenaline, and dopamine."
       — corner copy of adrenochrome article, content.en.md:89'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-luke-pineal-fluoride-1
   claim_en: 'Source check of f-lucid-dim-fluoride-accumulates-pineal: what the article attributes to ''luke-pineal-fluoride''
     is supported as read (abstract or summary reached, not the full text, 2026-12-11).'
@@ -3126,7 +3127,8 @@ findings:
   check:
     external_value: 'quote withheld (health details of a historical person); locator: Reimann 2017, Introduction (digital
       reconstruction paragraph); Methods ''Each microcircuit contains ~31,000 neurons and ~8 million connections'''
-    result: unconfirmed
+    result: partly
+    difference: [number, wrong-work]
 - id: f-chk-reimann-2017-2
   claim_en: 'Source check of f-lucid-dim-bluebrain-number-mismatch: what the article attributes to ''reimann-2017'' is only
     partly supported as read (full text reached, 2026-12-11).'
@@ -3170,7 +3172,8 @@ findings:
   origin: agent:2026-12-11:run-arcanum12th-documents-1101
   check:
     external_value: '"~8 million connections (edges) between ~31,000 neurons (vertices)" — Reimann 2017, Introduction'
-    result: unconfirmed
+    result: partly
+    difference: [number]
 - id: f-chk-reimann-2017-4
   claim_en: 'Source check of f-lucid-dim-dimension-is-math-term: what the article attributes to ''reimann-2017'' is only partly
     supported as read (full text reached, 2026-12-11).'
@@ -3217,7 +3220,8 @@ findings:
     external_value: '"We define the dimension of σ (denoted dim(σ)) to be the cardinality of the set σ minus one." — Reimann
       2017, Methods, simplicial complexes. Also Results 2.1: ''the reconstructions consistently contained directed simplices
       of dimensions up to 6 or 7'''
-    result: unconfirmed
+    result: partly
+    difference: [number, scope]
 - id: f-chk-reimann-2017-6
   claim_en: 'Source check of f-lucid-dim-dimension-is-math-term, f-lucid-dim-model-not-real-brain: what the article attributes
     to ''reimann-2017'' is supported as read (full text reached, 2026-12-11).'
@@ -3356,7 +3360,8 @@ findings:
     external_value: '"Endogenous DMT, a psychedelic compound, is naturally produced in mammals, with evidence showing its
       synthesis and presence in brain and body tissues, though its exact roles and origins remain debated." — en.wikipedia.org/wiki/Dimethyltryptamine,
       lead and Pharmacology/Endogenous sections'
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope]
 - id: f-chk-wikipedia-links-11
   claim_en: 'Source check of f-lucid-dim-dmt-history: what the article attributes to ''wikipedia-links'' is only partly supported
     as read (full text reached, 2026-12-11).'
@@ -3403,7 +3408,8 @@ findings:
   check:
     external_value: '"DMT was first synthesized in 1931 by Canadian chemist Richard Manske." — en.wikipedia.org/wiki/Dimethyltryptamine,
       section History; en.wikipedia.org/wiki/Stephen_Szára'
-    result: unconfirmed
+    result: partly
+    difference: [missing-caveat, scope]
 - id: f-chk-wikipedia-links-3
   claim_en: 'Source check of f-lucid-dim-vaccines-thiomersal: what the article attributes to ''wikipedia-links'' is contradicted
     as read (full text reached, 2026-12-11).'
@@ -3638,7 +3644,8 @@ findings:
   check:
     external_value: '"Spirulina was a food source for the Aztecs and other Mesoamericans until the 16th century" — en.wikipedia.org/wiki/Spirulina_(dietary_supplement),
       section Historical use'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-wikipedia-links-8
   claim_en: 'Source check of f-lucid-dim-chizhevsky-aeroionizer: what the article attributes to ''wikipedia-links'' is only
     partly supported as read (full text reached, 2026-12-11).'
@@ -3684,7 +3691,8 @@ findings:
     external_value: '"founded "heliobiology" (study of the Sun''s effect on biology) and "aero-ionization" (study of effect
       of ionization of air on biological entities)" — en.wikipedia.org/wiki/Alexander_Chizhevsky, lead paragraph; section
       on 1931'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-wikipedia-links-9
   claim_en: 'Source check of f-lucid-dim-light-interrupts-melatonin: what the article attributes to ''wikipedia-links'' is
     only partly supported as read (full text reached, 2026-12-11).'
@@ -3730,4 +3738,5 @@ findings:
   check:
     external_value: '"In vertebrates, circulating melatonin is primary secreted from the pineal gland in response to darkness."
       — en.wikipedia.org/wiki/Melatonin, lead paragraph and Biological activity'
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope]

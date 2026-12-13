@@ -2139,7 +2139,8 @@ findings:
   check:
     external_value: '"At least 16GB of RAM is recommended. GPU: at least 4GB of dedicated VRAM is recommended." — https://lmstudio.ai/docs/app/system-requirements,
       Windows section; macOS: "Chip: Apple Silicon (M1/M2/M3/M4). macOS 14.0 or newer is required. 16GB+ RAM recommended."'
-    result: unconfirmed
+    result: partly
+    difference: [number, scope]
 - id: f-chk-lmstudio-docs-11
   claim_en: 'Source check of f-lms-offline-by-default: what the article attributes to ''lmstudio-docs'' is only partly supported
     as read (full text reached, 2026-12-11).'
@@ -2182,7 +2183,8 @@ findings:
   origin: agent:2026-12-11:run-arcanum12th-documents-1101
   check:
     external_value: '"Nothing you enter into LM Studio when chatting with LLMs leaves your device." — https://lmstudio.ai/docs/app/offline'
-    result: unconfirmed
+    result: partly
+    difference: [strength, missing-caveat]
 - id: f-chk-lmstudio-docs-12
   claim_en: 'Source check of f-lms-licence-free: what the article attributes to ''lmstudio-docs'' is only partly supported
     as read (full text reached, 2026-12-11).'
@@ -2224,7 +2226,8 @@ findings:
   origin: agent:2026-12-11:run-arcanum12th-documents-1101
   check:
     external_value: '"Starting today, LM Studio is free to use both at home and at work." — https://lmstudio.ai/blog/free-for-work'
-    result: unconfirmed
+    result: partly
+    difference: [strength, missing-caveat]
 - id: f-chk-lmstudio-docs-13
   claim_en: 'Source check of f-lms-enterprise-plans: what the article attributes to ''lmstudio-docs'' is only partly supported
     as read (full text reached, 2026-12-11).'
@@ -2268,7 +2271,8 @@ findings:
   check:
     external_value: '"Connect your team with single sign-on (SSO)." — https://lmstudio.ai/enterprise (also: "You don''t need
       to talk to us, create a Team organization now")'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-lmstudio-docs-9
   claim_en: 'Source check of f-lms-capability-list: what the article attributes to ''lmstudio-docs'' is supported as read
     (full text reached, 2026-12-11).'

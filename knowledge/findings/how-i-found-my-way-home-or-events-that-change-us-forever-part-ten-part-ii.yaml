@@ -1174,7 +1174,8 @@ findings:
   check:
     external_value: '"Citizens Against UFO Secrecy (CAUS) was a non-profit organization formed in 1977 to advocate for the
       release of information, through the use of the Freedom of Information Act (FOIA), regarding UFOs" — Agenda section'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-wikipedia-caus-10
   claim_en: 'Source check of f-hm10b-caus-inactive: what the article attributes to ''wikipedia-caus'' is only partly supported
     as read (full text reached, 2026-12-11).'
@@ -1218,7 +1219,8 @@ findings:
   check:
     external_value: '"As of 2023 CAUS is listed as an inactive organization, with its non-profit status revoked." — last paragraph
       of Activities section'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-wikipedia-caus-2
   claim_en: 'Source check of f-hm10b-caus-formation-conflict: what the article attributes to ''wikipedia-caus'' is only partly
     supported as read (full text reached, 2026-12-11).'
@@ -1263,7 +1265,8 @@ findings:
   check:
     external_value: '"One year later Gersten brought a suit against the US National Security Agency (NSA) through CAUS." —
       Activities section'
-    result: unconfirmed
+    result: partly
+    difference: [number]
 - id: f-chk-wikipedia-caus-3
   claim_en: 'Source check of f-hm10b-caus-principles: what the article attributes to ''wikipedia-caus'' is supported as read
     (full text reached, 2026-12-11).'
@@ -1355,7 +1358,8 @@ findings:
   check:
     external_value: '"CAUS believes that this planet, and the people on it, are interacting and in contact with a non-human
       form of intelligence" — Agenda section'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-wikipedia-caus-5
   claim_en: 'Source check of f-hm10b-caus-cia-foia: what the article attributes to ''wikipedia-caus'' is only partly supported
     as read (full text reached, 2026-12-11).'
@@ -1402,7 +1406,8 @@ findings:
     external_value: '"Peter Gersten, former director of CAUS, is a criminal defense attorney who in 1977 brought suit against
       the Central Intelligence Agency (CIA) using FOIA. As a result, over nine hundred UFO documents were provided by the
       CIA in 1979." — Activities section'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-wikipedia-caus-6
   claim_en: 'Source check of f-hm10b-caus-nsa-case: what the article attributes to ''wikipedia-caus'' is only partly supported
     as read (full text reached, 2026-12-11).'
@@ -1446,7 +1451,8 @@ findings:
   check:
     external_value: '"On November 18, 1980, in response to an NSA affidavit, the judge denied release of the documents." —
       Activities section'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-wikipedia-caus-7
   claim_en: 'Source check of f-hm10b-nsa-testimony: what the article attributes to ''wikipedia-caus'' is not found in the
     part of the source that was read as read (full text reached, 2026-12-11).'
@@ -1663,7 +1669,8 @@ findings:
   check:
     external_value: '"Имело статус международной организации до 17 марта 2017 года, когда Регистрационная палата РФ аннулировала
       регистрационное удостоверение" — lead (ru page)'
-    result: unconfirmed
+    result: partly
+    difference: [missing-caveat]
 - id: f-chk-wikipedia-cosmopoisk-3
   claim_en: 'Source check of f-hm10b-cosmopoisk-activities: what the article attributes to ''wikipedia-cosmopoisk'' is supported
     as read (full text reached, 2026-12-11).'
@@ -1749,4 +1756,5 @@ findings:
   check:
     external_value: '"По словам членов «Космопоиска», они предвидели появление кругов и уже находились там для их изучения."
       — section Экспедиции (ru page)'
-    result: unconfirmed
+    result: partly
+    difference: [missing-caveat]

@@ -1266,7 +1266,8 @@ findings:
   origin: agent:2026-12-11:run-arcanum12th-documents-1101
   check:
     external_value: '"three small chairs that were part of the structure, as if they were molded in one form." — documents/...-part-seven/content.en.md:35'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-lazar-account-earlier-part-2
   claim_en: 'Source check of f-hm8-inference-vimana-research: what the article attributes to ''lazar-account-earlier-part''
     is only partly supported as read (full text reached, 2026-12-11).'
@@ -1309,7 +1310,8 @@ findings:
   origin: agent:2026-12-11:run-arcanum12th-documents-1101
   check:
     external_value: '"obtained through archaeological excavations" — documents/...-part-seven/content.en.md:23'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-translator-testimony-omega-disc-1
   claim_en: 'Source check of f-hm8-translator-testimony: what the article attributes to ''translator-testimony-omega-disc''
     is supported as read (full text reached, 2026-12-11).'
@@ -1403,4 +1405,5 @@ findings:
     external_value: '"После тщательного изучения документации в ЦАГИ «сверху» было спущено решение о постройке у нас полномасштабного
       пилотируемого образца для проверки на практике уникальных летных качеств боевого диска" — TechInsider article, same
       section (https://www.techinsider.ru/weapon/6257-nlo-sovetskoy-sborki-po-trofeynym-tekhnologiyam/)'
-    result: unconfirmed
+    result: partly
+    difference: [scope]

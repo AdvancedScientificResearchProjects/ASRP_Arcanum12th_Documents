@@ -2289,7 +2289,8 @@ findings:
   origin: agent:2026-12-11:run-arcanum12th-documents-1101
   check:
     external_value: '"reference parents and children through JSON pointers" — https://docling-project.github.io/docling/concepts/docling_document/'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-docling-12
   claim_en: 'Source check of f-docling-multimodal-limit: what the article attributes to ''docling'' is only partly supported
     as read (full text reached, 2026-12-11).'
@@ -2332,7 +2333,8 @@ findings:
   check:
     external_value: '"Audio support with Automatic Speech Recognition (ASR) models" — https://github.com/docling-project/docling
       README, Features'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-docling-13
   claim_en: 'Source check of f-docling-export-formats: what the article attributes to ''docling'' is only partly supported
     as read (full text reached, 2026-12-11).'
@@ -2374,7 +2376,8 @@ findings:
   check:
     external_value: '"Various export formats and options, including Markdown, HTML, WebVTT, DocLang, DocTags and lossless
       JSON" — https://github.com/docling-project/docling README, Features'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-docling-3
   claim_en: 'Source check of f-docling-graph-tree-representation: what the article attributes to ''docling'' is only partly
     supported as read (full text reached, 2026-12-11).'
@@ -2417,7 +2420,8 @@ findings:
   check:
     external_value: '"body : The root node of a tree-structure for the main document body" — https://docling-project.github.io/docling/concepts/docling_document/
       (content structure)'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-docling-4
   claim_en: 'Source check of f-docling-llm-interface: what the article attributes to ''docling'' is supported as read (full
     text reached, 2026-12-11).'
@@ -2502,7 +2506,8 @@ findings:
   origin: agent:2026-12-11:run-arcanum12th-documents-1101
   check:
     external_value: '"It is defined as a pydantic datatype, which can express several features common to documents" — https://docling-project.github.io/docling/concepts/docling_document/'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-docling-8
   claim_en: 'Source check of f-docling-paper-as-knowledge-graph: what the article attributes to ''docling'' is contradicted
     as read (full text reached, 2026-12-11).'

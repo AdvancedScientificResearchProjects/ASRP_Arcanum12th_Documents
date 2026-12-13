@@ -1772,7 +1772,8 @@ findings:
   origin: agent:2026-12-11:run-arcanum12th-documents-1101
   check:
     external_value: '"LYALL WATSON, PH.D. Los, Greece, 1971" — Introduction, end of preface, djvu text of the 1973 scan'
-    result: unconfirmed
+    result: partly
+    difference: [number]
 - id: f-chk-watson-supernature-2
   claim_en: 'Source check of f-dreams-bio-watson-supernature-publication: what the article attributes to ''watson-supernature''
     is contradicted as read (full text reached, 2026-12-11).'

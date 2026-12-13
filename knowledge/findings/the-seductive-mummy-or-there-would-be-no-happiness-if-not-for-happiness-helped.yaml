@@ -1730,7 +1730,8 @@ findings:
   check:
     external_value: '"возможности бесконтактной передачи информации о предшествующем обучении от умирающего организма к зарождающемуся"
       — eLibrary record, abstract (archived snapshot 2025-08-20)'
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope]
 - id: f-chk-sudakov-2012-noncontact-transmission-rats-2
   claim_en: 'Source check of f-mummy-sudakov-paper-journal: what the article attributes to ''sudakov-2012-noncontact-transmission-rats''
     is only partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
@@ -1773,7 +1774,8 @@ findings:
   origin: agent:2026-12-11:run-arcanum12th-documents-1101
   check:
     external_value: '"Том: 153 Номер: 6 Страницы: 788-790" — eLibrary record, bibliographic block'
-    result: unconfirmed
+    result: partly
+    difference: [number]
 - id: f-chk-wikipedia-secret-societies-1
   claim_en: 'Source check of f-mummy-vril-pseudohistory-caption: what the article attributes to ''wikipedia-secret-societies''
     is only partly supported as read (full text reached, 2026-12-11).'
@@ -1817,7 +1819,8 @@ findings:
   check:
     external_value: '"The Vril Society was a fictitious secret society that is said to have existed in Germany in the early
       to mid-twentieth century." — en.wikipedia.org/wiki/Vril_Society, lead'
-    result: unconfirmed
+    result: partly
+    difference: [missing-caveat]
 - id: f-chk-wikipedia-secret-societies-2
   claim_en: 'Source check of f-mummy-ahnenerbe-thule-dates: what the article attributes to ''wikipedia-secret-societies''
     is only partly supported as read (full text reached, 2026-12-11).'
@@ -1862,7 +1865,8 @@ findings:
   check:
     external_value: '"was a German occultist and Völkisch group founded in Munich shortly after World War I" — en.wikipedia.org/wiki/Thule_Society,
       lead; section Origins (''formal dedication on 18 August 1918'')'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-wikipedia-secret-societies-3
   claim_en: 'Source check of f-mummy-secret-societies-legacy: what the article attributes to ''wikipedia-secret-societies''
     is not found in the part of the source that was read as read (full text reached, 2026-12-11).'

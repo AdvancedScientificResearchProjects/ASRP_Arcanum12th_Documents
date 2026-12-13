@@ -2240,7 +2240,8 @@ findings:
   check:
     external_value: '"if energy is supplied above a certain mean rate to such a branch, then a steady state will be reached
       in which a single mode of this branch is very strongly excited." — Crossref deposited abstract of 10.1002/qua.560020505'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-hammerschlag-2015-biofield-physiology-1
   claim_en: 'Source check of f-crystal-chakra-biofield-physiology-review-claim: what the article attributes to ''hammerschlag-2015-biofield-physiology''
     is only partly supported as read (full text reached, 2026-12-11).'
@@ -2284,7 +2285,8 @@ findings:
   check:
     external_value: '"In summary, sufficient evidence has accrued to consider biofield physiology as a viable scientific discipline."
       — Abstract; and ''Biofield physiology is still at an early stage of formation'' in the concluding discussion'
-    result: unconfirmed
+    result: partly
+    difference: [strength]
 - id: f-chk-hammerschlag-2015-biofield-physiology-2
   claim_en: 'Source check of f-crystal-chakra-biofield-measurable-part-of-regulation: what the article attributes to ''hammerschlag-2015-biofield-physiology''
     is supported as read (full text reached, 2026-12-11).'
@@ -2422,7 +2424,8 @@ findings:
     external_value: '"While it is incontrovertible that biological systems emit and react to a wide range of energetic influences,
       we have not achieved a detailed understanding or mathematical modeling of the essential field aspect of such interactions"
       — Concluding discussion, paragraph beginning ''Biofield physiology is still at an early stage'''
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope]
 - id: f-chk-hammerschlag-2015-biofield-physiology-5
   claim_en: 'Source check of f-crystal-chakra-energy-defined-as-measurable-quantities: what the article attributes to ''hammerschlag-2015-biofield-physiology''
     is only partly supported as read (full text reached, 2026-12-11).'
@@ -2467,7 +2470,8 @@ findings:
     external_value: '"Biologically-generated fields (biofields) are a spatially distributed set of forces and physical properties
       that have the capacity to encode information and exert instructive influences on cells and tissues" — Introduction and
       Overview, first paragraph after the physiology examples'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-lai-2012-eeg-energy-crystal-1
   claim_en: 'Source check of f-crystal-chakra-lai-2012-design: what the article attributes to ''lai-2012-eeg-energy-crystal''
     is supported as read (full text reached, 2026-12-11).'
@@ -2637,7 +2641,8 @@ findings:
   origin: agent:2026-12-11:run-arcanum12th-documents-1101
   check:
     external_value: 'quote withheld (health details of a historical person); locator: PDF p.1, Abstract'
-    result: unconfirmed
+    result: partly
+    difference: [strength]
 - id: f-chk-lai-2012-eeg-energy-crystal-5
   claim_en: 'Source check of f-crystal-chakra-touch-or-proximity-influence-eeg: what the article attributes to ''lai-2012-eeg-energy-crystal''
     is only partly supported as read (full text reached, 2026-12-11).'
@@ -2679,7 +2684,8 @@ findings:
   origin: agent:2026-12-11:run-arcanum12th-documents-1101
   check:
     external_value: 'quote withheld (health details of a historical person); locator: PDF p.1, Abstract'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-lai-2012-eeg-energy-crystal-6
   claim_en: 'Source check of f-crystal-chakra-lai-objective-vukovic-speculative: what the article attributes to ''lai-2012-eeg-energy-crystal''
     is only partly supported as read (full text reached, 2026-12-11).'
@@ -2722,7 +2728,8 @@ findings:
   check:
     external_value: '"the energy impact of 18 to 20 people; while 18 of these people affected was smaller larger energy" —
       PDF p.3 (145), Section III'
-    result: unconfirmed
+    result: partly
+    difference: [missing-caveat]
 - id: f-chk-lai-2012-eeg-energy-crystal-7
   claim_en: 'Source check of f-crystal-chakra-both-works-show-crystal-influence: what the article attributes to ''lai-2012-eeg-energy-crystal''
     is only partly supported as read (full text reached, 2026-12-11).'
@@ -2766,7 +2773,8 @@ findings:
   check:
     external_value: '"Future studies of different types of energy will continue for another crystal on these people." — PDF
       p.4 (146), Section IV'
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope]
 - id: f-chk-pnrjournal-correlates-review-1
   claim_en: 'Source check of f-crystal-chakra-chakra-plexus-gland-mapping-hypothesis: what the article attributes to ''pnrjournal-correlates-review''
     is only partly supported as read (full text reached, 2026-12-11).'
@@ -2816,4 +2824,5 @@ findings:
     external_value: '"Anatomically, these Chakra may represent the nerve plexuses which is having different functions according
       to their area of supply." — PDF p. 1075 (Introduction, paragraph before ''Shadchakra''); abstract: ''It is connected
       to the body''s primary nerve plexus anatomically, and endocrine glands are connected to it medically.'''
-    result: unconfirmed
+    result: partly
+    difference: [scope, strength]

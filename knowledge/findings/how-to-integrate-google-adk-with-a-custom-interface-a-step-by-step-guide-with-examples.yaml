@@ -1503,7 +1503,8 @@ findings:
   check:
     external_value: '"Read or dynamically update the agent''s session state during execution." — adk.dev/callbacks, section
       "Why use them?"'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-agent-engine-docs-1
   claim_en: 'Source check of f-adk-ui-author-chose-agent-engine: what the article attributes to ''agent-engine-docs'' is only
     partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
@@ -1545,4 +1546,5 @@ findings:
   check:
     external_value: '"Utilizing a fully managed Agent Runtime to deploy and scale agents efficiently" — docs.cloud.google.com
       ... /agent-engine/use/overview, Overview (Serverless efficiency)'
-    result: unconfirmed
+    result: partly
+    difference: [scope]

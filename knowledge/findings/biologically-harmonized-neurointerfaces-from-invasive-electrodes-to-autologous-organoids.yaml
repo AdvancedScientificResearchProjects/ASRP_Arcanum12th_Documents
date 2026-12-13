@@ -1278,7 +1278,8 @@ findings:
   check:
     external_value: '"pulsatile surface micromotion was observed to be in the order of 10-30 microm due to pressure changes
       during respiration and 2-4 microm due to vascular pulsatility." — PubMed abstract, PMID 16921202'
-    result: unconfirmed
+    result: partly
+    difference: [strength, population]
 - id: f-chk-sharf-2022-1
   claim_en: 'Source check of f-neuro-organoid-organoids-oscillations: what the article attributes to ''sharf-2022'' is only
     partly supported as read (full text reached, 2026-12-11).'
@@ -1324,7 +1325,8 @@ findings:
     external_value: '"brain organoids contain neuronal assemblies of sufficient size and functional connectivity to co-activate
       and generate field potentials from their collective transmembrane currents that phase-lock to spiking activity" — Sharf
       et al. 2022, Abstract (Europe PMC / PMC9338020)'
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope]
 - id: f-chk-trujillo-2019-1
   claim_en: 'Source check of f-neuro-organoid-organoids-oscillations: what the article attributes to ''trujillo-2019'' is
     only partly supported as read (full text reached, 2026-12-11).'
@@ -1374,4 +1376,5 @@ findings:
       adults, the pattern of alternating periods of quiescence and network-synchronized events resembles electrophysiological
       signatures present in preterm human infant EEG." — PMC6778040, Results, section "Cortical organoid network development
       resembles some preterm EEG features"'
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope]

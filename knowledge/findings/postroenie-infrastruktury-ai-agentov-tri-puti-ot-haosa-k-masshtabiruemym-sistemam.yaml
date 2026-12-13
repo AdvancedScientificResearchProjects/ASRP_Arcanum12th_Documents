@@ -1420,7 +1420,8 @@ findings:
   check:
     external_value: '"A2A "complements MCP." (MCP connects agents to tools and data; A2A handles communication between agents.)"
       — what-is-a2a page, MCP relationship section'
-    result: unconfirmed
+    result: partly
+    difference: [strength]
 - id: f-chk-mcp-standard-1
   claim_en: 'Source check of f-aiinfra-mcp-definition: what the article attributes to ''mcp-standard'' is only partly supported
     as read (full text reached, 2026-12-11).'
@@ -1464,7 +1465,8 @@ findings:
   check:
     external_value: '"MCP (Model Context Protocol) is an open-source standard for connecting AI applications to external systems."
       — https://modelcontextprotocol.io/ , first paragraph (and "data sources ... tools ... and workflows")'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-npm-pypi-named-1
   claim_en: 'Source check of f-aiinfra-package-manager-path: what the article attributes to ''npm-pypi-named'' is supported
     as read (full text reached, 2026-12-11).'
@@ -1589,4 +1591,5 @@ findings:
   origin: agent:2026-12-11:run-arcanum12th-documents-1101
   check:
     external_value: '"Dependencies are specified in a simple object that maps a package name to a version range." — https://docs.npmjs.com/cli/v10/configuring-npm/package-json'
-    result: unconfirmed
+    result: partly
+    difference: [scope]

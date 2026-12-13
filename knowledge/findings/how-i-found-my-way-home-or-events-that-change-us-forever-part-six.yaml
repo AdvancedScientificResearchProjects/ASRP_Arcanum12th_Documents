@@ -1206,7 +1206,8 @@ findings:
   check:
     external_value: '"Lead and silver were discovered in the southern part of the Groom Range in 1864, and the English company
       Groome Lead Mines Limited financed the Conception Mines in the 1870s" — en.wikipedia.org/wiki/Area_51, section History'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-wp-area-51-3
   claim_en: 'Source check of f-home6-radioactive-waste-legend: what the article attributes to ''wp-area-51'' is not found
     in the part of the source that was read as read (full text reached, 2026-12-11).'
@@ -1292,7 +1293,8 @@ findings:
     external_value: '"many aerospace industry observers believed that the U.S. had the technological capability to build a
       Mach 5 (hypersonic speed) replacement for the aging Lockheed SR-71 Blackbird" — en.wikipedia.org/wiki/Aurora_(aircraft),
       section Evidence'
-    result: unconfirmed
+    result: partly
+    difference: [missing-caveat, scope]
 - id: f-chk-wp-aurora-2
   claim_en: 'Source check of f-home6-researchers-say-aurora-still-flies: what the article attributes to ''wp-aurora'' is only
     partly supported as read (full text reached, 2026-12-11).'
@@ -1337,7 +1339,8 @@ findings:
   check:
     external_value: '"Aurora is most likely in active development" — en.wikipedia.org/wiki/Aurora_(aircraft), lead (aviation
       writer Bill Sweetman, 2006)'
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope]
 - id: f-chk-wp-bob-lazar-1
   claim_en: 'Source check of f-home6-lazar-claim-s4-reactor: what the article attributes to ''wp-bob-lazar'' is only partly
     supported as read (full text reached, 2026-12-11).'
@@ -1383,7 +1386,8 @@ findings:
   check:
     external_value: '"Lazar said that his job was to help with the reverse engineering of one of nine flying saucers, which
       he alleged were extraterrestrial in origin." — en.wikipedia.org/wiki/Bob_Lazar, section Claims'
-    result: unconfirmed
+    result: partly
+    difference: [scope, missing-caveat]
 - id: f-chk-wp-lockheed-u2-1
   claim_en: 'Source check of f-home6-u2-site-1955: what the article attributes to ''wp-lockheed-u2'' is not found in the part
     of the source that was read as read (full text reached, 2026-12-11).'
@@ -1514,4 +1518,5 @@ findings:
   check:
     external_value: '"Powers survived the near miss and was quickly captured" — en.wikipedia.org/wiki/Lockheed_U-2, section
       on the 1960 incident'
-    result: unconfirmed
+    result: partly
+    difference: [scope]

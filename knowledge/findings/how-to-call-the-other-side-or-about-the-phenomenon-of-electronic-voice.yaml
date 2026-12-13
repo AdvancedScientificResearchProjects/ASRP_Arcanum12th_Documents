@@ -3414,7 +3414,8 @@ findings:
   origin: agent:2026-12-11:run-arcanum12th-documents-1101
   check:
     external_value: '"alla presenza di decine e decine di persone" — RSI archive page (Falo, 2002), summary text'
-    result: unconfirmed
+    result: partly
+    difference: [number]
 - id: f-chk-fbi-vault-tesla-1
   claim_en: 'Source check of f-evp-fbi-archive-study: what the article attributes to ''fbi-vault-tesla'' is only partly supported
     as read (full text reached, 2026-12-11).'
@@ -3459,7 +3460,8 @@ findings:
   check:
     external_value: '"A check of indices revealed no case file on subject." — Part 3, PDF p.9 (OCR; FBI New York record of
       8 Jan 1943)'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-fbi-vault-tesla-2
   claim_en: 'Source check of f-evp-fbi-tesla-1938-interplanetary: what the article attributes to ''fbi-vault-tesla'' is contradicted
     as read (full text reached, 2026-12-11).'

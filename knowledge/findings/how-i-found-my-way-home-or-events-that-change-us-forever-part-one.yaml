@@ -881,7 +881,8 @@ findings:
   check:
     external_value: '"The total broadcast was less than three minutes." — en.wikipedia.org/wiki/Arecibo_message, transmission
       section; Cornell: "over a period of about three minutes."'
-    result: unconfirmed
+    result: partly
+    difference: [scope, number]
 - id: f-chk-arecibo-message-1974-4
   claim_en: 'Source check of f-hm1-demonstration-not-contact: what the article attributes to ''arecibo-message-1974'' is supported
     as read (full text reached, 2026-12-11).'
@@ -971,7 +972,8 @@ findings:
     external_value: '"undoubtedly perpetrated by the same people who had made crop circles in the same area during the previous
       two years" — Universe Today, "What is the Arecibo message", section Response Hoax (grid 73 x 23 and year 2001 are stated
       there too; I could only see that via fetch-tool summary, not verbatim)'
-    result: unconfirmed
+    result: partly
+    difference: [wrong-work, missing-caveat]
 - id: f-chk-chilbolton-crop-circle-2001-2
   claim_en: 'Source check of f-hm1-aerial-photo-copy: what the article attributes to ''chilbolton-crop-circle-2001'' is only
     partly supported as read (no copy reached, 2026-12-11).'
@@ -1018,4 +1020,5 @@ findings:
   check:
     external_value: '"The atomic code for carbon had been replaced with silicon." — Skeptic (UK) article "The Arecibo Reply",
       paragraph beginning "Then, in 2001" (via fetch-tool extraction)'
-    result: unconfirmed
+    result: partly
+    difference: [strength, wrong-work]

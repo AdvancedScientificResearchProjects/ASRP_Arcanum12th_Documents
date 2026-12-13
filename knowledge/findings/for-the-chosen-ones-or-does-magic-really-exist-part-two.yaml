@@ -1670,7 +1670,8 @@ findings:
   check:
     external_value: 'quote withheld (health details of a historical person); locator: Pittet 2018, Eurosurveillance, paragraph
       on Semmelweis'' later life'
-    result: unconfirmed
+    result: partly
+    difference: [strength]
 - id: f-chk-semmelweis-history-3
   claim_en: 'Source check of f-chosen2-semmelweis-rejection-story: what the article attributes to ''semmelweis-history'' is
     contradicted as read (no copy reached, 2026-12-11).'
@@ -1761,7 +1762,8 @@ findings:
   check:
     external_value: '"The mortality rate of puerperal fever varied but was as high as 30% in some hospitals." — Cureus 2024
       (PMC11568873), section ''The Scope of the Problem'''
-    result: unconfirmed
+    result: partly
+    difference: [number]
 - id: f-chk-semmelweis-history-5
   claim_en: 'Source check of f-chosen2-semmelweis-mortality-numbers: what the article attributes to ''semmelweis-history''
     is only partly supported as read (no copy reached, 2026-12-11).'
@@ -1806,7 +1808,8 @@ findings:
   check:
     external_value: '"in 1847, the mortality rate of the First Clinic was 18.27%, whereas, in 1848, it had precipitously dropped
       to 1.27%" — Cureus 2024 (PMC11568873), section on the handwashing intervention; PMC7939285 gives 1.27 per cent for 1848'
-    result: unconfirmed
+    result: partly
+    difference: [number]
 - id: f-chk-semmelweis-history-6
   claim_en: 'Source check of f-chosen2-semmelweis-rejection-and-death: what the article attributes to ''semmelweis-history''
     is only partly supported as read (no copy reached, 2026-12-11).'
@@ -1849,7 +1852,8 @@ findings:
   origin: agent:2026-12-11:run-arcanum12th-documents-1101
   check:
     external_value: '"his contract was not renewed in March 1849" — Pittet 2018, Eurosurveillance, paragraph on interventions'
-    result: unconfirmed
+    result: partly
+    difference: [strength]
 - id: f-chk-semmelweis-history-7
   claim_en: 'Source check of f-chosen2-semmelweis-rejection-and-death: what the article attributes to ''semmelweis-history''
     is only partly supported as read (no copy reached, 2026-12-11).'
@@ -1893,7 +1897,8 @@ findings:
   check:
     external_value: '"Semmelweis’ interventions proved effective in reducing maternal mortality, but they were unpopular among
       students and colleagues" — Pittet 2018, Eurosurveillance'
-    result: unconfirmed
+    result: partly
+    difference: [strength]
 - id: f-chk-semmelweis-history-9
   claim_en: 'Source check of f-chosen2-semmelweis-rejection-and-death: what the article attributes to ''semmelweis-history''
     is only partly supported as read (no copy reached, 2026-12-11).'
@@ -1939,4 +1944,5 @@ findings:
     external_value: 'quote withheld (health details of a historical person); locator: Schreiner 2020, Wien Med Wochenschr,
       same section (the text says relatives, his wife and friends took him from Budapest to Vienna; he tried to escape; ''Badly
       abused'')'
-    result: unconfirmed
+    result: partly
+    difference: [scope]

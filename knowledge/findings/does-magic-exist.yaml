@@ -1679,7 +1679,8 @@ findings:
   check:
     external_value: 'quote withheld (health details of a historical person); locator: Wikipedia, section on his decline (para.
       beginning ''In mid-1865'')'
-    result: unconfirmed
+    result: partly
+    difference: [strength]
 - id: f-chk-semmelweis-wikipedia-10
   claim_en: 'Source check of f-magic-semmelweis-dismissed, f-magic-semmelweis-mortality: what the article attributes to ''semmelweis-wikipedia''
     is supported as read (full text reached, 2026-12-11).'
@@ -1813,7 +1814,8 @@ findings:
   check:
     external_value: '"The maternal mortality rate dropped from 18% to less than 2%" — Wikipedia, lead section; monthly figures
       June 2.2%, July 1.2%, August 1.9% in the 1847 section'
-    result: unconfirmed
+    result: partly
+    difference: [number, scope]
 - id: f-chk-semmelweis-wikipedia-4
   claim_en: 'Source check of f-magic-semmelweis-dismissed: what the article attributes to ''semmelweis-wikipedia'' is only
     partly supported as read (full text reached, 2026-12-11).'
@@ -1855,7 +1857,8 @@ findings:
   check:
     external_value: '"He was dismissed from the hospital for political reasons and harassed by the medical community in Vienna"
       — Wikipedia, section ''Efforts to reduce childbed fever'''
-    result: unconfirmed
+    result: partly
+    difference: [strength]
 - id: f-chk-semmelweis-wikipedia-5
   claim_en: 'Source check of f-magic-semmelweis-dismissed: what the article attributes to ''semmelweis-wikipedia'' is not
     found in the part of the source that was read as read (full text reached, 2026-12-11).'

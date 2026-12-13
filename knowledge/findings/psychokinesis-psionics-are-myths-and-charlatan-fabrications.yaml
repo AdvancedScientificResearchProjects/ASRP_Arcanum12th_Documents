@@ -1418,7 +1418,8 @@ findings:
   check:
     external_value: '"Primary mission of the STAR GATE project is to pursue a broad range of parapsychological activities
       to include external research and foreign assessments." — PDF page 2, section III (Mission/Objectives)'
-    result: unconfirmed
+    result: partly
+    difference: [strength]
 - id: f-chk-gurwitsch-mitogenetic-radiation-1
   claim_en: 'Source check of f-pk-first-publications-dates, f-pk-mgr-1923-gurwitsch: what the article attributes to ''gurwitsch-mitogenetic-radiation''
     is supported as read (no copy reached, 2026-12-11).'
@@ -1515,7 +1516,8 @@ findings:
   check:
     external_value: '"Mitogenetic radiation should belong to UV range (190–240 nm)." — Volodyaev & Beloussov 2015, section
       on UPE vs mitogenetic radiation (PMC4561347)'
-    result: unconfirmed
+    result: partly
+    difference: [number, strength]
 - id: f-chk-gurwitsch-mitogenetic-radiation-3
   claim_en: 'Source check of f-pk-biofield-morphogenesis: what the article attributes to ''gurwitsch-mitogenetic-radiation''
     is only partly supported as read (no copy reached, 2026-12-11).'
@@ -1559,7 +1561,8 @@ findings:
   check:
     external_value: '"the 90 years long controversial history of the so-called ''mitogenetic radiation''" — Volodyaev & Beloussov
       2015, abstract'
-    result: unconfirmed
+    result: partly
+    difference: [strength, missing-caveat]
 - id: f-chk-gurwitsch-mitogenetic-radiation-4
   claim_en: 'Source check of f-pk-first-publications-dates: what the article attributes to ''gurwitsch-mitogenetic-radiation''
     is not found in the part of the source that was read as read (no copy reached, 2026-12-11).'
@@ -1693,7 +1696,8 @@ findings:
     external_value: '"NCJRS Virtual Library ... PSYCHICS AND POLICE WORK NCJ Number 144859" — NCJRS abstract of NCJ 144859
       via https://web.archive.org/web/20260212122521/https://www.ojp.gov/ncjrs/virtual-library/abstracts/psychics-and-police-work
       (page header)'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-ojp-ncj-144859-psychics-police-2
   claim_en: 'Source check of f-pk-allison-4000-cases: what the article attributes to ''ojp-ncj-144859-psychics-police'' is
     supported as read (abstract or summary reached, not the full text, 2026-12-11).'
