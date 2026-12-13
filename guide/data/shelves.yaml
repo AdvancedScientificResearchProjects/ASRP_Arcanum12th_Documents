@@ -1,0 +1,171 @@
+# Subject shelves of the guide (guide/SHELVES.md, guide/shelves/*.md, the shelf figure): names, scopes and which
+# texts sit on which shelf. tools/showcase/build_pages.py reads it; every folder under documents/ must be listed
+# exactly once (the build fails otherwise).
+#
+# This is the guide's own grouping, added with the showcase layer. The topic pages kept in topics/ (as they were
+# before the showcase layer) are not changed by this file. Where a shelf here differs from the topic written in the
+# knowledge record (knowledge/documents/<slug>.yaml, field topic), the text is listed under `moved` with the reason;
+# guide/SHELVES.md prints the list.
+
+topics:
+  - id: ai-and-software
+    title_en: AI and software engineering
+    title_ru: ИИ и программная инженерия
+    scope_en: AI agents, local language models, developer tools, NLP pipelines and voice systems in telephony.
+    scope_ru: ИИ-агенты, локальные языковые модели, инструменты разработчика, NLP-конвейеры и голосовые системы в телефонии.
+    texts:
+      - anatomy-of-a-phone-call
+      - building-a-resume-matcher-with-trpc-nlp-and-vertex-ai
+      - building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization
+      - docling-in-working-with-texts-languages-and-knowledge
+      - google-adk-and-startup-technical-guide-ai-agents
+      - how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples
+      - how-to-run-llms-locally-with-lm-studio-complete-guide-2026
+      - kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026
+      - my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk
+      - postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam
+      - the-voice-ai-agent-that-doesnt-own-the-call
+      - voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue
+      - why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation
+
+  - id: electronics-and-systems
+    title_en: Electronics and operating systems
+    title_ru: Электроника и операционные системы
+    scope_en: Electronics basics, buses and protocols, memory elements, operating systems and embedded systems.
+    scope_ru: Основы электроники, шины и протоколы, элементы памяти, операционные и встроенные системы.
+    texts:
+      - bits-and-bytes-demystified-understanding-how-digital-information-forms
+      - communication-protocols-the-language-of-electronic-devices
+      - electronics-and-microelectronics
+      - profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future
+      - rs-latch-explained-how-the-simplest-memory-element-works
+      - tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya
+      - understanding-the-i-c-bus-principles-wiring-and-communication-basics
+
+  - id: asrp-research
+    title_en: ASRP research and biomedicine
+    title_ru: Исследования ASRP и биомедицина
+    scope_en: Essays and reviews in a research register on crystals, biological systems, neurointerfaces and time-based hypotheses.
+    scope_ru: Эссе и обзоры в научном регистре о кристаллах, биологических системах, нейроинтерфейсах и гипотезах о времени.
+    texts:
+      - biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids
+      - crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif
+      - the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p
+      - the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2
+      - time-as-medicine-prospective-asrp-research-in-biomedicine
+
+  - id: dreaming-and-consciousness
+    title_en: Dreaming and consciousness
+    title_ru: Сновидения и сознание
+    scope_en: Fragments of the course "The Art of Dreaming" and related lectures on perception, the assembly point and the body.
+    scope_ru: Фрагменты курса «Искусство сновидений» и близкие лекции о восприятии, точке сборки и теле.
+    texts:
+      - adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate
+      - consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm
+      - eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir
+      - tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m
+      - what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi
+      - what-is-cocoon-the-art-of-dreaming-first-gate
+
+  - id: magic-and-artifacts
+    title_en: Magic, artifacts and esoteric systems
+    title_ru: Магия, артефакты и эзотерические системы
+    scope_en: Texts on Magic, artifacts and amulets, Tarot, the castes, magical technologies and the totem.
+    scope_ru: Тексты о Магии, артефактах и амулетах, Таро, кастах, магических технологиях и тотеме.
+    texts:
+      - artifacts-amulets-manufacturing-and-usage-technologies-course-fragment
+      - does-magic-exist
+      - for-the-chosen-ones-or-does-magic-really-exist-part-one
+      - for-the-chosen-ones-or-does-magic-really-exist-part-two
+      - how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice
+      - know-your-caste
+      - magical-technologies-part-one
+      - market-of-magical-forms-objects-and-technologies
+      - motivation-and-value-scale-or-the-continuation-of-the-story-with-castes
+      - philosophy-and-the-secret-meaning-donation
+      - psychokinesis-psionics-are-myths-and-charlatan-fabrications
+      - secret-spell-known-to-all-ussr-citizens-from-tv-screens
+      - the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-
+      - the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped
+      - the-society-of-magi-a-fragment-of-the-artifacts-course
+      - totem-or-magical-animal-of-power
+      - why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird
+
+  - id: memoir-and-reflections
+    title_en: Memoir and reflections
+    title_ru: Воспоминания и размышления
+    scope_en: The series "How I found my way home", personal stories and essays on one's own path.
+    scope_ru: Серия «Как я нашёл дорогу домой», личные истории и эссе о собственном пути.
+    texts:
+      - hard-in-learning-easy-in-space
+      - how-i-found-my-way-home-or-events-that-change-us-forever-part-eight
+      - how-i-found-my-way-home-or-events-that-change-us-forever-part-five
+      - how-i-found-my-way-home-or-events-that-change-us-forever-part-four
+      - how-i-found-my-way-home-or-events-that-change-us-forever-part-nine
+      - how-i-found-my-way-home-or-events-that-change-us-forever-part-one
+      - how-i-found-my-way-home-or-events-that-change-us-forever-part-seven
+      - how-i-found-my-way-home-or-events-that-change-us-forever-part-six
+      - how-i-found-my-way-home-or-events-that-change-us-forever-part-ten
+      - how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii
+      - how-i-found-my-way-home-or-events-that-change-us-forever-part-three
+      - how-i-found-my-way-home-or-events-that-change-us-forever-part-two
+      - how-to-become-a-successful-person-or-what-am-i-doing-wrong
+      - liberate-yourself
+      - the-path-to-the-spirit-or-the-warrior-s-way
+      - what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic
+      - when-everything-fell-into-place
+      - why-am-i-so-complicated
+
+  - id: reference-and-misc
+    title_en: Reference and other
+    title_ru: Справка и прочее
+    scope_en: Texts that fit none of the other shelves.
+    scope_ru: Тексты, которые не подходят ни к одной другой полке.
+    texts:
+      - i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus
+      - you-have-the-right
+
+# Shelf differs from the knowledge record's topic. Reason in plain words; the knowledge record is not changed.
+moved:
+  biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids:
+    en: A review of neurointerfaces; the research shelf names neurointerfaces in its scope.
+    ru: Обзор нейроинтерфейсов; в описании полки исследований нейроинтерфейсы названы прямо.
+  communication-protocols-the-language-of-electronic-devices:
+    en: Electronic protocols; the electronics shelf names protocols in its scope.
+    ru: Электронные протоколы; в описании полки электроники протоколы названы прямо.
+  profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future:
+    en: An operating system (QNX) and embedded profiling.
+    ru: Операционная система (QNX) и профилирование встроенных систем.
+  rs-latch-explained-how-the-simplest-memory-element-works:
+    en: A memory element of digital electronics.
+    ru: Элемент памяти цифровой электроники.
+  understanding-the-i-c-bus-principles-wiring-and-communication-basics:
+    en: An electronic bus (I2C).
+    ru: Электронная шина (I2C).
+  totem-or-magical-animal-of-power:
+    en: A lesson on the totem, a Magic teaching; it has no software content.
+    ru: Урок о тотеме, учение о Магии; программной темы в нём нет.
+  why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird:
+    en: An essay on the caste teaching; the other caste texts are on the Magic shelf.
+    ru: Эссе о кастах; остальные тексты о кастах стоят на полке Магии.
+  you-have-the-right:
+    en: A notice about the registration of a book and a course; it has no software content.
+    ru: Объявление о регистрации книги и курса; программной темы в нём нет.
+  how-i-found-my-way-home-or-events-that-change-us-forever-part-six:
+    en: Part six of the memoir series; the other parts are on the memoir shelf.
+    ru: Шестая часть серии воспоминаний; остальные части стоят на полке воспоминаний.
+  how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice:
+    en: Part of the series "Magical technologies"; its first part is on the Magic shelf.
+    ru: Часть серии «Магические технологии»; её первая часть стоит на полке Магии.
+  what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi:
+    en: A fragment of the course "The Art of Dreaming".
+    ru: Фрагмент курса «Искусство сновидений».
+
+# Display names of series (series ids come from the knowledge records, field series; a series is shown when
+# at least two texts share it).
+series:
+  how-i-found-my-way-home: {en: How I found my way home, ru: Как я нашёл дорогу домой}
+  art-of-dreaming-first-gates: {en: "The Art of Dreaming: the first gates", ru: "Искусство сновидений: первые врата"}
+  production-telephony-systems: {en: Production Telephony Systems, ru: Production Telephony Systems}
+  for-the-chosen-ones: {en: For the chosen ones, ru: Для избранных}
+  magical-technologies: {en: Magical technologies, ru: Магические технологии}
