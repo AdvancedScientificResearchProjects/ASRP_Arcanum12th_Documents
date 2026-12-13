@@ -3738,7 +3738,8 @@ findings:
   check:
     external_value: '"for most applications, gravity is sufficiently well approximated by Newton''s law of universal gravitation"
       — https://en.wikipedia.org/wiki/Gravity, lead, third paragraph'
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope]
 - id: f-chk-wikipedia-gravity-2
   claim_en: 'Source check of f-attraction-ch6-gravity-term: what the article attributes to ''wikipedia-gravity'' is not found
     in the part of the source that was read as read (full text reached, 2026-12-11).'

@@ -2161,7 +2161,8 @@ findings:
   check:
     external_value: '"Адренохром является одним из продуктов окисления адреналина свободными радикалами (хиноидное окисление)
       при окислительном стрессе." — ru.wikipedia ''Адренохром'', section ''Биосинтез и метаболизм'''
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-wiki-adrenochrome-2
   claim_en: 'Source check of f-adreno-adrenochrome-produced-in-pineal: what the article attributes to ''wiki-adrenochrome''
     is supported as read (full text reached, 2026-12-11).'

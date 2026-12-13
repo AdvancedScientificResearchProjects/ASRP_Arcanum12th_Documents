@@ -1105,7 +1105,8 @@ findings:
   check:
     external_value: '"we observed three similar decay chains consisting of five consecutive α decays, all detected in time
       intervals of about 20 s" — Abstract (APS page)'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-moscovium-naming-2015-1
   claim_en: 'Source check of f-hm7-element-115-synthesised: what the article attributes to ''moscovium-naming-2015'' is contradicted
     as read (full text reached, 2026-12-11).'

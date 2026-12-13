@@ -1394,7 +1394,8 @@ findings:
   check:
     external_value: '"jambonz controls calls through the use of JSON payloads that are exchanged either over an webhook or
       a websocket connection." — https://docs.jambonz.org/verbs/verbs/overview'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-jambonz-platform-3
   claim_en: 'Source check of f-jambonz-jambonz-def: what the article attributes to ''jambonz-platform'' is supported as read
     (full text reached, 2026-12-11).'
@@ -1603,7 +1604,8 @@ findings:
     external_value: '"Agent Alert Answer Conference Config Dequeue Dial Dialogflow DTMF Dub Enqueue Gather Hangup Leave Listen
       LLM Pause Play Rasa Recognizer Redirect Say SIP Decline SIP Refer SIP Request Synthesizer Tag Transcribe Transfer" —
       https://docs.jambonz.org/verbs/verbs/overview, verb navigation list (30 verbs)'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-jambonz-platform-8
   claim_en: 'Source check of f-jambonz-verbs-cover-ivr-to-ai: what the article attributes to ''jambonz-platform'' is only
     partly supported as read (full text reached, 2026-12-11).'
@@ -1646,7 +1648,8 @@ findings:
     external_value: '"Orchestrate a complete voice agent by creating a cascaded voice pipeline consisting of your choice of
       STT, LLM, TTS, VAD and turn-taking components." — https://docs.jambonz.org/verbs/verbs/overview, description of the
       Agent verb'
-    result: unconfirmed
+    result: partly
+    difference: [strength]
 - id: f-chk-jambonz-platform-9
   claim_en: 'Source check of f-jambonz-step1-incoming-webhook: what the article attributes to ''jambonz-platform'' is only
     partly supported as read (full text reached, 2026-12-11).'
@@ -1689,4 +1692,5 @@ findings:
   check:
     external_value: '"call_sid=d2515c3b-b79a-41a2-971a-445e769c823c ... -d direction=inbound ... --data-urlencode from=<number>
       --data-urlencode to=<number>" — https://docs.jambonz.org/reference/webhooks/call-hook-get, cURL example'
-    result: unconfirmed
+    result: partly
+    difference: [scope]

@@ -1548,7 +1548,8 @@ findings:
     external_value: '"we have an overall sample of 817,611 observations, of which 736,808 (90.1%) have a valid ability score"
       — PMC6042097, Materials and Methods, Data (cohorts "from 1962 through 1991"; scores from conscription testing at age
       18-19)'
-    result: unconfirmed
+    result: partly
+    difference: [number]
 - id: f-chk-bratsberg-rogeberg-flynn-reversal-3
   claim_en: 'Source check of f-complic-norway-environment: what the article attributes to ''bratsberg-rogeberg-flynn-reversal''
     is supported as read (full text reached, 2026-12-11).'

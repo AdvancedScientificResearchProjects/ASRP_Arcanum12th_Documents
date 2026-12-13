@@ -1049,7 +1049,8 @@ findings:
   check:
     external_value: '"The Department of Defense established the UAPTF to improve its understanding of, and gain insight into,
       the nature and origins of UAPs." — Wayback copy, second paragraph'
-    result: unconfirmed
+    result: partly
+    difference: [scope, strength]
 - id: f-chk-navair-ufo-videos-1
   claim_en: 'Source check of f-hm4-three-videos: what the article attributes to ''navair-ufo-videos'' is supported as read
     (only a catalogue or metadata record reached, 2026-12-11).'
@@ -1225,7 +1226,8 @@ findings:
   check:
     external_value: '"The Joint Intelligence Committee (JIC) initiated inquiries into „aerial phenomena‟ on two occasions
       during the late 1950s." — TNA briefing guide (briefing-guide-12-07-12.pdf), UFO records section on JIC'
-    result: unconfirmed
+    result: partly
+    difference: [scope, missing-caveat]
 - id: f-chk-uk-mod-released-ufo-files-2
   claim_en: 'Source check of f-hm4-1957-weekly-reports: what the article attributes to ''uk-mod-released-ufo-files'' is only
     partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
@@ -1269,7 +1271,8 @@ findings:
   check:
     external_value: '"the Air Ministry informed the JIC it was unable to explain four recent incidents (CAB 157/27)" — TNA
       briefing guide, JIC paragraph (April 1957, RAF West Freugh radar)'
-    result: unconfirmed
+    result: partly
+    difference: [scope, number]
 - id: f-chk-uk-mod-released-ufo-files-3
   claim_en: 'Source check of f-hm4-churchill-secrecy: what the article attributes to ''uk-mod-released-ufo-files'' is only
     partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
@@ -1314,7 +1317,8 @@ findings:
   check:
     external_value: '"a letter saying that Winston Churchill had ordered a 50-year cover-up of a wartime encounter between
       an unidentified flying object and military pilot" — NBC News / msnbc.com, 2010-08-04, first paragraph'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-uk-mod-released-ufo-files-6
   claim_en: 'Source check of f-hm4-2009-closure-2010-release: what the article attributes to ''uk-mod-released-ufo-files''
     is only partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
@@ -1359,7 +1363,8 @@ findings:
   check:
     external_value: '"the tenth and final tranche of UFO files." — TNA highlights guide 2013 (ufo-highlights-guide-2013.pdf),
       first section'
-    result: unconfirmed
+    result: partly
+    difference: [number, scope]
 - id: f-chk-uk-mod-released-ufo-files-7
   claim_en: 'Source check of f-hm4-april-1957-document: what the article attributes to ''uk-mod-released-ufo-files'' is only
     partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
@@ -1403,4 +1408,5 @@ findings:
   check:
     external_value: '"Following press reports of UFOs tracked by radars at RAF West Freugh, Scotland, in April 1957 the Air
       Ministry informed the JIC it was unable to explain four recent incidents" — TNA briefing guide, JIC paragraph'
-    result: unconfirmed
+    result: partly
+    difference: [scope]

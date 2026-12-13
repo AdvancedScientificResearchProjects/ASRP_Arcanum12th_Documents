@@ -1076,7 +1076,8 @@ findings:
   origin: agent:2026-12-11:run-arcanum12th-documents-1101
   check:
     external_value: '"Move Fast and Break Nothing. End-to-end typesafe APIs made easy." — trpc.io home page, hero heading'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-trpc-site-2
   claim_en: 'Source check of f-resume-trpc-types-warn-client: what the article attributes to ''trpc-site'' is supported as
     read (full text reached, 2026-12-11).'

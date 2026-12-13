@@ -1149,4 +1149,5 @@ findings:
   check:
     external_value: '"call_sid string Required a unique identifier for the call." — https://docs.jambonz.org/reference/webhooks/call-hook-get,
       ''Query parameters'''
-    result: unconfirmed
+    result: partly
+    difference: [strength]

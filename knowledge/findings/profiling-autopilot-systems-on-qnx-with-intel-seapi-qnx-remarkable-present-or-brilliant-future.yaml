@@ -1377,7 +1377,8 @@ findings:
     external_value: '"QNX is trusted as the foundation for a software-driven future by most leading OEMs and Tier 1s worldwide,
       including BMW, Bosch, Continental, Dongfeng Motor, Geely, Honda, Mercedes-Benz, Toyota, Volkswagen, Volvo, and more."
       — Automotive World page, body, paragraph on "most leading OEMs" (after the John Wall quote)'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-automotiveworld-thor-2
   claim_en: 'Source check of f-qnx-thor-integration: what the article attributes to ''automotiveworld-thor'' is only partly
     supported as read (full text reached, 2026-12-11).'
@@ -1424,7 +1425,8 @@ findings:
   check:
     external_value: '"QNX® OS for Safety, a real-time operating system pre-certified to ISO 26262 ASIL-D and ISO 21434" —
       Automotive World page, paragraph on DriveOS stack'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-blackberry-investor-press-1
   claim_en: 'Source check of f-qnx-thor-integration: what the article attributes to ''blackberry-investor-press'' is not found
     in the part of the source that was read as read (only a catalogue or metadata record reached, 2026-12-11).'
@@ -1514,7 +1516,8 @@ findings:
     external_value: '"a real-time operating system pre-certified to ISO 26262 ASIL-D and ISO 21434" — finviz repost of the
       QNX release "QNX OS for Safety Integrated in NVIDIA DRIVE AGX Thor Development Kit at General Availability", 27 Aug
       2025 (also: "trusted by leading OEMs and Tier 1s ... including BMW, Bosch, ... Mercedes-Benz, Toyota, Volkswagen, Volvo")'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-intel-seapi-github-1
   claim_en: 'Source check of f-qnx-seapi-definition: what the article attributes to ''intel-seapi-github'' is supported as
     read (full text reached, 2026-12-11).'
@@ -1606,7 +1609,8 @@ findings:
   check:
     external_value: '"if (ANDROID_ARCH_NAME MATCHES "arm\.*") set(ARM 1)" — CMakeLists.txt, line 29-30 (Android ARM build
       handling); README.txt has no ARM or QNX statement'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-intel-seapi-github-4
   claim_en: 'Source check of f-qnx-seapi-low-overhead: what the article attributes to ''intel-seapi-github'' is only partly
     supported as read (full text reached, 2026-12-11).'
@@ -1650,7 +1654,8 @@ findings:
   check:
     external_value: '"Intel® SEAPI is the translator of itt_notify calls" — README.txt, first paragraph; repo folder ittnotify/
       and itt_notify.hpp'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-intel-seapi-github-5
   claim_en: 'Source check of f-qnx-seapi-low-overhead, f-qnx-chrome-trace-format: what the article attributes to ''intel-seapi-github''
     is only partly supported as read (full text reached, 2026-12-11).'
@@ -1695,7 +1700,8 @@ findings:
   check:
     external_value: '"Use chrome://tracing/ to view trace <target>.json" — README.txt, ''Json google trace format'' section
       (around lines 58-65); trace_viewer/ folder in repo tree'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-investing-blackberry-qnx-nvidia-1
   claim_en: 'Source check of f-qnx-thor-integration: what the article attributes to ''investing-blackberry-qnx-nvidia'' is
     only partly supported as read (full text reached, 2026-12-11).'
@@ -1743,7 +1749,8 @@ findings:
   check:
     external_value: '"QNX OS for Safety is pre-certified to ISO 26262 ASIL-D and ISO 21434" — Article body, paragraph on certification
       (via WebFetch)'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-investing-blackberry-qnx-nvidia-2
   claim_en: 'Source check of f-qnx-qnx-integration-opportunity: what the article attributes to ''investing-blackberry-qnx-nvidia''
     is supported as read (full text reached, 2026-12-11).'
@@ -1831,7 +1838,8 @@ findings:
   origin: agent:2026-12-11:run-arcanum12th-documents-1101
   check:
     external_value: '"Nsight Systems visualizes unbiased, system-wide activity data on a unified timeline" — https://developer.nvidia.com/nsight-systems'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-qnx-ide-docs-1
   claim_en: 'Source check of f-qnx-seapi-memory-profiling: what the article attributes to ''qnx-ide-docs'' is only partly
     supported as read (full text reached, 2026-12-11).'
@@ -1878,7 +1886,8 @@ findings:
     external_value: '"Valgrind Memcheck tracks all allocated heap blocks so it can find memory leaks when the program terminates."
       — leak_selecting_tool.html, section ''Valgrind Memcheck''; the same page says Memcheck ''intercepts all calls to malloc(),
       free(), new, and delete'''
-    result: unconfirmed
+    result: partly
+    difference: [wrong-work]
 - id: f-chk-qnx-ide-docs-2
   claim_en: 'Source check of f-qnx-seapi-memory-profiling: what the article attributes to ''qnx-ide-docs'' is only partly
     supported as read (full text reached, 2026-12-11).'
@@ -1924,7 +1933,8 @@ findings:
     external_value: '"This view illustrates heap usage and provides statistics such as allocation call counts and block counts
       for specific byte ranges." — malloc_information.html, section ''Malloc Information'' (Calls Made panel gives numbers
       of malloc() and free() calls)'
-    result: unconfirmed
+    result: partly
+    difference: [wrong-work, scope]
 - id: f-chk-qnx-ide-docs-3
   claim_en: 'Source check of f-qnx-tracelogger-combination: what the article attributes to ''qnx-ide-docs'' is supported as
     read (full text reached, 2026-12-11).'
@@ -2102,4 +2112,5 @@ findings:
     external_value: '"specifies requirements for a quality management system where an organization needs to demonstrate its
       ability to provide medical devices and related services" — ISO 13485:2016 scope, as summarised by search result for
       iso.org (not opened directly)'
-    result: unconfirmed
+    result: partly
+    difference: [scope]

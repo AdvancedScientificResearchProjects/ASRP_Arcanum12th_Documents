@@ -2109,7 +2109,8 @@ findings:
   check:
     external_value: '"Каст всего 4-ре. Три касты людей и одна Каста Магов или Мудрецов внутри которой она делится на четыре
       подкасты" — corner copy of the motivation article, content.ru.md:15'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-banchenko-caste-articles-2
   claim_en: 'Source check of f-chosen1-magic-depends-on-caste: what the article attributes to ''banchenko-caste-articles''
     is only partly supported as read (no copy reached, 2026-12-11).'
@@ -2156,4 +2157,5 @@ findings:
   check:
     external_value: '"Каст всего 4-ре. Три касты людей и одна Каста Магов или Мудрецов" — corner copy of the motivation article,
       content.ru.md:15'
-    result: unconfirmed
+    result: partly
+    difference: [scope]

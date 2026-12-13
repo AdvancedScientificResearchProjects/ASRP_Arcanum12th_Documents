@@ -1649,7 +1649,8 @@ findings:
   origin: agent:2026-12-11:run-arcanum12th-documents-1101
   check:
     external_value: '"The development of AI agents represents a paradigm shift in software engineering" — PDF page 3 (introduction)'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-startup-guide-4
   claim_en: 'Source check of f-adk-startup-agent-core-components, f-adk-startup-one-llm-not-enough: what the article attributes
     to ''startup-guide'' is only partly supported as read (full text reached, 2026-12-11).'
@@ -1696,7 +1697,8 @@ findings:
   check:
     external_value: '"Building production-grade AI agents requires more than selecting a large language model. A complete
       solution demands scalable infrastructure, robust data integration tooling" — PDF page 5 (section 1.1)'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-startup-guide-5
   claim_en: 'Source check of f-adk-startup-workflows-not-conversations-moat: what the article attributes to ''startup-guide''
     is only partly supported as read (full text reached, 2026-12-11).'
@@ -1740,7 +1742,8 @@ findings:
   check:
     external_value: '"Automate workflows, not just conversations: Implement multi-step orchestration logic" — PDF page 5-6
       (''Why it matters for startups'')'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-startup-guide-6
   claim_en: 'Source check of f-adk-startup-grounding-not-finetuning: what the article attributes to ''startup-guide'' is only
     partly supported as read (full text reached, 2026-12-11).'
@@ -1784,7 +1787,8 @@ findings:
     external_value: '"Fine-tuning is not grounding. Fine-tuning adapts a model''s style and refines its knowledge on a specific
       task. Grounding connects the model to real-time, verifiable data sources to ensure its responses are factually accurate."
       — PDF section 1.2 (grounding note)'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-startup-guide-7
   claim_en: 'Source check of f-adk-startup-rag-graphrag-agentic-rag: what the article attributes to ''startup-guide'' is only
     partly supported as read (full text reached, 2026-12-11).'
@@ -1827,7 +1831,8 @@ findings:
     external_value: '"Agentic RAG, a technique that helps you transform the agent from a passive recipient of retrieved data
       into an active, reasoning participant in the search for knowledge." — PDF section 1.2 ''Agentic RAG: Dynamic reasoning
       and retrieval'''
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-startup-guide-8
   claim_en: 'Source check of f-adk-startup-google-search-grounding-example: what the article attributes to ''startup-guide''
     is supported as read (full text reached, 2026-12-11).'
@@ -1911,4 +1916,5 @@ findings:
   check:
     external_value: '"Multimodal data synthesis: Understands and synthesizes information from text, images, charts, and video
       while respecting data permissions." — PDF, Agentspace core capabilities'
-    result: unconfirmed
+    result: partly
+    difference: [scope]

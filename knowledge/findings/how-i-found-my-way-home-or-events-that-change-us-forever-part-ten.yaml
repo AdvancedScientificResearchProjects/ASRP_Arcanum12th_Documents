@@ -661,7 +661,8 @@ findings:
   check:
     external_value: '"A silicon requirement for deoxyribonucleic acid synthesis in the diatom Cylindrotheca fusiformis" —
       PubMed 5404077, title of Darley and Volcani, Exp Cell Res 1969'
-    result: unconfirmed
+    result: partly
+    difference: [scope, population]
 - id: f-chk-volcani-silicon-biology-3
   claim_en: 'Source check of f-hm10-silicon-in-human-cells: what the article attributes to ''volcani-silicon-biology'' is
     only partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
@@ -707,4 +708,5 @@ findings:
   check:
     external_value: '"Silicon, a relatively unknown trace element in nutritional research, has been uniquely localized in
       active calcification sites in young bone." — Carlisle EM, Science 167(3916):279-280, 1970, PubMed abstract 5410261'
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope, wrong-work]

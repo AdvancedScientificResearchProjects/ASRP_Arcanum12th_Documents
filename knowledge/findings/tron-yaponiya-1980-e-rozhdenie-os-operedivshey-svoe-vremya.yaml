@@ -1635,7 +1635,8 @@ findings:
     external_value: '"has designed the TRON open computer system architecture which will be useful for ubiquitous computing
       of the future." — ETHW page, Historical significance, biography of Sakamura; also "The TRON Project was officially started
       in June 1984"'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-monoist-itmedia-tron-reports-1
   claim_en: 'Source check of f-tron-utkernel3-open-source: what the article attributes to ''monoist-itmedia-tron-reports''
     is only partly supported as read (full text reached, 2026-12-11).'
@@ -1681,7 +1682,8 @@ findings:
   check:
     external_value: '"最新版の「μT-Kernel 3.0」が2022年10月にオープンソースソフトウェアとして公開された" — news052.html page 1, section intro (second paragraph);
       contest announcement in the lead paragraph: 「TRONプログラミングコンテスト」が発表された'
-    result: unconfirmed
+    result: partly
+    difference: [number, scope]
 - id: f-chk-monoist-itmedia-tron-reports-2
   claim_en: 'Source check of f-tron-still-widely-used-japan: what the article attributes to ''monoist-itmedia-tron-reports''
     is supported as read (full text reached, 2026-12-11).'
@@ -1771,7 +1773,8 @@ findings:
   check:
     external_value: '"μT-Kernelは、T-KernelをベースとしつつもMMU（メモリ管理ユニット）を搭載しないような小規模なCPU" — news038_2.html (page 2 of 3), paragraph
       on μT-Kernel (released 2006)'
-    result: unconfirmed
+    result: partly
+    difference: [strength]
 - id: f-chk-monoist-itmedia-tron-reports-4
   claim_en: 'Source check of f-tron-symposium-rtos-scenarios: what the article attributes to ''monoist-itmedia-tron-reports''
     is only partly supported as read (full text reached, 2026-12-11).'
@@ -1817,7 +1820,8 @@ findings:
   check:
     external_value: '"TRONプロジェクトの活動は、スマートビルやスマートホーム、スマートロジスティクス、公共交通のオープンデータプラットフォームなどIoTを活用した社会のスマート化に向けて拡大しており" — news052.html
       page 1 (the quote is in the intro), not news052_2.html as linked'
-    result: unconfirmed
+    result: partly
+    difference: [wrong-work, scope]
 - id: f-chk-tron-forum-api-share-1
   claim_en: 'Source check of f-tron-api-share-60-percent: what the article attributes to ''tron-forum-api-share'' is only
     partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
@@ -1862,7 +1866,8 @@ findings:
   origin: agent:2026-12-11:run-arcanum12th-documents-1101
   check:
     external_value: '"約60％のシェアを占めることが分かった" — MONOist 2025-06-23, paragraph 3 (secondary report of the TRON Forum release)'
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope, number, population]
 - id: f-chk-ubin-t2as-page-1
   claim_en: 'Source check of f-tron-space-missions-hayabusa-epsilon: what the article attributes to ''ubin-t2as-page'' is
     only partly supported as read (full text reached, 2026-12-11).'
@@ -1907,7 +1912,8 @@ findings:
     external_value: '"the RTOS has been installed in the asteroid explorer, “Hayabusa, (MUSES-C),” its exploration robot,
       “Minerva,” the Hayabusa’s successor, “Hayabusa2,” the spectroscopic planet observatory satellite, “Hisaki (SPRINT-A),”
       and the satellite launch rocket, “Epsilon.”" — ubin.jp T2AS page, first paragraph'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-ubin-t2as-page-2
   claim_en: 'Source check of f-tron-t2as-product-example: what the article attributes to ''ubin-t2as-page'' is only partly
     supported as read (full text reached, 2026-12-11).'
@@ -1948,4 +1954,5 @@ findings:
   origin: agent:2026-12-11:run-arcanum12th-documents-1101
   check:
     external_value: '"T2AS is based on T-Kernel 2.0 which was developed by TRON Project." — ubin.jp T2AS page, second paragraph'
-    result: unconfirmed
+    result: partly
+    difference: [wrong-work]

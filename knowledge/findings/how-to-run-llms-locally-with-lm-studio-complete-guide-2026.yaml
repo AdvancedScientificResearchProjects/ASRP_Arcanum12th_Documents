@@ -1692,7 +1692,8 @@ findings:
   check:
     external_value: '"On Apple Silicon Macs, LM Studio also supports running LLMs using Apple''s MLX." — https://lmstudio.ai/docs/app,
       "Run llama.cpp (GGUF) or MLX models"'
-    result: unconfirmed
+    result: partly
+    difference: [number, scope]
 - id: f-chk-lmstudio-docs-6
   claim_en: 'Source check of f-lmstudio-lmstudio-capabilities: what the article attributes to ''lmstudio-docs'' is supported
     as read (full text reached, 2026-12-11).'
@@ -1817,7 +1818,8 @@ findings:
   check:
     external_value: '"Starting today, LM Studio is free to use both at home and at work." — https://lmstudio.ai/blog/free-for-work
       (vendor blog, 2025-07-08)'
-    result: unconfirmed
+    result: partly
+    difference: [missing-caveat, wrong-work]
 - id: f-chk-lmstudio-github-1
   claim_en: 'Source check of f-lmstudio-open-source-status: what the article attributes to ''lmstudio-github'' is supported
     as read (full text reached, 2026-12-11).'
@@ -1988,7 +1990,8 @@ findings:
     external_value: '"For the Gemma 2 27B model, performance goes from an anemic 2.1 tokens per second to increasingly usable
       speeds the more the GPU is used." — https://blogs.nvidia.com/blog/ai-decoded-lm-studio/ (text) and table image https://blogs.nvidia.com/wp-content/uploads/2024/10/LLM-inference-2-1280x336.png
       (section on GPU offload results)'
-    result: unconfirmed
+    result: partly
+    difference: [number, scope]
 - id: f-chk-nvidia-blog-4
   claim_en: 'Source check of f-lmstudio-always-enable-gpu-offloading: what the article attributes to ''nvidia-blog'' is only
     partly supported as read (full text reached, 2026-12-11).'
@@ -2033,4 +2036,5 @@ findings:
       for the data center, like Gemma 2 27B, locally on RTX AI PCs." — https://blogs.nvidia.com/blog/ai-decoded-lm-studio/
       (text) and table image https://blogs.nvidia.com/wp-content/uploads/2024/10/LLM-inference-2-1280x336.png (closing section
       ''Achieving Optimal Balance'')'
-    result: unconfirmed
+    result: partly
+    difference: [strength]

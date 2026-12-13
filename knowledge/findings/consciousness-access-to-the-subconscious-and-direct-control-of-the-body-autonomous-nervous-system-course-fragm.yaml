@@ -1426,7 +1426,8 @@ findings:
   check:
     external_value: '"The present study demonstrates that, through practicing techniques learned in a short-term training
       program, the sympathetic nervous system and immune system can indeed be voluntarily influenced." — PMC4034215, ''Significance'''
-    result: unconfirmed
+    result: partly
+    difference: [strength, population]
 - id: f-chk-kox-2014-pnas-2
   claim_en: 'Source check of f-ans-ctrl-kox-adrenaline-cytokines: what the article attributes to ''kox-2014-pnas'' is supported
     as read (full text reached, 2026-12-11).'
@@ -1564,7 +1565,8 @@ findings:
   check:
     external_value: '"In the trained group, heart rate increased after commencing the breathing techniques and normalized
       earlier compared with the control group" — PMC4034215, Results, ''Cardiorespiratory Parameters, Temperature, and Symptoms'''
-    result: unconfirmed
+    result: partly
+    difference: [population, scope]
 - id: f-chk-muzik-2018-neuroimage-1
   claim_en: 'Source check of f-ans-ctrl-muzik-cold-brain-glucose: what the article attributes to ''muzik-2018-neuroimage''
     is only partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
@@ -1613,7 +1615,8 @@ findings:
     external_value: '"forceful respiration results in increased sympathetic innervation and glucose consumption in intercostal
       muscle, generating heat that dissipates to lung tissue and warms circulating blood" — PubMed 29438845 / Europe PMC abstract
       of doi:10.1016/j.neuroimage.2018.01.067 (abstract)'
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope, population]
 - id: f-chk-muzik-2018-neuroimage-2
   claim_en: 'Source check of f-ans-ctrl-muzik-design: what the article attributes to ''muzik-2018-neuroimage'' is only partly
     supported as read (abstract or summary reached, not the full text, 2026-12-11).'
@@ -1661,7 +1664,8 @@ findings:
     external_value: '"the Iceman also underwent a whole body PET/CT imaging session using the tracers C11-hydroxyephedrine
       (HED) and 18F-fluorodeoxyglucose (FDG)" — PubMed 29438845 / Europe PMC abstract of doi:10.1016/j.neuroimage.2018.01.067
       (abstract)'
-    result: unconfirmed
+    result: partly
+    difference: [population, number]
 - id: f-chk-muzik-2018-neuroimage-3
   claim_en: 'Source check of f-ans-ctrl-muzik-pag-insula: what the article attributes to ''muzik-2018-neuroimage'' is only
     partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
@@ -1708,7 +1712,8 @@ findings:
   check:
     external_value: '"the WHM activates primary control centers for descending pain/cold stimuli modulation in the periaqueductal
       gray (PAG)" — PubMed 29438845 / Europe PMC abstract of doi:10.1016/j.neuroimage.2018.01.067 (abstract)'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-muzik-2018-neuroimage-4
   claim_en: 'Source check of f-ans-ctrl-muzik-bat-intercostal-glucose: what the article attributes to ''muzik-2018-neuroimage''
     is contradicted as read (abstract or summary reached, not the full text, 2026-12-11).'
@@ -1800,7 +1805,8 @@ findings:
     external_value: '"forceful respiration results in increased sympathetic innervation and glucose consumption in intercostal
       muscle, generating heat that dissipates to lung tissue and warms circulating blood in the pulmonary capillaries." —
       PubMed 29438845 / Europe PMC abstract of doi:10.1016/j.neuroimage.2018.01.067 (abstract)'
-    result: unconfirmed
+    result: partly
+    difference: [strength, population]
 - id: f-chk-muzik-2018-neuroimage-6
   claim_en: 'Source check of f-ans-ctrl-central-not-peripheral: what the article attributes to ''muzik-2018-neuroimage'' is
     supported as read (abstract or summary reached, not the full text, 2026-12-11).'
