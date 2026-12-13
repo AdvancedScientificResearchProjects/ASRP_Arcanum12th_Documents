@@ -24,6 +24,8 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import showcase_facts as F  # noqa: E402
 from showcase_svg import MARGIN, PALETTE, WIDTH, Figure, text_width, wrap  # noqa: E402
+import showcase_svg as S  # noqa: E402
+import mobile_pictures as M  # noqa: E402
 
 ROOT = F.ROOT
 GEN = "tools/showcase/build_pages.py"
@@ -358,7 +360,285 @@ def svg_evidence(h, lang):
     return fg.render(GEN)
 
 
+# ------------------------------------------------------------------ phone twins (same data, one column, 480 wide)
+
+PW, PM = S.PHONE_WIDTH, S.PHONE_MARGIN
+PIN = PW - 2 * PM
+
+
+def svg_shelf_mobile(h, lang):
+    """The shelf for a narrow screen: each shelf is a heading, its counts, then its spines on a full-width board."""
+    c = h.counts()
+    docs = h.docs
+    maxw = max(d.words for d in docs)
+    spine_h, half, pitch = 58, 9, 24
+    if lang == "en":
+        title = f"The shelf: {c['texts']} texts, one spine each"
+        sub = [f"{c['both']} in Russian and English · {c['ru_only']} Russian only · {c['en_only']} English only · "
+               f"{num(c['words'], lang)} words in all"]
+        desc = ("Every text of the hub drawn as a book spine on its subject shelf. Spine height is the number of words "
+                "in the longer language version. The left half of a spine is the Russian text, the right half the "
+                "English text; a filled half means the text exists in that language, a dashed outline means it does "
+                "not.")
+        leg = ["Left half, dark: Russian text. Right half, light orange: English text.",
+               "Filled: the text exists in that language. Dashed outline: it does not.",
+               f"Height: words in the longer version (tallest: {num(maxw, lang)})."]
+        scale_lbl = f"bar on the left: {num(5000, lang)} words"
+    else:
+        title = f"Полка: {c['texts']} {plural(c['texts'], lang)}, у каждого свой корешок"
+        sub = [f"на русском и английском: {c['both']} · только на русском: {c['ru_only']} · только на английском: "
+               f"{c['en_only']} · всего слов: {num(c['words'], lang)}"]
+        desc = ("Каждый текст хаба нарисован как корешок книги на своей тематической полке. Высота корешка — число "
+                "слов в более длинной языковой версии. Левая половина корешка — русский текст, правая — английский; "
+                "закрашенная половина значит, что текст на этом языке есть, пунктирный контур — что его нет.")
+        leg = ["Левая половина, тёмная: русский текст. Правая, светло-оранжевая: английский.",
+               "Закрашено: текст на этом языке есть. Пунктирный контур: его нет.",
+               f"Высота — слова в более длинной версии (самый длинный: {num(maxw, lang)})."]
+        scale_lbl = f"столбик слева: {num(5000, lang)} слов"
+    fg = S.PhoneFigure(title, sub, desc, lang)
+    y = fg.top
+    sw = 2 * 13 + 1
+    fg.rect(PM, y, 13, 48, "line")
+    fg.rect(PM + 14, y, 13, 48, "amber", stroke="line")
+    fg.rect(PM + 36, y, 13, 48, "line")
+    fg.rect(PM + 50, y, 13, 48, "none", stroke="line", dash="4 3")
+    tx, tw = PM + 36 + sw + 14, PIN - (36 + sw + 14)
+    ly = y + 14
+    for line in leg:
+        for ln in wrap(line, 15, tw):
+            fg.text(tx, ly, ln, 15, maxw=tw)
+            ly += 20
+    y = max(y + 48, ly - 14) + 14
+    sh = spine_h * 5000 / maxw
+    fg.rect(PM, y, 10, sh, "muted")
+    fg.text(PM + 20, y + sh / 2 + 5, scale_lbl, 15, fill="muted", maxw=PIN - 20)
+    y += max(sh, 20) + 26
+    per_row = int((PIN + pitch - 2 * half - 1) // pitch)
+    for tp in h.topics:
+        ds = sorted((d for d in docs if d.shelf == tp["id"]), key=lambda d: d.sort_key())
+        y += 8
+        for line in wrap(tp["title_" + lang], 17, PIN, True):
+            fg.text(PM, y + 13, line, 17, True, maxw=PIN)
+            y += 23
+        both, ru, en = (sum(len(d.langs) == 2 for d in ds), sum(d.langs == ["ru"] for d in ds),
+                        sum(d.langs == ["en"] for d in ds))
+        if lang == "en":
+            parts = [f"{len(ds)} {plural(len(ds), lang)}", f"{both} both"] + \
+                    ([f"{ru} RU only"] if ru else []) + ([f"{en} EN only"] if en else [])
+        else:
+            parts = [f"{len(ds)} {plural(len(ds), lang)}", f"оба языка: {both}"] + \
+                    ([f"только рус: {ru}"] if ru else []) + ([f"только англ: {en}"] if en else [])
+        lines = [""]
+        for part in parts:  # wrap between the counts, never inside one
+            cand = f"{lines[-1]} · {part}" if lines[-1] else part
+            if text_width(cand, 15) <= PIN or not lines[-1]:
+                lines[-1] = cand
+            else:
+                lines.append(part)
+        for line in lines:
+            fg.text(PM, y + 12, line, 15, fill="muted", maxw=PIN)
+            y += 20
+        for r0 in range(0, len(ds), per_row):
+            base = y + 10 + max(max(4.0, spine_h * d.words / maxw) for d in ds[r0:r0 + per_row])
+            for j, d in enumerate(ds[r0:r0 + per_row]):
+                hh = max(4.0, spine_h * d.words / maxw)
+                x = PM + 2 + j * pitch
+                tip = f"{d.title[lang]} — {num(d.words, lang)} {'words' if lang == 'en' else 'слов'}"
+                for k, lg in enumerate(("ru", "en")):
+                    xx = x + k * (half + 1)
+                    if lg in d.langs:
+                        fg.rect(xx, base - hh, half, hh, "line" if lg == "ru" else "amber",
+                                stroke=None if lg == "ru" else "line", title=tip)
+                    else:
+                        fg.rect(xx + 0.75, base - hh + 0.75, half - 1.5, hh - 1.5, "none", stroke="line", dash="4 3",
+                                title=tip)
+            fg.rect(PM - 2, base + 2, PIN + 4, 4, "muted", rx=1)
+            y = base + 6
+        y += 14
+    return fg.fit(y, 6).render(GEN)
+
+
+def svg_timeline_mobile(h, lang):
+    """The timeline turned on its side: one row per year (and one for no date), squares run to the right."""
+    c = h.counts()
+    years = list(range(c["first_year"], c["last_year"] + 1)) + [None]
+    sq, gap = 16, 4
+    tidx = {t["id"]: i for i, t in enumerate(h.topics)}
+    col = {y: sorted((d for d in h.docs if d.year == y), key=lambda d: (tidx[d.shelf], d.sort_key())) for y in years}
+    busy = [y for y in years[:-1] if len(col[y]) >= 5]
+    runs, cur = [], []
+    for y in busy:
+        if cur and y != cur[-1] + 1:
+            runs.append(cur)
+            cur = []
+        cur.append(y)
+    if cur:
+        runs.append(cur)
+    captions = []
+    for r in runs:
+        ds = [d for y in r for d in col[y]]
+        top2 = collections.Counter(d.shelf for d in ds).most_common(2)
+        span = f"{r[0]}–{r[-1]}" if len(r) > 1 else str(r[0])
+        shelves = ", ".join(f"{lower_first(shelf_name(h, k, lang))} {v}" for k, v in top2)
+        captions.append(f"{span}: {len(ds)} {plural(len(ds), lang)}; " +
+                        (f"largest shelves: {shelves}." if lang == "en" else f"больше всего: {shelves}."))
+    und = col[None]
+    nd = sum(d.direct for d in und)
+    if lang == "en":
+        captions.append(f"No date: {len(und)} {plural(len(und), lang)}; {nd} added directly by their author, "
+                        f"{len(und) - nd} without a date in the site export.")
+        title = "When the texts were published"
+        desc = (f"One square per text in the year the school's site first published it ({c['first_year']} to "
+                f"{c['last_year']}), one row per year, plus a row for texts with no date. Colour shows the shelf; the legend names "
+                "each shelf with its count.")
+        sub = ["One square per text, by the year of first publication on the school's site (published_at)."]
+    else:
+        captions.append(f"Без даты: {len(und)} {plural(len(und), lang)}; {nd} добавил сам автор, {len(und) - nd} "
+                        f"без даты в выгрузке сайта.")
+        title = "Когда тексты были опубликованы"
+        desc = (f"Один квадрат на текст в году, когда сайт школы впервые его опубликовал (с {c['first_year']} по "
+                f"{c['last_year']}), строка на каждый год и строка текстов без даты. Цвет — полка; в легенде у каждой полки её "
+                "число.")
+        sub = ["Один квадрат — один текст, по году первой публикации на сайте школы (published_at)."]
+    fg = S.PhoneFigure(title, sub, desc, lang)
+    label_w = max(text_width(str(y) if y else L[lang]["no_date"], 16, True) for y in years) + 12
+    x_sq = PM + label_w + 8
+    cnt_w = text_width("00", 16, True) + 6
+    per_row = int((PW - PM - cnt_w - x_sq + gap) // (sq + gap))
+    y = fg.top + 4
+    axis_top = y - 6
+    for yr in years:
+        ds = col[yr]
+        rows = max(1, math.ceil(len(ds) / per_row))
+        fg.text(PM, y + 13, str(yr) if yr else L[lang]["no_date"], 16, True, maxw=label_w)
+        for j, d in enumerate(ds):
+            r, k = divmod(j, per_row)
+            fg.rect(x_sq + k * (sq + gap), y + r * (sq + gap), sq, sq, SHELF_FILL[tidx[d.shelf]],
+                    stroke="line", rx=3, title=f"{d.title[lang]} ({shelf_name(h, d.shelf, lang)})")
+        fg.text(PW - PM, y + 13, str(len(ds)), 16, True, anchor="end")
+        y += rows * (sq + gap) + 10
+    fg.line(x_sq - 8, axis_top, x_sq - 8, y - 6, "muted")
+    y += 16
+    for i, tp in enumerate(h.topics):
+        n = sum(d.shelf == tp["id"] for d in h.docs)
+        for ln, line in enumerate(wrap(f"{tp['title_' + lang]} ({n})", 15, PIN - 26)):
+            if ln == 0:
+                fg.rect(PM, y - 1, 16, 16, SHELF_FILL[i], stroke="line", rx=3)
+            fg.text(PM + 26, y + 12, line, 15, maxw=PIN - 26)
+            y += 21
+        y += 4
+    y += 12
+    for cpt in captions:
+        for line in wrap(cpt, 15, PIN):
+            fg.text(PM, y + 12, line, 15, maxw=PIN)
+            y += 21
+        y += 6
+    return fg.fit(y, 8).render(GEN)
+
+
+def svg_evidence_mobile(h, lang):
+    """Evidence levels for a narrow screen: each shelf is a name over a row of five level cells."""
+    c = h.counts()
+    levels = ["E0", "E1", "E2", "E3", "E4"]
+    rows = []
+    for tp in h.topics:
+        core = [f for d in h.docs if d.shelf == tp["id"] for f in d.findings if f.get("tier") == "core"]
+        rows.append((tp["title_" + lang], collections.Counter(f.get("evidence_level") for f in core), False))
+    rows.append(("All shelves" if lang == "en" else "Все полки", c["core_level"], True))
+    vmax = max(v for _, cnt, _ in rows for v in cnt.values())
+    cellw, barmax = PIN / len(levels), 40
+    mx = c["max_core_level"]
+    fs = c["f_status"]
+    if lang == "en":
+        head = (f"No core finding in these texts is above {mx}" if mx in ("E0", "E1")
+                else f"Core findings of these texts reach {mx}")
+        sub = [f"{num(c['core'], lang)} core findings of {num(c['findings'], lang)}, by evidence level and shelf "
+               "(knowledge/findings, tier core).",
+               "E0 claimed only · E1 a document exists, data not shown · E2 shown on data · E3 pre-registered · "
+               "E4 replicated"]
+        desc = (f"Evidence levels E0 to E4 of the {c['core']} core findings, per shelf. Bars share one scale; empty "
+                f"levels are printed as 0. Below: the {c['claims']} claims about the whole corpus, stated or open.")
+        clabel = f"{c['claims']} claims about the whole corpus (knowledge/claims.yaml)"
+        seg = [(c["claims_stated"], "stated", f"{c['claims_stated']} stated", "passed an independent check"),
+               (c["claims_open"], "open", f"{c['claims_open']} open", "failed it: leads, not findings")]
+        foot = (f"All {num(c['findings'], lang)} findings: proven {num(fs.get('proven', 0), lang)} (the text really "
+                f"says it), stated {num(fs.get('stated', 0), lang)}, open {num(fs.get('open', 0), lang)}. "
+                f"Proven is about the record, not about whether the claim is true.")
+    else:
+        head = (f"Ни одна основная находка в этих текстах не выше {mx}" if mx in ("E0", "E1")
+                else f"Основные находки этих текстов доходят до {mx}")
+        sub = [f"{num(c['core'], lang)} основных находок из {num(c['findings'], lang)} по уровню доказательности и "
+               "полкам (knowledge/findings, tier core).",
+               "E0 только заявлено · E1 есть документ, данных нет · E2 показано на данных · E3 предрегистрация · "
+               "E4 повторено"]
+        desc = (f"Уровни доказательности E0–E4 у {c['core']} основных находок по полкам. Шкала у всех полос одна; "
+                f"пустые уровни подписаны нулём. Ниже — {c['claims']} утверждение о корпусе в целом: stated или open.")
+        clabel = f"Утверждения о корпусе в целом: {c['claims']} (knowledge/claims.yaml)"
+        seg = [(c["claims_stated"], "stated", f"{c['claims_stated']} stated", "прошли независимую проверку"),
+               (c["claims_open"], "open", f"{c['claims_open']} open", "не прошли: зацепки, не выводы")]
+        foot = (f"Все находки ({num(c['findings'], lang)}): proven {num(fs.get('proven', 0), lang)} (текст "
+                f"действительно это говорит), stated {num(fs.get('stated', 0), lang)}, open "
+                f"{num(fs.get('open', 0), lang)}. Proven говорит о записи, а не об истинности утверждения.")
+    fg = S.PhoneFigure(head, sub, desc, lang)
+    y = fg.top + 6
+    for k, lv in enumerate(levels):
+        fg.text(PM + k * cellw, y + 12, lv, 16, True)
+    y += 24
+    fg.line(PM, y, PW - PM, y, "muted", 1)
+    y += 8
+    for name, cnt, total in rows:
+        if total:
+            fg.line(PM, y, PW - PM, y, "muted")
+            y += 8
+        for line in wrap(name, 16, PIN, total):
+            fg.text(PM, y + 14, line, 16, bold=total, maxw=PIN)
+            y += 21
+        for k, lv in enumerate(levels):
+            v = cnt.get(lv, 0)
+            cx = PM + k * cellw
+            if v:
+                bw = max(3.0, barmax * v / vmax)
+                fg.rect(cx, y + 4, bw, 16, "navy", stroke="line", rx=2)
+                fg.text(cx + bw + 4, y + 17, num(v, lang), 15, maxw=cellw - bw - 6)
+            else:
+                fg.text(cx, y + 17, "0", 15, fill="muted")
+        y += 32
+    y += 14
+    for line in wrap(clabel, 17, PIN, True):
+        fg.text(PM, y + 14, line, 17, True, maxw=PIN)
+        y += 23
+    y += 6
+    total = sum(v for v, *_ in seg)
+    x = PM
+    for v, kind, _, _ in seg:
+        w_ = PIN * v / total
+        if kind == "stated":
+            fg.rect(x + 1, y, w_ - 2, 24, "green", stroke="line", rx=4)
+        else:
+            fg.rect(x + 1, y, w_ - 2, 24, "none", stroke="line", rx=4, dash="7 4", sw=2)
+        x += w_
+    y += 40
+    for v, kind, l1, l2 in seg:
+        if kind == "stated":
+            fg.rect(PM, y, 22, 16, "green", stroke="line", rx=3)
+        else:
+            fg.rect(PM + 1, y + 1, 20, 14, "none", stroke="line", rx=3, dash="5 3", sw=2)
+        fg.text(PM + 32, y + 13, l1, 16, True, maxw=PIN - 32)
+        y += 22
+        for line in wrap(l2, 15, PIN - 32):
+            fg.text(PM + 32, y + 12, line, 15, fill="muted", maxw=PIN - 32)
+            y += 20
+        y += 8
+    y += 8
+    for line in wrap(foot, 15, PIN):
+        fg.text(PM, y + 12, line, 15, fill="muted", maxw=PIN)
+        y += 20
+    return fg.fit(y, 8).render(GEN)
+
+
 FIGS = (("shelf", svg_shelf), ("timeline", svg_timeline), ("evidence", svg_evidence))
+PHONE_FIGS = (("shelf", svg_shelf_mobile), ("timeline", svg_timeline_mobile), ("evidence", svg_evidence_mobile))
+PHONE_DIR = "guide/figures/phone"
 FIG_ALT = {
     ("shelf", "en"): "The shelf: every text of the hub as a book spine on its subject shelf. Spine height is the number "
                      "of words; the left half is the Russian text, the right half the English text, a dashed outline "
@@ -926,8 +1206,13 @@ def outputs():
             out[f"guide/shelves/{tp['id']}{s}.md"] = build_shelf_page(tp, lang, h)
         for name, fn in FIGS:
             out[f"guide/figures/{name}.{lang}.svg"] = fn(h, lang)
+        for name, fn in PHONE_FIGS:
+            out[f"{PHONE_DIR}/{name}-mobile.{lang}.svg"] = fn(h, lang)
     for d in h.docs:
         out[f"guide/texts/{d.slug}.ru.md"] = build_card_ru(d, h)
+    for rel in [r for r in out if r.endswith(".md")]:
+        # phone layout: <picture> with the portrait twin and a folded figure description (tools/showcase/mobile_pictures.py)
+        out[rel] = M.for_phone(out[rel], ROOT / rel, out)
     for name, arch in ARCHIVE.items():
         out[arch] = old_bytes(name)
     return out

@@ -12,7 +12,13 @@ and research articles of ASRP authors. Every text has its own folder and is kept
 was published in. Next to the texts, a **knowledge corner** records what each text says, quoted line by line, and
 what it rests on.
 
-![The shelf: every text of the hub as a book spine on its subject shelf. Spine height is the number of words; the left half is the Russian text, the right half the English text, a dashed outline means that language is missing.](guide/figures/shelf.en.svg)
+<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/shelf-mobile.en.svg"><img src="guide/figures/shelf.en.svg" alt="The shelf: every text of the hub as a book spine on its subject shelf. Spine height is the number of words; the left half is the Russian text, the right half the English text, a dashed outline means that language is missing."></picture>
+
+<details><summary>Figure description</summary>
+
+Every text of the hub drawn as a book spine on its subject shelf. Spine height is the number of words in the longer language version. The left half of a spine is the Russian text, the right half the English text; a filled half means the text exists in that language, a dashed outline means it does not.
+
+</details>
 
 ## Start here
 
@@ -48,7 +54,13 @@ The dates in the site export split the shelf in two: the school's teaching texts
 engineering and research articles come later, and a group of texts has no date at all. The captions under the
 picture are computed from the same dates.
 
-![When the texts were published: one square per text in its year of first publication, coloured by shelf, with a column for texts without a date.](guide/figures/timeline.en.svg)
+<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/timeline-mobile.en.svg"><img src="guide/figures/timeline.en.svg" alt="When the texts were published: one square per text in its year of first publication, coloured by shelf, with a column for texts without a date."></picture>
+
+<details><summary>Figure description</summary>
+
+One square per text in the year the school's site first published it (2020 to 2026), plus a column for texts with no date. Colour shows the shelf; the legend names each shelf with its count.
+
+</details>
 
 ## What the texts rest on
 
@@ -57,7 +69,13 @@ These are teachings, opinions, memoirs, course fragments and how-to guides, not 
 (`proven` means only that the text really says this) and how strong the claim is (levels `E0` to `E4`; a teaching
 or an opinion stays `E0` however it is worded). Details: [guide/KNOWLEDGE.md](guide/KNOWLEDGE.md).
 
-![What the texts rest on: core findings by evidence level and shelf, and the claims about the whole corpus that are stated or open.](guide/figures/evidence.en.svg)
+<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/evidence-mobile.en.svg"><img src="guide/figures/evidence.en.svg" alt="What the texts rest on: core findings by evidence level and shelf, and the claims about the whole corpus that are stated or open."></picture>
+
+<details><summary>Figure description</summary>
+
+Evidence levels E0 to E4 of the 618 core findings, per shelf. Bars share one scale; empty levels are printed as 0. Below: the 51 claims about the whole corpus, stated or open.
+
+</details>
 
 ## The hub page as it was
 

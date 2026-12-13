@@ -20,4 +20,10 @@ Counted from the files of [`knowledge/`](../knowledge/README.md) (the corner's o
 
 Generated from the corner by `tools/build_knowledge_views.py`, in English and Russian: [`knowledge/views/`](../knowledge/views/README.md) (evidence map per text, claims, weak supports, sources, circular citations, research links, changes, stale records, public brief).
 
-![What the texts rest on: core findings by evidence level and shelf, and the claims about the whole corpus that are stated or open.](../guide/figures/evidence.en.svg)
+<picture><source media="(max-width: 600px)" srcset="../guide/figures/phone/evidence-mobile.en.svg"><img src="../guide/figures/evidence.en.svg" alt="What the texts rest on: core findings by evidence level and shelf, and the claims about the whole corpus that are stated or open."></picture>
+
+<details><summary>Figure description</summary>
+
+Evidence levels E0 to E4 of the 618 core findings, per shelf. Bars share one scale; empty levels are printed as 0. Below: the 51 claims about the whole corpus, stated or open.
+
+</details>
