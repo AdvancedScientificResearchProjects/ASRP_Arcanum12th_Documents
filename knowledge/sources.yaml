@@ -95,6 +95,10 @@ sources:
       сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: A reader suggested a more specific kind, specification/standard, but it is outside the
+    allowed kinds; ''other'' stays. The site shows no year on the pages read; no correction claimed.'
+  notes_ru: 'Заметка читателя 2026-12-11: читатель предложил более точный вид, specification/standard, но он вне допустимых
+    значений; остаётся ''other''. На прочитанных страницах сайта года нет; исправление не заявлено.'
 - id: abramovich-tesla-writings
   kind: other
   title: Velimir Abramovich's writings on Tesla and spiritism (as quoted)
@@ -220,6 +224,12 @@ sources:
       из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The ASRP article''s Sources list items 2, 4 and 6 are labelled as official ADK docs pages
+    but all link to this one Medium post, so a wrong work may be cited; the article author must confirm. Numbering starts
+    at 2 and skips 1, 3, 5.'
+  notes_ru: 'Заметка читателя 2026-12-11: пункты 2, 4 и 6 списка источников статьи ASRP названы как официальные страницы документации
+    ADK, но все ведут на один пост Medium, возможно цитируется не та работа; нужно подтверждение автора статьи. Нумерация
+    начинается с 2 и пропускает 1, 3, 5.'
 - id: adk-author-experience
   kind: personal-experience
   title: The author's own hands-on experience building the ADK prototype
@@ -260,7 +270,7 @@ sources:
   venue: google.github.io/adk-docs
   ids:
     doi: null
-    url: https://google.github.io/adk-docs/callbacks/
+    url: https://adk.dev/callbacks/
   peer_review: unknown
   publisher_affiliation: independent
   retracted: unknown
@@ -308,6 +318,10 @@ sources:
       по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Publisher affiliation ''independent'' is questionable: the publisher is Google, the ADK
+    vendor, so this is first-party documentation. No replacement value was stated.'
+  notes_ru: 'Заметка читателя 2026-12-11: affiliation ''independent'' сомнительна: издатель Google, вендор ADK, то есть документация
+    первой стороны. Замещающее значение не названо.'
 - id: adk-deploy-docs
   kind: web
   title: 'ADK documentation: deployment'
@@ -535,6 +549,12 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The URL redirects (301) to docs.cloud.google.com; the page changed after the article
+    (product renamed, now an index of the Agent Runtime platform), so the title ''use overview'' no longer matches. Publisher
+    affiliation ''independent'' is questionable, as Google Cloud is the vendor. No replacement values stated.'
+  notes_ru: 'Заметка читателя 2026-12-11: URL перенаправляет (301) на docs.cloud.google.com; страница изменилась после статьи
+    (продукт переименован, теперь индекс платформы Agent Runtime), заголовок ''use overview'' не совпадает. Affiliation ''independent''
+    сомнительна: Google Cloud вендор. Замещающие значения не названы.'
 - id: agent-starter-pack
   kind: web
   title: Google Agent Starter Pack (Terraform templates, CI/CD configs, scripts)
@@ -747,6 +767,10 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: This is a marker of absent citation, not a source; kind ''unspecified'' is correct. Findings
+    citing it as ''supports'' only record that the article says it and give no external support.'
+  notes_ru: 'Заметка читателя 2026-12-11: это маркер отсутствия ссылки, а не источник; kind ''unspecified'' верен. Находки,
+    где он указан как ''supports'', лишь фиксируют слова статьи и не дают внешней поддержки.'
 - id: an-2-aircraft-page
   kind: web
   title: Antonov An-2 ('Kukuruznik') aircraft
@@ -856,6 +880,12 @@ sources:
       оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Kind dataset is right. Access should read ''not available'' (unnamed app, data not stored),
+    which is not an allowed value. The figures are the article author''s own analysis of this raw data, not an independent
+    publication.'
+  notes_ru: 'Заметка читателя 2026-12-11: kind dataset верен. Доступ следует считать ''недоступен'' (приложение не названо,
+    данные не сохранены), но это не допустимое значение. Цифры это собственный анализ автора статьи по этим сырым данным,
+    а не независимая публикация.'
 - id: apple-mlx
   kind: other
   title: Apple MLX engine (mlx-lm, mlx-vlm)
@@ -1069,7 +1099,7 @@ sources:
   ids:
     doi: null
     url: https://en.wikipedia.org/wiki/Arecibo_message
-  peer_review: unknown
+  peer_review: 'no'
   publisher_affiliation: unknown
   retracted: unknown
   access: open
@@ -1121,6 +1151,12 @@ sources:
       с цитатами; цитаты заново найдены проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The English Wikipedia page is an encyclopedia (tertiary source). The article links the
+    English page, yet its numbers come from the Russian page (169 seconds, wavelength 12.6 cm), while the English page says
+    less than three minutes.'
+  notes_ru: 'Заметка читателя 2026-12-11: английская страница Wikipedia это энциклопедия (третичный источник). Статья ссылается
+    на английскую страницу, но числа взяты с русской (169 секунд, длина волны 12,6 см), тогда как английская говорит менее
+    трёх минут.'
 - id: arecibo-message-wikipedia
   kind: web
   title: Arecibo message (Wikipedia page, linked through a vk.com redirect to the Russian-language page)
@@ -1129,7 +1165,7 @@ sources:
   venue: null
   ids:
     doi: null
-    url: null
+    url: https://ru.wikipedia.org/wiki/Послание_Аресибо
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
@@ -1181,6 +1217,12 @@ sources:
       найдены проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The cited page is the Russian-language one, reached through a vk.com redirect. Wikipedia
+    is not evidence; for the Chilbolton formation the English page (2001, Arecibo Answer crop circle hoax) is more relevant
+    but belongs to the other source id.'
+  notes_ru: 'Заметка читателя 2026-12-11: цитируется русскоязычная страница, открываемая через редирект vk.com. Wikipedia
+    не доказательство; для формации Чилболтон релевантнее английская страница (2001, розыгрыш с Arecibo Answer), но она относится
+    к другому id источника.'
 - id: army-collection-2019-metacommunication
   kind: article
   title: 'Ministry of Defense of the Russian Federation, ''Army Collection'', 26 February 2019: article on ''Metacommunication''
@@ -1304,6 +1346,10 @@ sources:
       6. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Two courses are bundled under one id, as the title says; consider splitting them. This
+    is not a metadata error as such.'
+  notes_ru: 'Заметка читателя 2026-12-11: два курса объединены под одним id, как сказано в заголовке; стоит рассмотреть разделение.
+    Это не ошибка метаданных как таковая.'
 - id: art-of-dreaming-intro-video
   kind: video
   title: Embedded video introducing the Spell and the Assemblage Point
@@ -1531,6 +1577,10 @@ sources:
       сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Year is null; the corner copy was published 2020-09-25 per its own metadata.yaml, but
+    no correction was claimed. Venue is null; Medium per the link in the covid article, line 138.'
+  notes_ru: 'Заметка читателя 2026-12-11: год пуст; копия в корне опубликована 2020-09-25 по её metadata.yaml, но исправление
+    не заявлено. Площадка пуста; Medium по ссылке в статье про covid, строка 138.'
 - id: asrp-art-gaia-channel
   kind: own-publication
   title: The power of attraction or the 6th systemic channel 'Genius of the planet Earth' and the layout in the 'Tarot System'
@@ -2282,6 +2332,10 @@ sources:
       не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Kind ''other'' is fine. The corner calls it under development, but the page shows publications
+    and signup options, so the status may be outdated; the page does not say.'
+  notes_ru: 'Заметка читателя 2026-12-11: kind ''other'' подходит. В корне сказано «в разработке», но на странице есть публикации
+    и регистрация, поэтому статус может быть устаревшим; страница об этом не говорит.'
 - id: asrp-self-description
   kind: own-publication
   title: ASRP (Advanced Scientific Research Projects) self-description as a transatlantic holding doing applied research
@@ -3270,6 +3324,10 @@ sources:
       сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The appraisal says the contents were not read; in fact the passages are short first-person
+    statements inside the article (read here). Evidence level E1 is generous: no external document exists.'
+  notes_ru: 'Заметка читателя 2026-12-11: в оценке сказано, что содержимое не читалось; на деле это короткие высказывания
+    от первого лица внутри статьи (прочитаны). Уровень E1 щедр: внешнего документа нет.'
 - id: author-pineal-study-unnamed
   kind: unspecified
   title: The author's own 'full-scale scientific study' of the pineal gland (not named, no data)
@@ -3470,7 +3528,7 @@ sources:
   kind: web
   title: 'Automotive World: QNX OS for Safety integrated in NVIDIA DRIVE AGX Thor, Thor development kit at general availability'
   authors: []
-  year: null
+  year: 2025
   venue: automotiveworld.com
   ids:
     doi: null
@@ -3524,6 +3582,11 @@ sources:
       по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Kind ''web'' is loose: it is a republished company press release from the newsreleases
+    section; the appraisal ''company press material'' is right. The stored resolution note says ''not opened''; it was opened
+    now and the page matches the title.'
+  notes_ru: 'Заметка читателя 2026-12-11: kind ''web'' неточен: это републикованный пресс-релиз компании из раздела newsreleases;
+    оценка «материал компании» верна. В сохранённой заметке сказано «не открыт»; теперь открыт, страница соответствует заголовку.'
 - id: avalon-1919-serpent-power
   kind: book
   title: Avalon 1919/2003 (ISBN 978-0486201548), Satchakra-nirupana
@@ -3748,6 +3811,10 @@ sources:
       уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Kind ''other'' fits a narrative account; no year or venue could be found. The resolution
+    stays unresolved.'
+  notes_ru: 'Заметка читателя 2026-12-11: kind ''other'' подходит для повествовательного описания; год и площадка не найдены.
+    Разрешение остаётся нерешённым.'
 - id: banchenko-adrenochrome
   kind: own-publication
   title: Adrenochrome, or how to become a superhuman - fragment of the course 'The Art of Lucid Dreaming - The First Gates'
@@ -3801,6 +3868,12 @@ sources:
       частично 1. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: ids.url points to the author''s Medium profile root, not the article; the article URL
+    is the long link printed at content.en.md:115, not given here. The cited text titles it ''The Art of Lucid Dreaming  The
+    First Gates'', while the corner copy says ''The Art of Dreaming  The First Gate'': a title mismatch.'
+  notes_ru: 'Заметка читателя 2026-12-11: ids.url ведёт на корень профиля автора в Medium, а не на статью; URL статьи это
+    длинная ссылка в content.en.md:115, здесь не приведена. В цитируемом тексте заголовок ''The Art of Lucid Dreaming  The
+    First Gates'', в копии корня ''The Art of Dreaming  The First Gate'': несовпадение заголовка.'
 - id: banchenko-amulet-shop
   kind: own-publication
   title: Facebook shop page "ARTIFACT | AMULET WITH INDIVIDUAL PROGRAM" (author)
@@ -4217,12 +4290,12 @@ sources:
   authors:
   - Banchenko, Denis
   year: null
-  venue: null
+  venue: Facebook
   ids:
     doi: null
     osf: null
     pmid: null
-    url: null
+    url: https://www.facebook.com/denis.u.banchenko/posts/2711864609059774
   peer_review: unknown
   publisher_affiliation: author-affiliated
   retracted: unknown
@@ -4265,6 +4338,10 @@ sources:
       уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The identification note wrongly says Medium. The citing article lists lines 47 and 49,
+    but the claim is at line 45.'
+  notes_ru: 'Заметка читателя 2026-12-11: Примечание об идентификации ошибочно называет Medium. Цитирующая статья указывает
+    строки 47 и 49, но утверждение находится в строке 45.'
 - id: banchenko-assembly-point-article
   kind: own-publication
   title: '''Tochka Sborki'' (Assembly Point), course fragment, Medium (Lord Denis Banchenko)'
@@ -4478,6 +4555,10 @@ sources:
       сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: All three titles match corner documents, so resolution could move to probable match.
+    The title with the eagle and binoculars matches the eagle document.'
+  notes_ru: 'Заметка читателя 2026-12-11: Все три названия совпадают с документами угла, поэтому разрешение можно повысить
+    до вероятного совпадения. Название про орла и бинокль соответствует документу про орла.'
 - id: banchenko-caste-successful-person
   kind: own-publication
   title: '"How to become a successful person or what I''m doing wrong" — article about Castes (Medium)'
@@ -5058,6 +5139,10 @@ sources:
       из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: All four video ids resolve to Parts 1-4 of the same series on the same channel, so existence
+    is confirmed. Content is still unconfirmed and year is still unknown, as oEmbed gives no date.'
+  notes_ru: 'Заметка читателя 2026-12-11: Все четыре идентификатора видео ведут на части 1-4 одной серии на одном канале,
+    существование подтверждено. Содержание не подтверждено, год неизвестен: oEmbed не даёт даты.'
 - id: banchenko-eye-of-horus-epiphysis
   kind: own-publication
   title: '"Я Тебя вижу" or "Ancient Egypt and the pineal gland" (Banchenko article)'
@@ -5163,6 +5248,10 @@ sources:
       уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Kind own-publication is consistent with the article, which calls the linked items the
+    author''s own posts. A null URL is correct for a series. Nothing else was checkable.'
+  notes_ru: 'Заметка читателя 2026-12-11: Вид own-publication согласуется со статьёй, которая называет связанные материалы
+    собственными постами автора. Пустой URL верен для серии. Остальное проверить нельзя.'
 - id: banchenko-fb-assemblage-point
   kind: media-article
   title: Denis Banchenko, 'Assembly Point', Facebook article
@@ -5379,6 +5468,10 @@ sources:
       из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The URL is null, but two Medium URLs exist in the cited document (content.ru.md lines
+    119 and 121) and could be recorded. Both returned HTTP 403. The title is plausible, as the URL slugs match it.'
+  notes_ru: 'Заметка читателя 2026-12-11: URL пуст, но в цитируемом документе есть две ссылки на Medium (content.ru.md, строки
+    119 и 121), их можно записать. Обе дали HTTP 403. Название правдоподобно: слаги URL совпадают с ним.'
 - id: banchenko-home-part-one-two
   kind: own-publication
   title: '"How I found my way home or events that change us forever" — part one and part two (Medium)'
@@ -5693,6 +5786,10 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Kind tradition is acceptable as a label, but this is the author''s own doctrine rather
+    than an external tradition text; the record itself names no teacher or book.'
+  notes_ru: 'Заметка читателя 2026-12-11: Вид tradition допустим как метка, но это собственная доктрина автора, а не внешний
+    традиционный текст; в самой записи не назван ни учитель, ни книга.'
 - id: banchenko-mandal-video
   kind: video
   title: Video on the 'Mandal System' (attachment to the course on the Mandal system), YouTube
@@ -5849,6 +5946,12 @@ sources:
       найдены проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The Medium slug gives a longer title (a fragment of the Art of Dreaming course, First
+    Gate, second lecture of the second cycle); the shortened stored title is acceptable. Venue could be Medium (denisbanchenko);
+    year is unknown. The URL returned 403.'
+  notes_ru: 'Заметка читателя 2026-12-11: Слаг Medium даёт более длинное название (фрагмент курса «Искусство сновидений»,
+    Первые врата, вторая лекция второго цикла); сокращённое название допустимо. Площадкой может быть Medium (denisbanchenko);
+    год неизвестен. URL дал 403.'
 - id: banchenko-medium-spell
   kind: own-publication
   title: '"Заклинание" (Spell), article on Medium by Lord Denis Banchenko'
@@ -5898,6 +6001,10 @@ sources:
       найдены проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: No error found; title and URL are consistent. Venue could be Medium, but the date is
+    unknown. The URL returned 403 and has no Wayback snapshot.'
+  notes_ru: 'Заметка читателя 2026-12-11: Ошибок не найдено; название и URL согласованы. Площадкой может быть Medium, но дата
+    неизвестна. URL дал 403, снимка в Wayback нет.'
 - id: banchenko-motivation-caste-post
   kind: own-publication
   title: Motivation and Value Scale or the Continuation of the Story with "Castes" (author's Facebook business-profile post)
@@ -7053,6 +7160,10 @@ sources:
       не проверяемо 1. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Kind interview and unresolved status are correct. The title''s wording about Hollywood
+    adapting real stories was not found in any interview located.'
+  notes_ru: 'Заметка читателя 2026-12-11: Вид interview и статус «не разрешено» верны. Формулировка названия про адаптацию
+    реальных историй в Голливуде не найдена ни в одном найденном интервью.'
 - id: bionics-documentary
   kind: video
   title: 'Scientific documentary film of the TV channel ''Science'': ''Bionics - Mysteries of Vision'''
@@ -7176,6 +7287,10 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: This is an index page, not a specific release, as the record already says. Null year
+    is fine. A specific release URL would be a better citation.'
+  notes_ru: 'Заметка читателя 2026-12-11: Это страница-индекс, а не конкретный релиз, как уже сказано в записи. Пустой год
+    допустим. Лучшей ссылкой был бы URL конкретного релиза.'
 - id: blockchainreview-nvidia-qnx
   kind: web
   title: 'blockchainreview.io: NVIDIA QNX acquisition and autonomous vehicles'
@@ -7294,18 +7409,22 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Kind unspecified and unresolved status are correct. This is a placeholder source and
+    cannot hold a verdict.'
+  notes_ru: 'Заметка читателя 2026-12-11: Вид unspecified и статус «не разрешено» верны. Это источник-заглушка, он не может
+    нести вердикт.'
 - id: bratsberg-rogeberg-flynn-reversal
   kind: article
   title: Flynn effect and its reversal are both environmentally caused
   authors:
   - Bratsberg, Bernt
   - Rogeberg, Ole
-  year: null
-  venue: Ragnar Frisch Centre for Economic Research, Oslo
+  year: 2018
+  venue: Proceedings of the National Academy of Sciences (PNAS)
   ids:
     doi: 10.1073/pnas.1718793115
     url: https://doi.org/10.1073/pnas.1718793115
-  peer_review: unknown
+  peer_review: 'yes'
   publisher_affiliation: unknown
   retracted: 'no'
   access: open
@@ -7361,6 +7480,10 @@ sources:
       с цитатами; цитаты заново найдены проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The claim that IQ dropped 7 points per generation was checked and is not supported by
+    the paper. SI Appendix was not opened. Volume and pages: 115(26), 6674-6678.'
+  notes_ru: 'Заметка читателя 2026-12-11: Утверждение о падении IQ на 7 пунктов за поколение проверено и статьёй не подтверждено.
+    SI Appendix не открывали. Том и страницы: 115(26), 6674-6678.'
 - id: bruno-wikipedia
   kind: web
   title: Giordano Bruno (Wikipedia, as linked in the article)
@@ -7577,12 +7700,12 @@ sources:
     appraised_at: '2026-12-11'
 - id: campbell-wu-2018
   kind: article
-  title: Campbell & Wu, 2018 (chronic neural electrode response; exact work not given)
+  title: 'Chronically Implanted Intracranial Electrodes: Tissue Reaction and Electrical Changes'
   authors:
   - Campbell, A.
   - Wu, C.
   year: 2018
-  venue: null
+  venue: Micromachines (MDPI), 9(9):430
   ids:
     doi: null
     url: null
@@ -7634,6 +7757,10 @@ sources:
       не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: DOI 10.3390/mi9090430 is only a candidate, not confirmed by the article, so it is not
+    recorded. The work is a narrative review (a secondary source). Peer review was not verified. Appraisal should be redone.'
+  notes_ru: 'Заметка читателя 2026-12-11: DOI 10.3390/mi9090430 лишь кандидат, статьёй не подтверждён, поэтому не записан.
+    Работа является нарративным обзором (вторичный источник). Рецензирование не проверено. Оценку нужно переделать.'
 - id: carnival-night-1956
   kind: video
   title: Film 'Carnival Night' (1956), directed by Eldar Ryazanov, with an embedded clip
@@ -7702,7 +7829,7 @@ sources:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0510
 - id: castaneda-books
-  kind: book
+  kind: unspecified
   title: 'Books of Carlos Castaneda (the Don Juan Matus teachings: Tonal and Nagual)'
   authors:
   - Castaneda, Carlos
@@ -7882,6 +8009,10 @@ sources:
       найдены проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Year 1981 is confirmed by Open Library for the first edition. All archive.org copies
+    are access-restricted.'
+  notes_ru: 'Заметка читателя 2026-12-11: Год 1981 подтверждён Open Library для первого издания. Все копии на archive.org
+    с ограниченным доступом.'
 - id: castaneda-fire-from-within
   kind: book
   title: Carlos Castaneda, "The Fire from Within" (called "the eighth book" in the text)
@@ -7927,7 +8058,7 @@ sources:
   title: The Power of Silence (Carlos Castaneda)
   authors:
   - Castaneda, Carlos
-  year: null
+  year: 1987
   venue: null
   ids:
     doi: null
@@ -7984,6 +8115,9 @@ sources:
       из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Open Library gives first publication in 1987. Archive.org copies are access-restricted.'
+  notes_ru: 'Заметка читателя 2026-12-11: Open Library указывает первую публикацию в 1987 году. Копии на archive.org с ограниченным
+    доступом.'
 - id: castaneda-roszak-interview
   kind: interview
   title: Interview of Carlos Castaneda by Theodore Roszak (Sound Seminars, Jeffrey Norton Publications), Russian transcription
@@ -8268,6 +8402,8 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Kind tradition is fine as stored, but this is a framing, not a source that can be checked.'
+  notes_ru: 'Заметка читателя 2026-12-11: Вид tradition оставлен как есть, но это рамка, а не проверяемый источник.'
 - id: castaneda-wheel-of-time
   kind: book
   title: The Wheel of Time (Carlos Castaneda)
@@ -8397,6 +8533,10 @@ sources:
       метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: This is a generic teaching reference, not a book, so kind book is questionable. No replacement
+    value was stated.'
+  notes_ru: 'Заметка читателя 2026-12-11: Это общая ссылка на учение, а не книга, поэтому вид book сомнителен. Конкретная
+    замена не названа.'
 - id: castaneda-works-cocoon
   kind: book
   title: Carlos Castaneda's books (general, 12 volumes)
@@ -8452,6 +8592,10 @@ sources:
       метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: This is an oeuvre reference, not a single book, so kind book is questionable. No replacement
+    value was stated.'
+  notes_ru: 'Заметка читателя 2026-12-11: Это ссылка на всё творчество, а не на одну книгу, поэтому вид book сомнителен. Конкретная
+    замена не названа.'
 - id: caste-interview-cycle
   kind: interview
   title: Cycle of 11 video interviews on "Caste" with an international psychologist and hypnotist (YouTube, Parts I-XI)
@@ -8730,6 +8874,10 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: No correction needed; kind tradition and level E0 fit. The Caste scheme and extrasensory
+    channels as used are not shown to belong to any traditional text.'
+  notes_ru: 'Заметка читателя 2026-12-11: Исправлений не требуется; вид tradition и уровень E0 подходят. Не показано, что
+    схема каст и экстрасенсорные каналы в таком виде принадлежат какому-либо традиционному тексту.'
 - id: chakra-tradition
   kind: tradition
   title: Chakra doctrine (linked via Wikipedia "Chakras")
@@ -8787,6 +8935,10 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The title says linked via Wikipedia, but the corner''s identification note says no Wikipedia
+    hit was found. Nothing else to correct.'
+  notes_ru: 'Заметка читателя 2026-12-11: В названии сказано «по ссылке на Википедию», но примечание угла говорит, что совпадения
+    в Википедии не найдено. Больше исправлять нечего.'
 - id: charaka-sushruta-samhita
   kind: book
   title: Charaka Samhita (Sharma & Dash 1976) and Sushruta Samhita (Bhishagratna 1907), marma points
@@ -9020,6 +9172,10 @@ sources:
       по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The Wikipedia URL is dead (404) and no such encyclopedia page exists. The right pointer
+    is the section on the Arecibo message article. Kind web is fine; not peer reviewed. The corner''s 404 note is confirmed.'
+  notes_ru: 'Заметка читателя 2026-12-11: URL Википедии не работает (404), такой страницы нет. Правильная ссылка ведёт на
+    раздел статьи об Arecibo message. Вид web верен; рецензирования нет. Примечание угла о 404 подтверждено.'
 - id: chilbolton-observatory-stfc
   kind: web
   title: Chilbolton Observatory (STFC)
@@ -9202,7 +9358,7 @@ sources:
   kind: report
   title: Declassified CIA documents (CIA Reading Room, CIA-RDP96-00789R002600190002-2) and the 'Stargate' project
   authors: []
-  year: null
+  year: 1991
   venue: CIA Reading Room
   ids:
     doi: null
@@ -9257,6 +9413,10 @@ sources:
       по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Originator is DIA/DT; authors left empty. The printed URL no longer serves the PDF; a
+    Wayback snapshot of 20250212 does (6 pages, scanned, OCR). Resolution can be upgraded from probable to identified.'
+  notes_ru: 'Заметка читателя 2026-12-11: Составитель DIA/DT; авторы оставлены пустыми. Указанный URL больше не отдаёт PDF;
+    копия Wayback от 20250212 отдаёт (6 страниц, скан, OCR). Разрешение можно повысить с вероятного до установленного.'
 - id: class-teacher
   kind: oral-teaching
   title: The Teacher's class on parallel earths and worlds (oral teaching, unnamed)
@@ -9550,6 +9710,10 @@ sources:
       найдены проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Kind other fits. Number and date are as printed in the caption and could not be checked;
+    no public Copyrus register was found.'
+  notes_ru: 'Заметка читателя 2026-12-11: Вид other подходит. Номер и дата приведены как в подписи и не могли быть проверены;
+    публичного реестра Copyrus не найдено.'
 - id: copyrus-org
   kind: web
   title: Copyrus — Russian copyright society for collective management of authors' and publishers' rights (official site)
@@ -9680,6 +9844,8 @@ sources:
       метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Kind course is fine; year is null. Nothing verifiable was found.'
+  notes_ru: 'Заметка читателя 2026-12-11: Вид course верен; год не указан. Ничего проверяемого не найдено.'
 - id: course-art-of-lucid-dreaming
   kind: course
   title: Course 'The Art of Lucid Dreaming' (enrolment announced on the author's Facebook page)
@@ -10370,6 +10536,12 @@ sources:
       по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The code resolves to the GitHub repository. Kind should be software (open-source package),
+    which is outside the allowed kinds. Publisher is an IBM Research Zurich project hosted in LF AI & Data Foundation; license
+    is MIT. The article prose about a linguistics platform is not supported.'
+  notes_ru: 'Заметка читателя 2026-12-11: Код соответствует репозиторию GitHub. Вид должен быть software (пакет с открытым
+    кодом), чего нет в допустимых видах. Издатель - проект IBM Research Zurich в LF AI & Data Foundation; лицензия MIT. Описание
+    лингвистической платформы в статье не подтверждается.'
 - id: docling-paper
   kind: article
   title: Paper on Docling cited only in a figure caption ('Docling Pipeline from docling paper')
@@ -10408,11 +10580,11 @@ sources:
   title: US Department of Defense statement of 14 August 2020 on the establishment of the Unidentified Aerial Phenomena Task
     Force (printed with Russian translation)
   authors: []
-  year: null
-  venue: null
+  year: 2020
+  venue: defense.gov (US DoD)
   ids:
     doi: null
-    url: null
+    url: https://www.defense.gov/News/Releases/Release/Article/2314065/establishment-of-unidentified-aerial-phenomena-task-force/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
@@ -10676,13 +10848,14 @@ sources:
 - id: dubna-element-115-2003-2004
   kind: article
   title: Dubna (JINR) and Lawrence Livermore experiments of 14 July - 10 August 2003 on element 115, published February 2004
-  authors: []
-  year: null
-  venue: null
+  authors:
+  - Oganessian, Yu. Ts.
+  year: 2004
+  venue: Physical Review C 69
   ids:
-    doi: null
+    doi: 10.1103/PhysRevC.69.021601
     url: null
-  peer_review: unknown
+  peer_review: 'yes'
   publisher_affiliation: unknown
   retracted: unknown
   access: open
@@ -10692,9 +10865,9 @@ sources:
   cited_in:
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:35
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Institute, cyclotron, separator and partner laboratory are named; the paper's authors, title and journal
-    are not.
+    are not. Identifier confirmed against the Crossref record on 2026-12-13.
   asrp_ref: null
   as_of: '2026-12-09'
   checked: '2026-12-11'
@@ -10708,7 +10881,7 @@ sources:
     checked: '2026-12-09'
     record: run/resolved/b2-sources.yaml
   resolution_note_ru: Названы институт, циклотрон, сепаратор и партнёрская лаборатория; авторы, название и журнал работы не
-    названы.
+    названы. Идентификатор подтверждён по записи Crossref 2026-12-13.
   appraisal:
     basis: full-text
     design: n/a
@@ -11528,6 +11701,10 @@ sources:
       сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Page now opened. Year is ambiguous: 2023 (dedication) versus 1984 (achievement date);
+    no value chosen.'
+  notes_ru: 'Заметка читателя 2026-12-11: Страница теперь открыта. Год неоднозначен: 2023 (посвящение) или 1984 (дата достижения);
+    значение не выбрано.'
 - id: evp-enthusiast-literature-implicit
   kind: unspecified
   title: Unnamed EVP/ITC enthusiast and parapsychology literature (catch-all)
@@ -11575,6 +11752,9 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Catch-all entry with no identifiable work; it should not be treated as a source record.'
+  notes_ru: 'Заметка читателя 2026-12-11: Собирательная запись без идентифицируемой работы; её не следует считать записью
+    об источнике.'
 - id: express-hand-scanner-2018
   kind: media-article
   title: Sunday Express article of 5 December 2018 on the biometric hand scanner photo ('Area 51 worker's alien story CONFIRMED')
@@ -11762,7 +11942,7 @@ sources:
     record: run/resolved/b2-sources.yaml
 - id: fbi-vault-tesla
   kind: report
-  title: 'FBI Vault: Nikola Tesla case file, three volumes (as described by the article)'
+  title: 'FBI Vault: Nikola Tesla case file, three parts: Part 01, Part 02, Part 03 (Final) (the article calls them volumes)'
   authors:
   - Federal Bureau of Investigation
   year: null
@@ -12826,6 +13006,11 @@ sources:
       проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Group entry for five works (Frohlich 1968, 1988; Popp 1992; Pokorny 1999; Tuszynski 2004),
+    but the DOI points to one (Frohlich 1968), whose journal is International Journal of Quantum Chemistry. Venue left empty
+    for the group; peer review not checked.'
+  notes_ru: 'Заметка читателя 2026-12-11: Групповая запись о пяти работах, но DOI указывает на одну (Фрёлих 1968), журнал
+    которой - International Journal of Quantum Chemistry. Издание для группы не задано; рецензирование не проверялось.'
 - id: fukada-marino-bone-piezo
   kind: article
   title: Fukada & Yasuda 1957; Marino & Becker 1970 (piezoelectricity of bone)
@@ -13110,7 +13295,7 @@ sources:
   - Gilletti, A.
   - Muthuswamy, J.
   year: 2006
-  venue: null
+  venue: Journal of Neural Engineering
   ids:
     doi: 10.1088/1741-2560/3/3/001
     url: https://pubmed.ncbi.nlm.nih.gov/16921202
@@ -13167,6 +13352,12 @@ sources:
       Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Peer review process was not checked, so it stays unknown. Publisher affiliation ''independent''
+    looks wrong: PubMed lists the Harrington Department of Bioengineering, Arizona State University; no replacement value
+    was stated.'
+  notes_ru: 'Заметка читателя 2026-12-11: Процесс рецензирования не проверялся, остаётся unknown. Аффилиация «independent»
+    выглядит неверной: PubMed указывает Harrington Department of Bioengineering, Arizona State University; новое значение
+    не названо.'
 - id: gindilis-statement
   kind: other
   title: Statement of astrophysicist Lev Gindilis on Neovius, as relayed in the article
@@ -13640,6 +13831,10 @@ sources:
       из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The stored Wikipedia URL returns 404 and no live replacement is stored. The title names
+    a phenomenon, not a work, so kind ''article'' is not accurate; no article was identified.'
+  notes_ru: 'Заметка читателя 2026-12-11: Сохранённый URL Википедии возвращает 404, живой замены нет. Название обозначает
+    явление, а не работу, поэтому вид «article» неточен; статья не выявлена.'
 - id: gyatso-1998-bon-tibet
   kind: book
   title: Gyatso 1998 (ISBN 978-0691010907); Karmay 1975 (ISBN 978-9004043119); Kvaerne 1995 (ISBN 978-0198263625); Levenson
@@ -13751,6 +13946,10 @@ sources:
       по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Peer review stays unknown; the review procedure for the supplement is not shown. The
+    DOI is a supplement-article DOI confirmed by Crossref.'
+  notes_ru: 'Заметка читателя 2026-12-11: Рецензирование остаётся unknown; процедура рецензирования приложения не показана.
+    DOI относится к статье приложения и подтверждён Crossref.'
 - id: hm10-literature-implicit
   kind: unspecified
   title: Unnamed 'many theories' of silicon-based life
@@ -13834,6 +14033,10 @@ sources:
       и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Series year is not found. The Medium short link in the article text could be recorded,
+    but it does not resolve to the text, so it was not set.'
+  notes_ru: 'Заметка читателя 2026-12-11: Год серии не найден. Короткую ссылку Medium из текста статьи можно записать, но
+    она не ведёт к тексту, поэтому не задана.'
 - id: hm8-literature-implicit
   kind: unspecified
   title: Unnamed 'available data' on Soviet discoid aircraft (Wikipedia 'Discoid Aircraft' linked)
@@ -14175,6 +14378,11 @@ sources:
       с цитатами; цитаты заново найдены проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The repository was archived on 2023-01-10, with 2015 README commits seen; no single year
+    stated. The owner account is the ''intel'' organisation. The title also bundles a LinkedIn profile of a person, which
+    was not opened.'
+  notes_ru: 'Заметка читателя 2026-12-11: Репозиторий архивирован 2023-01-10, видны коммиты README 2015 года; единый год не
+    назван. Владелец - организация intel. Название также включает профиль LinkedIn человека, который не открывался.'
 - id: intel-vtune-itt-doc
   kind: web
   title: 'Intel VTune Profiler user guide 2024.2: Viewing ITT API task data'
@@ -14215,7 +14423,7 @@ sources:
   kind: web
   title: 'Investing.com: BlackBerry''s QNX partners with NVIDIA on autonomous driving platform'
   authors: []
-  year: null
+  year: 2025
   venue: investing.com
   ids:
     doi: null
@@ -14269,6 +14477,10 @@ sources:
       заново найдены проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Byline is ''Investing.com'', so authors stay empty. It is a news item relaying a press
+    release; kind ''web'' is fine.'
+  notes_ru: 'Заметка читателя 2026-12-11: Подпись - «Investing.com», поэтому авторы остаются пустыми. Это новость, пересказывающая
+    пресс-релиз; вид «web» подходит.'
 - id: ions-and-monroe-institute
   kind: other
   title: Institute of Noetic Sciences (IONS) and the Monroe Institute (named as research institutions)
@@ -14473,6 +14685,8 @@ sources:
       найдены проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Only the Facebook link is stored; the Medium version named in the title is not linked.'
+  notes_ru: 'Заметка читателя 2026-12-11: Сохранена только ссылка Facebook; версия на Medium, названная в заголовке, не привязана.'
 - id: isee-chakra-tradition
   kind: tradition
   title: 'Esoteric systems named in the text: chakras, subtle bodies, "Assembly Point"/"Cocoon" (Castaneda-type dreaming terminology),
@@ -14521,6 +14735,10 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Kind ''tradition'' is correct. The title lists several systems with no works; not checkable
+    by design.'
+  notes_ru: 'Заметка читателя 2026-12-11: Вид «tradition» верен. Название перечисляет несколько систем без работ; проверке
+    по замыслу не подлежит.'
 - id: isee-closed-market
   kind: own-publication
   title: '"Closed Market of Artifacts", fragment of the course "Artifacts", Medium'
@@ -14706,6 +14924,8 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Kind ''unspecified'' with all fields empty is correct.'
+  notes_ru: 'Заметка читателя 2026-12-11: Вид «unspecified» при пустых полях верен.'
 - id: isee-moscow-seminar-video
   kind: video
   title: Lecture "Basics of Extrasensory Perception", Moscow, three-day practical seminar (four video parts)
@@ -15180,6 +15400,10 @@ sources:
       заново найдены проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Title and URL are fine. The four previously unopened pages were opened and respond HTTP
+    200. Peer review should read ''n/a'' (vendor docs), which is not an allowed value, so it is unchanged.'
+  notes_ru: 'Заметка читателя 2026-12-11: Название и URL верны. Четыре ранее не открытые страницы теперь открыты и отвечают
+    HTTP 200. Рецензирование должно быть «n/a» (документация вендора), что не входит в допустимые значения, поэтому не менялось.'
 - id: jambonz-platform
   kind: web
   title: Jambonz — open-source CPaaS platform (named; documentation not cited)
@@ -15236,6 +15460,12 @@ sources:
       Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Platform and docs exist and were opened, so resolution can be raised to resolved; access
+    is already open. Publisher is the vendor FirstFive8, Inc. (site footer) and peer review ''n/a''; neither value is in the
+    allowed lists.'
+  notes_ru: 'Заметка читателя 2026-12-11: Платформа и документация существуют и открыты, поэтому разрешение можно повысить
+    до resolved; доступ уже open. Издатель - вендор FirstFive8, Inc. (футер сайта), рецензирование «n/a»; этих значений нет
+    в допустимых списках.'
 - id: japan-hiropon-account
   kind: other
   title: Account of Japanese military research on hiropon (philopon) and 'cat eyes'
@@ -15366,7 +15596,7 @@ sources:
   - Kaznacheev, V. P.
   - Mikhailova, L. P.
   year: 1981
-  venue: null
+  venue: Nauka, Novosibirsk
   ids:
     doi: null
     url: https://www.elibrary.ru/item.asp?id=21382781&
@@ -15422,6 +15652,12 @@ sources:
       из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Duplicate of kaznacheevmikhailova1981; consider merging ids. Access ''open'' is wrong
+    for the stored link, whose page did not open (error page); the correct value was not stated. The article''s ''first publication
+    1966'' is not verified.'
+  notes_ru: 'Заметка читателя 2026-12-11: Дубликат kaznacheevmikhailova1981; стоит объединить идентификаторы. Доступ «open»
+    неверен для сохранённой ссылки: страница не открылась (ошибка); верное значение не названо. «Первая публикация 1966» из
+    статьи не проверена.'
 - id: psychologist-caste-interviews
   kind: interview
   title: Eleven-part video interview on castes between Lord Denis Banchenko and a psychologist and hypnologist (named in the
@@ -15498,7 +15734,7 @@ sources:
   authors:
   - Klushantsev, Pavel Vladimirovich
   year: 1968
-  venue: Leningrad Studio of Popular Science and Educational Films
+  venue: Lennauchfilm
   ids:
     doi: null
     url: https://www.youtube.com/embed/0-j9EQ5Hm9w
@@ -15551,6 +15787,10 @@ sources:
       из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Access ''open'' is wrong: the stored video is unavailable; the correct value was not
+    stated. Kind ''video'' is right.'
+  notes_ru: 'Заметка читателя 2026-12-11: Доступ «open» неверен: сохранённое видео недоступно; верное значение не названо.
+    Вид «video» верен.'
 - id: koenig-radio-luxembourg-1983
   kind: web
   title: Hans Otto König's device and the 1983 Radio Luxembourg broadcast
@@ -15604,7 +15844,7 @@ sources:
   ids:
     doi: 10.1073/pnas.1322174111
     url: https://www.pnas.org/content/111/20/7379
-  peer_review: unknown
+  peer_review: 'yes'
   publisher_affiliation: independent
   retracted: 'no'
   access: open
@@ -15656,6 +15896,10 @@ sources:
       с цитатами; цитаты заново найдены проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Design: randomized controlled, 12 + 12 healthy males, untrained control group. Blinding
+    and registration were not read. Other fields are correct.'
+  notes_ru: 'Заметка читателя 2026-12-11: Дизайн: рандомизированное контролируемое, 12 + 12 здоровых мужчин, нетренированная
+    контрольная группа. Ослепление и регистрация не читались. Остальные поля верны.'
 - id: kozyrev-time-work
   kind: unspecified
   title: Nikolai Kozyrev's work on time as a physical medium (anisotropy, 'time radiation')
@@ -15712,6 +15956,11 @@ sources:
       Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: A specific candidate is now available: a 1967 Kozyrev paper (translation PDF). ''Time
+    radiation'' is not the paper''s vocabulary. Do not mark resolved without the author''s confirmation that it was the intended
+    work.'
+  notes_ru: 'Заметка читателя 2026-12-11: Теперь есть конкретный кандидат: статья Козырева 1967 года (PDF перевода). «Излучение
+    времени» - не терминология статьи. Не считать разрешённым без подтверждения автора, что имелась в виду эта работа.'
 - id: kozyrev-works-time
   kind: other
   title: Works of N. A. Kozyrev on the nature of time (no title given; link to a djvu file)
@@ -15749,7 +15998,7 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: kp-2005-tractor-plant-ufo
   kind: media-article
-  title: Komsomolskaya Pravda, 2005-08-24, 'Were UFOs built at the tractor plant?' (working title)
+  title: Komsomolskaya Pravda, 2005-08-24, 'Were UFOs built at the tractor plant?'
   authors:
   - Kuzina, Svetlana
   year: 2005
@@ -15804,6 +16053,10 @@ sources:
       из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The archived header shows time 13:04 while the ASRP article gives 15:04 (possible timezone
+    or capture difference, unresolved). Publisher is the newspaper Komsomolskaya Pravda, a value not in the allowed list.'
+  notes_ru: 'Заметка читателя 2026-12-11: В архивном заголовке время 13:04, в статье ASRP - 15:04 (возможно часовой пояс или
+    время захвата, не выяснено). Издатель - газета «Комсомольская правда», такого значения нет в допустимом списке.'
 - id: kp-reader-letter-tractor-plant
   kind: other
   title: Letter from a former compatriot in the USA to a newspaper's website, retold in the KP piece
@@ -16016,7 +16269,7 @@ sources:
   ids:
     doi: null
     url: https://dev.to/anttiviljami/comparing-rest-graphql-trpc-12n8
-  peer_review: unknown
+  peer_review: 'no'
   publisher_affiliation: independent
   retracted: unknown
   access: open
@@ -16062,6 +16315,10 @@ sources:
       и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Kind ''article'' is a blog post. The author discloses commercial interest in REST/OpenAPI
+    tooling; ''independent'' still fits. Title, year, venue and author are correct.'
+  notes_ru: 'Заметка читателя 2026-12-11: Вид «article» - это пост в блоге. Автор раскрывает коммерческий интерес к инструментам
+    REST/OpenAPI; «independent» всё ещё подходит. Название, год, издание и автор верны.'
 - id: kurian-quote
   kind: oral-teaching
   title: 'Thomas Kurian (CEO, Google Cloud): ''the next frontier'' remark on agentic workflows'
@@ -16163,15 +16420,18 @@ sources:
   title: EEG Power Spectrum Analysis to the Human Impact of Energy Crystal
   authors:
   - Lai, W.-D.
+  - Liao
+  - Shih
+  - Chen
   year: 2012
-  venue: null
+  venue: 2012 International Conference on Systems and Informatics (ICSAI2012), IEEE
   ids:
     doi: 10.1109/icsai.2012.6223314
     url: https://www3.nccu.edu.tw/~mujinc/journal92/5-58.pdf
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: 'no'
-  access: closed
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -16298,9 +16558,13 @@ sources:
       из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The source is a claim set, not a work, so year null is right. No correction is possible
+    without an identified interview.'
+  notes_ru: 'Заметка читателя 2026-12-11: Источник — набор утверждений, а не работа, поэтому year null верно. Исправление
+    невозможно без установленного интервью.'
 - id: lazar-account-earlier-part
   kind: own-publication
-  title: Earlier part of this series retelling Robert Lazar's account of a craft interior
+  title: Part seven of the author series
   authors:
   - Banchenko, Denis Yurievich
   year: null
@@ -16354,6 +16618,10 @@ sources:
       сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Reader opened part seven of the author series; it is not a Lazar document. Resolution
+    can be marked resolved (not a source field). Kind own-publication is right.'
+  notes_ru: 'Заметка читателя 2026-12-11: Читатель открыл седьмую часть авторской серии; это не документ Лазара. Разрешение
+    можно отметить как resolved (не поле источника). Kind own-publication верен.'
 - id: lazar-claims-interviews
   kind: interview
   title: Bob Lazar's statements (disc obtained via archaeological excavations; Zeta Reticuli)
@@ -16436,6 +16704,10 @@ sources:
       из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The source should be split into separate items (Knapp 1989 broadcast, Rogan podcast,
+    The Lazar Tape), each with its own date and URL. Year stays null until then.'
+  notes_ru: 'Заметка читателя 2026-12-11: Источник нужно разделить на отдельные записи (передача Кнаппа 1989, подкаст Рогана,
+    The Lazar Tape), каждая со своей датой и URL. До этого year остаётся null.'
 - id: lazar-corbell-larry-king-2019
   kind: video
   title: Interview of Lazar and director Jeremy Corbell by Larry King, 2019
@@ -16523,14 +16795,14 @@ sources:
   authors:
   - Lehti, Raimo
   year: 1998
-  venue: null
+  venue: Acta Astronautica
   ids:
     doi: 10.1016/s0094-5765(98)00033-2
     url: https://www.sciencedirect.com/science/article/abs/pii/S0094576598000332
   peer_review: 'yes'
   publisher_affiliation: unknown
   retracted: 'no'
-  access: unknown
+  access: closed
   license: unknown
   file: null
   sha256: null
@@ -16579,6 +16851,10 @@ sources:
       и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Year 1998 and author Lehti, Raimo are confirmed via OpenAlex. Crossref prints the issue
+    as 10-12, while ASRP says issue 10; that is a citation detail for the ASRP article.'
+  notes_ru: 'Заметка читателя 2026-12-11: Год 1998 и автор Lehti, Raimo подтверждены через OpenAlex. Crossref указывает выпуск
+    10-12, а ASRP — выпуск 10; это деталь цитирования в статье ASRP.'
 - id: lenin-mausoleum-film
   kind: video
   title: Film about Lenin's Mausoleum and the history of science in the USSR
@@ -16704,6 +16980,10 @@ sources:
       проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: No author is printed, so authors stays empty. Kind media-article and year 2013 are correct.
+    The page carries an updated-2026 stamp.'
+  notes_ru: 'Заметка читателя 2026-12-11: Автор не указан, поэтому authors пуст. Kind media-article и год 2013 верны. На странице
+    есть отметка об обновлении 2026.'
 - id: lenton-2018-selection-for-gaia
   kind: article
   title: Lenton T. M., Daines S. J., Dyke J. G., Nicholson A. E., Wilkinson D. M., Williams H. T. P., "Selection for Gaia
@@ -16773,13 +17053,19 @@ sources:
       Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Access open is only partly true: the published version is paywalled, while an accepted
+    manuscript is open in the University of Exeter repository (all rights reserved). DOI matches, so resolution can be resolved.
+    Year 2018 is correct.'
+  notes_ru: 'Заметка читателя 2026-12-11: Access open верен лишь частично: опубликованная версия платная, принятая рукопись
+    открыта в репозитории Университета Эксетера (все права защищены). DOI совпадает, разрешение можно считать resolved. Год
+    2018 верен.'
 - id: lenton-latour-2018-gaia-2
   kind: article
   title: 'Lenton T. M., Latour B., "Gaia 2.0: Could humans add some level of self-awareness to Earth''s self-regulation?"'
   authors:
   - Lenton, Timothy M.
   - Latour, Bruno
-  year: null
+  year: 2018
   venue: Science
   ids:
     doi: 10.1126/science.aau0427
@@ -16835,6 +17121,12 @@ sources:
       с цитатами; цитаты заново найдены проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The piece is a commentary or perspective rather than a research article; no allowed kind
+    value fits better, so kind is unchanged. Access closed is true for the published version; an author version is open in
+    the Exeter repository. Crossref short title is Gaia 2.0.'
+  notes_ru: 'Заметка читателя 2026-12-11: Текст — комментарий или перспектива, а не исследовательская статья; подходящего
+    значения kind нет, поэтому kind не меняется. Access closed верен для опубликованной версии; авторская версия открыта в
+    репозитории Эксетера. Краткое название в Crossref — Gaia 2.0.'
 - id: magician-friend-conversations
   kind: oral-teaching
   title: Conversations with a magician friend of the author (dedicatee)
@@ -16957,6 +17249,10 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Kind tradition is acceptable and ids are empty. The entry is better described as the
+    author''s own framework drawing on chakra vocabulary.'
+  notes_ru: 'Заметка читателя 2026-12-11: Kind tradition допустим, ids пусты. Запись лучше описать как собственную схему автора,
+    использующую лексику чакр.'
 - id: lib-close-intimate-contacts
   kind: own-publication
   title: '"Close intimate contacts of the third degree", Facebook business profile / Medium (Lord Denis Banchenko)'
@@ -17645,6 +17941,12 @@ sources:
       сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: ids.url covers only /docs/developer, but the article also cites the site root and /docs/app/system-requirements,
+    so the entry mixes three pages. Pages carry no date except the blog post (2025-07-08), so year stays null. The appraisal
+    basis metadata is outdated: contents were read.'
+  notes_ru: 'Заметка читателя 2026-12-11: ids.url покрывает только /docs/developer, но статья также цитирует корень сайта
+    и /docs/app/system-requirements, так что запись смешивает три страницы. Даты нет у страниц, кроме блог-поста (2025-07-08),
+    поэтому year остаётся null. Основание оценки metadata устарело: содержимое прочитано.'
 - id: lmstudio-github
   kind: web
   title: LM Studio GitHub organisation
@@ -17704,6 +18006,12 @@ sources:
       из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Kind web fits less well than code repository, which is not an allowed value; the org
+    page plus repositories is closer to repository. Authors LM Studio is fine. The licence claims need three repositories
+    that are not recorded.'
+  notes_ru: 'Заметка читателя 2026-12-11: Kind web подходит хуже, чем репозиторий кода, которого нет в списке; страница организации
+    с репозиториями ближе к репозиторию. Авторы LM Studio верны. Утверждения о лицензии требуют трёх репозиториев, которые
+    не записаны.'
 - id: lmstudio-github-lms
   kind: web
   title: LM Studio GitHub organisation
@@ -17918,8 +18226,8 @@ sources:
   title: Fluoride deposition in the aged human pineal gland
   authors:
   - Luke, J.
-  year: null
-  venue: null
+  year: 2001
+  venue: Caries Research
   ids:
     doi: 10.1159/000047443
     url: https://pubmed.ncbi.nlm.nih.gov/11275672/
@@ -17983,13 +18291,19 @@ sources:
       и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Peer review stays unknown (not verified in what was read). Authors Luke, J. matches Crossref;
+    the article gives first name Jennifer, not in the record. Sample is 11 aged cadavers, an observational cadaver assay.
+    Retracted no is consistent. The article''s claim of NCBI publication is wrong: PubMed only indexes it.'
+  notes_ru: 'Заметка читателя 2026-12-11: Рецензирование остаётся unknown (не проверено). Автор Luke, J. совпадает с Crossref;
+    статья называет имя Jennifer, его нет в записи. Выборка — 11 трупов пожилых, наблюдательный анализ. Retracted no согласуется.
+    Утверждение статьи об издании в NCBI неверно: PubMed только индексирует.'
 - id: lynn-iq-decline
   kind: article
   title: Richard Lynn on the decline of IQ since 1950 (Americans, Europeans, Australians)
   authors:
   - Lynn, Richard
   year: null
-  venue: University of Ulster
+  venue: null
   ids:
     doi: null
     url: null
@@ -18047,6 +18361,11 @@ sources:
       из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Kind article is not confirmed (could be a news report). A candidate DOI is recorded only
+    in the identification note; ids.doi null stays correct as the work is unresolved. Year stays null; there is no support
+    for 2014.'
+  notes_ru: 'Заметка читателя 2026-12-11: Kind article не подтверждён (возможно, новостной отчёт). Кандидат DOI записан только
+    в примечании; ids.doi null верно, пока работа не установлена. Year остаётся null; для 2014 нет подтверждения.'
 - id: macrae-2005-spr
   kind: article
   title: Alexander Macrae's 2005 report of EVP recording sessions with a self-designed device
@@ -18181,6 +18500,8 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Publisher affiliation asrp-affiliated is consistent with the resolution note.'
+  notes_ru: 'Заметка читателя 2026-12-11: Publisher_affiliation asrp-affiliated согласуется с примечанием о разрешении.'
 - id: magic-tradition
   kind: tradition
   title: '''Magic'' as understood and applied by Mages (the author''s school): seven bodies, Genius, Sephiroth, Tarot system'
@@ -18191,7 +18512,7 @@ sources:
     doi: null
     url: null
   peer_review: unknown
-  publisher_affiliation: unknown
+  publisher_affiliation: asrp-affiliated
   retracted: unknown
   access: unknown
   license: unknown
@@ -18231,6 +18552,11 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Unknown affiliation is inconsistent with the resolution note (author''s own books and
+    courses) and with sibling entries magictheoryasrp and magictraditiontotem, which are asrp-affiliated; the appraisal does
+    not record it either.'
+  notes_ru: 'Заметка читателя 2026-12-11: Unknown не согласуется с примечанием о разрешении (собственные книги и курсы автора)
+    и с соседними записями magictheoryasrp и magictraditiontotem, которые asrp-affiliated; в оценке это тоже не записано.'
 - id: magic-tradition-totem
   kind: tradition
   title: '''Magic'' as a tradition and concept (Magical, Biogenic, Technogenic civilizations; Totems, Egregores, Genius of
@@ -18371,6 +18697,12 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: cited_in lists article lines 7 and 90 only, but findings also cite this source at lines
+    13 and 17 (five mummy findings), so cited_in is incomplete. Kind tradition is fine; peer review unknown is accurate as
+    no publication exists.'
+  notes_ru: 'Заметка читателя 2026-12-11: cited_in перечисляет только строки 7 и 90, но выводы также цитируют источник в строках
+    13 и 17 (пять выводов о мумиях), поэтому cited_in неполон. Kind tradition верен; peer review unknown точен, публикации
+    нет.'
 - id: magical-tradition-system
   kind: tradition
   title: The 'Magical Tradition' and the 'System' (Consciousness of the planet Earth) taught in the author's school
@@ -18418,6 +18750,10 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: cited_in lists covid article lines 84, 92, 120, 148. Findings cite lines 78 and 136,
+    which are not listed; line 148 has no finding. cited_in does not match the findings.'
+  notes_ru: 'Заметка читателя 2026-12-11: cited_in перечисляет строки 84, 92, 120, 148 статьи о covid. Выводы цитируют строки
+    78 и 136, которых нет в списке; у строки 148 нет вывода. cited_in не соответствует выводам.'
 - id: magtech-banchenko-new-methods-article
   kind: own-publication
   title: '''New methods in teaching'' (article by Lord Denis Banchenko, Facebook post)'
@@ -18648,6 +18984,12 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Year is null; a search snippet gives broadcast date 2002-11-25, but it was not confirmed
+    by opening the TheTVDB page. NTV matches the snippet. The snippet calls the programme Gordon / Gordon 00:30, not Dialogues.
+    Guests are as stated by the article only.'
+  notes_ru: 'Заметка читателя 2026-12-11: Year null; во фрагменте поиска дата эфира 2002-11-25, но страница TheTVDB не открыта,
+    дата не подтверждена. NTV совпадает со фрагментом. Фрагмент называет программу Gordon / Gordon 00:30, а не Dialogues.
+    Гости указаны только по статье.'
 - id: magtech-gordon-program-wiki
   kind: web
   title: Gordon ('Dialogues') - popular-science TV programme, NTV, 10 September 2001 - 25 December 2003 (Wikipedia, as linked)
@@ -18820,6 +19162,8 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Kind tradition is fine; peer review unknown is accurate as there is no publication.'
+  notes_ru: 'Заметка читателя 2026-12-11: Kind tradition верен; peer review unknown точен, публикации нет.'
 - id: magtech-mkultra-wiki
   kind: web
   title: MK-Ultra - Wikipedia (ru), as linked
@@ -18985,6 +19329,10 @@ sources:
       метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Author Temnov, Nikolai is not confirmed by any item found; treat it as the article caption
+    only. Year is null; none was found.'
+  notes_ru: 'Заметка читателя 2026-12-11: Автор Temnov, Nikolai не подтверждён найденными материалами; считать только подписью
+    в статье. Year null; не найден.'
 - id: magtech-smirnov-wiki
   kind: web
   title: Igor Smirnov (scientist) - Wikipedia, as linked
@@ -19033,6 +19381,10 @@ sources:
       и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Stored venue says ru-mirror and en, but only the en page URL is stored and only the en
+    page was opened. Title is fine.'
+  notes_ru: 'Заметка читателя 2026-12-11: В venue указано ru-зеркало и en, но сохранён URL только en-страницы и открыта только
+    она. Название верно.'
 - id: magtech-strugatsky-inhabited-island
   kind: book
   title: The Inhabited Island (novella)
@@ -19332,6 +19684,11 @@ sources:
       заново найдены проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Authors is empty: the organisation behind the spec is not named on the page read, so
+    it is left unfilled. Year is null; no date on the page. Kind other could be specification or documentation, which is not
+    an allowed value.'
+  notes_ru: 'Заметка читателя 2026-12-11: Authors пуст: организация, стоящая за спецификацией, не названа на прочитанной странице.
+    Year null; даты нет. Kind other мог бы быть спецификацией или документацией, но такого значения нет.'
 - id: medium-adk-article
   kind: article
   title: 'How to Integrate Google ADK with a Custom Interface: A Step-by-Step Guide with Examples (Medium)'
@@ -19705,6 +20062,12 @@ sources:
       заново найдены проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Year is null; the pages are dated 2023-12-11 and 2025-06-02, so no single year fits.
+    Title is loose: two pages are a 2023 symposium article, two are a 2025 column; the 2023 page 1 covers uT-Kernel 3.0 open-sourcing
+    and a programming contest. Kind web is fine.'
+  notes_ru: 'Заметка читателя 2026-12-11: Year null; страницы датированы 2023-12-11 и 2025-06-02, единого года нет. Название
+    неточное: две страницы — статья о симпозиуме 2023, две — колонка 2025; страница 1 (2023) о открытии uT-Kernel 3.0 и конкурсе
+    программирования. Kind web верен.'
 - id: morphogenetic-fields
   kind: unspecified
   title: Concept of morphogenetic fields (unspecified)
@@ -19759,11 +20122,13 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Kind unspecified is accurate.'
+  notes_ru: 'Заметка читателя 2026-12-11: Kind unspecified точен.'
 - id: moscovium-naming-2015
   kind: other
-  title: Naming of element 115 as moscovium in 2015
+  title: Naming of element 115 as moscovium in 2016
   authors: []
-  year: null
+  year: 2016
   venue: null
   ids:
     doi: null
@@ -19816,6 +20181,10 @@ sources:
       из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: the stored identification note "recommendation 2015, final 28.11.2016" is misleading:
+    the December 2015 announcement only verified the discovery; the name was proposed in June 2016.'
+  notes_ru: 'Заметка читателя 2026-12-11: сохранённая заметка «рекомендация 2015, финал 28.11.2016» вводит в заблуждение:
+    объявление декабря 2015 лишь подтвердило открытие, название предложено в июне 2016.'
 - id: mrkl
   kind: other
   title: MRKL approach, expanded in the article as 'Mindstorm Reasoning Knowledge Language'
@@ -19956,15 +20325,20 @@ sources:
       из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: peer review is inferred from the journal, not read in the paper, so it stays unknown.
+    The work is a single-case study (PubMed: Case Reports). Volume 172, pages 632-641. Authors, year, venue and closed access
+    confirmed.'
+  notes_ru: 'Заметка читателя 2026-12-11: рецензирование выведено из журнала, статья не читалась, остаётся unknown. Работа
+    — описание одного случая (PubMed: Case Reports). Том 172, с. 632-641. Авторы, год, журнал и закрытый доступ подтверждены.'
 - id: navair-ufo-videos
   kind: video
   title: Three US Navy videos GOFAST, GIMBAL, FLIR released through NAVAIR
   authors: []
-  year: null
-  venue: null
+  year: 2020
+  venue: Naval Air Systems Command FOIA Reading Room
   ids:
     doi: null
-    url: null
+    url: https://www.navair.navy.mil/foia/documents
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
@@ -20017,6 +20391,12 @@ sources:
       сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: official file names are FLIR.mp4, GIMBAL.wmv, GOFAST.wmv (not FLIR1). The NAVAIR URL
+    comes from the DoD statement and was not opened. Companion document: the DoD statement on the release of historical Navy
+    videos.'
+  notes_ru: 'Заметка читателя 2026-12-11: официальные файлы: FLIR.mp4, GIMBAL.wmv, GOFAST.wmv (не FLIR1). URL NAVAIR взят
+    из заявления Минобороны и не открывался. Сопутствующий документ: заявление Минобороны о публикации исторических видео
+    ВМС.'
 - id: navigation-computer-quotation
   kind: unspecified
   title: Block quotation defining the 'navigation computer' of a Vimana, given without attribution
@@ -20112,7 +20492,7 @@ sources:
   authors:
   - Neovius, Edvard
   year: 1876
-  venue: null
+  venue: Finska Litteratur-sällskapets tryckeri, Helsinki
   ids:
     doi: null
     url: https://rusneb.ru/catalog/000200_000018_v19_rc_1407660/
@@ -20175,6 +20555,12 @@ sources:
       с цитатами; цитаты заново найдены проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: stored 1876 is the second edition; the first is 1875 (Hietala p.361). Secondary sources
+    call it a pamphlet (75 pages per the RNL record). Swedish title confirmed; the English title is a back-translation used
+    by Hietala. The claim of a single copy worldwide is unsupported.'
+  notes_ru: 'Заметка читателя 2026-12-11: сохранённый 1876 — второе издание, первое вышло в 1875 (Hietala, с.361). Вторичные
+    источники называют это брошюрой (75 страниц по записи РНБ). Шведское название подтверждено; английское — обратный перевод,
+    как у Hietala. Утверждение об единственном экземпляре в мире не подтверждено.'
 - id: neuralink-update-2024
   kind: article
   title: Neuralink Clinical Update, 2024
@@ -20477,6 +20863,10 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: this is a service, not a citable source; treat it as an illustration. The stored URL
+    covers only PyPI; npm is https://www.npmjs.com/ (docs at https://docs.npmjs.com/).'
+  notes_ru: 'Заметка читателя 2026-12-11: это сервис, а не цитируемый источник; считать иллюстрацией. Сохранённый URL покрывает
+    только PyPI; npm — https://www.npmjs.com/ (документация https://docs.npmjs.com/).'
 - id: ntv-buddha-statue-mummy
   kind: video
   title: NTV video 'In a Buddha statue a thousand-year-old mummy of a meditating monk was found'
@@ -20514,10 +20904,10 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: nvidia-blog
   kind: web
-  title: 'NVIDIA Blog: Accelerate Larger LLMs Locally on RTX With LM Studio'
+  title: How to Accelerate Larger LLMs Locally on RTX With LM Studio
   authors:
-  - NVIDIA
-  year: null
+  - Clayton, Jesse
+  year: 2024
   venue: NVIDIA Blog
   ids:
     doi: null
@@ -20577,9 +20967,14 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: the model is Gemma 2 27B, not ''Gemini 2-27B'' as the ASRP article prints; this is an
+    error in the citing article. Publisher is the hardware vendor''s own blog: independent of ASRP, but not an independent
+    test.'
+  notes_ru: 'Заметка читателя 2026-12-11: модель — Gemma 2 27B, а не «Gemini 2-27B», как напечатано в статье ASRP; это ошибка
+    цитирующей статьи. Издатель — собственный блог производителя железа: независим от ASRP, но это не независимый тест.'
 - id: nvidia-nsight-named
   kind: other
-  title: NVIDIA Nsight profiling tools
+  title: NVIDIA Nsight Systems
   authors: []
   year: null
   venue: null
@@ -20633,6 +21028,10 @@ sources:
       не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Nsight Compute (CUDA kernel profiler) is a separate product, not covered by the opened
+    page.'
+  notes_ru: 'Заметка читателя 2026-12-11: Nsight Compute (профилировщик CUDA-ядер) — отдельный продукт, открытая страница
+    его не покрывает.'
 - id: nyt-1979-cia-ufo-papers
   kind: media-article
   title: The New York Times, 14 January 1979, p. 23, 'C.I.A. Papers Detail U.F.O. Surveillance' (as quoted)
@@ -20641,7 +21040,7 @@ sources:
   venue: The New York Times
   ids:
     doi: null
-    url: null
+    url: http://www.nytimes.com/1979/01/14/archives/cia-papers-detail-ufo-surveillance-agencys-secret-studies-convince.html
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
@@ -20682,6 +21081,10 @@ sources:
       из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: the redirect slug suggests a subtitle (''...agencys-secret-studies-convince...''), full
+    text not seen, so the title is unchanged. A CIA reading-room copy exists per a search listing (node 764915), not opened.'
+  notes_ru: 'Заметка читателя 2026-12-11: слаг редиректа намекает на подзаголовок (''...agencys-secret-studies-convince...''),
+    полный текст не виден, название не меняется. Копия в читальном зале ЦРУ есть по поисковой выдаче (node 764915), не открывалась.'
 - id: obsidian-notion
   kind: other
   title: Obsidian and Notion (note-taking systems)
@@ -20823,7 +21226,7 @@ sources:
     doi: null
     url: https://www.ojp.gov/ncjrs/virtual-library/abstracts/psychics-and-police-work
     archive: http://web.archive.org/web/20260212122521/https://www.ojp.gov/ncjrs/virtual-library/abstracts/psychics-and-police-work
-  peer_review: unknown
+  peer_review: 'no'
   publisher_affiliation: unknown
   retracted: unknown
   access: unknown
@@ -20875,6 +21278,11 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: the stored URL no longer serves the abstract; use the web.archive.org snapshot already
+    in ids.archive. Title, venue, year, volume, issue, pages and author confirmed by the abstract page. Nothing on retraction.'
+  notes_ru: 'Заметка читателя 2026-12-11: сохранённый URL больше не отдаёт аннотацию; использовать снимок web.archive.org
+    из ids.archive. Название, издание, год, том, номер, страницы и автор подтверждены страницей аннотации. О ретракции ничего
+    нет.'
 - id: olivelle-1998-early-upanisads
   kind: book
   title: The Early Upanisads (Olivelle 1998, pp. 3-12; with Deutsch & Dalvi 2004)
@@ -21054,11 +21462,11 @@ sources:
   origin: agent:2026-12-09:run-arcanum12th-documents-0101
 - id: perov-rabbit-experiments-1965-67
   kind: report
-  title: Experiments with 'inductor' and 'perceptual' rabbits, 1965-1967, team led by V. P. Perov (retold in the Krasnogorskaya
-    volume)
+  title: 'V.P. Perov, [Setting up a study of the link between sensorily separated bio-objects], in: Krasnogorskaya N.V. (ed.),
+    Electromagnetic fields in the biosphere, vol.1, 1984, p.362 ff.'
   authors:
   - Perov, V. P.
-  year: 1967
+  year: 1984
   venue: null
   ids:
     doi: null
@@ -21107,6 +21515,11 @@ sources:
       не проверяемо 2. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: the reference is secondary (via Kernbach ref [59]). Kernbach gives 36 experiments / 535
+    cycles; the ASRP article says 35 / 535, which may explain the arithmetic mismatch (15 per experiment gives 525 for 35,
+    540 for 36).'
+  notes_ru: 'Заметка читателя 2026-12-11: ссылка вторичная (через Kernbach ref [59]). У Kernbach 36 опытов / 535 циклов; в
+    статье ASRP 35 / 535, что может объяснять арифметическое расхождение (15 на опыт даёт 525 для 35 и 540 для 36).'
 - id: perov-rabbit-experiments-1965-67-dreams-bio
   kind: report
   title: V. P. Perov and colleagues, telepathy experiments with rabbits, 1965-1967 (published 1978 and 1984)
@@ -21169,6 +21582,11 @@ sources:
       не проверяемо 8. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: same work as perov-rabbit-experiments-1965-67 under two ids; consider merging or cross-linking.
+    1984 is the volume''s publication year; the 1978 publication named in the article is not identified. Perov''s degree not
+    checked.'
+  notes_ru: 'Заметка читателя 2026-12-11: та же работа, что perov-rabbit-experiments-1965-67, под двумя id; стоит слить или
+    связать. 1984 — год издания тома; публикация 1978 года из статьи не установлена. Степень Перова не проверена.'
 - id: peterson-fate-1987
   kind: article
   title: Spiricom or Spiricon
@@ -22467,12 +22885,12 @@ sources:
   - Levi, R.
   - Hess, K.
   - Markram, H.
-  year: null
+  year: 2017
   venue: Frontiers in Computational Neuroscience
   ids:
     doi: 10.3389/fncom.2017.00048
     url: https://www.frontiersin.org/articles/10.3389/fncom.2017.00048/full
-  peer_review: unknown
+  peer_review: 'yes'
   publisher_affiliation: unknown
   retracted: 'no'
   access: open
@@ -22523,6 +22941,10 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: license is CC BY per the journal page (Creative Commons Attribution License); the license
+    field is outside the allowed change list.'
+  notes_ru: 'Заметка читателя 2026-12-11: лицензия CC BY по странице журнала (Creative Commons Attribution License); поле
+    license вне списка допустимых изменений.'
 - id: rfc-3261
   kind: other
   title: 'RFC 3261 - SIP: Session Initiation Protocol'
@@ -22969,6 +23391,10 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: scope of each standard confirmed at summary level only (existence); editions are still
+    unknown.'
+  notes_ru: 'Заметка читателя 2026-12-11: область каждого стандарта подтверждена лишь на уровне аннотации (существование);
+    редакции по-прежнему неизвестны.'
 - id: saif
   kind: web
   title: Google Secure AI Framework (SAIF)
@@ -23165,6 +23591,10 @@ sources:
       не проверяемо 2. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: the citing article spells one author ''Nazarov G.A.'' (line 37) and ''Nazarova G.A.''
+    (line 42); unresolved here.'
+  notes_ru: 'Заметка читателя 2026-12-11: статья пишет одного автора как «Nazarov G.A.» (строка 37) и «Nazarova G.A.» (строка
+    42); здесь не разрешено.'
 - id: saveliev-lectures-human-morphology
   kind: oral-teaching
   title: Lectures of Professor S. V. Saveliev, Institute of Human Morphology, Russian Academy of Sciences
@@ -23213,7 +23643,7 @@ sources:
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: closed
   license: unknown
   file: null
   sha256: null
@@ -23257,6 +23687,8 @@ sources:
       переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: the stored title is the corner''s description, not the video''s real title.'
+  notes_ru: 'Заметка читателя 2026-12-11: сохранённое название — описание уголка, а не настоящее название видео.'
 - id: savelyeva-dissertation
   kind: thesis
   title: Dissertation text by Savelyeva (ens.mil.ru), linked for phosphorus, calcium and magnesium exchange
@@ -23784,16 +24216,21 @@ sources:
       1, не проверяемо 1. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: title ''no source'' is correct. Suggested stable references: Pittet 2018 (Eurosurveillance,
+    open) and Schreiner 2020 (open).'
+  notes_ru: 'Заметка читателя 2026-12-11: название «без источника» верно. Предлагаемые стабильные ссылки: Pittet 2018 (Eurosurveillance,
+    открыт) и Schreiner 2020 (открыт).'
 - id: semmelweis-reflex-article
   kind: web
   title: Article "Semmelweis reflex" on neveev.ru
-  authors: []
+  authors:
+  - Neveev, A.
   year: null
   venue: null
   ids:
     doi: null
     url: http://neveev.ru/articles/Semmelweis%20reflex/
-  peer_review: unknown
+  peer_review: 'no'
   publisher_affiliation: unknown
   retracted: unknown
   access: open
@@ -23841,6 +24278,10 @@ sources:
       проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: the live link returns 403 but the archived snapshot opens, so the item is readable. Self-published
+    blog essay.'
+  notes_ru: 'Заметка читателя 2026-12-11: живая ссылка даёт 403, но архивный снимок открывается, источник читаем. Самиздатный
+    блог-эссе.'
 - id: semmelweis-wikipedia
   kind: web
   title: Ignaz Semmelweis (Wikipedia, as linked in the article)
@@ -23901,6 +24342,9 @@ sources:
       заново найдены проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: living page; the text read is the version served on 2026-12-11. Kind web, empty year
+    and venue are fine.'
+  notes_ru: 'Заметка читателя 2026-12-11: живая страница; прочитана версия от 2026-12-11. Тип web, пустые год и издание допустимы.'
 - id: senkowski-itc
   kind: other
   title: Ernst Senkowski's term 'instrumental transcommunication'
@@ -24225,11 +24669,11 @@ sources:
   authors:
   - Sharf, T.
   year: 2022
-  venue: null
+  venue: Nature Communications
   ids:
     doi: 10.1038/s41467-022-32115-4
     url: https://www.nature.com/articles/s41467-022-32115-4
-  peer_review: unknown
+  peer_review: 'yes'
   publisher_affiliation: independent
   retracted: 'no'
   access: open
@@ -24279,6 +24723,10 @@ sources:
       по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: the paper has 16 authors but only Sharf, T. is stored; the other names were not given.
+    Retraction ''no'' is consistent with Europe PMC; the Crossref update check could not be retrieved.'
+  notes_ru: 'Заметка читателя 2026-12-11: у статьи 16 авторов, а сохранён только Sharf, T.; остальные имена не приведены.
+    Отсутствие ретракции согласуется с Europe PMC; проверку обновлений Crossref получить не удалось.'
 - id: siamese-twins-statistics-implicit
   kind: unspecified
   title: Unnamed statistics of clinics separating Siamese twins
@@ -24811,6 +25259,10 @@ sources:
       по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: authors Meek and O''Neil are the corner''s inference, not a citation in the article.
+    Kind ''other'' (narrative account) is acceptable.'
+  notes_ru: 'Заметка читателя 2026-12-11: авторы Meek и O''Neil — вывод уголка, а не цитата из статьи. Тип ''other'' (повествовательный
+    рассказ) допустим.'
 - id: spiricom-manual-1982
   kind: report
   title: 'Spiricom: An Electromagnetic-etheric Systems Approach to Communications with Other Levels of Human Consciousness
@@ -24958,6 +25410,10 @@ sources:
       сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: the URL serves the guide titled ''Startup technical guide: AI agents'' and it has now
+    been opened. File metadata shows creation in 2025-11, which may be a revision date, so year is left empty.'
+  notes_ru: 'Заметка читателя 2026-12-11: URL отдаёт руководство «Startup technical guide: AI agents», теперь оно открыто.
+    Метаданные файла показывают создание в 2025-11, это может быть дата ревизии, поэтому год не задан.'
 - id: stealth-chasing-invisible-film
   kind: video
   title: Documentary "Stealth - Chasing the Invisible", TV channel Russia with Lens Media studio
@@ -25069,14 +25525,14 @@ sources:
   - Nazarova, G. A.
   - Alekseeva, E. V.
   year: 2012
-  venue: Bulletin of Experimental Biology and Medicine, vol. 156, no. 6
+  venue: Bulletin of Experimental Biology and Medicine, vol. 153, no. 6
   ids:
     doi: null
     url: https://www.elibrary.ru/item.asp?id=17769589
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: open
+  access: closed
   license: unknown
   file: null
   sha256: null
@@ -25125,6 +25581,12 @@ sources:
       Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: pages 788-790. Volume 156 in the article is wrong; the author is Nazarova, not ''Nazarov''.
+    Access is login-required, mapped to closed. Peer review of this paper is not recorded (eLibrary: no data), so it stays
+    unknown. English title is a free translation.'
+  notes_ru: 'Заметка читателя 2026-12-11: страницы 788-790. Том 156 в статье неверен; автор Nazarova, а не «Nazarov». Доступ
+    по логину, сопоставлен с closed. Рецензирование этой статьи не записано (eLibrary: нет данных), остаётся unknown. Английское
+    название — вольный перевод.'
 - id: sylphs-interview-video
   kind: interview
   title: Interview "Касты. Часть X" with an international psychologist on Elementals of Air (Sylphs) (embedded video)
@@ -25793,15 +26255,16 @@ sources:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0101
 - id: translator-testimony-omega-disc
-  kind: interview
+  kind: media-article
   title: Testimony of a technical translator who served captive German designers, retold with quotation
-  authors: []
-  year: null
-  venue: null
+  authors:
+  - Tolmachev, Sergey
+  year: 2007
+  venue: TechInsider (techinsider.ru)
   ids:
     doi: null
     url: null
-  peer_review: unknown
+  peer_review: 'no'
   publisher_affiliation: unknown
   retracted: unknown
   access: open
@@ -25841,6 +26304,8 @@ sources:
       сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: the note refers to a url ''above'' but gives none, so the url is not changed.'
+  notes_ru: 'Заметка читателя 2026-12-11: заметка ссылается на url «выше», но не приводит его, поэтому url не меняется.'
 - id: triune-brain-model
   kind: other
   title: Triune brain model ('three in one - three types of brain', reptilian brain, neocortex)
@@ -25894,11 +26359,15 @@ sources:
       не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: no source work is identified; MacLean 1990 is only a suggestion. The model is widely
+    criticised, so peer_review and kind do not apply, and ''independent'' publisher affiliation is meaningless for a concept.'
+  notes_ru: 'Заметка читателя 2026-12-11: конкретный источник не установлен; MacLean 1990 — лишь предположение. Модель широко
+    критикуется, поэтому peer_review и kind неприменимы, а «independent» для концепции бессмысленно.'
 - id: tron-forum-api-share
   kind: report
   title: TRON Forum statement on the share of TRON-RTOS API in embedded OS use in Japan (2025)
   authors: []
-  year: null
+  year: 2025
   venue: null
   ids:
     doi: null
@@ -25948,6 +26417,10 @@ sources:
       проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: press release/survey of 2025-06-03; survey data year is FY2024. A MONOist report exists
+    as a secondary source (url not given).'
+  notes_ru: 'Заметка читателя 2026-12-11: пресс-релиз/опрос от 2025-06-03; год данных опроса — FY2024. Есть отчёт MONOist
+    как вторичный источник (url не указан).'
 - id: tron-literature-implicit
   kind: unspecified
   title: Unnamed descriptions of ITRON kernels ("according to the description")
@@ -26109,11 +26582,11 @@ sources:
   authors:
   - Trujillo, C. A. et al.
   year: 2019
-  venue: null
+  venue: Cell Stem Cell
   ids:
     doi: 10.1016/j.stem.2019.08.002
     url: https://doi.org/10.1016/j.stem.2019.08.002
-  peer_review: unknown
+  peer_review: 'yes'
   publisher_affiliation: independent
   retracted: 'no'
   access: open
@@ -26162,6 +26635,12 @@ sources:
       проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Venue and peer review set from the journal record. Title still says the exact work is
+    not given; the note names no replacement title. Access is open via the PMC author manuscript, not the publisher page.
+    Retraction status no, confirmed by Crossref.'
+  notes_ru: 'Заметка читателя 2026-12-11: Издание и рецензирование уточнены по записи журнала. В названии всё ещё указано,
+    что работа не названа; замену заметка не даёт. Доступ открыт через авторскую рукопись PMC, не через страницу издателя.
+    Отзыва нет, подтверждено Crossref.'
 - id: tv-man-high-castle
   kind: video
   title: The Man in the High Castle (TV series, after Philip K. Dick, 1962)
@@ -26394,6 +26873,12 @@ sources:
       по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The cited-in line 48 (links uctec.com) should be removed. The resolution note wrongly
+    says the URL is printed on lines 48, 67, 74; it is lines 67 and 74. Author-affiliated is questionable; the lab is a TRON-ecosystem
+    body, so interested party fits better.'
+  notes_ru: 'Заметка читателя 2026-12-11: Строку 48 в cited_in (ссылка на uctec.com) нужно убрать. В пометке ошибочно указаны
+    строки 48, 67, 74; верно 67 и 74. Статус author-affiliated сомнителен: лаборатория входит в экосистему TRON, лучше подходит
+    «заинтересованная сторона».'
 - id: ucla-visit-video-1
   kind: video
   title: Author's video at UCLA, anthropology building (embedded)
@@ -26546,6 +27031,10 @@ sources:
       из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Page title is TAROT | TAROCCHI | ТАРО with headline Tarot as Science; the ASRP title
+    copies the article link text and is acceptable. Year is not shown. Landing page is open, the course itself is paid.'
+  notes_ru: 'Заметка читателя 2026-12-11: Заголовок страницы TAROT | TAROCCHI | ТАРО, подзаголовок Tarot as Science; название
+    ASRP повторяет текст ссылки в статье и допустимо. Год не указан. Лендинг открыт, сам курс платный.'
 - id: ufo-shape-classification-unnamed
   kind: other
   title: An unnamed classification of UFO shapes 'based on observed objects' with a type labelled P1
@@ -26621,6 +27110,8 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: No metadata is possible; this is an implicit attribution, not a source document.'
+  notes_ru: 'Заметка читателя 2026-12-11: Метаданные невозможны: это неявная атрибуция, а не документ-источник.'
 - id: uk-mod-released-ufo-files
   kind: report
   title: UK Ministry of Defence UFO documents released 2010 (joint three-year project with the National Archives)
@@ -26683,6 +27174,12 @@ sources:
       по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: This is an archive release or records series, not a single report. Publisher is The National
+    Archives (UK), UFO pages on nationalarchives.gov.uk, years 2008-2013. The 2010 release covers at least two tranches (Feb,
+    Aug). No exact URL was given.'
+  notes_ru: 'Заметка читателя 2026-12-11: Это выпуск архивных материалов, серия записей, а не один отчёт. Издатель — The National
+    Archives (UK), страницы об НЛО на nationalarchives.gov.uk, годы 2008-2013. Релиз 2010 охватывает минимум два транша (февраль,
+    август). Точный URL не указан.'
 - id: unnamed-researchers-decoding
   kind: other
   title: Unnamed 'researchers' who compared the Arecibo message with the 2001 pictogram
@@ -27185,6 +27682,8 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Year and venue are null; no publication by Vigay was identified.'
+  notes_ru: 'Заметка читателя 2026-12-11: Год и издание не заданы; публикация Вигея не выявлена.'
 - id: vinokurov-gurtovaya-psychotronic-war
   kind: book
   title: I. V. Vinokurov, G. K. Gurtovaya, 'Psychotronic Warfare. From myths to realities'
@@ -27227,7 +27726,7 @@ sources:
   authors:
   - Vinokurov, I. V.
   - Gurtovoi, G. K.
-  year: null
+  year: 1993
   venue: null
   ids:
     doi: null
@@ -27567,6 +28066,10 @@ sources:
       не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Year 1976 is not the first publication: a scan shows 1973, and a London Coronet paperback
+    is dated 1974 in the Internet Archive catalog. The 1976 London edition was not opened. Publisher is not stated.'
+  notes_ru: 'Заметка читателя 2026-12-11: 1976 — не год первой публикации: скан показывает 1973, а лондонское издание Coronet
+    в каталоге Internet Archive датировано 1974. Лондонское издание 1976 не открывали. Издатель не указан.'
 - id: western-magic-tradition
   kind: tradition
   title: Western school of Magic (Western esoteric tradition), incl. Kabbalistic Tree of Sephiroth, Tarot, chakras (as taught
@@ -27625,6 +28128,8 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Kind tradition is fine; there is no checkable source.'
+  notes_ru: 'Заметка читателя 2026-12-11: Тип tradition подходит; проверяемого источника нет.'
 - id: wiki-abracadabra
   kind: web
   title: 'Wikipedia: Abracadabra (Russian)'
@@ -27756,11 +28261,15 @@ sources:
       заново найдены проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The URL points to en.wikipedia.org, but the article caption links to ru.wikipedia.org/wiki/Адренохром;
+    the two pages differ.'
+  notes_ru: 'Заметка читателя 2026-12-11: URL ведёт на en.wikipedia.org, но подпись в статье ссылается на ru.wikipedia.org/wiki/Адренохром;
+    страницы различаются.'
 - id: wiki-afd-arecibo-reply
   kind: web
   title: Wikipedia:Articles for deletion/Arecibo reply
   authors: []
-  year: null
+  year: 2008
   venue: null
   ids:
     doi: null
@@ -27900,6 +28409,10 @@ sources:
       найдены проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: No correction to title or URL. Year and venue stay null since Wikipedia pages are living
+    documents. Peer review could be marked none (editorial wiki); no value was fixed.'
+  notes_ru: 'Заметка читателя 2026-12-11: Название и URL верны. Год и издание остаются пустыми: страницы Википедии живые.
+    Рецензирование можно было бы отметить как отсутствующее (редакторская вики); значение не задано.'
 - id: wiki-biological-species
   kind: web
   title: Biological species — Russian Wikipedia
@@ -28258,6 +28771,10 @@ sources:
       с цитатами; цитаты заново найдены проверяющим. Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Venue Wikipedia is fine; language is ru. The entry title is English but the URL is the
+    Russian page, whose title is Гипотеза Геи.'
+  notes_ru: 'Заметка читателя 2026-12-11: Издание Wikipedia верно; язык ru. Название записи английское, а URL ведёт на русскую
+    страницу «Гипотеза Геи».'
 - id: wiki-good-night
   kind: web
   title: 'Wikipedia: Good night, little ones! (Russian)'
@@ -29258,6 +29775,10 @@ sources:
       по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Title is correct. Kind web is fine, though a wiki talk page (discussion, not a source
+    of facts) describes it better.'
+  notes_ru: 'Заметка читателя 2026-12-11: Название верно. Тип web допустим, но точнее «страница обсуждения вики (дискуссия,
+    не источник фактов)».'
 - id: wiki-usco
   kind: web
   title: United States Copyright Office — Wikipedia
@@ -29528,7 +30049,7 @@ sources:
   venue: Wikipedia
   ids:
     doi: null
-    url: null
+    url: https://en.wikipedia.org/wiki/Citizens_Against_UFO_Secrecy
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
@@ -29576,6 +30097,8 @@ sources:
       сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: URL identified by content match; not confirmed by the article authors.'
+  notes_ru: 'Заметка читателя 2026-12-11: URL определён по совпадению содержания; авторами статьи не подтверждён.'
 - id: wikipedia-coded-aperture
   kind: web
   title: 'Wikipedia (ru): Кодирующая апертура; Космические лучи (linked pages)'
@@ -29667,6 +30190,10 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: URL is likely https://ru.wikipedia.org/wiki/Космопоиск (no English page exists); not
+    stated as confirmed. Venue Wikipedia is fine; language is ru.'
+  notes_ru: 'Заметка читателя 2026-12-11: URL, вероятно, https://ru.wikipedia.org/wiki/Космопоиск (английской страницы нет);
+    не подтверждён. Издание Wikipedia верно; язык ru.'
 - id: wikipedia-dainippon-ogata
   kind: web
   title: 'Wikipedia: Akira Ogata; Dainippon Sumitomo Pharma (linked pages)'
@@ -29992,7 +30519,7 @@ sources:
   ids:
     doi: null
     url: null
-  peer_review: unknown
+  peer_review: 'no'
   publisher_affiliation: unknown
   retracted: unknown
   access: open
@@ -30153,7 +30680,7 @@ sources:
   title: 'Russian Wikipedia: Nuclear magnetic resonance (table of absorption frequencies at 2.3488 T)'
   authors: []
   year: null
-  venue: null
+  venue: Russian Wikipedia
   ids:
     doi: null
     url: https://ru.wikipedia.org/wiki/Ядерный_магнитный_резонанс
@@ -30286,7 +30813,7 @@ sources:
   venue: null
   ids:
     doi: null
-    url: https://en.wikipedia.org/wiki/Vril
+    url: https://pl.wikipedia.org/wiki/Towarzystwo_Vril
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
@@ -30336,6 +30863,10 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: The URL covers the Vril caption only; the Ahnenerbe and Thule Society captions need en.wikipedia
+    Ahnenerbe and Thule_Society. The en Vril page is the novel. Peer review: no suggested.'
+  notes_ru: 'Заметка читателя 2026-12-11: URL относится только к подписи Vril; для Ahnenerbe и Thule Society нужны en.wikipedia
+    Ahnenerbe и Thule_Society. Английская страница Vril — о романе. Предложено рецензирование: no.'
 - id: wikipedia-soul
   kind: web
   title: 'Wikipedia: Soul'
@@ -30760,6 +31291,12 @@ sources:
       и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Duplicate of source id wojciechowski-toys (same book, different cited lines); merge or
+    cross-link. Years 1974 (Polish) and 1978 (Russian) match the article but are not independently confirmed; publisher Sovetskoe
+    radio is unconfirmed.'
+  notes_ru: 'Заметка читателя 2026-12-11: Дубликат источника wojciechowski-toys (та же книга, другие строки); объединить или
+    связать. Годы 1974 (польский) и 1978 (русский) совпадают со статьёй, но независимо не подтверждены; издательство «Советское
+    радио» не подтверждено.'
 - id: wojciechowski-toys
   kind: book
   title: 'Nowoczesne zabawki: Elektronika w domu, pracy, szkole (Russian: Radio-electronic toys: electronics at home, at work,
@@ -30819,6 +31356,10 @@ sources:
       Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Duplicate of wojciechowski-electronic-toys-dreams-bio. The venue ''Poland'' is not a
+    publisher. A search snippet attributed the 1974 Polish edition to WKL, but this is unconfirmed (page not opened).'
+  notes_ru: 'Заметка читателя 2026-12-11: Дубликат записи wojciechowski-electronic-toys-dreams-bio. Venue «Poland» не является
+    издателем. Поисковый сниппет приписал польское издание 1974 г. WKL, но это не подтверждено (страница не открыта).'
 - id: wolf-cv-matcher-repo
   kind: other
   title: GitHub repository wolf-cv-matcher-technical-task-trpc (author's code)
@@ -30862,8 +31403,8 @@ sources:
   - Woodley, Michael A.
   - te Nijenhuis, Jan
   - Murphy, Raegan
-  year: null
-  venue: null
+  year: 2013
+  venue: Intelligence, vol 41, issue 6, pp 843-850
   ids:
     doi: 10.1016/j.intell.2013.04.006
     url: null
@@ -30920,6 +31461,10 @@ sources:
       и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Peer review not confirmed from the text; the item is a journal article in a scholarly
+    journal. Retracted ''no'' is consistent with Crossref (no notices).'
+  notes_ru: 'Заметка читателя 2026-12-11: Рецензирование по тексту не подтверждено; это статья в научном журнале. Значение
+    retracted «no» согласуется с Crossref (уведомлений нет).'
 - id: wp-area-51
   kind: web
   title: 'Wikipedia: Area 51 (with Groom Lake and Groom Mine, linked in the text)'
@@ -30981,6 +31526,10 @@ sources:
       Дизайн и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Groom Lake redirects to Area_51. Groom Mine is a separate small page (silver chloride
+    ores, closed 1954).'
+  notes_ru: 'Заметка читателя 2026-12-11: Groom Lake перенаправляет на Area_51. Groom Mine — отдельная небольшая страница
+    (руды хлорида серебра, закрыта в 1954).'
 - id: wp-aurora
   kind: web
   title: 'Wikipedia: Aurora (aircraft)'
@@ -30992,7 +31541,7 @@ sources:
     osf: null
     pmid: null
     url: https://en.wikipedia.org/wiki/Aurora_(aircraft)
-  peer_review: unknown
+  peer_review: 'no'
   publisher_affiliation: unknown
   retracted: unknown
   access: open
@@ -31580,6 +32129,12 @@ sources:
       и уровень сохранены из оценки по метаданным и по тексту не переоценивались.'
     appraised_by: agent:opus:run-arcanum12th-documents-1101
     appraised_at: '2026-12-11'
+  notes_en: 'Reader note 2026-12-11: Possibly misleading: kind tradition and the title suggest an established tradition, while
+    the article presents the author''s own theory (from the perspective of the Magic theory). Suggest treating the origin
+    as the article''s own teaching. Year, venue null and peer_review unknown are accurate.'
+  notes_ru: 'Заметка читателя 2026-12-11: Возможно, вводит в заблуждение: kind tradition и название подразумевают устоявшуюся
+    традицию, тогда как статья излагает собственную теорию автора (с точки зрения теории Магии). Предложено считать происхождением
+    собственное учение статьи. Year, venue null и peer_review unknown верны.'
 - id: zotero
   kind: other
   title: Zotero (reference manager)
