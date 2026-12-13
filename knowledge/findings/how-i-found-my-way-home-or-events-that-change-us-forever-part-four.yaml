@@ -585,7 +585,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: '[assemble] evidence_level E1 → E0: type opinion makes no empirical claim (K21).'
+    notes: '[assemble] evidence_level E1 → E0: type opinion makes no empirical claim (K21). | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      dod-uaptf-statement-2020 — partly, see f-chk-dod-uaptf-statement-2020-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -628,6 +629,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): dod-uaptf-statement-2020 — partly, see f-chk-dod-uaptf-statement-2020-3.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -1001,6 +1003,53 @@ findings:
     external_value: '"The Department of Defense and the military departments take any incursions by unauthorized aircraft
       into our training ranges or designated airspace very seriously and examine each report." — Wayback copy, last paragraph'
     result: consistent
+- id: f-chk-dod-uaptf-statement-2020-3
+  claim_en: 'Source check of f-hm4-official-recognition-claim, f-hm4-term-change-matters: what the article attributes to ''dod-uaptf-statement-2020''
+    is only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm4-official-recognition-claim, f-hm4-term-change-matters: то, что статья приписывает
+    «dod-uaptf-statement-2020», лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: US Department of Defense statement of 14 August 2020 on the establishment of the Unidentified Aerial
+    Phenomena Task Force (printed with Russian translation). One attribution of the article, checked against the source text
+    reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: US Department of Defense statement of 14 August 2020 on the establishment of the Unidentified Aerial
+    Phenomena Task Force (printed with Russian translation). Одна атрибуция статьи, сверенная с текстом источника, полученным
+    через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: dod-uaptf-statement-2020
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:66
+    quote: официально признаёт существование
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-07, dod-uaptf-statement-2020 #3), verdict partly. Difference: Source uses the term UAP and a task
+      force to study it. It does not say UFOs exist, does not announce replacement of the term UFO, and does not mention the
+      two other terms. The date 4 Aug is the approval date, not a change of terminology. Article interpretation exceeds the
+      source. Verifier: pass — Quote verbatim. The word "UFO" has zero hits in the release. RU line 66 claims DoD recognises
+      UFOs, replaces the term and introduces two new terms; none is in the source. partly is lenient but acceptable; the interpretation
+      clearly exceeds …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The Department of Defense established the UAPTF to improve its understanding of, and gain insight into,
+      the nature and origins of UAPs." — Wayback copy, second paragraph'
+    result: unconfirmed
 - id: f-chk-navair-ufo-videos-1
   claim_en: 'Source check of f-hm4-three-videos: what the article attributes to ''navair-ufo-videos'' is supported as read
     (only a catalogue or metadata record reached, 2026-12-11).'

@@ -1498,6 +1498,100 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-symposium-rtos-scenarios
+  claim_en: The article says that the TRON symposium showed the use of TRON RTOS in smart-home, logistics and public-transport
+    scenarios, and cites a MONOist (ITmedia) page for it.
+  claim_ru: Статья говорит, что на симпозиуме TRON показано применение RTOS TRON в сценариях «умного дома», логистики и общественного
+    транспорта, и ссылается на страницу MONOist (ITmedia).
+  type: observation
+  polarity: positive
+  scope_en: 'Statement as made in the article, with a link to a page that was opened only by the source check. Added 2026-12-13
+    (partly-16) only so that a source check has a finding to attach to: no finding quoted this line. Wording kept to what
+    the line says; the semantic check of this record is pending.'
+  scope_ru: 'Утверждение в том виде, как оно сделано в статье, со ссылкой на страницу, открытую только проверкой источника.
+    Добавлено 2026-12-13 (partly-16) только затем, чтобы у проверки источника был вывод, к которому её привязать: эту строку
+    не цитировал ни один вывод. Формулировка не шире строки; смысловая проверка этой записи ещё не сделана.'
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: monoist-itmedia-tron-reports
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:58
+    quote: применение RTOS TRON в сценариях «умного дома», логистики, публичного транспорта и др
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): monoist-itmedia-tron-reports — partly, see f-chk-monoist-itmedia-tron-reports-4.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+- id: f-tron-t2as-product-example
+  claim_en: 'The article gives the product T2AS (T-Kernel 2.0 AeroSpace) as an example of use: an RTOS based on T-Kernel 2.0,
+    adapted to the aerospace field.'
+  claim_ru: 'Статья приводит продукт T2AS (T-Kernel 2.0 AeroSpace) как пример применения: ОСРВ на основе T-Kernel 2.0, адаптированная
+    к аэрокосмической области.'
+  type: observation
+  polarity: positive
+  scope_en: 'Statement as made in the article; the link at this line leads to uctec.com, not to the UBIN T2AS page. Added
+    2026-12-13 (partly-16) only so that a source check has a finding to attach to: no finding quoted this line. Wording kept
+    to what the line says; the semantic check of this record is pending.'
+  scope_ru: 'Утверждение в том виде, как оно сделано в статье; ссылка в этой строке ведёт на uctec.com, а не на страницу UBIN
+    T2AS. Добавлено 2026-12-13 (partly-16) только затем, чтобы у проверки источника был вывод, к которому её привязать: эту
+    строку не цитировал ни один вывод. Формулировка не шире строки; смысловая проверка этой записи ещё не сделана.'
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:48
+    quote: ОСРВ на основе T‑Kernel 2.0, адаптированная ккосмическая аэрокосмическая область
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): ubin-t2as-page — partly, see f-chk-ubin-t2as-page-2.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
 - id: f-chk-ethw-tron-milestone-1
   claim_en: 'Source check of f-tron-ubiquitous-computing-base: what the article attributes to ''ethw-tron-milestone'' is only
     partly supported as read (full text reached, 2026-12-11).'
@@ -1678,6 +1772,52 @@ findings:
     external_value: '"μT-Kernelは、T-KernelをベースとしつつもMMU（メモリ管理ユニット）を搭載しないような小規模なCPU" — news038_2.html (page 2 of 3), paragraph
       on μT-Kernel (released 2006)'
     result: unconfirmed
+- id: f-chk-monoist-itmedia-tron-reports-4
+  claim_en: 'Source check of f-tron-symposium-rtos-scenarios: what the article attributes to ''monoist-itmedia-tron-reports''
+    is only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-tron-symposium-rtos-scenarios: то, что статья приписывает «monoist-itmedia-tron-reports»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: MONOist (ITmedia) reports on the TRON Symposium and uT-Kernel (four linked pages, in Japanese). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: MONOist (ITmedia) reports on the TRON Symposium and uT-Kernel (four linked pages, in Japanese). Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: monoist-itmedia-tron-reports
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:58
+    quote: применение RTOS TRON в сценариях «умного дома», логистики, публичного транспорта и др
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-12, monoist-itmedia-tron-reports #4), verdict partly. Difference: The linked page 2 does not discuss
+      these areas (it covers an RTOS package for Raspberry Pi 4 and a teaser for a smart-home project). The sentence is on
+      page 1 and describes the TRON project''s activities broadening to smart cities, not RTOS use displayed at the symposium.
+      Wrong page cited and scope differs. Verifier: pass — Quote re-found verbatim in the re-opened source; ASRP line read
+      and matches asrp_says; verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"TRONプロジェクトの活動は、スマートビルやスマートホーム、スマートロジスティクス、公共交通のオープンデータプラットフォームなどIoTを活用した社会のスマート化に向けて拡大しており" — news052.html
+      page 1 (the quote is in the intro), not news052_2.html as linked'
+    result: unconfirmed
 - id: f-chk-tron-forum-api-share-1
   claim_en: 'Source check of f-tron-api-share-60-percent: what the article attributes to ''tron-forum-api-share'' is only
     partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
@@ -1767,4 +1907,45 @@ findings:
     external_value: '"the RTOS has been installed in the asteroid explorer, “Hayabusa, (MUSES-C),” its exploration robot,
       “Minerva,” the Hayabusa’s successor, “Hayabusa2,” the spectroscopic planet observatory satellite, “Hisaki (SPRINT-A),”
       and the satellite launch rocket, “Epsilon.”" — ubin.jp T2AS page, first paragraph'
+    result: unconfirmed
+- id: f-chk-ubin-t2as-page-2
+  claim_en: 'Source check of f-tron-t2as-product-example: what the article attributes to ''ubin-t2as-page'' is only partly
+    supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-tron-t2as-product-example: то, что статья приписывает «ubin-t2as-page», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: UBIN page on T2AS (T-Kernel 2.0 AeroSpace) and space use of TRON-family kernels. One attribution of the
+    article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: UBIN page on T2AS (T-Kernel 2.0 AeroSpace) and space use of TRON-family kernels. Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ubin-t2as-page
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:48
+    quote: ОСРВ на основе T‑Kernel 2.0, адаптированная ккосмическая аэрокосмическая область
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-17, ubin-t2as-page #2), verdict partly. Difference: Content supported, but the article links uctec.com
+      at that line, not this page, and calls it a "product"; the page says it was developed by YRP UNL with JAXA and announced
+      in 2013. Verifier: pass — Quote verbatim; ASRP line 48 links uctec.com, not ubin; partly is right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"T2AS is based on T-Kernel 2.0 which was developed by TRON Project." — ubin.jp T2AS page, second paragraph'
     result: unconfirmed

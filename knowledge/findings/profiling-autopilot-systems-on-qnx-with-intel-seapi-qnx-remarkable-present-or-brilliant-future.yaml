@@ -722,7 +722,9 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): qnx-profiling-literature-implicit — not-checkable.'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): intel-seapi-github — partly, see f-chk-intel-seapi-github-4.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): intel-seapi-github — partly, see f-chk-intel-seapi-github-5.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): qnx-profiling-literature-implicit — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -889,6 +891,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21). | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      intel-seapi-github — partly, see f-chk-intel-seapi-github-5. | Source check 2026-12-11 (run-arcanum12th-documents-1101):
       qnx-profiling-literature-implicit — not-checkable.'
   external: 'no'
   as_of: '2026-12-09'
@@ -1603,6 +1606,95 @@ findings:
   check:
     external_value: '"if (ANDROID_ARCH_NAME MATCHES "arm\.*") set(ARM 1)" — CMakeLists.txt, line 29-30 (Android ARM build
       handling); README.txt has no ARM or QNX statement'
+    result: unconfirmed
+- id: f-chk-intel-seapi-github-4
+  claim_en: 'Source check of f-qnx-seapi-low-overhead: what the article attributes to ''intel-seapi-github'' is only partly
+    supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-qnx-seapi-low-overhead: то, что статья приписывает «intel-seapi-github», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: IntelSEAPI repository (github.com/intel/IntelSEAPI) and its LinkedIn-credited original developer. One
+    attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found
+    by a second agent.'
+  scope_ru: 'Источник: IntelSEAPI repository (github.com/intel/IntelSEAPI) and its LinkedIn-credited original developer. Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qnx-profiling-literature-implicit
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:39
+    quote: These markers minimally impact execution and are collected into a program execution trace.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-08, intel-seapi-github #4), verdict partly. Difference: ITT-based instrumentation is confirmed. ''Minimal
+      impact'' is not stated in the docs read (README.txt has no ''overhead'' or ''minimal''). Verifier: pass — Quote verbatim;
+      no "minimal" in README.txt.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Intel® SEAPI is the translator of itt_notify calls" — README.txt, first paragraph; repo folder ittnotify/
+      and itt_notify.hpp'
+    result: unconfirmed
+- id: f-chk-intel-seapi-github-5
+  claim_en: 'Source check of f-qnx-seapi-low-overhead, f-qnx-chrome-trace-format: what the article attributes to ''intel-seapi-github''
+    is only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-qnx-seapi-low-overhead, f-qnx-chrome-trace-format: то, что статья приписывает «intel-seapi-github»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: IntelSEAPI repository (github.com/intel/IntelSEAPI) and its LinkedIn-credited original developer. One
+    attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found
+    by a second agent.'
+  scope_ru: 'Источник: IntelSEAPI repository (github.com/intel/IntelSEAPI) and its LinkedIn-credited original developer. Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qnx-profiling-literature-implicit
+    locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:39
+    quote: These markers minimally impact execution and are collected into a program execution trace.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-08, intel-seapi-github #5), verdict partly. Difference: JSON trace and chrome://tracing: supported.
+      Own viewer: a trace_viewer folder exists (details not read). ''Designed for minimal impact on the system'' is not in
+      README.txt or README.md (zero hits). Verifier: pass — "Use chrome://tracing/ to view trace <target>.json" at README.txt
+      line 65; line 60 mentions "excellent viewer".'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Use chrome://tracing/ to view trace <target>.json" — README.txt, ''Json google trace format'' section
+      (around lines 58-65); trace_viewer/ folder in repo tree'
     result: unconfirmed
 - id: f-chk-investing-blackberry-qnx-nvidia-1
   claim_en: 'Source check of f-qnx-thor-integration: what the article attributes to ''investing-blackberry-qnx-nvidia'' is

@@ -268,7 +268,7 @@ Until now the sources of this hub were appraised from metadata only. On 2026-12-
 | not-checkable | 345 |
 | failed or not verified (open) | 51 |
 
-630 of 681 checks passed. Every passed check with a verdict other than not-checkable is a `claim-check` finding next to the finding it checks (269 in all; id `f-chk-<source>-<n>`); the checked finding names it in `verification.notes`. The record status of the checked findings does not change: they say what the article says, and a retold source does not become proven by being opened (K13). Not-checkable mostly means no work is named, the work is a tradition or the author's own experience, or the copy is behind a login or paywall.
+630 of 681 checks passed. Every passed check with a verdict other than not-checkable is a `claim-check` finding next to the finding it checks (276 in all; id `f-chk-<source>-<n>`); the checked finding names it in `verification.notes`. The record status of the checked findings does not change: they say what the article says, and a retold source does not become proven by being opened (K13). Not-checkable mostly means no work is named, the work is a tradition or the author's own experience, or the copy is behind a login or paywall.
 
 **Contradicted** — the source says otherwise than the article attributes to it:
 
@@ -285,7 +285,7 @@ Until now the sources of this hub were appraised from metadata only. On 2026-12-
 - `f-chk-wiki-gaia-hypothesis-1` (`f-adreno-gaia-proven`): The page calls it a 'предположение' (supposition) from 1970 and says many scientists find it weakly supported or contradicted by evidence. 'Superorganism' appears (lead: 'огромный суперорганизм') but the page says it is one formulation and that the 'single living planetary being' reading is among the …
 - `f-chk-wikipedia-links-3` (`f-lucid-dim-vaccines-thiomersal`): Page says thiomersal is an ethylmercury compound, not methylmercury; says ethylmercury 'is eliminated from the body and the brain significantly faster than methylmercury'; says concern was removal from US childhood vaccines from 1999 (so not 'generally' present) and 'scientific consensus that fears about its safety …
 
-**Partly, most material** — on core findings (67 of the 138 partly checks placed on a finding are on core findings; the first 12 by document):
+**Partly, most material** — on core findings (70 of the 145 partly checks placed on a finding are on core findings; the first 12 by document):
 
 - `f-chk-wiki-adrenochrome-1` (`f-adreno-adrenochrome-produced-in-pineal`): Oxidation part is supported. The words adrenal glands, pineal gland, pharmacies and laboratory synthesis do not appear in the Russian page (searched) and the English page has no 'pineal'. The pineal-gland claim, which the article calls 'most important', is missing; the nearest sentence is that …
 - `f-chk-jambonz-docs-3` (`f-call-anatomy-provider-ids-per-leg`): Pages confirm call_sid is the call's unique id. The Dial page says dial creates "one new call, which is bridged to a parent call", so a second call exists, but none of the five pages states that the outbound leg gets its own call_sid, nor …
