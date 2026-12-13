@@ -9,12 +9,22 @@ The three figures are drawn by `tools/showcase/build_pages.py` with the showcase
 pictures. Each figure is checked with the hierarchy's SVG instrument (`audit_svg`: frame, overlap, minimum size at
 830 px, contrast, at least three colours); all must return PASS.
 
-| Figure | Files | Data |
-|---|---|---|
-| The shelf | `guide/figures/shelf.en.svg · guide/figures/shelf.ru.svg` | words and languages of each text (`documents/*/content.*.md`), shelves (`guide/data/shelves.yaml`) |
-| When the texts were published | `guide/figures/timeline.en.svg · guide/figures/timeline.ru.svg` | `published_at` and `source` in `documents/*/metadata.yaml`, shelves |
-| What the texts rest on | `guide/figures/evidence.en.svg · guide/figures/evidence.ru.svg` | `knowledge/findings/*.yaml` (tier, evidence level, record status), `knowledge/claims.yaml` |
-| Pictures of the articles (kept, unchanged) | `documents/*/images/*` | each picture's `metadata.yaml`; files that survived the export are `original.*` |
+Each figure also has a phone twin, drawn by the same script from the same data for a narrow screen: 480 units wide,
+one column, text never below 15 units (12 px when the picture is shown 390 px wide). Pages show it on screens up to
+600 px wide through `<picture>`, and fold a text description of the figure under it. The twins pass the same
+instrument at 390 px. What to look at on a real phone: [phone check](qa/PHONE_CHECK.md).
+
+- **The shelf.** Files: `guide/figures/shelf.en.svg · guide/figures/shelf.ru.svg`; phone:
+  `guide/figures/phone/shelf-mobile.en.svg · guide/figures/phone/shelf-mobile.ru.svg`. Data: words and languages of
+  each text (`documents/*/content.*.md`), shelves (`guide/data/shelves.yaml`).
+- **When the texts were published.** Files: `guide/figures/timeline.en.svg · guide/figures/timeline.ru.svg`; phone:
+  `guide/figures/phone/timeline-mobile.en.svg · guide/figures/phone/timeline-mobile.ru.svg`. Data: `published_at` and
+  `source` in `documents/*/metadata.yaml`, shelves.
+- **What the texts rest on.** Files: `guide/figures/evidence.en.svg · guide/figures/evidence.ru.svg`; phone:
+  `guide/figures/phone/evidence-mobile.en.svg · guide/figures/phone/evidence-mobile.ru.svg`. Data:
+  `knowledge/findings/*.yaml` (tier, evidence level, record status), `knowledge/claims.yaml`.
+- **Pictures of the articles (kept, unchanged).** Files: `documents/*/images/*`. Data: each picture's
+  `metadata.yaml`; files that survived the export are `original.*`.
 
 <picture><source media="(max-width: 600px)" srcset="../guide/figures/phone/shelf-mobile.en.svg"><img src="../guide/figures/shelf.en.svg" alt="The shelf: every text of the hub as a book spine on its subject shelf. Spine height is the number of words; the left half is the Russian text, the right half the English text, a dashed outline means that language is missing."></picture>
 

@@ -9,12 +9,23 @@
 Каждый рисунок проверяется SVG-инструментом иерархии (`audit_svg`: рамка, наложения, минимальный размер при 830 px,
 контраст, не меньше трёх цветов); все должны давать PASS.
 
-| Рисунок | Файлы | Данные |
-|---|---|---|
-| Полка | `guide/figures/shelf.en.svg · guide/figures/shelf.ru.svg` | слова и языки каждого текста (`documents/*/content.*.md`), полки (`guide/data/shelves.yaml`) |
-| Когда тексты были опубликованы | `guide/figures/timeline.en.svg · guide/figures/timeline.ru.svg` | `published_at` и `source` в `documents/*/metadata.yaml`, полки |
-| На что опираются тексты | `guide/figures/evidence.en.svg · guide/figures/evidence.ru.svg` | `knowledge/findings/*.yaml` (tier, уровень доказательности, статус записи), `knowledge/claims.yaml` |
-| Изображения статей (сохранены без изменений) | `documents/*/images/*` | `metadata.yaml` каждого изображения; уцелевшие при выгрузке файлы — `original.*` |
+У каждого рисунка есть и вариант для телефона: тот же скрипт рисует его по тем же данным для узкого экрана — ширина
+480 единиц, одна колонка, текст не мельче 15 единиц (12 px, когда рисунок показан шириной 390 px). На экранах до
+600 px страницы показывают его через `<picture>`, а под рисунком в свёрнутом блоке дают его текстовое описание.
+Варианты для телефона проходят тот же инструмент при 390 px. Что посмотреть на настоящем телефоне:
+[проверка на телефоне](qa/PHONE_CHECK.ru.md).
+
+- **Полка.** Файлы: `guide/figures/shelf.en.svg · guide/figures/shelf.ru.svg`; для телефона:
+  `guide/figures/phone/shelf-mobile.en.svg · guide/figures/phone/shelf-mobile.ru.svg`. Данные: слова и языки каждого
+  текста (`documents/*/content.*.md`), полки (`guide/data/shelves.yaml`).
+- **Когда тексты были опубликованы.** Файлы: `guide/figures/timeline.en.svg · guide/figures/timeline.ru.svg`; для
+  телефона: `guide/figures/phone/timeline-mobile.en.svg · guide/figures/phone/timeline-mobile.ru.svg`. Данные:
+  `published_at` и `source` в `documents/*/metadata.yaml`, полки.
+- **На что опираются тексты.** Файлы: `guide/figures/evidence.en.svg · guide/figures/evidence.ru.svg`; для телефона:
+  `guide/figures/phone/evidence-mobile.en.svg · guide/figures/phone/evidence-mobile.ru.svg`. Данные:
+  `knowledge/findings/*.yaml` (tier, уровень доказательности, статус записи), `knowledge/claims.yaml`.
+- **Изображения статей (сохранены без изменений).** Файлы: `documents/*/images/*`. Данные: `metadata.yaml` каждого
+  изображения; уцелевшие при выгрузке файлы — `original.*`.
 
 <picture><source media="(max-width: 600px)" srcset="../guide/figures/phone/shelf-mobile.ru.svg"><img src="../guide/figures/shelf.ru.svg" alt="Полка: каждый текст хаба как корешок книги на своей тематической полке. Высота корешка — число слов; левая половина — русский текст, правая — английский, пунктирный контур значит, что текста на этом языке нет."></picture>
 

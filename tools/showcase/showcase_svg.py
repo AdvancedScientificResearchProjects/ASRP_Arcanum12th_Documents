@@ -66,6 +66,7 @@ class Figure:
         self.w, self.h, self.title, self.desc, self.lang = width, height, title, desc, lang
         self.parts, self.boxes = [], []
         self.min_font = getattr(self, "min_font", MIN_FONT)
+        self.font = getattr(self, "font", FONT)
         self.text(MARGIN, 52, title, 30, True, maxw=width - 2 * MARGIN)
         for i, line in enumerate(subtitle_lines):
             self.text(MARGIN, 82 + i * 22, line, 16, fill="muted", maxw=width - 2 * MARGIN)
@@ -86,7 +87,7 @@ class Figure:
         self.boxes.append(box)
         a = "" if anchor == "start" else f' text-anchor="{anchor}"'
         fw = ' font-weight="700"' if bold else ""
-        self.parts.append(f'<text x="{x:.1f}" y="{y:.1f}" font-family="{FONT}" font-size="{size}"{fw}{a} '
+        self.parts.append(f'<text x="{x:.1f}" y="{y:.1f}" font-family="{self.font}" font-size="{size}"{fw}{a} '
                           f'fill="{PALETTE.get(fill, fill)}">{escape(s)}</text>')
         return w
 
@@ -116,6 +117,7 @@ class Figure:
 PHONE_WIDTH = 480      # the portrait twin's canvas; shown about 358-390 px wide on a phone
 PHONE_MARGIN = 24
 PHONE_MIN_FONT = 15    # 15 units at 480 wide is 12.2 px at 390 px and 11.2 px in a 358 px column
+PHONE_FONT = "Noto Sans, sans-serif"   # phones seldom have Noto Sans; fall back to a sans face, not to a serif one
 
 
 class PhoneFigure(Figure):
@@ -126,7 +128,7 @@ class PhoneFigure(Figure):
     TITLE, SUB = 24, 15
 
     def __init__(self, title, subtitles, desc, lang):
-        self.min_font = PHONE_MIN_FONT
+        self.min_font, self.font = PHONE_MIN_FONT, PHONE_FONT
         self.w, self.h, self.title, self.desc, self.lang = PHONE_WIDTH, 10 ** 6, title, desc, lang
         self.parts, self.boxes = [], []
         inner = PHONE_WIDTH - 2 * PHONE_MARGIN

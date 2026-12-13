@@ -11,31 +11,27 @@ The series "How I found my way home", personal stories and essays on one's own p
 
 ## Series: How I found my way home · 11 texts
 
-| # | Text | Date | Languages | Pictures kept / recorded |
-|---:|---|---|---|---:|
-| 1 | [How I found my way home or events that change us forever—part one](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/README.md) | 2021-06-07 | RU and EN | 0 / 12 |
-| 2 | [How I found my way home or events that change us forever—part two](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/README.md) | 2021-06-08 | RU and EN | 0 / 6 |
-| 3 | [How I found my way home or events that change us forever—part three](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/README.md) | 2021-06-09 | RU and EN | 4 / 4 |
-| 4 | [How I found my way home or events that change us forever—part four](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/README.md) | 2021-06-10 | Russian only | 0 / 9 |
-| 5 | [How I found my way home or events that change us forever—part five](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/README.md) | 2021-06-18 | RU and EN | 7 / 7 |
-| 6 | [How I found my way home or events that change us forever—part six](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/README.md) | 2021-06-20 | RU and EN | 16 / 16 |
-| 7 | [How I found my way home or events that change us forever—part seven](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/README.md) | 2021-06-21 | RU and EN | 5 / 5 |
-| 8 | [How I found my way home or events that change us forever—part eight](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/README.md) | 2021-06-22 | RU and EN | 10 / 10 |
-| 9 | [How I found my way home or events that change us forever—part nine](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/README.md) | 2021-06-23 | RU and EN | 0 / 6 |
-| 10 | [How I found my way home or events that change us forever—part ten](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/README.md) | 2021-06-30 | RU and EN | 6 / 6 |
-| 10 | [How I found my way home or events that change us forever—Part ten Part II](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/README.md) | 2021-06-30 | RU and EN | 0 / 4 |
+- Part 1: [How I found my way home or events that change us forever—part one](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/README.md) — date: 2021-06-07 · RU and EN · pictures kept / recorded: 0 / 12
+- Part 2: [How I found my way home or events that change us forever—part two](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/README.md) — date: 2021-06-08 · RU and EN · pictures kept / recorded: 0 / 6
+- Part 3: [How I found my way home or events that change us forever—part three](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/README.md) — date: 2021-06-09 · RU and EN · pictures kept / recorded: 4 / 4
+- Part 4: [How I found my way home or events that change us forever—part four](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/README.md) — date: 2021-06-10 · Russian only · pictures kept / recorded: 0 / 9
+- Part 5: [How I found my way home or events that change us forever—part five](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/README.md) — date: 2021-06-18 · RU and EN · pictures kept / recorded: 7 / 7
+- Part 6: [How I found my way home or events that change us forever—part six](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/README.md) — date: 2021-06-20 · RU and EN · pictures kept / recorded: 16 / 16
+- Part 7: [How I found my way home or events that change us forever—part seven](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/README.md) — date: 2021-06-21 · RU and EN · pictures kept / recorded: 5 / 5
+- Part 8: [How I found my way home or events that change us forever—part eight](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/README.md) — date: 2021-06-22 · RU and EN · pictures kept / recorded: 10 / 10
+- Part 9: [How I found my way home or events that change us forever—part nine](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/README.md) — date: 2021-06-23 · RU and EN · pictures kept / recorded: 0 / 6
+- Part 10: [How I found my way home or events that change us forever—part ten](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/README.md) — date: 2021-06-30 · RU and EN · pictures kept / recorded: 6 / 6
+- Part 10: [How I found my way home or events that change us forever—Part ten Part II](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/README.md) — date: 2021-06-30 · RU and EN · pictures kept / recorded: 0 / 4
 
 ## Other texts on this shelf · 7
 
-| Text | Date | Languages | Kind | Pictures kept / recorded |
-|---|---|---|---|---:|
-| [Why am I so complicated](../../documents/why-am-i-so-complicated/README.md) | 2020-09-18 | RU and EN | opinion | 0 / 18 |
-| [What Covid-19 taught me or how Magic and creating courses helped me survive at the height of the pandemic](../../documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/README.md) | 2020-10-09 | RU and EN | memoir | 0 / 7 |
-| [How to become a successful person or what am I doing wrong](../../documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/README.md) | 2020-11-03 | RU and EN | practice guide | 17 / 17 |
-| [Liberate Yourself](../../documents/liberate-yourself/README.md) | 2021-01-22 | RU and EN | explainer | 3 / 3 |
-| [When everything fell into place](../../documents/when-everything-fell-into-place/README.md) | 2021-05-04 | Russian only | memoir | 20 / 20 |
-| [The Path to the Spirit or the Warrior's Way](../../documents/the-path-to-the-spirit-or-the-warrior-s-way/README.md) | 2022-08-07 | RU and EN | opinion | 0 / 0 |
-| [Hard in learning, easy in space](../../documents/hard-in-learning-easy-in-space/README.md) | 2023-06-30 | Russian only | memoir | 0 / 0 |
+- [Why am I so complicated](../../documents/why-am-i-so-complicated/README.md) — date: 2020-09-18 · RU and EN · opinion · pictures kept / recorded: 0 / 18
+- [What Covid-19 taught me or how Magic and creating courses helped me survive at the height of the pandemic](../../documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/README.md) — date: 2020-10-09 · RU and EN · memoir · pictures kept / recorded: 0 / 7
+- [How to become a successful person or what am I doing wrong](../../documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/README.md) — date: 2020-11-03 · RU and EN · practice guide · pictures kept / recorded: 17 / 17
+- [Liberate Yourself](../../documents/liberate-yourself/README.md) — date: 2021-01-22 · RU and EN · explainer · pictures kept / recorded: 3 / 3
+- [When everything fell into place](../../documents/when-everything-fell-into-place/README.md) — date: 2021-05-04 · Russian only · memoir · pictures kept / recorded: 20 / 20
+- [The Path to the Spirit or the Warrior's Way](../../documents/the-path-to-the-spirit-or-the-warrior-s-way/README.md) — date: 2022-08-07 · RU and EN · opinion · pictures kept / recorded: 0 / 0
+- [Hard in learning, easy in space](../../documents/hard-in-learning-easy-in-space/README.md) — date: 2023-06-30 · Russian only · memoir · pictures kept / recorded: 0 / 0
 
 ## What the corpus-level claims say about this shelf
 

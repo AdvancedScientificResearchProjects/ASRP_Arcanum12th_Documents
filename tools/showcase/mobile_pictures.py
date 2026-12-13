@@ -49,6 +49,7 @@ FROZEN = set()
 PHONE = 'phone'
 
 MD_IMG = re.compile(r'!\[([^\]]*)\]\(([^)\s]+\.svg)\)')
+CODE_SPAN = re.compile(r'`[^`]*`')
 HTML_IMG = re.compile(r'<img\b[^>]*?\bsrc="([^"]+\.svg)"[^>]*>')
 
 
@@ -88,12 +89,13 @@ def to_picture(text, md_path, files=None):
     out = []
     in_picture = False
     for line in text.split('\n'):
-        if '<picture' in line:
-            in_picture = '</picture>' not in line
+        probe = CODE_SPAN.sub('', line)  # `<picture>` written as code in a sentence is not a tag
+        if '<picture' in probe:
+            in_picture = '</picture>' not in probe
             out.append(line)
             continue
         if in_picture:
-            if '</picture>' in line:
+            if '</picture>' in probe:
                 in_picture = False
             out.append(line)
             continue
@@ -112,7 +114,7 @@ def to_picture(text, md_path, files=None):
             return f'<picture><source media="{MEDIA}" srcset="{twin(src)}">{m.group(0)}</picture>'
 
         line = MD_IMG.sub(md_sub, line)
-        if '<picture' not in line:
+        if '<picture' not in CODE_SPAN.sub('', line):
             line = HTML_IMG.sub(html_sub, line)
         out.append(line)
     return '\n'.join(out)
