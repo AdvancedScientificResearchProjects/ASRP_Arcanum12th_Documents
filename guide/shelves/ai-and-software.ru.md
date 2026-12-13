@@ -11,26 +11,22 @@
 
 ## Серия: Production Telephony Systems · 4 текста
 
-| # | Текст | Дата | Языки | Изображения: в хабе / в записях |
-|---:|---|---|---|---:|
-| 1 | [Voice AI-системы на базе Jambonz: от телефонии к диалогу человека и машины](../../guide/texts/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue.ru.md) | 2025-10-21 | рус и англ | 0 / 5 |
-| 2 | [Как устроен звонок в программируемой телефонии: inbound, outbound, Leg A и Leg B](../../guide/texts/anatomy-of-a-phone-call.ru.md) | — | рус и англ | 1 / 1 |
-| 3 | [Почему production-телефония ломается не на API, а на согласовании состояния](../../guide/texts/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation.ru.md) | — | рус и англ | 1 / 1 |
-| 4 | [Voice AI агент, который не владеет телефонным звонком: четыре канала, честные ограничения и агент, который звонит сам себе](../../guide/texts/the-voice-ai-agent-that-doesnt-own-the-call.ru.md) | — | рус и англ | 1 / 1 |
+- Часть 1: [Voice AI-системы на базе Jambonz: от телефонии к диалогу человека и машины](../../guide/texts/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue.ru.md) — дата: 2025-10-21 · рус и англ · изображения в хабе / в записях: 0 / 5
+- Часть 2: [Как устроен звонок в программируемой телефонии: inbound, outbound, Leg A и Leg B](../../guide/texts/anatomy-of-a-phone-call.ru.md) — дата: — · рус и англ · изображения в хабе / в записях: 1 / 1
+- Часть 3: [Почему production-телефония ломается не на API, а на согласовании состояния](../../guide/texts/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation.ru.md) — дата: — · рус и англ · изображения в хабе / в записях: 1 / 1
+- Часть 4: [Voice AI агент, который не владеет телефонным звонком: четыре канала, честные ограничения и агент, который звонит сам себе](../../guide/texts/the-voice-ai-agent-that-doesnt-own-the-call.ru.md) — дата: — · рус и англ · изображения в хабе / в записях: 1 / 1
 
 ## Остальные тексты полки · 9
 
-| Текст | Дата | Языки | Вид | Изображения: в хабе / в записях |
-|---|---|---|---|---:|
-| [Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам](../../guide/texts/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam.ru.md) | 2025-10-25 | только рус | объяснение | 0 / 6 |
-| [Создание сопоставителя резюме с использованием tRPC, NLP и Vertex AI](../../guide/texts/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai.ru.md) | — | рус и англ | практическое руководство | 0 / 0 |
-| [Создание конвейера анализа отзывов App Store с помощью Python NLP и визуализации данных](../../guide/texts/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization.ru.md) | — | рус и англ | практическое руководство | 0 / 7 |
-| [Docling в работе с текстами, языками и знаниями](../../guide/texts/docling-in-working-with-texts-languages-and-knowledge.ru.md) | — | рус и англ | практическое руководство | 0 / 1 |
-| [Google ADK и «Startup Technical Guide: AI Agents»: как Google переопределяет способ создания AI-агентов](../../guide/texts/google-adk-and-startup-technical-guide-ai-agents.ru.md) | — | рус и англ | обзор | 6 / 6 |
-| [Как интегрировать Google ADK с пользовательским интерфейсом: пошаговое руководство с примерами](../../guide/texts/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples.ru.md) | — | рус и англ | практическое руководство | 0 / 5 |
-| [Мой личный экзамен: как я создал MVP LLM-агента на Google ADK](../../guide/texts/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk.ru.md) | — | рус и англ | воспоминания | 0 / 4 |
-| [Как запускать LLM локально с LM Studio: Полное руководство 2026](../../guide/texts/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026.ru.md) | — | рус и англ | практическое руководство | 1 / 5 |
-| [Как запускать LLM локально с LM Studio: полное руководство 2026](../../guide/texts/how-to-run-llms-locally-with-lm-studio-complete-guide-2026.ru.md) | — | только англ | практическое руководство | 1 / 5 |
+- [Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам](../../guide/texts/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam.ru.md) — дата: 2025-10-25 · только рус · объяснение · изображения в хабе / в записях: 0 / 6
+- [Создание сопоставителя резюме с использованием tRPC, NLP и Vertex AI](../../guide/texts/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai.ru.md) — дата: — · рус и англ · практическое руководство · изображения в хабе / в записях: 0 / 0
+- [Создание конвейера анализа отзывов App Store с помощью Python NLP и визуализации данных](../../guide/texts/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization.ru.md) — дата: — · рус и англ · практическое руководство · изображения в хабе / в записях: 0 / 7
+- [Docling в работе с текстами, языками и знаниями](../../guide/texts/docling-in-working-with-texts-languages-and-knowledge.ru.md) — дата: — · рус и англ · практическое руководство · изображения в хабе / в записях: 0 / 1
+- [Google ADK и «Startup Technical Guide: AI Agents»: как Google переопределяет способ создания AI-агентов](../../guide/texts/google-adk-and-startup-technical-guide-ai-agents.ru.md) — дата: — · рус и англ · обзор · изображения в хабе / в записях: 6 / 6
+- [Как интегрировать Google ADK с пользовательским интерфейсом: пошаговое руководство с примерами](../../guide/texts/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples.ru.md) — дата: — · рус и англ · практическое руководство · изображения в хабе / в записях: 0 / 5
+- [Мой личный экзамен: как я создал MVP LLM-агента на Google ADK](../../guide/texts/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk.ru.md) — дата: — · рус и англ · воспоминания · изображения в хабе / в записях: 0 / 4
+- [Как запускать LLM локально с LM Studio: Полное руководство 2026](../../guide/texts/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026.ru.md) — дата: — · рус и англ · практическое руководство · изображения в хабе / в записях: 1 / 5
+- [Как запускать LLM локально с LM Studio: полное руководство 2026](../../guide/texts/how-to-run-llms-locally-with-lm-studio-complete-guide-2026.ru.md) — дата: — · только англ · практическое руководство · изображения в хабе / в записях: 1 / 5
 
 ## Что говорят утверждения о корпусе про эту полку
 

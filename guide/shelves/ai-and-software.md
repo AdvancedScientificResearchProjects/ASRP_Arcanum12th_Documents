@@ -11,26 +11,22 @@ AI agents, local language models, developer tools, NLP pipelines and voice syste
 
 ## Series: Production Telephony Systems · 4 texts
 
-| # | Text | Date | Languages | Pictures kept / recorded |
-|---:|---|---|---|---:|
-| 1 | [Voice AI systems based on Jambonz: from telephony to human-machine dialogue](../../documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/README.md) | 2025-10-21 | RU and EN | 0 / 5 |
-| 2 | [How a Call Works in Programmable Telephony: Inbound, Outbound, Leg A, and Leg B](../../documents/anatomy-of-a-phone-call/README.md) | — | RU and EN | 1 / 1 |
-| 3 | [Why Production Telephony Breaks Not on the API, But on State Reconciliation](../../documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/README.md) | — | RU and EN | 1 / 1 |
-| 4 | [The Voice AI Agent That Doesn't Own the Phone Call: Four Channels, Honest Constraints, and an Agent That Calls Itself](../../documents/the-voice-ai-agent-that-doesnt-own-the-call/README.md) | — | RU and EN | 1 / 1 |
+- Part 1: [Voice AI systems based on Jambonz: from telephony to human-machine dialogue](../../documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/README.md) — date: 2025-10-21 · RU and EN · pictures kept / recorded: 0 / 5
+- Part 2: [How a Call Works in Programmable Telephony: Inbound, Outbound, Leg A, and Leg B](../../documents/anatomy-of-a-phone-call/README.md) — date: — · RU and EN · pictures kept / recorded: 1 / 1
+- Part 3: [Why Production Telephony Breaks Not on the API, But on State Reconciliation](../../documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/README.md) — date: — · RU and EN · pictures kept / recorded: 1 / 1
+- Part 4: [The Voice AI Agent That Doesn't Own the Phone Call: Four Channels, Honest Constraints, and an Agent That Calls Itself](../../documents/the-voice-ai-agent-that-doesnt-own-the-call/README.md) — date: — · RU and EN · pictures kept / recorded: 1 / 1
 
 ## Other texts on this shelf · 9
 
-| Text | Date | Languages | Kind | Pictures kept / recorded |
-|---|---|---|---|---:|
-| [Building AI Agent Infrastructure: Three Paths from Chaos to Scalable Systems](../../documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/README.md) | 2025-10-25 | Russian only | explainer | 0 / 6 |
-| [Building a Resume Matcher with tRPC, NLP, and Vertex AI](../../documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/README.md) | — | RU and EN | practice guide | 0 / 0 |
-| [Building an App Store Review Analysis Pipeline with Python NLP & Data Visualization](../../documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/README.md) | — | RU and EN | practice guide | 0 / 7 |
-| [Docling in Working with Texts, Languages, and Knowledge](../../documents/docling-in-working-with-texts-languages-and-knowledge/README.md) | — | RU and EN | practice guide | 0 / 1 |
-| [Google ADK and “Startup Technical Guide: AI Agents”: how Google is redefining the way AI agents are built](../../documents/google-adk-and-startup-technical-guide-ai-agents/README.md) | — | RU and EN | review | 6 / 6 |
-| [How to Integrate Google ADK with a Custom Interface: A Step-by-Step Guide with Examples](../../documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/README.md) | — | RU and EN | practice guide | 0 / 5 |
-| [My Personal Exam: How I Built an MVP LLM Agent on Google ADK](../../documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/README.md) | — | RU and EN | memoir | 0 / 4 |
-| [How to Run LLMs Locally with LM Studio: Complete Guide 2026](../../documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/README.md) | — | RU and EN | practice guide | 1 / 5 |
-| [How to Run LLMs Locally with LM Studio: Complete Guide 2026](../../documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/README.md) | — | English only | practice guide | 1 / 5 |
+- [Building AI Agent Infrastructure: Three Paths from Chaos to Scalable Systems](../../documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/README.md) — date: 2025-10-25 · Russian only · explainer · pictures kept / recorded: 0 / 6
+- [Building a Resume Matcher with tRPC, NLP, and Vertex AI](../../documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/README.md) — date: — · RU and EN · practice guide · pictures kept / recorded: 0 / 0
+- [Building an App Store Review Analysis Pipeline with Python NLP & Data Visualization](../../documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/README.md) — date: — · RU and EN · practice guide · pictures kept / recorded: 0 / 7
+- [Docling in Working with Texts, Languages, and Knowledge](../../documents/docling-in-working-with-texts-languages-and-knowledge/README.md) — date: — · RU and EN · practice guide · pictures kept / recorded: 0 / 1
+- [Google ADK and “Startup Technical Guide: AI Agents”: how Google is redefining the way AI agents are built](../../documents/google-adk-and-startup-technical-guide-ai-agents/README.md) — date: — · RU and EN · review · pictures kept / recorded: 6 / 6
+- [How to Integrate Google ADK with a Custom Interface: A Step-by-Step Guide with Examples](../../documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/README.md) — date: — · RU and EN · practice guide · pictures kept / recorded: 0 / 5
+- [My Personal Exam: How I Built an MVP LLM Agent on Google ADK](../../documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/README.md) — date: — · RU and EN · memoir · pictures kept / recorded: 0 / 4
+- [How to Run LLMs Locally with LM Studio: Complete Guide 2026](../../documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/README.md) — date: — · RU and EN · practice guide · pictures kept / recorded: 1 / 5
+- [How to Run LLMs Locally with LM Studio: Complete Guide 2026](../../documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/README.md) — date: — · English only · practice guide · pictures kept / recorded: 1 / 5
 
 ## What the corpus-level claims say about this shelf
 

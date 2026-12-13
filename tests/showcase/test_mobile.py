@@ -112,6 +112,33 @@ class MobileTest(unittest.TestCase):
         stale = once.replace("<summary>Figure description</summary>\n\n", "<summary>Figure description</summary>\n\nOLD ")
         self.assertEqual(M.add_descriptions(stale, page), once)
 
+    def test_picture_written_as_code_is_not_a_tag(self):
+        page = ROOT / "guide" / "FIGURES.md"
+        text = "Pages use `<picture>` here.\n\n![x](../guide/figures/shelf.en.svg)"
+        self.assertIn('srcset="../guide/figures/phone/shelf-mobile.en.svg"', M.to_picture(text, page))
+
+    def test_generated_tables_have_at_most_three_columns(self):
+        """Tables on the generated pages (guide/, knowledge/views/) were reshaped to fit a 390 px screen: wide rows
+        became list entries. A table of four or more columns would scroll sideways again."""
+        pages = sorted((ROOT / "guide").rglob("*.md")) + sorted((ROOT / "knowledge/views").glob("*.md"))
+        for page in pages:
+            for line in page.read_text(encoding="utf-8").split("\n"):
+                if line.startswith("|") and not re.match(r"^\|[-: |]+\|$", line):
+                    cells = re.split(r"(?<!\\)\|", line.strip().strip("|"))
+                    self.assertLessEqual(len(cells), 3, f"{page.relative_to(ROOT)}: {line[:80]}")
+
+    def test_stored_phone_audit_reports_only_the_kept_old_page(self):
+        """guide/qa/mobile_audit.json (tools/showcase/mobile_audit.py): the only findings left are the wide tables
+        and code blocks of the old hub page, carried into the README verbatim by rule."""
+        import json
+        rep = json.loads((ROOT / "guide/qa/mobile_audit.json").read_text(encoding="utf-8"))
+        self.assertEqual(rep["summary"]["viewport"], [390, 844])
+        for page in rep["pages"]:
+            if page["page"] in ("README.md", "README.ru.md"):
+                self.assertLessEqual({i["kind"] for i in page["issues"]}, {"table_scroll", "code_scroll"}, page["page"])
+            else:
+                self.assertEqual(page["issues"], [], page["page"])
+
     @unittest.skipUnless((HIERARCHY / "src/asrp_hierarchy/actions/design_media.py").exists(), "ASRP_Agents_Hierarchy checkout not found")
     def test_phone_twins_pass_the_hierarchy_instrument_at_390(self):
         code = ("import json,sys; from pathlib import Path; from asrp_hierarchy.actions.design_media import audit_svg; "

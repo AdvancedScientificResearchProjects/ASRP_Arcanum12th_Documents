@@ -11,15 +11,13 @@ Electronics basics, buses and protocols, memory elements, operating systems and 
 
 ## Texts · 7
 
-| Text | Date | Languages | Kind | Pictures kept / recorded |
-|---|---|---|---|---:|
-| [Bits and Bytes Demystified: Understanding How Digital Information Forms](../../documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/README.md) | 2025-08-10 | Russian only | explainer | 0 / 0 |
-| [Communication Protocols: The Language of Electronic Devices](../../documents/communication-protocols-the-language-of-electronic-devices/README.md) | 2025-08-10 | Russian only | explainer | 0 / 0 |
-| [RS Latch Explained: How the Simplest Memory Element Works](../../documents/rs-latch-explained-how-the-simplest-memory-element-works/README.md) | 2025-08-10 | Russian only | explainer | 0 / 0 |
-| [Understanding the I²C Bus: Principles, Wiring, and Communication Basics](../../documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/README.md) | 2025-08-10 | Russian only | course fragment | 0 / 0 |
-| [Profiling Autopilot Systems on QNX with Intel SEAPI: QNX – Remarkable Present or Brilliant Future?](../../documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/README.md) | 2025-09-24 | RU and EN | explainer | 0 / 0 |
-| [TRON - Japan, the 1980s: the birth of an OS that was ahead of its time](../../documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/README.md) | 2025-12-15 | Russian only | explainer | 0 / 0 |
-| [Electronics and Microelectronics](../../documents/electronics-and-microelectronics/README.md) | — | Russian only | reference | 0 / 0 |
+- [Bits and Bytes Demystified: Understanding How Digital Information Forms](../../documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/README.md) — date: 2025-08-10 · Russian only · explainer · pictures kept / recorded: 0 / 0
+- [Communication Protocols: The Language of Electronic Devices](../../documents/communication-protocols-the-language-of-electronic-devices/README.md) — date: 2025-08-10 · Russian only · explainer · pictures kept / recorded: 0 / 0
+- [RS Latch Explained: How the Simplest Memory Element Works](../../documents/rs-latch-explained-how-the-simplest-memory-element-works/README.md) — date: 2025-08-10 · Russian only · explainer · pictures kept / recorded: 0 / 0
+- [Understanding the I²C Bus: Principles, Wiring, and Communication Basics](../../documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/README.md) — date: 2025-08-10 · Russian only · course fragment · pictures kept / recorded: 0 / 0
+- [Profiling Autopilot Systems on QNX with Intel SEAPI: QNX – Remarkable Present or Brilliant Future?](../../documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/README.md) — date: 2025-09-24 · RU and EN · explainer · pictures kept / recorded: 0 / 0
+- [TRON - Japan, the 1980s: the birth of an OS that was ahead of its time](../../documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/README.md) — date: 2025-12-15 · Russian only · explainer · pictures kept / recorded: 0 / 0
+- [Electronics and Microelectronics](../../documents/electronics-and-microelectronics/README.md) — date: — · Russian only · reference · pictures kept / recorded: 0 / 0
 
 ## What the corpus-level claims say about this shelf
 

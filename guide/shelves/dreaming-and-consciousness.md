@@ -11,19 +11,15 @@ Fragments of the course "The Art of Dreaming" and related lectures on perception
 
 ## Series: The Art of Dreaming: the first gates · 2 texts
 
-| # | Text | Date | Languages | Pictures kept / recorded |
-|---:|---|---|---|---:|
-| 1 | [What is 'Cocoon'— a fragment of the course—'The Art of Dreaming'—'The First Gate' (second lecture, second cycle—part one)—'The Concept of “Cocoon” in “Magic”'](../../documents/what-is-cocoon-the-art-of-dreaming-first-gate/README.md) | 2021-03-15 | RU and EN | 10 / 10 |
-| 2 | [Assembly Point - a fragment of the course 'The Art of Dreaming' - 'The First Gates' (second lecture, second cycle, part two) - 'The place where perception is assembled'](../../documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/README.md) | 2020-11-07 | Russian only | 0 / 0 |
+- Part 1: [What is 'Cocoon'— a fragment of the course—'The Art of Dreaming'—'The First Gate' (second lecture, second cycle—part one)—'The Concept of “Cocoon” in “Magic”'](../../documents/what-is-cocoon-the-art-of-dreaming-first-gate/README.md) — date: 2021-03-15 · RU and EN · pictures kept / recorded: 10 / 10
+- Part 2: [Assembly Point - a fragment of the course 'The Art of Dreaming' - 'The First Gates' (second lecture, second cycle, part two) - 'The place where perception is assembled'](../../documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/README.md) — date: 2020-11-07 · Russian only · pictures kept / recorded: 0 / 0
 
 ## Other texts on this shelf · 4
 
-| Text | Date | Languages | Kind | Pictures kept / recorded |
-|---|---|---|---|---:|
-| [Adrenochrome, or how to become a superhuman—fragment of the course "The Art of Dreaming—The First Gate"](../../documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/README.md) | 2020-09-25 | RU and EN | course fragment | 0 / 25 |
-| [Eleven or all twelve dimensions of your consciousness—fragment of the course 'The Art of Lucid Dreaming—The First Gate'](../../documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/README.md) | 2020-09-28 | RU and EN | course fragment | 0 / 110 |
-| [“What Are Dreams”—a fragment of the course—“The Art of Dreaming”—“First Gates” (first lecture, first cycle—part one)—“Biological Communication Systems”](../../documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/README.md) | 2020-11-14 | Russian only | course fragment | 0 / 17 |
-| [“Consciousness access to the subconscious and direct control of the body”—“Autonomous nervous system”— course fragment—“The Art of Dreaming”—“The First Gate”](../../documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/README.md) | 2020-12-06 | RU and EN | course fragment | 0 / 27 |
+- [Adrenochrome, or how to become a superhuman—fragment of the course "The Art of Dreaming—The First Gate"](../../documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/README.md) — date: 2020-09-25 · RU and EN · course fragment · pictures kept / recorded: 0 / 25
+- [Eleven or all twelve dimensions of your consciousness—fragment of the course 'The Art of Lucid Dreaming—The First Gate'](../../documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/README.md) — date: 2020-09-28 · RU and EN · course fragment · pictures kept / recorded: 0 / 110
+- [“What Are Dreams”—a fragment of the course—“The Art of Dreaming”—“First Gates” (first lecture, first cycle—part one)—“Biological Communication Systems”](../../documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/README.md) — date: 2020-11-14 · Russian only · course fragment · pictures kept / recorded: 0 / 17
+- [“Consciousness access to the subconscious and direct control of the body”—“Autonomous nervous system”— course fragment—“The Art of Dreaming”—“The First Gate”](../../documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/README.md) — date: 2020-12-06 · RU and EN · course fragment · pictures kept / recorded: 0 / 27
 
 ## What the corpus-level claims say about this shelf
 

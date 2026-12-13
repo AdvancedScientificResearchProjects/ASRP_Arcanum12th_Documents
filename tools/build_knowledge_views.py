@@ -101,6 +101,12 @@ def esc(s) -> str:
     return str(s or "").replace("|", "\\|").replace("\n", " ").strip()
 
 
+def entry(first: str, pairs) -> str:
+    """One list entry instead of a table row ('first — label: value · ...'): a table wider than a phone screen
+    (390 px) scrolls sideways, a list does not. Every cell of the former row is kept."""
+    return f"- {first} — " + " · ".join(f"{k}: {v}" if k else f"{v}" for k, v in pairs)
+
+
 def i(lang: str) -> int:
     return 0 if lang == "en" else 1
 
@@ -175,20 +181,19 @@ def v_evidence(c: Corner, lang: str) -> list[str]:
     if lang == "en":
         out.append(f"{len(c.findings)} findings in {len(c.docs)} text records; {len(core)} core. Core findings by "
                    "level: " + " · ".join(f"{L} {lv.get(L, 0)}" for L in LEVELS) + f". Highest core level: {top}.\n")
-        out.append("| Text | Findings | Core E0 | Core E1 | Core E2+ | Rejected records (open) |")
+        cols = ("findings", "core E0", "core E1", "core E2+", "rejected records (open)")
     else:
         out.append(f"{len(c.findings)} находок в {len(c.docs)} записях о текстах; основных {len(core)}. Основные по "
                    "уровням: " + " · ".join(f"{L} {lv.get(L, 0)}" for L in LEVELS) +
                    f". Самый высокий уровень основной находки: {top}.\n")
-        out.append("| Текст | Находок | Основных E0 | Основных E1 | Основных E2+ | Отклонённых записей (open) |")
-    out.append("|---|---:|---:|---:|---:|---:|")
+        cols = ("находок", "основных E0", "основных E1", "основных E2+", "отклонённых записей (open)")
     for slug in sorted(c.docs, key=lambda s: -len(c.doc_findings(s))):
         fs = c.doc_findings(slug)
         cf = [f for f in fs if f.get("tier") == "core"]
         cl = collections.Counter(f.get("evidence_level") for f in cf)
         hi = sum(v for k, v in cl.items() if k not in ("E0", "E1"))
         op = sum(f.get("record_status") == "open" for f in fs)
-        out.append(f"| {tlink(c, slug, lang)} | {len(fs)} | {cl.get('E0', 0)} | {cl.get('E1', 0)} | {hi} | {op} |")
+        out.append(entry(tlink(c, slug, lang), zip(cols, (len(fs), cl.get('E0', 0), cl.get('E1', 0), hi, op))))
     return out
 
 
@@ -254,7 +259,7 @@ def v_weak(c: Corner, lang: str) -> list[str]:
         out.append(f"- Theses whose every support is `E0` (claimed only, no document shows data): {len(rows)} of "
                    f"{len(c.docs)}. For a teaching or an opinion this is expected; it means the thesis is the text's "
                    "own word and nothing more. `stated` supports rest on a retelling, not on the text's own words.\n")
-        out.append("| Text | Supports | All E0 | Of them stated (retelling) |")
+        cols = ("supports", "all E0", "of them stated (retelling)")
     else:
         out.append("Запись о тексте называет находки, на которых держится его тезис (`rests_on`). Эти опоры по "
                    "статусу записи и уровню: " + " · ".join(f"{k} {v}" for k, v in sup.most_common()) + ".\n")
@@ -263,10 +268,9 @@ def v_weak(c: Corner, lang: str) -> list[str]:
                    f"документе): {len(rows)} из {len(c.docs)}. Для учения или мнения это ожидаемо: тезис — "
                    "собственное слово текста и не более. Опоры `stated` держатся на пересказе, а не на словах "
                    "самого текста.\n")
-        out.append("| Текст | Опор | Все E0 | Из них stated (пересказ) |")
-    out.append("|---|---:|---|---:|")
+        cols = ("опор", "все E0", "из них stated (пересказ)")
     for slug, n, st in sorted(rows, key=lambda r: (-r[2], r[0])):
-        out.append(f"| {tlink(c, slug, lang)} | {n} | {'yes' if lang == 'en' else 'да'} | {st} |")
+        out.append(entry(tlink(c, slug, lang), zip(cols, (n, 'yes' if lang == 'en' else 'да', st))))
     for slug, rej, missing in rejected:
         out.append(f"\n- {tlink(c, slug, lang)}: " + ", ".join(f"`{x}`" for x in rej) +
                    (f" (+{missing} missing)" if missing else ""))
@@ -296,25 +300,23 @@ def v_sources(c: Corner, lang: str) -> list[str]:
         out.append(f"{len(c.sources)} sources: " + " · ".join(f"{k} {v}" for k, v in res.most_common()) +
                    ". Reach = texts citing the source (`cited_in`). If it fell = findings whose evidence names it.\n")
         out.append("## Widest reach (top 25)\n")
-        out.append("| Source | Kind | Identified | Texts | If it fell: findings |")
+        cols = ("kind", "identified", "texts", "if it fell: findings")
     else:
         out.append(f"{len(c.sources)} источников: " + " · ".join(f"{k} {v}" for k, v in res.most_common()) +
                    ". Охват — тексты, которые цитируют источник (`cited_in`). Если он упадёт — находки, в "
                    "доказательствах которых он назван.\n")
         out.append("## Самый широкий охват (25 первых)\n")
-        out.append("| Источник | Вид | Опознан | Текстов | Если упадёт: находок |")
-    out.append("|---|---|---|---:|---:|")
+        cols = ("вид", "опознан", "текстов", "если упадёт: находок")
     for s, docs, fs in rows[:25]:
-        out.append(f"| `{s['id']}` {esc(s.get('title'))} | {s.get('kind')} | {s.get('resolution')} | {len(docs)} | "
-                   f"{len(fs)} |")
+        out.append(entry(f"`{s['id']}` {esc(s.get('title'))}",
+                         zip(cols, (s.get('kind'), s.get('resolution'), len(docs), len(fs)))))
     gaps = [r for r in rows if r[0].get("resolution") == "unresolved" and len(r[1]) >= 2]
     out.append("\n## " + ("Gaps: unresolved sources cited by two or more texts" if lang == "en" else
                           "Пробелы: неопознанные источники, которые цитируют два текста и больше") +
                f" · {len(gaps)}\n")
-    out.append("| " + ("Source | Kind | Texts | Findings" if lang == "en" else "Источник | Вид | Текстов | Находок") +
-               " |\n|---|---|---:|---:|")
+    cols = ("kind", "texts", "findings") if lang == "en" else ("вид", "текстов", "находок")
     for s, docs, fs in gaps:
-        out.append(f"| `{s['id']}` {esc(s.get('title'))} | {s.get('kind')} | {len(docs)} | {len(fs)} |")
+        out.append(entry(f"`{s['id']}` {esc(s.get('title'))}", zip(cols, (s.get('kind'), len(docs), len(fs)))))
     return out
 
 
@@ -383,13 +385,11 @@ def v_research(c: Corner, lang: str, cfg: dict) -> list[str]:
     for corner in sorted(by, key=lambda k: (-len(by[k]), k)):
         out.append(f"## {corner} · {len(by[corner])}\n")
         show = not hidden or corner in cfg["public_corners"]
-        hdr = ("| Text | Target | Relation | Strength | Note |" if lang == "en" else
-               "| Текст | Цель | Связь | Сила | Заметка |")
-        out.append(hdr + "\n|---|---|---|---|---|")
+        cols = ("target", "relation", "strength", "note") if lang == "en" else ("цель", "связь", "сила", "заметка")
         for slug, x in sorted(by[corner], key=lambda t: (t[0], t[1].get("target", ""))):
             note = esc(x.get(f"note_{lang}") or x.get("note_en")) if show else "—"
-            out.append(f"| {tlink(c, slug, lang)} | `{x.get('target')}` | {x.get('relation')} | "
-                       f"{x.get('strength', '—')} | {note} |")
+            out.append(entry(tlink(c, slug, lang), zip(cols, (f"`{x.get('target')}`", x.get('relation'),
+                                                             x.get('strength', '—'), note))))
         out.append("")
     return out
 

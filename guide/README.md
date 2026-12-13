@@ -11,7 +11,8 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 | [Shelves](SHELVES.md) | the 68 texts on 7 subject shelves, one page per shelf ([`shelves/`](shelves/)) |
 | [Texts by year](CATALOG.md) | every text by the year of first publication, with languages and pictures |
 | [Knowledge corner in numbers](KNOWLEDGE.md) | counts of the corner in `knowledge/` and the generated views |
-| [Figures](FIGURES.md) | the three figures, their data and how they are checked |
+| [Figures](FIGURES.md) | the three figures, their phone twins, their data and how they are checked |
+| [Phone check](qa/PHONE_CHECK.md) | what to open on a real phone and what to look at; [phone-width audit](qa/mobile_audit.md) |
 | Russian cards ([`texts/`](texts/)) | a Russian card for each text; the English card is `documents/<folder>/README.md` |
 
 ## How this layer is kept
@@ -22,3 +23,6 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 - Proof that nothing was lost: `python3 tools/showcase/verify_no_loss.py`; tests: `python3 -m unittest discover -s tests/showcase -t .`.
 - The shelf of each text is set in [`data/shelves.yaml`](data/shelves.yaml).
 - Knowledge views: `python3 tools/build_knowledge_views.py`, output in [`knowledge/views/`](../knowledge/views/README.md).
+- Phone layout: the build writes the figures' phone twins and the `<picture>` markup;
+  `python3 tools/showcase/mobile_pictures.py --check` confirms the pages offer every twin;
+  `python3 tools/showcase/mobile_audit.py` lays the pages out at 390 px and writes [`qa/mobile_audit.md`](qa/mobile_audit.md).

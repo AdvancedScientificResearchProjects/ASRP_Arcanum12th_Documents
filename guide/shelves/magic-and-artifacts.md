@@ -11,35 +11,29 @@ Texts on Magic, artifacts and amulets, Tarot, the castes, magical technologies a
 
 ## Series: Magical technologies · 2 texts
 
-| # | Text | Date | Languages | Pictures kept / recorded |
-|---:|---|---|---|---:|
-| — | [How to Call the “Other Side”, or About the Phenomenon of Electronic Voice](../../documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/README.md) | 2020-11-03 | RU and EN | 0 / 62 |
-| 1 | [Magical technologies—part one](../../documents/magical-technologies-part-one/README.md) | 2021-09-16 | Russian only | 0 / 25 |
+- Part —: [How to Call the “Other Side”, or About the Phenomenon of Electronic Voice](../../documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/README.md) — date: 2020-11-03 · RU and EN · pictures kept / recorded: 0 / 62
+- Part 1: [Magical technologies—part one](../../documents/magical-technologies-part-one/README.md) — date: 2021-09-16 · Russian only · pictures kept / recorded: 0 / 25
 
 ## Series: For the chosen ones · 2 texts
 
-| # | Text | Date | Languages | Pictures kept / recorded |
-|---:|---|---|---|---:|
-| 1 | [“For the Chosen Ones” or does “Magic” really exist — Part One](../../documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/README.md) | 2020-12-20 | Russian only | 0 / 17 |
-| 2 | [“For the chosen ones” or does “Magic” really exist — part two](../../documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/README.md) | 2020-12-25 | Russian only | 6 / 6 |
+- Part 1: [“For the Chosen Ones” or does “Magic” really exist — Part One](../../documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/README.md) — date: 2020-12-20 · Russian only · pictures kept / recorded: 0 / 17
+- Part 2: [“For the chosen ones” or does “Magic” really exist — part two](../../documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/README.md) — date: 2020-12-25 · Russian only · pictures kept / recorded: 6 / 6
 
 ## Other texts on this shelf · 13
 
-| Text | Date | Languages | Kind | Pictures kept / recorded |
-|---|---|---|---|---:|
-| [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../../documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/README.md) | 2020-09-23 | RU and EN | course fragment | 0 / 32 |
-| [Artifacts \| Amulets—manufacturing and usage technologies—course fragment](../../documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/README.md) | 2020-09-30 | Russian only | course fragment | 0 / 41 |
-| [The seductive mummy, or there would be no happiness, if not for happiness helped](../../documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/README.md) | 2020-10-10 | RU and EN | memoir | 0 / 12 |
-| [Market of Magical forms, objects, and technologies.](../../documents/market-of-magical-forms-objects-and-technologies/README.md) | 2020-10-21 | RU and EN | course fragment | 0 / 30 |
-| [Motivation and value scale or the continuation of the story with "Castes"](../../documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/README.md) | 2020-10-26 | Russian only | opinion | 0 / 21 |
-| [Why would an eagle need binoculars if it won't even look at a hummingbird, or how official science has approached…](../../documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/README.md) | 2020-11-02 | RU and EN | opinion | 17 / 17 |
-| [Know Your “Caste”](../../documents/know-your-caste/README.md) | 2020-11-03 | Russian only | practice guide | 4 / 4 |
-| [Philosophy and the secret meaning - 'Donation'](../../documents/philosophy-and-the-secret-meaning-donation/README.md) | 2021-01-08 | Russian only | opinion | 14 / 28 |
-| [Totem or “Magical Animal of Power”](../../documents/totem-or-magical-animal-of-power/README.md) | 2021-03-13 | RU and EN | hypothesis essay | 0 / 18 |
-| [Few realize that all citizens of the USSR are well aware of a real spell, it always sounded from the blue screens of televisions.](../../documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/README.md) | 2021-04-30 | RU and EN | practice guide | 34 / 67 |
-| ['Psychokinesis', 'Psionics' are myths and charlatan fabrications?](../../documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/README.md) | 2021-10-19 | RU and EN | opinion | 36 / 36 |
-| [Does Magic Exist](../../documents/does-magic-exist/README.md) | 2023-02-20 | RU and EN | opinion | 0 / 19 |
-| [The Society of 'Magi'—a fragment of the 'Artifacts' course](../../documents/the-society-of-magi-a-fragment-of-the-artifacts-course/README.md) | 2024-03-03 | RU and EN | course fragment | 0 / 11 |
+- [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../../documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/README.md) — date: 2020-09-23 · RU and EN · course fragment · pictures kept / recorded: 0 / 32
+- [Artifacts \| Amulets—manufacturing and usage technologies—course fragment](../../documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/README.md) — date: 2020-09-30 · Russian only · course fragment · pictures kept / recorded: 0 / 41
+- [The seductive mummy, or there would be no happiness, if not for happiness helped](../../documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/README.md) — date: 2020-10-10 · RU and EN · memoir · pictures kept / recorded: 0 / 12
+- [Market of Magical forms, objects, and technologies.](../../documents/market-of-magical-forms-objects-and-technologies/README.md) — date: 2020-10-21 · RU and EN · course fragment · pictures kept / recorded: 0 / 30
+- [Motivation and value scale or the continuation of the story with "Castes"](../../documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/README.md) — date: 2020-10-26 · Russian only · opinion · pictures kept / recorded: 0 / 21
+- [Why would an eagle need binoculars if it won't even look at a hummingbird, or how official science has approached…](../../documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/README.md) — date: 2020-11-02 · RU and EN · opinion · pictures kept / recorded: 17 / 17
+- [Know Your “Caste”](../../documents/know-your-caste/README.md) — date: 2020-11-03 · Russian only · practice guide · pictures kept / recorded: 4 / 4
+- [Philosophy and the secret meaning - 'Donation'](../../documents/philosophy-and-the-secret-meaning-donation/README.md) — date: 2021-01-08 · Russian only · opinion · pictures kept / recorded: 14 / 28
+- [Totem or “Magical Animal of Power”](../../documents/totem-or-magical-animal-of-power/README.md) — date: 2021-03-13 · RU and EN · hypothesis essay · pictures kept / recorded: 0 / 18
+- [Few realize that all citizens of the USSR are well aware of a real spell, it always sounded from the blue screens of televisions.](../../documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/README.md) — date: 2021-04-30 · RU and EN · practice guide · pictures kept / recorded: 34 / 67
+- ['Psychokinesis', 'Psionics' are myths and charlatan fabrications?](../../documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/README.md) — date: 2021-10-19 · RU and EN · opinion · pictures kept / recorded: 36 / 36
+- [Does Magic Exist](../../documents/does-magic-exist/README.md) — date: 2023-02-20 · RU and EN · opinion · pictures kept / recorded: 0 / 19
+- [The Society of 'Magi'—a fragment of the 'Artifacts' course](../../documents/the-society-of-magi-a-fragment-of-the-artifacts-course/README.md) — date: 2024-03-03 · RU and EN · course fragment · pictures kept / recorded: 0 / 11
 
 ## What the corpus-level claims say about this shelf
 

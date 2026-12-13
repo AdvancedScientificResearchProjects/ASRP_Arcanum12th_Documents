@@ -11,31 +11,27 @@
 
 ## Серия: Как я нашёл дорогу домой · 11 текстов
 
-| # | Текст | Дата | Языки | Изображения: в хабе / в записях |
-|---:|---|---|---|---:|
-| 1 | [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть первая](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-one.ru.md) | 2021-06-07 | рус и англ | 0 / 12 |
-| 2 | [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть вторая](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-two.ru.md) | 2021-06-08 | рус и англ | 0 / 6 |
-| 3 | [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть третья](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-three.ru.md) | 2021-06-09 | рус и англ | 4 / 4 |
-| 4 | [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть четвёртая](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-four.ru.md) | 2021-06-10 | только рус | 0 / 9 |
-| 5 | [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть пятая](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-five.ru.md) | 2021-06-18 | рус и англ | 7 / 7 |
-| 6 | [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть шестая](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-six.ru.md) | 2021-06-20 | рус и англ | 16 / 16 |
-| 7 | [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть седьмая](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven.ru.md) | 2021-06-21 | рус и англ | 5 / 5 |
-| 8 | [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть восьмая](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight.ru.md) | 2021-06-22 | рус и англ | 10 / 10 |
-| 9 | [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть девятая](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine.ru.md) | 2021-06-23 | рус и англ | 0 / 6 |
-| 10 | [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть десятая](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten.ru.md) | 2021-06-30 | рус и англ | 6 / 6 |
-| 10 | [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть десятая часть II](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii.ru.md) | 2021-06-30 | рус и англ | 0 / 4 |
+- Часть 1: [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть первая](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-one.ru.md) — дата: 2021-06-07 · рус и англ · изображения в хабе / в записях: 0 / 12
+- Часть 2: [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть вторая](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-two.ru.md) — дата: 2021-06-08 · рус и англ · изображения в хабе / в записях: 0 / 6
+- Часть 3: [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть третья](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-three.ru.md) — дата: 2021-06-09 · рус и англ · изображения в хабе / в записях: 4 / 4
+- Часть 4: [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть четвёртая](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-four.ru.md) — дата: 2021-06-10 · только рус · изображения в хабе / в записях: 0 / 9
+- Часть 5: [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть пятая](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-five.ru.md) — дата: 2021-06-18 · рус и англ · изображения в хабе / в записях: 7 / 7
+- Часть 6: [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть шестая](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-six.ru.md) — дата: 2021-06-20 · рус и англ · изображения в хабе / в записях: 16 / 16
+- Часть 7: [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть седьмая](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven.ru.md) — дата: 2021-06-21 · рус и англ · изображения в хабе / в записях: 5 / 5
+- Часть 8: [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть восьмая](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight.ru.md) — дата: 2021-06-22 · рус и англ · изображения в хабе / в записях: 10 / 10
+- Часть 9: [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть девятая](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine.ru.md) — дата: 2021-06-23 · рус и англ · изображения в хабе / в записях: 0 / 6
+- Часть 10: [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть десятая](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten.ru.md) — дата: 2021-06-30 · рус и англ · изображения в хабе / в записях: 6 / 6
+- Часть 10: [Как я нашел дорогу домой или события, которые меняют нас навсегда—часть десятая часть II](../../guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii.ru.md) — дата: 2021-06-30 · рус и англ · изображения в хабе / в записях: 0 / 4
 
 ## Остальные тексты полки · 7
 
-| Текст | Дата | Языки | Вид | Изображения: в хабе / в записях |
-|---|---|---|---|---:|
-| [Почему я такой сложный](../../guide/texts/why-am-i-so-complicated.ru.md) | 2020-09-18 | рус и англ | мнение | 0 / 18 |
-| [Чему меня научил Covid-19 или как Магия и создания курсов помогли мне выжить в разгар пандемии](../../guide/texts/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic.ru.md) | 2020-10-09 | рус и англ | воспоминания | 0 / 7 |
-| [Как стать успешным человеком или что я делаю не так](../../guide/texts/how-to-become-a-successful-person-or-what-am-i-doing-wrong.ru.md) | 2020-11-03 | рус и англ | практическое руководство | 17 / 17 |
-| [Освободи себя](../../guide/texts/liberate-yourself.ru.md) | 2021-01-22 | рус и англ | объяснение | 3 / 3 |
-| [Когда всё встало на свои места](../../guide/texts/when-everything-fell-into-place.ru.md) | 2021-05-04 | только рус | воспоминания | 20 / 20 |
-| [Путь к Духу или Путь Воина](../../guide/texts/the-path-to-the-spirit-or-the-warrior-s-way.ru.md) | 2022-08-07 | рус и англ | мнение | 0 / 0 |
-| [Тяжело в учении легко в космосе](../../guide/texts/hard-in-learning-easy-in-space.ru.md) | 2023-06-30 | только рус | воспоминания | 0 / 0 |
+- [Почему я такой сложный](../../guide/texts/why-am-i-so-complicated.ru.md) — дата: 2020-09-18 · рус и англ · мнение · изображения в хабе / в записях: 0 / 18
+- [Чему меня научил Covid-19 или как Магия и создания курсов помогли мне выжить в разгар пандемии](../../guide/texts/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic.ru.md) — дата: 2020-10-09 · рус и англ · воспоминания · изображения в хабе / в записях: 0 / 7
+- [Как стать успешным человеком или что я делаю не так](../../guide/texts/how-to-become-a-successful-person-or-what-am-i-doing-wrong.ru.md) — дата: 2020-11-03 · рус и англ · практическое руководство · изображения в хабе / в записях: 17 / 17
+- [Освободи себя](../../guide/texts/liberate-yourself.ru.md) — дата: 2021-01-22 · рус и англ · объяснение · изображения в хабе / в записях: 3 / 3
+- [Когда всё встало на свои места](../../guide/texts/when-everything-fell-into-place.ru.md) — дата: 2021-05-04 · только рус · воспоминания · изображения в хабе / в записях: 20 / 20
+- [Путь к Духу или Путь Воина](../../guide/texts/the-path-to-the-spirit-or-the-warrior-s-way.ru.md) — дата: 2022-08-07 · рус и англ · мнение · изображения в хабе / в записях: 0 / 0
+- [Тяжело в учении легко в космосе](../../guide/texts/hard-in-learning-easy-in-space.ru.md) — дата: 2023-06-30 · только рус · воспоминания · изображения в хабе / в записях: 0 / 0
 
 ## Что говорят утверждения о корпусе про эту полку
 
