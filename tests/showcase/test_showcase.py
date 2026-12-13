@@ -54,7 +54,7 @@ class ShowcaseTests(unittest.TestCase):
             self.assertEqual((ROOT / arch).read_bytes(), old)
 
     def test_new_relative_links_resolve(self):
-        tracked = set(F.git("ls-files").splitlines())
+        tracked = set(F.git("ls-files", "-z").split("\0")) - {""}
         dirs = {p.rsplit("/", i)[0] for p in tracked for i in range(1, p.count("/") + 1)}
         pages = ["README.md", "README.ru.md"] + sorted(p for p in tracked if p.startswith(("guide/", "knowledge/views/")) and p.endswith(".md"))
         for page in pages:
