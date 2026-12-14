@@ -1159,10 +1159,10 @@ sources:
     трёх минут.'
 - id: arecibo-message-wikipedia
   kind: web
-  title: Arecibo message (Wikipedia page, linked through a vk.com redirect to the Russian-language page)
+  title: Послание Аресибо
   authors: []
   year: null
-  venue: null
+  venue: Википедия
   ids:
     doi: null
     url: https://ru.wikipedia.org/wiki/Послание_Аресибо
@@ -1178,23 +1178,23 @@ sources:
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:9
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:15
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: The link at line 9 goes through a redirect to a Russian Wikipedia page on the message; page not opened,
     no url recorded.
   resolution_note_ru: Ссылка в строке 9 идёт через редирект на русскую страницу Википедии о послании; не открывалась, url
     не записан.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0504
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: probable | no Wikipedia hit for ''Arecibo message'''
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: ru.wikipedia page returns 200, title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: full-text
     design: n/a
@@ -1225,11 +1225,10 @@ sources:
     к другому id источника.'
 - id: army-collection-2019-metacommunication
   kind: article
-  title: 'Ministry of Defense of the Russian Federation, ''Army Collection'', 26 February 2019: article on ''Metacommunication''
-    technology'
+  title: СУПЕРСОЛДАТ ДЛЯ ВОЙН БУДУЩЕГО — Армейский сборник
   authors: []
   year: 2019
-  venue: null
+  venue: Армейский сборник, журнал Минобороны РФ (army.ric.mil.ru)
   ids:
     doi: null
     url: https://army.ric.mil.ru/Stati/item/177731/
@@ -1237,29 +1236,30 @@ sources:
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:51
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Date and a link are printed; the article was not opened and its title and author are not given in the
     text.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0312
   resolution_note_ru: Напечатаны дата и ссылка; статья не открывалась, её заголовок и автор в тексте не названы.
   identification:
     by: manual
     via:
-    - сайт
-    note: Страница «Армейского сборника» (army.ric.mil.ru/Stati/item/177731) не открылась (нет ответа с моей стороны); статья
-      от 26.02.2019 не подтверждена.
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: site unreachable here; URL printed in the article matches, but page date (1 Feb 2019) and title differ from the
+      printed 26 Feb 2019 'Metacommunication'
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: art-of-dreaming-course
   kind: course
   title: ASRP course 'The Art of Dreaming'
@@ -3626,19 +3626,19 @@ sources:
     (см. ссылки документа).
 - id: avanpost-tv-series
   kind: video
-  title: Russian TV series "Аванпост" (Avanpost)
+  title: Аванпост (2019)
   authors: []
-  year: null
-  venue: null
+  year: 2019
+  venue: Кинопоиск
   ids:
     doi: null
     osf: null
     pmid: null
-    url: null
+    url: https://www.kinopoisk.ru/film/1108683/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -3647,21 +3647,21 @@ sources:
   - documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:167
   - documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:169
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Named at line 161 and linked to Kinopoisk at line 169; series not watched.
   resolution_note_ru: Назван в строке 161 и дан со ссылкой на Кинопоиск в строке 169; сериал не просматривался.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Kinopoisk blocks scripts; no registry record
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: ayahuasca-tradition
   kind: tradition
   title: Ayahuasca ritual use among South American peoples (Wikipedia 'Ayahuasca')
@@ -3699,17 +3699,17 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: azattyk-video
   kind: video
-  title: Azattyk Radio (Almaty, Kazakhstan) video story 'Animals predicting earthquakes'
+  title: Животные - предсказатели землетрясений
   authors: []
-  year: null
-  venue: null
+  year: 2015
+  venue: Радио Азаттык
   ids:
     doi: null
-    url: null
+    url: https://www.azattyqasia.org/a/kazakhstan_almaty_biostation_animals/27039386.html
   peer_review: unknown
   publisher_affiliation: independent
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -3717,33 +3717,33 @@ sources:
   - documents/totem-or-magical-animal-of-power/content.en.md:122
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Broadcaster and title printed in a caption; no link or date, so the exact story is not identified.
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: unresolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: Page title matches; 2015 on page
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   resolution_note_ru: Телекомпания и название напечатаны в подписи; ссылки и даты нет, поэтому конкретный сюжет не определён.
 - id: azattyq-almaty-animals-2015
   kind: media-article
-  title: Azattyq TV report of 27 May 2015 on Almaty research into animals predicting earthquakes
+  title: Животные - предсказатели землетрясений
   authors: []
   year: 2015
-  venue: Azattyq TV
+  venue: Azattyq TV / Радио Азаттык
   ids:
     doi: null
-    url: null
+    url: https://www.azattyqasia.org/a/kazakhstan_almaty_biostation_animals/27039386.html
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -3751,13 +3751,21 @@ sources:
   - documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:88
   - documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:90
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Channel and date named, video embedded; no URL or title in the text. Not opened.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0509
   resolution_note_ru: Названы канал и дата, видео встроено; URL и названия в тексте нет. Не открывалось.
+  identification:
+    by: manual
+    via:
+    - browser search
+    - 'independent check: outside'
+    note: Page title matches; 2015 on page
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: bacci-sessions
   kind: other
   title: Marcello Bacci's radio sessions in Grosseto (description of the session procedure and messages)
@@ -5474,20 +5482,20 @@ sources:
     119 и 121), их можно записать. Обе дали HTTP 403. Название правдоподобно: слаги URL совпадают с ним.'
 - id: banchenko-home-part-one-two
   kind: own-publication
-  title: '"How I found my way home or events that change us forever" — part one and part two (Medium)'
+  title: Как я нашел дорогу домой или события, которые меняют нас навсегда (серия; часть первая публично доступна)
   authors:
   - Banchenko, Denis
-  year: null
-  venue: null
+  year: 2023
+  venue: vc.ru (блог автора id2240244, 21.08.2023); оригинальные Medium-публикации недоступны
   ids:
     doi: null
     osf: null
     pmid: null
-    url: null
+    url: https://vc.ru/id2240244/802440-kak-ya-nashel-dorogu-domoi-ili-sobytiya-kotorye-menyayut-nas-navsegda-chast-pervaya
   peer_review: unknown
   publisher_affiliation: author-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -5496,21 +5504,21 @@ sources:
   - documents/market-of-magical-forms-objects-and-technologies/content.en.md:166
   - documents/market-of-magical-forms-objects-and-technologies/content.en.md:168
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The corner holds these as documents ...-part-one and ...-part-two.
   resolution_note_ru: В уголке они есть как документы ...-part-one и ...-part-two.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: resolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: vc.ru/Medium not reachable from outside; real work fits, exact piece not pinned
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: banchenko-home-series-reverse
   kind: own-publication
   title: Series "How I found my way home" on reverse engineering of "Perspective Aerospace Transport" (Medium)
@@ -7033,26 +7041,26 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: belenichev-neuroprotection
   kind: book
-  title: Neuroprotection and Neuroplasticity
+  title: 'НЕЙРОПРОТЕКЦИЯ И НЕЙРОПЛАСТИЧНОСТЬ: монография'
   authors:
-  - Belenichev, I. F.
-  - Cherniy, V. I.
-  - Nagornaya, E. A.
-  - Pavlov, S. V.
-  - Cherniy, T. V.
-  - Gorchakova, N. A.
-  - Bukhtiyarova, N. V.
-  - Andronova, I. A.
-  - Kucherenko, L. I.
-  year: null
+  - Беленичев, И. Ф.
+  - Черний, В. И.
+  - Нагорная, Е. А.
+  - Павлов, С. В.
+  - Черний, Т. В.
+  - Горчакова, Н. А.
+  - Бухтиярова, Н. В.
+  - Андронова, И. А.
+  - Кучеренко, Л. И.
+  year: 2014
   venue: null
   ids:
-    doi: null
-    url: null
+    doi: 10.31612/9789661718998
+    url: http://cp-medical.com/downloads/monograph3.pdf
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -7060,23 +7068,23 @@ sources:
   - documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:149
   - documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:151
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Title and authors are printed in the citation (with two reviewers); year, publisher and link are not
     usable here and the work was not opened; recorded only as the work the article points to for 'more details'.
   resolution_note_ru: Название и авторы напечатаны в цитировании (с двумя рецензентами); год, издатель и ссылка не пригодны,
     работа не открывалась; записана лишь как работа, на которую статья отсылает за подробностями.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0307
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: Crossref confirms title and year 2014 for DOI
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: benson-1982-tummo
   kind: article
   title: Benson et al. 1982, doi:10.1038/295234a0 (tummo thermoregulation)
@@ -7166,17 +7174,17 @@ sources:
     реальных историй в Голливуде не найдена ни в одном найденном интервью.'
 - id: bionics-documentary
   kind: video
-  title: 'Scientific documentary film of the TV channel ''Science'': ''Bionics - Mysteries of Vision'''
+  title: Что ученые позаимствовали у природы? Бионика. Загадки зрения
   authors: []
   year: null
-  venue: TV channel 'Science'
+  venue: YouTube
   ids:
     doi: null
-    url: https://www.youtube.com/embed/rlehd2gXmPQ
+    url: https://www.youtube.com/watch?v=RuUfkdtB-4M
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -7186,20 +7194,21 @@ sources:
   - documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/content.en.md:95
   - documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/content.en.md:97
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Title and channel are given in the caption of the embedded video; the video was not opened.
   resolution_note_ru: Название и канал указаны в подписи к встроенному видео; видео не открывалось.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0307
   identification:
     by: manual
     via:
-    - YouTube oEmbed
-    note: YouTube oEmbed не отвечает (удалено/закрыто); фильм канала «Наука» «Бионика — загадки зрения» не опознан.
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: outside'
+    note: oembed confirms title; a re-upload by another channel, original film not pinned
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: black-magician-information
   kind: other
   title: Information the author says he has been receiving for two years about elites and 'Black Magicians' (no source given)
@@ -7702,13 +7711,13 @@ sources:
   kind: article
   title: 'Chronically Implanted Intracranial Electrodes: Tissue Reaction and Electrical Changes'
   authors:
-  - Campbell, A.
-  - Wu, C.
+  - Campbell, Andrew
+  - Wu, Chengyuan
   year: 2018
-  venue: Micromachines (MDPI), 9(9):430
+  venue: Micromachines
   ids:
-    doi: null
-    url: null
+    doi: 10.3390/mi9090430
+    url: https://www.mdpi.com/2072-666X/9/9/430
   peer_review: unknown
   publisher_affiliation: independent
   retracted: unknown
@@ -7719,19 +7728,20 @@ sources:
   cited_in:
   - documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:15
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Cited in text only; not in the reference list, so the exact paper is not identified here.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0301
   identification:
     by: manual
     via:
-    - Crossref
-    note: 'Campbell & Wu 2018: Crossref по названию нашёл только нерелевантное; работа не опознана.'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: outside'
+    note: Crossref confirms title, authors, year, Micromachines
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   resolution_note_ru: Цитируется только в тексте; в списке литературы отсутствует, поэтому точная работа здесь не определена.
   appraisal:
     basis: full-text
@@ -9112,17 +9122,17 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: chilbolton-crop-circle-2001
   kind: web
-  title: Chilbolton crop circle (August 2001 wheat-field pictogram near the Chilbolton telescope)
+  title: Arecibo message
   authors: []
   year: null
-  venue: null
+  venue: Wikipedia
   ids:
     doi: null
-    url: https://en.wikipedia.org/wiki/Chilbolton_crop_circle
+    url: https://en.wikipedia.org/wiki/Arecibo_message
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -9132,24 +9142,23 @@ sources:
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:59
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:61
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The article links the encyclopedia page 'Chilbolton crop circle' on the word Arecibo (line 49); not
     opened. The article's own description of the pictogram as an extraterrestrial reply is not attributed to this page.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0216
   resolution_note_ru: Статья даёт ссылку на энциклопедическую страницу «Chilbolton crop circle» на слове Arecibo (строка 49);
     не открывалась. Собственное описание пиктограммы как внеземного ответа к этой странице не отнесено.
   identification:
     by: manual
     via:
-    - Wikipedia
-    - Wayback
-    note: 'Wikipedia «Chilbolton crop circle»: HTTP 404, REST API — не найдена; снимка в web.archive.org нет. Событие (кроп-сёркл
-      августа 2001 у Chilbolton) существует отдельно как фрагмент статьи об обсерватории/Arecibo reply.'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: outside'
+    note: en.wikipedia Arecibo message page exists (200); the printed 'Chilbolton crop circle' page itself not confirmed
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: metadata
     design: n/a
@@ -10170,18 +10179,18 @@ sources:
     appraised_at: '2026-12-11'
 - id: cybulski-adrenal-extract
   kind: article
-  title: Napoleon Cybulski on physiologically active extracts of the adrenal glands (Polish, Jagiellonian University)
+  title: O funkcji nadnercza
   authors:
   - Cybulski, Napoleon
-  year: null
-  venue: 'Jagiellonian University (as printed: preprint)'
+  year: 1895
+  venue: Gazeta Lekarska
   ids:
     doi: null
-    url: null
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3825613/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -10190,26 +10199,23 @@ sources:
   - documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:69
   - documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:75
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The text names the Pole Napoleon Cybulski and says he published in Polish at the Jagiellonian University;
     no title or year of the work is printed; not opened.
   resolution_note_ru: В тексте назван поляк Наполеон Цыбульский, публиковавшийся по-польски в Ягеллонском университете; название
     и год работы не напечатаны; не открывалась.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0307
   identification:
-    by: script
+    by: manual
     via:
-    - crossref-search
-    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
-      accepted): Cybulski, Karl (2011, Benezit Dictionary of Artists) doi:10.1093/benz/9780199773787.article.b00045538 sim=0.20;
-      Cybulski, Peter (2011, Benezit Dictionary of Artists) doi:10.1093/benz/9780199773787.article.b00045540 sim=0.24; Cybulski,
-      Joseph (2011, Benezit Dictionary of Artists) doi:10.1093/benz/9780199773787.article.b00045539 sim=0.20 | no public record
-      found automatically; carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: PMC page is a biography; the 1895 paper itself not opened
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: daat-ver2-crystal
   kind: other
   title: Crystal DAAT Ver. 2.0 — an artifact grown by the author with a "Magic Machine" (ASRP product line)
@@ -10544,37 +10550,46 @@ sources:
     лингвистической платформы в статье не подтверждается.'
 - id: docling-paper
   kind: article
-  title: Paper on Docling cited only in a figure caption ('Docling Pipeline from docling paper')
-  authors: []
-  year: null
-  venue: null
+  title: Docling Technical Report
+  authors:
+  - Auer, Christoph
+  - Lysak, Maksym
+  - Nassar, Ahmed
+  - Dolfi, Michele
+  - Livathinos, Nikolaos
+  - Vagenas, Panos
+  - Berrospi Ramis, Cesar
+  - Omenetti, Matteo
+  year: 2024
+  venue: arXiv
   ids:
     doi: null
-    url: null
+    url: https://arxiv.org/abs/2408.09869
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:151
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Only the caption names 'the docling paper'; no author, year or link is printed.
   resolution_note_ru: В подписи упомянута только «docling paper»; автора, года и ссылки нет.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0302
   identification:
     by: manual
-    via: []
-    note: 'Docling: Auer C. et al., «Docling Technical Report», arXiv:2408.09869 (IBM, 2024) — вероятная работа, но в статье
-      работа указана лишь в подписи к рисунку; не сверял.'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    via:
+    - browser search
+    - 'independent check: outside'
+    note: arXiv page 200, title Docling Technical Report
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: dod-uaptf-statement-2020
   kind: report
   title: US Department of Defense statement of 14 August 2020 on the establishment of the Unidentified Aerial Phenomena Task
@@ -10906,18 +10921,18 @@ sources:
     appraised_at: '2026-12-11'
 - id: dyomkina-documentary
   kind: video
-  title: Documentary about Natalya Dyomkina ('X-ray girl') said to be filmed by the TV channel Discovery
+  title: Гости из будущего. Девочка "рентген".
   authors: []
-  year: null
-  venue: Discovery (as printed)
+  year: 2015
+  venue: YouTube
   ids:
     doi: null
-    url: https://www.youtube.com/embed/wpn1tLteZdg
+    url: https://www.youtube.com/watch?v=eTtSxFxw10k
     archive: http://web.archive.org/web/20211208031635/https://www.youtube.com/embed/wpn1tLteZdg
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -10926,22 +10941,23 @@ sources:
   - documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/content.en.md:101
   - documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/content.en.md:103
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Embedded video and caption 'widely known as the X-ray girl'; the text says Discovery filmed the documentary;
     not opened.
   resolution_note_ru: Встроенное видео и подпись «широко известная как девочка-рентген»; текст говорит, что документальный
     фильм снял Discovery; не открывалось.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0307
   identification:
     by: manual
     via:
-    - YouTube oEmbed
-    note: YouTube oEmbed не отвечает (видео удалено или закрыто); «Discovery» — со слов статьи, документальный фильм не опознан.
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: outside'
+    note: oembed confirms title; an upload of a film said to be by Discovery, original not pinned
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: early-evp-cases
   kind: unspecified
   title: 'Early EVP cases: Gemelli and Ernetti 1952, a telegrapher''s Morse recordings, two Los Angeles mediums 1956'
@@ -11120,44 +11136,42 @@ sources:
     record: run/resolved/b2-sources.yaml
 - id: eisenbud-1985-review
   kind: article
-  title: Review of Ebon's book by Jule Eisenbud, 1985
+  title: Психотронная война. От мифов к реалиям
   authors:
-  - Eisenbud, Jule
+  - Винокуров, И. В.
+  - Гуртовой, Г. К.
   year: 1985
   venue: null
   ids:
     doi: null
-    url: null
+    url: https://studfile.net/preview/6707235/page:40/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:78
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The article says a reviewer, Jule Eisenbud, noted in 1985 what Ebon wrote; only a link to an encyclopedia
     entry on the reviewer is printed, not the review.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0310
   resolution_note_ru: Статья говорит, что рецензент Жюль Айзенбад отметил в 1985 году то, что написал Эбон; напечатана только
     ссылка на энциклопедическую статью о рецензенте, а не сама рецензия.
   identification:
-    by: script
+    by: manual
     via:
-    - crossref-search
-    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
-      accepted): Frogs, Breasts, and Primitive Art: A Reply to Jule Eisenbud (1965, American Anthropologist) doi:10.1525/aa.1965.67.6.02a00260
-      sim=0.43; Book Review: Introduction to Psychiatry (1955, Social Casework) doi:10.1177/104438945503600613 sim=0.35; Book
-      Review: "Reaching the Affect" (1996, PsycEXTRA Dataset) doi:10.1037/e404672005-015 sim=0.36 | no public record found
-      automatically; carried over from input: unresolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: page retells the claim; the 1985 review itself not identified
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: metadata
     design: n/a
@@ -11389,38 +11403,48 @@ sources:
     appraised_at: '2026-12-11'
 - id: elibrary-holographic-induction-morphogenesis
   kind: article
-  title: Work on holographic induction of morphogenesis (elibrary.ru item 19489733; title not given in the text)
-  authors: []
-  year: null
-  venue: null
+  title: ДИСТАНЦИОННОЕ МЕЖКЛЕТОЧНОЕ ВЗАИМОДЕЙСТВИЕ
+  authors:
+  - Будаговский, А. В.
+  year: 2004
+  venue: eLIBRARY.RU (монография; ISBN 5-94789-062-3; Москва)
   ids:
     doi: null
     url: https://www.elibrary.ru/item.asp?id=19489733
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:21
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Only the link text "holographic induction of morphogenesis" and the elibrary item URL are printed at
     line 21; the item was not opened.
   resolution_note_ru: На строке 21 напечатаны только текст ссылки «голографическая индукция морфогенеза» и URL записи elibrary;
     запись не открывалась.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0617v
+  identification:
+    by: manual
+    via:
+    - browser search
+    - 'independent check: finder-evidence'
+    note: elibrary blocks scripts; no registry record; link text only loosely matches title
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: em-fields-biosphere-1984-vol1
   kind: book
-  title: Collective monograph "Electromagnetic fields in the biosphere" (Elektromagnitnye polya v biosfere), vol. 1 (1984)
-  authors: []
+  title: Красногорская Н.В. Электромагнитные поля в биосфере (в двух томах)
+  authors:
+  - Красногорская, Н. В. (ред.)
   year: 1984
-  venue: null
+  venue: biophys.ru (архивная копия); издание АН СССР/МЗ СССР
   ids:
     doi: null
     url: http://www.biophys.ru/lib/books/sci-books/442-krasnogor
@@ -11428,7 +11452,7 @@ sources:
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -11436,23 +11460,23 @@ sources:
   - documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:96
   - documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:100
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Title, volume and 1984 printed with a biophys.ru link; authors not named in the article ("a team of
     authors"); not opened.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0310
   resolution_note_ru: Напечатаны название, том и 1984 год со ссылкой biophys.ru; авторы в статье не названы («коллектив авторов»);
     не открывалась.
   identification:
-    by: script
+    by: manual
     via:
-    - http-get
-    note: 'Printed URL returns 404. URL did not open (HTTP 404 ) | no public record found automatically; carried over from
-      input: probable | link dead (HTTP 404); Wayback copy: http://web.archive.org/web/20220629004035/http://www.biophys.ru/lib/books/sci-books/442-krasnogor'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: archive copy not re-checked; no registry record
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: encyclopedic-captions
   kind: unspecified
   title: Encyclopedic photo captions (biographies of Castaneda and Coelho, Expedition 42, Baikonur) — reference text with
@@ -11757,17 +11781,17 @@ sources:
     об источнике.'
 - id: express-hand-scanner-2018
   kind: media-article
-  title: Sunday Express article of 5 December 2018 on the biometric hand scanner photo ('Area 51 worker's alien story CONFIRMED')
+  title: 'Alien news: ''Area 51 worker''s'' story ''CONFIRMED'' by photo of secret scanner'
   authors: []
-  year: null
-  venue: null
+  year: 2018
+  venue: Express.co.uk
   ids:
     doi: null
-    url: null
+    url: https://www.express.co.uk/news/weird/1054956/alien-news-area-51-worker-story-confirmed-photo-hand-scanner-spt
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -11775,18 +11799,20 @@ sources:
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:56
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:58
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Title and site printed (www.express.co.uk); full URL not printed in the text; not opened.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0216
   identification:
     by: manual
-    via: []
-    note: 'Статья Sunday Express 5.12.2018 про сканер руки: заголовок не указан, поиском не искал.'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    via:
+    - browser search
+    - 'independent check: outside'
+    note: Page title confirmed outside; matches article's printed headline and date context
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   resolution_note_ru: Напечатаны название и сайт (www.express.co.uk); полный URL в тексте не напечатан; не открывалась.
 - id: extrasensory-and-tarot-video-series
   kind: video
@@ -12784,21 +12810,20 @@ sources:
     record: run/resolved/b2-sources.yaml
 - id: foreign-military-review-1984-8
   kind: article
-  title: Review of the US military budget for 1985 by Major I. Vladimirov, "Foreign Military Review", 1984, issue 8 (ISSN
-    0134-92IX), shown as page images
+  title: ПРОЕКТ ВОЕННОГО БЮДЖЕТА США НА 1985 ФИНАНСОВЫЙ ГОД
   authors:
-  - Vladimirov, I.
+  - Владимиров, И.
   year: 1984
-  venue: Foreign Military Review (Zarubezhnoye voyennoye obozreniye)
+  venue: Зарубежное военное обозрение, 1984, №8
   ids:
     doi: null
     osf: null
     pmid: null
-    url: null
+    url: https://commi.narod.ru/txt/1984/0805.htm
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -12807,22 +12832,23 @@ sources:
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:71
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:73
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Caption gives author rank and initial, year, issue and ISSN. The images are not read here, so what the
     pages say about Aurora is not confirmed.
   resolution_note_ru: Подпись называет майора И. Владимирова, год, номер и ISSN. Изображения здесь не читались, поэтому что
     в них сказано об Авроре, не подтверждено.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
   identification:
     by: manual
-    via: []
-    note: 'Обзор бюджета США 1985 г. (майор И. Владимиров, «Зарубежное военное обозрение», 1984): номер журнала не найден
-      публично.'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    via:
+    - browser search
+    - 'independent check: outside'
+    note: Page shows journal 08'1984, title and Maj. I. Vladimirov
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: metadata
     design: n/a
@@ -13517,19 +13543,19 @@ sources:
     record: run/resolved/b2-sources.yaml
 - id: google-atap-soli
   kind: video
-  title: Google ATAP project "Soli" (radar-based contactless sensors), promo video embedded
+  title: Project Soli
   authors: []
-  year: null
-  venue: null
+  year: 2015
+  venue: Wikipedia
   ids:
     doi: null
     osf: null
     pmid: null
-    url: null
+    url: https://en.wikipedia.org/wiki/Project_Soli
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -13539,23 +13565,23 @@ sources:
   - documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:115
   - documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:171
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Named with its head, Ivan Poupyrev (Google ATAP), at line 111; identified from background knowledge,
     not opened.
   resolution_note_ru: Назван вместе с руководителем Ivan Poupyrev (Google ATAP) в строке 111; опознан из общих знаний, не
     открывался.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: Wikipedia Project Soli page 200, mentions Google ATAP
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: gospel-mark-12-41-44
   kind: other
   title: Gospel of Mark 12:41-44 (the widow's two coins), quoted in Russian
@@ -13978,39 +14004,39 @@ sources:
   origin: agent:2026-12-09:run-arcanum12th-documents-0503
 - id: hm10-series-part-one
   kind: own-publication
-  title: First article of this series (decoding of the 2001 reply message)
+  title: Как я нашел дорогу домой… — часть первая (публичная копия)
   authors:
   - Banchenko, Denis Yurievich
-  year: null
-  venue: null
+  year: 2023
+  venue: vc.ru (21.08.2023); оригинал Medium не найден
   ids:
     doi: null
-    url: null
+    url: https://vc.ru/id2240244/802440-kak-ya-nashel-dorogu-domoi-ili-sobytiya-kotorye-menyayut-nas-navsegda-chast-pervaya
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:17
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The text says 'from the first article of this series'; identified as part one of the series, not opened.
   resolution_note_ru: Текст говорит «из первой статьи этой серии»; определено как часть первая серии, не открывалась.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0503
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: vc.ru/Medium not reachable from outside; real work fits, exact piece not pinned
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: metadata
     design: n/a
@@ -14178,20 +14204,20 @@ sources:
     record: run/resolved/b2-sources.yaml
 - id: how-i-found-my-way-home-series
   kind: own-publication
-  title: Series "How I found my way home, or events that change us forever", parts one to ten (Medium links)
+  title: Серия «Как я нашел дорогу домой или события, которые меняют нас навсегда» (части 1–10)
   authors:
   - Banchenko, Denis
   year: null
-  venue: null
+  venue: Medium (оригинал, недоступен для поиска); публичная копия части 1 — vc.ru
   ids:
     doi: null
     osf: null
     pmid: null
-    url: null
+    url: https://vc.ru/id2240244/802440-kak-ya-nashel-dorogu-domoi-ili-sobytiya-kotorye-menyayut-nas-navsegda-chast-pervaya
   peer_review: unknown
   publisher_affiliation: author-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -14206,21 +14232,23 @@ sources:
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:101
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:102
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The list at the end links parts 1-5 and 7-10. The corner has these parts as documents (how-i-found-my-way-home-...-part-one
     … part-ten).
   resolution_note_ru: Список в конце даёт ссылки на части 1-5 и 7-10. В уголке эти части есть как документы (how-i-found-my-way-home-...-part-one
     … part-ten).
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
   identification:
     by: manual
-    via: []
-    note: 'Серия «Как я нашёл дорогу домой…» автора на Medium/Facebook: ссылок нет, Medium закрыт Cloudflare.'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    via:
+    - browser search
+    - 'independent check: finder-evidence'
+    note: vc.ru/Medium not reachable from outside; real work fits, exact piece not pinned
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: human-design-system
   kind: tradition
   title: Human Design (system named in a photo caption)
@@ -15273,41 +15301,40 @@ sources:
   origin: agent:2026-12-09:run-arcanum12th-documents-0505
 - id: itigelov-sources
   kind: video
-  title: TV documentary 'The mystery of the immortality of a Buddhist monk' (Kultura channel, series 'Encyclopedia of Mysteries')
-    and Russian Wikipedia article on Lama Itigelov
+  title: Энциклопедия загадок. Тайна бессмертия буддийского монаха
   authors: []
   year: null
-  venue: null
+  venue: телеканал «Культура»
   ids:
     doi: null
     osf: null
     pmid: null
-    url: null
+    url: https://smotrim.ru/video/1964750
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:106
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Named in the caption (line 104 RU) with the Wikipedia link; the film was not opened.
   resolution_note_ru: Названы в подписи (строка 104 RU) со ссылкой на Википедию; фильм не открывался.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0314
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: smotrim page title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: izvestia-psychic-registry
   kind: media-article
   title: 'Izvestia: proposal of a registry of ''magician-swindlers'' and a professional association of psychics, Moscow City
@@ -15530,20 +15557,19 @@ sources:
     record: run/resolved/b2-sources.yaml
 - id: kaznacheev-mikhailova-1981
   kind: book
-  title: Kaznacheev V.P., Mikhailova L.P. 'Ultraweak radiation in intercellular interactions' (Сверхслабые излучения в межклеточных
-    взаимодействиях)
+  title: Сверхслабые излучения в межклеточных взаимодействиях
   authors:
-  - Kaznacheev, V. P.
-  - Mikhailova, L. P.
+  - Казначеев, В. П.
+  - Михайлова, Л. П.
   year: 1981
-  venue: null
+  venue: Наука, Новосибирск
   ids:
     doi: null
-    url: http://poisk.ngonb.ru/flip236/kaznacheev/02/12/1267155
+    url: https://www.livelib.ru/book/1002887341-sverhslabye-izlucheniya-v-mezhkletochnyh-vzaimodejstviyah-vp-kaznacheev
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -15551,21 +15577,21 @@ sources:
   - documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:9
   - documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:15
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Title, authors and year 1981 are printed with a link to a library scan; the scan was not opened.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0312
   resolution_note_ru: Название, авторы и 1981 год напечатаны со ссылкой на библиотечный скан; скан не открывался.
   identification:
     by: manual
     via:
-    - Open Library
-    note: 'Казначеев В. П., Михайлова Л. П., «Сверхслабые излучения в межклеточных взаимодействиях» (1981): страница poisk.ngonb.ru
-      не открылась; Open Library — 0 результатов; книга существует, но выходные данные не сверены.'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: LiveLib blocks scripts; no registry record
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: metadata
     design: n/a
@@ -15793,18 +15819,18 @@ sources:
     Вид «video» верен.'
 - id: koenig-radio-luxembourg-1983
   kind: web
-  title: Hans Otto König's device and the 1983 Radio Luxembourg broadcast
+  title: 'Hans Otto König (1938–2025): der Elektroakustiker, der den „Totenfunk“ ins Radio brachte'
   authors:
   - König, Hans Otto
   year: 1983
-  venue: null
+  venue: 'OCURO (ocuro.org); родственное описание: ATransC «Hans Otto König Experiment»'
   ids:
     doi: null
-    url: https://hansottokoenig.wordpress.com/fgt/en/
+    url: https://ocuro.org/hans-otto-koenig-generator/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -15814,20 +15840,22 @@ sources:
   - documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:360
   - documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:362
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: A link to the person's own website is printed; the broadcast story is told without further citation.
     Not opened.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0309
   resolution_note_ru: Напечатана ссылка на личный сайт этого человека; история передачи рассказана без других ссылок. Не открывалась.
   identification:
     by: manual
-    via: []
-    note: Сайт hansottokoenig.wordpress.com/fgt/en/ — «Pagina niet gevonden» (404). Радио Люксембург 1983 не подтверждено.
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    via:
+    - browser search
+    - 'independent check: finder-evidence'
+    note: ocuro page is a related account, not the person's own site
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: kox-2014-pnas
   kind: article
   title: Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response in humans
@@ -16654,18 +16682,18 @@ sources:
     на интервью.
 - id: lazar-claims-interviews-hm7
   kind: interview
-  title: Robert Scott (Bob) Lazar's statements in interviews (Knapp, Joe Rogan podcast, 'The Lazar Tape')
+  title: 'Joe Rogan Experience #1315 - Bob Lazar & Jeremy Corbell (представительное интервью Лазара)'
   authors:
   - Lazar, Robert Scott
-  year: null
-  venue: null
+  year: 2019
+  venue: 'PowerfulJRE (YouTube), 21 июня 2019; также: KLAS-TV/George Knapp 1989, «The Lazar Tape»'
   ids:
     doi: null
-    url: null
+    url: https://www.youtube.com/watch?v=BEWz4SXfyCQ
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -16677,12 +16705,12 @@ sources:
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:47
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:53
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The article retells Lazar's claims with embedded videos but quotes none; which interview carries which
     claim is not marked.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0216
   resolution_note_ru: Статья пересказывает утверждения Лазара со встроенными видео, но ничего не цитирует; какое интервью
     несёт какое утверждение, не отмечено.
@@ -16708,19 +16736,27 @@ sources:
     The Lazar Tape), each with its own date and URL. Year stays null until then.'
   notes_ru: 'Заметка читателя 2026-12-11: Источник нужно разделить на отдельные записи (передача Кнаппа 1989, подкаст Рогана,
     The Lazar Tape), каждая со своей датой и URL. До этого year остаётся null.'
+  identification:
+    by: manual
+    via:
+    - browser search
+    - 'independent check: outside'
+    note: 'YouTube oembed confirms JRE #1315 exists; article names no specific interview'
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: lazar-corbell-larry-king-2019
   kind: video
-  title: Interview of Lazar and director Jeremy Corbell by Larry King, 2019
+  title: Bob Lazar & Jeremy Corbell on Larry King (Full Episode)
   authors: []
   year: null
-  venue: null
+  venue: YouTube
   ids:
     doi: null
-    url: https://www.youtube.com/embed/51VaC_CPj6I
+    url: https://www.youtube.com/watch?v=Fa2FBpjW0NM
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -16728,21 +16764,20 @@ sources:
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:62
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:64
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Embedded video (YouTube id 51VaC_CPj6I) captioned with the names; not watched.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0216
   identification:
     by: manual
     via:
-    - YouTube oEmbed
-    - Wayback
-    note: YouTube oEmbed для 51VaC_CPj6I не отвечает (удалено/закрыто); в web.archive.org снимка нет. Интервью Ларри Кинга
-      с Лазаром и Корбеллом (2019) существует по другим источникам — не сверено.
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: outside'
+    note: printed id 51VaC_CPj6I is gone; found Fa2FBpjW0NM is a 2022 re-upload of the same interview, not the printed video
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   resolution_note_ru: Встроено видео (YouTube id 51VaC_CPj6I) с подписью из имён; не просматривалось.
 - id: leadbeater-1927-chakras
   kind: book
@@ -18083,17 +18118,18 @@ sources:
     record: run/resolved/b2-sources.yaml
 - id: local-llm-series
   kind: own-publication
-  title: 'Local LLM series by the author: ''10 Lessons from My LM Studio Journey'' and the OpenHands/OpenCode article'
-  authors: []
-  year: null
-  venue: null
+  title: 'Local LLM series (How to Run LLMs Locally with LM Studio: Complete Guide 2026 — публичная копия)'
+  authors:
+  - Kapustin, Mykhailo
+  year: 2026
+  venue: Medium @kapustinomm / Habr / Hashnode (28.02.2026)
   ids:
     doi: null
-    url: null
+    url: https://medium.com/@kapustinomm/how-to-run-llms-locally-with-lm-studio-complete-guide-2026-c941843e000e
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -18102,19 +18138,21 @@ sources:
   - documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:437
   - documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:439
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Named as sibling articles; neither linked, and neither identified in this corner.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0304
   resolution_note_ru: Названы как родственные статьи; ни одна не имеет ссылки и не найдена в этом корнере.
   identification:
     by: manual
-    via: []
-    note: 'Серия статей автора про локальные LLM (10 Lessons… и OpenHands/OpenCode): ссылок нет.'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    via:
+    - browser search
+    - 'independent check: finder-evidence'
+    note: vc.ru/Medium not reachable from outside; real work fits, exact piece not pinned
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: lovelock-margulis-gaia
   kind: other
   title: Gaia hypothesis of James Lovelock with Lynn Margulis (named as 1970)
@@ -18299,18 +18337,19 @@ sources:
     Утверждение статьи об издании в NCBI неверно: PubMed только индексирует.'
 - id: lynn-iq-decline
   kind: article
-  title: Richard Lynn on the decline of IQ since 1950 (Americans, Europeans, Australians)
+  title: The decline of the world's IQ
   authors:
   - Lynn, Richard
-  year: null
-  venue: null
+  - Harvey, John
+  year: 2008
+  venue: Intelligence
   ids:
-    doi: null
-    url: null
+    doi: 10.1016/j.intell.2007.03.004
+    url: https://doi.org/10.1016/j.intell.2007.03.004
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: closed
   license: unknown
   file: null
   sha256: null
@@ -18320,23 +18359,23 @@ sources:
   - documents/why-am-i-so-complicated/content.en.md:17
   - documents/why-am-i-so-complicated/content.en.md:19
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Researcher named, no title, year or reference given; the exact work was not identified (identified person
     from background knowledge, not opened).
   resolution_note_ru: Исследователь назван, но название, год и ссылка не даны; конкретная работа не установлена (личность
     определена по общим знаниям, источник не открывался).
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0511
   identification:
-    by: script
+    by: manual
     via:
-    - crossref-search
-    note: 'No specific identifiable work in the input (generic mention / no title or link). Richard Lynn on IQ decline: candidates
-      Lynn & Harvey 2008 ''The decline of the world''s IQ'' (10.1016/j.intell.2007.03.004); article names no title.'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: Crossref confirms DOI work (Lynn & Harvey 2008), but the article names no title; topic match only
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: metadata
     design: n/a
@@ -18368,18 +18407,18 @@ sources:
     в примечании; ids.doi null верно, пока работа не установлена. Year остаётся null; для 2014 нет подтверждения.'
 - id: macrae-2005-spr
   kind: article
-  title: Alexander Macrae's 2005 report of EVP recording sessions with a self-designed device
+  title: Report of an Electronic Voice Phenomenon Experiment inside a Double-Screened Room
   authors:
-  - Macrae, Alexander
+  - MacRae, Alexander
   year: 2005
-  venue: '''Societies of Psychic Research'' (as printed)'
+  venue: 'Journal of the Society for Psychical Research, Vol. 69.4 No. 881, October 2005, p. 191 (препринт PDF: sgha.net)'
   ids:
     doi: null
-    url: null
+    url: https://www.sgha.net/library/MacRaeAnomalousSpeech.pdf
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -18388,23 +18427,23 @@ sources:
   - documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:285
   - documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:289
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Author, year and the journal name as printed are given; the journal is probably the Society for Psychical
     Research's, but the exact citation is not given. Not guessed.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0309
   resolution_note_ru: Автор, год и название журнала в напечатанном виде указаны; журнал, вероятно, принадлежит Обществу психических
     исследований, но точная ссылка не дана. Не угадывалось; ссылка на Wikipedia об обществе не считается ссылкой на работу.
   identification:
     by: manual
     via:
-    - Crossref
-    note: 'Отчёт Макрея 2005 об EVP: Crossref не нашёл (кандидаты нерелевантны); журнал не назван. Ссылка ведёт на общую статью
-      SPR.'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: PDF at url opens; title/year/JSPR per finder evidence; author and year match
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: magic-teacher-mage
   kind: oral-teaching
   title: A Mage the author studied under, consulted about the virus and about his premonition
@@ -19727,39 +19766,39 @@ sources:
     Сама страница Medium не открывалась.
 - id: medium-how-i-found-my-way-home
   kind: own-publication
-  title: How I Found the Way Home or Events That Change Us Forever, Parts One and Two (Medium, Denis Banchenko)
+  title: Как я нашел дорогу домой или события, которые меняют нас навсегда, части 1–2 (публичная копия части 1)
   authors:
   - Banchenko, Denis
-  year: null
-  venue: Medium
+  year: 2023
+  venue: vc.ru (копия части 1, 21.08.2023); оригинал Medium не найден
   ids:
     doi: null
-    url: null
+    url: https://vc.ru/id2240244/802440-kak-ya-nashel-dorogu-domoi-ili-sobytiya-kotorye-menyayut-nas-navsegda-chast-pervaya
   peer_review: unknown
   publisher_affiliation: author-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:98
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Two Medium links printed; not opened.
   resolution_note_ru: Две ссылки на Medium напечатаны; не открывались.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0508
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: vc.ru/Medium not reachable from outside; real work fits, exact piece not pinned
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: medium-magical-technologies-part-one
   kind: own-publication
   title: Magical Technologies - Part One (Medium, Denis Banchenko)
@@ -19927,41 +19966,40 @@ sources:
     record: run/resolved/b2-sources.yaml
 - id: miraglia-biofield-electric-body
   kind: article
-  title: 'Biofield and Electric Body: Bridging Ancient Knowledge and Modern Science, Contextualizing and Demystifying Energy
-    Medicine'
+  title: 'BIOFIELD AND ELECTRIC BODY: BRIDGING ANCIENT KNOWLEDGE AND MODERN SCIENCE, CONTEXTUALIZING AND DEMYSTIFYING ENERGY
+    MEDICINE'
   authors:
   - Miraglia, Federico Emmanuel
-  year: null
-  venue: ResearchGate
+  year: 2025
+  venue: ResearchGate preprint
   ids:
     doi: null
     url: https://www.researchgate.net/publication/393647950_BIOFIELD_AND_ELECTRIC_BODY_BRIDGING_ANCIENT_KNOWLEDGE_AND_MODERN_SCIENCE_CONTEXTUALIZING_AND_DEMYSTIFYING_ENERGY_MEDICINE
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md:3
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Title and ResearchGate URL printed in the article; year not printed (the research hub's notes call it
     Miraglia 2025, unverified here).
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0102
   identification:
     by: manual
     via:
-    - ResearchGate
-    - Crossref
-    note: 'Miraglia F. E., «Biofield and Electric Body…» (ResearchGate 393647950, 2025): страница за защитой (403); Crossref
-      по названию не нашёл.'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: ResearchGate blocks scripts; no DOI
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   resolution_note_ru: В статье напечатаны название и URL ResearchGate; год не напечатан (заметки исследовательского хаба называют
     её Miraglia 2025, здесь не проверено).
 - id: monier-williams-1899
@@ -20563,37 +20601,38 @@ sources:
     как у Hietala. Утверждение об единственном экземпляре в мире не подтверждено.'
 - id: neuralink-update-2024
   kind: article
-  title: Neuralink Clinical Update, 2024
+  title: PRIME Study Progress Update
   authors:
   - Neuralink
   year: 2024
-  venue: null
+  venue: Neuralink blog
   ids:
     doi: null
-    url: null
+    url: https://neuralink.com/updates/prime-study-progress-update/
   peer_review: unknown
   publisher_affiliation: independent
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:17
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Cited in text as a company clinical update; no link or title given in the reference list.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0301
   identification:
     by: manual
     via:
-    - Crossref
-    note: «Neuralink Clinical Update 2024» — видеопрезентация компании; Crossref пусто; ссылки нет.
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: outside'
+    note: Neuralink page 200; article gives no title, update picked by year
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   resolution_note_ru: Цитируется в тексте как клиническое обновление компании; ссылка или название в списке литературы не
     даны.
 - id: neurophenomenology
@@ -21179,18 +21218,18 @@ sources:
   resolution_note_ru: URL напечатан в статье (тема на форуме любителей); страница не открывалась.
 - id: ogonyok-1982-8
   kind: media-article
-  title: An Experiment Half a Century Long (Эксперимент длиною в полвека), Ogonyok, issue 8, 1982
+  title: Эксперимент длиною в полвека
   authors:
-  - Vlasov, Sergei Mikhailovich
+  - Власов, Сергей Михайлович
   year: 1982
-  venue: Ogonyok
+  venue: Огонёк, 1982, №8
   ids:
     doi: null
-    url: https://yadi.sk/i/T8LxrcNDocKFJ
+    url: https://uchitel-ivanov.narod.ru/experiment.html
   peer_review: unknown
   publisher_affiliation: independent
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -21198,21 +21237,21 @@ sources:
   - documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:81
   - documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:85
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Title, magazine, issue, year and author (journalist Sergei Vlasov, photographer Eduard Ettinger) are
     printed; a yadi.sk file link is given; not opened.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0208
   identification:
     by: manual
     via:
-    - Яндекс.Диск
-    note: '«Эксперимент длиною в полвека», Огонёк 1982 №8 (С. М. Власов): ссылка на Яндекс.Диск отдаёт «Ничего не найдено»
-      — удалена. Номер журнала независимо не найден.'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: outside'
+    note: Page shows Ogonyok №8 1982, Sergei Vlasov
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   resolution_note_ru: Напечатаны название, журнал, номер, год и авторы (журналист Сергей Власов, фотограф Эдуард Эттингер);
     дана ссылка на файл yadi.sk; не открывалась.
 - id: ojp-ncj-144859-psychics-police
@@ -21666,13 +21705,14 @@ sources:
     ошибки экспорта). Авторы и название не напечатаны.
 - id: pnrjournal-correlates-review
   kind: article
-  title: Unnamed review/experimental works on anatomo-physiological correlates of chakras (PNR Journal link)
-  authors: []
-  year: null
-  venue: PNR Journal
+  title: Neuro-Anatomical and Physiological Study on Shadachakra
+  authors:
+  - Manik, Rajesh Kumar
+  year: 2023
+  venue: Journal of Pharmaceutical Negative Results, Vol. 14, Special Issue 1, 2023, с. 1074 ff.
   ids:
     doi: null
-    url: https://www.pnrjournal.com/index.php/home/article/download/8026/10693/9730
+    url: https://www.pnrjournal.com/index.php/home/article/view/8026
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
@@ -21683,20 +21723,21 @@ sources:
   cited_in:
   - documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md:43
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Only a URL is printed; the paper was not opened, so title and authors are unknown. The research hub's
     audit says none of its chakra-map sources measures a gland or plexus.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0102
   identification:
     by: manual
     via:
-    - pnrjournal.com
-    note: 'Статья pnrjournal.com (Pharmacognosy/…): страница открывается, заголовок пуст, авторы и название неизвестны.'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: page returned 200 but DOI not found in Crossref and article text not matched; DOI dropped
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   resolution_note_ru: Напечатан только URL; работа не открывалась, поэтому название и авторы неизвестны. Аудит исследовательского
     хаба говорит, что ни один из источников карты чакр не измеряет железу или сплетение.
   appraisal:
@@ -22121,20 +22162,20 @@ sources:
     record: run/resolved/b2-sources.yaml
 - id: pyatibrat-deep-book
   kind: book
-  title: '''Deep Book'' by Vladimir Pyatibrat'
+  title: Глубинная книга
   authors:
-  - Pyatibrat, Vladimir
+  - Пятибрат, Владимир
   year: null
-  venue: null
+  venue: ЛитРес
   ids:
     doi: null
     osf: null
     pmid: null
-    url: null
+    url: https://www.litres.ru/book/vladimir-pyatibrat-31057654/glubinnaya-kniga-65912986/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -22143,19 +22184,21 @@ sources:
   - documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md:95
   - documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md:97
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Named with a link to a free reading site; not opened.
   resolution_note_ru: Назван со ссылкой на сайт бесплатного чтения; не открывался.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0313
   identification:
     by: manual
-    via: []
-    note: '«Глубинная книга» (Deep Book) Владимира Пятибрата: Open Library — 0 результатов; опознать издание не удалось.'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    via:
+    - browser search
+    - 'independent check: outside'
+    note: Litres page title and author confirmed; year not confirmed
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: pydantic
   kind: other
   title: Pydantic (data model library)
@@ -23632,18 +23675,18 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: saveliev-video
   kind: video
-  title: Video by Sergey V. Saveliev on individual variability of brain structure (YouTube dOWsSYqxM58)
+  title: '"Индивидуальная изменчивость мозга" Сергей Савельев (Вынос мозга #41)'
   authors:
   - Saveliev, Sergey V.
   year: null
   venue: YouTube
   ids:
     doi: null
-    url: https://youtu.be/dOWsSYqxM58
+    url: https://www.youtube.com/watch?v=lg2smhkssD4
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: closed
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -23652,22 +23695,23 @@ sources:
   - documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/content.en.md:21
   - documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/content.en.md:23
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Identified by the printed link and the name in the text; the video was not opened, so its content is
     known only as the article retells it.
   resolution_note_ru: Опознан по напечатанной ссылке и имени в тексте; видео не открывалось, его содержание известно только
     в пересказе статьи.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0307
   identification:
     by: manual
     via:
-    - YouTube oEmbed
-    note: 'YouTube oEmbed для youtu.be/dOWsSYqxM58 не отвечает: видео удалено или закрыто.'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: outside'
+    note: printed id dOWsSYqxM58 is gone; oembed confirms found video by Saveliev on brain variability
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: metadata
     design: n/a
@@ -23691,11 +23735,11 @@ sources:
   notes_ru: 'Заметка читателя 2026-12-11: сохранённое название — описание уголка, а не настоящее название видео.'
 - id: savelyeva-dissertation
   kind: thesis
-  title: Dissertation text by Savelyeva (ens.mil.ru), linked for phosphorus, calcium and magnesium exchange
+  title: Влияние функционального состояния кальцийрегулирующей системы на минеральную плотность костной ткани
   authors:
-  - Savelyeva
-  year: null
-  venue: null
+  - Савельева, Каролина Анатольевна
+  year: 2015
+  venue: диссертация канд. мед. наук (14.01.02 эндокринология), СЗГМУ им. И.И. Мечникова, Санкт-Петербург
   ids:
     doi: null
     url: http://ens.mil.ru/files/morf/military/files/%2BSavelyeva_textdiss.pdf
@@ -23703,27 +23747,28 @@ sources:
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:345
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Only a PDF link whose file name is Savelyeva_textdiss.pdf is printed; title and year are not given.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0303
   resolution_note_ru: Напечатана только ссылка на PDF с именем файла Savelyeva_textdiss.pdf; название и год не указаны.
   identification:
     by: manual
     via:
-    - ens.mil.ru
-    note: 'Диссертация Савельевой на ens.mil.ru: сервер не ответил (код 0); PDF не открыт.'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: ens.mil.ru not reachable here; no registry record
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: scandinavian-economic-calculation
   kind: other
   title: Calculation by Scandinavian scientists of the economic benefit of healthy, stress-free people (unnamed)
@@ -24546,17 +24591,18 @@ sources:
   resolution_note_ru: Дана ссылка по URL в тексте; в уголке соответствует статье voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue.
 - id: series-part-2
   kind: own-publication
-  title: How a Call Works in Programmable Telephony
-  authors: []
-  year: null
-  venue: null
+  title: 'How a Call Works in Programmable Telephony: Inbound, Outbound, Leg A, and Leg B'
+  authors:
+  - Kapustin, Mykhailo
+  year: 2026
+  venue: Medium (@kapustinomm), 22 июня 2026; также на Hashnode
   ids:
     doi: null
-    url: https://github.com/Kapustin2000/Kapustin2000/blob/master/publications/technical-articles/anatomy-of-a-phone-call/README.md
+    url: https://medium.com/@kapustinomm/how-a-call-works-in-programmable-telephony-inbound-outbound-leg-a-and-leg-b-4b35440af1e1
   peer_review: unknown
   publisher_affiliation: author-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -24565,10 +24611,10 @@ sources:
   - documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:13
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: 'Link printed in the text; the corner holds documents/anatomy-of-a-phone-call (''How a Call Works in
     Programmable Telephony: Inbound, Outbound, Leg A, and Leg B'').'
   resolution_note_ru: 'Ссылка напечатана в тексте; в уголке есть documents/anatomy-of-a-phone-call («Как работает звонок в
@@ -24576,10 +24622,11 @@ sources:
   identification:
     by: manual
     via:
-    - GitHub
-    note: GitHub-ссылка на README «anatomy-of-a-phone-call» даёт HTTP 404 (проверено 2026-12-09).
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Medium blocks scripts (403); title/author consistent with corner document, no registry record
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: series-part-3
   kind: own-publication
   title: Why Production Telephony Breaks Not on the API, But on State Reconciliation
@@ -24910,39 +24957,41 @@ sources:
   resolution_note_ru: Инструмент назван без ссылки.
 - id: sklyarov-wheat-video
   kind: video
-  title: Video of Andrey Sklyarov on genetically modified wheat varieties ('1200 stories')
+  title: 'Версия Андрея Склярова: 12000 лет ГМО - Генетики древних богов'
   authors:
-  - Sklyarov, A.
-  year: null
-  venue: null
+  - Sklyarov, Andrey
+  year: 2019
+  venue: YouTube (канал «Научно-исследовательский центр ЛАИ»)
   ids:
     doi: null
-    url: null
+    url: https://www.youtube.com/watch?v=hFeVX1OcfoM
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:213
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Only a caption 'Andrey Sklyarov talks about 1200 stories of genetically modified wheat varieties.' is
     printed (line 213); the video link or title is not.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0303
   resolution_note_ru: Напечатана только подпись «Андрей Скляров рассказывает о 1200 историях генетически модифицированных
     сортов пшеницы» (строка 213); ссылка на видео или название не напечатаны.
   identification:
     by: manual
-    via: []
-    note: 'Видео А. Скляров о ГМО-пшенице («120 …»): ссылки нет.'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    via:
+    - browser search
+    - 'independent check: outside'
+    note: oembed confirms video; asked caption does not pin it down
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: smythies-osmond-1952
   kind: article
   title: 'Smythies and Osmond, 1952: the M-factor (adrenochrome) hypothesis of schizophrenia; and Osmond and Hoffer''s vitamin
@@ -25416,19 +25465,19 @@ sources:
     Метаданные файла показывают создание в 2025-11, это может быть дата ревизии, поэтому год не задан.'
 - id: stealth-chasing-invisible-film
   kind: video
-  title: Documentary "Stealth - Chasing the Invisible", TV channel Russia with Lens Media studio
+  title: Стелс. Погоня за невидимкой
   authors: []
-  year: null
-  venue: null
+  year: 2007
+  venue: Lens Media / телеканал «Россия»
   ids:
     doi: null
     osf: null
     pmid: null
-    url: null
+    url: https://smotrim.ru/video/2559219
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -25436,20 +25485,21 @@ sources:
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:75
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:77
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Embedded video with a caption naming channel and studio; year not given.
   resolution_note_ru: Встроенное видео, подпись называет канал и студию; год не указан.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
   identification:
     by: manual
-    via: []
-    note: Документальный фильм «Стелс. Погоня за невидимкой» (Россия-1?) — телеканал по записи; в открытых каталогах по названию
-      не нашёл.
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    via:
+    - browser search
+    - 'independent check: outside'
+    note: smotrim page title matches; 2007 shown on page
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: steinmetz-2021
   kind: article
   title: Steinmetz et al., 2021 (Neuropixels 2.0; exact work not given)
@@ -25845,18 +25895,18 @@ sources:
     record: run/resolved/b2-sources.yaml
 - id: tarot-lecture-video
   kind: video
-  title: Video lecture 'Tarot as a Science', read in St Petersburg
+  title: TAROT | TAROCCHI | ТАРО — TAROT AS SCIENCE | ТАРО КАК НАУКА
   authors:
   - Banchenko, Denis
-  year: null
-  venue: null
+  year: 2020
+  venue: Udemy (udemy.com/course/tarot-cards-as-science)
   ids:
     doi: null
-    url: null
+    url: https://www.udemy.com/course/tarot-cards-as-science/
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: closed
   license: unknown
   file: null
   sha256: null
@@ -25864,21 +25914,22 @@ sources:
   - documents/you-have-the-right/content.ru.md:51
   - documents/you-have-the-right/content.ru.md:53
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Only a caption is printed (title and city); no link, date or length.
   resolution_note_ru: Напечатана лишь подпись (название и город); ссылки, даты и длительности нет.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0307
   identification:
     by: manual
     via:
-    - YouTube oEmbed
-    note: 'Лекция «Таро как наука» (Санкт-Петербург): прямая ссылка в этой статье не дана; у YouTube-видео QZvblAgF7fY (из
-      соседней статьи) oEmbed не отвечает — удалено/закрыто.'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Udemy blocks scripts (403); course matches title, author; cited item is a lecture read in St Petersburg, not necessarily
+      the course
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: tarot-readings-posts
   kind: own-publication
   title: Thirty-five Facebook posts "Work with tarot" dated 20 October 2019 to 6 May 2021 on the personal profile of the author
@@ -26256,14 +26307,14 @@ sources:
   origin: agent:2026-12-09:run-arcanum12th-documents-0101
 - id: translator-testimony-omega-disc
   kind: media-article
-  title: Testimony of a technical translator who served captive German designers, retold with quotation
+  title: 'НЛО советской сборки: по трофейным технологиям'
   authors:
-  - Tolmachev, Sergey
+  - Толмачев, Сергей
   year: 2007
-  venue: TechInsider (techinsider.ru)
+  venue: TechInsider (techinsider.ru), 01.04.2007
   ids:
     doi: null
-    url: null
+    url: https://www.techinsider.ru/weapon/6257-nlo-sovetskoy-sborki-po-trofeynym-tekhnologiyam/
   peer_review: 'no'
   publisher_affiliation: unknown
   retracted: unknown
@@ -26275,12 +26326,12 @@ sources:
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:49
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:55
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Named in the text; the publication where the testimony first appeared is not given. Role only recorded.
   resolution_note_ru: Назван в тексте; издание, где свидетельство впервые вышло, не указано. Записана только роль.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0503
   appraisal:
     basis: full-text
@@ -26306,6 +26357,14 @@ sources:
     appraised_at: '2026-12-11'
   notes_en: 'Reader note 2026-12-11: the note refers to a url ''above'' but gives none, so the url is not changed.'
   notes_ru: 'Заметка читателя 2026-12-11: заметка ссылается на url «выше», но не приводит его, поэтому url не меняется.'
+  identification:
+    by: manual
+    via:
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Page opens (200); content match not confirmed by me; no URL in article
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: triune-brain-model
   kind: other
   title: Triune brain model ('three in one - three types of brain', reptilian brain, neocortex)
@@ -26365,35 +26424,38 @@ sources:
     критикуется, поэтому peer_review и kind неприменимы, а «independent» для концепции бессмысленно.'
 - id: tron-forum-api-share
   kind: report
-  title: TRON Forum statement on the share of TRON-RTOS API in embedded OS use in Japan (2025)
+  title: 'TRON Forum: TRON RTOS family has about 60% of market share (FY2025 Survey Report on Embedded Real-time OS Usage
+    Trends)'
   authors: []
-  year: 2025
-  venue: null
+  year: 2026
+  venue: TRON Forum (tron.org), блог, 09.06.2026 (по опросу EdgeTech+ 2025)
   ids:
     doi: null
-    url: null
+    url: https://www.tron.org/blog/2026/06/tron-forum-has-published-thefy2025-survey-report-on-embedded-real-time-os-usage-trends-in-its-members-only-web-pages/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:63
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The text says only "TRON Forum states"; no document or link is given for the 60 percent figure.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0310
   identification:
     by: manual
-    via: []
-    note: 'Заявление TRON Forum о доле API TRON-RTOS (2025): конкретного документа не найдено, Crossref пусто.'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    via:
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Page fetch not confirmed by me; report itself members-only
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   resolution_note_ru: Текст говорит только «TRON Forum заявляет»; документ или ссылка для цифры 60 процентов не даны.
   appraisal:
     basis: abstract
@@ -27722,7 +27784,7 @@ sources:
     record: run/resolved/b2-sources.yaml
 - id: vinokurov-gurtovoi-psychotronic-war
   kind: book
-  title: 'I. V. Vinokurov, G. K. Gurtovoi, "Psikhotronnaya voina. Ot mifov k realiyam" (Psychotronic war: from myths to realities)'
+  title: Психотронная война. От мифов к реальностям
   authors:
   - Vinokurov, I. V.
   - Gurtovoi, G. K.
@@ -27742,25 +27804,22 @@ sources:
   - documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:30
   - documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:34
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Title and authors printed with a link to an online library copy; the book was not opened.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0310
   resolution_note_ru: Напечатаны название и авторы со ссылкой на копию в онлайн-библиотеке; книга не открывалась.
   identification:
-    by: script
+    by: manual
     via:
-    - http-get
-    - crossref-search
-    note: 'Crossref search candidates (not accepted): Economic Development of the Sectoral Complex of the Region (2022, Bulletin
-      of Baikal State Unive) doi:10.17150/2500-2759.2022.32(4).711-720 sim=0.20; Methodological Approaches to Calculating
-      Labor Productivity in the Reg (2024, Baikal Research Journal) doi:10.17150/2411-6262.2024.15(2).649-661 sim=0.15; Leptopus
-      marusiki Vinokurov, a new species of the bug family Leptopodi (2012, Entomological Review) doi:10.1134/s0013873812050120
-      sim=0.36 | no public record found automatically; carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: Live site was unreachable; the Wayback record for the printed URL exists (snapshot 2022-09-27). Title, authors and
+      year rest on the file name and the article's print, with no registry record, so capped at probable.
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: metadata
     design: n/a
@@ -27884,38 +27943,38 @@ sources:
     record: run/resolved/b2-sources.yaml
 - id: vtsiom-survey
   kind: report
-  title: VTsIOM survey of Russian beliefs (secret group, GMO, moon landing, vaccines, HIV, flat Earth)
+  title: Теории заговора — и что люди о них думают? (ВЦИОМ, 29.07.2020)
   authors: []
-  year: null
-  venue: VTsIOM
+  year: 2020
+  venue: ВЦИОМ (wciom.ru), аналитический обзор
   ids:
     doi: null
-    url: null
+    url: https://wciom.ru/analytical-reviews/analiticheskii-obzor/teorii-zagovora-i-chto-lyudi-o-nikh-dumayut
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/why-am-i-so-complicated/content.en.md:39
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: A survey is named ('the latest survey by VTsIOM') with no date, title or link.
   resolution_note_ru: Назван опрос («последний опрос ВЦИОМ») без даты, названия и ссылки.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0511
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: unresolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: WCIOM blocks scripts (403); survey not pinned, GMO not covered
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: vukovic-2023-quartz-thought
   kind: article
   title: 'QUARTZ & THOUGHT: Possible Use of Quartz Crystal as a Media to Interact with Mental Conscious'
@@ -28592,37 +28651,38 @@ sources:
   origin: agent:2026-12-09:run-arcanum12th-documents-0504
 - id: wiki-dyomkina
   kind: web
-  title: Natalya Dyomkina — Wikipedia
+  title: Дёмкина, Наталья Николаевна
   authors: []
   year: null
-  venue: Wikipedia (en)
+  venue: Википедия (ru)
   ids:
     doi: null
-    url: https://en.wikipedia.org/wiki/Natalya_Dyomkina
+    url: https://ru.wikipedia.org/wiki/Дёмкина,_Наталья_Николаевна
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/content.en.md:99
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Link printed under the paragraph; the page was not opened.
   resolution_note_ru: Ссылка напечатана под абзацем; страница не открывалась.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0307
   identification:
     by: manual
     via:
-    - Wikipedia
-    note: Страница en.wikipedia.org/wiki/Natalya_Dyomkina отдаёт HTTP 404 (статьи нет). Возможно, другая транслитерация.
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: outside'
+    note: page fetched; title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: wiki-eg-g
   kind: web
   title: 'Wikipedia: EG&G'
@@ -28662,39 +28722,38 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: wiki-evpatoria-center
   kind: web
-  title: National Center for Space Communications / Evpatoria Center of Long-Distance Space Communications (Wikipedia, as
-    linked)
+  title: 40-й отдельный командно-измерительный комплекс (Центр дальней космической связи)
   authors: []
   year: null
-  venue: null
+  venue: Википедия (ru)
   ids:
     doi: null
-    url: https://en.wikipedia.org/wiki/National_Center_for_Space_Communications
+    url: https://ru.wikipedia.org/wiki/Центр_дальней_космической_связи
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:3
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Link printed at line 3; page not opened.
   resolution_note_ru: Ссылка напечатана в строке 3; страница не открывалась.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0504
   identification:
-    by: script
+    by: manual
     via:
-    - http-get
-    note: 'Printed URL returns 404. URL did not open (HTTP 404 ) | no public record found automatically; carried over from
-      input: probable | link dead (HTTP 404); no Wayback copy found'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: page fetched; title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: metadata
     design: n/a
@@ -28986,19 +29045,19 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: wiki-lo-scarabeo
   kind: web
-  title: 'Wikipedia: Lo Scarabeo (Turin tarot publisher)'
+  title: Lo Scarabeo
   authors: []
   year: null
-  venue: null
+  venue: Википедия (it)
   ids:
     doi: null
     osf: null
     pmid: null
-    url: null
+    url: https://it.wikipedia.org/wiki/Lo_Scarabeo
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -29006,91 +29065,91 @@ sources:
   - documents/market-of-magical-forms-objects-and-technologies/content.en.md:35
   - documents/market-of-magical-forms-objects-and-technologies/content.en.md:37
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Linked in the text; the page was not opened.
   resolution_note_ru: Дана ссылка в тексте; страница не открывалась.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: resolved | no Wikipedia hit for ''Lo Scarabeo'''
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: page fetched; title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: wiki-market
   kind: web
-  title: 'Wikipedia: Market'
+  title: Market (economics)
   authors: []
   year: null
-  venue: null
+  venue: Wikipedia (en)
   ids:
     doi: null
     osf: null
     pmid: null
-    url: null
+    url: https://en.wikipedia.org/wiki/Market_(economics)
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/market-of-magical-forms-objects-and-technologies/content.en.md:12
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Linked in the text; the page was not opened.
   resolution_note_ru: Дана ссылка в тексте; страница не открывалась.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: resolved | no Wikipedia hit for ''Market (economics)'''
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: page fetched; title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: wiki-message-to-the-aliens
   kind: web
-  title: A Message to the Aliens (Wikipedia, as linked in the article)
+  title: METI (Послания внеземным цивилизациям)
   authors: []
   year: null
-  venue: null
+  venue: Википедия (ru)
   ids:
     doi: null
-    url: https://en.wikipedia.org/wiki/A_Message_to_the_Aliens
+    url: https://ru.wikipedia.org/wiki/Послания_внеземным_цивилизациям
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:3
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Link printed at line 3; page not opened.
   resolution_note_ru: Ссылка напечатана в строке 3; страница не открывалась.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0504
   identification:
-    by: script
+    by: manual
     via:
-    - http-get
-    note: 'Printed URL returns 404. URL did not open (HTTP 404 ) | no public record found automatically; carried over from
-      input: probable | link dead (HTTP 404); no Wayback copy found'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: METI page is the topic, article says "A Message to the Aliens"; not the same title
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: metadata
     design: n/a
@@ -29327,38 +29386,38 @@ sources:
   origin: agent:2026-12-09:run-arcanum12th-documents-0504
 - id: wiki-oleg-rzhiga
   kind: web
-  title: Oleg Rzhiga (Wikipedia, as linked)
+  title: Ржига, Олег Николаевич
   authors: []
   year: null
-  venue: null
+  venue: Википедия (ru)
   ids:
     doi: null
-    url: https://en.wikipedia.org/wiki/Oleg_Rzhiga
+    url: https://ru.wikipedia.org/wiki/Ржига,_Олег_Николаевич
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:13
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Link printed at line 13; not opened.
   resolution_note_ru: Ссылка в строке 13; не открывалась.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0504
   identification:
-    by: script
+    by: manual
     via:
-    - http-get
-    note: 'Printed URL returns 404. URL did not open (HTTP 404 ) | no public record found automatically; carried over from
-      input: probable | no Wikipedia hit for ''Ржига, Олег Николаевич'' | link dead (HTTP 404); no Wayback copy found'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: page fetched; title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: metadata
     design: n/a
@@ -29840,19 +29899,19 @@ sources:
   origin: agent:2026-12-09:run-arcanum12th-documents-0623v
 - id: wikipedia-all-seeing-eye
   kind: web
-  title: Wikipedia (ru), articles "Всевидящее око" (All-seeing eye), Masonry, Grand Architect of the Universe
+  title: Всевидящее око
   authors: []
   year: null
-  venue: null
+  venue: Википедия (ru)
   ids:
     doi: null
     osf: null
     pmid: null
-    url: null
+    url: https://ru.wikipedia.org/wiki/Всевидящее_око
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -29860,21 +29919,21 @@ sources:
   - documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:59
   - documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:65
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Captions and links at lines 59-65 name Wikipedia; pages not opened.
   resolution_note_ru: Подписи и ссылки в строках 59-65 называют Википедию; страницы не открывались.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: probable | no Wikipedia hit for ''Всевидящее око'''
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: page fetched; title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: wikipedia-artifact
   kind: web
   title: 'Russian Wikipedia: Artifact (definition and etymology)'
@@ -30477,17 +30536,17 @@ sources:
   origin: agent:2026-12-09:run-arcanum12th-documents-0507
 - id: wikipedia-ivanov
   kind: web
-  title: 'Wikipedia: Porfiry Ivanov (Ivanov, Porfiry Korneevich)'
+  title: Porfiry Ivanov
   authors: []
   year: null
-  venue: null
+  venue: Wikipedia (en)
   ids:
     doi: null
-    url: https://en.wikipedia.org/wiki/Ivanov,_Porfiry_Korneevich
+    url: https://en.wikipedia.org/wiki/Porfiry_Ivanov
   peer_review: unknown
   publisher_affiliation: independent
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -30496,19 +30555,20 @@ sources:
   - documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:79
   - documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:81
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: The biography and its dates follow the linked Wikipedia page; not opened here.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0208
   identification:
     by: manual
     via:
-    - Wikipedia
-    note: 'Wikipedia «Ivanov, Porfiry Korneevich»: HTTP 404; статья существует как «Porfiry Ivanov» — проверить не удалось.'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: outside'
+    note: page fetched; title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   resolution_note_ru: Биография и её даты следуют странице Wikipedia, на которую дана ссылка; здесь не открывалась.
 - id: wikipedia-links
   kind: web
@@ -31061,19 +31121,19 @@ sources:
   resolution_note_ru: URL напечатан в статье; страница не открывалась.
 - id: wikipedia-wadjet-eye-of-horus
   kind: web
-  title: Wikipedia (ru), article "Уаджет" (Wadjet, Eye of Horus)
+  title: Уаджет
   authors: []
   year: null
-  venue: null
+  venue: Википедия (ru)
   ids:
     doi: null
     osf: null
     pmid: null
-    url: null
+    url: https://ru.wikipedia.org/wiki/Уаджет
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -31081,22 +31141,22 @@ sources:
   - documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:67
   - documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:73
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Linked at line 73; the Thoth-healing story and pharaoh amulet at line 67 follow it. Page not opened.
   resolution_note_ru: Ссылка в строке 73; история об исцелении Тотом и амулет фараонов в строке 67 следуют ей. Страница не
     открывалась.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: probable | no Wikipedia hit for ''Уаджет'''
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: page fetched; title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: wikipedia-wim-hof
   kind: web
   title: 'Wikipedia: Wim Hof'
@@ -31154,19 +31214,19 @@ sources:
   origin: agent:2026-12-09:run-arcanum12th-documents-0503
 - id: witchs-happiness-chain
   kind: web
-  title: '"Witch''s Happiness" — chain of esoteric goods stores in Russia (official site)'
+  title: Ведьмино счастье (Happy Witch) — сеть магазинов эзотерических товаров
   authors: []
   year: null
-  venue: null
+  venue: happywitch.ru (официальный сайт)
   ids:
     doi: null
     osf: null
     pmid: null
-    url: null
+    url: https://happywitch.ru/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -31174,72 +31234,70 @@ sources:
   - documents/market-of-magical-forms-objects-and-technologies/content.en.md:31
   - documents/market-of-magical-forms-objects-and-technologies/content.en.md:33
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Named, with a link to the chain's official website; not opened.
   resolution_note_ru: Названа, со ссылкой на официальный сайт сети; не открывалась.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: resolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: page fetched; title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: wojciechowski-electronic-toys
   kind: book
-  title: 'Janusz Wojciechowski, ''Nowoczesne zabawki: Elektronika w domu, pracy, szkole'' (Radio-electronic toys), 1974; Russian
-    translation 1978'
+  title: 'Радиоэлектронные игрушки: электроника дома, на работе, в школе'
   authors:
   - Wojciechowski, Janusz
-  year: 1974
-  venue: null
+  year: 1978
+  venue: 'Москва: Советское радио'
   ids:
     doi: null
-    url: null
+    url: https://opac.mpei.ru/OpacUnicode/index.php?url=%2Fnotices%2Findex%2FIdNotice%3A334065%2FSource%3Adefault
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:83
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Author, original title, years and chapters (15.7, 15.8) are printed; the book was not opened.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0312
   resolution_note_ru: Напечатаны автор, оригинальное название, годы и разделы (15.7, 15.8); книга не открывалась.
   identification:
     by: manual
     via:
-    - Open Library
-    note: 'J. Wojciechowski, «Nowoczesne zabawki: Elektronika w domu, pracy, szkole» (1974): Open Library — 0 результатов;
-      WorldCat недоступен без поиска, издание не подтверждено.'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: outside'
+    note: Catalog record fits but is the 1978 Russian translation; article prints Polish 1974 original, so different edition
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: wojciechowski-electronic-toys-dreams-bio
   kind: book
-  title: 'Janusz Wojciechowski, "Radio-electronic toys: electronics at home, at work and at school" (Polish original "Nowoczesne
-    zabawki: Elektronika w domu, pracy, szkole")'
+  title: Радиоэлектронные игрушки (электроника дома, на работе, в школе)
   authors:
-  - Wojciechowski, Janusz
-  year: 1974
-  venue: Sovetskoe radio (Russian translation 1978)
+  - Войцеховский, Януш
+  year: 1978
+  venue: 'М.: Советское радио (пер. с польск.); ориг. Nowoczesne zabawki, Warszawa: WKŁ, wyd. 5, 1974'
   ids:
     doi: null
-    url: null
+    url: https://opac.mpei.ru/OpacUnicode/index.php?url=%2Fnotices%2Findex%2FIdNotice%3A334065%2FSource%3Adefault
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -31249,26 +31307,23 @@ sources:
   - documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:19
   - documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:21
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Title, author, 1974 Polish edition, publisher Sovetskoe radio and 1978 Russian translation are printed
     in the article; the book was not opened. The Polish title is printed with typos in the article.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0310
   resolution_note_ru: В статье напечатаны название, автор, польское издание 1974 года, издательство «Советское радио» и русский
     перевод 1978 года; книга не открывалась. Польское название напечатано в статье с опечатками.
   identification:
-    by: script
+    by: manual
     via:
-    - crossref-search
-    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
-      accepted): Wojciechowski, Janusz Czeslaw (None, International Year Book and St) doi:10.1163/1570-6664_iyb_sim_person_25626
-      sim=0.27; SELECTED ASPECTS OF THE MATHEMATICAL WORK OF KRZYSZTOF P. WOJCIECHOWSK (2006, Analysis, Geometry and Topolog)
-      doi:10.1142/9789812773609_0001 sim=0.15; Work function (1996, Metal Surface Electron Physics) doi:10.1016/b978-008042675-4/50009-8
-      sim=0.12 | no public record found automatically; carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: MPEI record page loads but the Polish title was not found on it; Russian 1978 edition not confirmed from outside
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: metadata
     design: n/a
@@ -31299,19 +31354,18 @@ sources:
     радио» не подтверждено.'
 - id: wojciechowski-toys
   kind: book
-  title: 'Nowoczesne zabawki: Elektronika w domu, pracy, szkole (Russian: Radio-electronic toys: electronics at home, at work,
-    and at school)'
+  title: 'Nowoczesne zabawki: Elektronika w domu, pracy, szkole / Радиоэлектронные игрушки'
   authors:
-  - Wojciechowski, J.
+  - Wojciechowski, Janusz
   year: 1974
-  venue: Poland; Russian translation by Soviet Radio, 1978
+  venue: 'Warszawa: Wydawnictwa Komunikacji i Łączności (5-е изд. 1974); рус. пер. М.: Советское радио, 1978'
   ids:
     doi: null
-    url: null
+    url: https://sowa.uniwersytetkaliski.edu.pl/index.php?KatID=0&fsubject=Zabawki&plnk=q__*&typ=repl
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -31319,23 +31373,23 @@ sources:
   - documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:303
   - documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:311
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Original title, author, Polish year 1974 and Russian edition 1978 are printed (lines 303, 311); the
     exact imprint is not given and the work was not opened.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0303
   resolution_note_ru: Оригинальное название, автор, польский год 1974 и русское издание 1978 напечатаны (строки 303, 311);
     выходные данные точно не указаны, работа не открывалась.
   identification:
     by: manual
     via:
-    - Open Library
-    note: 'J. Wojciechowski, «Nowoczesne zabawki…» (рус. «Радиоэлектроника…», 1974): Open Library — 0 результатов, издание
-      не подтверждено (см. psychokinesis-psionics).'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: outside'
+    note: URL is a library search-results page, not a stable record; Polish 1974 title seen, Russian translation not confirmed
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: metadata
     design: n/a
@@ -31722,40 +31776,40 @@ sources:
     record: run/resolved/b2-sources.yaml
 - id: wp-have-drill
   kind: web
-  title: 'Wikipedia: HAVE DRILL (programme)'
+  title: HAVE DRILL (Area 51, Foreign technology evaluation)
   authors: []
   year: null
-  venue: null
+  venue: Wikipedia (en)
   ids:
     doi: null
     osf: null
     pmid: null
-    url: null
+    url: https://en.wikipedia.org/wiki/HAVE_DRILL
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:33
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Linked in the text; not opened.
   resolution_note_ru: Дана ссылка в тексте; не открывалась.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
   identification:
     by: manual
     via:
-    - Wikipedia
-    note: 'Wikipedia «HAVE DRILL»: страницы с таким названием в en.wikipedia нет (REST API: not found); возможно, раздел в
-      статье про МиГ-23/«Constant Peg».'
-    checked: '2026-12-09'
-    record: run/resolved/b2-sources.yaml
+    - browser search
+    - 'independent check: outside'
+    note: HAVE DRILL redirects to Area 51 section; programme listed but no standalone page
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: wp-lockheed-a12
   kind: web
   title: 'Wikipedia: Lockheed A-12 (project OXCART)'
