@@ -8,7 +8,8 @@
 - Nothing here is peer-reviewed. ASRP Science has editorial review, not peer review.
 - Nothing here is medical advice, and nothing is clinically validated.
 - Authors of single texts are named where the source names them; otherwise the text is unattributed.
-- Copyright of most texts belongs to the original authors or right holders. Licence: not decided yet.
+- Licence: CC BY 4.0. Texts: (c) their authors (attribution: author, title, link). Code and generated pages:
+  Advanced Scientific Research Projects LLC. Third-party material listed in NOTICE is not covered.
 - Every article below has a genre and, where needed, reading notices; quote a text as "the text says", with its genre
   and year. The notices are listed once under "Reading notices"; the authors' texts are not changed.
 
@@ -60,6 +61,7 @@
 - published: 2020-09-25
 - summary: Discover how adrenochrome and special techniques from 'The Art of Dreaming' course can help you develop superhuman abilities.
 - text: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md | documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.ru.md
+- card (genre and notices): guide/texts/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.md
 
 ### How a Call Works in Programmable Telephony: Inbound, Outbound, Leg A, and Leg B / Как устроен звонок в программируемой телефонии: inbound, outbound, Leg A и Leg B
 - slug: anatomy-of-a-phone-call
@@ -73,6 +75,7 @@
 - published: undated
 - summary: Part 2 of Production Telephony Systems: the foundation of a single call — inbound vs outbound legs, Leg A/Leg B, bridging, call-control actions, timestamps, provider identifiers, and the backend state a call record needs to hold.
 - text: documents/anatomy-of-a-phone-call/content.en.md | documents/anatomy-of-a-phone-call/content.ru.md
+- card (genre and notices): guide/texts/anatomy-of-a-phone-call.md
 
 ### Artifacts | Amulets—manufacturing and usage technologies—course fragment / Артефакты | Амулеты—технологии изготовления и использования—фрагмент курса
 - slug: artifacts-amulets-manufacturing-and-usage-technologies-course-fragment
@@ -86,6 +89,7 @@
 - published: 2020-09-30
 - summary: Explore manufacturing and usage technologies for artifacts and amulets. Learn how to effectively employ these powerful objects in our course.
 - text: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md
+- card (genre and notices): guide/texts/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.md
 
 ### Biologically harmonized neurointerfaces: from invasive electrodes to autologous organoids / Биологически согласованные нейроинтерфейсы: от инвазивных электродов к аутологичным органоидам
 - slug: biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids
@@ -99,6 +103,7 @@
 - published: undated
 - summary: Invasive neurointerfaces (Utah array, Neuropixels, Neuralink) demonstrate remarkable outcomes in short-term experiments; however, their durability and biocompatibility remain limited. The formation of glial scars, mechanical mismatch, and chronic inflammation reduce signal quality and constrain neuroplasticity. This article discusses the prospects of transitioning from rigid electrode-based systems to biological solutions, including autologous neural organoids and hybrid tissue interfaces, which are capable of integrating into the brain and supporting natural mechanisms of self-learning. Keywords: Neurointerfaces, BCI, brain, biohybrid
 - text: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md | documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.ru.md
+- card (genre and notices): guide/texts/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids.md
 
 ### Bits and Bytes Demystified: Understanding How Digital Information Forms / Биты и байты: понимание формирования цифровой информации
 - slug: bits-and-bytes-demystified-understanding-how-digital-information-forms
@@ -112,6 +117,7 @@
 - published: 2025-08-10
 - summary: An introductory lesson on how bits—the smallest digital units—combine to create meaningful information. Learn how individual bits (0 or 1) form numbers when grouped, how bytes (groups of eight bits) expand data range to values up to 255, and how character encoding systems like ASCII and UTF-8 turn byte sequences into readable text.
 - text: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md
+- card (genre and notices): guide/texts/bits-and-bytes-demystified-understanding-how-digital-information-forms.md
 
 ### Building a Resume Matcher with tRPC, NLP, and Vertex AI / Создание сопоставителя резюме с использованием tRPC, NLP и Vertex AI
 - slug: building-a-resume-matcher-with-trpc-nlp-and-vertex-ai
@@ -125,6 +131,7 @@
 - published: undated
 - summary: I built a resume matcher app with tRPC, TypeScript, NLP, and Google Vertex AI. Learn how it compares to REST and GraphQL and why it’s great for fast MVPs.
 - text: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md | documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.ru.md
+- card (genre and notices): guide/texts/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai.md
 
 ### Building an App Store Review Analysis Pipeline with Python NLP & Data Visualization / Создание конвейера анализа отзывов App Store с помощью Python NLP и визуализации данных
 - slug: building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization
@@ -138,6 +145,7 @@
 - published: undated
 - summary: An AI-driven experiment on how App Store data can reveal market, social, and consumer trends
 - text: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md | documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.ru.md
+- card (genre and notices): guide/texts/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization.md
 
 ### Communication Protocols: The Language of Electronic Devices / Протоколы связи: язык электронных устройств
 - slug: communication-protocols-the-language-of-electronic-devices
@@ -151,6 +159,7 @@
 - published: 2025-08-10
 - summary: An introductory lesson on communication protocols as the ‘language’ enabling electronic devices to understand each other. It explains how serial protocols like SPI, I²C (ITC), UART, and RS-485 transmit data sequentially—one bit per clock cycle—and highlights their advantages: reduced I/O pin count, simplified circuitry, lower production cost, and increased reliability. Applications include flash memory, Wi-Fi chips, displays, and various sensors.
 - text: documents/communication-protocols-the-language-of-electronic-devices/content.ru.md
+- card (genre and notices): guide/texts/communication-protocols-the-language-of-electronic-devices.md
 
 ### “Consciousness access to the subconscious and direct control of the body”—“Autonomous nervous system”— course fragment—“The Art of Dreaming”—“The First Gate” / “Доступ сознания к подсознанию и непосредственному управлению телом”—“Автономной нервной системой”— фрагмент курса—“Искусство Сновиденья”—“Первые врата”
 - slug: consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm
@@ -164,6 +173,7 @@
 - published: 2020-12-06
 - summary: Until today, modern science, foaming at the mouth, assured us all that it is impossible to influence the autonomic nervous system with consciousness.
 - text: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md | documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.ru.md
+- card (genre and notices): guide/texts/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm.md
 
 ### Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives / Кристаллы и их возможное взаимодействие с так называемыми энергетическими центрами (чакрами) человека: попытка научного обоснования и перспективы
 - slug: crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif
@@ -177,6 +187,7 @@
 - published: 2025-09-29
 - summary: The article attempts a scientific justification of the reality of the so-called 'energy centers' or 'chakras' as neuroendocrine nodes corresponding to nerve plexuses and endocrine structures, rather than mythological or invented concepts. It examines their interaction with crystalline structures through optical and quantum effects, electromagnetic resonance, and electrostatic mechanisms. An interdisciplinary approach is proposed for further study and application in bioenergetic technologies.
 - text: documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md | documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md
+- card (genre and notices): guide/texts/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif.md
 
 ### Docling in Working with Texts, Languages, and Knowledge / Docling в работе с текстами, языками и знаниями
 - slug: docling-in-working-with-texts-languages-and-knowledge
@@ -192,6 +203,7 @@
 - published: undated
 - summary: To create a professional overview of Docling — as an environment for working with linguistic and textual data — presented through the lens of digital
 - text: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md | documents/docling-in-working-with-texts-languages-and-knowledge/content.ru.md
+- card (genre and notices): guide/texts/docling-in-working-with-texts-languages-and-knowledge.md
 
 ### Does Magic Exist / Существует ли Магия
 - slug: does-magic-exist
@@ -205,6 +217,7 @@
 - published: 2023-02-20
 - summary: Learn more about the debate surrounding the existence of magic and its potential implications on the world.
 - text: documents/does-magic-exist/content.en.md | documents/does-magic-exist/content.ru.md
+- card (genre and notices): guide/texts/does-magic-exist.md
 
 ### Electronics and Microelectronics / Электроника и Микроэлектроника
 - slug: electronics-and-microelectronics
@@ -218,6 +231,7 @@
 - published: undated
 - summary: An article about working with a breadboard, basic electronic components, the NE555 timer, digital logic, and debugging with a logic analyzer.
 - text: documents/electronics-and-microelectronics/content.ru.md
+- card (genre and notices): guide/texts/electronics-and-microelectronics.md
 
 ### Eleven or all twelve dimensions of your consciousness—fragment of the course 'The Art of Lucid Dreaming—The First Gate' / Одиннадцать или всё двенадцать измерений Вашего сознания—фрагмент курса “Искусство сновиденья—первые врата”
 - slug: eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir
@@ -231,6 +245,7 @@
 - published: 2020-09-28
 - summary: Dive into the depths of your consciousness through 'The Art of Lucid Dreaming'. Discover how to gain control over your dreams and explore their dimensions.
 - text: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md | documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.ru.md
+- card (genre and notices): guide/texts/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir.md
 
 ### “For the Chosen Ones” or does “Magic” really exist — Part One / “Для избранных” или существует ли “Магия” на самом деле — часть первая
 - slug: for-the-chosen-ones-or-does-magic-really-exist-part-one
@@ -244,6 +259,7 @@
 - published: 2020-12-20
 - summary: In my practice of interacting with people, teaching, and authoring, the most frequent and interesting questions are two.
 - text: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md
+- card (genre and notices): guide/texts/for-the-chosen-ones-or-does-magic-really-exist-part-one.md
 
 ### “For the chosen ones” or does “Magic” really exist — part two / “Для избранных” или существует ли “Магия” на самом деле — часть вторая
 - slug: for-the-chosen-ones-or-does-magic-really-exist-part-two
@@ -257,6 +273,7 @@
 - published: 2020-12-25
 - summary: In my practice of interacting with people, teaching, and authoring activities, the most frequent and interesting are two questions, the first...
 - text: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md
+- card (genre and notices): guide/texts/for-the-chosen-ones-or-does-magic-really-exist-part-two.md
 
 ### Google ADK and “Startup Technical Guide: AI Agents”: how Google is redefining the way AI agents are built / Google ADK и «Startup Technical Guide: AI Agents»: как Google переопределяет способ создания AI-агентов
 - slug: google-adk-and-startup-technical-guide-ai-agents
@@ -270,6 +287,7 @@
 - published: undated
 - summary: Agent architecture: ADK, MCP, Vertex, and A2A in a single ecosystem
 - text: documents/google-adk-and-startup-technical-guide-ai-agents/content.en.md | documents/google-adk-and-startup-technical-guide-ai-agents/content.ru.md
+- card (genre and notices): guide/texts/google-adk-and-startup-technical-guide-ai-agents.md
 
 ### Hard in learning, easy in space / Тяжело в учении легко в космосе
 - slug: hard-in-learning-easy-in-space
@@ -283,6 +301,7 @@
 - published: 2023-06-30
 - summary: Discover why some people find learning difficult but navigating space easier.
 - text: documents/hard-in-learning-easy-in-space/content.ru.md
+- card (genre and notices): guide/texts/hard-in-learning-easy-in-space.md
 
 ### How I found my way home or events that change us forever—part eight / Как я нашел дорогу домой или события, которые меняют нас навсегда—часть восьмая
 - slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-eight
@@ -296,6 +315,7 @@
 - published: 2021-06-22
 - summary: It was spring of 1998, the USSR no longer existed, and complete chaos reigned in the former Soviet republics.
 - text: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md | documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.ru.md
+- card (genre and notices): guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight.md
 
 ### How I found my way home or events that change us forever—part five / Как я нашел дорогу домой или события, которые меняют нас навсегда—часть пятая
 - slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-five
@@ -309,6 +329,7 @@
 - published: 2021-06-18
 - summary: When I was a child, an amazing incident happened to me that changed everything.
 - text: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md | documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.ru.md
+- card (genre and notices): guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-five.md
 
 ### How I found my way home or events that change us forever—part four / Как я нашел дорогу домой или события, которые меняют нас навсегда—часть четвёртая
 - slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-four
@@ -322,6 +343,7 @@
 - published: 2021-06-10
 - summary: The British government took the threat of aliens seriously in the 1950s, and the issue was officially discussed.
 - text: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md
+- card (genre and notices): guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-four.md
 
 ### How I found my way home or events that change us forever—part nine / Как я нашел дорогу домой или события, которые меняют нас навсегда—часть девятая
 - slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-nine
@@ -335,6 +357,7 @@
 - published: 2021-06-23
 - summary: In ancient times, Vimanas were called, just that very advanced aerospace transport PAT, this name came from Sanskrit.
 - text: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md | documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.ru.md
+- card (genre and notices): guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine.md
 
 ### How I found my way home or events that change us forever—part one / Как я нашел дорогу домой или события, которые меняют нас навсегда—часть первая
 - slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-one
@@ -348,6 +371,7 @@
 - published: 2021-06-07
 - summary: On November 16, 1974, the Arecibo Observatory in Puerto Rico sent a message towards the M13 star cluster.
 - text: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md | documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.ru.md
+- card (genre and notices): guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-one.md
 
 ### How I found my way home or events that change us forever—part seven / Как я нашел дорогу домой или события, которые меняют нас навсегда—часть седьмая
 - slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-seven
@@ -361,6 +385,7 @@
 - published: 2021-06-21
 - summary: Robert Scott Lazar to journalist George Knapp about extraterrestrial disc-shaped flying objects.
 - text: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md | documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.ru.md
+- card (genre and notices): guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven.md
 
 ### How I found my way home or events that change us forever—part six / Как я нашел дорогу домой или события, которые меняют нас навсегда—часть шестая
 - slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-six
@@ -374,6 +399,7 @@
 - published: 2021-06-20
 - summary: Despite the secretive activities at Area-51, for a long time, no one could even imagine that it could be somehow related to UFOs.
 - text: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md | documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.ru.md
+- card (genre and notices): guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-six.md
 
 ### How I found my way home or events that change us forever—part ten / Как я нашел дорогу домой или события, которые меняют нас навсегда—часть десятая
 - slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-ten
@@ -387,6 +413,7 @@
 - published: 2021-06-30
 - summary: Learn more about the final events of this gripping story and how they have forever changed the protagonists.
 - text: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md | documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.ru.md
+- card (genre and notices): guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten.md
 
 ### How I found my way home or events that change us forever—Part ten Part II / Как я нашел дорогу домой или события, которые меняют нас навсегда—часть десятая часть II
 - slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii
@@ -400,6 +427,7 @@
 - published: 2021-06-30
 - summary: Learn more about the concluding events of this moving story and how they have forever altered the fate of the characters.
 - text: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md | documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.ru.md
+- card (genre and notices): guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii.md
 
 ### How I found my way home or events that change us forever—part three / Как я нашел дорогу домой или события, которые меняют нас навсегда—часть третья
 - slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-three
@@ -413,6 +441,7 @@
 - published: 2021-06-09
 - summary: During a serious scientific study, it was discovered that all materials had disappeared from public access.
 - text: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md | documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.ru.md
+- card (genre and notices): guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-three.md
 
 ### How I found my way home or events that change us forever—part two / Как я нашел дорогу домой или события, которые меняют нас навсегда—часть вторая
 - slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-two
@@ -426,6 +455,7 @@
 - published: 2021-06-08
 - summary: The first meaningful radio message deliberately sent into space in human history was the message: Peace, Lenin, USSR.
 - text: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md | documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.ru.md
+- card (genre and notices): guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-two.md
 
 ### How to become a successful person or what am I doing wrong / Как стать успешным человеком или что я делаю не так
 - slug: how-to-become-a-successful-person-or-what-am-i-doing-wrong
@@ -439,6 +469,7 @@
 - published: 2020-11-03
 - summary: The success of a person is a relative concept, when people ask how to become successful, most often, they talk about money.
 - text: documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.en.md | documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.ru.md
+- card (genre and notices): guide/texts/how-to-become-a-successful-person-or-what-am-i-doing-wrong.md
 
 ### How to Call the “Other Side”, or About the Phenomenon of Electronic Voice / Как позвонить на “Тот свет”, или о феномене электронного голоса
 - slug: how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice
@@ -453,6 +484,7 @@
 - published: 2020-11-03
 - summary: What would our world look like if we had mobile phones that could call deceased relatives or celebrities…
 - text: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md | documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.ru.md
+- card (genre and notices): guide/texts/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice.md
 
 ### How to Integrate Google ADK with a Custom Interface: A Step-by-Step Guide with Examples / Как интегрировать Google ADK с пользовательским интерфейсом: пошаговое руководство с примерами
 - slug: how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples
@@ -466,6 +498,7 @@
 - published: undated
 - summary: A Guide to Integrating Google ADK into a Custom Interface: Code Examples, Session Management, FastAPI, Deployment on Vertex AI, and Agent Architecture
 - text: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md | documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.ru.md
+- card (genre and notices): guide/texts/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples.md
 
 ### How to Run LLMs Locally with LM Studio: Complete Guide 2026
 - slug: how-to-run-llms-locally-with-lm-studio-complete-guide-2026
@@ -480,6 +513,7 @@
 - published: undated
 - summary: Complete guide to LM Studio: setup, models, CLI, API integration, and comparison with Ollama for local LLM deployment
 - text: documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md
+- card (genre and notices): guide/texts/how-to-run-llms-locally-with-lm-studio-complete-guide-2026.md
 
 ### “I See You” is an ancient greeting among one of the African peoples, namely the Zulus. / ”Я Тебя Вижу”—это древнее приветствие у одного из народов Африки, а именно “Зулусов”.
 - slug: i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus
@@ -496,6 +530,7 @@
 - published: 2020-12-03
 - summary: “I See You” is an ancient greeting among one of the African peoples, namely the Zulus.
 - text: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md | documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.ru.md
+- card (genre and notices): guide/texts/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus.md
 
 ### Как запускать LLM локально с LM Studio: Полное руководство 2026
 - slug: kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026
@@ -509,6 +544,7 @@
 - author: Mykhailo Kapustin (as printed in the text, line 9)
 - published: undated
 - text: documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/content.en.md | documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/content.ru.md
+- card (genre and notices): guide/texts/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026.md
 
 ### Know Your “Caste” / Знай свою “Касту”
 - slug: know-your-caste
@@ -522,6 +558,7 @@
 - published: 2020-11-03
 - summary: Know Your “Caste”
 - text: documents/know-your-caste/content.ru.md
+- card (genre and notices): guide/texts/know-your-caste.md
 
 ### Liberate Yourself / Освободи себя
 - slug: liberate-yourself
@@ -535,6 +572,7 @@
 - published: 2021-01-22
 - summary: “There is no slavery more hopeless than the slavery of those who falsely believe themselves to be free.”
 - text: documents/liberate-yourself/content.en.md | documents/liberate-yourself/content.ru.md
+- card (genre and notices): guide/texts/liberate-yourself.md
 
 ### Magical technologies—part one / Магические технологии—часть первая
 - slug: magical-technologies-part-one
@@ -548,6 +586,7 @@
 - published: 2021-09-16
 - summary: With this fragment, I begin a series of articles in which I will talk about some Magical technologies. About technologies that to know…
 - text: documents/magical-technologies-part-one/content.ru.md
+- card (genre and notices): guide/texts/magical-technologies-part-one.md
 
 ### Market of Magical forms, objects, and technologies. / Рынок Магических форм, предметов и технологий.
 - slug: market-of-magical-forms-objects-and-technologies
@@ -562,6 +601,7 @@
 - published: 2020-10-21
 - summary: Explore the world of magical forms, objects, and technologies that can mysteriously transform everyday life.
 - text: documents/market-of-magical-forms-objects-and-technologies/content.en.md | documents/market-of-magical-forms-objects-and-technologies/content.ru.md
+- card (genre and notices): guide/texts/market-of-magical-forms-objects-and-technologies.md
 
 ### Motivation and value scale or the continuation of the story with "Castes" / Мотивация и шкала ценностей или продолжение истории с “Кастами”
 - slug: motivation-and-value-scale-or-the-continuation-of-the-story-with-castes
@@ -575,6 +615,7 @@
 - published: 2020-10-26
 - summary: Humans and Magi—representatives of different kinds.
 - text: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md
+- card (genre and notices): guide/texts/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes.md
 
 ### My Personal Exam: How I Built an MVP LLM Agent on Google ADK / Мой личный экзамен: как я создал MVP LLM-агента на Google ADK
 - slug: my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk
@@ -588,6 +629,7 @@
 - published: undated
 - summary: Building an MVP LLM Agent with Google ADK
 - text: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md | documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.ru.md
+- card (genre and notices): guide/texts/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk.md
 
 ### Philosophy and the secret meaning - 'Donation' / Философия и тайный смысл - “Donation”
 - slug: philosophy-and-the-secret-meaning-donation
@@ -601,6 +643,7 @@
 - published: 2021-01-08
 - summary: In this article, I would like to reveal the very deep and secret meaning of the concept—'Donation'.
 - text: documents/philosophy-and-the-secret-meaning-donation/content.ru.md
+- card (genre and notices): guide/texts/philosophy-and-the-secret-meaning-donation.md
 
 ### Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам
 - slug: postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam
@@ -613,6 +656,7 @@
 - author: Mykhailo Kapustin, Co-Founder & CTO of ASRP (as printed, line 1); a colleague is credited as helper
 - published: 2025-10-25
 - text: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md
+- card (genre and notices): guide/texts/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam.md
 
 ### Profiling Autopilot Systems on QNX with Intel SEAPI: QNX – Remarkable Present or Brilliant Future? / Профилирование систем автоматического пилотирования на QNX с помощью Intel SEAPI: QNX невероятное настоящее или блестящее будущее
 - slug: profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future
@@ -629,6 +673,7 @@
 - published: 2025-09-24
 - summary: Modern autopilot systems in the automotive and other industries place high demands on software performance and reliability. Such solutions often rely on high-performance hardware platforms — for example, computing complexes based on NVIDIA processors running under the QNX real-time operating system.
 - text: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md | documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.ru.md
+- card (genre and notices): guide/texts/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future.md
 
 ### 'Psychokinesis', 'Psionics' are myths and charlatan fabrications? / «Психокинетика», «Псионика» это миф и выдумки шарлатанов?
 - slug: psychokinesis-psionics-are-myths-and-charlatan-fabrications
@@ -643,6 +688,7 @@
 - published: 2021-10-19
 - summary: Discover more about the debates surrounding psychokinesis and psionics: Are they real phenomena or merely products of imagination?
 - text: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md | documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.ru.md
+- card (genre and notices): guide/texts/psychokinesis-psionics-are-myths-and-charlatan-fabrications.md
 
 ### RS Latch Explained: How the Simplest Memory Element Works / RS-триггер: как работает простейший элемент памяти
 - slug: rs-latch-explained-how-the-simplest-memory-element-works
@@ -656,6 +702,7 @@
 - published: 2025-08-10
 - summary: Discover how an RS latch stores a single bit using feedback loops, its inputs, outputs, logic gate implementation, and its role in modern digital memory.
 - text: documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md
+- card (genre and notices): guide/texts/rs-latch-explained-how-the-simplest-memory-element-works.md
 
 ### Few realize that all citizens of the USSR are well aware of a real spell, it always sounded from the blue screens of televisions. / Мало кто догадывается, что всем гражданам СССР хорошо известно настоящее заклинание, оно всегда звучало с голубых экранов телевизоров.
 - slug: secret-spell-known-to-all-ussr-citizens-from-tv-screens
@@ -670,6 +717,7 @@
 - published: 2021-04-30
 - summary: Discover the mysterious and secret spell that appeared on USSR TV screens, connecting all citizens.
 - text: documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md | documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.ru.md
+- card (genre and notices): guide/texts/secret-spell-known-to-all-ussr-citizens-from-tv-screens.md
 
 ### The Path to the Spirit or the Warrior's Way / Путь к Духу или Путь Воина
 - slug: the-path-to-the-spirit-or-the-warrior-s-way
@@ -683,6 +731,7 @@
 - published: 2022-08-07
 - summary: “The devil's most cunning trick is to convince you that he does not exist.”
 - text: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md | documents/the-path-to-the-spirit-or-the-warrior-s-way/content.ru.md
+- card (genre and notices): guide/texts/the-path-to-the-spirit-or-the-warrior-s-way.md
 
 ### The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work / Сила притяжения или 6— й системный канал “Гения планеты земля” и расклад в “Системе Таро” отражающий его работу
 - slug: the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-
@@ -696,6 +745,7 @@
 - published: 2020-09-23
 - summary: Discover the 6th systemic channel of 'The Genius of Planet Earth' and how the Tarot System reflects its impacts.
 - text: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md | documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.ru.md
+- card (genre and notices): guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md
 
 ### The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis. Part I / Связь кристаллических структур с биологическими системами: гипотеза Овсянниковой–Банченко. Часть I
 - slug: the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p
@@ -709,6 +759,7 @@
 - published: 2026-01-11
 - summary: This article examines hypothetical mechanisms through which crystalline structures and form-related factors may influence biological systems, with particular focus on integrative regulatory centers of the nervous and endocrine systems. The work draws on contemporary concepts of nonlinear dynamics, distributed regulatory nodes, weak fields, and morphogenetic effects that extend beyond classical anatomo-physiological models. A multidisciplinary framework is proposed, linking physico-biological processes, subjective experience, and systemic effects of weak interactions.
 - text: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md | documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.ru.md
+- card (genre and notices): guide/texts/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p.md
 
 ### The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis. Part II / Связь кристаллических структур с биологическими системами: гипотеза Овсянниковой–Банченко. Часть II
 - slug: the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2
@@ -722,6 +773,7 @@
 - published: 2026-01-11
 - summary: Гипотеза Овсянникова-Банченко II
 - text: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md | documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.ru.md
+- card (genre and notices): guide/texts/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2.md
 
 ### The seductive mummy, or there would be no happiness, if not for happiness helped / Мумия совратительница, или не было бы счастья, да не счастье помогло
 - slug: the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped
@@ -735,6 +787,7 @@
 - published: 2020-10-10
 - summary: Discover the tale of the seductive mummy, illustrating how luck and happenstance can influence fate.
 - text: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md | documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.ru.md
+- card (genre and notices): guide/texts/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped.md
 
 ### The Society of 'Magi'—a fragment of the 'Artifacts' course / Социум “Магов”—фрагмент курса “Артефакты”
 - slug: the-society-of-magi-a-fragment-of-the-artifacts-course
@@ -748,6 +801,7 @@
 - published: 2024-03-03
 - summary: The society of 'Magi' and the society of people are societies of different kinds of beings.
 - text: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md | documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md
+- card (genre and notices): guide/texts/the-society-of-magi-a-fragment-of-the-artifacts-course.md
 
 ### The Voice AI Agent That Doesn't Own the Phone Call: Four Channels, Honest Constraints, and an Agent That Calls Itself / Voice AI агент, который не владеет телефонным звонком: четыре канала, честные ограничения и агент, который звонит сам себе
 - slug: the-voice-ai-agent-that-doesnt-own-the-call
@@ -761,6 +815,7 @@
 - published: undated
 - summary: Part 4 of Production Telephony Systems: a four-channel architecture for a voice AI agent embedded in a call center, why one large agent was decomposed into narrow ones, four real production failure modes, and a self-testing loop where the agent calls itself.
 - text: documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md | documents/the-voice-ai-agent-that-doesnt-own-the-call/content.ru.md
+- card (genre and notices): guide/texts/the-voice-ai-agent-that-doesnt-own-the-call.md
 
 ### Time as Medicine: Prospective ASRP Research in Biomedicine / Время как лекарство: перспективные исследования ASRP в биомедицине
 - slug: time-as-medicine-prospective-asrp-research-in-biomedicine
@@ -774,6 +829,7 @@
 - published: undated
 - summary: Time as Medicine — an article about a promising direction in biomedical research by ASRP, within which a fundamentally new class of therapy is being developed: instead of molecules, the active factor becomes a locally modulated rhythm of time. Relying on biophysics, systems medicine, and hypotheses about the heterogeneity of time in living tissues, the ASRP team investigates how temporal desynchronization is related to diseases and how its correction can accelerate regeneration, slow down degeneration, and open new formats of physiotherapy. These are early, experimental studies at the frontier of science and theory, laying the groundwork for a possible "temporal medicine" of the future.
 - text: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md | documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.ru.md
+- card (genre and notices): guide/texts/time-as-medicine-prospective-asrp-research-in-biomedicine.md
 
 ### Точка Сборки — фрагмент курса 'Искусство Сновидений' — 'Первые врата' (вторая лекция второго цикла — часть вторая) — 'Место, где собирается восприятие'
 - slug: tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m
@@ -787,6 +843,7 @@
 - published: 2020-11-07
 - summary: In the very first simplified approximation, 'Assemblage Point' for understanding can be imagined as a 'Camera Obscura'.
 - text: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md
+- card (genre and notices): guide/texts/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m.md
 
 ### Totem or “Magical Animal of Power” / Тотем или “Магическое животное Силы”
 - slug: totem-or-magical-animal-of-power
@@ -800,6 +857,7 @@
 - published: 2021-03-13
 - summary: “Totem” is the collective consciousness of a certain species of animals with which a person has a connection.
 - text: documents/totem-or-magical-animal-of-power/content.en.md | documents/totem-or-magical-animal-of-power/content.ru.md
+- card (genre and notices): guide/texts/totem-or-magical-animal-of-power.md
 
 ### TRON - Япония, 1980‑е: рождение ОС, опередившей своё время
 - slug: tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya
@@ -812,6 +870,7 @@
 - author: not named in source
 - published: 2025-12-15
 - text: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md
+- card (genre and notices): guide/texts/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.md
 
 ### Understanding the I²C Bus: Principles, Wiring, and Communication Basics / Понимание шины I²C: принципы, подключение и основы обмена данными
 - slug: understanding-the-i-c-bus-principles-wiring-and-communication-basics
@@ -826,6 +885,7 @@
 - published: 2025-08-10
 - summary: An introductory lesson on the I²C (Inter-Integrated Circuit) bus: explaining its two-wire protocol (SDA and SCL), master-slave architecture, role of pull-up resistors, and key performance parameters like speed, addressing, and bus limitations.
 - text: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md
+- card (genre and notices): guide/texts/understanding-the-i-c-bus-principles-wiring-and-communication-basics.md
 
 ### Voice AI systems based on Jambonz: from telephony to human-machine dialogue / Voice AI-системы на базе Jambonz: от телефонии к диалогу человека и машины
 - slug: voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue
@@ -840,6 +900,7 @@
 - published: 2025-10-21
 - summary: From Popov's experiments with radio communication to AI calls — how telephony became the foundation of smart communications
 - text: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md | documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.ru.md
+- card (genre and notices): guide/texts/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue.md
 
 ### “What Are Dreams”—a fragment of the course—“The Art of Dreaming”—“First Gates” (first lecture, first cycle—part one)—“Biological Communication Systems” / “Что такое сны”—фрагмент курса —“Искусство Сновидений”—“Первые врата” (первая лекция, первого цикла—часть первая)—“Биологические системы связи”
 - slug: what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi
@@ -853,6 +914,7 @@
 - published: 2020-11-14
 - summary: About telepathic experiments using rabbits and other similar secret research conducted in the USSR and the USA.
 - text: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md
+- card (genre and notices): guide/texts/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi.md
 
 ### What Covid-19 taught me or how Magic and creating courses helped me survive at the height of the pandemic / Чему меня научил Covid-19 или как Магия и создания курсов помогли мне выжить в разгар пандемии
 - slug: what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic
@@ -866,6 +928,7 @@
 - published: 2020-10-09
 - summary: Discover how unique skills in magic and course creation helped navigate the challenges of the pandemic.
 - text: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md | documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.ru.md
+- card (genre and notices): guide/texts/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic.md
 
 ### What is 'Cocoon'— a fragment of the course—'The Art of Dreaming'—'The First Gate' (second lecture, second cycle—part one)—'The Concept of “Cocoon” in “Magic”' / Что такое “Кокон”— фрагмент курса—“Искусство Сновиденья”—“Первые врата” (вторая лекция, второго цикла—часть первая)—“Понятие “Кокон” в “Магии””
 - slug: what-is-cocoon-the-art-of-dreaming-first-gate
@@ -879,6 +942,7 @@
 - published: 2021-03-15
 - summary: I Cocoon—(French cocon) a protective formation of the pupae of many insects
 - text: documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md | documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.ru.md
+- card (genre and notices): guide/texts/what-is-cocoon-the-art-of-dreaming-first-gate.md
 
 ### When everything fell into place / Когда всё встало на свои места
 - slug: when-everything-fell-into-place
@@ -892,6 +956,7 @@
 - published: 2021-05-04
 - summary: I will never forget that night, as well as my laptop, and also the compact disc that accidentally came into my possession.
 - text: documents/when-everything-fell-into-place/content.ru.md
+- card (genre and notices): guide/texts/when-everything-fell-into-place.md
 
 ### Why am I so complicated / Почему я такой сложный
 - slug: why-am-i-so-complicated
@@ -905,6 +970,7 @@
 - published: 2020-09-18
 - summary: Explore the reasons behind your personal complexity and how it influences your behavior and feelings.
 - text: documents/why-am-i-so-complicated/content.en.md | documents/why-am-i-so-complicated/content.ru.md
+- card (genre and notices): guide/texts/why-am-i-so-complicated.md
 
 ### Why Production Telephony Breaks Not on the API, But on State Reconciliation / Почему production-телефония ломается не на API, а на согласовании состояния
 - slug: why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation
@@ -918,6 +984,7 @@
 - published: undated
 - summary: Part 3 of Production Telephony Systems: the asymmetric source-of-truth model between a cloud PBX and the backend, three convergence paths, a correlation race fixed by buffer-and-replay, and an honest story of building, reverting, and rebuilding a ring-all mechanism simpler.
 - text: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md | documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.ru.md
+- card (genre and notices): guide/texts/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation.md
 
 ### Why would an eagle need binoculars if it won't even look at a hummingbird, or how official science has approached… / Для чего орлу бинокль, если на колибри он и не посмотрит, или как официальная наука приблизилась к…
 - slug: why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird
@@ -931,6 +998,7 @@
 - published: 2020-11-02
 - summary: Discover why an eagle might need binoculars and how official science explains this thought-provoking question.
 - text: documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/content.en.md | documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/content.ru.md
+- card (genre and notices): guide/texts/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird.md
 
 ### You Have the Right / Имеешь право
 - slug: you-have-the-right
@@ -945,3 +1013,4 @@
 - published: 2020-11-03
 - summary: Learn about your fundamental rights and how to apply them in daily life.
 - text: documents/you-have-the-right/content.ru.md
+- card (genre and notices): guide/texts/you-have-the-right.md

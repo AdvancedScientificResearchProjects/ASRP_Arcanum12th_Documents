@@ -4,12 +4,12 @@
 
 > **Мнение, 2020.** Позиция автора; источники названы, но не проверены.
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Магия, артефакты и эзотерические системы](../shelves/magic-and-artifacts.ru.md) · [English](../../documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Магия, артефакты и эзотерические системы](../shelves/magic-and-artifacts.ru.md) · [English](for-the-chosen-ones-or-does-magic-really-exist-part-one.md) | Русский
 >
 > **Запись уголка знаний:** [for-the-chosen-ones-or-does-magic-really-exist-part-one.yaml](../../knowledge/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one.yaml) · [находок: 45](../../knowledge/findings/for-the-chosen-ones-or-does-magic-really-exist-part-one.yaml), основных: 12, ни одна не выше E0.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): «Магия» — слово без устойчивого смысла; если определение из энциклопедии перечитать, заменив «специальные предметы», «тайные знания» и «сверхъестественное» на современные технологии, закрытую информацию и пока не открытые силы, оно описывает реальное, но наукой ещё не объяснённое, и работает через обратную связь человека с планетой («Геей»), зависящую от касты.
 
-В моей практике общения с людьми, преподавательской и авторской деятельности наиболее частыми и интересными являются два вопроса.
+**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла): В моей практике общения с людьми, преподавательской и авторской деятельности наиболее частыми и интересными являются два вопроса.
 
 | Поле | Значение |
 |---|---|
@@ -32,3 +32,4 @@
 
 - [Запись из выгрузки сайта](../../documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/metadata.yaml)
 - [Изображения](../../documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/images/)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/README.md)

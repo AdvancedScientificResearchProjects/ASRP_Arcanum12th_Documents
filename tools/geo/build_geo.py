@@ -21,6 +21,8 @@ ORG_URL = "https://asrp.tech"
 REPO = "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
 BLOB = REPO + "/blob/main/"
 TITLE = "Arcanum12th Documents Hub"
+LICENSE_URL = "https://creativecommons.org/licenses/by/4.0/"
+CAVEAT_NOTICES = ("asrp-hypothesis", "health")   # these texts never get a bare promotional description
 
 
 def load(p):
@@ -52,6 +54,7 @@ def collect():
             "corrections": [" ".join(c["en"].split()) + (" (English text only.)" if c.get("lang") == "en" else "")
                             for c in frame["documents"][d.name].get("corrections") or []],
             "orgs": frame["documents"][d.name].get("orgs_en"),
+            "extra": {k: " ".join(v["en"].split()) for k, v in (frame["documents"][d.name].get("extra") or {}).items()},
             "author_en": k.get("author_en"),
             "series": series.get(k["series"]["id"]) if k.get("series") else None,
         })
@@ -85,7 +88,9 @@ keywords:
   - local LLM
   - voice AI
   - bilingual corpus
-# TODO(owner): licence not decided
+license: CC-BY-4.0
+# Texts: (c) their authors. Code and generated pages: Advanced Scientific Research Projects LLC.
+# Third-party material listed in NOTICE is not covered by the licence.
 # No DOI: none has been minted.
 """
 
@@ -95,7 +100,8 @@ HOWTO = """## How to read this repository
 - Nothing here is peer-reviewed. ASRP Science has editorial review, not peer review.
 - Nothing here is medical advice, and nothing is clinically validated.
 - Authors of single texts are named where the source names them; otherwise the text is unattributed.
-- Copyright of most texts belongs to the original authors or right holders. Licence: not decided yet.
+- Licence: CC BY 4.0. Texts: (c) their authors (attribution: author, title, link). Code and generated pages:
+  Advanced Scientific Research Projects LLC. Third-party material listed in NOTICE is not covered.
 - Every article below has a genre and, where needed, reading notices; quote a text as "the text says", with its genre
   and year. The notices are listed once under "Reading notices"; the authors' texts are not changed."""
 
@@ -130,7 +136,7 @@ def llms(docs, shelves, frame, full):
         lang = ", ".join(d["langs"])
         title = d["title_en"] or d["title_ru"]
         if not full:
-            o.append(f"- [{title}]({BLOB}documents/{d['slug']}/README.md): language {lang}; genre {d['genre']}"
+            o.append(f"- [{title}]({card_url(d)}): language {lang}; genre {d['genre']}"
                      + (f"; notices {', '.join(d['notices'])}" if d["notices"] else "")
                      + f"; path documents/{d['slug']}/")
             continue
@@ -144,10 +150,33 @@ def llms(docs, shelves, frame, full):
         if d["desc_en"]:
             o.append(f"- summary: {' '.join(d['desc_en'].split())}")
         o.append("- text: " + " | ".join(f"documents/{d['slug']}/content.{l}.md" for l in d["langs"]))
+        o.append(f"- card (genre and notices): guide/texts/{d['slug']}.md")
     return "\n".join(o) + "\n"
 
 
-def jsonld(d):
+def card_url(d):
+    """The English card with the reading frame (genre banner and notices), written by tools/showcase/build_pages.py."""
+    return f"{BLOB}guide/texts/{d['slug']}.md"
+
+
+def frame_text(d, frame):
+    """Genre frame and reading notices of a text, as one plain English paragraph (guide/data/notices.yaml)."""
+    g = frame["genres"][d["genre"]]
+    parts = [f"{g['en']}: {g['frame_en']}"]
+    for nid in d["notices"]:
+        n = frame["notices"][nid]
+        t = " ".join(n["en"].split())
+        if "{orgs}" in t:
+            t = t.replace("{orgs}", d["orgs"] or "")
+        if nid in d["extra"]:
+            t += " " + d["extra"][nid]
+        if nid == "editorial-corrections":
+            t += " " + " ".join(d["corrections"])
+        parts.append(f"{n['title_en']}: {t}")
+    return " ".join(parts)
+
+
+def jsonld(d, frame):
     hub = {"@type": "WebSite", "name": TITLE, "url": REPO}
     j = {
         "@type": "Article",
@@ -155,12 +184,19 @@ def jsonld(d):
         "inLanguage": d["langs"],
         "isPartOf": [hub] + ([{"@type": "CreativeWorkSeries", "name": d["series"]["en"]}] if d["series"] else []),
         "publisher": {"@id": ROR},
-        "url": f"{BLOB}documents/{d['slug']}/README.md",
+        "url": card_url(d),
+        "license": LICENSE_URL,
     }
     if d["title_en"] and d["title_ru"]:
         j["alternativeHeadline"] = d["title_ru"]
+    fr = frame_text(d, frame)
     if d["desc_en"]:
-        j["description"] = " ".join(d["desc_en"].split())
+        desc = " ".join(d["desc_en"].split())
+        if set(d["notices"]) & set(CAVEAT_NOTICES):
+            # the school's blurb never stands alone for a health or ASRP-hypothesis text: the caveat comes first
+            desc = f"{fr} Description as published by the school (not checked by ASRP): {desc}"
+        j["description"] = desc
+    j["disambiguatingDescription"] = fr
     if d["published"]:
         j["datePublished"] = d["published"]
     if d["author_en"]:
@@ -176,7 +212,7 @@ def outputs():
     out = {"CITATION.cff": cff(len(docs)), "llms.txt": llms(docs, shelves, frame, False),
            "llms-full.txt": llms(docs, shelves, frame, True)}
     for d in docs:
-        out[f"documents/{d['slug']}/metadata.jsonld"] = jsonld(d)
+        out[f"documents/{d['slug']}/metadata.jsonld"] = jsonld(d, frame)
     return out
 
 

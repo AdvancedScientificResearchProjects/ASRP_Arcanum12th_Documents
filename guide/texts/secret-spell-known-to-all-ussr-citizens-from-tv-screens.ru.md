@@ -7,12 +7,12 @@
 > ⚠ **Примечание редактора.** Текст автора не изменён. Проверка фактов нашла такие ошибки:
 > - Квинт Серен Саммоник (Quintus Serenus Sammonicus, не «Seren») был врачом императора Септимия Севера (Septimius Severus, не «Septimia Severa»). (Только в английском тексте.)
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Магия, артефакты и эзотерические системы](../shelves/magic-and-artifacts.ru.md) · [English](../../documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Магия, артефакты и эзотерические системы](../shelves/magic-and-artifacts.ru.md) · [English](secret-spell-known-to-all-ussr-citizens-from-tv-screens.md) | Русский
 >
 > **Запись уголка знаний:** [secret-spell-known-to-all-ussr-citizens-from-tv-screens.yaml](../../knowledge/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens.yaml) · [находок: 60](../../knowledge/findings/secret-spell-known-to-all-ussr-citizens-from-tv-screens.yaml), основных: 11, ни одна не выше E1.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Слово «Абракадабра» — настоящее заклинание, и книги, фильмы и музыка тоже заклинания: принятые поэтапно (место, йога, музыка, книга, фильм), они шаг за шагом сдвигают точку сборки, пока магическая машина или артефакт не сможет её захватить и перенести человека в параллельный мир.
 
-Узнайте больше о таинственном и секретном заклинании, появившемся на экранах телевизоров СССР и объединившем всех граждан.
+**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла): Узнайте больше о таинственном и секретном заклинании, появившемся на экранах телевизоров СССР и объединившем всех граждан.
 
 | Поле | Значение |
 |---|---|
@@ -35,3 +35,4 @@
 
 - [Запись из выгрузки сайта](../../documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/metadata.yaml)
 - [Изображения](../../documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/images/)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/README.md)

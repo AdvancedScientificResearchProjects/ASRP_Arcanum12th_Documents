@@ -8,34 +8,34 @@ Texts on Magic, artifacts and amulets, Tarot, the castes, magical technologies a
 
 17 texts: 10 in Russian and English, 7 Russian only, 0 English only. The knowledge corner keeps 171 core findings for them (E0 144, E1 27; [what the levels mean](../../knowledge/views/README.md)).
 
-⚠ marks a text with a reading notice (health, archived offer, named organisations, editor's note, no data); the notices are on the Russian card and on [reading notices](../NOTICES.md).
+⚠ marks a text with a reading notice (health, archived offer, named organisations, editor's note, no data); the notices are on the text's card and on [reading notices](../NOTICES.md).
 
 
 ## Series: Magical technologies · 2 texts
 
-- **Part —: [How to Call the “Other Side”, or About the Phenomenon of Electronic Voice](../../documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/README.md)**<br>2020-11-03 · RU and EN · ⚠ [editor's note](../NOTICES.md#how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice)
-- **Part 1: [Magical technologies—part one](../../documents/magical-technologies-part-one/README.md)**<br>2021-09-16 · Russian only
+- **Part —: [How to Call the “Other Side”, or About the Phenomenon of Electronic Voice](../../guide/texts/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice.md)**<br>2020-11-03 · RU and EN · ⚠ [editor's note](../NOTICES.md#how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice)
+- **Part 1: [Magical technologies—part one](../../guide/texts/magical-technologies-part-one.md)**<br>2021-09-16 · Russian only
 
 ## Series: For the chosen ones · 2 texts
 
-- **Part 1: [“For the Chosen Ones” or does “Magic” really exist — Part One](../../documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/README.md)**<br>2020-12-20 · Russian only
-- **Part 2: [“For the chosen ones” or does “Magic” really exist — part two](../../documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/README.md)**<br>2020-12-25 · Russian only · pictures kept 6 of 6 · ⚠ [archived offer](../NOTICES.md#for-the-chosen-ones-or-does-magic-really-exist-part-two)
+- **Part 1: [“For the Chosen Ones” or does “Magic” really exist — Part One](../../guide/texts/for-the-chosen-ones-or-does-magic-really-exist-part-one.md)**<br>2020-12-20 · Russian only
+- **Part 2: [“For the chosen ones” or does “Magic” really exist — part two](../../guide/texts/for-the-chosen-ones-or-does-magic-really-exist-part-two.md)**<br>2020-12-25 · Russian only · pictures kept 6 of 6 · ⚠ [archived offer](../NOTICES.md#for-the-chosen-ones-or-does-magic-really-exist-part-two)
 
 ## Other texts on this shelf · 13
 
-- **[The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../../documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/README.md)**<br>2020-09-23 · RU and EN · course fragment · ⚠ [archived offer](../NOTICES.md#the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-)
-- **[Artifacts \| Amulets—manufacturing and usage technologies—course fragment](../../documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/README.md)**<br>2020-09-30 · Russian only · course fragment · ⚠ [archived offer](../NOTICES.md#artifacts-amulets-manufacturing-and-usage-technologies-course-fragment)
-- **[The seductive mummy, or there would be no happiness, if not for happiness helped](../../documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/README.md)**<br>2020-10-10 · RU and EN · teaching article
-- **[Market of Magical forms, objects, and technologies.](../../documents/market-of-magical-forms-objects-and-technologies/README.md)**<br>2020-10-21 · RU and EN · course fragment · ⚠ [health · named organisations](../NOTICES.md#market-of-magical-forms-objects-and-technologies)
-- **[Motivation and value scale or the continuation of the story with "Castes"](../../documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/README.md)**<br>2020-10-26 · Russian only · teaching article
-- **[Why would an eagle need binoculars if it won't even look at a hummingbird, or how official science has approached…](../../documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/README.md)**<br>2020-11-02 · RU and EN · teaching article · pictures kept 17 of 17
-- **[Know Your “Caste”](../../documents/know-your-caste/README.md)**<br>2020-11-03 · Russian only · teaching article · pictures kept 4 of 4 · ⚠ [archived offer](../NOTICES.md#know-your-caste)
-- **[Philosophy and the secret meaning - 'Donation'](../../documents/philosophy-and-the-secret-meaning-donation/README.md)**<br>2021-01-08 · Russian only · teaching article · pictures kept 14 of 28 · ⚠ [archived offer](../NOTICES.md#philosophy-and-the-secret-meaning-donation)
-- **[Totem or “Magical Animal of Power”](../../documents/totem-or-magical-animal-of-power/README.md)**<br>2021-03-13 · RU and EN · teaching article
-- **[Few realize that all citizens of the USSR are well aware of a real spell, it always sounded from the blue screens of televisions.](../../documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/README.md)**<br>2021-04-30 · RU and EN · teaching article · pictures kept 34 of 67 · ⚠ [editor's note](../NOTICES.md#secret-spell-known-to-all-ussr-citizens-from-tv-screens)
-- **['Psychokinesis', 'Psionics' are myths and charlatan fabrications?](../../documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/README.md)**<br>2021-10-19 · RU and EN · opinion · pictures kept 36 of 36 · ⚠ [named organisations](../NOTICES.md#psychokinesis-psionics-are-myths-and-charlatan-fabrications)
-- **[Does Magic Exist](../../documents/does-magic-exist/README.md)**<br>2023-02-20 · RU and EN · opinion · ⚠ [archived offer](../NOTICES.md#does-magic-exist)
-- **[The Society of 'Magi'—a fragment of the 'Artifacts' course](../../documents/the-society-of-magi-a-fragment-of-the-artifacts-course/README.md)**<br>2024-03-03 · RU and EN · course fragment
+- **[The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md)**<br>2020-09-23 · RU and EN · course fragment · ⚠ [archived offer](../NOTICES.md#the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-)
+- **[Artifacts \| Amulets—manufacturing and usage technologies—course fragment](../../guide/texts/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.md)**<br>2020-09-30 · Russian only · course fragment · ⚠ [archived offer](../NOTICES.md#artifacts-amulets-manufacturing-and-usage-technologies-course-fragment)
+- **[The seductive mummy, or there would be no happiness, if not for happiness helped](../../guide/texts/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped.md)**<br>2020-10-10 · RU and EN · teaching article
+- **[Market of Magical forms, objects, and technologies.](../../guide/texts/market-of-magical-forms-objects-and-technologies.md)**<br>2020-10-21 · RU and EN · course fragment · ⚠ [health · named organisations](../NOTICES.md#market-of-magical-forms-objects-and-technologies)
+- **[Motivation and value scale or the continuation of the story with "Castes"](../../guide/texts/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes.md)**<br>2020-10-26 · Russian only · teaching article
+- **[Why would an eagle need binoculars if it won't even look at a hummingbird, or how official science has approached…](../../guide/texts/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird.md)**<br>2020-11-02 · RU and EN · teaching article · pictures kept 17 of 17
+- **[Know Your “Caste”](../../guide/texts/know-your-caste.md)**<br>2020-11-03 · Russian only · teaching article · pictures kept 4 of 4 · ⚠ [archived offer](../NOTICES.md#know-your-caste)
+- **[Philosophy and the secret meaning - 'Donation'](../../guide/texts/philosophy-and-the-secret-meaning-donation.md)**<br>2021-01-08 · Russian only · teaching article · pictures kept 14 of 28 · ⚠ [archived offer](../NOTICES.md#philosophy-and-the-secret-meaning-donation)
+- **[Totem or “Magical Animal of Power”](../../guide/texts/totem-or-magical-animal-of-power.md)**<br>2021-03-13 · RU and EN · teaching article
+- **[Few realize that all citizens of the USSR are well aware of a real spell, it always sounded from the blue screens of televisions.](../../guide/texts/secret-spell-known-to-all-ussr-citizens-from-tv-screens.md)**<br>2021-04-30 · RU and EN · teaching article · pictures kept 34 of 67 · ⚠ [editor's note](../NOTICES.md#secret-spell-known-to-all-ussr-citizens-from-tv-screens)
+- **['Psychokinesis', 'Psionics' are myths and charlatan fabrications?](../../guide/texts/psychokinesis-psionics-are-myths-and-charlatan-fabrications.md)**<br>2021-10-19 · RU and EN · opinion · pictures kept 36 of 36 · ⚠ [named organisations](../NOTICES.md#psychokinesis-psionics-are-myths-and-charlatan-fabrications)
+- **[Does Magic Exist](../../guide/texts/does-magic-exist.md)**<br>2023-02-20 · RU and EN · opinion · ⚠ [archived offer](../NOTICES.md#does-magic-exist)
+- **[The Society of 'Magi'—a fragment of the 'Artifacts' course](../../guide/texts/the-society-of-magi-a-fragment-of-the-artifacts-course.md)**<br>2024-03-03 · RU and EN · course fragment
 
 ## What the corpus-level claims say about this shelf
 

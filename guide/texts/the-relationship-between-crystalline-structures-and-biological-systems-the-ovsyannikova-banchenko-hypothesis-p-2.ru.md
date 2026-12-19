@@ -6,7 +6,7 @@
 >
 > ⚠ **Гипотеза ASRP, без данных.** Гипотеза или программа авторов ASRP. Данные, результаты пилотов и испытания не опубликованы; она не проверена, и ничто в тексте не является лечением.
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Гипотезы и обзоры авторов ASRP (без данных)](../shelves/asrp-research.ru.md) · [English](../../documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Гипотезы и обзоры авторов ASRP (без данных)](../shelves/asrp-research.ru.md) · [English](the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2.md) | Русский
 >
 > **Запись уголка знаний:** [the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2.yaml](../../knowledge/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2.yaml) · [находок: 25](../../knowledge/findings/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2.yaml), основных: 10, ни одна не выше E0.
 >
@@ -33,3 +33,4 @@
 ## Файлы
 
 - [Запись из выгрузки сайта](../../documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/metadata.yaml)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/README.md)

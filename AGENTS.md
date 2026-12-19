@@ -38,8 +38,8 @@ must return PASS on the ASRP Agents Hierarchy instrument `audit_svg` (display wi
 - Upgrade a status: a teaching or opinion stays `E0`; `proven` means the text says it, not that it is true; an open
   hub claim is a lead, not a finding.
 - Call a patent application a patent, or any filing "the company's patent".
-- Add personal data, e-mail addresses other than `info@asrp.tech`, client names or internal identifiers (removed in
-  6f62154, 37c490a, 52d1e4f), secrets or prices.
+- Add personal data, e-mail addresses other than `info@asrp.tech`, client names or internal identifiers (removed
+  earlier from two articles and a knowledge-corner snippet), secrets or prices.
 - Bring back the raw export of the school's site, or a pointer folder to it.
 - Remove an owner's earlier decision without saying so: the passport line, the patrons block, the contact line.
 - Change `.asrp/knowledge-views.yaml` `hub_public` or the visibility in `metadata.yaml`: owner only.

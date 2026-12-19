@@ -6,12 +6,12 @@
 >
 > ⚠ **Архивное предложение.** Цены, платные услуги, объявления о курсах и просьбы о пожертвованиях в этом тексте сохранены в опубликованном виде, как архив. Advanced Scientific Research Projects LLC их не предлагает; здесь ничего не продаётся.
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Сновидения и сознание](../shelves/dreaming-and-consciousness.ru.md) · [English](../../documents/what-is-cocoon-the-art-of-dreaming-first-gate/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Сновидения и сознание](../shelves/dreaming-and-consciousness.ru.md) · [English](what-is-cocoon-the-art-of-dreaming-first-gate.md) | Русский
 >
 > **Запись уголка знаний:** [what-is-cocoon-the-art-of-dreaming-first-gate.yaml](../../knowledge/documents/what-is-cocoon-the-art-of-dreaming-first-gate.yaml) · [находок: 23](../../knowledge/findings/what-is-cocoon-the-art-of-dreaming-first-gate.yaml), основных: 8, ни одна не выше E1.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): У каждого объекта и человека есть яйцевидный энергетический «кокон», сплетённый из нитей информационной структуры Вселенной; у живых существ он динамичен и несёт Точку сборки, и он входит в семь тонких тел; эту картину статья берёт в основном у Карлоса Кастанеды и из собственного учения автора о Таро и чакрах.
 
-I Ко́кон—(французское cocon)защитное образование куколок многих насекомых
+**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла): I Ко́кон—(французское cocon)защитное образование куколок многих насекомых
 
 | Поле | Значение |
 |---|---|
@@ -35,3 +35,4 @@ I Ко́кон—(французское cocon)защитное образова
 
 - [Запись из выгрузки сайта](../../documents/what-is-cocoon-the-art-of-dreaming-first-gate/metadata.yaml)
 - [Изображения](../../documents/what-is-cocoon-the-art-of-dreaming-first-gate/images/)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/what-is-cocoon-the-art-of-dreaming-first-gate/README.md)

@@ -8,20 +8,20 @@ AI agents, local language models, developer tools and NLP pipelines.
 
 9 texts: 7 in Russian and English, 1 Russian only, 1 English only. The knowledge corner keeps 84 core findings for them (E0 40, E1 44; [what the levels mean](../../knowledge/views/README.md)).
 
-⚠ marks a text with a reading notice (health, archived offer, named organisations, editor's note, no data); the notices are on the Russian card and on [reading notices](../NOTICES.md).
+⚠ marks a text with a reading notice (health, archived offer, named organisations, editor's note, no data); the notices are on the text's card and on [reading notices](../NOTICES.md).
 
 
 ## Texts · 9
 
-- **[Building AI Agent Infrastructure: Three Paths from Chaos to Scalable Systems](../../documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/README.md)**<br>2025-10-25 · Russian only · technical article
-- **[Building a Resume Matcher with tRPC, NLP, and Vertex AI](../../documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/README.md)**<br>— · RU and EN · technical article
-- **[Building an App Store Review Analysis Pipeline with Python NLP & Data Visualization](../../documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/README.md)**<br>— · RU and EN · technical article
-- **[Docling in Working with Texts, Languages, and Knowledge](../../documents/docling-in-working-with-texts-languages-and-knowledge/README.md)**<br>— · RU and EN · technical article · ⚠ [editor's note](../NOTICES.md#docling-in-working-with-texts-languages-and-knowledge)
-- **[Google ADK and “Startup Technical Guide: AI Agents”: how Google is redefining the way AI agents are built](../../documents/google-adk-and-startup-technical-guide-ai-agents/README.md)**<br>— · RU and EN · technical article · pictures kept 6 of 6
-- **[How to Integrate Google ADK with a Custom Interface: A Step-by-Step Guide with Examples](../../documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/README.md)**<br>— · RU and EN · technical article
-- **[My Personal Exam: How I Built an MVP LLM Agent on Google ADK](../../documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/README.md)**<br>— · RU and EN · technical article
-- **[How to Run LLMs Locally with LM Studio: Complete Guide 2026](../../documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/README.md)**<br>— · RU and EN · technical article · pictures kept 1 of 5 · ⚠ [editor's note](../NOTICES.md#kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026)
-- **[How to Run LLMs Locally with LM Studio: Complete Guide 2026](../../documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/README.md)**<br>— · English only · technical article · pictures kept 1 of 5 · ⚠ [editor's note](../NOTICES.md#how-to-run-llms-locally-with-lm-studio-complete-guide-2026)
+- **[Building AI Agent Infrastructure: Three Paths from Chaos to Scalable Systems](../../guide/texts/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam.md)**<br>2025-10-25 · Russian only · technical article
+- **[Building a Resume Matcher with tRPC, NLP, and Vertex AI](../../guide/texts/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai.md)**<br>— · RU and EN · technical article
+- **[Building an App Store Review Analysis Pipeline with Python NLP & Data Visualization](../../guide/texts/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization.md)**<br>— · RU and EN · technical article
+- **[Docling in Working with Texts, Languages, and Knowledge](../../guide/texts/docling-in-working-with-texts-languages-and-knowledge.md)**<br>— · RU and EN · technical article · ⚠ [editor's note](../NOTICES.md#docling-in-working-with-texts-languages-and-knowledge)
+- **[Google ADK and “Startup Technical Guide: AI Agents”: how Google is redefining the way AI agents are built](../../guide/texts/google-adk-and-startup-technical-guide-ai-agents.md)**<br>— · RU and EN · technical article · pictures kept 6 of 6
+- **[How to Integrate Google ADK with a Custom Interface: A Step-by-Step Guide with Examples](../../guide/texts/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples.md)**<br>— · RU and EN · technical article
+- **[My Personal Exam: How I Built an MVP LLM Agent on Google ADK](../../guide/texts/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk.md)**<br>— · RU and EN · technical article
+- **[How to Run LLMs Locally with LM Studio: Complete Guide 2026](../../guide/texts/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026.md)**<br>— · RU and EN · technical article · pictures kept 1 of 5 · ⚠ [editor's note](../NOTICES.md#kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026)
+- **[How to Run LLMs Locally with LM Studio: Complete Guide 2026](../../guide/texts/how-to-run-llms-locally-with-lm-studio-complete-guide-2026.md)**<br>— · English only · technical article · pictures kept 1 of 5 · ⚠ [editor's note](../NOTICES.md#how-to-run-llms-locally-with-lm-studio-complete-guide-2026)
 
 ## What the corpus-level claims say about this shelf
 

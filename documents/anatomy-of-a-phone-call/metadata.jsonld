@@ -22,9 +22,11 @@
       "publisher": {
         "@id": "https://ror.org/03v7hjb52"
       },
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/anatomy-of-a-phone-call/README.md",
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/guide/texts/anatomy-of-a-phone-call.md",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
       "alternativeHeadline": "Как устроен звонок в программируемой телефонии: inbound, outbound, Leg A и Leg B",
       "description": "Part 2 of Production Telephony Systems: the foundation of a single call — inbound vs outbound legs, Leg A/Leg B, bridging, call-control actions, timestamps, provider identifiers, and the backend state a call record needs to hold.",
+      "disambiguatingDescription": "Technical article: Engineering content; check versions and dates.",
       "author": {
         "@type": "Person",
         "name": "Mykhailo Kapustin"

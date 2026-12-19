@@ -4,12 +4,12 @@
 
 > **Техническая статья, 2025.** Инженерный текст; сверяйте версии и даты.
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Электроника и операционные системы](../shelves/electronics-and-systems.ru.md) · [English](../../documents/rs-latch-explained-how-the-simplest-memory-element-works/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Электроника и операционные системы](../shelves/electronics-and-systems.ru.md) · [English](rs-latch-explained-how-the-simplest-memory-element-works.md) | Русский
 >
 > **Запись уголка знаний:** [rs-latch-explained-how-the-simplest-memory-element-works.yaml](../../knowledge/documents/rs-latch-explained-how-the-simplest-memory-element-works.yaml) · [находок: 11](../../knowledge/findings/rs-latch-explained-how-the-simplest-memory-element-works.yaml), основных: 5, ни одна не выше E0.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): RS-триггер хранит один бит благодаря положительной обратной связи в перекрёстно соединённых элементах (NAND или NOR), реагирует на уровни напряжения и имеет ограничение запрещённого состояния; он предок D-, JK- и T-триггеров, поэтому его понимание — ключевой шаг в изучении цифровой памяти.
 
-Узнайте, как RS-триггер хранит один бит с помощью обратной связи, его входы, выходы, реализацию на логических элементах и роль в современной цифровой памяти.
+**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла): Узнайте, как RS-триггер хранит один бит с помощью обратной связи, его входы, выходы, реализацию на логических элементах и роль в современной цифровой памяти.
 
 | Поле | Значение |
 |---|---|
@@ -30,3 +30,4 @@
 ## Файлы
 
 - [Запись из выгрузки сайта](../../documents/rs-latch-explained-how-the-simplest-memory-element-works/metadata.yaml)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/rs-latch-explained-how-the-simplest-memory-element-works/README.md)

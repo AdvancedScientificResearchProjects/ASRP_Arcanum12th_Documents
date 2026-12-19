@@ -119,8 +119,9 @@ def genre_name(g, lang):
 
 
 def card_link(d, lang, up):
-    """Card of a text: the English card is the kept documents/<slug>/README.md, the Russian one is guide/texts/."""
-    target = f"{up}documents/{d.slug}/README.md" if lang == "en" else f"{up}guide/texts/{d.slug}.ru.md"
+    """Card of a text: guide/texts/<slug>.md (English) or guide/texts/<slug>.ru.md (Russian), each with the genre
+    banner and the reading notices. The earlier card documents/<slug>/README.md is kept as it was and linked from them."""
+    target = f"{up}guide/texts/{d.slug}{sfx(lang)}.md"
     return f"[{md_escape(d.title[lang])}]({target})"
 
 
@@ -165,9 +166,9 @@ def notices_legend(lang, up, ds):
         return ""
     if lang == "en":
         return (f"⚠ marks a text with a reading notice (health, archived offer, named organisations, editor's note, "
-                f"no data); the notices are on the Russian card and on [reading notices]({up}NOTICES.md).\n")
+                f"no data); the notices are on the text's card and on [reading notices]({up}NOTICES.md).\n")
     return (f"⚠ — у текста есть предупреждение для читателя (здоровье, архивное предложение, названные организации, "
-            f"примечание редактора, без данных); они на русской карточке и на странице "
+            f"примечание редактора, без данных); они на карточке текста и на странице "
             f"[предупреждения для читателя]({up}NOTICES.ru.md).\n")
 
 
@@ -836,8 +837,8 @@ and how strong the claim is (levels `E0` to `E4`; no core finding here is above 
 
 **Reading notices.** Every text carries a genre label; {nn} of the {c['texts']} texts also carry a ⚠ notice (health,
 archived offer, named organisations, personal observation, editor's corrections, or an ASRP hypothesis with no data).
-They stand at the top of each Russian card and on the [reading notices](guide/NOTICES.md) page; the authors' texts are
-not changed.
+They stand at the top of each text's card, English and Russian, and on the [reading notices](guide/NOTICES.md) page;
+the authors' texts are not changed.
 
 {passport('en')}
 
@@ -890,7 +891,7 @@ or an opinion stays `E0` however it is worded). Details: [guide/KNOWLEDGE.md](gu
 - **Patent applications** named in some texts were filed by the inventors as individuals, not by an ASRP company; none is granted. List and status: [`metadata.yaml`](metadata.yaml) (`patents`).
 - **Related:** the public [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), where ASRP's studies and their status are registered.
 - **Security and privacy:** [SECURITY.md](SECURITY.md). No student personal data is published.
-- **Licence:** not chosen yet. TODO (owner): add a licence file.
+- **Licence:** Texts: CC BY 4.0, © their authors (attribution: author, title, link). Code and generated pages: CC BY 4.0, Advanced Scientific Research Projects LLC. Third-party material (listed in [NOTICE](NOTICE)) is not covered and belongs to its owners. Takedown requests: info@asrp.tech. Licence file: [LICENSE](LICENSE).
 
 ## Earlier version of this page
 
@@ -926,7 +927,7 @@ hand; the computed counts are above.
 
 **Предупреждения для читателя.** У каждого текста есть метка жанра; у {nn} из {c['texts']} текстов есть ещё ⚠
 предупреждение (здоровье, архивное предложение, названные организации, личное наблюдение, поправки редактора или
-гипотеза ASRP без данных). Они стоят в начале каждой русской карточки и на странице
+гипотеза ASRP без данных). Они стоят в начале карточки каждого текста, русской и английской, и на странице
 [предупреждения для читателя](guide/NOTICES.ru.md); тексты авторов не изменены.
 
 {passport('ru')}
@@ -980,7 +981,7 @@ hand; the computed counts are above.
 - **Патентные заявки**, упомянутые в некоторых текстах, подали изобретатели как физические лица, а не компания ASRP; ни один патент не выдан. Список и статус: [`metadata.yaml`](metadata.yaml) (`patents`).
 - **Смежное:** публичный [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), где зарегистрированы исследования ASRP и их статус.
 - **Безопасность и приватность:** [SECURITY.ru.md](SECURITY.ru.md). Персональные данные учеников не публикуются.
-- **Лицензия:** пока не выбрана. TODO (владелец): добавить файл лицензии.
+- **Лицензия:** Тексты: CC BY 4.0, © их авторы (указание авторства: автор, название, ссылка). Код и сгенерированные страницы: CC BY 4.0, Advanced Scientific Research Projects LLC. Материалы третьих лиц (перечислены в [NOTICE](NOTICE)) лицензией не покрываются и принадлежат их владельцам. Запросы на удаление: info@asrp.tech. Файл лицензии: [LICENSE](LICENSE).
 
 ## Прежняя версия страницы
 
@@ -1024,7 +1025,7 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 | [Knowledge corner in numbers](KNOWLEDGE.md) | counts of the corner in `knowledge/` and the generated views |
 | [Figures](FIGURES.md) | the three figures, their phone twins, their data and how they are checked |
 | [Phone check](PHONE_CHECK.md) | what to open on a real phone and what to look at; [phone-width audit](qa/mobile_audit.md) |
-| Russian cards ([`texts/`](texts/)) | a Russian card for each text; the English card is `documents/<folder>/README.md` |
+| Cards ([`texts/`](texts/)) | an English and a Russian card for each text, with its genre and ⚠ notices; the earlier card `documents/<folder>/README.md` is kept as it was |
 
 ## How this layer is kept
 
@@ -1054,7 +1055,7 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 | [Уголок знаний в цифрах](KNOWLEDGE.ru.md) | числа уголка в `knowledge/` и сгенерированные виды |
 | [Рисунки](FIGURES.ru.md) | три рисунка, их варианты для телефона, их данные и как они проверяются |
 | [Проверка на телефоне](PHONE_CHECK.ru.md) | что открыть на настоящем телефоне и на что смотреть; [отчёт о ширине телефона](qa/mobile_audit.md) |
-| Русские карточки ([`texts/`](texts/)) | русская карточка каждого текста; английская — `documents/<папка>/README.md` |
+| Карточки ([`texts/`](texts/)) | английская и русская карточка каждого текста, с жанром и ⚠ предупреждениями; прежняя карточка `documents/<папка>/README.md` сохранена как была |
 
 ## Как устроен этот слой
 
@@ -1114,7 +1115,8 @@ def build_catalog(lang, h):
                                                          warn(d, lang, '')]))
     if lang == "en":
         out.append("\n## What is in a text's folder\n\n"
-                   "- `README.md`: the card (English); the Russian card is in `guide/texts/<folder>.ru.md`.\n"
+                   "- `README.md`: the earlier card, kept as it was (no genre, no notices); the cards with the reading frame are "
+                   "`guide/texts/<folder>.md` and `guide/texts/<folder>.ru.md`.\n"
                    "- `content.ru.md`, `content.en.md`: the text itself, as published (not edited here).\n"
                    f"- `index.md`: one page with both languages ({c['with_index']} texts have it).\n"
                    "- `metadata.yaml`: the record from the school's site export (titles, dates, languages).\n"
@@ -1123,7 +1125,8 @@ def build_catalog(lang, h):
                    "`knowledge/documents/<folder>.yaml` and `knowledge/findings/<folder>.yaml`.")
     else:
         out.append("\n## Что лежит в папке текста\n\n"
-                   "- `README.md`: карточка (на английском); русская карточка — в `guide/texts/<папка>.ru.md`.\n"
+                   "- `README.md`: прежняя карточка, сохранена как была (без жанра и предупреждений); карточки с рамкой для "
+                   "читателя — `guide/texts/<папка>.md` и `guide/texts/<папка>.ru.md`.\n"
                    "- `content.ru.md`, `content.en.md`: сам текст в опубликованном виде (здесь не правится).\n"
                    f"- `index.md`: одна страница на двух языках (есть у {c['with_index']} "
                    f"{plural(c['with_index'], lang, ('текста', 'текстов', 'текстов'))}).\n"
@@ -1252,58 +1255,94 @@ def build_shelf_page(tp, lang, h):
     return "\n".join(out) + "\n"
 
 
-def build_card_ru(d, h):
-    lang = "ru"
+CARD = {
+    "en": {"src": "Source: the text folder's metadata.yaml, its knowledge record and guide/data/notices.yaml.",
+           "kn": "Knowledge record", "findings": "findings", "core": "core", "above": "none above",
+           "thesis": "**Thesis as recorded** (what the text says, not whether it is true):",
+           "blurb": "**Description from the school's site, as published** (the author's words, not checked by ASRP):",
+           "field": "| Field | Value |", "shelf": "Shelf", "genre": "Genre", "in_record": "in the knowledge record",
+           "flags": "Flags", "cms": "Type in the site export", "pub": "Published", "no_date": "no date given",
+           "langs": "Languages", "lang_names": {"both": "Russian and English", "ru": "Russian only", "en": "English only"},
+           "pics": "Pictures", "pics_v": "records: {r}, files in the hub: {l}, missing at the source: {m}",
+           "words": "Words in the text", "series": "Series", "part": "part", "origin": "Origin",
+           "direct": "added directly by the author, not from the school's site export",
+           "read": "Read", "read_ru": "Text in Russian", "read_en": "Text in English", "both": "Both versions on one page",
+           "files": "Files", "meta": "Record from the site export", "images": "Pictures",
+           "old": "Earlier card (kept as it was, without genre or notices)"},
+    "ru": {"src": "Источник: metadata.yaml папки текста, запись уголка знаний и guide/data/notices.yaml.",
+           "kn": "Запись уголка знаний", "findings": "находок", "core": "основных", "above": "ни одна не выше",
+           "thesis": "**Тезис, как он записан** (что говорит текст, а не верно ли это):",
+           "blurb": "**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла):",
+           "field": "| Поле | Значение |", "shelf": "Полка", "genre": "Жанр", "in_record": "в записи уголка знаний",
+           "flags": "Пометки", "cms": "Тип в выгрузке сайта", "pub": "Опубликован", "no_date": "дата не указана",
+           "langs": "Языки", "lang_names": {"both": "русский и английский", "ru": "только русский", "en": "только английский"},
+           "pics": "Изображения", "pics_v": "записей: {r}, файлов в хабе: {l}, утеряно в источнике: {m}",
+           "words": "Слов в тексте", "series": "Серия", "part": "часть", "origin": "Происхождение",
+           "direct": "добавлен автором напрямую, не из выгрузки сайта школы",
+           "read": "Читать", "read_ru": "Текст на русском", "read_en": "Текст на английском",
+           "both": "Обе версии на одной странице",
+           "files": "Файлы", "meta": "Запись из выгрузки сайта", "images": "Изображения",
+           "old": "Прежняя карточка (сохранена как была, без жанра и предупреждений)"},
+}
+
+
+def build_card(d, h, lang):
+    """guide/texts/<slug>.md (English) or <slug>.ru.md (Russian): the reading frame first (genre banner and notices
+    from guide/data/notices.yaml), then the facts. The author's text is not changed."""
     t = L[lang]
+    w = CARD[lang]
+    s = sfx(lang)
     core = [f for f in d.findings if f.get("tier") == "core"]
     top = max((f.get("evidence_level") for f in core), default=None)
     doc = f"../../documents/{d.slug}"
-    crumbs = (f"[{t['hub']}](../../README.ru.md) › [{t['by_year']}](../CATALOG.ru.md) › "
-              f"[{shelf_name(h, d.shelf, lang)}](../shelves/{d.shelf}.ru.md)")
-    nav = [f"> {crumbs} · [English]({doc}/README.md) | Русский", ">",
-           f"> **Запись уголка знаний:** [{d.slug}.yaml](../../knowledge/documents/{d.slug}.yaml) · "
-           f"[находок: {len(d.findings)}](../../knowledge/findings/{d.slug}.yaml), основных: {len(core)}"
-           + (f", ни одна не выше {top}" if top else "") + "."]
-    sn = series_nav_ru(d, h)
+    crumbs = (f"[{t['hub']}](../../README{s}.md) › [{t['by_year']}](../CATALOG{s}.md) › "
+              f"[{shelf_name(h, d.shelf, lang)}](../shelves/{d.shelf}{s}.md)")
+    sw = (f"English | [Русский]({d.slug}.ru.md)" if lang == "en" else f"[English]({d.slug}.md) | Русский")
+    nav = [f"> {crumbs} · {sw}", ">",
+           f"> **{w['kn']}:** [{d.slug}.yaml](../../knowledge/documents/{d.slug}.yaml) · "
+           f"[{w['findings']}: {len(d.findings)}](../../knowledge/findings/{d.slug}.yaml), {w['core']}: {len(core)}"
+           + (f", {w['above']} {top}" if top else "") + "."]
+    sn = series_nav(d, h, lang)
     if sn:
         nav += [">", sn]
-    thesis = (d.kn.get("thesis_ru") or "").strip()
+    thesis = (d.kn.get("thesis_" + lang) or "").strip()
     if thesis:
-        nav.append(f"> **Тезис, как он записан** (что говорит текст, а не верно ли это): {thesis}")
-    out = [f"<!-- {t['gen']} Источник: metadata.yaml папки текста, запись уголка знаний и guide/data/notices.yaml. -->\n",
-           f"# {d.title['ru']}\n",
+        nav.append(f"> {w['thesis']} {thesis}")
+    out = [f"<!-- {t['gen']} {w['src']} -->\n",
+           f"# {d.title[lang]}\n",
            # reading frame first: genre banner and notices (guide/data/notices.yaml); the author's text is not changed
            "\n".join(N.block(d.slug, lang, d.year)) + "\n",
            "\n".join(nav) + "\n"]
-    if d.desc["ru"]:
-        out.append(d.desc["ru"] + "\n")
-    rows = [("Полка", f"[{shelf_name(h, d.shelf, lang)}](../shelves/{d.shelf}.ru.md)"),
-            ("Жанр", N.genre_label(d.slug, lang) + (f" (в записи уголка знаний: {genre_name(d.genre, lang)})"
-                                                     if d.genre and genre_name(d.genre, lang).lower() != N.genre_label(d.slug, lang).lower() else "")),
-            ("Пометки", " · ".join(N.flag_labels(d.slug, lang)) or "—"),
-            ("Тип в выгрузке сайта", f"`{d.cms_type}`" if d.cms_type else "—"),
-            ("Опубликован", d.date or "дата не указана"),
-            ("Языки", {"рус и англ": "русский и английский", "только рус": "только русский",
-                       "только англ": "только английский"}[lang_label(d, lang)]),
-            ("Изображения", f"записей: {d.img_records}, файлов в хабе: {d.img_local}, "
-                            f"утеряно в источнике: {d.img_missing}"),
-            ("Слов в тексте", num(d.words, lang))]
+    if d.desc[lang]:
+        out.append(f"{w['blurb']} {d.desc[lang]}\n")
+    g = N.genre_label(d.slug, lang)
+    lk = "both" if len(d.langs) == 2 else d.langs[0]
+    rows = [(w["shelf"], f"[{shelf_name(h, d.shelf, lang)}](../shelves/{d.shelf}{s}.md)"),
+            (w["genre"], g + (f" ({w['in_record']}: {genre_name(d.genre, lang)})"
+                              if d.genre and genre_name(d.genre, lang).lower() != g.lower() else "")),
+            (w["flags"], " · ".join(N.flag_labels(d.slug, lang)) or "—"),
+            (w["cms"], f"`{d.cms_type}`" if d.cms_type else "—"),
+            (w["pub"], d.date or w["no_date"]),
+            (w["langs"], w["lang_names"][lk]),
+            (w["pics"], w["pics_v"].format(r=d.img_records, l=d.img_local, m=d.img_missing)),
+            (w["words"], num(d.words, lang))]
     if d.series[0] in h.series_names:
-        rows.insert(1, ("Серия", f"{h.series_names[d.series[0]]['ru']}" + (f", часть {d.series[1]}" if d.series[1] else "")))
+        rows.insert(1, (w["series"], f"{h.series_names[d.series[0]][lang]}"
+                                     + (f", {w['part']} {d.series[1]}" if d.series[1] else "")))
     if d.direct:
-        rows.append(("Происхождение", "добавлен автором напрямую, не из выгрузки сайта школы"))
-    out.append("| Поле | Значение |\n|---|---|")
+        rows.append((w["origin"], w["direct"]))
+    out.append(w["field"] + "\n|---|---|")
     out += [f"| {a} | {b} |" for a, b in rows]
-    out.append("\n## Читать\n")
-    if "ru" in d.langs:
-        out.append(f"- [Текст на русском]({doc}/content.ru.md)")
-    if "en" in d.langs:
-        out.append(f"- [Текст на английском]({doc}/content.en.md)")
+    out.append(f"\n## {w['read']}\n")
+    for l in (("en", "ru") if lang == "en" else ("ru", "en")):
+        if l in d.langs:
+            out.append(f"- [{w['read_' + l]}]({doc}/content.{l}.md)")
     if d.has_index:
-        out.append(f"- [Обе версии на одной странице]({doc}/index.md)")
-    out.append(f"\n## Файлы\n\n- [Запись из выгрузки сайта]({doc}/metadata.yaml)")
+        out.append(f"- [{w['both']}]({doc}/index.md)")
+    out.append(f"\n## {w['files']}\n\n- [{w['meta']}]({doc}/metadata.yaml)")
     if d.img_records:
-        out.append(f"- [Изображения]({doc}/images/)")
+        out.append(f"- [{w['images']}]({doc}/images/)")
+    out.append(f"- [{w['old']}]({doc}/README.md)")
     return "\n".join(out) + "\n"
 
 
@@ -1668,20 +1707,25 @@ FIG_ALT[("series-memoir", "ru")] = ("Серия воспоминаний: пар
                                     "языке нет.")
 
 
-def series_nav_ru(d, h):
-    """Prev/next line for the Russian card of a series member ('' when the text is in no published series)."""
+def series_nav(d, h, lang):
+    """Prev/next line for the card of a series member ('' when the text is in no published series)."""
     if not d.part:
         return ""
     sid, label, i = d.part
     sr = h.series_by_id[sid]
     rows = series_rows(sr, h)
-    bits = [f"**Серия:** [{sr['title_ru']}](../series/{sid}.ru.md), часть {label} из {len(rows)}"]
+    s = sfx(lang)
+    part = L[lang]["part"]
+    if lang == "en":
+        bits = [f"**Series:** [{sr['title_en']}](../series/{sid}.md), part {label} of {len(rows)}"]
+    else:
+        bits = [f"**Серия:** [{sr['title_ru']}](../series/{sid}.ru.md), часть {label} из {len(rows)}"]
     if i > 0:
         pl, pd = rows[i - 1]
-        bits.append(f"[← часть {pl}: {md_escape(pd.title['ru'])}]({pd.slug}.ru.md)")
+        bits.append(f"[← {part} {pl}: {md_escape(pd.title[lang])}]({pd.slug}{s}.md)")
     if i < len(rows) - 1:
         nl, nd = rows[i + 1]
-        bits.append(f"[часть {nl}: {md_escape(nd.title['ru'])} →]({nd.slug}.ru.md)")
+        bits.append(f"[{part} {nl}: {md_escape(nd.title[lang])} →]({nd.slug}{s}.md)")
     return "> " + " · ".join(bits)
 
 
@@ -1720,16 +1764,16 @@ def build_series_page(sr, lang, h):
     first_d = rows[0][1]
     if lang == "en":
         out.append(f"## Reading order\n\nStart with part {rows[0][0]}: {card_link(first_d, lang, '../../')}. "
-                   f"Each Russian card also has links to the previous and next part.\n")
+                   f"Each card also has links to the previous and next part.\n")
     else:
         out.append(f"## Порядок чтения\n\nНачало: часть {rows[0][0]}: {card_link(first_d, lang, '../../')}. "
-                   f"На каждой русской карточке есть ссылки на предыдущую и следующую части.\n")
+                   f"На каждой карточке есть ссылки на предыдущую и следующую части.\n")
     lg = notices_legend(lang, "../", [d for _, d in rows])
     if lg:
         out.append(lg)
     for i, (label, d) in enumerate(rows):
         card = (f"[Russian card](../texts/{d.slug}.ru.md)" if lang == "en"
-                else f"[английская карточка](../../documents/{d.slug}/README.md)")
+                else f"[английская карточка](../texts/{d.slug}.md)")
         out.append(globals()["card"](f"{t['part'].capitalize()} {label}: {card_link(d, lang, '../../')}",
                                      [d.date or "—", lang_label(d, lang),
                                       (f"{num(d.words, lang)} words" if lang == "en" else f"слов: {num(d.words, lang)}"),
@@ -1788,8 +1832,8 @@ def build_notices(lang, h):
     fcount = collections.Counter(f for d in docs for f in N.entry(d.slug)["flags"])
     if lang == "en":
         out.append(f"# {ttl}\n\nEvery text has one genre and, where needed, reading notices. {len(with_n)} of the "
-                   f"{len(docs)} texts carry at least one notice. They are shown at the top of each Russian card "
-                   f"([`texts/`](texts/)) and as ⚠ on the [catalog](CATALOG.md), shelf and series rows. The authors' "
+                   f"{len(docs)} texts carry at least one notice. They are shown at the top of each card, English and "
+                   f"Russian ([`texts/`](texts/)), and as ⚠ on the [catalog](CATALOG.md), shelf and series rows. The authors' "
                    f"texts are kept as published and are not changed; this frame lives only in the generated pages. "
                    f"Set in [`data/notices.yaml`](data/notices.yaml).\n")
         h_genre, h_note, h_flag, h_text = "Genres", "Notices", "Flags", "By text"
@@ -1797,7 +1841,7 @@ def build_notices(lang, h):
     else:
         out.append(f"# {ttl}\n\nУ каждого текста один жанр и, где нужно, предупреждения для читателя. У {len(with_n)} "
                    f"из {len(docs)} {plural(len(docs), lang)} есть хотя бы одно предупреждение. Они стоят в начале "
-                   f"каждой русской карточки ([`texts/`](texts/)) и знаком ⚠ в строках [каталога](CATALOG.ru.md), "
+                   f"каждой карточки, русской и английской ([`texts/`](texts/)), и знаком ⚠ в строках [каталога](CATALOG.ru.md), "
                    f"полок и серий. Тексты авторов сохранены в опубликованном виде и не изменены; эта рамка есть "
                    f"только в сгенерированных страницах. Задаётся в [`data/notices.yaml`](data/notices.yaml).\n")
         h_genre, h_note, h_flag, h_text = "Жанры", "Предупреждения", "Пометки", "По текстам"
@@ -1865,7 +1909,8 @@ def outputs():
     for name, svg in HERO.icons().items():
         out[f"{ICON_DIR}/{name}.svg"] = svg
     for d in h.docs:
-        out[f"guide/texts/{d.slug}.ru.md"] = build_card_ru(d, h)
+        out[f"guide/texts/{d.slug}.md"] = build_card(d, h, "en")
+        out[f"guide/texts/{d.slug}.ru.md"] = build_card(d, h, "ru")
     for rel in [r for r in out if r.endswith(".md")]:
         # phone layout: <picture> with the portrait twin and a folded figure description (tools/showcase/mobile_pictures.py)
         out[rel] = M.for_phone(out[rel], ROOT / rel, out)

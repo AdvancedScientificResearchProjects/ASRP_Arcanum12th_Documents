@@ -17,9 +17,11 @@
       "publisher": {
         "@id": "https://ror.org/03v7hjb52"
       },
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/README.md",
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/guide/texts/understanding-the-i-c-bus-principles-wiring-and-communication-basics.md",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
       "alternativeHeadline": "Понимание шины I²C: принципы, подключение и основы обмена данными",
       "description": "An introductory lesson on the I²C (Inter-Integrated Circuit) bus: explaining its two-wire protocol (SDA and SCL), master-slave architecture, role of pull-up resistors, and key performance parameters like speed, addressing, and bus limitations.",
+      "disambiguatingDescription": "Technical article: Engineering content; check versions and dates. Editor's note: The author's text is kept unchanged. A fact-check found these errors: The bus is written I²C or IIC, not \"ITC\".",
       "datePublished": "2025-08-10",
       "genre": "technical"
     },

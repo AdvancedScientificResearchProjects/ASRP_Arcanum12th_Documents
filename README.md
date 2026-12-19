@@ -24,8 +24,8 @@ and how strong the claim is (levels `E0` to `E4`; no core finding here is above 
 
 **Reading notices.** Every text carries a genre label; 32 of the 68 texts also carry a ⚠ notice (health,
 archived offer, named organisations, personal observation, editor's corrections, or an ASRP hypothesis with no data).
-They stand at the top of each Russian card and on the [reading notices](guide/NOTICES.md) page; the authors' texts are
-not changed.
+They stand at the top of each text's card, English and Russian, and on the [reading notices](guide/NOTICES.md) page;
+the authors' texts are not changed.
 
 <!-- asrp.memory:passport -->
 > **Passport:** `arcanum12th-documents` · status `active` · classification `PUBLIC` · machine-readable: [`metadata.yaml`](metadata.yaml)
@@ -113,7 +113,7 @@ Evidence levels E0 to E4 of the 618 core findings, per shelf. Bars share one sca
 - **Patent applications** named in some texts were filed by the inventors as individuals, not by an ASRP company; none is granted. List and status: [`metadata.yaml`](metadata.yaml) (`patents`).
 - **Related:** the public [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), where ASRP's studies and their status are registered.
 - **Security and privacy:** [SECURITY.md](SECURITY.md). No student personal data is published.
-- **Licence:** not chosen yet. TODO (owner): add a licence file.
+- **Licence:** Texts: CC BY 4.0, © their authors (attribution: author, title, link). Code and generated pages: CC BY 4.0, Advanced Scientific Research Projects LLC. Third-party material (listed in [NOTICE](NOTICE)) is not covered and belongs to its owners. Takedown requests: info@asrp.tech. Licence file: [LICENSE](LICENSE).
 
 ## Earlier version of this page
 

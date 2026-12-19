@@ -33,10 +33,8 @@ repository_standard:
     tests: python3 tools/showcase/verify_no_loss.py; python3 -m unittest discover -s tests/showcase -t .
     knowledge_corner: python3 ../asrp.memory/tools/check_knowledge.py .
   open_gaps:
-    - id: licence
-      note: no LICENSE file; texts are free public material with rights kept by their authors (license_note). Owner decision.
-    - id: visibility
-      note: metadata.yaml visibility_intended public vs passport classification INTERNAL; GitHub visibility PRIVATE. Owner decision.
+    - id: refs-pull
+      note: main holds only the published texts; older pull-request refs on GitHub still hold an earlier export. Removal by GitHub Support is requested.
     - id: ci
       note: checks run locally; no CI workflow in this repository yet.
 project_agent_profile:

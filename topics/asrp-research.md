@@ -1,5 +1,7 @@
 # ASRP Research & Biomedicine
 
+> **Reading frame:** hypotheses and reviews by ASRP authors, with no data: none of these texts is a study result, peer-reviewed, clinically validated or a treatment. Genre and reading notices of each text: [shelf page](../guide/shelves/asrp-research.md).
+
 ASRP-oriented research articles touching biomedicine, biological systems, crystals, neurointerfaces, and time-based hypotheses.
 
 Articles in this topic: 4.

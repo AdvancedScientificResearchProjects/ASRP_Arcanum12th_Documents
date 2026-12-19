@@ -8,17 +8,17 @@ Production telephony and voice AI agents on telephone lines (the series "Product
 
 4 texts: 4 in Russian and English, 0 Russian only, 0 English only. The knowledge corner keeps 42 core findings for them (E0 16, E1 26; [what the levels mean](../../knowledge/views/README.md)).
 
-⚠ marks a text with a reading notice (health, archived offer, named organisations, editor's note, no data); the notices are on the Russian card and on [reading notices](../NOTICES.md).
+⚠ marks a text with a reading notice (health, archived offer, named organisations, editor's note, no data); the notices are on the text's card and on [reading notices](../NOTICES.md).
 
 
 ## Series: Production Telephony Systems · 4 texts
 
 Reading order, language of each part and links: [Production Telephony Systems](../series/production-telephony-systems.md).
 
-- **Part 1: [Voice AI systems based on Jambonz: from telephony to human-machine dialogue](../../documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/README.md)**<br>2025-10-21 · RU and EN · ⚠ [editor's note](../NOTICES.md#voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue)
-- **Part 2: [How a Call Works in Programmable Telephony: Inbound, Outbound, Leg A, and Leg B](../../documents/anatomy-of-a-phone-call/README.md)**<br>— · RU and EN · pictures kept 1 of 1
-- **Part 3: [Why Production Telephony Breaks Not on the API, But on State Reconciliation](../../documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/README.md)**<br>— · RU and EN · pictures kept 1 of 1
-- **Part 4: [The Voice AI Agent That Doesn't Own the Phone Call: Four Channels, Honest Constraints, and an Agent That Calls Itself](../../documents/the-voice-ai-agent-that-doesnt-own-the-call/README.md)**<br>— · RU and EN · pictures kept 1 of 1
+- **Part 1: [Voice AI systems based on Jambonz: from telephony to human-machine dialogue](../../guide/texts/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue.md)**<br>2025-10-21 · RU and EN · ⚠ [editor's note](../NOTICES.md#voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue)
+- **Part 2: [How a Call Works in Programmable Telephony: Inbound, Outbound, Leg A, and Leg B](../../guide/texts/anatomy-of-a-phone-call.md)**<br>— · RU and EN · pictures kept 1 of 1
+- **Part 3: [Why Production Telephony Breaks Not on the API, But on State Reconciliation](../../guide/texts/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation.md)**<br>— · RU and EN · pictures kept 1 of 1
+- **Part 4: [The Voice AI Agent That Doesn't Own the Phone Call: Four Channels, Honest Constraints, and an Agent That Calls Itself](../../guide/texts/the-voice-ai-agent-that-doesnt-own-the-call.md)**<br>— · RU and EN · pictures kept 1 of 1
 
 ## What the corpus-level claims say about this shelf
 

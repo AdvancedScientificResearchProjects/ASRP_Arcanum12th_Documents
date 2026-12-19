@@ -1,6 +1,6 @@
 # Knowledge views visibility (ADR-0006 D13). Read by tools/build_knowledge_views.py.
-# false: the hub is private (GitHub visibility PRIVATE on 2026-12-12) — views show every link with its note.
+# false: the hub is private — views show every link with its note.
 # true:  the hub is public — links to research corners not listed in public_corners show only the corner and id.
-# Changing this is the owner's call (metadata.yaml has visibility_intended: public, the passport says INTERNAL).
-hub_public: false
+# Set to true on 2026-12-19: the owner decided to publish the hub (metadata.yaml data_classification: PUBLIC).
+hub_public: true
 public_corners: []

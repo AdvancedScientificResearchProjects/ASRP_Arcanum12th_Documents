@@ -33,4 +33,5 @@ raw_content_records:
 notes:
   - "The source metadata provides only a Russian title and description, although both English and Russian content records are present."
   - "The Russian Markdown body is stored under languageId 1 and the English HTML body is stored under languageId 2 in the source export; repository filenames use detected content language."
+license: CC-BY-4.0
 license_note: "Free public material from the source export. Copyright belongs to the original authors or right holders."

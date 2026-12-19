@@ -4,7 +4,7 @@
 
 > **Техническая статья, 2025.** Инженерный текст; сверяйте версии и даты.
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Электроника и операционные системы](../shelves/electronics-and-systems.ru.md) · [English](../../documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Электроника и операционные системы](../shelves/electronics-and-systems.ru.md) · [English](tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.md) | Русский
 >
 > **Запись уголка знаний:** [tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.yaml](../../knowledge/documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.yaml) · [находок: 44](../../knowledge/findings/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.yaml), основных: 9, ни одна не выше E1.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): TRON — японская открытая архитектура ОС реального времени, начатая в 1984 году под руководством Кена Сакамуры, — проектировалась для встраиваемых и «вездесущих» вычислений задолго до IoT, победила локально и до сих пор используется во встраиваемых устройствах и космических миссиях, но не стала мировым стандартом для ПК и серверов.
@@ -28,3 +28,4 @@
 ## Файлы
 
 - [Запись из выгрузки сайта](../../documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/metadata.yaml)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/README.md)

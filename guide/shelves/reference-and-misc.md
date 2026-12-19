@@ -8,13 +8,13 @@ Texts that fit none of the other shelves.
 
 2 texts: 1 in Russian and English, 1 Russian only, 0 English only. The knowledge corner keeps 16 core findings for them (E0 13, E1 3; [what the levels mean](../../knowledge/views/README.md)).
 
-⚠ marks a text with a reading notice (health, archived offer, named organisations, editor's note, no data); the notices are on the Russian card and on [reading notices](../NOTICES.md).
+⚠ marks a text with a reading notice (health, archived offer, named organisations, editor's note, no data); the notices are on the text's card and on [reading notices](../NOTICES.md).
 
 
 ## Texts · 2
 
-- **[You Have the Right](../../documents/you-have-the-right/README.md)**<br>2020-11-03 · Russian only · notice or service offer · ⚠ [archived offer · named organisations](../NOTICES.md#you-have-the-right)
-- **[“I See You” is an ancient greeting among one of the African peoples, namely the Zulus.](../../documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/README.md)**<br>2020-12-03 · RU and EN · teaching article · ⚠ [archived offer · editor's note](../NOTICES.md#i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus)
+- **[You Have the Right](../../guide/texts/you-have-the-right.md)**<br>2020-11-03 · Russian only · notice or service offer · ⚠ [archived offer · named organisations](../NOTICES.md#you-have-the-right)
+- **[“I See You” is an ancient greeting among one of the African peoples, namely the Zulus.](../../guide/texts/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus.md)**<br>2020-12-03 · RU and EN · teaching article · ⚠ [archived offer · editor's note](../NOTICES.md#i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus)
 
 ## What the corpus-level claims say about this shelf
 

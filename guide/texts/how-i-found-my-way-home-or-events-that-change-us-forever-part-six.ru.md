@@ -4,14 +4,14 @@
 
 > **Воспоминания, 2021.** Личный рассказ; события и эффекты описаны со слов автора.
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Воспоминания и размышления](../shelves/memoir-and-reflections.ru.md) · [English](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Воспоминания и размышления](../shelves/memoir-and-reflections.ru.md) · [English](how-i-found-my-way-home-or-events-that-change-us-forever-part-six.md) | Русский
 >
 > **Запись уголка знаний:** [how-i-found-my-way-home-or-events-that-change-us-forever-part-six.yaml](../../knowledge/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six.yaml) · [находок: 30](../../knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-six.yaml), основных: 8, ни одна не выше E1.
 >
 > **Серия:** [Как я нашёл дорогу домой](../series/how-i-found-my-way-home.ru.md), часть 6 из 11 · [← часть 5: Как я нашел дорогу домой или события, которые меняют нас навсегда—часть пятая](how-i-found-my-way-home-or-events-that-change-us-forever-part-five.ru.md) · [часть 7: Как я нашел дорогу домой или события, которые меняют нас навсегда—часть седьмая →](how-i-found-my-way-home-or-events-that-change-us-forever-part-seven.ru.md)
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Зона 51 выросла из рудника и аэродрома в испытательную площадку ЦРУ для У-2, А-12 и самолётов-невидимок, чья секретность питала слухи о НЛО; до телеинтервью Боба Лазара в 1989 году никто не связывал её с внеземными или древними высокоразвитыми цивилизациями. Глава останавливается на этом повороте.
 
-Несмотря на секретную деятельность в Зоне-51, долгое время никто и подумать не мог, что она может быть как-то связана с НЛО.
+**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла): Несмотря на секретную деятельность в Зоне-51, долгое время никто и подумать не мог, что она может быть как-то связана с НЛО.
 
 | Поле | Значение |
 |---|---|
@@ -35,3 +35,4 @@
 
 - [Запись из выгрузки сайта](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/metadata.yaml)
 - [Изображения](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/images/)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/README.md)

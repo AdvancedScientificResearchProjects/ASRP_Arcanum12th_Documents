@@ -15,7 +15,7 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 | [Knowledge corner in numbers](KNOWLEDGE.md) | counts of the corner in `knowledge/` and the generated views |
 | [Figures](FIGURES.md) | the three figures, their phone twins, their data and how they are checked |
 | [Phone check](PHONE_CHECK.md) | what to open on a real phone and what to look at; [phone-width audit](qa/mobile_audit.md) |
-| Russian cards ([`texts/`](texts/)) | a Russian card for each text; the English card is `documents/<folder>/README.md` |
+| Cards ([`texts/`](texts/)) | an English and a Russian card for each text, with its genre and ⚠ notices; the earlier card `documents/<folder>/README.md` is kept as it was |
 
 ## How this layer is kept
 

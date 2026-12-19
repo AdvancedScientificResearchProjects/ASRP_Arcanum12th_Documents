@@ -4,12 +4,12 @@
 
 > **Учение, 2020.** Излагает учение школы как учение; данных нет.
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Магия, артефакты и эзотерические системы](../shelves/magic-and-artifacts.ru.md) · [English](../../documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Магия, артефакты и эзотерические системы](../shelves/magic-and-artifacts.ru.md) · [English](why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird.md) | Русский
 >
 > **Запись уголка знаний:** [why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird.yaml](../../knowledge/documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird.yaml) · [находок: 34](../../knowledge/findings/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird.yaml), основных: 11, ни одна не выше E1.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Люди от рождения различаются строением мозга настолько сильно (по пересказу — до сорока раз у Савельева), что статья считает их разными видами, или «Кастами»; отсюда и из идей Магии о Точке Сборки, Осквернении и Биении частот она заключает, что отношения между Кастами не могут быть равными и здоровыми, а Маги видят структуры напрямую без приборов.
 
-Узнайте, зачем орлу может понадобиться бинокль и как официальная наука объясняет этот вызывающий вопрос.
+**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла): Узнайте, зачем орлу может понадобиться бинокль и как официальная наука объясняет этот вызывающий вопрос.
 
 | Поле | Значение |
 |---|---|
@@ -32,3 +32,4 @@
 
 - [Запись из выгрузки сайта](../../documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/metadata.yaml)
 - [Изображения](../../documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/images/)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/README.md)

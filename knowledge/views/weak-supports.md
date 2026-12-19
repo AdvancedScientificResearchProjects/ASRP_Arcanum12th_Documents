@@ -11,22 +11,22 @@ A text record names the findings its thesis rests on (`rests_on`). Those support
 - Theses resting on a rejected (`open`) or missing record: 0.
 - Theses whose every support is `E0` (claimed only, no document shows data): 16 of 68. For a teaching or an opinion this is expected; it means the thesis is the text's own word and nothing more. `stated` supports rest on a retelling, not on the text's own words.
 
-- ["I See You" is an ancient greeting among one of the African peoples, namely the Zulus.](../../documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/README.md) — supports: 12 · all E0: yes · of them stated (retelling): 7
-- [The Society of 'Magi' — a fragment of the 'Artifacts' course](../../documents/the-society-of-magi-a-fragment-of-the-artifacts-course/README.md) — supports: 7 · all E0: yes · of them stated (retelling): 7
-- [RS Latch Explained: How the Simplest Memory Element Works](../../documents/rs-latch-explained-how-the-simplest-memory-element-works/README.md) — supports: 5 · all E0: yes · of them stated (retelling): 5
-- [The Path to the Spirit or the Warrior's Way](../../documents/the-path-to-the-spirit-or-the-warrior-s-way/README.md) — supports: 10 · all E0: yes · of them stated (retelling): 4
-- [The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis. Part II](../../documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/README.md) — supports: 10 · all E0: yes · of them stated (retelling): 4
-- [Time as Medicine: Prospective ASRP Research in Biomedicine](../../documents/time-as-medicine-prospective-asrp-research-in-biomedicine/README.md) — supports: 10 · all E0: yes · of them stated (retelling): 4
-- [Totem or 'Magical Animal of Power'](../../documents/totem-or-magical-animal-of-power/README.md) — supports: 10 · all E0: yes · of them stated (retelling): 4
-- ["For the Chosen Ones" or does "Magic" really exist — Part One](../../documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/README.md) — supports: 12 · all E0: yes · of them stated (retelling): 2
-- [How to become a successful person or what am I doing wrong](../../documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/README.md) — supports: 8 · all E0: yes · of them stated (retelling): 2
-- [Know Your "Caste"](../../documents/know-your-caste/README.md) — supports: 7 · all E0: yes · of them stated (retelling): 2
-- ["For the chosen ones" or does "Magic" really exist — part two](../../documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/README.md) — supports: 9 · all E0: yes · of them stated (retelling): 1
-- [Liberate Yourself](../../documents/liberate-yourself/README.md) — supports: 5 · all E0: yes · of them stated (retelling): 1
-- [Philosophy and the secret meaning - 'Donation'](../../documents/philosophy-and-the-secret-meaning-donation/README.md) — supports: 9 · all E0: yes · of them stated (retelling): 1
-- [Electronics and Microelectronics](../../documents/electronics-and-microelectronics/README.md) — supports: 9 · all E0: yes · of them stated (retelling): 0
-- [Market of Magical forms, objects, and technologies (Closed Market of Artifacts — fragment of the course "Artifacts")](../../documents/market-of-magical-forms-objects-and-technologies/README.md) — supports: 11 · all E0: yes · of them stated (retelling): 0
-- [The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis. Part I](../../documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/README.md) — supports: 7 · all E0: yes · of them stated (retelling): 0
+- ["I See You" is an ancient greeting among one of the African peoples, namely the Zulus.](../../guide/texts/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus.md) — supports: 12 · all E0: yes · of them stated (retelling): 7
+- [The Society of 'Magi' — a fragment of the 'Artifacts' course](../../guide/texts/the-society-of-magi-a-fragment-of-the-artifacts-course.md) — supports: 7 · all E0: yes · of them stated (retelling): 7
+- [RS Latch Explained: How the Simplest Memory Element Works](../../guide/texts/rs-latch-explained-how-the-simplest-memory-element-works.md) — supports: 5 · all E0: yes · of them stated (retelling): 5
+- [The Path to the Spirit or the Warrior's Way](../../guide/texts/the-path-to-the-spirit-or-the-warrior-s-way.md) — supports: 10 · all E0: yes · of them stated (retelling): 4
+- [The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis. Part II](../../guide/texts/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2.md) — supports: 10 · all E0: yes · of them stated (retelling): 4
+- [Time as Medicine: Prospective ASRP Research in Biomedicine](../../guide/texts/time-as-medicine-prospective-asrp-research-in-biomedicine.md) — supports: 10 · all E0: yes · of them stated (retelling): 4
+- [Totem or 'Magical Animal of Power'](../../guide/texts/totem-or-magical-animal-of-power.md) — supports: 10 · all E0: yes · of them stated (retelling): 4
+- ["For the Chosen Ones" or does "Magic" really exist — Part One](../../guide/texts/for-the-chosen-ones-or-does-magic-really-exist-part-one.md) — supports: 12 · all E0: yes · of them stated (retelling): 2
+- [How to become a successful person or what am I doing wrong](../../guide/texts/how-to-become-a-successful-person-or-what-am-i-doing-wrong.md) — supports: 8 · all E0: yes · of them stated (retelling): 2
+- [Know Your "Caste"](../../guide/texts/know-your-caste.md) — supports: 7 · all E0: yes · of them stated (retelling): 2
+- ["For the chosen ones" or does "Magic" really exist — part two](../../guide/texts/for-the-chosen-ones-or-does-magic-really-exist-part-two.md) — supports: 9 · all E0: yes · of them stated (retelling): 1
+- [Liberate Yourself](../../guide/texts/liberate-yourself.md) — supports: 5 · all E0: yes · of them stated (retelling): 1
+- [Philosophy and the secret meaning - 'Donation'](../../guide/texts/philosophy-and-the-secret-meaning-donation.md) — supports: 9 · all E0: yes · of them stated (retelling): 1
+- [Electronics and Microelectronics](../../guide/texts/electronics-and-microelectronics.md) — supports: 9 · all E0: yes · of them stated (retelling): 0
+- [Market of Magical forms, objects, and technologies (Closed Market of Artifacts — fragment of the course "Artifacts")](../../guide/texts/market-of-magical-forms-objects-and-technologies.md) — supports: 11 · all E0: yes · of them stated (retelling): 0
+- [The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis. Part I](../../guide/texts/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p.md) — supports: 7 · all E0: yes · of them stated (retelling): 0
 
 ## Open claims about the corpus · 28
 

@@ -4,12 +4,12 @@
 
 > **Техническая статья, 2025.** Инженерный текст; сверяйте версии и даты.
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Электроника и операционные системы](../shelves/electronics-and-systems.ru.md) · [English](../../documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Электроника и операционные системы](../shelves/electronics-and-systems.ru.md) · [English](bits-and-bytes-demystified-understanding-how-digital-information-forms.md) | Русский
 >
 > **Запись уголка знаний:** [bits-and-bytes-demystified-understanding-how-digital-information-forms.yaml](../../knowledge/documents/bits-and-bytes-demystified-understanding-how-digital-information-forms.yaml) · [находок: 10](../../knowledge/findings/bits-and-bytes-demystified-understanding-how-digital-information-forms.yaml), основных: 6, ни одна не выше E1.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Вся цифровая информация строится из битов (0 или 1); больше битов — больше значений (удвоение с каждым битом), восемь битов образуют байт (от 0 до 255), а кодировки вроде ASCII и UTF-8 превращают последовательности байтов в текст.
 
-Вводный урок о том, как биты — минимальные цифровые единицы — объединяются, чтобы создавать значимую информацию. Узнайте, как отдельные биты (0 или 1) образуют числа при объединении, как байты (группы из восьми бит) расширяют диапазон данных до 255, и как кодировки, такие как ASCII и UTF-8, превращают последовательности байтов в читаемый текст.
+**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла): Вводный урок о том, как биты — минимальные цифровые единицы — объединяются, чтобы создавать значимую информацию. Узнайте, как отдельные биты (0 или 1) образуют числа при объединении, как байты (группы из восьми бит) расширяют диапазон данных до 255, и как кодировки, такие как ASCII и UTF-8, превращают последовательности байтов в читаемый текст.
 
 | Поле | Значение |
 |---|---|
@@ -30,3 +30,4 @@
 ## Файлы
 
 - [Запись из выгрузки сайта](../../documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/metadata.yaml)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/README.md)

@@ -4,12 +4,12 @@
 
 > **Техническая статья, без даты.** Инженерный текст; сверяйте версии и даты.
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [ИИ и программная инженерия](../shelves/ai-and-software.ru.md) · [English](../../documents/google-adk-and-startup-technical-guide-ai-agents/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [ИИ и программная инженерия](../shelves/ai-and-software.ru.md) · [English](google-adk-and-startup-technical-guide-ai-agents.md) | Русский
 >
 > **Запись уголка знаний:** [google-adk-and-startup-technical-guide-ai-agents.yaml](../../knowledge/documents/google-adk-and-startup-technical-guide-ai-agents.yaml) · [находок: 47](../../knowledge/findings/google-adk-and-startup-technical-guide-ai-agents.yaml), основных: 7, ни одна не выше E1.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Прочитав 64-страничное «Startup Technical Guide: AI Agents» Google Cloud, автор выводит пять идей: агенты — новая парадигма, а не чат-боты; одной LLM недостаточно без инфраструктуры; для борьбы с галлюцинациями нужно заземление (RAG); AgentOps требует систематических тестов и мониторинга; безопасность обязательна. Итог: путь от прототипа к продакшену — это дисциплинированная инженерия.
 
-Архитектура агента: ADK, MCP, Vertex и A2A в единой экосистеме
+**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла): Архитектура агента: ADK, MCP, Vertex и A2A в единой экосистеме
 
 | Поле | Значение |
 |---|---|
@@ -32,3 +32,4 @@
 
 - [Запись из выгрузки сайта](../../documents/google-adk-and-startup-technical-guide-ai-agents/metadata.yaml)
 - [Изображения](../../documents/google-adk-and-startup-technical-guide-ai-agents/images/)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/google-adk-and-startup-technical-guide-ai-agents/README.md)

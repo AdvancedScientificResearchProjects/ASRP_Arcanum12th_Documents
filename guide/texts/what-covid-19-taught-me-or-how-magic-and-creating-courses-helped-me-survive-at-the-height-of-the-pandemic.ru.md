@@ -10,12 +10,12 @@
 >
 > ⚠ **Архивное предложение.** Цены, платные услуги, объявления о курсах и просьбы о пожертвованиях в этом тексте сохранены в опубликованном виде, как архив. Advanced Scientific Research Projects LLC их не предлагает; здесь ничего не продаётся.
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Воспоминания и размышления](../shelves/memoir-and-reflections.ru.md) · [English](../../documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Воспоминания и размышления](../shelves/memoir-and-reflections.ru.md) · [English](what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic.md) | Русский
 >
 > **Запись уголка знаний:** [what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic.yaml](../../knowledge/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic.yaml) · [находок: 48](../../knowledge/findings/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic.yaml), основных: 8, ни одна не выше E1.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): В мемуаре о пандемии автор говорит, что его практики Магии (пятнадцатый канал «Гения Земли», кристаллический артефакт Даат) и учение «Системы» о живой планете помогли ему пройти два заражения Covid-19, предлагает адреналин-адренохромно-эпифизарное объяснение перезапуска иммунитета и говорит, что опыт изменил содержание двух его курсов.
 
-Узнайте, как уникальные навыки в области магии и создания курсов помогли преодолеть вызовы пандемии.
+**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла): Узнайте, как уникальные навыки в области магии и создания курсов помогли преодолеть вызовы пандемии.
 
 | Поле | Значение |
 |---|---|
@@ -38,3 +38,4 @@
 
 - [Запись из выгрузки сайта](../../documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml)
 - [Изображения](../../documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/images/)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/README.md)
