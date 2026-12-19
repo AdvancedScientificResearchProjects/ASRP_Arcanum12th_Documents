@@ -8,16 +8,18 @@
 
 7 текстов: на русском и английском — 1, только на русском — 6, только на английском — 0. Уголок знаний хранит по ним основных находок: 51 (E0 25, E1 26; [что значат уровни](../../knowledge/views/README.ru.md)).
 
+⚠ — у текста есть предупреждение для читателя (здоровье, архивное предложение, названные организации, примечание редактора, без данных); они на русской карточке и на странице [предупреждения для читателя](../NOTICES.ru.md).
+
 
 ## Тексты · 7
 
-- **[Биты и байты: понимание формирования цифровой информации](../../guide/texts/bits-and-bytes-demystified-understanding-how-digital-information-forms.ru.md)**<br>2025-08-10 · только рус · объяснение
-- **[Протоколы связи: язык электронных устройств](../../guide/texts/communication-protocols-the-language-of-electronic-devices.ru.md)**<br>2025-08-10 · только рус · объяснение
-- **[RS-триггер: как работает простейший элемент памяти](../../guide/texts/rs-latch-explained-how-the-simplest-memory-element-works.ru.md)**<br>2025-08-10 · только рус · объяснение
-- **[Понимание шины I²C: принципы, подключение и основы обмена данными](../../guide/texts/understanding-the-i-c-bus-principles-wiring-and-communication-basics.ru.md)**<br>2025-08-10 · только рус · фрагмент курса
-- **[Профилирование систем автоматического пилотирования на QNX с помощью Intel SEAPI: QNX невероятное настоящее или блестящее будущее](../../guide/texts/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future.ru.md)**<br>2025-09-24 · рус и англ · объяснение
-- **[TRON - Япония, 1980‑е: рождение ОС, опередившей своё время](../../guide/texts/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.ru.md)**<br>2025-12-15 · только рус · объяснение
-- **[Электроника и Микроэлектроника](../../guide/texts/electronics-and-microelectronics.ru.md)**<br>— · только рус · справка
+- **[Биты и байты: понимание формирования цифровой информации](../../guide/texts/bits-and-bytes-demystified-understanding-how-digital-information-forms.ru.md)**<br>2025-08-10 · только рус · техническая статья
+- **[Протоколы связи: язык электронных устройств](../../guide/texts/communication-protocols-the-language-of-electronic-devices.ru.md)**<br>2025-08-10 · только рус · техническая статья
+- **[RS-триггер: как работает простейший элемент памяти](../../guide/texts/rs-latch-explained-how-the-simplest-memory-element-works.ru.md)**<br>2025-08-10 · только рус · техническая статья
+- **[Понимание шины I²C: принципы, подключение и основы обмена данными](../../guide/texts/understanding-the-i-c-bus-principles-wiring-and-communication-basics.ru.md)**<br>2025-08-10 · только рус · техническая статья · ⚠ [примечание редактора](../NOTICES.ru.md#understanding-the-i-c-bus-principles-wiring-and-communication-basics)
+- **[Профилирование систем автоматического пилотирования на QNX с помощью Intel SEAPI: QNX невероятное настоящее или блестящее будущее](../../guide/texts/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future.ru.md)**<br>2025-09-24 · рус и англ · техническая статья · ⚠ [примечание редактора](../NOTICES.ru.md#profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future)
+- **[TRON - Япония, 1980‑е: рождение ОС, опередившей своё время](../../guide/texts/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.ru.md)**<br>2025-12-15 · только рус · техническая статья
+- **[Электроника и Микроэлектроника](../../guide/texts/electronics-and-microelectronics.ru.md)**<br>— · только рус · техническая статья
 
 ## Что говорят утверждения о корпусе про эту полку
 

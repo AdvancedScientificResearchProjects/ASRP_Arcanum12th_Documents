@@ -8,31 +8,33 @@
 
 17 текстов: на русском и английском — 10, только на русском — 7, только на английском — 0. Уголок знаний хранит по ним основных находок: 171 (E0 144, E1 27; [что значат уровни](../../knowledge/views/README.ru.md)).
 
+⚠ — у текста есть предупреждение для читателя (здоровье, архивное предложение, названные организации, примечание редактора, без данных); они на русской карточке и на странице [предупреждения для читателя](../NOTICES.ru.md).
+
 
 ## Серия: Магические технологии · 2 текста
 
-- **Часть —: [Как позвонить на “Тот свет”, или о феномене электронного голоса](../../guide/texts/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice.ru.md)**<br>2020-11-03 · рус и англ
+- **Часть —: [Как позвонить на “Тот свет”, или о феномене электронного голоса](../../guide/texts/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice.ru.md)**<br>2020-11-03 · рус и англ · ⚠ [примечание редактора](../NOTICES.ru.md#how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice)
 - **Часть 1: [Магические технологии—часть первая](../../guide/texts/magical-technologies-part-one.ru.md)**<br>2021-09-16 · только рус
 
 ## Серия: Для избранных · 2 текста
 
 - **Часть 1: [“Для избранных” или существует ли “Магия” на самом деле — часть первая](../../guide/texts/for-the-chosen-ones-or-does-magic-really-exist-part-one.ru.md)**<br>2020-12-20 · только рус
-- **Часть 2: [“Для избранных” или существует ли “Магия” на самом деле — часть вторая](../../guide/texts/for-the-chosen-ones-or-does-magic-really-exist-part-two.ru.md)**<br>2020-12-25 · только рус · изображений в хабе 6 из 6
+- **Часть 2: [“Для избранных” или существует ли “Магия” на самом деле — часть вторая](../../guide/texts/for-the-chosen-ones-or-does-magic-really-exist-part-two.ru.md)**<br>2020-12-25 · только рус · изображений в хабе 6 из 6 · ⚠ [архивное предложение](../NOTICES.ru.md#for-the-chosen-ones-or-does-magic-really-exist-part-two)
 
 ## Остальные тексты полки · 13
 
-- **[Сила притяжения или 6— й системный канал “Гения планеты земля” и расклад в “Системе Таро” отражающий его работу](../../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.ru.md)**<br>2020-09-23 · рус и англ · фрагмент курса
-- **[Артефакты \| Амулеты—технологии изготовления и использования—фрагмент курса](../../guide/texts/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.ru.md)**<br>2020-09-30 · только рус · фрагмент курса
-- **[Мумия совратительница, или не было бы счастья, да не счастье помогло](../../guide/texts/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped.ru.md)**<br>2020-10-10 · рус и англ · воспоминания
-- **[Рынок Магических форм, предметов и технологий.](../../guide/texts/market-of-magical-forms-objects-and-technologies.ru.md)**<br>2020-10-21 · рус и англ · фрагмент курса
-- **[Мотивация и шкала ценностей или продолжение истории с “Кастами”](../../guide/texts/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes.ru.md)**<br>2020-10-26 · только рус · мнение
-- **[Для чего орлу бинокль, если на колибри он и не посмотрит, или как официальная наука приблизилась к…](../../guide/texts/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird.ru.md)**<br>2020-11-02 · рус и англ · мнение · изображений в хабе 17 из 17
-- **[Знай свою “Касту”](../../guide/texts/know-your-caste.ru.md)**<br>2020-11-03 · только рус · практическое руководство · изображений в хабе 4 из 4
-- **[Философия и тайный смысл - “Donation”](../../guide/texts/philosophy-and-the-secret-meaning-donation.ru.md)**<br>2021-01-08 · только рус · мнение · изображений в хабе 14 из 28
-- **[Тотем или “Магическое животное Силы”](../../guide/texts/totem-or-magical-animal-of-power.ru.md)**<br>2021-03-13 · рус и англ · эссе-гипотеза
-- **[Мало кто догадывается, что всем гражданам СССР хорошо известно настоящее заклинание, оно всегда звучало с голубых экранов телевизоров.](../../guide/texts/secret-spell-known-to-all-ussr-citizens-from-tv-screens.ru.md)**<br>2021-04-30 · рус и англ · практическое руководство · изображений в хабе 34 из 67
-- **[«Психокинетика», «Псионика» это миф и выдумки шарлатанов?](../../guide/texts/psychokinesis-psionics-are-myths-and-charlatan-fabrications.ru.md)**<br>2021-10-19 · рус и англ · мнение · изображений в хабе 36 из 36
-- **[Существует ли Магия](../../guide/texts/does-magic-exist.ru.md)**<br>2023-02-20 · рус и англ · мнение
+- **[Сила притяжения или 6— й системный канал “Гения планеты земля” и расклад в “Системе Таро” отражающий его работу](../../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.ru.md)**<br>2020-09-23 · рус и англ · фрагмент курса · ⚠ [архивное предложение](../NOTICES.ru.md#the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-)
+- **[Артефакты \| Амулеты—технологии изготовления и использования—фрагмент курса](../../guide/texts/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.ru.md)**<br>2020-09-30 · только рус · фрагмент курса · ⚠ [архивное предложение](../NOTICES.ru.md#artifacts-amulets-manufacturing-and-usage-technologies-course-fragment)
+- **[Мумия совратительница, или не было бы счастья, да не счастье помогло](../../guide/texts/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped.ru.md)**<br>2020-10-10 · рус и англ · учение
+- **[Рынок Магических форм, предметов и технологий.](../../guide/texts/market-of-magical-forms-objects-and-technologies.ru.md)**<br>2020-10-21 · рус и англ · фрагмент курса · ⚠ [здоровье · названные организации](../NOTICES.ru.md#market-of-magical-forms-objects-and-technologies)
+- **[Мотивация и шкала ценностей или продолжение истории с “Кастами”](../../guide/texts/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes.ru.md)**<br>2020-10-26 · только рус · учение
+- **[Для чего орлу бинокль, если на колибри он и не посмотрит, или как официальная наука приблизилась к…](../../guide/texts/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird.ru.md)**<br>2020-11-02 · рус и англ · учение · изображений в хабе 17 из 17
+- **[Знай свою “Касту”](../../guide/texts/know-your-caste.ru.md)**<br>2020-11-03 · только рус · учение · изображений в хабе 4 из 4 · ⚠ [архивное предложение](../NOTICES.ru.md#know-your-caste)
+- **[Философия и тайный смысл - “Donation”](../../guide/texts/philosophy-and-the-secret-meaning-donation.ru.md)**<br>2021-01-08 · только рус · учение · изображений в хабе 14 из 28 · ⚠ [архивное предложение](../NOTICES.ru.md#philosophy-and-the-secret-meaning-donation)
+- **[Тотем или “Магическое животное Силы”](../../guide/texts/totem-or-magical-animal-of-power.ru.md)**<br>2021-03-13 · рус и англ · учение
+- **[Мало кто догадывается, что всем гражданам СССР хорошо известно настоящее заклинание, оно всегда звучало с голубых экранов телевизоров.](../../guide/texts/secret-spell-known-to-all-ussr-citizens-from-tv-screens.ru.md)**<br>2021-04-30 · рус и англ · учение · изображений в хабе 34 из 67 · ⚠ [примечание редактора](../NOTICES.ru.md#secret-spell-known-to-all-ussr-citizens-from-tv-screens)
+- **[«Психокинетика», «Псионика» это миф и выдумки шарлатанов?](../../guide/texts/psychokinesis-psionics-are-myths-and-charlatan-fabrications.ru.md)**<br>2021-10-19 · рус и англ · мнение · изображений в хабе 36 из 36 · ⚠ [названные организации](../NOTICES.ru.md#psychokinesis-psionics-are-myths-and-charlatan-fabrications)
+- **[Существует ли Магия](../../guide/texts/does-magic-exist.ru.md)**<br>2023-02-20 · рус и англ · мнение · ⚠ [архивное предложение](../NOTICES.ru.md#does-magic-exist)
 - **[Социум “Магов”—фрагмент курса “Артефакты”](../../guide/texts/the-society-of-magi-a-fragment-of-the-artifacts-course.ru.md)**<br>2024-03-03 · рус и англ · фрагмент курса
 
 ## Что говорят утверждения о корпусе про эту полку

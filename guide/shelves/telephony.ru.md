@@ -8,12 +8,14 @@
 
 4 текста: на русском и английском — 4, только на русском — 0, только на английском — 0. Уголок знаний хранит по ним основных находок: 42 (E0 16, E1 26; [что значат уровни](../../knowledge/views/README.ru.md)).
 
+⚠ — у текста есть предупреждение для читателя (здоровье, архивное предложение, названные организации, примечание редактора, без данных); они на русской карточке и на странице [предупреждения для читателя](../NOTICES.ru.md).
+
 
 ## Серия: Production Telephony Systems · 4 текста
 
 Порядок чтения, язык каждой части и ссылки: [Production Telephony Systems](../series/production-telephony-systems.ru.md).
 
-- **Часть 1: [Voice AI-системы на базе Jambonz: от телефонии к диалогу человека и машины](../../guide/texts/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue.ru.md)**<br>2025-10-21 · рус и англ
+- **Часть 1: [Voice AI-системы на базе Jambonz: от телефонии к диалогу человека и машины](../../guide/texts/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue.ru.md)**<br>2025-10-21 · рус и англ · ⚠ [примечание редактора](../NOTICES.ru.md#voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue)
 - **Часть 2: [Как устроен звонок в программируемой телефонии: inbound, outbound, Leg A и Leg B](../../guide/texts/anatomy-of-a-phone-call.ru.md)**<br>— · рус и англ · изображений в хабе 1 из 1
 - **Часть 3: [Почему production-телефония ломается не на API, а на согласовании состояния](../../guide/texts/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation.ru.md)**<br>— · рус и англ · изображений в хабе 1 из 1
 - **Часть 4: [Voice AI агент, который не владеет телефонным звонком: четыре канала, честные ограничения и агент, который звонит сам себе](../../guide/texts/the-voice-ai-agent-that-doesnt-own-the-call.ru.md)**<br>— · рус и англ · изображений в хабе 1 из 1

@@ -8,18 +8,20 @@
 
 9 текстов: на русском и английском — 7, только на русском — 1, только на английском — 1. Уголок знаний хранит по ним основных находок: 84 (E0 40, E1 44; [что значат уровни](../../knowledge/views/README.ru.md)).
 
+⚠ — у текста есть предупреждение для читателя (здоровье, архивное предложение, названные организации, примечание редактора, без данных); они на русской карточке и на странице [предупреждения для читателя](../NOTICES.ru.md).
+
 
 ## Тексты · 9
 
-- **[Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам](../../guide/texts/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam.ru.md)**<br>2025-10-25 · только рус · объяснение
-- **[Создание сопоставителя резюме с использованием tRPC, NLP и Vertex AI](../../guide/texts/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai.ru.md)**<br>— · рус и англ · практическое руководство
-- **[Создание конвейера анализа отзывов App Store с помощью Python NLP и визуализации данных](../../guide/texts/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization.ru.md)**<br>— · рус и англ · практическое руководство
-- **[Docling в работе с текстами, языками и знаниями](../../guide/texts/docling-in-working-with-texts-languages-and-knowledge.ru.md)**<br>— · рус и англ · практическое руководство
-- **[Google ADK и «Startup Technical Guide: AI Agents»: как Google переопределяет способ создания AI-агентов](../../guide/texts/google-adk-and-startup-technical-guide-ai-agents.ru.md)**<br>— · рус и англ · обзор · изображений в хабе 6 из 6
-- **[Как интегрировать Google ADK с пользовательским интерфейсом: пошаговое руководство с примерами](../../guide/texts/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples.ru.md)**<br>— · рус и англ · практическое руководство
-- **[Мой личный экзамен: как я создал MVP LLM-агента на Google ADK](../../guide/texts/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk.ru.md)**<br>— · рус и англ · воспоминания
-- **[Как запускать LLM локально с LM Studio: Полное руководство 2026](../../guide/texts/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026.ru.md)**<br>— · рус и англ · практическое руководство · изображений в хабе 1 из 5
-- **[Как запускать LLM локально с LM Studio: полное руководство 2026](../../guide/texts/how-to-run-llms-locally-with-lm-studio-complete-guide-2026.ru.md)**<br>— · только англ · практическое руководство · изображений в хабе 1 из 5
+- **[Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам](../../guide/texts/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam.ru.md)**<br>2025-10-25 · только рус · техническая статья
+- **[Создание сопоставителя резюме с использованием tRPC, NLP и Vertex AI](../../guide/texts/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai.ru.md)**<br>— · рус и англ · техническая статья
+- **[Создание конвейера анализа отзывов App Store с помощью Python NLP и визуализации данных](../../guide/texts/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization.ru.md)**<br>— · рус и англ · техническая статья
+- **[Docling в работе с текстами, языками и знаниями](../../guide/texts/docling-in-working-with-texts-languages-and-knowledge.ru.md)**<br>— · рус и англ · техническая статья · ⚠ [примечание редактора](../NOTICES.ru.md#docling-in-working-with-texts-languages-and-knowledge)
+- **[Google ADK и «Startup Technical Guide: AI Agents»: как Google переопределяет способ создания AI-агентов](../../guide/texts/google-adk-and-startup-technical-guide-ai-agents.ru.md)**<br>— · рус и англ · техническая статья · изображений в хабе 6 из 6
+- **[Как интегрировать Google ADK с пользовательским интерфейсом: пошаговое руководство с примерами](../../guide/texts/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples.ru.md)**<br>— · рус и англ · техническая статья
+- **[Мой личный экзамен: как я создал MVP LLM-агента на Google ADK](../../guide/texts/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk.ru.md)**<br>— · рус и англ · техническая статья
+- **[Как запускать LLM локально с LM Studio: Полное руководство 2026](../../guide/texts/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026.ru.md)**<br>— · рус и англ · техническая статья · изображений в хабе 1 из 5 · ⚠ [примечание редактора](../NOTICES.ru.md#kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026)
+- **[Как запускать LLM локально с LM Studio: полное руководство 2026](../../guide/texts/how-to-run-llms-locally-with-lm-studio-complete-guide-2026.ru.md)**<br>— · только англ · техническая статья · изображений в хабе 1 из 5 · ⚠ [примечание редактора](../NOTICES.ru.md#how-to-run-llms-locally-with-lm-studio-complete-guide-2026)
 
 ## Что говорят утверждения о корпусе про эту полку
 

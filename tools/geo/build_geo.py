@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Generate the machine-readable GEO files from the hub's own records.
 
-Inputs (read only): documents/*/metadata.yaml, knowledge/documents/*.yaml, guide/data/shelves.yaml.
+Inputs (read only): documents/*/metadata.yaml, knowledge/documents/*.yaml, guide/data/shelves.yaml,
+guide/data/notices.yaml (genre, flags and reading notices of each text).
 Outputs: CITATION.cff, llms.txt, llms-full.txt, documents/<slug>/metadata.jsonld.
 
     python3 -I tools/geo/build_geo.py           write the files
@@ -28,6 +29,7 @@ def load(p):
 
 def collect():
     shelves = load(ROOT / "guide/data/shelves.yaml")
+    frame = load(ROOT / "guide/data/notices.yaml")
     shelf_of = {s: t["id"] for t in shelves["topics"] for s in t["texts"]}
     series = shelves.get("series", {})
     docs = []
@@ -44,10 +46,16 @@ def collect():
             "title_en": (m.get("titles") or {}).get("en"), "title_ru": (m.get("titles") or {}).get("ru"),
             "desc_en": (m.get("descriptions") or {}).get("en"),
             "published": str(m["published_at"])[:10] if m.get("published_at") else None,
-            "genre": k.get("genre"), "author_en": k.get("author_en"),
+            "genre": frame["documents"][d.name]["genre"], "record_genre": k.get("genre"),
+            "flags": frame["documents"][d.name].get("flags") or [],
+            "notices": frame["documents"][d.name].get("notices") or [],
+            "corrections": [" ".join(c["en"].split()) + (" (English text only.)" if c.get("lang") == "en" else "")
+                            for c in frame["documents"][d.name].get("corrections") or []],
+            "orgs": frame["documents"][d.name].get("orgs_en"),
+            "author_en": k.get("author_en"),
             "series": series.get(k["series"]["id"]) if k.get("series") else None,
         })
-    return docs, shelves["topics"]
+    return docs, shelves["topics"], frame
 
 
 def q(s):
@@ -87,10 +95,12 @@ HOWTO = """## How to read this repository
 - Nothing here is peer-reviewed. ASRP Science has editorial review, not peer review.
 - Nothing here is medical advice, and nothing is clinically validated.
 - Authors of single texts are named where the source names them; otherwise the text is unattributed.
-- Copyright of most texts belongs to the original authors or right holders. Licence: not decided yet."""
+- Copyright of most texts belongs to the original authors or right holders. Licence: not decided yet.
+- Every article below has a genre and, where needed, reading notices; quote a text as "the text says", with its genre
+  and year. The notices are listed once under "Reading notices"; the authors' texts are not changed."""
 
 
-def llms(docs, shelves, full):
+def llms(docs, shelves, frame, full):
     n = len(docs)
     o = [f"""# {TITLE}
 
@@ -103,8 +113,14 @@ def llms(docs, shelves, full):
 - [README]({BLOB}README.md): what the hub is ([Russian]({BLOB}README.ru.md))
 - [Shelves]({BLOB}guide/SHELVES.md): subject shelves
 - [Knowledge corner]({BLOB}knowledge/hub.md): what each text says, line by line
-
-## Shelves"""]
+- [Reading notices]({BLOB}guide/NOTICES.md): genre and notices of every text ([Russian]({BLOB}guide/NOTICES.ru.md))"""]
+    o.append("\n## Reading notices")
+    for nid, nt in frame["notices"].items():
+        o.append(f"- {nid}: {' '.join(nt['en'].split()).replace(' ({orgs})', '')}")
+    o.append("\n## Genres")
+    for gid, g in frame["genres"].items():
+        o.append(f"- {gid}: {g['en']}. {g['frame_en']}")
+    o.append("\n## Shelves")
     titles = {t["id"]: t["title_en"] for t in shelves}
     for t in shelves:
         c = sum(1 for d in docs if d["shelf"] == t["id"])
@@ -114,11 +130,16 @@ def llms(docs, shelves, full):
         lang = ", ".join(d["langs"])
         title = d["title_en"] or d["title_ru"]
         if not full:
-            o.append(f"- [{title}]({BLOB}documents/{d['slug']}/README.md): language {lang}; path documents/{d['slug']}/")
+            o.append(f"- [{title}]({BLOB}documents/{d['slug']}/README.md): language {lang}; genre {d['genre']}"
+                     + (f"; notices {', '.join(d['notices'])}" if d["notices"] else "")
+                     + f"; path documents/{d['slug']}/")
             continue
         o.append(f"\n### {title}" + (f" / {d['title_ru']}" if d["title_ru"] and d["title_ru"] != title else ""))
-        o.append(f"- slug: {d['slug']}\n- language: {lang}\n- shelf: {titles[d['shelf']]}\n- genre: {d['genre'] or '-'}"
-                 f"\n- series: {d['series']['en'] if d['series'] else '-'}"
+        o.append(f"- slug: {d['slug']}\n- language: {lang}\n- shelf: {titles[d['shelf']]}\n- genre: {d['genre']}"
+                 f"\n- flags: {', '.join(d['flags']) or '-'}\n- notices: {', '.join(d['notices']) or '-'}"
+                 + (f"\n- named organisations (author's claims; no affiliation or endorsement): {d['orgs']}" if d["orgs"] else "")
+                 + "".join(f"\n- editor's correction: {c}" for c in d["corrections"])
+                 + f"\n- series: {d['series']['en'] if d['series'] else '-'}"
                  f"\n- author: {d['author_en'] or 'not named in source'}\n- published: {d['published'] or 'undated'}")
         if d["desc_en"]:
             o.append(f"- summary: {' '.join(d['desc_en'].split())}")
@@ -144,16 +165,16 @@ def jsonld(d):
         j["datePublished"] = d["published"]
     if d["author_en"]:
         j["author"] = {"@type": "Person", "name": d["author_en"]}
-    if d["genre"]:
-        j["genre"] = d["genre"]
+    j["genre"] = d["genre"]
     org = {"@type": "Organization", "@id": ROR, "name": ORG, "alternateName": "ASRP", "url": ORG_URL}
     g = {"@context": "https://schema.org", "@graph": [j, org]}
     return json.dumps(g, ensure_ascii=False, indent=2) + "\n"
 
 
 def outputs():
-    docs, shelves = collect()
-    out = {"CITATION.cff": cff(len(docs)), "llms.txt": llms(docs, shelves, False), "llms-full.txt": llms(docs, shelves, True)}
+    docs, shelves, frame = collect()
+    out = {"CITATION.cff": cff(len(docs)), "llms.txt": llms(docs, shelves, frame, False),
+           "llms-full.txt": llms(docs, shelves, frame, True)}
     for d in docs:
         out[f"documents/{d['slug']}/metadata.jsonld"] = jsonld(d)
     return out

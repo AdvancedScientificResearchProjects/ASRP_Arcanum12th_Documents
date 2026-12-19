@@ -6,11 +6,13 @@
 
 Two parts, "Part I" and "Part II" in the titles.
 
-2 texts: 2 in Russian and English, 0 Russian only, 0 English only. Published 2026-01-11 to 2026-01-11 (dates of the school's site). About 2,088 words in the longer language of each text. Shelf: [ASRP research and biomedicine](../shelves/asrp-research.md).
+2 texts: 2 in Russian and English, 0 Russian only, 0 English only. Published 2026-01-11 to 2026-01-11 (dates of the school's site). About 2,088 words in the longer language of each text. Shelf: [Hypotheses and reviews by ASRP authors (no data)](../shelves/asrp-research.md).
 
 ## Reading order
 
 Start with part I: [The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis. Part I](../../documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/README.md). Each Russian card also has links to the previous and next part.
 
-- **Part I: [The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis. Part I](../../documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/README.md)**<br>2026-01-11 · RU and EN · 1,002 words · [Russian card](../texts/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p.ru.md)
-- **Part II: [The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis. Part II](../../documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/README.md)**<br>2026-01-11 · RU and EN · 1,086 words · [Russian card](../texts/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2.ru.md)
+⚠ marks a text with a reading notice (health, archived offer, named organisations, editor's note, no data); the notices are on the Russian card and on [reading notices](../NOTICES.md).
+
+- **Part I: [The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis. Part I](../../documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/README.md)**<br>2026-01-11 · RU and EN · 1,002 words · [Russian card](../texts/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p.ru.md) · ⚠ [no data](../NOTICES.md#the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p)
+- **Part II: [The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis. Part II](../../documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/README.md)**<br>2026-01-11 · RU and EN · 1,086 words · [Russian card](../texts/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2.ru.md) · ⚠ [no data](../NOTICES.md#the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2)

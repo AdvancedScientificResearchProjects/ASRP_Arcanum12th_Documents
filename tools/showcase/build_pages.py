@@ -28,6 +28,7 @@ from showcase_svg import MARGIN, PALETTE, WIDTH, Figure, text_width, wrap  # noq
 import showcase_svg as S  # noqa: E402
 import mobile_pictures as M  # noqa: E402
 import showcase_hero as HERO  # noqa: E402
+import showcase_notices as N  # noqa: E402
 
 ROOT = F.ROOT
 GEN = "tools/showcase/build_pages.py"
@@ -108,6 +109,11 @@ def shelf_name(h, tid, lang):
     return h.topic[tid][f"title_{lang}"]
 
 
+def fig_name(tp, lang):
+    """Shelf name inside a figure: `fig_<lang>` from shelves.yaml when the full title is too long for a legend."""
+    return tp.get(f"fig_{lang}") or tp[f"title_{lang}"]
+
+
 def genre_name(g, lang):
     return "—" if not g else GENRE.get(g, (g, g))[0 if lang == "en" else 1]
 
@@ -145,6 +151,34 @@ def pics(d, lang):
 
 def lower_first(s):
     return s if len(s) > 1 and s[1].isupper() else s[:1].lower() + s[1:]
+
+
+# The one wording of what `proven` means wherever the status is shown (README, guide/KNOWLEDGE*, knowledge views).
+# Only the label is glossed; the schema value `proven` is not renamed.
+PROVEN_GLOSS = {"en": '`proven` = the text really says this (checked against the text), not "true"',
+                "ru": '`proven` = текст действительно это говорит (сверено с текстом), а не «истинно»'}
+
+
+def notices_legend(lang, up, ds):
+    """One line under a list: what the ⚠ marker means ('' when no text of the list carries a notice)."""
+    if not any(N.notice_ids(d.slug) for d in ds):
+        return ""
+    if lang == "en":
+        return (f"⚠ marks a text with a reading notice (health, archived offer, named organisations, editor's note, "
+                f"no data); the notices are on the Russian card and on [reading notices]({up}NOTICES.md).\n")
+    return (f"⚠ — у текста есть предупреждение для читателя (здоровье, архивное предложение, названные организации, "
+            f"примечание редактора, без данных); они на русской карточке и на странице "
+            f"[предупреждения для читателя]({up}NOTICES.ru.md).\n")
+
+
+def genre_cell(d, lang):
+    """Genre of a text for a row (guide/data/notices.yaml), lower-case as the other facts of the row."""
+    return lower_first(N.genre_label(d.slug, lang))
+
+
+def warn(d, lang, up):
+    """⚠ marker of a row, linking to the text's entry on guide/NOTICES*.md ('' when the text has no notice)."""
+    return N.marker(d.slug, lang, f"{up}NOTICES{sfx(lang)}.md#{d.slug}")
 
 
 # ------------------------------------------------------------------ figures (same data as the earlier pictures)
@@ -198,7 +232,7 @@ def svg_shelf(h, lang):
         y0 = top + i * row_h
         ds = sorted((d for d in docs if d.shelf == tp["id"]), key=lambda d: d.sort_key())
         base = y0 + 78
-        for ln, line in enumerate(wrap(tp["title_" + lang], 17, label_w, True)[:2]):
+        for ln, line in enumerate(wrap(fig_name(tp, lang), 17, label_w, True)[:2]):
             fg.text(MARGIN, y0 + 22 + ln * 22, line, 17, True, maxw=label_w)
         both, ru, en = (sum(len(d.langs) == 2 for d in ds), sum(d.langs == ["ru"] for d in ds),
                         sum(d.langs == ["en"] for d in ds))
@@ -297,7 +331,7 @@ def svg_timeline(h, lang):
         x, y = MARGIN + k * colw, ly + r * 28
         n = sum(d.shelf == tp["id"] for d in h.docs)
         fg.rect(x, y - 14, 16, 16, SHELF_FILL[i], stroke="line", rx=3)
-        fg.text(x + 26, y, f"{tp['title_' + lang]} ({n})", 16, maxw=colw - 36)
+        fg.text(x + 26, y, f"{fig_name(tp, lang)} ({n})", 16, maxw=colw - 36)
     for i, ln in enumerate(cap_lines):
         fg.text(MARGIN, cy + i * 24, ln, 16, maxw=WIDTH - 2 * MARGIN)
     return fg.render(GEN)
@@ -309,7 +343,7 @@ def svg_evidence(h, lang):
     rows = []
     for tp in h.topics:
         core = [f for d in h.docs if d.shelf == tp["id"] for f in d.findings if f.get("tier") == "core"]
-        rows.append((tp["title_" + lang], collections.Counter(f.get("evidence_level") for f in core), False))
+        rows.append((fig_name(tp, lang), collections.Counter(f.get("evidence_level") for f in core), False))
     rows.append(("All shelves" if lang == "en" else "Все полки", c["core_level"], True))
     vmax = max(v for _, cnt, _ in rows for v in cnt.values())
     label_w, x0, cellw, rowh, barmax = 400, 480, 132, 34, 70
@@ -428,7 +462,7 @@ def svg_shelf_mobile(h, lang):
     for tp, n, both, ru, en in rows:
         cnt = str(n)
         cw = text_width(cnt, 16, True)
-        for ln in wrap(tp["title_" + lang], 16, PIN - cw - 16, True):
+        for ln in wrap(fig_name(tp, lang), 16, PIN - cw - 16, True):
             fg.text(PM, y + 14, ln, 16, True, maxw=PIN - cw - 16)
             y += 21
         fg.text(PM + PIN, y - 7, cnt, 16, True, anchor="end")
@@ -510,7 +544,7 @@ def svg_timeline_mobile(h, lang):
     y += 16
     for i, tp in enumerate(h.topics):
         n = sum(d.shelf == tp["id"] for d in h.docs)
-        for ln, line in enumerate(wrap(f"{tp['title_' + lang]} ({n})", 15, PIN - 26)):
+        for ln, line in enumerate(wrap(f"{fig_name(tp, lang)} ({n})", 15, PIN - 26)):
             if ln == 0:
                 fg.rect(PM, y - 1, 16, 16, SHELF_FILL[i], stroke="line", rx=3)
             fg.text(PM + 26, y + 12, line, 15, maxw=PIN - 26)
@@ -532,7 +566,7 @@ def svg_evidence_mobile(h, lang):
     rows = []
     for tp in h.topics:
         core = [f for d in h.docs if d.shelf == tp["id"] for f in d.findings if f.get("tier") == "core"]
-        rows.append((tp["title_" + lang], collections.Counter(f.get("evidence_level") for f in core), False))
+        rows.append((fig_name(tp, lang), collections.Counter(f.get("evidence_level") for f in core), False))
     rows.append(("All shelves" if lang == "en" else "Все полки", c["core_level"], True))
     vmax = max(v for _, cnt, _ in rows for v in cnt.values())
     cellw, barmax = PIN / len(levels), 40
@@ -780,6 +814,7 @@ def build_readme(lang, h):
     tag = F.TAG
     hero = f"![{hero_alt(c, lang)}](guide/figures/hero-banner.{lang}.svg)"
     ns = len(h.series_list)
+    nn = sum(bool(N.notice_ids(d.slug)) for d in h.docs)
     if lang == "en":
         top = f"""English | [Русский](README.ru.md)
 
@@ -798,6 +833,11 @@ here is a study, none is peer-reviewed, and **nothing here is medical advice**.
 **How to read it.** Pick a shelf or a series below; each text is kept in the language it was published in (Russian
 is the main one). The [knowledge corner](guide/KNOWLEDGE.md) records, claim by claim, whether a text really says it
 and how strong the claim is (levels `E0` to `E4`; no core finding here is above `{c['max_core_level']}`).
+
+**Reading notices.** Every text carries a genre label; {nn} of the {c['texts']} texts also carry a ⚠ notice (health,
+archived offer, named organisations, personal observation, editor's corrections, or an ASRP hypothesis with no data).
+They stand at the top of each Russian card and on the [reading notices](guide/NOTICES.md) page; the authors' texts are
+not changed.
 
 {passport('en')}
 
@@ -838,7 +878,7 @@ picture are computed from the same dates.
 
 These are teachings, opinions, memoirs, course fragments and how-to guides, not studies. The knowledge corner in
 [`knowledge/`](knowledge/README.md) reads each text and keeps two separate answers: whether the record is right
-(`proven` means only that the text really says this) and how strong the claim is (levels `E0` to `E4`; a teaching
+({PROVEN_GLOSS['en']}) and how strong the claim is (levels `E0` to `E4`; a teaching
 or an opinion stays `E0` however it is worded). Details: [guide/KNOWLEDGE.md](guide/KNOWLEDGE.md).
 
 {fig('evidence', 'en')}
@@ -884,6 +924,11 @@ hand; the computed counts are above.
 русский). [Уголок знаний](guide/KNOWLEDGE.ru.md) по каждому утверждению записывает, действительно ли текст это говорит,
 и насколько сильно утверждение (уровни `E0`–`E4`; ни одна основная находка здесь не выше `{c['max_core_level']}`).
 
+**Предупреждения для читателя.** У каждого текста есть метка жанра; у {nn} из {c['texts']} текстов есть ещё ⚠
+предупреждение (здоровье, архивное предложение, названные организации, личное наблюдение, поправки редактора или
+гипотеза ASRP без данных). Они стоят в начале каждой русской карточки и на странице
+[предупреждения для читателя](guide/NOTICES.ru.md); тексты авторов не изменены.
+
 {passport('ru')}
 
 {c['texts']} текстов · {c['both']} на русском и английском · {c['shelves']} полок · серий: {ns} · опубликованы в {c['first_year']}–{c['last_year']} гг. · EN/RU
@@ -922,8 +967,8 @@ hand; the computed counts are above.
 ## На что опираются тексты
 
 Это учения, мнения, воспоминания, фрагменты курсов и практические руководства, а не исследования. Уголок знаний в
-[`knowledge/`](knowledge/README.md) читает каждый текст и даёт два отдельных ответа: верна ли запись (`proven`
-значит только, что текст действительно это говорит) и насколько сильно утверждение (уровни `E0`–`E4`; учение или
+[`knowledge/`](knowledge/README.md) читает каждый текст и даёт два отдельных ответа: верна ли запись
+({PROVEN_GLOSS['ru']}) и насколько сильно утверждение (уровни `E0`–`E4`; учение или
 мнение остаётся `E0`, как бы оно ни было сформулировано). Подробнее: [guide/KNOWLEDGE.ru.md](guide/KNOWLEDGE.ru.md).
 
 {fig('evidence', 'ru')}
@@ -975,6 +1020,7 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 | [Shelves](SHELVES.md) | the {c['texts']} texts on {c['shelves']} subject shelves, one page per shelf ([`shelves/`](shelves/)) |
 | [Series](SERIES.md) | texts that are parts of one sequence, in reading order, with prev/next ([`series/`](series/)) |
 | [Texts by year](CATALOG.md) | every text by the year of first publication, with languages and pictures |
+| [Reading notices](NOTICES.md) | the genre of every text and its ⚠ notices: health, archived offers, named organisations, editor's corrections, no data |
 | [Knowledge corner in numbers](KNOWLEDGE.md) | counts of the corner in `knowledge/` and the generated views |
 | [Figures](FIGURES.md) | the three figures, their phone twins, their data and how they are checked |
 | [Phone check](PHONE_CHECK.md) | what to open on a real phone and what to look at; [phone-width audit](qa/mobile_audit.md) |
@@ -986,7 +1032,8 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
   files under `guide/`, `archive/`, `tools/` and `tests/` and rewrites `README.md`.
 - Build: `python3 tools/showcase/build_pages.py` (`--check` to see whether anything is stale).
 - Proof that nothing was lost: `python3 tools/showcase/verify_no_loss.py`; tests: `python3 -m unittest discover -s tests/showcase -t .`.
-- The shelf of each text is set in [`data/shelves.yaml`](data/shelves.yaml).
+- The shelf of each text is set in [`data/shelves.yaml`](data/shelves.yaml); its genre and reading notices in
+  [`data/notices.yaml`](data/notices.yaml).
 - Knowledge views: `python3 tools/build_knowledge_views.py`, output in [`knowledge/views/`](../knowledge/views/README.md).
 - Phone layout: the build writes the figures' phone twins and the `<picture>` markup;
   `python3 tools/showcase/mobile_pictures.py --check` confirms the pages offer every twin;
@@ -1003,6 +1050,7 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 | [Полки](SHELVES.ru.md) | {c['texts']} {plural(c['texts'], lang)} на {c['shelves']} тематических полках, страница на каждую полку ([`shelves/`](shelves/)) |
 | [Серии](SERIES.ru.md) | тексты, которые являются частями одной последовательности, в порядке чтения, со ссылками назад и вперёд ([`series/`](series/)) |
 | [Тексты по годам](CATALOG.ru.md) | все тексты по году первой публикации, с языками и изображениями |
+| [Читателю](NOTICES.ru.md) | жанр каждого текста и его ⚠ предупреждения для читателя: здоровье, архивные предложения, названные организации, поправки редактора, без данных |
 | [Уголок знаний в цифрах](KNOWLEDGE.ru.md) | числа уголка в `knowledge/` и сгенерированные виды |
 | [Рисунки](FIGURES.ru.md) | три рисунка, их варианты для телефона, их данные и как они проверяются |
 | [Проверка на телефоне](PHONE_CHECK.ru.md) | что открыть на настоящем телефоне и на что смотреть; [отчёт о ширине телефона](qa/mobile_audit.md) |
@@ -1014,7 +1062,8 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
   файлы в `guide/`, `archive/`, `tools/` и `tests/` и переписывает `README.md`.
 - Сборка: `python3 tools/showcase/build_pages.py` (`--check` — проверить, не устарело ли что-то).
 - Доказательство, что ничего не потеряно: `python3 tools/showcase/verify_no_loss.py`; тесты: `python3 -m unittest discover -s tests/showcase -t .`.
-- Полка каждого текста задаётся в [`data/shelves.yaml`](data/shelves.yaml).
+- Полка каждого текста задаётся в [`data/shelves.yaml`](data/shelves.yaml), жанр и предупреждения — в
+  [`data/notices.yaml`](data/notices.yaml).
 - Виды уголка знаний: `python3 tools/build_knowledge_views.py`, результат в [`knowledge/views/`](../knowledge/views/README.ru.md).
 - Вид на телефоне: сборка пишет варианты рисунков для телефона и разметку `<picture>`;
   `python3 tools/showcase/mobile_pictures.py --check` подтверждает, что страницы предлагают каждый вариант;
@@ -1049,6 +1098,9 @@ def build_catalog(lang, h):
                 ("Изображения, утерянные в источнике (есть только запись)", c["img_missing"])]
     out.append("| What | Count |\n|---|---:|" if lang == "en" else "| Что | Сколько |\n|---|---:|")
     out += [f"| {a} | {num(b, lang)} |" for a, b in rows]
+    lg = notices_legend(lang, "", h.docs)
+    if lg:
+        out.append("\n" + lg)
     years = sorted({d.year for d in h.docs if d.year})
     groups = [(y, [d for d in h.docs if d.year == y]) for y in years] + [(None, [d for d in h.docs if d.year is None])]
     for y, ds in groups:
@@ -1058,7 +1110,8 @@ def build_catalog(lang, h):
         out.append(f"\n## {y if y else t['no_date']} · {len(ds)} {plural(len(ds), lang)}\n")
         for d in ds:
             sh = f"[{shelf_name(h, d.shelf, lang)}](shelves/{d.shelf}{s}.md)"
-            out.append(card(card_link(d, lang, '../'), [sh, lang_label(d, lang), genre_name(d.genre, lang)]))
+            out.append(card(card_link(d, lang, '../'), [sh, lang_label(d, lang), genre_cell(d, lang),
+                                                         warn(d, lang, '')]))
     if lang == "en":
         out.append("\n## What is in a text's folder\n\n"
                    "- `README.md`: the card (English); the Russian card is in `guide/texts/<folder>.ru.md`.\n"
@@ -1133,7 +1186,9 @@ def build_shelf_page(tp, lang, h):
     ds = sorted((d for d in h.docs if d.shelf == tp["id"]), key=lambda d: d.sort_key())
     out = [header(lang, [(t["hub"], f"../../README{s}.md"), (t["guide"], f"../README{s}.md"),
                          (t["shelves"], f"../SHELVES{s}.md"), (tp["title_" + lang], None)], other)]
-    out.append(f"# {tp['title_' + lang]}\n\n{tp['scope_' + lang]}\n")
+    # anchors of the shelf's former names (guide/data/shelves.yaml former_title_*), so old links still land here
+    stubs = "".join(f'<a id="{a}"></a>' for t in tp.get("former_title_" + lang) or [] for a in gh_slugs(f"# {t}"))
+    out.append(f"# {tp['title_' + lang]}\n" + (f"\n{stubs}\n" if stubs else "") + f"\n{tp['scope_' + lang]}\n")
     n = len(ds)
     both, ru, en = (sum(len(d.langs) == 2 for d in ds), sum(d.langs == ["ru"] for d in ds),
                     sum(d.langs == ["en"] for d in ds))
@@ -1149,6 +1204,9 @@ def build_shelf_page(tp, lang, h):
         out.append(f"{n} {plural(n, lang)}: на русском и английском — {both}, только на русском — {ru}, только на "
                    f"английском — {en}. Уголок знаний хранит по ним основных находок: {num(len(core), lang)} "
                    f"({lvtxt}; [что значат уровни](../../knowledge/views/README.ru.md)).\n")
+    lg = notices_legend(lang, "../", ds)
+    if lg:
+        out.append(lg)
     series = collections.defaultdict(list)
     for d in ds:
         if d.series[0]:
@@ -1169,13 +1227,14 @@ def build_shelf_page(tp, lang, h):
                        f"[{h.series_by_id[sid]['title_' + lang]}](../series/{sid}{s}.md).\n")
         for d in sd:
             out.append(card(f"{t['part'].capitalize()} {plabel.get(d.slug, d.series[1] or '—')}: {card_link(d, lang, '../../')}",
-                            [d.date or "—", lang_label(d, lang), pics(d, lang)]))
+                            [d.date or "—", lang_label(d, lang), pics(d, lang), warn(d, lang, '../')]))
     if rest:
         title = t["other_texts"] if series else t["text"] + ("s" if lang == "en" else "ы")
         out.append(f"\n## {title} · {len(rest)}\n")
         for d in rest:
             out.append(card(card_link(d, lang, '../../'),
-                            [d.date or "—", lang_label(d, lang), genre_name(d.genre, lang), pics(d, lang)]))
+                            [d.date or "—", lang_label(d, lang), genre_cell(d, lang), pics(d, lang),
+                             warn(d, lang, '../')]))
     if claims:
         st = lambda cl: cl["verification"]["record_status"]  # noqa: E731
         if lang == "en":
@@ -1211,12 +1270,17 @@ def build_card_ru(d, h):
     thesis = (d.kn.get("thesis_ru") or "").strip()
     if thesis:
         nav.append(f"> **Тезис, как он записан** (что говорит текст, а не верно ли это): {thesis}")
-    out = [f"<!-- {t['gen']} Источник: metadata.yaml папки текста и запись уголка знаний. -->\n",
-           f"# {d.title['ru']}\n", "\n".join(nav) + "\n"]
+    out = [f"<!-- {t['gen']} Источник: metadata.yaml папки текста, запись уголка знаний и guide/data/notices.yaml. -->\n",
+           f"# {d.title['ru']}\n",
+           # reading frame first: genre banner and notices (guide/data/notices.yaml); the author's text is not changed
+           "\n".join(N.block(d.slug, lang, d.year)) + "\n",
+           "\n".join(nav) + "\n"]
     if d.desc["ru"]:
         out.append(d.desc["ru"] + "\n")
     rows = [("Полка", f"[{shelf_name(h, d.shelf, lang)}](../shelves/{d.shelf}.ru.md)"),
-            ("Вид текста", genre_name(d.genre, lang)),
+            ("Жанр", N.genre_label(d.slug, lang) + (f" (в записи уголка знаний: {genre_name(d.genre, lang)})"
+                                                     if d.genre and genre_name(d.genre, lang).lower() != N.genre_label(d.slug, lang).lower() else "")),
+            ("Пометки", " · ".join(N.flag_labels(d.slug, lang)) or "—"),
             ("Тип в выгрузке сайта", f"`{d.cms_type}`" if d.cms_type else "—"),
             ("Опубликован", d.date or "дата не указана"),
             ("Языки", {"рус и англ": "русский и английский", "только рус": "только русский",
@@ -1256,7 +1320,8 @@ def build_knowledge(lang, h):
                    "(the corner's own README keeps the counts typed when it was assembled).\n")
         rows = [("Document records (`knowledge/documents/`)", c["doc_records"]),
                 ("Findings (`knowledge/findings/`)", f"{num(c['findings'], lang)}: core {c['core']}, raw {c['findings'] - c['core']}"),
-                ("Record status", " · ".join(f"{k} {num(fs[k], lang)}" for k in ("proven", "stated", "open", "refuted") if fs.get(k))),
+                ("Record status", " · ".join(f"{k} {num(fs[k], lang)}" for k in ("proven", "stated", "open", "refuted") if fs.get(k))
+                 + f" ({PROVEN_GLOSS['en']})"),
                 ("Basis", " · ".join(f"{k} {num(v, lang)}" for k, v in basis.most_common())),
                 ("Sources (`knowledge/sources.yaml`)", f"{c['sources']}: " + " · ".join(f"{k} {v}" for k, v in res.most_common())),
                 ("Claims about the whole corpus (`knowledge/claims.yaml`)", f"{c['claims']}: stated {c['claims_stated']} · open {c['claims_open']}"),
@@ -1271,7 +1336,8 @@ def build_knowledge(lang, h):
                    "самого уголка хранит числа, набранные при его сборке).\n")
         rows = [("Записи о документах (`knowledge/documents/`)", c["doc_records"]),
                 ("Находки (`knowledge/findings/`)", f"{num(c['findings'], lang)}: основных {c['core']}, сырых {c['findings'] - c['core']}"),
-                ("Статус записи", " · ".join(f"{k} {num(fs[k], lang)}" for k in ("proven", "stated", "open", "refuted") if fs.get(k))),
+                ("Статус записи", " · ".join(f"{k} {num(fs[k], lang)}" for k in ("proven", "stated", "open", "refuted") if fs.get(k))
+                 + f" ({PROVEN_GLOSS['ru']})"),
                 ("Основание", " · ".join(f"{k} {num(v, lang)}" for k, v in basis.most_common())),
                 ("Источники (`knowledge/sources.yaml`)", f"{c['sources']}: " + " · ".join(f"{k} {v}" for k, v in res.most_common())),
                 ("Утверждения о корпусе в целом (`knowledge/claims.yaml`)", f"{c['claims']}: stated {c['claims_stated']} · open {c['claims_open']}"),
@@ -1658,13 +1724,16 @@ def build_series_page(sr, lang, h):
     else:
         out.append(f"## Порядок чтения\n\nНачало: часть {rows[0][0]}: {card_link(first_d, lang, '../../')}. "
                    f"На каждой русской карточке есть ссылки на предыдущую и следующую части.\n")
+    lg = notices_legend(lang, "../", [d for _, d in rows])
+    if lg:
+        out.append(lg)
     for i, (label, d) in enumerate(rows):
         card = (f"[Russian card](../texts/{d.slug}.ru.md)" if lang == "en"
                 else f"[английская карточка](../../documents/{d.slug}/README.md)")
         out.append(globals()["card"](f"{t['part'].capitalize()} {label}: {card_link(d, lang, '../../')}",
                                      [d.date or "—", lang_label(d, lang),
                                       (f"{num(d.words, lang)} words" if lang == "en" else f"слов: {num(d.words, lang)}"),
-                                      card]))
+                                      card, warn(d, lang, '../')]))
     return "\n".join(out) + "\n"
 
 
@@ -1703,6 +1772,68 @@ def build_series_index(lang, h):
     return "\n".join(out) + "\n"
 
 
+def build_notices(lang, h):
+    """guide/NOTICES*.md: genres, notice texts and flags (once each), then every text with its genre and notices.
+    The ⚠ markers of the catalog, shelf and series rows link to the text's entry here (<a id="<folder>">)."""
+    t = L[lang]
+    s = sfx(lang)
+    cfg = N.load()
+    other = "NOTICES.ru.md" if lang == "en" else "NOTICES.md"
+    ttl = "Reading notices" if lang == "en" else "Предупреждения для читателя"
+    out = [header(lang, [(t["hub"], f"../README{s}.md"), (t["guide"], f"README{s}.md"), (ttl, None)], other)]
+    docs = sorted(h.docs, key=lambda d: d.sort_key())
+    with_n = [d for d in docs if N.notice_ids(d.slug)]
+    gcount = collections.Counter(N.entry(d.slug)["genre"] for d in docs)
+    ncount = collections.Counter(n for d in docs for n in N.notice_ids(d.slug))
+    fcount = collections.Counter(f for d in docs for f in N.entry(d.slug)["flags"])
+    if lang == "en":
+        out.append(f"# {ttl}\n\nEvery text has one genre and, where needed, reading notices. {len(with_n)} of the "
+                   f"{len(docs)} texts carry at least one notice. They are shown at the top of each Russian card "
+                   f"([`texts/`](texts/)) and as ⚠ on the [catalog](CATALOG.md), shelf and series rows. The authors' "
+                   f"texts are kept as published and are not changed; this frame lives only in the generated pages. "
+                   f"Set in [`data/notices.yaml`](data/notices.yaml).\n")
+        h_genre, h_note, h_flag, h_text = "Genres", "Notices", "Flags", "By text"
+        flags_w, notes_w = "flags", "notices"
+    else:
+        out.append(f"# {ttl}\n\nУ каждого текста один жанр и, где нужно, предупреждения для читателя. У {len(with_n)} "
+                   f"из {len(docs)} {plural(len(docs), lang)} есть хотя бы одно предупреждение. Они стоят в начале "
+                   f"каждой русской карточки ([`texts/`](texts/)) и знаком ⚠ в строках [каталога](CATALOG.ru.md), "
+                   f"полок и серий. Тексты авторов сохранены в опубликованном виде и не изменены; эта рамка есть "
+                   f"только в сгенерированных страницах. Задаётся в [`data/notices.yaml`](data/notices.yaml).\n")
+        h_genre, h_note, h_flag, h_text = "Жанры", "Предупреждения", "Пометки", "По текстам"
+        flags_w, notes_w = "пометки", "предупреждения"
+    out.append(f"## {h_genre}\n")
+    for gid, g in cfg["genres"].items():
+        out.append(f"- **{g[lang]}** · {gcount[gid]}<br>{g['frame_' + lang]}")
+    out.append(f"\n## {h_note}\n")
+    for nid, n in cfg["notices"].items():
+        txt = " ".join(n[lang].split()).replace(" ({orgs})", "")
+        out.append(f'- <a id="notice-{nid}"></a>⚠ **{n["title_" + lang]}** · {ncount[nid]}<br>{txt}')
+    out.append(f"\n## {h_flag}\n")
+    out.append(" · ".join(f"{f[lang]} {fcount[fid]}" for fid, f in cfg["flags"].items()) + "\n")
+    out.append(f"## {h_text}\n")
+    for d in docs:
+        e = N.entry(d.slug)
+        bits = [N.genre_label(d.slug, lang) + f", {d.year or ('no date' if lang == 'en' else 'без даты')}",
+                f"[{shelf_name(h, d.shelf, lang)}](shelves/{d.shelf}{s}.md)"]
+        if e["flags"]:
+            bits.append(f"{flags_w}: " + ", ".join(N.flag_labels(d.slug, lang)))
+        line = card(card_link(d, lang, "../"), bits).replace("- ", f'- <a id="{d.slug}"></a>', 1)
+        if e["notices"]:
+            line += f"<br>⚠ {notes_w}: " + " · ".join(
+                f"[{cfg['notices'][i]['title_' + lang]}](#notice-{i})" for i in e["notices"])
+            for nid in e["notices"]:
+                if e.get("orgs_" + lang) and nid == "claims-about-organisations":
+                    line += f"\n  - {cfg['notices'][nid]['title_' + lang]}: {e['orgs_' + lang]}."
+                extra = (e.get("extra") or {}).get(nid)
+                if extra:
+                    line += f"\n  - {cfg['notices'][nid]['title_' + lang]}: {' '.join(extra[lang].split())}"
+            for c in N.corrections(d.slug, lang):
+                line += f"\n  - {cfg['notices']['editorial-corrections']['title_' + lang]}: {c}"
+        out.append(line)
+    return "\n".join(out) + "\n"
+
+
 # ------------------------------------------------------------------ outputs
 
 def outputs():
@@ -1717,6 +1848,7 @@ def outputs():
         out[f"guide/KNOWLEDGE{s}.md"] = build_knowledge(lang, h)
         out[f"guide/FIGURES{s}.md"] = build_figures(lang, h)
         out[f"guide/SERIES{s}.md"] = build_series_index(lang, h)
+        out[f"guide/NOTICES{s}.md"] = build_notices(lang, h)
         for sr in h.series_list:
             out[f"guide/series/{sr['id']}{s}.md"] = build_series_page(sr, lang, h)
         out[f"guide/PHONE_CHECK{s}.md"] = build_phone_check(lang, h)

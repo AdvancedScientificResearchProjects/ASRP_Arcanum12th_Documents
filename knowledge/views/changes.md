@@ -6,6 +6,8 @@
 
 What changed in record statuses and levels between builds of these views.
 
+Each change reads `status/level/tier` before → after; `proven` = the text really says this (checked against the text), not "true".
+
 ## 2026-12-19
 
 - `how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/f-hm9-epigenetic-activation`: stated/E1/core → stated/E0/core
