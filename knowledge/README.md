@@ -7,11 +7,11 @@ Machine-readable knowledge of this repository under the ASRP knowledge standard 
 | | |
 |---|---|
 | Document records (`documents/`) | 68 |
-| Findings (`findings/`) | 2235 — core 618, raw 1617 |
-| Record status | proven 920 · stated 1120 · open 195 |
-| Basis | study-text 1180 · own-text 1040 · own-data 15 |
-| Sources (`sources.yaml`) | 799 (from 842 before merging duplicates) — resolved 188 · probable 294 · unresolved 317 |
-| Runs (`runs/`) | extract 29 · semantic 34 |
+| Findings (`findings/`) | 2513 — core 618, raw 1895 |
+| Record status | proven 919 · stated 1399 · open 195 |
+| Basis | study-text 1458 · own-text 1040 · own-data 15 |
+| Sources (`sources.yaml`) | 799 (from 842 before merging duplicates) — resolved 212 · probable 330 · unresolved 257 |
+| Runs (`runs/`) | extract 29 · semantic 35 · sources 1 |
 
 `manifest.yaml` holds the counts, the map of merged source ids (`source_aliases`) and documents not extracted.
 Check: `python3 tools/check_knowledge.py <this repo>` from asrp.memory (0 errors at assembly).
@@ -25,12 +25,14 @@ Check: `python3 tools/check_knowledge.py <this repo>` from asrp.memory (0 errors
 
 ## What `proven` means here
 
-Two axes. `record_status` says whether the **record** is right; `evidence_level` (E0–E4) says how strong the **claim** is. For `basis: own-text` (the document speaking in its own voice) `proven` means only: the document really says this, as confirmed by a verifier who is not the writer. It does not mean the claim is true: such findings stay at E0–E1, and teachings, opinions and hypotheses stay at E0. A retelling (`study-text`) is never `proven`.
+Two axes. `record_status` says whether the **record** is right; `evidence_level` (E0–E4) says how strong the **claim** is. For `basis: own-text` (the document speaking in its own voice) `proven` means only: the document really says this, as confirmed by a verifier who is not the writer. It does not mean the claim is true: such findings stay at E0–E1, and teachings, opinions and hypotheses stay at E0. A retelling (`study-text`) is never `proven`. Findings of type `teaching` carry `external: caveat`: a school teaching may be
+quoted outside only labelled as the school's teaching, never as a research result (ADR-0008, owner decision 1).
 
 ## Known limits
 
 - Sources used by core findings are mostly not appraised (checker warning K15): a content hub retells; appraisal of the named works belongs to the research corners.
-- `links_research` targets in other corners resolve only with `check_knowledge.py --corners` (warning K19 here).
+- `links_research` targets in other corners resolve only with `check_knowledge.py --corners` (warning K19 here). Links to
+  private studies are kept as the fact of a link only (id and relation, no text; ADR-0007 D9, ADR-0008 D8).
 - `stated` means the record is checked but the claim rests on a retelling; `open` means the verifier rejected the record — it stays raw, is kept for audit and no document rests on it.
 - Personal data, funding, valuation and legal-entity content were removed in a privacy sweep (ids only in the assembly log, outside this repository). Patent records are applications, never granted patents.
 - Debate B (2026-12-09) corrections are applied to the crystals/chakras records and tagged `debate: {id: B}`; re-reading the paper changed scopes and open questions, not statuses (nothing became `proven` from it).
