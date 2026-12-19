@@ -1,0 +1,752 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-1102
+date: '2026-12-11'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: subagent (role EVIDENCE_REVIEWER)
+prompt_version: source-reading-verify/1.0 (run/deep/verify)
+inputs:
+- path: run/deep/readings/src-01.yaml
+  sha256: null
+- path: run/deep/readings/src-02.yaml
+  sha256: null
+- path: run/deep/readings/src-03.yaml
+  sha256: null
+- path: run/deep/readings/src-04.yaml
+  sha256: null
+- path: run/deep/readings/src-05.yaml
+  sha256: null
+- path: run/deep/readings/src-06.yaml
+  sha256: null
+- path: run/deep/readings/src-07.yaml
+  sha256: null
+- path: run/deep/readings/src-08.yaml
+  sha256: null
+- path: run/deep/readings/src-09.yaml
+  sha256: null
+- path: run/deep/readings/src-10.yaml
+  sha256: null
+- path: run/deep/readings/src-11.yaml
+  sha256: null
+- path: run/deep/readings/src-12.yaml
+  sha256: null
+- path: run/deep/readings/src-13.yaml
+  sha256: null
+- path: run/deep/readings/src-14.yaml
+  sha256: null
+- path: run/deep/readings/src-15.yaml
+  sha256: null
+- path: run/deep/readings/src-16.yaml
+  sha256: null
+- path: run/deep/readings/src-17.yaml
+  sha256: null
+- path: run/deep/readings/src-18.yaml
+  sha256: null
+- path: run/deep/readings/src-19.yaml
+  sha256: null
+- path: run/deep/readings/src-20.yaml
+  sha256: null
+- path: run/deep/readings/src-21.yaml
+  sha256: null
+outputs:
+- path: run/deep/verify/src-01.yaml
+  sha256: null
+- path: run/deep/verify/src-02.yaml
+  sha256: null
+- path: run/deep/verify/src-03.yaml
+  sha256: null
+- path: run/deep/verify/src-04.yaml
+  sha256: null
+- path: run/deep/verify/src-05.yaml
+  sha256: null
+- path: run/deep/verify/src-06.yaml
+  sha256: null
+- path: run/deep/verify/src-07.yaml
+  sha256: null
+- path: run/deep/verify/src-08.yaml
+  sha256: null
+- path: run/deep/verify/src-09.yaml
+  sha256: null
+- path: run/deep/verify/src-10.yaml
+  sha256: null
+- path: run/deep/verify/src-11.yaml
+  sha256: null
+- path: run/deep/verify/src-12.yaml
+  sha256: null
+- path: run/deep/verify/src-13.yaml
+  sha256: null
+- path: run/deep/verify/src-14.yaml
+  sha256: null
+- path: run/deep/verify/src-15.yaml
+  sha256: null
+- path: run/deep/verify/src-16.yaml
+  sha256: null
+- path: run/deep/verify/src-17.yaml
+  sha256: null
+- path: run/deep/verify/src-18.yaml
+  sha256: null
+- path: run/deep/verify/src-19.yaml
+  sha256: null
+- path: run/deep/verify/src-20.yaml
+  sha256: null
+- path: run/deep/verify/src-21.yaml
+  sha256: null
+counts:
+  attributions: 681
+  passed: 630
+  failed: 49
+  not_verified: 2
+spot_check:
+  not_checkable_sampling: verifiers re-tried open copies for more than half of the not-checkable items in most batches (see
+    each verify file)
+notes: 'Verifier is not the reader. Each verifier re-opened the cited pages, re-found the quotes (whitespace and markup normalised)
+  and opened the ASRP line named by the attribution. Default was reject. src-13/muzik-2018-neuroimage: 8 attributions read,
+  7 verify entries without index — matched by order up to the shorter list src-21/zodiac-astrology-tradition: 1 attributions
+  read, 2 verify entries without index — matched by order up to the shorter list'
+documents:
+- path: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  failed_ids: []
+  notes_en: 7 attribution checks, 7 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 7 проверок атрибуций, 7 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/anatomy-of-a-phone-call
+  findings_checked: 2
+  passed: 2
+  failed: 0
+  failed_ids: []
+  notes_en: 2 attribution checks, 2 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 2 проверок атрибуций, 2 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment
+  findings_checked: 21
+  passed: 21
+  failed: 0
+  failed_ids: []
+  notes_en: 21 attribution checks, 21 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 21 проверок атрибуций, 21 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  failed_ids: []
+  notes_en: 7 attribution checks, 7 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 7 проверок атрибуций, 7 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms
+  findings_checked: 1
+  passed: 1
+  failed: 0
+  failed_ids: []
+  notes_en: 1 attribution checks, 1 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 1 проверок атрибуций, 1 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  failed_ids: []
+  notes_en: 7 attribution checks, 7 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 7 проверок атрибуций, 7 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization
+  findings_checked: 2
+  passed: 2
+  failed: 0
+  failed_ids: []
+  notes_en: 2 attribution checks, 2 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 2 проверок атрибуций, 2 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/communication-protocols-the-language-of-electronic-devices
+  findings_checked: 1
+  passed: 1
+  failed: 0
+  failed_ids: []
+  notes_en: 1 attribution checks, 1 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 1 проверок атрибуций, 1 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm
+  findings_checked: 17
+  passed: 15
+  failed: 2
+  failed_ids:
+  - muzik-2018-neuroimage#7
+  - muzik-2018-neuroimage#8
+  notes_en: 17 attribution checks, 15 passed, 2 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 17 проверок атрибуций, 15 прошли, 2 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif
+  findings_checked: 21
+  passed: 20
+  failed: 1
+  failed_ids:
+  - frohlich-coherence-line#2
+  notes_en: 21 attribution checks, 20 passed, 1 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 21 проверок атрибуций, 20 прошли, 1 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/docling-in-working-with-texts-languages-and-knowledge
+  findings_checked: 18
+  passed: 15
+  failed: 3
+  failed_ids:
+  - docling#2
+  - docling#5
+  - docling#6
+  notes_en: 18 attribution checks, 15 passed, 3 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 18 проверок атрибуций, 15 прошли, 3 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/does-magic-exist
+  findings_checked: 20
+  passed: 17
+  failed: 3
+  failed_ids:
+  - semmelweis-wikipedia#2
+  - semmelweis-wikipedia#8
+  - semmelweis-wikipedia#9
+  notes_en: 20 attribution checks, 17 passed, 3 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 20 проверок атрибуций, 17 прошли, 3 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir
+  findings_checked: 26
+  passed: 23
+  failed: 3
+  failed_ids:
+  - reimann-2017#5
+  - wikipedia-links#2
+  - wojciechowski-toys#1
+  notes_en: 26 attribution checks, 23 passed, 3 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 26 проверок атрибуций, 23 прошли, 3 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one
+  findings_checked: 4
+  passed: 4
+  failed: 0
+  failed_ids: []
+  notes_en: 4 attribution checks, 4 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 4 проверок атрибуций, 4 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two
+  findings_checked: 11
+  passed: 10
+  failed: 1
+  failed_ids:
+  - semmelweis-history#8
+  notes_en: 11 attribution checks, 10 passed, 1 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 11 проверок атрибуций, 10 прошли, 1 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/google-adk-and-startup-technical-guide-ai-agents
+  findings_checked: 11
+  passed: 11
+  failed: 0
+  failed_ids: []
+  notes_en: 11 attribution checks, 11 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 11 проверок атрибуций, 11 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/hard-in-learning-easy-in-space
+  findings_checked: 1
+  passed: 1
+  failed: 0
+  failed_ids: []
+  notes_en: 1 attribution checks, 1 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 1 проверок атрибуций, 1 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight
+  findings_checked: 12
+  passed: 12
+  failed: 0
+  failed_ids: []
+  notes_en: 12 attribution checks, 12 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 12 проверок атрибуций, 12 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five
+  findings_checked: 1
+  passed: 1
+  failed: 0
+  failed_ids: []
+  notes_en: 1 attribution checks, 1 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 1 проверок атрибуций, 1 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four
+  findings_checked: 15
+  passed: 12
+  failed: 3
+  failed_ids:
+  - uk-mod-released-ufo-files#4
+  - uk-mod-released-ufo-files#5
+  - uk-mod-released-ufo-files#8
+  notes_en: 15 attribution checks, 12 passed, 3 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 15 проверок атрибуций, 12 прошли, 3 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine
+  findings_checked: 5
+  passed: 5
+  failed: 0
+  failed_ids: []
+  notes_en: 5 attribution checks, 5 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 5 проверок атрибуций, 5 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one
+  findings_checked: 9
+  passed: 7
+  failed: 2
+  failed_ids:
+  - arecibo-message-1974#2
+  - arecibo-message-1974#3
+  notes_en: 9 attribution checks, 7 passed, 2 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 9 проверок атрибуций, 7 прошли, 2 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven
+  findings_checked: 12
+  passed: 9
+  failed: 3
+  failed_ids:
+  - lazar-claims-interviews-hm7#2
+  - lazar-claims-interviews-hm7#4
+  - lazar-claims-interviews-hm7#8
+  notes_en: 12 attribution checks, 9 passed, 3 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 12 проверок атрибуций, 9 прошли, 3 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six
+  findings_checked: 12
+  passed: 11
+  failed: 1
+  failed_ids:
+  - wp-area-51#4
+  notes_en: 12 attribution checks, 11 passed, 1 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 12 проверок атрибуций, 11 прошли, 1 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  failed_ids: []
+  notes_en: 7 attribution checks, 7 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 7 проверок атрибуций, 7 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii
+  findings_checked: 18
+  passed: 15
+  failed: 3
+  failed_ids:
+  - nyt-1979-cia-ufo-papers#1
+  - nyt-1979-cia-ufo-papers#2
+  - nyt-1979-cia-ufo-papers#3
+  notes_en: 18 attribution checks, 15 passed, 3 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 18 проверок атрибуций, 15 прошли, 3 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three
+  findings_checked: 12
+  passed: 12
+  failed: 0
+  failed_ids: []
+  notes_en: 12 attribution checks, 12 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 12 проверок атрибуций, 12 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two
+  findings_checked: 17
+  passed: 14
+  failed: 3
+  failed_ids:
+  - wiki-evpatoria-center#1
+  - wiki-message-to-the-aliens#1
+  - wiki-oleg-rzhiga#1
+  notes_en: 17 attribution checks, 14 passed, 3 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 17 проверок атрибуций, 14 прошли, 3 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong
+  findings_checked: 6
+  passed: 6
+  failed: 0
+  failed_ids: []
+  notes_en: 6 attribution checks, 6 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 6 проверок атрибуций, 6 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice
+  findings_checked: 21
+  passed: 13
+  failed: 8
+  failed_ids:
+  - spiricom-history-account#1
+  - spiricom-history-account#2
+  - spiricom-history-account#3
+  - spiricom-history-account#4
+  - spiricom-history-account#5
+  - spiricom-history-account#6
+  - spiricom-history-account#7
+  - spiricom-history-account#8
+  notes_en: 21 attribution checks, 13 passed, 8 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 21 проверок атрибуций, 13 прошли, 8 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples
+  findings_checked: 7
+  passed: 6
+  failed: 1
+  failed_ids:
+  - agent-engine-docs#4
+  notes_en: 7 attribution checks, 6 passed, 1 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 7 проверок атрибуций, 6 прошли, 1 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026
+  findings_checked: 12
+  passed: 11
+  failed: 1
+  failed_ids:
+  - nvidia-blog#3
+  notes_en: 12 attribution checks, 11 passed, 1 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 12 проверок атрибуций, 11 прошли, 1 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus
+  findings_checked: 12
+  passed: 12
+  failed: 0
+  failed_ids: []
+  notes_en: 12 attribution checks, 12 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 12 проверок атрибуций, 12 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026
+  findings_checked: 6
+  passed: 6
+  failed: 0
+  failed_ids: []
+  notes_en: 6 attribution checks, 6 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 6 проверок атрибуций, 6 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/know-your-caste
+  findings_checked: 2
+  passed: 2
+  failed: 0
+  failed_ids: []
+  notes_en: 2 attribution checks, 2 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 2 проверок атрибуций, 2 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/liberate-yourself
+  findings_checked: 3
+  passed: 3
+  failed: 0
+  failed_ids: []
+  notes_en: 3 attribution checks, 3 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 3 проверок атрибуций, 3 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/magical-technologies-part-one
+  findings_checked: 21
+  passed: 21
+  failed: 0
+  failed_ids: []
+  notes_en: 21 attribution checks, 21 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 21 проверок атрибуций, 21 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes
+  findings_checked: 1
+  passed: 1
+  failed: 0
+  failed_ids: []
+  notes_en: 1 attribution checks, 1 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 1 проверок атрибуций, 1 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk
+  findings_checked: 6
+  passed: 6
+  failed: 0
+  failed_ids: []
+  notes_en: 6 attribution checks, 6 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 6 проверок атрибуций, 6 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/philosophy-and-the-secret-meaning-donation
+  findings_checked: 1
+  passed: 1
+  failed: 0
+  failed_ids: []
+  notes_en: 1 attribution checks, 1 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 1 проверок атрибуций, 1 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam
+  findings_checked: 10
+  passed: 10
+  failed: 0
+  failed_ids: []
+  notes_en: 10 attribution checks, 10 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 10 проверок атрибуций, 10 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future
+  findings_checked: 21
+  passed: 21
+  failed: 0
+  failed_ids: []
+  notes_en: 21 attribution checks, 21 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 21 проверок атрибуций, 21 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications
+  findings_checked: 12
+  passed: 11
+  failed: 1
+  failed_ids:
+  - kaznacheev-mikhailova-1981#2
+  notes_en: 12 attribution checks, 11 passed, 1 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 12 проверок атрибуций, 11 прошли, 1 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/rs-latch-explained-how-the-simplest-memory-element-works
+  findings_checked: 4
+  passed: 4
+  failed: 0
+  failed_ids: []
+  notes_en: 4 attribution checks, 4 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 4 проверок атрибуций, 4 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens
+  findings_checked: 1
+  passed: 1
+  failed: 0
+  failed_ids: []
+  notes_en: 1 attribution checks, 1 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 1 проверок атрибуций, 1 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/the-path-to-the-spirit-or-the-warrior-s-way
+  findings_checked: 9
+  passed: 9
+  failed: 0
+  failed_ids: []
+  notes_en: 9 attribution checks, 9 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 9 проверок атрибуций, 9 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-
+  findings_checked: 36
+  passed: 36
+  failed: 0
+  failed_ids: []
+  notes_en: 36 attribution checks, 36 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 36 проверок атрибуций, 36 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  failed_ids: []
+  notes_en: 7 attribution checks, 7 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 7 проверок атрибуций, 7 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped
+  findings_checked: 21
+  passed: 20
+  failed: 1
+  failed_ids:
+  - sudakov-2012-noncontact-transmission-rats#3
+  notes_en: 21 attribution checks, 20 passed, 1 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 21 проверок атрибуций, 20 прошли, 1 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/the-society-of-magi-a-fragment-of-the-artifacts-course
+  findings_checked: 2
+  passed: 2
+  failed: 0
+  failed_ids: []
+  notes_en: 2 attribution checks, 2 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 2 проверок атрибуций, 2 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/the-voice-ai-agent-that-doesnt-own-the-call
+  findings_checked: 3
+  passed: 3
+  failed: 0
+  failed_ids: []
+  notes_en: 3 attribution checks, 3 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 3 проверок атрибуций, 3 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/time-as-medicine-prospective-asrp-research-in-biomedicine
+  findings_checked: 5
+  passed: 5
+  failed: 0
+  failed_ids: []
+  notes_en: 5 attribution checks, 5 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 5 проверок атрибуций, 5 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m
+  findings_checked: 2
+  passed: 2
+  failed: 0
+  failed_ids: []
+  notes_en: 2 attribution checks, 2 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 2 проверок атрибуций, 2 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/totem-or-magical-animal-of-power
+  findings_checked: 13
+  passed: 13
+  failed: 0
+  failed_ids: []
+  notes_en: 13 attribution checks, 13 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 13 проверок атрибуций, 13 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya
+  findings_checked: 8
+  passed: 8
+  failed: 0
+  failed_ids: []
+  notes_en: 8 attribution checks, 8 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 8 проверок атрибуций, 8 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics
+  findings_checked: 2
+  passed: 2
+  failed: 0
+  failed_ids: []
+  notes_en: 2 attribution checks, 2 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 2 проверок атрибуций, 2 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue
+  findings_checked: 14
+  passed: 13
+  failed: 1
+  failed_ids:
+  - jambonz-platform#2
+  notes_en: 14 attribution checks, 13 passed, 1 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 14 проверок атрибуций, 13 прошли, 1 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi
+  findings_checked: 20
+  passed: 15
+  failed: 5
+  failed_ids:
+  - kaznacheev-mikhailova-1981-dreams-bio#2
+  - kaznacheev-mikhailova-1981-dreams-bio#3
+  - perov-rabbit-experiments-1965-67-dreams-bio#5
+  - wojciechowski-electronic-toys-dreams-bio#2
+  - wojciechowski-electronic-toys-dreams-bio#3
+  notes_en: 20 attribution checks, 15 passed, 5 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 20 проверок атрибуций, 15 прошли, 5 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic
+  findings_checked: 20
+  passed: 19
+  failed: 1
+  failed_ids:
+  - author-earth-consciousness-articles#2
+  notes_en: 20 attribution checks, 19 passed, 1 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 20 проверок атрибуций, 19 прошли, 1 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/what-is-cocoon-the-art-of-dreaming-first-gate
+  findings_checked: 6
+  passed: 6
+  failed: 0
+  failed_ids: []
+  notes_en: 6 attribution checks, 6 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 6 проверок атрибуций, 6 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/when-everything-fell-into-place
+  findings_checked: 6
+  passed: 6
+  failed: 0
+  failed_ids: []
+  notes_en: 6 attribution checks, 6 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 6 проверок атрибуций, 6 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/why-am-i-so-complicated
+  findings_checked: 17
+  passed: 14
+  failed: 3
+  failed_ids:
+  - bratsberg-rogeberg-flynn-reversal#2
+  - woodley-2013-victorians#3
+  - woodley-2013-victorians#4
+  notes_en: 17 attribution checks, 14 passed, 3 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 17 проверок атрибуций, 14 прошли, 3 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation
+  findings_checked: 1
+  passed: 1
+  failed: 0
+  failed_ids: []
+  notes_en: 1 attribution checks, 1 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 1 проверок атрибуций, 1 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird
+  findings_checked: 16
+  passed: 16
+  failed: 0
+  failed_ids: []
+  notes_en: 16 attribution checks, 16 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 16 проверок атрибуций, 16 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.
+- path: documents/you-have-the-right
+  findings_checked: 4
+  passed: 4
+  failed: 0
+  failed_ids: []
+  notes_en: 4 attribution checks, 4 passed, 0 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 4 проверок атрибуций, 4 прошли, 0 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция и
+    остаются открытыми.
+- path: (no finding located)
+  findings_checked: 26
+  passed: 25
+  failed: 1
+  failed_ids:
+  - arecibo-message-wikipedia#3
+  notes_en: 26 attribution checks, 25 passed, 1 failed or not verified; failed ones are listed as source#attribution and stay
+    open.
+  notes_ru: 26 проверок атрибуций, 25 прошли, 1 не прошли или не проверены; непрошедшие перечислены как источник#атрибуция
+    и остаются открытыми.

@@ -1,0 +1,101 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-the-voice-ai-agent-that-doesnt-own-the-call
+  path: documents/the-voice-ai-agent-that-doesnt-own-the-call
+  title_en: 'The Voice AI Agent That Doesn''t Own the Phone Call: Four Channels, Honest Constraints, and an Agent That Calls
+    Itself'
+  title_ru: 'Voice AI агент, который не владеет телефонным звонком: четыре канала, честные ограничения и агент, который звонит
+    сам себе'
+  author_en: 'Mykhailo Kapustin (metadata: ''Original work by Mykhailo Kapustin''; the text itself has no byline)'
+  genre: practice-guide
+  topic: ai-and-software
+  series:
+    id: production-telephony-systems
+    part: 4
+    of: 4
+  thesis_en: 'A voice AI agent embedded in a real call centre works because of the architecture around it, not because the
+    model is good: the gateway owns the call, the model owns the dialogue and the backend owns state and policy, over four
+    purpose-split channels; when one agent''s scope grows and quality drops the fix is decomposition, and the only reliable
+    test is rigorous self-testing against real-call failures.'
+  thesis_ru: 'Voice AI агент в реальном колл-центре работает благодаря архитектуре вокруг него, а не хорошей модели: шлюз
+    владеет звонком, модель — диалогом, бэкенд — состоянием и политикой, по четырём каналам, разделённым по назначению; когда
+    зона одного агента растёт и качество падает, помогает декомпозиция, а единственный надёжный тест — строгое самотестирование
+    на сбоях реальных звонков.'
+  rests_on:
+  - finding: f-vagent-takeaway-architecture
+    relation: supports
+  - finding: f-vagent-ownership-rule
+    relation: supports
+  - finding: f-vagent-four-channels
+    relation: supports
+  - finding: f-vagent-why-split-channels
+    relation: supports
+  - finding: f-vagent-backend-decides
+    relation: supports
+  - finding: f-vagent-scope-growth-quality-drop
+    relation: supports
+  - finding: f-vagent-decompose-decision
+    relation: supports
+  - finding: f-vagent-lesson-split-not-tune
+    relation: supports
+  - finding: f-vagent-no-hallucination-by-structure
+    relation: supports
+  - finding: f-vagent-digits-lost
+    relation: supports
+  - finding: f-vagent-problems-only-on-real-calls
+    relation: supports
+  - finding: f-vagent-self-test-framework
+    relation: supports
+  - finding: f-vagent-takeaway-testing-only-way
+    relation: supports
+  source_base_en: 'The article rests on the author''s own experience of one unnamed production integration and on his own
+    analysis of real calls and test sessions. No numbers are given: no call counts, error rates, thresholds, dates of the
+    project or provider names. The only explicit citations are links to earlier parts of the same series by the same author.
+    The claims are practice lessons (E0/E1), not measured results; the quality decline of the large agent is reported without
+    a metric.'
+  source_base_ru: 'Статья опирается на личный опыт автора по одной безымянной production-интеграции и на его собственный анализ
+    реальных звонков и тестовых сессий. Чисел нет: ни числа звонков, ни долей ошибок, ни порогов, ни дат проекта, ни имён
+    провайдеров. Единственные явные ссылки — на предыдущие части той же серии того же автора. Утверждения — практические уроки
+    (E0/E1), а не измеренные результаты; падение качества у большого агента описано без метрики.'
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue
+    relation: part_of_series
+    note_en: Part one of the series, linked at the top of the article; covers the Jambonz call flow this article builds on.
+    evidence: content.en.md:9
+    note_ru: Часть первая серии, ссылка вверху статьи; описывает поток звонка Jambonz, на котором строится эта статья.
+  - document: documents/anatomy-of-a-phone-call
+    relation: part_of_series
+    note_en: Part two, linked at the top; explains Leg A / Leg B.
+    evidence: content.en.md:9
+    note_ru: Часть вторая, ссылка вверху; объясняет Leg A / Leg B.
+  - document: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation
+    relation: part_of_series
+    note_en: Part three, cited by title but with a link path that does not resolve in this corner; covers PBX queue and state
+      reconciliation.
+    evidence: content.en.md:9
+    note_ru: Часть третья, названа по заголовку, но путь ссылки не разрешается в этом уголке; описывает очередь PBX и сверку
+      состояний.
+  links_research: []
+  links_other_hubs:
+  - target: 'publication: Kapustin2000 technical-articles series ''Production Telephony Systems'''
+    relation: part_of
+    note_en: Metadata names this as part 4 of the series; the series lives in the author's GitHub publications.
+    note_ru: В метаданных указано, что это часть 4 серии; серия лежит в GitHub-публикациях автора.
+  open_questions_en:
+  - Which platform and which voice-AI provider are meant (the text names neither)?
+  - What were the call volumes, error rates and the confidence threshold behind the four problems?
+  - Why does the link ../final-production-telephony-state-machine not resolve to part three?
+  - 'Which statement is right: all four problems were found on real calls, or the first two were found by the self-test corpus?'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  open_questions_ru:
+  - Какие платформа и провайдер голосового ИИ имеются в виду (текст не называет ни ту, ни другого)?
+  - Каковы были объёмы звонков, доли ошибок и порог уверенности за четырьмя проблемами?
+  - Почему ссылка ../final-production-telephony-state-machine не разрешается в часть три?
+  - 'Какое утверждение верно: все четыре проблемы найдены на реальных звонках или первые две найдены корпусом самотестов?'
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'

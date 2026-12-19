@@ -1,0 +1,1958 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-tron-origin-1984-sakamura
+  claim_en: TRON began in 1984 under Professor Ken Sakamura as a Japanese attempt to build an IT infrastructure independent
+    of Western, US-led dominance.
+  claim_ru: ТРОН возник в 1984 году под руководством профессора Кена Сакамуры как попытка Японии создать независимую ИТ-инфраструктуру,
+    свободную от доминирования западных стран во главе с США.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of web sources in an ASRP school article; the linked sources were not opened.
+  scope_ru: Пересказ веб-источников в школьной статье ASRP; указанные источники не открывались.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:1
+    quote: под руководством профессора Кена Сакамуры, был попыткой Япониии создать независимую ИТ-инфраструктуру, свободную
+      от доминирования западных стран
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A primary TRON Project or Sakamura source dating the project start to another year or describing its
+    aim as other than independence from Western-led IT.
+  falsifiable_by_ru: Первичный источник TRON Project или Сакамуры, относящий начало проекта к другому году или описывающий
+    его цель иначе, чем независимость от IT под руководством Запада.
+  alternatives_en:
+  - The independence motive may be the author's reading; the project's stated aim was technical (an open real-time architecture).
+  alternatives_ru:
+  - Мотив независимости может быть прочтением автора; заявленная цель проекта была технической (открытая архитектура реального
+    времени).
+  assumptions_en:
+  - The article's one-sentence framing of the 1984 start and its motive is accurate.
+  assumptions_ru:
+  - Однофразовое изложение начала 1984 года и мотива в статье точно.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-launch-nucleus-name
+  claim_en: The article says Sakamura of the University of Tokyo launched the TRON project in 1984 and calls it the real-time
+    operating system "Nucleus"; the name Nucleus is as printed and is not explained.
+  claim_ru: Статья говорит, что Сакамура из Токийского университета запустил в 1984 году проект TRON и называет его операционной
+    системой реального времени «Nucleus»; название дано как напечатано и не поясняется.
+  type: observation
+  polarity: positive
+  scope_en: Name as printed in the article; the linked page was not opened.
+  scope_ru: Название как напечатано в статье; страница по ссылке не открывалась.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tron-org-itron
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:5
+    quote: запустил инициативу проекта TRON — операционной системы реального времени Nucleus
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-open-architecture-goal
+  claim_en: TRON was meant as an "open architecture" that would join household appliances, cars, networks and embedded devices
+    into one computing space, not merely an OS for a computer.
+  claim_ru: TRON задумывалась как «открытая архитектура», объединяющая бытовую технику, автомобили, сети и встраиваемые устройства
+    в единое вычислительное пространство, а не просто ОС для компьютера.
+  type: definition
+  polarity: positive
+  scope_en: Retelling of web sources in an ASRP school article; the linked sources were not opened.
+  scope_ru: Пересказ веб-источников в школьной статье ASRP; указанные источники не открывались.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:5
+    quote: позволяющая объединить бытовую технику, автомобили, сети и встраиваемые устройства в единое вычислительное пространство
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: TRON Project design documents stating a narrower aim (for example only an embedded OS) than joining appliances,
+    cars, networks and embedded devices.
+  falsifiable_by_ru: Проектные документы TRON Project, называющие более узкую цель (например, только встраиваемая ОС), чем
+    объединение техники, автомобилей, сетей и встраиваемых устройств.
+  alternatives_en:
+  - The goal may have grown later; the early 1980s aim may have been narrower.
+  alternatives_ru:
+  - Цель могла вырасти позже; ранняя цель 1980-х могла быть уже.
+  assumptions_en:
+  - The article's wording describes the original design goal, not a later retrospective.
+  assumptions_ru:
+  - Формулировка статьи описывает исходную цель проекта, а не позднюю ретроспективу.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-ubiquitous-computing-base
+  claim_en: The TRON architecture was meant to be the base for "ubiquitous computers" long before the term became fashionable.
+  claim_ru: Архитектура TRON должна была стать базой для «вездесущих компьютеров» (повсеместных вычислений) задолго до того,
+    как термин стал модным.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of web sources in an ASRP school article; the linked sources were not opened.
+  scope_ru: Пересказ веб-источников в школьной статье ASRP; указанные источники не открывались.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ethw-tron-milestone
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:5
+    quote: Архитектура TRON должна была стать базой для «вездесущих компьютеров» (повсеместных вычислений), задолго до того,
+      как термин стал модным
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The ETHW milestone text, or TRON Project texts, not describing TRON as a base for ubiquitous computing,
+    or placing the term earlier than TRON's concept.
+  falsifiable_by_ru: Текст вехи ETHW или материалы TRON Project не описывают TRON как основу повсеместных вычислений либо
+    относят термин ко времени раньше концепции TRON.
+  alternatives_en:
+  - The claim may be retrospective labelling of a design that was aimed at embedded control.
+  alternatives_ru:
+  - Утверждение может быть ретроспективной маркировкой проекта, нацеленного на встраиваемое управление.
+  assumptions_en:
+  - The linked ETHW page says what the article says; it was not opened by this run.
+  assumptions_ru:
+  - Связанная страница ETHW говорит то, что статья; этим прогоном она не открывалась.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): ethw-tron-milestone — partly, see f-chk-ethw-tron-milestone-1.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-itron-embedded-spec
+  claim_en: The ITRON branch (Industrial TRON) specification appeared by the late 1980s for resource-limited embedded systems
+    (8/16-bit controllers, later 32-bit).
+  claim_ru: 'Ветвь ITRON (Industrial TRON): спецификация появилась к концу 1980-х для встраиваемых систем с ограниченными
+    ресурсами (8/16-битные контроллеры, позже 32-битные).'
+  type: definition
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tron-literature-implicit
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:7
+    quote: (8/16‑битные контроллеры) и далее — 32‑битные
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says the ITRON specification appeared by the late 1980s; line 7 says the first implementations appeared by
+      then and that the specification was developed for embedded systems. The claim merges the two and shifts the date from
+      implementations to the specification.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-itron-mass-consumer-use
+  claim_en: '"According to the description", ITRON kernels entered mass use in consumer devices, from audio and video equipment
+    to household appliances and communication gear.'
+  claim_ru: «Согласно описанию», ядра ITRON вошли в массовое использование в потребительских устройствах — от аудио- и видеотехники
+    до бытовых приборов и оборудования связи.
+  type: observation
+  polarity: positive
+  scope_en: The "description" is not named, so the source of the statement is unknown.
+  scope_ru: «Описание» не названо, источник утверждения неизвестен.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tron-literature-implicit
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:7
+    quote: были внедрены в массовое использование потребительских устройств — от аудио- и видеотехники до бытовых приборов
+      и оборудования для связи
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-first-commercial-1986-87
+  claim_en: The first commercial implementations, ITRON/68K and ITRON/32, appeared in 1986-1987 from leading Japanese manufacturers.
+  claim_ru: Первые коммерческие реализации ITRON/68K и ITRON/32 появились в 1986–1987 годах у ведущих японских производителей.
+  type: observation
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:11
+    quote: В 1986–1987 годах появились первые коммерческие реализации ITRON/68K, ITRON/32 от ведущих японских производителей.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-family-itron-btron-ctron
+  claim_en: 'The TRON architecture was designed at large scale from the start as families: ITRON (embedded devices), BTRON
+    (workstations/PCs), CTRON (centralised systems).'
+  claim_ru: 'Архитектура TRON с самого начала задумывалась как набор семейств: ITRON (встроенные устройства), BTRON (рабочие
+    станции/ПК), CTRON (централизованные системы).'
+  type: definition
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:11
+    quote: семейства ITRON (встроенные устройства), BTRON (рабочие станции/ПК), CTRON (централизованные системы)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-invisible-consumer-use
+  claim_en: 'ITRON kernels were used in household and audiovisual equipment (televisions, digital cameras, network set-top
+    boxes), in vehicles and in industrial automation: wide but almost invisible use.'
+  claim_ru: 'Ядра ITRON использовались в бытовой и аудиовизуальной технике (телевизоры, цифровые камеры, сетевые приставки),
+    на транспорте и в промышленной автоматике: широкое, но почти незаметное применение.'
+  type: observation
+  polarity: positive
+  scope_en: Retelling of web sources in an ASRP school article; the linked sources were not opened.
+  scope_ru: Пересказ веб-источников в школьной статье ASRP; указанные источники не открывались.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:12
+    quote: ITRON-ядра использовались в бытовой и аудиовизуальной технике (телевизоры, цифровые камеры, сетевые приставки)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-btron-schools-resisted
+  claim_en: The BTRON branch was planned for Japanese schools as a domestic OS but the project met resistance.
+  claim_ru: Ветвь BTRON планировалась для японских школ как отечественная ОС, но проект столкнулся с сопротивлением.
+  type: observation
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:13
+    quote: BTRON-ветвь планировалась для японских школ как отечественная ОС, но проект столкнулся с сопротивлением.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-btron-schools-protectionism
+  claim_en: The plan to introduce BTRON-PC in Japanese schools was, per the article, perceived as protectionism by the USA;
+    the support cited is an online hobbyist forum thread.
+  claim_ru: План внедрения BTRON-PC в японских школах, по статье, был воспринят как протекционизм со стороны США; в качестве
+    опоры указана ветка любительского форума.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of web sources in an ASRP school article; the linked sources were not opened.
+  scope_ru: Пересказ веб-источников в школьной статье ASRP; указанные источники не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: oesf-forum-btron-schools
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:26
+    quote: план внедрения BTRON-PC в японских школах был воспринят как протекционизм со стороны США
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-ahead-by-architecture
+  claim_en: The article judges that Japan was ahead of the world in the 1980s not in level of development but in architectural
+    thinking, which is why TRON "was ahead of its time".
+  claim_ru: Статья считает, что Япония в 1980-х опережала мир не по уровню развития, а по архитектурному мышлению, поэтому
+    TRON «опередила своё время».
+  type: opinion
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:5
+    quote: Япония обгоняет мир, но не по уровню развития — по архитектурному мышлению
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim adds a causal link ("which is why TRON was ahead of its time") between the line-5 statement and the heading
+      on line 15; the quote states only the architectural-thinking judgement. Inferred connection, not stated at the locator.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-designed-embedded-light-scalable
+  claim_en: TRON was designed from the start as a system embedded in everyday things, with minimal resources, a light kernel
+    and scalability from 8-bit to 32/64-bit.
+  claim_ru: 'TRON с самого начала проектировалась как система, встроенная в повседневные вещи: минимум ресурсов, лёгкое ядро,
+    масштабируемость от 8 до 32/64 бит.'
+  type: observation
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:17
+    quote: с самого начала проектировалась как встроенная в повседневные вещи система, а не только как ОС для ПК
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-hfds-connected-everything
+  claim_en: The idea of "everything connected", where surrounding objects become computing nodes, was already present in the
+    1980s and TRON called it HFDS (Highly Functionally Distributed System).
+  claim_ru: Идея «всего соединённого», когда окружающие объекты становятся вычислительными узлами, была заложена ещё в 1980-х,
+    и TRON называл её HFDS (Highly Functionally Distributed System).
+  type: observation
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:18
+    quote: называл это HFDS (Highly Functionally Distributed System)
+    relation: supports
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:18
+    quote: идея «всего соединённого» — когда объекты вокруг нас становятся вычислительными узлами — была заложена ещё в 1980-х
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-open-spec-many-implementations
+  claim_en: The TRON Project published its specifications and allowed many implementations; Japanese manufacturers could adapt
+    an ITRON kernel to their own chips without multinational bureaucracy.
+  claim_ru: Проект TRON публиковал спецификации и допускал множество реализаций; японские производители могли адаптировать
+    ядро ITRON под свой чип без многонациональной бюрократии.
+  type: observation
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:20
+    quote: Project публиковала спецификации, давала возможность множеству реализаций.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-ready-for-iot
+  claim_en: The article concludes that TRON was ready for the era of IoT long before IoT was talked about at scale.
+  claim_ru: Статья заключает, что TRON была готова к эпохе IoT задолго до того, как о IoT стали массово говорить.
+  type: opinion
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:22
+    quote: была готова к эпохе IoT задолго до того, как начали массово говорить о IoT
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None as a fact — an evaluative conclusion; the record is wrong only if the article does not state it.
+    The underlying judgement would be weakened by evidence that TRON lacked network or security features IoT needed.
+  falsifiable_by_ru: Нет как факта — оценочный вывод; запись ошибочна, только если статья этого не говорит. Суждение ослабили
+    бы данные, что в TRON не было сетевых функций или безопасности, нужных IoT.
+  alternatives_en:
+  - Other embedded systems (for example vendor RTOSes) were equally ready for IoT; readiness is not specific to TRON.
+  alternatives_ru:
+  - Другие встраиваемые системы (например, коммерческие RTOS) были столь же готовы к IoT; готовность не уникальна для TRON.
+  assumptions_en:
+  - Lightness and scalability are what IoT needs; the article offers no test of this.
+  assumptions_ru:
+  - Лёгкость и масштабируемость — то, что нужно IoT; статья не проверяет это.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-why-resisted-heading
+  claim_en: The article frames the late-1980s external pressure on TRON as the world "declaring war" on it, then lists protectionism
+    claims, fragmentation, thin English documentation and standards such as POSIX as the causes.
+  claim_ru: Статья подаёт внешнее давление на TRON в конце 1980-х как «объявление войны» со стороны мира и называет причинами
+    обвинения в протекционизме, фрагментацию, слабую англоязычную документацию и стандарты вроде POSIX.
+  type: opinion
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:24
+    quote: Почему мир объявил войну ТРОН
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-fragmentation-compat
+  claim_en: Different manufacturers built their own versions of the ITRON kernel, which complicated global compatibility and
+    standardisation.
+  claim_ru: Разные производители создавали свои версии ядра ITRON, что усложняло глобальную совместимость и стандартизацию.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of web sources in an ASRP school article; the linked sources were not opened.
+  scope_ru: Пересказ веб-источников в школьной статье ASRP; указанные источники не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-tron-project
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:26
+    quote: различные производители создавали свои версии ITRON-ядра, что усложняло глобальную совместимость и стандартизацию
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-english-docs-late
+  claim_en: A lack of English-language documentation until the 2000s slowed foreign adoption.
+  claim_ru: Недостаток англоязычной документации до 2000-х тормозил зарубежное принятие.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of web sources in an ASRP school article; the linked sources were not opened.
+  scope_ru: Пересказ веб-источников в школьной статье ASRP; указанные источники не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-tron-project
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:27
+    quote: Недостаток англоязычной документации
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-niche-not-world-standard
+  claim_en: The article admits that TRON won locally but did not become a world-wide universal OS standard for PCs and servers;
+    it stayed a niche aimed mainly at Japan and embedded devices.
+  claim_ru: Статья признаёт, что TRON выиграла локально, но не стала мировым универсальным стандартом ОС для ПК и серверов;
+    осталась нишевой, ориентированной главным образом на Японию и встраиваемые устройства.
+  type: null-result
+  polarity: negative
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:30
+    quote: выиграла локально, но не стала мировым универсальным стандартом ОС для ПК/серверов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Evidence that TRON-based systems hold a leading share of the world PC or server OS market, which would
+    contradict the admission.
+  falsifiable_by_ru: Данные, что системы на базе TRON занимают лидирующую долю мирового рынка ОС для ПК или серверов, что
+    противоречило бы признанию.
+  alternatives_en:
+  - '''Won locally'' may overstate TRON''s local position outside embedded controllers.'
+  alternatives_ru:
+  - «Выиграла локально» может преувеличивать положение TRON вне встраиваемых контроллеров.
+  assumptions_en:
+  - Market share is the measure of being a world standard.
+  assumptions_ru:
+  - Мерой мирового стандарта считается рыночная доля.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-vs-qnx
+  claim_en: In the article's short comparison, TRON stands for lightness, mass use and flexibility, and the commercial QNX
+    microkernel RTOS for reliability, certification and a commercial focus (industrial automation, cars, POSIX).
+  claim_ru: В кратком сравнении статьи TRON означает лёгкость, массовость, гибкость, а коммерческая микроядерная RTOS QNX
+    — надёжность, сертификацию и коммерческий фокус (промышленная автоматика, автомобили, POSIX).
+  type: review-statement
+  polarity: positive
+  scope_en: A one-line comparison without a source or a measurement.
+  scope_ru: Однострочное сравнение без источника и измерений.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: qnx-rtos
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:37
+    quote: TRON = лёгкость, массовость, гибкость; QNX = надёжность, сертификация, коммерческий фокус.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-utkernel3-open-source
+  claim_en: At the 2023 TRON Symposium it was announced that uT-Kernel 3.0 was published as open source and that the organisers
+    run a contest in 2025 with microcontroller makers.
+  claim_ru: На симпозиуме TRON 2023 объявлено, что μT-Kernel 3.0 опубликована как открытый код и организаторы проводят в 2025
+    году конкурс с участием производителей микроконтроллеров.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of web sources in an ASRP school article; the linked sources were not opened.
+  scope_ru: Пересказ веб-источников в школьной статье ASRP; указанные источники не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: monoist-itmedia-tron-reports
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:44
+    quote: была опубликована как открытый код, и организаторами проводится конкурс в 2025 год
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): monoist-itmedia-tron-reports — partly, see f-chk-monoist-itmedia-tron-reports-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): monoist-itmedia-tron-reports — partly, see f-chk-monoist-itmedia-tron-reports-3.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-utkernel3-supported-cpus
+  claim_en: uT-Kernel 3.0 supports several microprocessors (ARM Cortex-M3/M4F/A9, RXv2) relevant to edge and IoT devices.
+  claim_ru: μT-Kernel 3.0 поддерживает ряд микропроцессоров (ARM Cortex-M3/M4F/A9, RXv2), актуальных для периферийных и IoT-устройств.
+  type: observation
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:45
+    quote: поддерживает множество микропроцессоров (ARM Cortex M3/M4F/A9, RXv2)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-esol-automotive-claim
+  claim_en: The firm eSOL states that it uses the T-Kernel API and the TRON architecture for automotive devices.
+  claim_ru: Фирма eSOL заявляет, что использует T-Kernel API и архитектуру TRON для автомобильных устройств.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of web sources in an ASRP school article; the linked sources were not opened.
+  scope_ru: Пересказ веб-источников в школьной статье ASRP; указанные источники не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: esol-tron-page
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:52
+    quote: заявляет, что использует T‑Kernel API и архитектуру TRON для автомобильных устройств
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-still-widely-used-japan
+  claim_en: A report is cited as saying that TRON-family operating systems (uITRON/uT-Kernel) are "still widely used inside
+    Japan" as an RTOS for embedded controllers.
+  claim_ru: Приводится отчёт, где сказано, что ОС семейства TRON (μITRON/μT-Kernel) «до сих пор широко используется внутри
+    Японии» как RTOS для встраиваемых контроллеров.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of web sources in an ASRP school article; the linked sources were not opened.
+  scope_ru: Пересказ веб-источников в школьной статье ASRP; указанные источники не открывались.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: monoist-itmedia-tron-reports
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:53
+    quote: до сих пор широко используется внутри Японии
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The cited Monoist report not saying this, or a survey showing TRON-family RTOS use in Japan is marginal.
+  falsifiable_by_ru: Цитируемый отчёт Monoist этого не говорит либо опрос показывает, что использование семейства TRON в Японии
+    незначительно.
+  alternatives_en:
+  - The report may refer to legacy installed base rather than new designs.
+  alternatives_ru:
+  - Отчёт может говорить об унаследованной установленной базе, а не о новых разработках.
+  assumptions_en:
+  - The article quotes the Japanese trade-press report accurately; the report was not opened by this run.
+  assumptions_ru:
+  - Статья верно приводит японский отраслевой отчёт; этим прогоном он не открывался.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): monoist-itmedia-tron-reports — supported, see f-chk-monoist-itmedia-tron-reports-2.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-tron-ai-contest-2025
+  claim_en: A "TRON x AI" contest on the uT-Kernel platform was announced for 2025, with foreign teams taking part.
+  claim_ru: В 2025 году объявлен конкурс «TRON × AI» на платформе μT-Kernel, участвуют зарубежные команды.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of web sources in an ASRP school article; the linked sources were not opened.
+  scope_ru: Пересказ веб-источников в школьной статье ASRP; указанные источники не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tron-org-site-blog
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:57
+    quote: конкурс “TRON × AI” на платформе
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-api-share-60-percent
+  claim_en: The article says the TRON Forum states that the TRON-RTOS API holds more than 60 percent of embedded-OS API use
+    in Japan as of 2025; no document or method is given.
+  claim_ru: 'Статья сообщает, что TRON Forum утверждает: API TRON-RTOS занимает более 60 % среди API встраиваемых ОС в Японии
+    на 2025 год; документ и метод не указаны.'
+  type: observation
+  polarity: positive
+  scope_en: Self-reported by an interested forum; the article gives no link for the figure.
+  scope_ru: Сообщено заинтересованным форумом; ссылки на цифру в статье нет.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: tron-forum-api-share
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:63
+    quote: "более 60\u202F% в Японии по состоянию на 2025 год"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A TRON Forum document, or an independent survey, giving a different share of embedded-OS API use in Japan
+    in 2025, or showing no such statement exists.
+  falsifiable_by_ru: Документ TRON Forum или независимый опрос с иной долей использования API встраиваемых ОС в Японии в 2025
+    году либо отсутствие такого заявления.
+  alternatives_en:
+  - The share may be measured on a narrow set of products or only on TRON Forum members.
+  alternatives_ru:
+  - Доля могла измеряться на узком наборе продуктов или лишь среди членов TRON Forum.
+  assumptions_en:
+  - The TRON Forum made the statement as the article reports; no document or method is given.
+  assumptions_ru:
+  - TRON Forum сделал заявление так, как сообщает статья; документ или метод не указаны.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): tron-forum-api-share — partly, see f-chk-tron-forum-api-share-1.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-space-missions-hayabusa-epsilon
+  claim_en: 'TRON-family kernels (uITRON, T-Kernel, uT-Kernel) are said to be used in Japanese space missions: subsystems
+    of Hayabusa (MUSES-C), the MINERVA robot, Hayabusa2, the Hisaki (SPRINT-A) spectroscopic satellite and the Epsilon launch
+    vehicle.'
+  claim_ru: 'Ядра семейства TRON (μITRON, T-Kernel, μT-Kernel) используются, по статье, в японских космических миссиях: подсистемы
+    Hayabusa (MUSES-C), робота MINERVA, Hayabusa2, спектроскопического спутника Hisaki (SPRINT-A) и ракеты-носителя Epsilon.'
+  type: observation
+  polarity: positive
+  scope_en: Rests on a vendor page and an IEEE milestone page named in the article; neither was opened.
+  scope_ru: Опирается на страницу вендора и страницу вехи IEEE, названные в статье; обе не открывались.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ubin-t2as-page
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:74
+    quote: включая подсистемы астероидного исследователя Hayabusa (MUSES-C), маленького робота MINERVA, преемника Hayabusa2,
+      орбитального спектроскопического спутника Hisaki (SPRINT-A) и подсистем ракеты-носителя Epsilon
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The UBIN T2AS page or mission documentation not listing TRON-family kernels in Hayabusa, MINERVA, Hayabusa2,
+    Hisaki or Epsilon subsystems.
+  falsifiable_by_ru: Страница UBIN T2AS или документация миссий не называет ядра семейства TRON в подсистемах Hayabusa, MINERVA,
+    Hayabusa2, Hisaki или Epsilon.
+  alternatives_en:
+  - The vendor page may refer to later products tested for space rather than flown on those missions; the article itself says
+    on line 12 that missions were not published.
+  alternatives_ru:
+  - Страница производителя может говорить о более поздних продуктах, испытанных для космоса, а не о полётах на этих миссиях;
+    сама статья на строке 12 говорит, что миссии не публиковались.
+  assumptions_en:
+  - The linked vendor page is an accurate source for the mission list; it was not opened by this run.
+  assumptions_ru:
+  - Связанная страница производителя — точный источник списка миссий; этим прогоном она не открывалась.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): ubin-t2as-page — partly, see f-chk-ubin-t2as-page-1.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-space-use-no-missions-published
+  claim_en: The article first says that specific satellites and missions using TRON-based RTOS have not been published (line
+    12), then names Hayabusa, MINERVA, Hisaki and Epsilon as published cases (lines 67 and 74).
+  claim_ru: Статья сначала говорит, что конкретные спутники и миссии на RTOS семейства TRON не публиковались (строка 12),
+    затем называет Hayabusa, MINERVA, Hisaki и Epsilon как опубликованные случаи (строки 67 и 74).
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Two statements within one article; the later ones cite vendor pages.
+  scope_ru: Два утверждения в одной статье; последние ссылаются на страницы вендоров.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:12
+    quote: Хотя конкретные спутники и миссии не публиковались
+    relation: supports
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:74
+    quote: включая подсистемы астероидного исследователя Hayabusa (MUSES-C)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-robotics-medical-smart-infra
+  claim_en: The article lists medical devices, industrial automation, production automation and smart infrastructure (homes,
+    cities, public services) as further places where TRON kernels run, "more often than we think", with no source for these.
+  claim_ru: Статья называет медицинские приборы, промышленную автоматику, автоматизацию производства и умную инфраструктуру
+    (дома, города, госсервисы) местами, где работают ядра TRON, «чаще, чем мы думаем», без источников.
+  type: observation
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:71
+    quote: Медицинские приборы, промышленная автоматика, автоматизация производства — там, где RTOS реального времени критически
+      важна
+    relation: supports
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:72
+    quote: дома, города и государственные сервисы работают на TRON-ядрах чаще, чем мы думаем
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-legacy-principles-claim
+  claim_en: The article judges that many modern devices, from industrial controllers to gateways and internet-access devices,
+    rest on principles first realised in TRON; no comparison or citation supports the priority claim.
+  claim_ru: Статья полагает, что многие современные устройства — от промышленных автоматов до шлюзов и устройств доступа в
+    интернет — основаны на принципах, впервые реализованных в TRON; приоритет ничем не подтверждён.
+  type: opinion
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:78
+    quote: основаны на принципах, впервые реализованных в рамках TRON
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A comparison showing the named device classes (controllers, gateways, internet-access devices) derive
+    from earlier non-TRON designs, or that TRON had no priority for these principles.
+  falsifiable_by_ru: Сравнение, показывающее, что названные классы устройств происходят от более ранних не-TRON разработок,
+    либо что у TRON нет приоритета в этих принципах.
+  alternatives_en:
+  - The principles (small real-time kernels, open specs) were developed in parallel by many projects.
+  alternatives_ru:
+  - Эти принципы (малые ядра реального времени, открытые спецификации) развивались параллельно многими проектами.
+  assumptions_en:
+  - Priority of realisation can be assigned to a single project; the article gives no comparison or citation.
+  assumptions_ru:
+  - Приоритет реализации можно приписать одному проекту; статья не даёт сравнения или ссылки.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-ussr-japan-links
+  claim_en: The article says the USSR, despite the iron curtain, kept close scientific and technological ties with Japan,
+    including exchange of experience and delivery of some electronic components.
+  claim_ru: Статья говорит, что СССР, несмотря на железный занавес, сохранял тесные научные и технологические связи с Японией,
+    включая обмен опытом и поставки некоторых электронных компонентов.
+  type: observation
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:3
+    quote: сохранял тесные научные и технологические связи с
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-soviet-first-pcs
+  claim_en: The article names the first Soviet personal computers as Vector 06Ts, Iskra-1030 and Korvet, "windows to the future"
+    for thousands of enthusiasts.
+  claim_ru: Статья называет первыми советскими персональными компьютерами «Вектор 06Ц», «Искра-1030» и «Корвет» — «окна в
+    будущее» для тысяч энтузиастов.
+  type: observation
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:3
+    quote: «Вектор 06Ц», «Искра-1030», «Корвет»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-closing-question-reader
+  claim_en: The article closes by inviting the reader to look at digital reality from another side and to see TRON as a starting
+    point for their own technological search.
+  claim_ru: Статья заканчивается приглашением взглянуть на цифровую реальность с другой стороны и увидеть TRON как отправную
+    точку для собственного технологического поиска.
+  type: opinion
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:82
+    quote: пришло время посмотреть на цифровую реальность с другой стороны
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-tron-symposium-rtos-scenarios
+  claim_en: The article says that the TRON symposium showed the use of TRON RTOS in smart-home, logistics and public-transport
+    scenarios, and cites a MONOist (ITmedia) page for it.
+  claim_ru: Статья говорит, что на симпозиуме TRON показано применение RTOS TRON в сценариях «умного дома», логистики и общественного
+    транспорта, и ссылается на страницу MONOist (ITmedia).
+  type: observation
+  polarity: positive
+  scope_en: 'Statement as made in the article, with a link to a page that was opened only by the source check. Added 2026-12-13
+    (partly-16) only so that a source check has a finding to attach to: no finding quoted this line. Wording kept to what
+    the line says; the semantic check of this record is pending.'
+  scope_ru: 'Утверждение в том виде, как оно сделано в статье, со ссылкой на страницу, открытую только проверкой источника.
+    Добавлено 2026-12-13 (partly-16) только затем, чтобы у проверки источника был вывод, к которому её привязать: эту строку
+    не цитировал ни один вывод. Формулировка не шире строки; смысловая проверка этой записи ещё не сделана.'
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: monoist-itmedia-tron-reports
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:58
+    quote: применение RTOS TRON в сценариях «умного дома», логистики, публичного транспорта и др
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): monoist-itmedia-tron-reports — partly, see f-chk-monoist-itmedia-tron-reports-4.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+- id: f-tron-t2as-product-example
+  claim_en: 'The article gives the product T2AS (T-Kernel 2.0 AeroSpace) as an example of use: an RTOS based on T-Kernel 2.0,
+    adapted to the aerospace field.'
+  claim_ru: 'Статья приводит продукт T2AS (T-Kernel 2.0 AeroSpace) как пример применения: ОСРВ на основе T-Kernel 2.0, адаптированная
+    к аэрокосмической области.'
+  type: observation
+  polarity: positive
+  scope_en: 'Statement as made in the article; the link at this line leads to uctec.com, not to the UBIN T2AS page. Added
+    2026-12-13 (partly-16) only so that a source check has a finding to attach to: no finding quoted this line. Wording kept
+    to what the line says; the semantic check of this record is pending.'
+  scope_ru: 'Утверждение в том виде, как оно сделано в статье; ссылка в этой строке ведёт на uctec.com, а не на страницу UBIN
+    T2AS. Добавлено 2026-12-13 (partly-16) только затем, чтобы у проверки источника был вывод, к которому её привязать: эту
+    строку не цитировал ни один вывод. Формулировка не шире строки; смысловая проверка этой записи ещё не сделана.'
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:48
+    quote: ОСРВ на основе T‑Kernel 2.0, адаптированная ккосмическая аэрокосмическая область
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): ubin-t2as-page — partly, see f-chk-ubin-t2as-page-2.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+- id: f-chk-ethw-tron-milestone-1
+  claim_en: 'Source check of f-tron-ubiquitous-computing-base: what the article attributes to ''ethw-tron-milestone'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-tron-ubiquitous-computing-base: то, что статья приписывает «ethw-tron-milestone», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: IEEE Milestone: TRON Real-time Operating System Family, 1984 (ETHW). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: IEEE Milestone: TRON Real-time Operating System Family, 1984 (ETHW). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ethw-tron-milestone
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:5
+    quote: Архитектура TRON должна была стать базой для «вездесущих компьютеров» (повсеместных вычислений), задолго до того,
+      как термин стал модным
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-07, ethw-tron-milestone #1), verdict partly. Difference: Page ties TRON to ubiquitous computing but
+      says nothing about the term being fashionable later or TRON preceding it by long. Verifier: pass — Quote verbatim on
+      ETHW page; "officially started in June 1984" confirmed. Nothing on the term being fashionable later.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"has designed the TRON open computer system architecture which will be useful for ubiquitous computing
+      of the future." — ETHW page, Historical significance, biography of Sakamura; also "The TRON Project was officially started
+      in June 1984"'
+    result: partly
+    difference: [scope]
+- id: f-chk-monoist-itmedia-tron-reports-1
+  claim_en: 'Source check of f-tron-utkernel3-open-source: what the article attributes to ''monoist-itmedia-tron-reports''
+    is only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-tron-utkernel3-open-source: то, что статья приписывает «monoist-itmedia-tron-reports»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: MONOist (ITmedia) reports on the TRON Symposium and uT-Kernel (four linked pages, in Japanese). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: MONOist (ITmedia) reports on the TRON Symposium and uT-Kernel (four linked pages, in Japanese). Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: monoist-itmedia-tron-reports
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:44
+    quote: была опубликована как открытый код, и организаторами проводится конкурс в 2025 год
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-12, monoist-itmedia-tron-reports #1), verdict partly. Difference: Open-sourcing happened in October
+      2022, not announced at the 2023 symposium; what was announced there is a contest sponsored by four microcontroller makers
+      (Infineon, ST, NXP, Renesas). No "2025" appears anywhere on pages 1 or 2 of this article, so the 2025 date is not in
+      the source read. The page''s own date line for the symposium contains a typo … Verifier: pass — Quote re-found verbatim
+      in the re-opened source; ASRP line read and matches asrp_says; verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"最新版の「μT-Kernel 3.0」が2022年10月にオープンソースソフトウェアとして公開された" — news052.html page 1, section intro (second paragraph);
+      contest announcement in the lead paragraph: 「TRONプログラミングコンテスト」が発表された'
+    result: partly
+    difference: [number, scope]
+- id: f-chk-monoist-itmedia-tron-reports-2
+  claim_en: 'Source check of f-tron-still-widely-used-japan: what the article attributes to ''monoist-itmedia-tron-reports''
+    is supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-tron-still-widely-used-japan: то, что статья приписывает «monoist-itmedia-tron-reports»,
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: MONOist (ITmedia) reports on the TRON Symposium and uT-Kernel (four linked pages, in Japanese). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: MONOist (ITmedia) reports on the TRON Symposium and uT-Kernel (four linked pages, in Japanese). Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: monoist-itmedia-tron-reports
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:53
+    quote: до сих пор широко используется внутри Японии
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-12, monoist-itmedia-tron-reports #2), verdict supported. Difference: The sentence says "at least domestically"
+      and follows a list of commercial uITRON/uT-Kernel-based products and the uITRON-derived TOPPERS; it is the columnist''s
+      statement without figures. ASRP''s quotation marks enclose a translation. Verifier: pass — Quote re-found verbatim in
+      the re-opened source; ASRP line read and matches asrp_says; verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"少なくとも国内では現在も広く利用されている" — news038_3.html (page 3 of 3), near the end, after the list of uITRON/uT-Kernel-based
+      products and TOPPERS'
+    result: consistent
+- id: f-chk-monoist-itmedia-tron-reports-3
+  claim_en: 'Source check of f-tron-utkernel3-open-source: what the article attributes to ''monoist-itmedia-tron-reports''
+    is only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-tron-utkernel3-open-source: то, что статья приписывает «monoist-itmedia-tron-reports»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: MONOist (ITmedia) reports on the TRON Symposium and uT-Kernel (four linked pages, in Japanese). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: MONOist (ITmedia) reports on the TRON Symposium and uT-Kernel (four linked pages, in Japanese). Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: monoist-itmedia-tron-reports
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:44
+    quote: была опубликована как открытый код, и организаторами проводится конкурс в 2025 год
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-12, monoist-itmedia-tron-reports #3), verdict partly. Difference: The page says μT-Kernel targets
+      small CPUs without an MMU and the title says it "still lives" (今なお息づく). It does not say that implementations "continue
+      to be embedded in the smallest devices". The same page says T-Kernel 3.0 development ended. Verifier: pass — Quote re-found
+      verbatim in the re-opened source; ASRP line read and matches asrp_says; verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"μT-Kernelは、T-KernelをベースとしつつもMMU（メモリ管理ユニット）を搭載しないような小規模なCPU" — news038_2.html (page 2 of 3), paragraph
+      on μT-Kernel (released 2006)'
+    result: partly
+    difference: [strength]
+- id: f-chk-monoist-itmedia-tron-reports-4
+  claim_en: 'Source check of f-tron-symposium-rtos-scenarios: what the article attributes to ''monoist-itmedia-tron-reports''
+    is only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-tron-symposium-rtos-scenarios: то, что статья приписывает «monoist-itmedia-tron-reports»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: MONOist (ITmedia) reports on the TRON Symposium and uT-Kernel (four linked pages, in Japanese). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: MONOist (ITmedia) reports on the TRON Symposium and uT-Kernel (four linked pages, in Japanese). Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: monoist-itmedia-tron-reports
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:58
+    quote: применение RTOS TRON в сценариях «умного дома», логистики, публичного транспорта и др
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-12, monoist-itmedia-tron-reports #4), verdict partly. Difference: The linked page 2 does not discuss
+      these areas (it covers an RTOS package for Raspberry Pi 4 and a teaser for a smart-home project). The sentence is on
+      page 1 and describes the TRON project''s activities broadening to smart cities, not RTOS use displayed at the symposium.
+      Wrong page cited and scope differs. Verifier: pass — Quote re-found verbatim in the re-opened source; ASRP line read
+      and matches asrp_says; verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"TRONプロジェクトの活動は、スマートビルやスマートホーム、スマートロジスティクス、公共交通のオープンデータプラットフォームなどIoTを活用した社会のスマート化に向けて拡大しており" — news052.html
+      page 1 (the quote is in the intro), not news052_2.html as linked'
+    result: partly
+    difference: [wrong-work, scope]
+- id: f-chk-tron-forum-api-share-1
+  claim_en: 'Source check of f-tron-api-share-60-percent: what the article attributes to ''tron-forum-api-share'' is only
+    partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-tron-api-share-60-percent: то, что статья приписывает «tron-forum-api-share», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: TRON Forum statement on the share of TRON-RTOS API in embedded OS use in Japan (2025). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: TRON Forum statement on the share of TRON-RTOS API in embedded OS use in Japan (2025). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tron-forum-api-share
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:63
+    quote: "более 60\u202F% в Японии по состоянию на 2025 год"
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-17, tron-forum-api-share #1), verdict partly. Difference: Strength and scope: source says about 60
+      percent, not more than 60; it is the share among respondents of a 99-person survey done in Nov 2024 (FY2024), not a
+      measured market share "as of 2025"; "in Japan" is implied by the venue but not stated in the snippet I read. Only a
+      secondary report was read. Verifier: pass — MONOist page reopened (Shift_JIS); quote verbatim in paragraph 3; source
+      says about 60 percent, 99 respondents, FY2024; ASRP says more than 60 percent as of 2025. partly is right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"約60％のシェアを占めることが分かった" — MONOist 2025-06-23, paragraph 3 (secondary report of the TRON Forum release)'
+    result: partly
+    difference: [strength, scope, number, population]
+- id: f-chk-ubin-t2as-page-1
+  claim_en: 'Source check of f-tron-space-missions-hayabusa-epsilon: what the article attributes to ''ubin-t2as-page'' is
+    only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-tron-space-missions-hayabusa-epsilon: то, что статья приписывает «ubin-t2as-page», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: UBIN page on T2AS (T-Kernel 2.0 AeroSpace) and space use of TRON-family kernels. One attribution of the
+    article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: UBIN page on T2AS (T-Kernel 2.0 AeroSpace) and space use of TRON-family kernels. Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ubin-t2as-page
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:74
+    quote: включая подсистемы астероидного исследователя Hayabusa (MUSES-C), маленького робота MINERVA, преемника Hayabusa2,
+      орбитального спектроскопического спутника Hisaki (SPRINT-A) и подсистем ракеты-носителя Epsilon
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-17, ubin-t2as-page #1), verdict partly. Difference: The list of missions matches. The page says "TRON
+      specification real-time OS", not the kernel names uITRON/T-Kernel/uT-Kernel, and says "subsystems" nowhere; the article
+      added the kernel names and "subsystems" detail. Verifier: pass — ubin.jp page reopened; quote verbatim; mission list
+      matches; kernel names added by ASRP; partly is right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"the RTOS has been installed in the asteroid explorer, “Hayabusa, (MUSES-C),” its exploration robot,
+      “Minerva,” the Hayabusa’s successor, “Hayabusa2,” the spectroscopic planet observatory satellite, “Hisaki (SPRINT-A),”
+      and the satellite launch rocket, “Epsilon.”" — ubin.jp T2AS page, first paragraph'
+    result: partly
+    difference: [scope]
+- id: f-chk-ubin-t2as-page-2
+  claim_en: 'Source check of f-tron-t2as-product-example: what the article attributes to ''ubin-t2as-page'' is only partly
+    supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-tron-t2as-product-example: то, что статья приписывает «ubin-t2as-page», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: UBIN page on T2AS (T-Kernel 2.0 AeroSpace) and space use of TRON-family kernels. One attribution of the
+    article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: UBIN page on T2AS (T-Kernel 2.0 AeroSpace) and space use of TRON-family kernels. Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ubin-t2as-page
+    locator: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/content.ru.md:48
+    quote: ОСРВ на основе T‑Kernel 2.0, адаптированная ккосмическая аэрокосмическая область
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-17, ubin-t2as-page #2), verdict partly. Difference: Content supported, but the article links uctec.com
+      at that line, not this page, and calls it a "product"; the page says it was developed by YRP UNL with JAXA and announced
+      in 2013. Verifier: pass — Quote verbatim; ASRP line 48 links uctec.com, not ubin; partly is right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"T2AS is based on T-Kernel 2.0 which was developed by TRON Project." — ubin.jp T2AS page, second paragraph'
+    result: partly
+    difference: [wrong-work]

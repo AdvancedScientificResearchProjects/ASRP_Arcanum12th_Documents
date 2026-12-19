@@ -1,0 +1,2293 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-market-mcconnell-market-definition
+  claim_en: 'The article cites the textbook definition (McConnell and Brue): a market is an institution, a mechanism that
+    brings together buyers and sellers of individual goods and services; it uses it to introduce the "Magic Market".'
+  claim_ru: 'Статья приводит учебное определение (Макконнелл и Брю): рынок — институт, механизм, сводящий покупателей и продавцов
+    отдельных товаров и услуг; на нём строится введение «Рынка Магии».'
+  type: definition
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mcconnell-brue-economics
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:10
+    quote: a market is an ***institution***, a ***mechanism*** that brings together ***buyers*** and ***sellers*** of individual
+      goods and services
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-closed-market-of-magic-exists
+  claim_en: The school teaches that on our planet, in our dimension and world, there exists a "Closed Market of Magic".
+  claim_ru: Школа учит, что на нашей планете, в нашем измерении и мире существует «Закрытый Рынок Магии».
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:10
+    quote: there exists a **"*Closed Market of Magic"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-three-levels
+  claim_en: The school teaches that the Magic Market is a closed institution for the uninitiated and has three levels; at the
+    third level representatives of Extraterrestrial or Higher Civilizations actively take part.
+  claim_ru: Школа учит, что рынок Магии — закрытый институт для непосвящённых из трёх уровней; на третьем уровне активно участвуют
+    представители внеземных или высших цивилизаций.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:18
+    quote: Its structure includes ***three levels*** within it
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:18
+    quote: representatives of ***Extraterrestrial Civilizations*** or ***Higher Civilizations*** actively participate
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-level1-esoteric-stores
+  claim_en: The school teaches that the first level is relatively open and shows in society as public Esoteric Goods Stores;
+    the example given is the Russian chain "Witch's Happiness". Its premises and logo are shown.
+  claim_ru: Школа учит, что первый уровень относительно открыт и проявляется в обществе как публичные магазины эзотерических
+    товаров; пример — российская сеть «Ведьмино счастье». Показаны фасад и логотип.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:31
+    quote: The first level*** of this ***institution*** is ***relatively open
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-lo-scarabeo-publisher
+  claim_en: The Italian publisher Lo Scarabeo, founded by Pietro Alligo in 1987 and based in Turin, still produces Tarot cards
+    "using a special technology"; it is given as a first-level example. The technology is not described.
+  claim_ru: Итальянское издательство Lo Scarabeo, основанное Пьетро Аллиго в 1987 году, находится в Турине и по-прежнему выпускает
+    карты Таро «по особой технологии»; приведено как пример первого уровня. Технология не описана.
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-lo-scarabeo
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:35
+    quote: still produces ***Tarot Cards*** using a special technology
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-scarab-in-egyptian-tradition
+  claim_en: In Egyptian mythology the scarab was revered as the sacred insect of the Sun gods and a symbol of the Sun's creative
+    power and of rebirth; Khepri, creator of world and man, was shown with a scarab head; its images were used for seals,
+    magical objects and talismans.
+  claim_ru: В египетской мифологии скарабей почитался как священное насекомое богов Солнца, символ его творящей силы и возрождения;
+    Хепри, создатель мира и человека, изображался со скарабеем вместо головы; его образы использовали для печатей, магических
+    предметов и талисманов.
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sacred-scarab-egyptian-tradition
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:46
+    quote: the *scarab* was revered as the ***sacred insect of the Sun gods
+    relation: supports
+  - source: sacred-scarab-egyptian-tradition
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:60
+    quote: Images of the ***Scarab*** were often used to make
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-scarab-energy-castaneda
+  claim_en: 'The school teaches that the reverence for the scarab comes from its energetic structure, and quotes Castaneda (Don
+    Juan): those who can see can see the light of the scarab''s emanations expand to grandiose sizes, disappearing into infinity.'
+  claim_ru: 'Школа учит, что почитание скарабея связано с его энергетической структурой, и цитирует Кастанеду (Дон Хуан): те,
+    кто умеет видеть, видят, как свет эманаций скарабея разрастается до грандиозных размеров и уходит в бесконечность.'
+  type: teaching
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: castaneda-fire-from-within
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:66
+    quote: This attitude towards the insect is actually related to the structure of its delicate body or its energetic structure
+    relation: supports
+  - source: castaneda-fire-from-within
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:68
+    quote: Those who can see can see, for example, how the light of the scarab's emanations expands to grandiose sizes disappearing
+      into infinity
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-shasta-store-crystals
+  claim_en: 'The author says he bought a number of crystals at the Shasta Rainbow Angel store in Mount Shasta, California
+    (a first-level shop): some became the base for growing crystals in the "Magic Machine" to make a high-level artifact,
+    "DAAT Ver. 2.0"; others were used to tune consciousness to the frequencies of a parallel world; one was gifted to a Magical
+    tradition.'
+  claim_ru: 'Автор говорит, что купил ряд кристаллов в магазине Shasta Rainbow Angel в Маунт-Шаста, Калифорния (магазин первого
+    уровня): часть легла в основу выращивания кристаллов в «Магической Машине» для артефакта высокого уровня «DAAT Ver. 2.0»;
+    другая часть использовалась для настройки сознания на частоты параллельного мира; один подарен Магической традиции.'
+  type: personal-account
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:76
+    quote: It was there that I once purchased a number of crystals
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:76
+    quote: Another part of the crystals began to be used to tune consciousness to the frequencies of a parallel world
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-level1-goods-cheap-trinkets
+  claim_en: The school teaches that first-level goods are very cheap and affordable, but the non-initiated see them as expensive
+    and useless trinkets; for Extra-Sensory, Healing and other Mages, whose Assembly Point lies between the Anahata and Manipura
+    chakras, the market gives all necessary tools.
+  claim_ru: Школа учит, что товары первого уровня очень дёшевы и доступны, но непосвящённые считают их дорогими и бесполезными
+    безделушками; для Экстрасенсов, Целителей и других Магов, чья Точка Сборки лежит между чакрами Анахата и Манипура, рынок
+    даёт все нужные инструменты.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:82
+    quote: are very cheap and affordable for almost everyone interested
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:82
+    quote: whose ***Assembly Point*** is located in the area between ***Anahata*** and ***Manipura Chakras
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-artifacts-needed-to-raise-assembly-point
+  claim_en: The school teaches that the necessary condition for the development of Wizards is Artifacts (Items of Power) and
+    Magical Machines, which allow the Assembly Point to be fixed at a higher position.
+  claim_ru: Школа учит, что необходимое условие развития Магов — Артефакты (Предметы Силы) и Магические Машины, позволяющие
+    закрепить Точку Сборки в более высоком положении.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:86
+    quote: The necessary condition for the development of ***Wizards*** are ***Artifacts*** or ***Items of Power***, as well
+      as ***Magical Machines***, allowing to fix the ***Assembly Point*** at a higher position
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-talismans-cost-and-amulets-on-demand
+  claim_en: Talismans for Sensitive and Healer Wizards are not very labour-intensive and cost within 999 pounds sterling;
+    the author and other Magicians can craft individual Amulets on demand (a Facebook shop page is linked).
+  claim_ru: Талисманы для Магов-чувствительных и Магов-целителей не очень трудоёмки и стоят не более 999 фунтов стерлингов;
+    автор и другие Маги могут делать индивидуальные Амулеты на заказ (дана ссылка на страницу магазина в Facebook).
+  type: method
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:86
+    quote: such artifacts cost within ***999
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:86
+    quote: which I and other ***Magicians*** can craft on demand
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-level1-price-range
+  claim_en: The school teaches that the price range of the first level, Magical Artifacts (Items of Power), is 9 to 999 British
+    pounds sterling. Uninitiated people cannot tell a simple item from an enchanted Talisman, so physically identical items
+    may cost 9 pounds unenchanted and tens of times more than 999 enchanted; a pair of ordinary glasses may be a powerful Talisman
+    of the 12th Major Arcanum.
+  claim_ru: Школа учит, что ценовой диапазон первого уровня, Магических Артефактов (Предметов Силы), — от 9 до 999 британских
+    фунтов стерлингов. Непосвящённые не отличают простой предмет от заговорённого Талисмана, поэтому физически одинаковые предметы
+    могут стоить 9 фунтов без заговора и в десятки раз больше 999 с ним; обычные очки могут быть мощным Талисманом 12-го Великого
+    Аркана.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:90
+    quote: is ***£9***–£999 British Pounds Sterling
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:90
+    quote: unable to distinguish a ***simple item*** from an ***enchanted Talisman
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:94
+    quote: ordinary glasses in a frame, with regular lenses, can represent a powerful Talisman of the 12th Major Arcanum
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-only-a-wizard-can-tell
+  claim_en: 'Epistemic stance: only a Wizard can tell which spell is simpler and cheaper and which more complex and dearer;
+    an ordinary person cannot distinguish a talisman from an amulet or the charge of one talisman from another, or detect
+    a missing charge, and needs a professional Magic consultant. The article thus says a buyer cannot check the goods without
+    the seller''s own class of expert.'
+  claim_ru: 'Эпистемическая позиция: только Маг может отличить, какое заклинание проще и дешевле, а какое сложнее и дороже;
+    обычный человек не отличает талисман от амулета, заряд одного талисмана от заряда другого и не видит отсутствия заряда,
+    ему нужен профессиональный консультант по Магии. Покупатель не может проверить товар без эксперта из того же сословия,
+    что и продавец.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:96
+    quote: Only ***Wizard*** ***is able to distinguish between different spells
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:96
+    quote: They do not understand how to use them and are unable to do so independently, without a guiding ***Wizard
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:100
+    quote: An ordinary person is unable to distinguish a Talisman from an Amulet
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim adds an inference not in the text: ''a buyer cannot check the goods without the seller''s own class of expert''.
+      The text says only a Wizard can tell spells apart and that an ordinary person needs a professional Magic consultant;
+      it does not say the consultant is of the seller''s class or that the buyer cannot check the goods.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-unregulated-service-market-unverifiable
+  claim_en: The article says, limiting its own claim, that a large number of witches, fortune tellers and wizards worldwide
+    offer services on an unregulated market, and the article says the quality and adequacy of these services is either impossible
+    or very difficult to verify.
+  claim_ru: Статья говорит, ограничивая собственное утверждение, что огромное число ведьм, гадалок и магов по миру предлагает
+    услуги на нерегулируемом рынке, и статья говорит, что качество и адекватность этих услуг невозможно или очень трудно проверить.
+  type: opinion
+  polarity: negative
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:104
+    quote: the quality and adequacy of which are either impossible or very difficult to verify
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-russian-regulation-attempts-2017
+  claim_en: 'Twice in the author''s memory Russian deputies tried to regulate the market: a Leningrad Oblast deputy proposed
+    a Ministry of Magic with a register of practitioners and a ban on methods dangerous to health, psychological pressure
+    and disclosure of client data; and State Duma deputy Vitaly Milonov introduced a bill on criminal liability for illegal
+    magic and folk-medicine activity. Sources cited: Znak 2017-02-13 and RIA Novosti 2017-05-19.'
+  claim_ru: 'Дважды на памяти автора российские депутаты пытались регулировать этот рынок: депутат Ленинградской области предложил
+    Министерство магии с реестром практиков и запретом методов, опасных для здоровья, психологического давления и разглашения
+    данных клиентов; депутат Госдумы Виталий Милонов внёс законопроект об уголовной ответственности за незаконную магическую
+    и народно-медицинскую деятельность. Источники: Знак от 13.02.2017 и РИА Новости от 19.05.2017.'
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: znak-ministry-of-magic-2017
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:104
+    quote: Attempts to regulate this market, for example, in modern
+    relation: supports
+  - source: znak-ministry-of-magic-2017
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:110
+    quote: to prohibit Extrasensory and Sorcerers from using methods dangerous to health
+    relation: supports
+  - source: ria-milonov-bill-2017
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:114
+    quote: He introduced a bill to the deputies on criminal liability for illegal activities related to Magic and folk medicine
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-gurus-expose-each-other
+  claim_en: Representatives of the unregulated market typically try to expose each other as charlatans; gurus and spiritual
+    teachers sell education to enlightenment cheaply.
+  claim_ru: Представители нерегулируемого рынка обычно пытаются разоблачать друг друга как шарлатанов; гуру и духовные учителя
+    дёшево продают услуги от образования до просветления.
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:124
+    quote: typically try to expose each other as charlatans
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-gurus-at-third-caste
+  claim_en: The school teaches that a significant part of these gurus has not Magical but only Human consciousness, at the level
+    of the Third caste of people, the Warriors; at best their consciousness is in transition to the initial level of the Fourth
+    Caste of Magi-Extrasensory. A service for defining one's caste is linked.
+  claim_ru: Школа учит, что значительная часть этих гуру обладает не Магическим, а лишь Человеческим сознанием на уровне Третьей
+    касты людей, Воинов; в лучшем случае их сознание переходит к начальному уровню Четвёртой касты Магов-Экстрасенсов. Дана
+    ссылка на услугу определения касты.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-know-your-caste-market
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:124
+    quote: have ***NOT*** ***Magical***, but only ***Human consciousness*** at the level corresponding to ***the Third caste
+      of people***, namely ***Warriors
+    relation: supports
+  - source: banchenko-know-your-caste-market
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:128
+    quote: initial level of the ***Fourth Caste of Magi-Extrasensory
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-unregulated-market-clan-showdowns
+  claim_en: 'Inside the unregulated market constant showdowns typical of criminal clans take place: everyone fights "evil
+    forces", removes imaginary hexes and curses, and the militaristic situation leaves no room to study the secrets of the
+    universe.'
+  claim_ru: 'Внутри нерегулируемого рынка идут постоянные разборки, типичные для криминальных кланов: все борются со «злыми
+    силами», снимают воображаемые порчи и проклятия, и военная обстановка не оставляет места изучению тайн вселенной.'
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:132
+    quote: Inside this unregulated market, constant showdowns typical of criminal clans are happening
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-real-cases-one-in-thousand
+  claim_en: 'Self-limiting personal account: the author says he met such hex and curse situations many times during his years
+    of education, and out of a thousand imaginary cases only one real similar event occurs.'
+  claim_ru: 'Самоограничивающее личное свидетельство: автор говорит, что много раз встречал такие ситуации с порчами и проклятиями
+    за годы обучения, и из тысячи воображаемых случаев реален лишь один.'
+  type: personal-account
+  polarity: negative
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:132
+    quote: out of a thousand imaginary cases, only one real similar event occurs
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-occultists-religion-incompatible-channels
+  claim_en: The school teaches that many occultists are also religious; practising Magic, which works with systemic channels
+    Gei 17 and above, they cling to religious institutions working in the 19th, 21st and 22nd Gei channels, which the article
+    says cannot be compatible. It sends the reader to two articles that, it says, include research published in peer-reviewed
+    journals.
+  claim_ru: Согласно учению школы, многие оккультисты ещё и религиозны; практикуя Магию, работающую с системными каналами Гея
+    17 и выше, они держатся за религиозные институты 19-го, 21-го и 22-го каналов Гея, что, по статье, несовместимо. Читателя
+    отсылают к двум статьям, где, по её словам, есть исследования из рецензируемых журналов.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-power-of-attraction
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:132
+    quote: which, in principle, cannot be compatible
+    relation: supports
+  - source: banchenko-artifacts-amulets
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:132
+    quote: including scientific research published in globally recognized peer-reviewed journals
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-level2-closed-and-priced
+  claim_en: The school teaches that the second level is completely closed to ordinary uninitiated people, who may know of or
+    see photos of the Artifacts but cannot get access; goods and services there range from 999 to 99,000 British pounds.
+  claim_ru: Школа учит, что второй уровень полностью закрыт для обычных непосвящённых, которые могут знать об Артефактах или
+    видеть их фото, но не получают доступа; товары и услуги там стоят от 999 до 99 000 британских фунтов.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:148
+    quote: The second level of the Market of Magic Institute*** is ***completely closed*** to ordinary uninitiated people
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:148
+    quote: Goods and services here range in price from
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-level2-elite
+  claim_en: The school teaches that the second level serves Healer Mages and Alchemist Mages, who "represent the sole factual
+    Elite of planet Earth"; in rare cases a prominent political figure or major financier may acquire something there through
+    intermediaries and sponsors who are members of a closed club.
+  claim_ru: Школа учит, что второй уровень обслуживает Магов-Целителей и Магов-Алхимиков, которые «представляют единственную
+    фактическую Элиту планеты Земля»; в редких случаях видный политик или крупный финансист может что-то приобрести там через
+    посредников и спонсоров из закрытого клуба.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:148
+    quote: represent the ***sole factual Elite of planet Earth
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:148
+    quote: something significant can be acquired by a ***prominent political figure
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-daat-ver2-crystal-example
+  claim_en: A caption presents the crystal DAAT Ver. 2.0, grown by a special Magical technology, as an example of a level-one
+    Artifact and of the second level of the market; two Facebook auction posts among students and graduates of the author's
+    courses are linked. The article gives no data on the crystal.
+  claim_ru: Подпись представляет кристалл DAAT Ver. 2.0, выращенный по особой Магической технологии, как пример Артефакта
+    первого уровня и второго уровня рынка; даны две ссылки на аукцион в Facebook среди студентов и выпускников курсов автора.
+    Данных о кристалле статья не даёт.
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:142
+    quote: Crystal DAAT Ver. 2.0 grown by special Magical technology
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:146
+    quote: an auction held among students and graduates of courses on **Magic
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-level2-mentors-no-confrontation
+  claim_en: The school teaches that at the second level there are conscientious mentors and authoritative Magical Schools and
+    no confrontation between Mages; positions arise on questions of the Magical Order, such as whether Ifrits are beings and
+    whether Mules (artificial beings created with Magic) are living people.
+  claim_ru: Школа учит, что на втором уровне есть добросовестные наставники и авторитетные Магические Школы и нет противостояния
+    Магов; возникают позиции по вопросам Магического Ордена, например, считать ли ифритов существами и мулов (искусственных
+    существ, созданных Магией) живыми людьми.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:156
+    quote: At this level, there are very ***conscientious mentors*** and ***authoritative
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:156
+    quote: whether to consider ***Ifrits*** as beings, and whether to treat ***Mules
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-ions-and-monroe-shown-in-level2
+  claim_en: In the second-level section the article shows two captions, one describing the Institute of Noetic Sciences and
+    one the Monroe Institute, with Wikipedia links. It does not say in words that they are participants of the market.
+  claim_ru: 'В разделе второго уровня даны две подписи: об Институте ноэтических наук и об Институте Монро, со ссылками на
+    Википедию. Прямо, что они участники рынка, статья не говорит.'
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:152
+    quote: Institute of Noetic Sciences (IONS) - an American non-profit scientific research institute
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:160
+    quote: The Monroe Institute (TMI) - is a non-profit organization dedicated to self-improvement
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-politicians-steal-artifacts
+  claim_en: The school teaches that politicians of all countries, aware of the "Earth's Elite" and the market, steal Artifacts
+    from it or obtain ancient ones through secretly funded excavations, and sometimes try independent contact with extraterrestrial
+    or Higher Civilizations, for example by shooting down their craft with missiles; such attempts end badly or in nothing.
+    The Arecibo signal and the "Peace, Work, Lenin" signal are named as famous attempts.
+  claim_ru: Школа учит, что политики всех стран, зная об «Элите Земли» и рынке, крадут Артефакты с него или добывают древние
+    на тайно финансируемых раскопках и иногда пытаются выйти на независимый контакт с внеземными или Высшими Цивилизациями,
+    например сбивая их аппараты ракетами; такие попытки кончаются плохо или ничем. Названы сигналы «Аресибо» и «Мир, Труд, Ленин».
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:164
+    quote: seek to strengthen their positions and defend their political interests
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:164
+    quote: by shooting down with missiles the ***Advanced Aerospace Transport of Extraterrestrial representatives
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:164
+    quote: end badly or with nothing
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-level3-trade-with-extraterrestrials
+  claim_en: The school teaches that the third level trades mainly with Extraterrestrial or Higher Civilizations, has a very
+    high entry threshold and incredibly high prices, because no earthly civilization makes goods that interest them; they can
+    offer ultra-high-tech products to individual members of the Earth Elite.
+  claim_ru: Школа учит, что третий уровень торгует в основном с внеземными или Высшими Цивилизациями, имеет очень высокий порог
+    входа и невероятные цены, потому что ни одна земная цивилизация не производит товаров, интересных им; они могут предлагать
+    сверхвысокотехнологичные продукты отдельным представителям Элиты Земли.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:172
+    quote: is mainly focused on trading with
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:172
+    quote: very high entry threshold and incredibly high price levels
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-level3-goods-regeneration-vimanas
+  claim_en: 'The school names third-level goods: regenerative tablets based on the 17th System Channel, tailored to the structure
+    of Gaia, said to revive a person who died even days earlier, which the article admits modern medicine and science consider
+    impossible; and Galactic-class Vimanas for travel within the Milky Way. A "Perspective Aerospace Transport" is said to be
+    at the stage of reverse engineering, described in the author''s series "How I found my way home".'
+  claim_ru: 'Школа называет товары третьего уровня: регенерирующие таблетки на основе 17-го Системного канала, подогнанные под
+    структуру Геи, якобы оживляющие умершего даже спустя дни, что, как признаёт статья, современная медицина и наука считают
+    невозможным; и Вимана галактического класса для полётов по Млечному Пути. «Перспективный аэрокосмический транспорт» находится,
+    по тексту, на стадии обратной разработки, подробности — в цикле автора «Как я нашёл дорогу домой».'
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:172
+    quote: regenerative tablets based on the ***17th System Channel
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:172
+    quote: Which, from a medical and scientific point of view of modern civilization, is impossible
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:176
+    quote: currently in the stage of ***reverse engineering
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-level3-named-participants
+  claim_en: 'Captions name real organisations as "participants of the third level" of the market: EG&G, IBM, Los Alamos National
+    Laboratory and CERN, each with a Wikipedia-style description. No evidence of their participation is given.'
+  claim_ru: 'Подписи называют реальные организации «участниками третьего уровня» рынка: EG&G, IBM, Лос-Аламосскую национальную
+    лабораторию и ЦЕРН, каждую с описанием в духе Википедии. Доказательств их участия нет.'
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:180
+    quote: Participant of the third level of the Institute of "Market of Magic", a private corporation EG&G
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:188
+    quote: Participant of the third level of the Institute of "Magic Market" , a private corporation IBM
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:196
+    quote: Participant of the third level of the Institute of Magic Market Los Alamos National Laboratory
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:200
+    quote: Participant of the third level of the Institute of "Market of Magic" CERN
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-level3-prices
+  claim_en: The school teaches that third-level prices start from 99,000 British pounds and have no upper limit; Healer's Magic
+    and Alchemists are in demand there, usually costing no more than 999,000 pounds.
+  claim_ru: Школа учит, что цены третьего уровня начинаются от 99 000 британских фунтов и не имеют верхнего предела; там востребованы
+    Магия Целителей и Алхимики, обычно стоящие не более 999 000 фунтов.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:184
+    quote: The price range of the third level of the ***"Magic Market"*** starts from ***£99,000
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:184
+    quote: there is a demand in this market for ***Healer's Magic*** and ***Alchemists*** whose cost usually does not exceed
+      ***£999,000
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-level3-payment-in-art-and-organs
+  claim_en: The school teaches that at the third level money in the traditional sense is usually not used; settlements are made
+    in art objects whose prices are artificially inflated, because for Extraterrestrial or Higher Civilizations the art and
+    values of Gaia's inhabitants are incomprehensible and they treat such items as souvenirs; also used as units are rare animals
+    and plants, body parts, human and animal organs and, in special cases, people, usually by smuggling and mostly by mafia
+    and government structures rather than the Earth Elite.
+  claim_ru: Школа учит, что на третьем уровне деньги в обычном смысле, как правило, не используются; расчёты идут предметами
+    искусства с искусственно завышенными ценами, потому что для внеземных или Высших Цивилизаций искусство и ценности жителей
+    Геи непонятны и они считают такие предметы сувенирами; расчётными единицами служат также редкие животные и растения, части
+    тела, органы людей и животных и в особых случаях люди, обычно контрабандой и в основном силами мафии и государственных структур,
+    а не Элиты Земли.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:192
+    quote: At this level, for the payment of services and goods, money in the traditional sense of the word is usually no
+      longer used
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:192
+    quote: Objects of art are used for calculations, the prices of which are artificially inflated
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:192
+    quote: and in some special cases, even ***people
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-thought-forms-raw-material-for-spells
+  claim_en: The school teaches that Forms, more correctly "Thought-Forms", are produced by Mages who have reached the level
+    corresponding to the Minor Arcana of Tarot and are the raw material for Mage Spells, which are cast by Mages whose consciousness
+    corresponds to the Eightfold Path of the Minor Arcana; primitive Forms are the Protective Sphere and the combat Fist, Sword,
+    Axe, Cutting Plane and Hammer.
+  claim_ru: Школа учит, что Формы, точнее «Мыслеформы», создают Маги, достигшие уровня, соответствующего Младшим Арканам Таро;
+    они — сырьё для Заклинаний, которые творят Маги, чьё сознание соответствует Восьмеричному Пути Младших Арканов; примитивные
+    Формы — Защитная Сфера и боевые Кулак, Меч, Топор, Секущая Плоскость и Молот.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:204
+    quote: are the ***raw materials*** for *creating* ***Mage Spells
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:204
+    quote: Spells*** are cast by Mages who have reached the level of development of their ***consciousness corresponding to
+      the Eightfold Path of the Minor Arcana of Tarot
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-tarot-as-glyphs-of-systemic-channels
+  claim_en: 'The school teaches, in captions, that Tarot is a system of cryptographic visual glyphs for tuning consciousness
+    and brain to systemic channels of Gaia, and map cards to channels and forms: card 15 (15th channel) to forms such as Boost
+    Immunity and Complete Regeneration; card 13 to Death Scythe and Killvirus; card 17 (17th channel) to Energize and Full Regeneration;
+    card 20 (20th channel) to the Lure, whose image is read as the hum in the head heard when the two brain hemispheres fully
+    synchronise.'
+  claim_ru: 'Школа учит, в подписях, что Таро — система шифрованных зрительных глифов для настройки сознания и мозга на системные
+    каналы Геи, и сопоставляют карты каналам и формам: карта 15 (15-й канал) — формам вроде Усиления иммунитета и Полной регенерации;
+    карта 13 — Косе Смерти и Убийце вирусов; карта 17 (17-й канал) — Заряду энергии и Полной регенерации; карта 20 (20-й канал)
+    — Приманке, образ которой читается как гул в голове при полной синхронизации полушарий мозга.'
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:208
+    quote: Tarot is a system of cryptographic visual glyphs for tuning the consciousness and human brain to the corresponding
+      systemic channels
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:220
+    quote: for this card on the 13th Systemic Channel
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:226
+    quote: describes the emerging hum in the head perceived as a very loud monotonous low-frequency sound arising when fully
+      synchronizing the left and right hemispheres of the brain
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:244
+    quote: for this card, it is on the '17th Systemic Channel'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Merges four separate captions into one claim and misattributes one: the caption of card 20 says the image of the
+      instrument in the Angel''s hands (the card) describes the hum in the head, not the image of the ''Lure'' form (the text
+      there says ''Bait''). Card 15 caption mentions two forms, card 17 caption two forms; the claim''s mapping is not stated
+      as one teaching.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-healing-forms-and-prices
+  claim_en: The school teaches that simple healing Thought-Forms (Boosting immunity, Energizing, Killing viruses) cost up to
+    999 pounds; very complex ones, made as needed, can cost up to 49,000 pounds.
+  claim_ru: Школа учит, что простые лечебные Мыслеформы (Усиление иммунитета, Подзарядка, Убийство вирусов) стоят до 999 фунтов;
+    очень сложные, делаемые по необходимости, могут стоить до 49 000 фунтов.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:210
+    quote: There are also simple healing
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:210
+    quote: can reach up to
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-scroll-magic
+  claim_en: 'Method: to keep a Thought-Form working and not dissipating, "Scroll Magic" is used: the form is linked to a specially
+    prepared parchment with Incantations and sealed with the Mage''s Personal Seal; simple Thought-Forms and Incantations
+    as scrolls are second-level goods.'
+  claim_ru: 'Метод: чтобы Мыслеформа продолжала действовать и не рассеивалась, применяется «Магия Свитков»: форма привязывается
+    к особо приготовленному пергаменту с Заклинаниями и скрепляется Личной Печатью Мага; простые Мыслеформы и Заклинания в
+    виде свитков относятся к товарам второго уровня.'
+  type: method
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:216
+    quote: In order to preserve the ***"Thought-Form"*** so that it continues to function and does not dissipate into space,
+      ***"Scroll Magic"*** is applied
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:232
+    quote: pertains to goods of the second level
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-scythe-of-death
+  claim_en: The school teaches that expensive combat spells include the "Scythe of Death", which uses an extensive description
+    of the mechanism of death and alters the programme of the ancestral egregore, making the death of the individual expedient
+    for the System or Gaia. (A harm-causing spell; recorded as a teaching only.)
+  claim_ru: 'Школа учит, что к дорогим боевым заклинаниям относится «Коса Смерти»: она использует подробное описание механизма
+    смерти и меняет программу родового эгрегора, делая смерть человека целесообразной для Системы или Геи. (Заклинание, причиняющее
+    вред; записано только как учение.)'
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:222
+    quote: utilizing an extensive description of the mechanism of death and altering the program of the ancestral egregore
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-lure-form
+  claim_en: The school teaches that the "Lure" form uses an elementer who in life had great sexual attractiveness; through a
+    complex energy system it is shown to external observers relative to the client, and the elementer's sexual attractiveness
+    is transferred to the client.
+  claim_ru: Школа учит, что форма «Приманка» использует элементера, обладавшего при жизни большой сексуальной привлекательностью;
+    через сложную энергетическую систему он демонстрируется внешним наблюдателям относительно клиента, и сексуальная привлекательность
+    элементера переходит клиенту.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:230
+    quote: This form uses an ***elementer***, who had a great sexual attractiveness during life
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:230
+    quote: the ***sexual attractiveness of the elementer is transferred to the client
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-supercomplex-forms-substitution
+  claim_en: 'The school teaches that supercomplex forms need a very high-level Mage or a group of Mages and are third-level
+    goods; the example is "Substitution", which transfers consciousness to another body. The article says the 2016 film "X-Men:
+    Apocalypse" tried to visualise it, with some knowledge of transfer technology shown, though the transfer there takes place
+    in a high-tech Artifact like the Pyramids of Giza and works with human clones. A related article, "The Seductive Mummy",
+    is linked.'
+  claim_ru: 'Школа учит, что сверхсложные формы требуют Мага очень высокого уровня или группы Магов и относятся к товарам третьего
+    уровня; пример — «Подмена», переносящая сознание в другое тело. Статья говорит, что фильм «Люди Икс: Апокалипсис» (2016)
+    пытался её показать, с некоторым знанием технологии переноса, хотя перенос там происходит в высокотехнологичном Артефакте
+    вроде пирамид Гизы и работает с клонами людей. Дана ссылка на смежную статью «Обольстительная мумия».'
+  type: teaching
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: film-xmen-apocalypse
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:238
+    quote: Supercomplex*** ***"Thought-Forms"*** and ***"Spells"*** already belong to the ***third-level goods of the Institute***
+      ***"Magic Market"
+    relation: supports
+  - source: film-xmen-apocalypse
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:238
+    quote: transferring consciousness to another body
+    relation: supports
+  - source: film-xmen-apocalypse
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:238
+    quote: the transfer is carried out in a ***high-tech Artifact*** like the ***Pyramids of Giza
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-regeneration-and-invulnerability-forms
+  claim_en: According to the school's teaching, third-level healing spell "Complete Regeneration" is said to heal injuries or
+    diseases of any severity; the combat "Thought-Form Complete Invulnerability" gives ten Earth hours of protection inside
+    Gaia against all weapons, including nuclear, and includes "Water Magic" (a Water Sphere making a time gradient). Its cost
+    is said to reach hundreds of millions of pounds. The film "Ready Player One" is shown as an attempt to visualise it; a "Spell"
+    article is linked.
+  claim_ru: Согласно учению школы, лечебное заклинание третьего уровня «Полная регенерация», по тексту, излечивает травмы и
+    болезни любой тяжести; боевая «Мыслеформа Полная неуязвимость» даёт десять земных часов защиты внутри Геи от любого оружия,
+    включая ядерное, и включает «Магию Воды» (Водную Сферу, создающую градиент времени). Её стоимость, по тексту, доходит до
+    сотен миллионов фунтов. Фильм «Первому игроку приготовиться» показан как попытка её визуализации; дана ссылка на статью
+    «Заклинание».
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:246
+    quote: allowing to heal ***injuries*** or ***diseases of any severity
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:246
+    quote: protection within ***ten Earth hours*** inside ***Gaia*** against all types of weapons, including nuclear and thermonuclear
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:250
+    quote: reaches ***hundreds of millions
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '''Third-level'' is inferred: the sentences on Complete Regeneration (line 246) and Complete Invulnerability do
+      not say they are third-level goods; only the preceding paragraph (line 238) assigns supercomplex forms to the third
+      level.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-level3-parallel-worlds-and-elite-control
+  claim_en: The school teaches that the third level also trades with advanced "Parallel Worlds of Gaia"; the "Earth Elite" controls
+    the market and that trade, and without connections to the Elite no one, however rich, enters it.
+  claim_ru: Школа учит, что третий уровень торгует также с развитыми «Параллельными Мирами Геи»; «Элита Земли» контролирует
+    этот рынок и торговлю, и без связей с Элитой в него не попадёт никто, как бы ни был богат.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:254
+    quote: this level is also oriented towards trading with advanced
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:260
+    quote: Controls this market and trade with ***“Parallel Worlds of Gay”*** as well as ***“Elite of Earth”
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-places-as-market-nodes
+  claim_en: 'The school teaches, in captions, that places are nodes of the market and of other worlds: Mount Shasta as a gateway
+    to the world of left shift and the Lemurian civilization; Black Rock Desert as an area for creating an Artifact in a protected
+    energy exchange zone, second-level territory of the market; Death Valley''s active nodes as transitions between parallel
+    worlds; Mount Kailas as the active base of an earlier advanced civilization, third level of the market.'
+  claim_ru: 'Школа учит, в подписях, что места — узлы рынка и других миров: гора Шаста — врата в мир левого сдвига, мир лемурийской
+    цивилизации; пустыня Блэк-Рок — место создания Артефакта в защищённой зоне энергообмена, территория второго уровня рынка;
+    активные узлы Долины Смерти — переходы между параллельными мирами; гора Кайлас — действующая база прежней высокоразвитой
+    цивилизации, третий уровень рынка.'
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:256
+    quote: Gateway to the world of left shift, the world of Lemurian civilization
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:268
+    quote: Second-level territory of the Market of Magic Institute
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:278
+    quote: Active nodes are a transition between parallel worlds
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:286
+    quote: The active base of the previous ancient highly advanced civilization
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-wars-fought-for-the-market
+  claim_en: The school teaches that practically any global war is fought not for ordinary resources or living space but for
+    access to the third level of the Market of Magic and Artifacts; Napoleon, Hitler and Alexander the Great aimed at Tibet,
+    as did the English conquests in India, though Tibet has no significant resources; Tibet is a trading hub to Extraterrestrials,
+    which China has not been able to take control of.
+  claim_ru: Школа учит, что практически любая мировая война ведётся не за обычные ресурсы или жизненное пространство, а за доступ
+    к третьему уровню Рынка Магии и Артефактам; Наполеон, Гитлер и Александр Македонский стремились захватить Тибет, как и английские
+    завоевания в Индии, хотя в Тибете нет значимых ресурсов; Тибет — торговый узел с Внеземными, контроль над которым Китаю
+    получить не удалось.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:266
+    quote: practically any global war is always fought not for ordinary resources or living space, but for access to the third
+      level
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:266
+    quote: Napoleon***, ***Hitler***, ***Alexander the Great aimed to capture Tibet specifically
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:272
+    quote: Tibet*** does not possess any significant or tangible resources
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:282
+    quote: has not been able to take control of
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A survey of the stated war aims and archives of the named conflicts that shows resource, strategic or
+    ideological motives fully accounting for them, and no sign of the market as a goal.
+  falsifiable_by_ru: Обзор заявленных целей и архивов названных войн, показывающий, что ресурсные, стратегические или идеологические
+    мотивы полностью объясняют их, и никаких следов рынка как цели.
+  alternatives_en:
+  - Conventional explanations (strategy, geopolitics, ideology, prestige).
+  - The article reads the poverty of Tibet as proof of a hidden aim, though a strategic position also explains interest.
+  alternatives_ru:
+  - Обычные объяснения (стратегия, геополитика, идеология, престиж).
+  - Статья читает бедность Тибета как доказательство скрытой цели, хотя интерес объясняется и стратегическим положением.
+  assumptions_en:
+  - The market and a third level exist.
+  - The named leaders aimed at Tibet.
+  assumptions_ru:
+  - Рынок и третий уровень существуют.
+  - Названные лидеры стремились к Тибету.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-market-access-to-level2-via-seven-courses
+  claim_en: The school teaches that those who complete all seven basic courses of the author (Fundamentals of Extrasensory Perception,
+    Artifacts Full Course, The Art of Dreaming, Tarot as a Science, History of Magic, Preparation and Use of Potions, Magical
+    Technologies and Machines) and pass all exams get, gradually with experience, a chance of access to the Second Level.
+  claim_ru: Школа учит, что окончившие все семь базовых курсов автора (Основы экстрасенсорного восприятия, Полный курс Артефактов,
+    Искусство сновидений, Таро как наука, История магии, Приготовление и применение зелий, Магические технологии и машины) и
+    сдавшие все экзамены получают со временем и с опытом шанс на доступ ко Второму Уровню.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:290
+    quote: and ***have passed all necessary exams*** gradually as they gain experience, get a chance to gain access to the
+      ***Second Level of the “Magic Market” Institute
+    relation: supports
+  - source: self
+    locator: documents/market-of-magical-forms-objects-and-technologies/content.en.md:290
+    quote: Those who have completed all seven basic courses
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211

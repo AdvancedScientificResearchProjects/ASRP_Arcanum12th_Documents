@@ -1,0 +1,86 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  title_en: 'TRON - Japan, the 1980s: the birth of an OS that was ahead of its time'
+  title_ru: 'TRON - Япония, 1980-е: рождение ОС, опередившей своё время'
+  genre: explainer
+  topic: electronics-and-systems
+  author_en: null
+  series: null
+  thesis_en: TRON, the Japanese open real-time OS architecture started in 1984 under Ken Sakamura, was designed for embedded
+    and "ubiquitous" computing long before IoT, won locally and is still used in embedded devices and space missions, but
+    never became a world desktop or server standard.
+  thesis_ru: TRON — японская открытая архитектура ОС реального времени, начатая в 1984 году под руководством Кена Сакамуры,
+    — проектировалась для встраиваемых и «вездесущих» вычислений задолго до IoT, победила локально и до сих пор используется
+    во встраиваемых устройствах и космических миссиях, но не стала мировым стандартом для ПК и серверов.
+  rests_on:
+  - finding: f-tron-origin-1984-sakamura
+    relation: supports
+  - finding: f-tron-open-architecture-goal
+    relation: supports
+  - finding: f-tron-ready-for-iot
+    relation: supports
+  - finding: f-tron-niche-not-world-standard
+    relation: qualifies
+  - finding: f-tron-space-missions-hayabusa-epsilon
+    relation: supports
+  - finding: f-tron-api-share-60-percent
+    relation: supports
+  - finding: f-tron-legacy-principles-claim
+    relation: supports
+  - finding: f-tron-ubiquitous-computing-base
+    relation: supports
+  - finding: f-tron-still-widely-used-japan
+    relation: supports
+  source_base_en: 'Mostly web pages named by link: the TRON Project site, an IEEE milestone page, Wikipedia (TRON project,
+    T-Kernel), vendor pages (eSOL, UBIN T2AS), Japanese trade-press reports and one hobbyist forum thread, so about two thirds
+    of the factual statements carry a link. The links are the only support and were not opened. The evaluative statements
+    (ahead of its time, ready for IoT, principles first realised in TRON, the comparison with QNX) and several numbers (the
+    60 percent API share, which the text attributes to the TRON Forum without a link) have no source. The article admits TRON
+    stayed a regional niche, but also contradicts itself on whether TRON space missions are published. Not ASRP research:
+    a technology explainer with no ASRP data.'
+  source_base_ru: 'В основном веб-страницы, названные ссылками: сайт TRON Project, страница вехи IEEE, Wikipedia (TRON project,
+    T-Kernel), страницы вендоров (eSOL, UBIN T2AS), японская отраслевая пресса и одна ветка любительского форума; около двух
+    третей фактических утверждений снабжены ссылкой. Ссылки — единственная опора, они не открывались. Оценочные утверждения
+    (опередила время, готова к IoT, принципы впервые реализованы в TRON, сравнение с QNX) и ряд цифр (доля API 60 %, которую
+    текст приписывает TRON Forum без ссылки) источников не имеют. Статья признаёт, что TRON осталась региональной нишей, но
+    и противоречит себе по вопросу, опубликованы ли космические миссии на TRON. Не исследование ASRP: технологический разбор
+    без данных ASRP.'
+  links_internal:
+  - document: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future
+    relation: related
+    note_en: The article names QNX as the commercial counterpart of TRON; this school article is about QNX. Thematic link
+      only.
+    note_ru: Статья называет QNX коммерческим аналогом TRON; та статья школы посвящена QNX. Только тематическая связь.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'organisation: TRON Project / TRON Forum (Japan)'
+    relation: mentions
+    note_en: The subject of the article; no ASRP product or course is named.
+    note_ru: Предмет статьи; продукт или курс ASRP не названы.
+  - target: 'product: QNX RTOS'
+    relation: mentions
+    note_en: Named as the commercial counterpart of TRON.
+    note_ru: Назван как коммерческий аналог TRON.
+  shielding_en: null
+  shielding_ru: null
+  open_questions_en:
+  - What the unnamed "description" on line 7 is.
+  - 'Whether "Nucleus" (line 5) is a slip: Nucleus is the name of another RTOS, and the TRON line is ITRON/uT-Kernel.'
+  - Whether the 60 percent API-share figure appears in a TRON Forum document, and what it measures.
+  - Which Japanese space missions are documented as running TRON-family kernels (lines 12 vs 67/74 disagree on whether any
+    are published).
+  - Why this ASRP school article is filed under electronics-and-systems although it is a history-of-technology piece; the
+    corner tags the author as unknown.
+  id: d-tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremy
+  path: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+  open_questions_ru:
+  - Что за безымянное «описание» в строке 7?
+  - 'Не опечатка ли «Nucleus» (строка 5): Nucleus — название другой ОСРВ, а линейка TRON — ITRON/uT-Kernel.'
+  - Есть ли цифра 60 % доли API в документе TRON Forum и что она измеряет?
+  - Какие японские космические миссии документально работают на ядрах семейства TRON (строки 12 и 67/74 расходятся в том,
+    опубликованы ли они)?
+  - Почему эта статья школы ASRP отнесена к electronics-and-systems, хотя это материал по истории технологий; автор в корпусе
+    не указан.

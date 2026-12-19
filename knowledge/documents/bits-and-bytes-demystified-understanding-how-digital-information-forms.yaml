@@ -1,0 +1,63 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-bits-and-bytes-demystified-understanding-how-digital-info
+  path: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms
+  title_en: 'Bits and Bytes Demystified: Understanding How Digital Information Forms'
+  title_ru: 'Биты и байты: понимание формирования цифровой информации'
+  genre: explainer
+  topic: electronics-and-systems
+  author_en: null
+  series: null
+  thesis_en: All digital information is built from bits (0 or 1); more bits give more values (doubling with each bit), eight
+    bits make a byte (0 to 255), and encodings such as ASCII and UTF-8 turn byte sequences into text.
+  thesis_ru: Вся цифровая информация строится из битов (0 или 1); больше битов — больше значений (удвоение с каждым битом),
+    восемь битов образуют байт (от 0 до 255), а кодировки вроде ASCII и UTF-8 превращают последовательности байтов в текст.
+  rests_on:
+  - finding: f-bitbyte-bit-definition
+    relation: supports
+  - finding: f-bitbyte-more-bits-more-values
+    relation: supports
+  - finding: f-bitbyte-byte-definition
+    relation: supports
+  - finding: f-bitbyte-byte-range
+    relation: supports
+  - finding: f-bitbyte-encodings-text
+    relation: supports
+  - finding: f-bitbyte-all-digital-is-ones-zeros
+    relation: supports
+  source_base_en: A single video file named 'bytes-0-1.mp4', cited as [1] after almost every sentence; no author, title or
+    URL. The statements are standard textbook computer-science facts (bit, byte, range 0 to 255, ASCII, UTF-8) and correct
+    as stated; the article shows no data and does not need any. It is a short introductory lesson without ASRP material.
+  source_base_ru: Один видеофайл «bytes-0-1.mp4», на который ссылается пометка [1] почти после каждого предложения; автора,
+    названия и адреса нет. Утверждения — стандартные учебные факты информатики (бит, байт, диапазон 0-255, ASCII, UTF-8) и
+    верны как сказано; данных статья не показывает и не нуждается в них. Это короткий вводный урок без материала ASRP.
+  links_internal:
+  - document: documents/electronics-and-microelectronics
+    relation: related
+    note_en: The electronics article builds on binary logic, flip-flops that store one bit and shift registers; this lesson
+      gives the bit and byte basics behind them.
+    note_ru: Статья об электронике опирается на двоичную логику, триггеры, хранящие один бит, и сдвиговые регистры; этот урок
+      даёт основы бита и байта, на которых они стоят.
+    evidence: thematic
+  - document: documents/communication-protocols-the-language-of-electronic-devices
+    relation: related
+    note_en: The protocols lesson speaks of sending one bit per clock pulse; this lesson defines what a bit and a byte are.
+    note_ru: Урок о протоколах говорит о передаче одного бита за такт; этот урок определяет, что такое бит и байт.
+    evidence: thematic
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - Who made the video 'bytes-0-1.mp4' and is it an ASRP course video?
+  - Was the text generated from a transcript (is it an AI summary)?
+  shielding_en: null
+  shielding_ru: null
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+  open_questions_ru:
+  - Кто сделал видео «bytes-0-1.mp4» и является ли оно видео курса ASRP?
+  - Создан ли текст по транскрипту (это ИИ-пересказ)?
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'

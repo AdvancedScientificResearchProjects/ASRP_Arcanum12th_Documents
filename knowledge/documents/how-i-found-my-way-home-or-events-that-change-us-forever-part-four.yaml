@@ -1,0 +1,109 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  title_en: How I found my way home or events that change us forever - part four
+  title_ru: Как я нашёл дорогу домой, или События, которые меняют нас навсегда — часть четвёртая
+  genre: memoir
+  topic: memoir-and-reflections
+  author_en: null
+  series:
+    id: how-i-found-my-way-home
+    part: 4
+    of: 10
+  thesis_en: 'Governments take UFOs seriously: the UK discussed reports at intelligence level from the 1950s and released
+    files in 2010, and in 2020 the US Defense Department set up a task force and published three Navy videos, which the author
+    reads as official recognition and a change of terminology.'
+  thesis_ru: 'Правительства относятся к НЛО серьёзно: Британия обсуждала сообщения на уровне разведки с 1950-х и в 2010 году
+    раскрыла документы, а в 2020 году Минобороны США создало целевую группу и опубликовало три видео ВМС, что автор трактует
+    как официальное признание и смену терминологии.'
+  rests_on:
+  - finding: f-hm4-uk-took-aliens-seriously
+    relation: supports
+  - finding: f-hm4-1957-weekly-reports
+    relation: supports
+  - finding: f-hm4-1996-numbers
+    relation: supports
+  - finding: f-hm4-2009-closure-2010-release
+    relation: supports
+  - finding: f-hm4-uaptf-established
+    relation: supports
+  - finding: f-hm4-official-recognition-claim
+    relation: supports
+  - finding: f-hm4-three-videos
+    relation: supports
+  - finding: f-hm4-still-unidentified
+    relation: qualifies
+  - finding: f-hm4-term-change-matters
+    relation: supports
+  source_base_en: 'The article retells official documents (UK Ministry of Defence files released 2010, a US Defense Department
+    statement of 14 August 2020, three US Navy videos) and two named experts, Nick Pope and David Clarke, relayed in the editor''s
+    voice. The US statement is shown in translation and is identified by date; the UK documents are not referenced. The author''s
+    interpretation (official recognition, new terms PAT and AVF) goes beyond the quoted statement, and the statement itself
+    says the phenomena remain unidentified. No personal memoir appears in this part. Only the Russian text exists (metadata
+    lists languages: ru).'
+  source_base_ru: 'Статья пересказывает официальные документы (файлы Минобороны Великобритании, раскрытые в 2010 году, заявление
+    Минобороны США от 14 августа 2020 года, три видео ВМС США) и двух названных экспертов — Ника Поупа и Дэвида Кларка — голосом
+    редактора. Американское заявление показано в переводе и опознаётся по дате; британские документы без ссылок. Толкование
+    автора (официальное признание, новые термины ПАТ и АВФ) выходит за пределы цитируемого заявления, а само заявление говорит,
+    что явления остаются неопознанными. Личных воспоминаний в этой части нет. Есть только русский текст (в метаданных languages:
+    ru).'
+  links_internal:
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three
+    relation: part_of_series
+    note_en: Previous part ('Background (Part Three)').
+    evidence: content.ru.md:90
+    note_ru: Предыдущая часть («Предыстория (часть третья)»).
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five
+    relation: part_of_series
+    note_en: Next part ('Continuation (Part Five)').
+    evidence: content.ru.md:94
+    note_ru: Следующая часть («Продолжение (часть пятая)»).
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine
+    relation: related
+    note_en: Part nine uses PAT and a differently worded AATP, which conflicts in naming with this part.
+    evidence: thematic
+    note_ru: В части девятой употребляются «ПАТ» и иначе сформулированная «АУЯ/AATP», что расходится по названиям с этой частью.
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven
+    relation: related
+    note_en: Part seven develops the Lazar thread; both parts are the documentary background of the series.
+    evidence: thematic
+    note_ru: Часть седьмая развивает линию Лазара; обе части — документальный фон цикла.
+  links_research:
+  - target: uap-reverse-engineering:t-main
+    relation: same_topic
+    strength: thematic
+    finding: f-hm4-still-unidentified
+  - target: uap-reverse-engineering:p-archives-record-not-validate
+    relation: same_topic
+    strength: thematic
+    finding: f-hm4-still-unidentified
+  links_other_hubs:
+  - target: 'person: Nick Pope; David Clarke (public experts quoted)'
+    relation: mentions
+    note_en: Speak in the piece as relayed.
+    note_ru: Говорят в материале в пересказе.
+  - target: 'document: US DoD statement, 14 Aug 2020 (UAPTF); videos GOFAST, GIMBAL, FLIR'
+    relation: cites
+    note_en: Primary documents named.
+    note_ru: Названы первичные документы.
+  shielding_en: null
+  shielding_ru: null
+  open_questions_en:
+  - Identify the UK files (National Archives catalogue references) and check the 1957, 1996 and 2009-2010 statements.
+  - The article says the US statement introduces PAT and AVF; the quoted text does not. Which document does?
+  - The English text of this part is missing; only content.ru.md exists.
+  - '''Roswell incident of 1974'' in Wales: is the naming the document''s or the article''s?'
+  id: d-how-i-found-my-way-home-part-four
+  path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+  open_questions_ru:
+  - Опознать британские файлы (каталожные ссылки Национального архива) и проверить утверждения о 1957, 1996 и 2009–2010 годах.
+  - В статье сказано, что американское заявление вводит термины ПАТ и АВФ; в цитируемом тексте их нет. Какой документ их вводит?
+  - Английского текста этой части нет; есть только content.ru.md.
+  - '«Розуэлльский инцидент 1974 года» в Уэльсе: это название документа или статьи?'
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] document id d-how-i-found-my-way-home-or-events-that-change-us-forever-p → d-how-i-found-my-way-home-part-four
+      (unique, at most 60 characters after d-).'

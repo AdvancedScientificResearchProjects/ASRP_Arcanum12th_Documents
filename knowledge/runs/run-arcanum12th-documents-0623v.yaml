@@ -1,0 +1,73 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0623v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation
+  sha256: null
+- path: documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird
+  sha256: null
+- path: documents/you-have-the-right
+  sha256: null
+outputs:
+- path: knowledge/findings/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation.yaml
+  sha256: null
+- path: knowledge/findings/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird.yaml
+  sha256: null
+- path: knowledge/findings/you-have-the-right.yaml
+  sha256: null
+counts:
+  findings_checked: 81
+  passed: 76
+  failed: 5
+  promoted_core: 27
+  sources_added: 3
+  links_removed: 0
+documents:
+- path: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation
+  findings_checked: 34
+  passed: 34
+  failed: 0
+  failed_ids: []
+  promoted_core: 12
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'All 34 findings pass: quotes stand at their locators and, in context, state the claims. One finding (series-part-three)
+    became study-text because it retells the two series parts; one (db-not-strictly-downstream) was retyped from opinion to
+    personal-account because it is a retrospective with E1. personal-experience findings stay own-text as the checker allows.
+    No research links.'
+- path: documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird
+  findings_checked: 34
+  passed: 30
+  failed: 4
+  failed_ids:
+  - f-eagle-humans-unequal-from-birth
+  - f-eagle-linnaeus-1735
+  - f-eagle-caste-speed-exhaustion
+  - f-eagle-mixed-caste-family-doomed
+  promoted_core: 11
+  sources_added: 3
+  links_removed: 0
+  notes_en: 'Four findings fail: two merge claims that the text keeps apart (unnamed science with the author''s assertion;
+    computing speed added to the stated reason), one changes what Linnaeus introduced, one equates races with Castes. Magic-theory,
+    tradition and ASRP-article findings became study-text on their sources; the epistemic-stance finding is core. Three printed
+    Wikipedia links added as sources. The links_internal evidence line for know-your-caste moved to line 147 where it is named.
+    No research links.'
+- path: documents/you-have-the-right
+  findings_checked: 13
+  passed: 12
+  failed: 1
+  failed_ids:
+  - f-right-registration-vs-deposit-wording
+  promoted_core: 4
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'The only failure merges legal inference into an internal-inconsistency claim. Two Russian/US registration findings
+    became study-text on their certificate sources (unopened); self-reported and pointer findings stay own-text on self. One
+    type corrected (teaching to opinion). The article carries legal items (copyright deposit and registration numbers): owner
+    proposal needed before reuse. No research links: nothing in the catalog concerns this article.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

@@ -1,0 +1,125 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-motivation-and-value-scale-or-the-continuation-of-the-story
+  path: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes
+  title_en: Motivation and value scale, or the continuation of the story with 'Castes'
+  title_ru: Мотивация и шкала ценностей, или продолжение истории с «Кастами»
+  genre: opinion
+  topic: magic-and-artifacts
+  thesis_en: People are divided from birth into four castes (worker, merchant, warrior, and Magi), each with its own motivation
+    and value scale (survival, money, power, knowledge), set by the position of the 'assembly point'; the article gives these
+    as axioms and illustrates them with film clips, tarot cards and the author's own claims.
+  thesis_ru: Люди от рождения делятся на четыре касты (работник, купец, воин и Маг), у каждой своя система мотивации и шкала
+    ценностей (выживание, деньги, власть, знание), задаваемые положением «точки сборки»; статья подаёт это как аксиомы и иллюстрирует
+    кадрами из фильмов, картами Таро и собственными заявлениями автора.
+  rests_on:
+  - finding: f-caste-stance-axioms
+    relation: qualifies
+  - finding: f-caste-unequal-from-birth
+    relation: supports
+  - finding: f-caste-physical-nature-of-division
+    relation: hypothesis_source
+  - finding: f-caste-four-castes
+    relation: supports
+  - finding: f-caste-different-value-scales
+    relation: supports
+  - finding: f-caste-first-caste-values-survival
+    relation: supports
+  - finding: f-caste-second-caste-money-main-value
+    relation: supports
+  - finding: f-caste-third-caste-power-value
+    relation: supports
+  - finding: f-caste-fourth-caste-species-leap
+    relation: hypothesis_source
+  - finding: f-caste-initiation-required
+    relation: supports
+  - finding: f-caste-first-extrasensory-channel
+    relation: hypothesis_source
+  - finding: f-caste-flame-temperature-video
+    relation: supports
+  - finding: f-caste-second-caste-in-power-corporation
+    relation: hypothesis_source
+  source_base_en: 'The article rests almost entirely on the author''s own doctrine (castes, Monad, assembly point, Gaia, subtle
+    bodies) and on the author''s earlier writings, courses and a paid service, referred to by title and link. Outside items
+    are illustrations only: two film clips, Wikipedia definitions, Crowley''s tarot deck (card meanings are the author''s).
+    The only offered ''data'' is an unidentified video of flame temperature changing under a fourth-caste person''s consciousness,
+    with no method or numbers. Brain claims (right hemisphere, subcortex) are stated without citation. The four basic statements
+    are declared ''axioms and laws'', not conclusions.'
+  source_base_ru: 'Статья опирается почти целиком на собственное учение автора (касты, Монада, точка сборки, Гея, тонкие тела)
+    и на его прежние тексты, курсы и платную услугу, названные по заголовку и ссылке. Внешние материалы — только иллюстрации:
+    два кадра из фильмов, определения Википедии, колода Таро Кроули (значения карт — авторские). Единственные «данные» — неопознанное
+    видео об изменении температуры пламени под действием сознания человека четвёртой касты, без метода и чисел. Утверждения
+    о мозге (правое полушарие, подкорка) приведены без ссылок. Четыре основных положения объявлены «аксиомами и законами»,
+    а не выводами.'
+  author_en: Denis Banchenko
+  series: null
+  shielding_en: The basic statements are declared axioms and laws, and the fourth caste is by definition the only judge of
+    passing into it, so neither the statements nor the classification can be tested from outside.
+  shielding_ru: Основные положения объявлены аксиомами и законами, а переход в четвёртую касту по определению оценивают лишь
+    её представители, так что ни положения, ни классификацию извне проверить нельзя.
+  links_internal:
+  - document: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment
+    relation: cites
+    note_en: Cited for Gaia, its mechanisms and 'scientific proofs'.
+    evidence: content.ru.md:23
+    note_ru: Приводится ради Геи, её механизмов и «научных доказательств».
+  - document: documents/the-society-of-magi-a-fragment-of-the-artifacts-course
+    relation: cites
+    note_en: Cited for the 17th system channel as the border to the society of Magi.
+    evidence: content.ru.md:173
+    note_ru: Приводится ради 17-го системного канала как границы с социумом Магов.
+  - document: documents/know-your-caste
+    relation: cites
+    note_en: The 'Know your caste' service is linked at the end.
+    evidence: content.ru.md:203
+    note_ru: Ссылка на услугу «Знай свою касту» в конце статьи.
+  - document: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-
+    relation: cites
+    note_en: Linked as a layout and relationship mechanism article.
+    evidence: content.ru.md:207
+    note_ru: Ссылка на статью о механизме расклада и отношений.
+  - document: documents/philosophy-and-the-secret-meaning-donation
+    relation: related
+    note_en: The donation article applies the caste scheme to payment behaviour and links this article (its line 46).
+    evidence: thematic
+    note_ru: Статья о пожертвованиях применяет схему каст к платёжному поведению и ссылается на эту статью (строка 46 того
+      текста).
+  - document: documents/totem-or-magical-animal-of-power
+    relation: related
+    note_en: The totem article cites this one (its line 86) and treats the same Monad and first incarnation from animals theme;
+      thematic link only.
+    evidence: thematic
+    note_ru: Статья о Тотеме цитирует эту статью (строка 86) и разбирает ту же тему монады и первого воплощения из животных;
+      связь тематическая.
+  links_research: []
+  links_other_hubs:
+  - target: 'course: Tarot as science (Udemy)'
+    relation: promotes
+    note_en: Card glyph analysis is referred to this course.
+    note_ru: Разбор карт Таро отнесён к этому курсу.
+  - target: 'service: Know your caste'
+    relation: promotes
+    note_en: Paid determination of a person's caste; no price in the text.
+    note_ru: Платное определение касты человека; цены в тексте нет.
+  - target: 'film: Mani di velluto (1979); No Country for Old Men'
+    relation: mentions
+    note_en: Clips used as illustrations.
+    note_ru: Фрагменты фильмов используются как иллюстрации.
+  open_questions_en:
+  - Which video shows the flame temperature change, and was anything measured?
+  - How are people assigned to castes (any procedure, scale or blind test)?
+  - Is this the continuation of the Facebook/Medium article 'How to become a successful person' (series structure unknown)?
+  - The article lists four sub-castes of the caste of Magi but does not name them.
+  - What are the interview contents (11 parts, not in the text)?
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+  open_questions_ru:
+  - Какое видео показывает изменение температуры пламени и измерялось ли что-либо?
+  - Как людей относят к кастам (есть ли процедура, шкала или слепой тест)?
+  - Является ли статья продолжением статьи «Как стать успешным человеком» (структура серии неизвестна)?
+  - В статье названы четыре подкасты Магов, но не перечислены.
+  - Каково содержание интервью (11 частей, в тексте его нет)?
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0615v
+    verified_at: '2026-12-09'

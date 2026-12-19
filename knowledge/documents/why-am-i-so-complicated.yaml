@@ -1,0 +1,68 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-why-am-i-so-complicated
+  path: documents/why-am-i-so-complicated
+  title_en: Why am I so complicated
+  title_ru: Почему я такой сложный
+  genre: opinion
+  topic: memoir-and-reflections
+  thesis_en: 'The author answers the complaint that his texts are too complex: he argues that human intelligence is declining
+    (citing IQ and reaction-time studies and a survey of Russian beliefs), and that he therefore writes complexly on purpose,
+    about Magic and Science, to develop the reader''s consciousness rather than support devolution.'
+  thesis_ru: 'Автор отвечает на жалобу, что его тексты слишком сложны: он доказывает, что интеллект людей снижается (ссылаясь
+    на исследования IQ и времени реакции и опрос о российских убеждениях), и поэтому пишет сложно намеренно, о Магии и Науке,
+    чтобы развивать сознание читателя, а не поддерживать деградацию.'
+  rests_on:
+  - finding: f-complic-humanity-dumber
+    relation: supports
+  - finding: f-complic-stupid-cannot-read
+    relation: supports
+  - finding: f-complic-why-complex
+    relation: hypothesis_source
+  - finding: f-complic-simpler-is-devolution
+    relation: hypothesis_source
+  - finding: f-complic-purpose-complexify
+    relation: hypothesis_source
+  - finding: f-complic-lynn-three-points
+    relation: supports
+  - finding: f-complic-iq-per-decade
+    relation: supports
+  - finding: f-complic-norway-seven-points
+    relation: supports
+  - finding: f-complic-norway-criticised
+    relation: qualifies
+  source_base_en: Mostly the author's opinion and personal experience (complaints he hears, his reasons for writing). The
+    decline-of-intelligence argument leans on named but unreferenced researchers (Lynn), two papers named only by title and
+    authors in image captions (Woodley et al.; Bratsberg and Rogeberg), a VTsIOM survey with no date, and several unnamed
+    universities and experts. The article itself admits the Norwegian study was criticised for sample size. No data are shown
+    by the author; the causal step from declining IQ to the need to write complexly is an assertion.
+  source_base_ru: В основном мнение и личный опыт автора (жалобы, которые он слышит, причины писать так). Аргумент о падении
+    интеллекта опирается на названных, но не оформленных ссылками исследователей (Линн), две работы, названные лишь по заголовку
+    и авторам в подписях к изображениям (Вудли и др.; Братсберг и Рёгеберг), опрос ВЦИОМ без даты и несколько безымянных университетов
+    и экспертов. Статья сама признаёт критику норвежского исследования за размер выборки. Автор данных не показывает; переход
+    от снижения IQ к необходимости писать сложно — утверждение.
+  author_en: null
+  series: null
+  shielding_en: Reads the objection 'too complex' as a sign of the objector's low intelligence and says readers must learn
+    to think or risk growing a tail, which discounts the complaint in advance.
+  shielding_ru: Возражение «слишком сложно» читается как признак низкого интеллекта возражающего, а читателю сказано учиться
+    думать, иначе «вырастет хвост»; жалоба обесценивается заранее.
+  links_internal: []
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - Resolve the Lynn work, the year and venue of the Woodley et al. and Bratsberg and Rogeberg papers and the VTsIOM survey,
+    then check the figures (1.23 points per decade, 7 points per generation) against them.
+  - The 1.23-per-decade and 14-points-per-century-and-a-half figures do not agree arithmetically as printed; check against
+    the paper.
+  open_questions_ru:
+  - Установить работу Линна, год и издание статей Вудли и др. и Братсберга и Рёгеберга, опрос ВЦИОМ и сверить цифры (1,23
+    пункта за десятилетие, 7 за поколение).
+  - Цифры 1,23 за десятилетие и 14 за полтора века арифметически не согласуются; сверить с работой.
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611x
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0511

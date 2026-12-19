@@ -1,0 +1,60 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0609v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/hard-in-learning-easy-in-space
+  sha256: null
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five
+  sha256: null
+outputs:
+- path: knowledge/findings/hard-in-learning-easy-in-space.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-five.yaml
+  sha256: null
+counts:
+  findings_checked: 55
+  passed: 48
+  failed: 7
+  promoted_core: 16
+  sources_added: 0
+  links_removed: 2
+documents:
+- path: documents/hard-in-learning-easy-in-space
+  findings_checked: 35
+  passed: 31
+  failed: 4
+  failed_ids:
+  - f-hard-review-known-in-theory
+  - f-hard-consciousness-affects-world-theory
+  - f-hard-kazcosmos-connections
+  - f-hard-win-caused-by-consciousness
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 1
+  notes_en: 'Failed: claims that merge separate statements or infer a link the quote does not state (source of the technique,
+    consciousness-win causality, Kazcosmos/Roscosmos merge). f-hard-castes-initiation-painful moved to own-text/self. Link
+    to part-six removed (a Lazar article that mentions Baikonur once, not a memoir of the cosmodrome years). Text exists only
+    in content.ru.md line 3. Own-text passes set to proven (document really says it).'
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five
+  findings_checked: 20
+  passed: 17
+  failed: 3
+  failed_ids:
+  - f-hm5-event-one-evening
+  - f-hm5-bird-knowledge
+  - f-hm5-family-context
+  promoted_core: 7
+  sources_added: 0
+  links_removed: 1
+  notes_en: 'Failed: duration of event inferred from "next 15 minutes", inferred causal link in bird knowledge, "young" relative
+    not in text. Own-text findings with non-self sources set to self; two own-text findings leaning on named periodicals/Znanie
+    became study-text. shared_authors n/a replaced with no. f-hm5-lazar-identity retyped hypothesis -> observation because
+    hypothesis must stay E0 (K21) and evidence level is not changed. Research link to the percipient-sessions claim removed
+    (article is a childhood memory, not an ECP session). Added resolution_note_ru to all sources, note_ru and open_questions_ru
+    to the document.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

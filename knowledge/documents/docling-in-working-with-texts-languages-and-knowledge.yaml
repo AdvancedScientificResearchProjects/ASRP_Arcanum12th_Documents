@@ -1,0 +1,101 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-docling-in-working-with-texts-languages-and-knowledge
+  path: documents/docling-in-working-with-texts-languages-and-knowledge
+  title_en: Docling in Working with Texts, Languages, and Knowledge
+  title_ru: Docling в работе с текстами, языками и знаниями
+  author_en: null
+  series: null
+  genre: practice-guide
+  topic: ai-and-software
+  thesis_en: The ASRP.science project team recommends Docling, described as an open-source node-and-graph JSON platform for
+    annotated text, as a way to turn submitted papers into structured, machine-readable knowledge objects that LLM agents
+    can navigate; the team reports its own small experiments and lists pilots and teaching modules as plans.
+  thesis_ru: Команда проекта ASRP.science рекомендует Docling, описанный как платформа с открытым кодом на узлах и графах
+    JSON для размеченного текста, как способ превратить присланные статьи в структурированные машиночитаемые объекты знания,
+    по которым могут ориентироваться LLM-агенты; команда сообщает о собственных небольших опытах, а пилоты и учебные модули
+    называет планами.
+  rests_on:
+  - finding: f-docling-project-found-docling
+    relation: supports
+  - finding: f-docling-journal-parsing-problem
+    relation: supports
+  - finding: f-docling-what-docling-is
+    relation: supports
+  - finding: f-docling-graph-tree-representation
+    relation: supports
+  - finding: f-docling-parse-pdf-method
+    relation: supports
+  - finding: f-docling-ai-agent-experiment
+    relation: supports
+  - finding: f-docling-langchain-agent-setup
+    relation: supports
+  - finding: f-docling-provenance-page-field
+    relation: supports
+  - finding: f-docling-llm-summary-test
+    relation: supports
+  - finding: f-docling-limits-docs-ui-i18n
+    relation: qualifies
+  - finding: f-docling-planned-pilot-not-done
+    relation: qualifies
+  - finding: f-docling-digital-inequality-hypothetical
+    relation: qualifies
+  source_base_en: The article rests on the authors' own practice in an ASRP journal-platform project (a Docling parsing pipeline,
+    a LangChain/FastAPI agent, Git-stored JSON, one summary test) and on the authors' description of Docling, which is not
+    cited to documentation. Named tools (LangChain, FastAPI, Pydantic, Zotero, Elasticsearch, ELAN, FLEx, Obsidian, Notion,
+    Git) are mentioned without links; 'the docling paper' and MRKL are named without references. No data, benchmarks or accuracy
+    figures are given; the use case is imagined, and integrations, peer-review mode and teaching uses are stated conditionally.
+    The article states its pilot and teaching modules are plans. The description of Docling as a linguistic-corpus platform
+    does not obviously match the PDF-conversion API its own code uses.
+  source_base_ru: Статья опирается на собственную практику авторов в проекте журнальной платформы ASRP (конвейер разбора Docling,
+    агент на LangChain/FastAPI, JSON под Git, один тест резюме) и на описание Docling самими авторами без ссылок на документацию.
+    Названные инструменты (LangChain, FastAPI, Pydantic, Zotero, Elasticsearch, ELAN, FLEx, Obsidian, Notion, Git) упомянуты
+    без ссылок; «docling paper» и MRKL названы без источников. Данных, бенчмарков и цифр точности нет; пример использования
+    воображаемый, интеграции, режим рецензирования и учебное применение поданы условно. Статья сама называет пилот и учебные
+    модули планами. Описание Docling как платформы для лингвистических корпусов не очевидно совпадает с API конвертации PDF,
+    который использует её же код.
+  links_internal:
+  - document: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk
+    relation: related
+    note_en: 'Same corner, same theme: building an LLM agent with tools in software; no textual link.'
+    evidence: thematic
+    note_ru: 'Та же коллекция и тема: создание LLM-агента с инструментами в программной среде; текстовой ссылки нет.'
+  links_research:
+  - target: global-forecasting-system:t-main
+    relation: same_topic
+    strength: thematic
+  links_other_hubs:
+  - target: 'product: ASRP.science (academic journal, https://asrp.science/en)'
+    relation: mentions
+    note_en: The tool evaluation is done for the journal's submission and archiving pipeline.
+    note_ru: Оценка инструмента сделана для конвейера подачи и архивации журнала.
+  - target: 'external tool: Docling'
+    relation: mentions
+    note_en: Recommended with named weaknesses (documentation, UI, localisation).
+    note_ru: Docling рекомендован с названными слабыми сторонами (документация, интерфейс, локализация).
+  shielding_en: null
+  shielding_ru: null
+  open_questions_en:
+  - 'Which Docling is meant: the linguistics/corpus platform described in prose, or the PDF-conversion library whose API the
+    code uses? Check against the project''s documentation.'
+  - Which 'docling paper' is the figure taken from, and what is the origin of the image?
+  - Is the MRKL expansion 'Mindstorm Reasoning Knowledge Language' correct, or does it differ from the original MRKL work?
+  - Do the experiments (agent, summary test, Git project) exist in an ASRP repository, and did the planned pilot in the journal
+    pipeline start?
+  - Is the example metadata JSON a real agent output (it has two authors and no affiliations) and does it match the published
+    forecasting paper?
+  origin: agent:2026-12-09:run-arcanum12th-documents-0302
+  open_questions_ru:
+  - 'О каком Docling идёт речь: о платформе для лингвистических корпусов из прозы или о библиотеке конвертации PDF, чей API
+    использует код? Сверить с документацией проекта.'
+  - Из какой «docling paper» взят рисунок и каково происхождение изображения?
+  - Верна ли расшифровка MRKL «Mindstorm Reasoning Knowledge Language» или она отличается от исходной работы MRKL?
+  - Существуют ли эксперименты (агент, тест резюме, проект под Git) в репозитории ASRP и начался ли запланированный пилот
+    в журнальном конвейере?
+  - Пример JSON с метаданными — реальный вывод агента (в нём два автора и нет аффилиаций) и совпадает ли он с опубликованной
+    статьёй о прогнозировании?
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606v
+    verified_at: '2026-12-09'

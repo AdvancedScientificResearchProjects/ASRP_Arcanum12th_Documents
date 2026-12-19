@@ -1,0 +1,1153 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-call-anatomy-scope
+  claim_en: The article limits itself to the foundation of one call and explicitly excludes PBX queues, realtime UI, claim
+    flow and Voice AI.
+  claim_ru: Статья ограничивается основой одного звонка и прямо исключает очереди PBX, realtime UI, claim flow и Voice AI.
+  type: definition
+  polarity: positive
+  scope_en: Self-limiting scope statement.
+  scope_ru: Самоограничение объёма.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:7
+    quote: No deep dive into PBX queues, realtime UI, claim flow, or Voice AI.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-jambonz-as-example
+  claim_en: Jambonz is used as a concrete example of a CPaaS/SIP application layer; the broader path PSTN/SIP trunk to Jambonz
+    to backend to AI/LLM is covered in a separate article by the author.
+  claim_ru: Jambonz взят как конкретный пример CPaaS/SIP-слоя приложений; более широкий путь PSTN/SIP-транк – Jambonz – бэкенд
+    – AI/LLM разобран в отдельной статье автора.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: series-part-1
+    locator: documents/anatomy-of-a-phone-call/content.en.md:11
+    quote: PSTN/SIP trunk -> Jambonz -> backend -> AI/LLM
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-sip-definition
+  claim_en: SIP (Session Initiation Protocol) is a signaling protocol that helps the telephony layer establish, modify and
+    end a call.
+  claim_ru: SIP (Session Initiation Protocol) — сигнальный протокол, помогающий телефонному слою устанавливать, изменять и
+    завершать звонок.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: rfc-3261
+    locator: documents/anatomy-of-a-phone-call/content.en.md:13
+    quote: SIP (Session Initiation Protocol) is a signaling protocol that helps the telephony layer establish, modify, and
+      end a call
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-cpaas-definition
+  claim_en: 'CPaaS (Communications Platform as a Service) is the layer that turns telephony into an API: it receives inbound
+    calls, invokes backend webhooks and executes commands such as say, gather, dial and hangup.'
+  claim_ru: 'CPaaS — слой, превращающий телефонию в API: принимает входящие звонки, вызывает вебхуки бэкенда и выполняет команды
+    say, gather, dial, hangup.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:13
+    quote: CPaaS (Communications Platform as a Service) is the layer that turns telephony into an API
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-one-conversation-two-calls
+  claim_en: 'For the user a call is one conversation; for the backend it is at least two calls: one entering the system and
+    a second one that the system creates towards the chosen destination.'
+  claim_ru: 'Для пользователя звонок — один разговор; для бэкенда это как минимум два звонка: входящий в систему и второй,
+    который система создаёт к выбранному адресату.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:23
+    quote: for the user, this is one conversation. For the backend, it is at least two calls.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-inbound-definition
+  claim_en: An inbound call is a call that enters the system; at that moment the backend creates a local call record (for
+    example in a calls table) with its own unique callId, after a Jambonz webhook announces the call.
+  claim_ru: Inbound-звонок — звонок, входящий в систему; в этот момент бэкенд по вебхуку Jambonz создаёт локальную запись
+    (например в таблице calls) с собственным уникальным callId.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:35
+    quote: the backend creates a new record, for example in the `calls` table, and assigns it a unique `callId` inside our
+      system
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges a definition of an inbound call (line 29, not in the quote or locator window) with the record-creation
+      statement (line 35) that the quote covers; the type 'method' also does not fit the definition. Two statements merged;
+      not reworded.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-leg-a-definition
+  claim_en: Leg A is the inbound side of the call (external caller to platform).
+  claim_ru: Leg A — входящая сторона звонка (внешний абонент — платформа).
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:71
+    quote: 'Leg A usually describes the inbound side: `external caller -> platform`.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-leg-b-definition
+  claim_en: Leg B is the outbound side (platform to operator, SIP endpoint, PBX or external number), created by the platform
+    to reach the chosen destination.
+  claim_ru: Leg B — исходящая сторона (платформа — оператор, SIP-endpoint, PBX или внешний номер), которую платформа создаёт,
+    чтобы дозвониться до выбранного адресата.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:73
+    quote: 'Leg B usually describes the outbound side: `platform -> operator / SIP endpoint / PBX / external number`.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-outbound-own-lifecycle
+  claim_en: An outbound leg can ring, get busy or no answer, be answered, be transferred, end earlier than the inbound leg
+    and have its own provider id, so it cannot be stored as 'the same call became connected' and needs its own lifecycle.
+  claim_ru: Исходящая нога может звонить, получить «занято» или «нет ответа», быть отвеченной, переведённой, завершиться раньше
+    входящей и иметь свой provider id, поэтому её нельзя хранить как «тот же звонок соединился» — нужен отдельный жизненный
+    цикл.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:57
+    quote: the outbound leg needs its own lifecycle.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-store-legs-separately
+  claim_en: The two legs must be stored separately because the backend can manage them separately; each leg has its own provider
+    call id, direction, start, answer and end time, status events and failure reason.
+  claim_ru: Ноги нужно хранить раздельно, потому что бэкенд может управлять ими раздельно; у каждой свои provider call id,
+    направление, время старта, ответа и завершения, события статуса и причина сбоя.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:75
+    quote: These legs need to be stored separately because the backend can manage them separately.
+    relation: supports
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:85
+    quote: inside it there should be separate fields for Leg A and Leg B
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-bridge-definition
+  claim_en: A bridge is the moment when Leg A and Leg B are connected so the parties can hear each other; it does not mean
+    the call has just started, because the call started when inbound Leg A appeared.
+  claim_ru: 'Bridge — момент соединения Leg A и Leg B, когда стороны слышат друг друга; это не начало звонка: звонок начался
+    раньше, с появлением входящей Leg A.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:89
+    quote: Bridge is the moment when Leg A and Leg B are connected so the parties can hear each other.
+    relation: supports
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:103
+    quote: Bridge does not mean the call has just started.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-programmable-vs-ordinary
+  claim_en: Programmable telephony differs from ordinary telephony because the backend controls the call through call-control
+    commands such as say, gather, dial, transfer, hangup and config.
+  claim_ru: 'Программируемая телефония отличается от обычной тем, что бэкенд управляет звонком командами call-control: say,
+    gather, dial, transfer, hangup, config.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:107
+    quote: Programmable telephony differs from ordinary telephony because the backend can control the call through call-control
+      commands.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-jambonz-json-verbs
+  claim_en: In Jambonz the call-control commands are JSON verbs that the backend returns directly in the webhook response.
+  claim_ru: В Jambonz команды call-control — это JSON-глаголы (verbs), которые бэкенд возвращает прямо в ответе на вебхук.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: jambonz-docs
+    locator: documents/anatomy-of-a-phone-call/content.en.md:118
+    quote: In Jambonz, this is expressed through JSON verbs that the backend returns directly in the webhook response.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): jambonz-docs — supported, see f-chk-jambonz-docs-2.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-backend-no-voice
+  claim_en: 'The backend does not transmit voice itself: it receives an event, updates call state and answers Jambonz with
+    JSON instructions.'
+  claim_ru: 'Бэкенд сам не передаёт голос: он получает событие, обновляет состояние звонка и отвечает Jambonz JSON-инструкциями.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:175
+    quote: the backend does not transmit voice itself
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-example-code
+  claim_en: 'The article gives a TypeScript webhook handler as an illustration of the typical Jambonz flow: create a local
+    call record from the incoming event, then return say and dial verbs.'
+  claim_ru: 'Статья даёт TypeScript-обработчик вебхука как иллюстрацию типового потока Jambonz: создать локальную запись по
+    входящему событию и вернуть глаголы say и dial.'
+  type: observation
+  polarity: positive
+  scope_en: Illustrative code, not run or tested in the article.
+  scope_ru: Иллюстративный код, в статье не запускался и не тестировался.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:136
+    quote: 'In a typical Jambonz flow, it looks roughly like this:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-timestamps-three-concepts
+  claim_en: 'One of the main mistakes in call modelling is mixing timestamps; at least three concepts are needed: startTime
+    (attempt exists), answerTime (leg answered) and endTime (leg or call ended), kept per leg.'
+  claim_ru: 'Одна из главных ошибок моделирования звонка — смешивать метки времени; нужны как минимум три понятия: startTime
+    (попытка существует), answerTime (нога отвечена), endTime (нога или звонок завершены), по каждой ноге.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:179
+    quote: One of the main mistakes in call modeling is mixing timestamps.
+    relation: supports
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:181
+    quote: 'You need at least three different concepts:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-timestamp-mixing-consequences
+  claim_en: Treating startTime as answerTime counts ringing calls as answered; setting answerTime too early turns a missed
+    call into an answered one; keeping endTime only on the call record hides which side ended it.
+  claim_ru: Если startTime считать answerTime, звонящие вызовы засчитываются как отвеченные; слишком ранний answerTime превращает
+    пропущенный звонок в отвеченный; endTime только на записи звонка не показывает, какая сторона завершила разговор.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:221
+    quote: If you treat `startTime` as `answerTime`, you will count calls as answered when they have only started ringing.
+    relation: supports
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:223
+    quote: If you set `answerTime` too early, a missed call becomes an answered call.
+    relation: supports
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:225
+    quote: you will not understand which side ended the call
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-provider-ids-per-leg
+  claim_en: Each leg is a real call in the telephony layer and gets its own provider id (call_sid in Jambonz); the backend
+    should store inbound and outbound provider ids separately from the product callId.
+  claim_ru: Каждая нога — реальный звонок в телефонном слое со своим provider id (в Jambonz — call_sid); бэкенд должен хранить
+    входящий и исходящий provider id отдельно от callId продукта.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: jambonz-docs
+    locator: documents/anatomy-of-a-phone-call/content.en.md:238
+    quote: Leg A and Leg B are real calls in the telephony layer.
+    relation: supports
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:240
+    quote: 'The backend should store these ids separately:'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): jambonz-docs — partly, see f-chk-jambonz-docs-3.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-single-callid-ambiguous
+  claim_en: If only one abstract callId is stored, it quickly becomes unclear whether it means the local record, the inbound
+    leg or the outbound leg; ending the outbound side needs exactly the outbound provider id.
+  claim_ru: Если хранить один абстрактный callId, быстро становится неясно, что он означает — локальную запись, входящую или
+    исходящую ногу; чтобы завершить исходящую сторону, нужен именно outbound provider id.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:257
+    quote: 'it quickly becomes unclear what this id represents: a local record, inbound leg, or outbound leg.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-model-not-universal
+  claim_en: The call record shown is explicitly not a universal production schema but a simplified form for understanding
+    the anatomy of one ordinary call.
+  claim_ru: Показанная запись звонка прямо названа не универсальной продакшн-схемой, а упрощённой формой для понимания анатомии
+    одного обычного звонка.
+  type: observation
+  polarity: negative
+  scope_en: Self-limiting caveat on the TypeScript types.
+  scope_ru: 'Самоограничение: оговорка к TypeScript-типам.'
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:261
+    quote: This is not a universal production schema
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-production-practice-claim
+  claim_en: 'The author says the shape of the call record honestly reflects production practice: even in one table the call
+    is stored as separate groups of fields for Leg A and Leg B.'
+  claim_ru: 'Автор говорит, что форма записи честно отражает продакшн-практику: даже в одной таблице звонок хранится отдельными
+    группами полей для Leg A и Leg B.'
+  type: personal-account
+  polarity: positive
+  scope_en: No product, volume or period named.
+  scope_ru: Продукт, объём и период не названы.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: author-production-practice
+    locator: documents/anatomy-of-a-phone-call/content.en.md:309
+    quote: This shape honestly reflects production practice
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-call-history
+  claim_en: After completion, calls can move to a call_history table so that the UI and analytics can search completed calls.
+  claim_ru: После завершения звонки можно переносить в call_history, чтобы UI и аналитика могли искать завершённые звонки.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:313
+    quote: '`calls` can move to `call_history`'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-division-of-responsibility
+  claim_en: In the end-to-end diagram Jambonz receives the call and executes verbs, while the backend creates the local record,
+    chooses the route and stores state; the destination is where the second leg is dialled.
+  claim_ru: На сквозной схеме Jambonz принимает звонок и исполняет глаголы, а бэкенд создаёт локальную запись, выбирает маршрут
+    и хранит состояние; адресат — куда набирается вторая нога.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:341
+    quote: Jambonz receives the call and executes verbs. The backend creates the local record, chooses the route, and stores
+      state.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-conclusion-model
+  claim_en: The practical backend model is one local callId with separate fields for the inbound and outbound sides, because
+    the backend cannot afford the user's one-continuous-conversation model; each side has its own timestamps, provider id
+    and lifecycle.
+  claim_ru: Практическая модель бэкенда — один локальный callId и раздельные поля входящей и исходящей сторон, потому что
+    бэкенд не может позволить себе пользовательскую модель «один непрерывный разговор»; у каждой стороны свои метки времени,
+    provider id и жизненный цикл.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:345
+    quote: The backend cannot afford that model.
+    relation: supports
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:349
+    quote: store one local `callId`, but do not mix inbound and outbound sides inside it
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-call-anatomy-foundation-for-later-topics
+  claim_en: The article presents this model as the base on which later topics (queues, claim flow, realtime UI, supervisor
+    view, Voice AI, reconciliation) are built.
+  claim_ru: Статья подаёт эту модель как основу для последующих тем (очереди, claim flow, realtime UI, supervisor view, Voice
+    AI, reconciliation).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/anatomy-of-a-phone-call/content.en.md:351
+    quote: All next topics — queues, claim flow, realtime UI, supervisor view, Voice AI, and reconciliation — are built on
+      top of this model.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-chk-jambonz-docs-2
+  claim_en: 'Source check of f-call-anatomy-jambonz-json-verbs: what the article attributes to ''jambonz-docs'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-call-anatomy-jambonz-json-verbs: то, что статья приписывает «jambonz-docs», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Jambonz documentation: Verbs overview, New Call webhook, Dial verb, Config verb, call:status websocket
+    event. One attribution of the article, checked against the source text reached through a summarising fetch tool; quotes
+    were re-found by a second agent.'
+  scope_ru: 'Источник: Jambonz documentation: Verbs overview, New Call webhook, Dial verb, Config verb, call:status websocket
+    event. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты
+    заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-docs
+    locator: documents/anatomy-of-a-phone-call/content.en.md:118
+    quote: In Jambonz, this is expressed through JSON verbs that the backend returns directly in the webhook response.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, jambonz-docs #2), verdict supported. Difference: Note the docs call them "tasks" identified by
+      a verb. The docs also show the same JSON exchanged over a websocket, not only in a webhook response. Verifier: pass
+      — quote found verbatim at the URL (or no quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The JSON payload that you provide in response to an HTTP request must be an array with each item describing
+      a task that the platform shall perform." — https://docs.jambonz.org/verbs/verbs/overview, section ''Basic JSON message
+      structure'''
+    result: consistent
+- id: f-chk-jambonz-docs-3
+  claim_en: 'Source check of f-call-anatomy-provider-ids-per-leg: what the article attributes to ''jambonz-docs'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-call-anatomy-provider-ids-per-leg: то, что статья приписывает «jambonz-docs», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Jambonz documentation: Verbs overview, New Call webhook, Dial verb, Config verb, call:status websocket
+    event. One attribution of the article, checked against the source text reached through a summarising fetch tool; quotes
+    were re-found by a second agent.'
+  scope_ru: 'Источник: Jambonz documentation: Verbs overview, New Call webhook, Dial verb, Config verb, call:status websocket
+    event. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты
+    заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: jambonz-docs
+    locator: documents/anatomy-of-a-phone-call/content.en.md:238
+    quote: Leg A and Leg B are real calls in the telephony layer.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-09, jambonz-docs #3), verdict partly. Difference: Pages confirm call_sid is the call''s unique id.
+      The Dial page says dial creates "one new call, which is bridged to a parent call", so a second call exists, but none
+      of the five pages states that the outbound leg gets its own call_sid, nor any storage advice (that is the article''s
+      own design advice). Scope: per-leg ids implied, not … Verifier: pass — quote found verbatim at the URL (or no quote
+      needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"call_sid string Required a unique identifier for the call." — https://docs.jambonz.org/reference/webhooks/call-hook-get,
+      ''Query parameters'''
+    result: partly
+    difference: [strength]

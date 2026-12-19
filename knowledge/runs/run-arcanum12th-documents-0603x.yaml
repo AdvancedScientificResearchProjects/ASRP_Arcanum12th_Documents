@@ -1,0 +1,76 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0603x
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight
+  sha256: null
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii
+  sha256: null
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten
+  sha256: null
+outputs:
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten.yaml
+  sha256: null
+counts:
+  findings_checked: 62
+  passed: 54
+  failed: 8
+  promoted_core: 20
+  sources_added: 0
+  links_removed: 1
+documents:
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight
+  findings_checked: 26
+  passed: 23
+  failed: 3
+  failed_ids:
+  - f-hm8-object-labelled-pat
+  - f-hm8-acquaintance-career
+  - f-hm8-acquaintance-invention
+  promoted_core: 8
+  sources_added: 0
+  links_removed: 1
+  notes_en: 'Memoir of a 1998 sighting and a friend''s retold story. Three findings failed (unquoted inference; merged claims
+    with identifying details of a private person). All findings set to asrp_affiliated yes (ASRP-authored publication). Identifying
+    employer detail removed from one claim; one finding id carrying a private person''s name was renamed. Link to the study
+    root uap-reverse-engineering:t-main removed (the article does not concern that study); the Lazar-archive premise link
+    kept as same_topic. Core: the 8 passing statements in rests_on; the Vimana inference (hypothesis) got falsifiability,
+    alternatives and assumptions.'
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii
+  findings_checked: 23
+  passed: 20
+  failed: 3
+  failed_ids:
+  - f-hm10b-caus-inactive
+  - f-hm10b-crop-circles
+  - f-hm10b-no-own-thesis
+  promoted_core: 6
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Compilation of press and Wikipedia-type excerpts (CIA files, CAUS, Cosmopoisk, Znanie). Three findings failed
+    (merged passages; geographic inexactness; writer''s assessment not stated by the quotes). Failed finding dropped from
+    rests_on. All findings set to asrp_affiliated yes. The one research link (archives record, not validate) kept as same_topic
+    thematic. Core: 6.'
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten
+  findings_checked: 13
+  passed: 11
+  failed: 2
+  failed_ids:
+  - f-hm10-film-hybrid-genre
+  - f-hm10-to-be-continued
+  promoted_core: 6
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Short piece on silicon life, a crop-formation caption and Mars films. Two findings failed (writer''s inference;
+    merged claim with unquoted metadata). Failed finding dropped from rests_on; the 1968 film finding added to rests_on as
+    supports. All findings set to asrp_affiliated yes. No research link exists in the catalog for this article. Core: 6.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

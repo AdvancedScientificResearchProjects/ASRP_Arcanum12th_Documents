@@ -1,0 +1,20 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0102
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif
+  sha256: null
+- path: documents/time-as-medicine-prospective-asrp-research-in-biomedicine
+  sha256: null
+outputs:
+- path: knowledge/findings/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif.yaml
+  sha256: null
+- path: knowledge/findings/time-as-medicine-prospective-asrp-research-in-biomedicine.yaml
+  sha256: null
+counts:
+  findings: 79
+notes: Writer run; the model is not recorded in `origin`.

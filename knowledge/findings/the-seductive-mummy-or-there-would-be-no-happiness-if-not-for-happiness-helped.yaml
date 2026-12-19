@@ -1,0 +1,1916 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-mummy-news-title
+  claim_en: A news item from UralPolitik (20 Feb 2016) was headlined "Guard of the museum raped a 2500-year-old Egyptian mummy".
+  claim_ru: Новость UralPolitik от 20.02.2016 вышла под заголовком «Сторож музея изнасиловал 2500-летнюю египетскую мумию».
+  type: observation
+  polarity: positive
+  scope_en: Headline as quoted in the article; the news item was not opened.
+  scope_ru: Заголовок в том виде, как приведён в статье; новость не открывалась.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: uralpolit-mummy-guard-2016
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:5
+    quote: Guard of the museum raped a 2500-year-old Egyptian mummy
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-title-absurd
+  claim_en: The author calls the headline absurd and says that reading the piece reminded him of a session in the Magical
+    tradition.
+  claim_ru: Автор называет заголовок абсурдным и говорит, что статья напомнила ему занятие в Магической традиции.
+  type: personal-account
+  polarity: positive
+  scope_en: Author's reaction; a trigger for the teaching below, not a claim about the news item.
+  scope_ru: Реакция автора; повод для учения ниже, а не утверждение о новости.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:7
+    quote: The title was so absurd that I couldn't resist reading it
+    relation: supports
+  - source: self
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:7
+    quote: brought back memories of my involvement in
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-memory-preservation-session
+  claim_en: In the Magical tradition the author took part in a session on how ancient highly developed civilizations preserved
+    memory.
+  claim_ru: В Магической традиции автор участвовал в занятии о том, как древние высокоразвитые цивилизации сохраняли память.
+  type: personal-account
+  polarity: positive
+  scope_en: Personal recollection of a session; its date, teacher and participants are not given.
+  scope_ru: Личное воспоминание о занятии; дата, преподаватель и участники не названы.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: author-personal-experience
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:7
+    quote: The session discussed the mechanisms of memory preservation in ancient highly developed civilizations
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Quote says the session discussed memory preservation but does not say the author took part in it; participation
+      is inferred from ''my involvement in Magical Tradition'' in the previous sentence. | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      author-personal-experience — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-euthanasia-mummification-for-carriers
+  claim_en: The school teaches that ancient civilizations performed a special euthanasia and mummification on highly developed
+    individuals (scientists, Magi, engineers, architects) so that the Monad would not go to Limbo (Sephira Hod on the Tree of
+    Sephiroth).
+  claim_ru: Школа учит, что древние цивилизации проводили особую эвтаназию и мумификацию высокоразвитых людей (учёных, Магов,
+    инженеров, архитекторов), чтобы Монада не ушла в Лимб (Сефира Ход на Древе Сефирот).
+  type: teaching
+  polarity: positive
+  scope_en: A teaching attributed to an unnamed Magical tradition; no text, teacher or data is cited.
+  scope_ru: Учение, приписанное безымянной Магической традиции; текст, учитель и данные не названы.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magical-tradition-hod-reincarnation
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:7
+    quote: a special procedure of euthanasia
+    relation: supports
+  - source: magical-tradition-hod-reincarnation
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:7
+    quote: soul would not depart to Limbo
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magical-tradition-hod-reincarnation — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-hod-limbo-demons-purify
+  claim_en: The school teaches that in Hod there are energy-information structures, "Limbo Demons", that purify the Monad of absorbed memory structures;
+    this is said to be known to those who studied in Magical traditions and schools.
+  claim_ru: Школа учит, что в Ходе есть энергоинформационные структуры, «Демоны Лимба», которые очищают Монаду от поглощённых структур памяти;
+    это, по словам автора, известно обучавшимся в Магических традициях и школах.
+  type: teaching
+  polarity: positive
+  scope_en: A teaching attributed to an unnamed Magical tradition; no text, teacher or data is cited.
+  scope_ru: Учение, приписанное безымянной Магической традиции; текст, учитель и данные не названы.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magical-tradition-hod-reincarnation
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:7
+    quote: there are special energy-information structures, called
+    relation: supports
+  - source: magical-tradition-hod-reincarnation
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:7
+    quote: Those who studied in
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magical-tradition-hod-reincarnation — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-unidentified-memory-lost
+  claim_en: The school teaches that knowledge and experience that are not identified with the being itself disappear without
+    a trace and forever.
+  claim_ru: Школа учит, что знания и опыт, не отождествлённые с самим существом, исчезают бесследно и навсегда.
+  type: teaching
+  polarity: positive
+  scope_en: A teaching attributed to an unnamed Magical tradition; no text, teacher or data is cited.
+  scope_ru: Учение, приписанное безымянной Магической традиции; текст, учитель и данные не названы.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magical-tradition-hod-reincarnation
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:7
+    quote: not identified with the being itself disappear without a trace and forever
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magical-tradition-hod-reincarnation — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-mummies-preserve-knowledge
+  claim_en: The school teaches that ancient scholars mummified such carriers to preserve valuable knowledge for civilization;
+    the procedure was called consciousness preservation.
+  claim_ru: Школа учит, что древние учёные мумифицировали таких носителей, чтобы сохранить ценное знание для цивилизации; процедура
+    называлась сохранением сознания.
+  type: teaching
+  polarity: positive
+  scope_en: A teaching attributed to an unnamed Magical tradition; no text, teacher or data is cited.
+  scope_ru: Учение, приписанное безымянной Магической традиции; текст, учитель и данные не названы.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magical-tradition-hod-reincarnation
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:13
+    quote: ancient scholars developed methods of mummifying such carriers
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magical-tradition-hod-reincarnation — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-decompression-ritual
+  claim_en: 'The school teaches the decompression ritual: the mummy stood on one level of a special structure and a specially
+    selected man and woman had intercourse on another; the mummy was opened at a certain moment.'
+  claim_ru: 'Школа учит о ритуале декомпрессии: мумию помещали на одном уровне особой структуры, а на другом специально подобранные
+    мужчина и женщина вступали в близость; в нужный момент мумию вскрывали особым образом.'
+  type: teaching
+  polarity: positive
+  scope_en: A teaching attributed to an unnamed Magical tradition; no text, teacher or data is cited.
+  scope_ru: Учение, приписанное безымянной Магической традиции; текст, учитель и данные не названы.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magical-tradition-hod-reincarnation
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:13
+    quote: a pair of man and woman, specially selected, engaged in sexual intercourse
+    relation: supports
+  - source: magical-tradition-hod-reincarnation
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:13
+    quote: the mummy was opened in a special way
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magical-tradition-hod-reincarnation — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-capture-beam
+  claim_en: The school teaches that when an energy capture beam from the woman's womb was activated, the Monad of the scientist,
+    Magus, engineer or architect was captured by it.
+  claim_ru: Школа учит, что когда активировался луч захвата энергии из матки женщины, Монада учёного, Мага, инженера или архитектора
+    захватывалась этим лучом.
+  type: teaching
+  polarity: positive
+  scope_en: A teaching attributed to an unnamed Magical tradition; no text, teacher or data is cited.
+  scope_ru: Учение, приписанное безымянной Магической традиции; текст, учитель и данные не названы.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magical-tradition-hod-reincarnation
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:13
+    quote: the energy capture beam from the woman's womb was activated
+    relation: supports
+  - source: magical-tradition-hod-reincarnation
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:13
+    quote: captured by this beam
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magical-tradition-hod-reincarnation — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-capture-beam-15th-channel
+  claim_en: The school teaches that the capture beam is part of a system working with the fifteenth systemic channel of the
+    Earth's consciousness, which the author says is extensively studied in the course "Artifacts".
+  claim_ru: Согласно учению школы, луч захвата входит в систему, работающую с пятнадцатым системным каналом сознания Земли,
+    который, по словам автора, подробно изучается в курсе «Артефакты».
+  type: teaching
+  polarity: positive
+  scope_en: The channel and its study are referred to the author's own course; not shown here.
+  scope_ru: Канал и его изучение отнесены к собственному курсу автора; здесь не показаны.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: artifacts-course-fragment
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:13
+    quote: The capture beam is part of a system that works in conjunction with the
+    relation: supports
+  - source: artifacts-course-fragment
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:13
+    quote: extensively studied in the course
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-conception-restores-memory
+  claim_en: The school teaches that at conception the Monad was attached to the dividing cells, and after procedures called
+    "Reminders" the born person fully recovered the memory of the previous life and experience and could continue working.
+  claim_ru: Школа учит, что при зачатии Монада привязывалась к делящимся клеткам, а после процедур «Напоминания» родившийся
+    человек полностью восстанавливал память прошлой жизни и опыт и мог продолжать работу.
+  type: teaching
+  polarity: positive
+  scope_en: A teaching attributed to an unnamed Magical tradition; no text, teacher or data is cited.
+  scope_ru: Учение, приписанное безымянной Магической традиции; текст, учитель и данные не названы.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magical-tradition-hod-reincarnation
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:17
+    quote: conception occurred with an attachment to this conception (to dividing cells) of this specific monad
+    relation: supports
+  - source: magical-tradition-hod-reincarnation
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:17
+    quote: completely restored the memory of the previous life and experience
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magical-tradition-hod-reincarnation — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-ritual-black-mass
+  claim_en: The school teaches that the ritual was called "Black Mass".
+  claim_ru: Школа учит, что этот ритуал назывался «Чёрная месса».
+  type: teaching
+  polarity: positive
+  scope_en: A teaching attributed to an unnamed Magical tradition; no text, teacher or data is cited.
+  scope_ru: Учение, приписанное безымянной Магической традиции; текст, учитель и данные не названы.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magical-tradition-hod-reincarnation
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:17
+    quote: I remember now that this ritual was called
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magical-tradition-hod-reincarnation — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-black-mass-image-caveat
+  claim_en: The caption of the Black Mass illustration says the picture is far from the original and is inspired by medieval
+    myths used to intimidate the uninformed.
+  claim_ru: Подпись к иллюстрации «Чёрной мессы» говорит, что рисунок далёк от оригинала и вдохновлён средневековыми мифами,
+    которыми пугали непосвящённых.
+  type: observation
+  polarity: negative
+  scope_en: 'A self-limiting caption: the image is not offered as evidence of the ritual.'
+  scope_ru: 'Самоограничивающая подпись: изображение не выдаётся за свидетельство о ритуале.'
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:21
+    quote: This representation is certainly far from the original and is inspired by medieval myths used to intimidate the
+      uninformed.
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-extrasensory-scan-mummy
+  claim_en: The author scanned the photo of the mummy "extrasensorily" and found that it is not simple and was preserved with
+    this technology.
+  claim_ru: Автор «экстрасенсорно» просканировал фото мумии и выяснил, что она непростая и сохранена по этой технологии.
+  type: personal-account
+  polarity: positive
+  scope_en: One's own extrasensory perception; no protocol, no blind control, no record.
+  scope_ru: Собственное экстрасенсорное восприятие; ни протокола, ни слепого контроля, ни записи.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: author-personal-experience
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:23
+    quote: I scanned it extrasensorily and found out that the mummy is not simple.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): author-personal-experience — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-mummy-drained-guard
+  claim_en: The mummy's consciousness acted on the guard's consciousness and took the life energy of the orange range of his
+    Svadhisthana chakra to preserve its own consciousness potential.
+  claim_ru: Сознание мумии воздействовало на сознание сторожа и забрало жизненную энергию оранжевого диапазона его чакры Свадхистхана,
+    чтобы сохранить собственный потенциал сознания.
+  type: hypothesis
+  polarity: positive
+  scope_en: Follows from the extrasensory scan; the news item itself says nothing of the kind.
+  scope_ru: Следует из экстрасенсорного сканирования; сама новость ничего такого не сообщает.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: author-personal-experience
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:23
+    quote: to preserve its own consciousness potential
+    relation: supports
+  - source: author-personal-experience
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:23
+    quote: the life energy of the orange range of the Svadhisthana chakra
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): author-personal-experience — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-saveliev-lectures-recalled
+  claim_en: During a discussion with colleagues the author recalled the lectures of Professor Saveliev of the Institute of
+    Human Morphology of the Russian Academy of Sciences.
+  claim_ru: Во время обсуждения с коллегами автор вспомнил лекции профессора Савельева из Института морфологии человека РАН.
+  type: personal-account
+  polarity: positive
+  scope_en: Recollection of lectures; their content is not given beyond the critique mentioned below.
+  scope_ru: Воспоминание о лекциях; их содержание не приведено, кроме критики ниже.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: saveliev-lectures-human-morphology
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:29
+    quote: I unexpectedly gained access to my memory and remembered
+    relation: supports
+  - source: saveliev-lectures-human-morphology
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:29
+    quote: the lectures of Professor Saveliev from the Institute of Human Morphology of the Russian Academy of Sciences
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-saveliev-credentials
+  claim_en: A linked Wikipedia caption describes Sergey Vyacheslavovich Saveliev as Doctor of Biological Sciences and Professor
+    at the Institute of Human Morphology of the Russian Academy of Sciences.
+  claim_ru: Подпись со ссылкой на Википедию описывает Сергея Вячеславовича Савельева как доктора биологических наук, профессора
+    Института морфологии человека РАН.
+  type: observation
+  polarity: positive
+  scope_en: Reference text as printed; the page was not opened.
+  scope_ru: Справочный текст в том виде, как напечатан; страница не открывалась.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-persons-saveliev-sudakov
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:33
+    quote: Doctor of Biological Sciences, Professor at the Institute of Human Morphology of the Russian Academy of Sciences
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-sudakov-director
+  claim_en: A linked Wikipedia caption describes Sergey Konstantinovich Sudakov as director of the P. K. Anokhin Research
+    Institute of Normal Physiology of the Russian Academy of Medical Sciences.
+  claim_ru: Подпись со ссылкой на Википедию описывает Сергея Константиновича Судакова как директора НИИ нормальной физиологии
+    имени П. К. Анохина РАМН.
+  type: observation
+  polarity: positive
+  scope_en: Reference text as printed; the page was not opened.
+  scope_ru: Справочный текст в том виде, как напечатан; страница не открывалась.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-persons-saveliev-sudakov
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:39
+    quote: director of the P. K. Anokhin Research Institute of Normal Physiology of the Russian Academy of Medical Sciences
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-sudakov-paper-reincarnation
+  claim_en: The scientific paper "Contactless transmission of acquired information from a dying subject to an emerging one.
+    Experimental study on rats" (Sudakov, Nazarova, Alekseeva; Anokhin Institute) is described as being about scientific experiments
+    in the field of reincarnation.
+  claim_ru: Научная статья «Бесконтактная передача приобретённой информации от умирающего субъекта к формирующемуся. Экспериментальное
+    исследование на крысах» (Судаков, Назарова, Алексеева; НИИ имени Анохина) описана как работа о научных экспериментах в
+    области реинкарнации.
+  type: observation
+  polarity: positive
+  scope_en: The article's characterisation of the paper; the paper itself was not opened.
+  scope_ru: Характеристика статьи самой работы; сама работа не открывалась.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sudakov-2012-noncontact-transmission-rats
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:44
+    quote: The article was precisely about scientific experiments in the field of reincarnation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): sudakov-2012-noncontact-transmission-rats — partly,
+      see f-chk-sudakov-2012-noncontact-transmission-rats-1.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-sudakov-paper-journal
+  claim_en: The author reports finding the original paper in the peer-reviewed journal "Bulletin of Experimental Biology and
+    Medicine", 2012, volume 156, issue 6.
+  claim_ru: Автор сообщает, что нашёл оригинал работы в рецензируемом журнале «Бюллетень экспериментальной биологии и медицины»,
+    2012, том 156, № 6.
+  type: observation
+  polarity: positive
+  scope_en: Bibliographic claim as printed; not checked against the journal.
+  scope_ru: Библиографическое утверждение так, как напечатано; не сверено с журналом.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sudakov-2012-noncontact-transmission-rats
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:52
+    quote: it was published in the peer-reviewed scientific journal
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): sudakov-2012-noncontact-transmission-rats — partly,
+      see f-chk-sudakov-2012-noncontact-transmission-rats-2.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-saveliev-critique
+  claim_en: Professor Saveliev made a sharply critical statement (TV show "Coffee Break", channel Dozhd) about the Sudakov
+    et al. paper and had earlier "destroyed" it.
+  claim_ru: Профессор Савельев резко критически высказался (телепередача «Кофе-брейк», канал «Дождь») о работе Судакова и
+    др. и ранее её «разгромил».
+  type: observation
+  polarity: negative
+  scope_en: The author records a critique of the paper he uses; its content is not retold.
+  scope_ru: Автор фиксирует критику работы, которую использует; её содержание не пересказано.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: saveliev-coffee-break-critique
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:44
+    quote: below I present a sharply critical statement of
+    relation: undermines
+  - source: saveliev-coffee-break-critique
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:37
+    quote: Who destroyed another, but already scientific article, of his colleagues
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): saveliev-coffee-break-critique — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-friend-demands-evidence
+  claim_en: A friend (M) said "all this seems like nonsense" and demanded the original paper with raw data, because until
+    then she had only been given a news item.
+  claim_ru: Подруга (М) сказала «всё это похоже на ерунду» и потребовала оригинальную статью с исходными данными, так как
+    до этого ей дали только новость.
+  type: personal-account
+  polarity: positive
+  scope_en: A private third person, role only; reported by the author.
+  scope_ru: Частное лицо, только роль; со слов автора.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:48
+    quote: all this seems like nonsense
+    relation: supports
+  - source: self
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:48
+    quote: Namely, the original article, a scientific experiment, with all the raw data.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-search-eight-hours
+  claim_en: Finding the original paper took the author about eight hours and registration in scientific libraries with personal
+    data.
+  claim_ru: Поиск оригинала занял у автора около восьми часов и регистрацию в научных библиотеках с указанием личных данных.
+  type: personal-account
+  polarity: positive
+  scope_en: Author's own account of effort.
+  scope_ru: Собственный рассказ автора о затраченных усилиях.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:52
+    quote: it took me about eight hours
+    relation: supports
+  - source: self
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:52
+    quote: I had to register in scientific libraries
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-paper-retraction
+  claim_en: On the Scientific Electronic Library the paper has been withdrawn for retraction due to additional data; the author
+    notes that the retraction may be completed by the time of reading.
+  claim_ru: В Научной электронной библиотеке статья отозвана для ретракции из-за дополнительных данных; автор отмечает, что
+    к моменту чтения ретракция может быть завершена.
+  type: observation
+  polarity: negative
+  scope_en: Status stated as of the article date; not checked on eLibrary.
+  scope_ru: Статус на дату статьи; на eLibrary не проверялся.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sudakov-2012-noncontact-transmission-rats
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:58
+    quote: the article has been withdrawn for
+    relation: undermines
+  - source: sudakov-2012-noncontact-transmission-rats
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:58
+    quote: due to additional data
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-ancient-science-ahead
+  claim_en: The author concludes that the science of ancient civilizations was far ahead of current scientific achievements.
+  claim_ru: Автор заключает, что наука древних цивилизаций намного опережала современные научные достижения.
+  type: opinion
+  polarity: positive
+  scope_en: Stated right before the note that the cited paper is being retracted; no link between the rat study and ancient
+    civilizations is shown.
+  scope_ru: Сказано сразу перед замечанием, что цитируемая работа отзывается; связь опыта на крысах с древними цивилизациями
+    не показана.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:58
+    quote: the science of ancient civilizations was far ahead of current scientific achievements
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-invitation-to-check
+  claim_en: The author says the original paper can be fully reviewed through the link given.
+  claim_ru: Автор говорит, что оригинал работы можно полностью изучить по приведённой ссылке.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: The article offers the source for reading; it does not say what result would count against the teaching.
+  scope_ru: Статья предлагает источник для чтения; не говорит, какой результат опроверг бы учение.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:58
+    quote: the link to the original article is provided above, and it can be fully reviewed
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-skeleton-key-film
+  claim_en: The 2005 American-German mystical thriller "The Skeleton Key" (director Iain Softley) is said to be about reincarnation
+    and the transmigration of souls.
+  claim_ru: Американо-немецкий мистический триллер 2005 года «Ключ от всех дверей» (режиссёр Иэн Софтли) назван фильмом о
+    реинкарнации и переселении душ.
+  type: observation
+  polarity: positive
+  scope_en: Film and plot as retold by the author with a Wikipedia link; not opened.
+  scope_ru: Фильм и сюжет в пересказе автора со ссылкой на Википедию; не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: skeleton-key-2005-film
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:66
+    quote: It is precisely about reincarnation and the transmigration of souls.
+    relation: supports
+  - source: skeleton-key-2005-film
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:64
+    quote: is a 2005 American-German mystical thriller directed by British director Iain Softley
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-film-not-fictional
+  claim_en: The author infers that the events reflected in the film are far from fictional.
+  claim_ru: Автор делает вывод, что события, отражённые в фильме, далеки от вымысла.
+  type: opinion
+  polarity: positive
+  scope_en: Inference from the existence of secret societies; no link to the film's plot is shown.
+  scope_ru: Вывод из существования тайных обществ; связь с сюжетом фильма не показана.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:82
+    quote: the events reflected in this film are far from fictional
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-secret-societies-legacy
+  claim_en: The author names the secret societies Vril, Ahnenerbe and Thule as a legacy of the Second World War that "still
+    make themselves known".
+  claim_ru: Автор называет тайные общества «Врил», «Аненербе» и «Туле» наследием Второй мировой войны, которое «до сих пор
+    даёт о себе знать».
+  type: opinion
+  polarity: positive
+  scope_en: Names of societies linked to Wikipedia; their influence today is not shown.
+  scope_ru: Названия обществ со ссылками на Википедию; их влияние сегодня не показано.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: wikipedia-secret-societies
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:74
+    quote: The legacy of the Second World War with its secret societies
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wikipedia-secret-societies — not-in-text-read, see f-chk-wikipedia-secret-societies-3.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-vril-pseudohistory-caption
+  claim_en: The caption on Vril says the society "allegedly existed" and that many pseudohistorical, conspiracy-minded texts
+    credit it with advanced flying machines.
+  claim_ru: Подпись о «Врил» говорит, что общество «якобы существовало», а многие псевдоисторические конспирологические тексты
+    приписывают ему передовые летательные аппараты.
+  type: review-statement
+  polarity: negative
+  scope_en: The article's own reference caption doubts the society's existence and calls its sources pseudohistorical.
+  scope_ru: Справочная подпись самой статьи ставит под сомнение существование общества и называет его источники псевдоисторическими.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-secret-societies
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:70
+    quote: Many pseudohistorical texts dedicated to conspiracy theories claim
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wikipedia-secret-societies — partly, see f-chk-wikipedia-secret-societies-1.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-ahnenerbe-thule-dates
+  claim_en: Captions give Ahnenerbe as an organization of 1935-1945 for the occult-ideological support of Nazi Germany, and
+    the Thule Society as founded in Munich in 1918.
+  claim_ru: Подписи указывают «Аненербе» как организацию 1935-1945 годов для оккультно-идеологической поддержки нацистской
+    Германии, а общество Туле как основанное в Мюнхене в 1918 году.
+  type: observation
+  polarity: positive
+  scope_en: Reference captions as printed; pages not opened.
+  scope_ru: Справочные подписи как напечатаны; страницы не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-secret-societies
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:78
+    quote: an organization that existed in 1935-1945
+    relation: supports
+  - source: wikipedia-secret-societies
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:86
+    quote: founded in Munich in 1918
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wikipedia-secret-societies — partly, see f-chk-wikipedia-secret-societies-2.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-societies-studied-magical-tech
+  claim_en: The school teaches that all these societies, each in its time, studied Magical Technologies passed down from ancient
+    advanced civilizations.
+  claim_ru: Школа учит, что все эти общества каждое в своё время изучали Магические технологии, переданные от древних развитых
+    цивилизаций.
+  type: teaching
+  polarity: positive
+  scope_en: No document or witness is cited that these societies studied such technologies.
+  scope_ru: Не названо документа или свидетеля, что эти общества изучали такие технологии.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magical-tradition-hod-reincarnation
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:90
+    quote: passed down to us from ancient advanced civilizations
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Attribution wrong: the sentence at line 90 is the author''s own assertion, not stated as part of the Magical-tradition
+      session; source magical-tradition-hod-reincarnation is not what the quote rests on. | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      magical-tradition-hod-reincarnation — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-lenin-mummy-artifact
+  claim_en: The school teaches that Lenin's Mummy, in the Ziggurat on Red Square, is an Artifact of the ancient civilization's
+    technology, and its brain is still preserved.
+  claim_ru: Школа учит, что мумия Ленина в Зиккурате на Красной площади — Артефакт технологии древней цивилизации, и её мозг
+    до сих пор сохранён.
+  type: teaching
+  polarity: positive
+  scope_en: '"Artifact" is used in the author''s course sense; no evidence beyond the film below.'
+  scope_ru: «Артефакт» — в смысле курса автора; доказательств, кроме фильма ниже, нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magical-tradition-hod-reincarnation
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:90
+    quote: of that ancient civilization's technology
+    relation: supports
+  - source: magical-tradition-hod-reincarnation
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:90
+    quote: and by the way, its brain is still preserved
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Attribution wrong: line 90 is the author''s own assertion (Ziggurat, Lenin''s mummy as Artifact), not retold from
+      the tradition session; source not supported by the quote. | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      magical-tradition-hod-reincarnation — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-lenin-film-clues
+  claim_en: A film on Lenin's Mausoleum and the history of science in the USSR is said to hold enough evidence and direct
+    clues that the supreme power knows of Magical Technologies.
+  claim_ru: Фильм о Мавзолее Ленина и истории науки в СССР, по словам автора, содержит достаточно свидетельств и прямых указаний,
+    что высшая власть знает о Магических технологиях.
+  type: observation
+  polarity: positive
+  scope_en: The film is named by caption only; its content is not retold.
+  scope_ru: Фильм назван только подписью; содержание не пересказано.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lenin-mausoleum-film
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:90
+    quote: direct clues indicating that the supreme power is aware of
+    relation: supports
+  - source: lenin-mausoleum-film
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:92
+    quote: Movie about Lenin's Mausoleum and the history of science in the USSR
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-series-academic-frame
+  claim_en: The author says he is writing a series "Magical Technologies" about magical technologies from the perspective
+    of modern academic science, not mysticism, and that this article belongs to it.
+  claim_ru: Автор говорит, что пишет серию «Магические технологии» о магических технологиях с позиции современной академической
+    науки, а не мистики, и эта статья входит в серию.
+  type: opinion
+  polarity: positive
+  scope_en: Self-description of the series; the series part cited is on Medium.
+  scope_ru: Самоописание серии; названная часть серии опубликована на Medium.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: medium-magical-technologies-part-one
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:94
+    quote: already from the perspective of
+    relation: supports
+  - source: medium-magical-technologies-part-one
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:94
+    quote: I am writing a series of articles
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-uap-series
+  claim_en: The author points to a series "How I found my way home or events that change us forever" for readers interested
+    in secret societies and "promising aerospace transport" commonly known as UFOs.
+  claim_ru: Автор отсылает к серии «Как я нашёл дорогу домой или события, которые меняют нас навсегда» тех, кого интересуют
+    тайные общества и «перспективный аэрокосмический транспорт», известный как НЛО.
+  type: observation
+  polarity: positive
+  scope_en: A pointer to the author's own series; content not retold.
+  scope_ru: Ссылка на собственную серию автора; содержание не пересказано.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: medium-how-i-found-my-way-home
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:98
+    quote: commonly known as
+    relation: supports
+  - source: medium-how-i-found-my-way-home
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:98
+    quote: there is a very interesting series of articles titled
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-giza-description
+  claim_en: A caption gives the Giza pyramid complex as about 8 km from the old city of Giza toward the Libyan Desert and
+    about 25 km southwest of the centre of Cairo.
+  claim_ru: Подпись приводит комплекс пирамид Гизы как расположенный примерно в 8 км от старого города Гиза в сторону Ливийской
+    пустыни и в 25 км к юго-западу от центра Каира.
+  type: observation
+  polarity: positive
+  scope_en: Reference text with no source printed.
+  scope_ru: Справочный текст без названного источника.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: giza-reference-text
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:1
+    quote: approximately 25 km southwest of the center of Cairo
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-mummy-night-of-discovery
+  claim_en: The author says that on an ordinary night, while talking with clients, a friend in the Magical tradition and a
+    Female Mage at once, he saw the news item in his Facebook feed.
+  claim_ru: Автор говорит, что в обычную ночь, разговаривая одновременно с клиентами, другом по Магической традиции и одной
+    из Магесс, он увидел новость в ленте Facebook.
+  type: personal-account
+  polarity: positive
+  scope_en: Circumstances as told by the author.
+  scope_ru: Обстоятельства со слов автора.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:3
+    quote: this article popped up in my
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0608x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0508
+- id: f-chk-sudakov-2012-noncontact-transmission-rats-1
+  claim_en: 'Source check of f-mummy-sudakov-paper-reincarnation: what the article attributes to ''sudakov-2012-noncontact-transmission-rats''
+    is only partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-mummy-sudakov-paper-reincarnation: то, что статья приписывает «sudakov-2012-noncontact-transmission-rats»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Non-contact transmission of acquired information from a dying subject to an emerging one. Experimental
+    study on rats. One attribution of the article, checked against the source text reached through a summarising fetch tool;
+    quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Non-contact transmission of acquired information from a dying subject to an emerging one. Experimental
+    study on rats. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом;
+    цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sudakov-2012-noncontact-transmission-rats
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:44
+    quote: The article was precisely about scientific experiments in the field of reincarnation
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, sudakov-2012-noncontact-transmission-rats #1), verdict partly. Difference: Abstract describes
+      learning-information transfer to offspring conceived at the moment of a rat''s death; the word reincarnation does not
+      occur. Calling it reincarnation research is the article''s interpretation, not the authors''. Abstract-only, so the
+      full text may use the term (not checkable). Verifier: pass — Archived eLibrary abstract sentence verbatim; ''reincarnation''
+      is absent from it.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"возможности бесконтактной передачи информации о предшествующем обучении от умирающего организма к зарождающемуся"
+      — eLibrary record, abstract (archived snapshot 2025-08-20)'
+    result: partly
+    difference: [strength, scope]
+- id: f-chk-sudakov-2012-noncontact-transmission-rats-2
+  claim_en: 'Source check of f-mummy-sudakov-paper-journal: what the article attributes to ''sudakov-2012-noncontact-transmission-rats''
+    is only partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-mummy-sudakov-paper-journal: то, что статья приписывает «sudakov-2012-noncontact-transmission-rats»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Non-contact transmission of acquired information from a dying subject to an emerging one. Experimental
+    study on rats. One attribution of the article, checked against the source text reached through a summarising fetch tool;
+    quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Non-contact transmission of acquired information from a dying subject to an emerging one. Experimental
+    study on rats. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом;
+    цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sudakov-2012-noncontact-transmission-rats
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:52
+    quote: it was published in the peer-reviewed scientific journal
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, sudakov-2012-noncontact-transmission-rats #2), verdict partly. Difference: Journal, issue number
+      6 and year 2012 fit; the volume is 153, not 156. Peer review of this report is not documented. Verifier: pass — Record
+      says ''Том: 153 Номер: 6 Год: 2012 Страницы: 788-790''; ASRP says volume 156.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Том: 153 Номер: 6 Страницы: 788-790" — eLibrary record, bibliographic block'
+    result: partly
+    difference: [number]
+- id: f-chk-wikipedia-secret-societies-1
+  claim_en: 'Source check of f-mummy-vril-pseudohistory-caption: what the article attributes to ''wikipedia-secret-societies''
+    is only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-mummy-vril-pseudohistory-caption: то, что статья приписывает «wikipedia-secret-societies»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Wikipedia pages on the Vril, Ahnenerbe and Thule societies (as linked). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia pages on the Vril, Ahnenerbe and Thule societies (as linked). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-secret-societies
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:70
+    quote: Many pseudohistorical texts dedicated to conspiracy theories claim
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wikipedia-secret-societies #1), verdict partly. Difference: Pseudohistory/Reichsflugscheiben claim
+      is supported. ''Allegedly existed'' is softer than en page (''fictitious ... There is no historical evidence that this
+      was the name of a secret society''). The pl page the caption follows says ''które istniało w Niemczech'' (existed),
+      without ''allegedly''. The en ''Vril'' page cited as url is the novel. Verifier: pass — Quote verbatim on en Vril_Society;
+      page calls it fictitious. partly follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The Vril Society was a fictitious secret society that is said to have existed in Germany in the early
+      to mid-twentieth century." — en.wikipedia.org/wiki/Vril_Society, lead'
+    result: partly
+    difference: [missing-caveat]
+- id: f-chk-wikipedia-secret-societies-2
+  claim_en: 'Source check of f-mummy-ahnenerbe-thule-dates: what the article attributes to ''wikipedia-secret-societies''
+    is only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-mummy-ahnenerbe-thule-dates: то, что статья приписывает «wikipedia-secret-societies»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Wikipedia pages on the Vril, Ahnenerbe and Thule societies (as linked). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia pages on the Vril, Ahnenerbe and Thule societies (as linked). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-secret-societies
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:78
+    quote: an organization that existed in 1935-1945
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wikipedia-secret-societies #2), verdict partly. Difference: Thule: Munich and 1918 supported (page
+      says the group was founded ''shortly after'' WWI; 18 Aug 1918 is the lodge''s formal dedication under that cover-name).
+      Ahnenerbe: founded 1 July 1935 by Himmler as an SS body, documents destroyed in 1945; the page calls it ''a pseudoscientific
+      organization'' promoting racial theories, not ''occult-ideological support'' (a ''Wiligut, an occultist'' appears only
+      as … Verifier: pass — Thule quote verbatim; ''formal dedication on 18 August 1918'' is in the lead section. Ahnenerbe
+      page says pseudoscientific organization founded 1 July 1935 by the SS. partly follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"was a German occultist and Völkisch group founded in Munich shortly after World War I" — en.wikipedia.org/wiki/Thule_Society,
+      lead; section Origins (''formal dedication on 18 August 1918'')'
+    result: partly
+    difference: [scope]
+- id: f-chk-wikipedia-secret-societies-3
+  claim_en: 'Source check of f-mummy-secret-societies-legacy: what the article attributes to ''wikipedia-secret-societies''
+    is not found in the part of the source that was read as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-mummy-secret-societies-legacy: то, что статья приписывает «wikipedia-secret-societies»,
+    не найдено в прочитанной части источника (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Wikipedia pages on the Vril, Ahnenerbe and Thule societies (as linked). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia pages on the Vril, Ahnenerbe and Thule societies (as linked). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-secret-societies
+    locator: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:74
+    quote: The legacy of the Second World War with its secret societies
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wikipedia-secret-societies #3), verdict not-in-text-read. Difference: The pages do not say these
+      societies make themselves known today. Also Thule was founded in 1918 (before WWII) and Vril is called fictitious, so
+      ''legacy of the Second World War with its secret societies'' is the author''s own framing. Verifier: pass — No ''make
+      themselves known today'' statement on the three pages. justified.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'no matching passage; read: en Vril_Society, Ahnenerbe, Thule_Society (read in full text)'
+    result: unconfirmed

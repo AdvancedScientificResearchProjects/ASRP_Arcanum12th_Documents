@@ -1,0 +1,3073 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-fellin-night-disc
+  claim_en: The author remembers the night he was given a compact disc with books by a girl, and says he is still grateful
+    for the gift.
+  claim_ru: Автор помнит ночь, когда девушка подарила ему компакт-диск с книгами, и говорит, что до сих пор благодарен за
+    подарок.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:5
+    quote: Ту ночь я не забуду никогда, как и мой ноутбук
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:5
+    quote: Его подарила мне девушка
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:5
+    quote: До сих пор я ей благодарен, за этот подарок
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-best-translation-file
+  claim_en: The disc held a text file with a translation of Castaneda's ninth book "The Art of Dreaming", which the author
+    calls the best of all the translations he has ever seen.
+  claim_ru: На диске был текстовый файл с переводом девятой книги Кастанеды «Искусство сновидения», который автор называет
+    лучшим из всех виденных им переводов.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: castaneda-text-file-translation
+    locator: documents/when-everything-fell-into-place/content.ru.md:13
+    quote: с лучшим переводом
+    relation: supports
+  - source: castaneda-text-file-translation
+    locator: documents/when-everything-fell-into-place/content.ru.md:13
+    quote: из всех переводов, что когда-либо мне попадался в руки
+    relation: supports
+  - source: castaneda-text-file-translation
+    locator: documents/when-everything-fell-into-place/content.ru.md:3
+    quote: на котором присутствовал уникальный перевод девятой книги
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-translation-key-spell-active
+  claim_en: 'The school teaches that the translation is the key point: a particular, correct translation made privately by a
+    Magician of high caste, not for the masses, kept the "Spell" active.'
+  claim_ru: 'Школа учит, что ключевой момент — перевод: особый правильный перевод, сделанный в частном порядке Магом высокой
+    касты, не для масс, сохранил «Заклинание» активным.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-medium-spell
+    locator: documents/when-everything-fell-into-place/content.ru.md:13
+    quote: очень правильный перевод
+    relation: supports
+  - source: banchenko-medium-spell
+    locator: documents/when-everything-fell-into-place/content.ru.md:13
+    quote: в частном порядке, не для масс, позволил сохранить активным
+    relation: supports
+  - source: banchenko-medium-spell
+    locator: documents/when-everything-fell-into-place/content.ru.md:13
+    quote: О том, что такое
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None - normative teaching. The record would be wrong only if the article does not say that a private
+    translation by a high-caste Magician kept the Spell active; the teaching itself is not tested in the text.
+  falsifiable_by_ru: Нет - нормативное учение. Запись неверна, только если статья не говорит, что частный перевод Мага высокой
+    касты сохранил Заклинание активным; само учение в тексте не проверяется.
+  alternatives_en:
+  - The translation was simply clearer or more accurate than the other translations he had read, so the text became readable
+    without any Spell.
+  - The change came from the author's own readiness after years of reading, not from the translation.
+  alternatives_ru:
+  - 'Не было никакого Заклинания: перевод был просто яснее и точнее других прочитанных им.'
+  - Перемена пришла от готовности самого автора после лет чтения, а не от перевода.
+  assumptions_en:
+  - The Spell is a real thing as the author defines it in his Medium articles (not opened here).
+  - The disc translation was made by a high-caste Magician (not named or shown).
+  assumptions_ru:
+  - Заклинание существует так, как автор определяет его в своих статьях на Medium (здесь не открыты).
+  - Перевод на диске сделан Магом высокой касты (не назван и не показан).
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-medium-spell — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-spell-moved-assemblage-point
+  claim_en: The author says that the Spell, transmitted without distortion, shifted his Assemblage Point into the region where
+    the knowledge in Castaneda's books becomes available to direct perception, understanding and awareness.
+  claim_ru: Автор говорит, что Заклинание, переданное без искажений, сместило его Точку Сборки в область, где знания из книг
+    Кастанеды становятся доступны прямому восприятию, пониманию и осознанию.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-medium-assemblage-point
+    locator: documents/when-everything-fell-into-place/content.ru.md:23
+    quote: Это переданное без искажений
+    relation: supports
+  - source: banchenko-medium-assemblage-point
+    locator: documents/when-everything-fell-into-place/content.ru.md:23
+    quote: сместило мою
+    relation: supports
+  - source: banchenko-medium-assemblage-point
+    locator: documents/when-everything-fell-into-place/content.ru.md:23
+    quote: записанные в книгах
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None - doctrinal teaching. The record would be wrong only if the article does not say this; the text
+    offers no observation that could test the shift of the Assemblage Point.
+  falsifiable_by_ru: Нет - доктринальное учение. Запись неверна, только если статья этого не говорит; в тексте нет наблюдения,
+    которым можно проверить сдвиг Точки Сборки.
+  alternatives_en:
+  - Years of reading Castaneda and the emotional state of the night made the book suddenly meaningful, with no Spell or Assemblage
+    Point involved.
+  - 'Retrospective framing: the author later described the change in the vocabulary of his own system.'
+  alternatives_ru:
+  - Годы чтения Кастанеды и эмоциональное состояние той ночи вдруг сделали книгу понятной без всякого Заклинания и Точки Сборки.
+  - 'Ретроспективная рамка: автор позже описал перемену словами своей системы.'
+  assumptions_en:
+  - The Spell and the Assemblage Point exist as defined in the author's Medium articles (not opened here).
+  - The translation reached the author without distortion.
+  assumptions_ru:
+  - Заклинание и Точка Сборки существуют так, как определены в статьях автора на Medium (здесь не открыты).
+  - Перевод дошёл до автора без искажений.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-medium-assemblage-point — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-article-points-to-own-articles
+  claim_en: The author refers the reader to two of his own Medium articles, "Assemblage Point" and "Spell", for what these
+    terms mean; the piece itself does not define them.
+  claim_ru: Автор отсылает читателя к двум своим статьям на Medium, «Точка Сборки» и «Заклинание», за объяснением терминов;
+    сама статья их не определяет.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-medium-assemblage-point
+    locator: documents/when-everything-fell-into-place/content.ru.md:13
+    quote: я рассказываю в своих статьях ссылки на которые представлены ниже
+    relation: supports
+  - source: banchenko-medium-spell
+    locator: documents/when-everything-fell-into-place/content.ru.md:21
+    quote: Заклинание”**—статья размещённая на ресурс
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim adds an inference not stated by the quotes (that the piece itself does not define the terms; absence is
+      not quoted) and type method is wrong: the quotes only point the reader to the author''s articles. | Source check 2026-12-11
+      (run-arcanum12th-documents-1101): banchenko-medium-assemblage-point — not-checkable. | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      banchenko-medium-spell — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-read-book-all-night
+  claim_en: The author says he read the whole ninth book in one night without a break, and that by morning he was "completely
+    another" person.
+  claim_ru: Автор говорит, что прочитал всю девятую книгу за одну ночь, ни разу не прервавшись, и к утру стал «абсолютно другим»
+    человеком.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:29
+    quote: а когда закончил чтение уже абсолютно другим
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:29
+    quote: к утру я дочитаю всю книгу, ни разу не прервавшись
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:29
+    quote: Эта ночь изменить всё
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-most-gripping-answers
+  claim_en: The author says he had never read anything more gripping, and that every sentence of the book answered questions
+    that had tormented him for years.
+  claim_ru: Автор говорит, что никогда не читал ничего более захватывающего и что каждое предложение книги отвечало на вопросы,
+    мучившие его годами.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:29
+    quote: Никогда в своей жизни, ранее, я не читал ничего более захватывающего
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:29
+    quote: Каждое предложение каждого абзаца были ответами
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-realised-what-sought
+  claim_en: The author says he suddenly realised what he had been looking for all that time, and for whom or what, why, where
+    he was and who he really was.
+  claim_ru: Автор говорит, что вдруг осознал, что именно искал всё это время, кого или что, зачем, где он находится и кто
+    он на самом деле.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:29
+    quote: осознал, что именно я всё это время искал
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:29
+    quote: для чего искал, где нахожусь и кто я такой на самом деле
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-egregore-of-mages-contact
+  claim_en: The author says that much later he learned about Spells, Artifacts, Resonances and Assemblage Point positions
+    and understood that his consciousness, after the Spell shifted the Point, had come into interaction with the "Egregore
+    of the Mages of Ancient Mexico".
+  claim_ru: Автор говорит, что много позже узнал о Заклинаниях, Артефактах, Резонансах и положениях Точки Сборки и понял,
+    что его сознание после сдвига Точки Заклинанием вошло во взаимодействие с «Эгрегором Магов Древней Мексики».
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: castaneda-tradition
+    locator: documents/when-everything-fell-into-place/content.ru.md:41
+    quote: Много позже я узнаю про
+    relation: supports
+  - source: castaneda-tradition
+    locator: documents/when-everything-fell-into-place/content.ru.md:41
+    quote: смогло войти во взаимодействие
+    relation: supports
+  - source: castaneda-tradition
+    locator: documents/when-everything-fell-into-place/content.ru.md:41
+    quote: Эгрегором Магов Древней Мексики
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: None - doctrinal interpretation. The record would be wrong only if the article does not say this; the
+    text gives no observation that could show or refute contact with an egregore.
+  falsifiable_by_ru: Нет - доктринальное толкование. Запись неверна, только если статья этого не говорит; в тексте нет наблюдения,
+    которое показало бы или опровергло контакт с эгрегором.
+  alternatives_en:
+  - The intense experience of that night was ordinary absorption in a gripping text, later described with the author's own
+    terms.
+  - 'Suggestion and hindsight: the explanation was built years after the event.'
+  alternatives_ru:
+  - Сильное переживание той ночи было обычным погружением в захватывающий текст, позже описанным терминами автора.
+  - 'Внушение и взгляд из будущего: объяснение построено спустя годы.'
+  assumptions_en:
+  - An Egregore of the Mages of Ancient Mexico exists and a consciousness can interact with it.
+  - The author's later terms (Spell, Artifact, Resonance) apply to the event of that night.
+  assumptions_ru:
+  - Эгрегор Магов Древней Мексики существует, и сознание может с ним взаимодействовать.
+  - Поздние термины автора (Заклинание, Артефакт, Резонанс) применимы к событию той ночи.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): castaneda-tradition — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-years-of-white-noise
+  claim_en: The author says he had read Castaneda for years, even decades, since age 16, and it had always been "white noise",
+    letters that meant nothing to him, until that night.
+  claim_ru: Автор говорит, что годами, даже десятилетиями, с 16 лет читал Кастанеду, и это всегда был «белый шум», ничего
+    не значащие буквы, до той ночи.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:51
+    quote: годами, если не сказать десятилетиями я читал книги
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:51
+    quote: белый шум
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:51
+    quote: буквы, буквы, буквы, ничего для меня не значащие
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-why-that-night-unknown
+  claim_en: The author admits that it is still a riddle to him why that night, that year, month and day, and why the correct
+    translation came to him this time and from this person.
+  claim_ru: Автор признаёт, что для него до сих пор загадка, почему именно та ночь, тот год, месяц и день и почему правильный
+    перевод попался ему именно в этот раз и от этого человека.
+  type: opinion
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:51
+    quote: Для меня до сих пор загадка, почему именно та ночь
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:51
+    quote: Почему правильный перевод попался мне в руки именно в этот раз
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-knew-castaneda-from-sofia-books
+  claim_en: The author says that at that moment he knew almost nothing of Castaneda himself, only from books of the Ukrainian
+    publisher Sofia; later he heard his voice on audio, read his interview and found his students.
+  claim_ru: Автор говорит, что тогда почти ничего не знал о самом Кастанеде, только из книг украинского издательства София;
+    позже услышал его голос в аудиозаписи, прочитал его интервью и нашёл его учеников.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:57
+    quote: я знал мало, почти ничего
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:57
+    quote: только из книг опубликованных украинским издательством
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:57
+    quote: я услышу его голос в аудио записи
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:57
+    quote: найду его учеников
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-roszak-interview-year-inconsistency
+  claim_en: The article dates the Castaneda–Roszak interview to 1968 in the link credit and to 1969 in the caption under the
+    video.
+  claim_ru: Статья датирует интервью Кастанеды и Роззака 1968 годом в подписи к ссылке и 1969 годом в подписи под видео.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:43
+    quote: Розак (Рошак) 1968 год
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:55
+    quote: Оригинальное интервью данное Карлосом Кастанедой Теодору Роззаку в 1969 году
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-roszak-interview-credit
+  claim_en: The article credits a Russian transcription and translation of a Castaneda–Roszak interview from the Sound Seminars
+    tape (Jeffrey Norton Publications) and embeds an "original interview" video.
+  claim_ru: Статья указывает русскую расшифровку и перевод интервью Кастанеды и Роззака по магнитофонной записи Sound Seminars
+    (Jeffrey Norton Publications) и встраивает видео «оригинального интервью».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: castaneda-roszak-interview
+    locator: documents/when-everything-fell-into-place/content.ru.md:43
+    quote: транскрибировано и переведено на
+    relation: supports
+  - source: castaneda-roszak-interview
+    locator: documents/when-everything-fell-into-place/content.ru.md:43
+    quote: Jeffrey Norton Publications
+    relation: supports
+  - source: castaneda-roszak-original-video
+    locator: documents/when-everything-fell-into-place/content.ru.md:55
+    quote: Оригинальное интервью данное Карлосом Кастанедой
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-art-of-dreaming-description
+  claim_en: A note under the video says that "The Art of Dreaming" is Castaneda's ninth book, published in 1994, describing
+    the practice of dreaming as one part of his training with the Yaqui shaman don Juan.
+  claim_ru: Заметка под видео говорит, что «Искусство сновидения» — девятая книга Кастанеды, опубликованная в 1994 году, описывающая
+    практику сновидения как часть обучения у шамана яки дона Хуана.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: art-of-dreaming-wikipedia
+    locator: documents/when-everything-fell-into-place/content.ru.md:17
+    quote: девятая книга Карлоса Кастанеды , опубликованная в 1994 году
+    relation: supports
+  - source: art-of-dreaming-wikipedia
+    locator: documents/when-everything-fell-into-place/content.ru.md:17
+    quote: одна из составных частей обучения Кастанеды у мексиканского шамана из племени яки дона Хуана
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-castaneda-claims-real-doubted
+  claim_en: The same note says that Castaneda claimed the book describes real events that happened to him, and that this is
+    called into doubt by some readers and by the scientific community.
+  claim_ru: Та же заметка говорит, что Кастанеда утверждал, что книга описывает реальные события, случившиеся с ним, и что
+    это ставится под сомнение некоторыми читателями и научной общественностью.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: art-of-dreaming-wikipedia
+    locator: documents/when-everything-fell-into-place/content.ru.md:17
+    quote: Кастанеда утверждал, что как и предыдущие книги
+    relation: supports
+  - source: art-of-dreaming-wikipedia
+    locator: documents/when-everything-fell-into-place/content.ru.md:17
+    quote: ставится под сомнение некоторыми читателями и научной общественностью
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-art-of-dreaming-exercises
+  claim_en: The note says that, unlike Castaneda's earlier books, "The Art of Dreaming" mostly contains concrete descriptions
+    of exercises and lacks many abstract judgments and allegories.
+  claim_ru: Заметка говорит, что в отличие от прежних книг «Искусство сновидения» содержит в основном конкретные описания
+    упражнений и лишено множества абстрактных суждений и аллегорий.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: art-of-dreaming-wikipedia
+    locator: documents/when-everything-fell-into-place/content.ru.md:17
+    quote: содержит в основном конкретные описания выполнявшихся Кастанедой упражнений
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-information-flood-about-magic
+  claim_en: The author says that anyone trying to walk the path of Magic among ordinary people should expect a flood of false
+    or heavily distorted information about the subject.
+  claim_ru: Автор говорит, что тот, кто идёт по пути Магии среди обычных людей, должен быть готов к шквалу ложной или сильно
+    искажённой информации о предмете.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:65
+    quote: Когда пытаешься идти по этому пути в обществе
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:65
+    quote: всюду будет литься шквал ложной или сильно искаженной информации
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-beginner-does-not-know-what-seeks
+  claim_en: The author says that at the start one does not seek Magic but "something unclear" (lucid dreams, energy fibres,
+    self-development, spiritual practice), and that various gurus or unskilled practitioners stuff the mind and body with
+    all this.
+  claim_ru: Автор говорит, что в начале ищешь не Магию, а «непонятно что» (осознанные сновидения, энергетические волокна,
+    саморазвитие, духовные практики), и что гуру или несведущие практики пичкают этим сознание и тело.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:65
+    quote: а ищешь не понятно что
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:65
+    quote: чем только не пытаются пичкать сознание и тело различные гуру или несведущие практики всех мастей
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-gift-understood-years-later
+  claim_en: The author says he realised what a gift the girl had given him only years later.
+  claim_ru: Автор говорит, что осознал, какой подарок ему сделали, лишь годы спустя.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:65
+    quote: В любом случае осознание того какой подарок
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:65
+    quote: придёт ко мне годы спустя
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-hands-in-dream-three-days
+  claim_en: The author says that he found his hands in a dream within three days because his intent was so strong, and within
+    a week learned to change dreams "like gloves".
+  claim_ru: Автор говорит, что нашёл свои руки во сне за три дня из-за сильного намерения, а за неделю научился менять сны
+    «как перчатки».
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:65
+    quote: Первое это поиск рук во сне, и то что те самые руки я нашёл за три дня
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:65
+    quote: За неделю я научился менять сны как перчатки
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-met-scouts-careless
+  claim_en: The author says that he met "scouts from distant worlds" in dreams and, being careless and inexperienced, regrets
+    it; he postpones the story.
+  claim_ru: Автор говорит, что встречал во сне «лазутчиков из дальних миров» и, будучи неосторожным и неопытным, сожалеет
+    об этом; рассказ откладывает.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:65
+    quote: лазутчиков из дальних миров
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:65
+    quote: я был не осторожен и не опытен
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:65
+    quote: но об этом я расскажу в следующий раз
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says the author regrets meeting the scouts; the text only says that, unfortunately, he was careless and inexperienced.
+      The object of the regret is inferred.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-castaneda-left-eye
+  claim_en: 'The article quotes don Juan''s teaching (Castaneda): a warrior must focus his will, this cannot be practised, and
+    the "secret is in the left eye", which acquires the ability to grasp everything.'
+  claim_ru: 'Статья цитирует учение дона Хуана (Кастанеда): воин должен научиться фокусировать волю, это нельзя практиковать,
+    и «секрет заключается в левом глазе», который обретает способность схватывать всё.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: castaneda-dialogue-left-eye
+    locator: documents/when-everything-fell-into-place/content.ru.md:69
+    quote: Это невозможно практиковать, поэтому я не рекомендовал и не поощрял его использование
+    relation: supports
+  - source: castaneda-dialogue-left-eye
+    locator: documents/when-everything-fell-into-place/content.ru.md:73
+    quote: Секрет заключается в левом глазе
+    relation: supports
+  - source: castaneda-dialogue-left-eye
+    locator: documents/when-everything-fell-into-place/content.ru.md:73
+    quote: левый глаз обретает способность схватывать все
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-threads-in-castaneda-books
+  claim_en: The author says that Castaneda's books write a great deal about energy threads or tentacles coming from fingertips
+    and eyes.
+  claim_ru: Автор говорит, что в книгах Кастанеды очень много написано об энергетических нитях или щупальцах, исходящих из
+    кончиков пальцев и из глаз.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: castaneda-tradition
+    locator: documents/when-everything-fell-into-place/content.ru.md:77
+    quote: очень много писалась о неких
+    relation: supports
+  - source: castaneda-tradition
+    locator: documents/when-everything-fell-into-place/content.ru.md:77
+    quote: щупальцах исходящих из кончиков наших пальцев
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): castaneda-tradition — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-threads-once-fairy-tales
+  claim_en: The author says that for a long time energy threads were for him not a real aspect of knowledge but only "speculative
+    tales of power".
+  claim_ru: Автор говорит, что долгое время энергетические нити были для него не реальным аспектом знания, а лишь «умозрительными
+    сказками о силе».
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:77
+    quote: Очень продолжительное время для меня это болы не каким то реальным аспектом знания
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:77
+    quote: умозрительными сказками о силе
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-search-for-like-minded-bookshop
+  claim_en: The author reasons that the only bookshop in the town, with a population of no more than fifty thousand, regularly
+    sold esoteric books and Castaneda translations, so someone must buy them; he searched and found such people.
+  claim_ru: Автор рассуждает, что в единственном книжном магазине города с населением не более пятидесяти тысяч регулярно
+    продавались эзотерические книги и переводы Кастанеды, значит, их кто-то покупает; он стал искать и нашёл таких людей.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:77
+    quote: в книжном магазине, единственном в городе
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:77
+    quote: Население города на тот момент составляло не более пятидесяти тысяч
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:77
+    quote: И мне удалось, удалось найти таких людей
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-first-group-formed
+  claim_en: The author says his first real Magic group began to form at the cosmodrome (Baikonur) from people of different
+    ages, interests, social status and professions, including space-industry workers, civil servants, soldiers, students and
+    creative or service workers.
+  claim_ru: 'Автор говорит, что его первая настоящая Магическая группа начала формироваться на космодроме (Байконур) из людей
+    разных возрастов, интересов, статуса и профессий: работников космической отрасли, госслужащих, военных, студентов, творческих
+    работников и работников сферы услуг.'
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:77
+    quote: Так на космодроме началась формироваться моя первая настоящая Магическая группа
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:77
+    quote: Она состояла из людей совершенно разных интересов возрастов, социального статуса, профессии и места работы или
+      службы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-group-leader-trained-by-departed-master
+  claim_en: The author says one member, for a time the informal leader of the group, was the most able at manipulating his
+    subtle body for energy effects and had learned from another master who had left the town long before.
+  claim_ru: Автор говорит, что один участник, какое-то время неформальный лидер группы, лучше всех умел управлять своим тонким
+    телом для энергетических воздействий и учился у другого мастера, давно покинувшего город.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: group-leader-master-teaching
+    locator: documents/when-everything-fell-into-place/content.ru.md:83
+    quote: какое-то время был лидером группы
+    relation: supports
+  - source: group-leader-master-teaching
+    locator: documents/when-everything-fell-into-place/content.ru.md:83
+    quote: наиболее способным, в плане манипуляций своим тонким телом для совершения
+    relation: supports
+  - source: group-leader-master-teaching
+    locator: documents/when-everything-fell-into-place/content.ru.md:83
+    quote: Он обучался у другого мастера, который за долго до создания нашей группы, покинул город
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-transmission-problem-solved-later
+  claim_en: The author says the group's problem was that everyone could do something, most of all that member, but almost
+    nobody could explain how or pass the knowledge on; a technology for transmitting such silent energy knowledge was mastered
+    later.
+  claim_ru: Автор говорит, что проблема группы была в том, что каждый что-то умел, больше всех этот участник, но почти никто
+    не мог объяснить, как, или передать знание; технология передачи такого безмолвного энергетического знания была освоена
+    позже.
+  type: personal-account
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:83
+    quote: каждый из нас, что-то умел
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:83
+    quote: почти никто не мог объяснить, как он это делает, и как либо передать знание
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:83
+    quote: была нами освоена позже
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-tested-spells-on-sensitive-friend
+  claim_en: The author says that, each time he learned something new, such as a spell, he came to test it on that member,
+    who analysed the phantom sensations he received with great accuracy, and each time he got a scolding.
+  claim_ru: Автор говорит, что, выучив что-то новое, например заклинание, приходил тестировать его на этом участнике, который
+    с большой точностью анализировал получаемые фантомные ощущения, и каждый раз получал нагоняй.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:83
+    quote: удивительной точностью анализа и интерпретации поступающих фантомных ощущений
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:83
+    quote: протестировать это заклинание на
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:83
+    quote: каждый раз получал от него нагоняй
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-began-seeing-energy-colours
+  claim_en: 'The author says he began to see colours of energies thanks to that member: he first saw a red "fog" or field
+    around him, and says ordinary people do not have such density of energy.'
+  claim_ru: 'Автор говорит, что благодаря этому участнику начал видеть цвета энергий: впервые увидел вокруг него красный «туман»
+    или поле, и добавляет, что у обычных людей нет такой плотности энергии.'
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:89
+    quote: я смог начать видеть цвета энергий
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:89
+    quote: красный туман
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:89
+    quote: Обычные люди не имеют такой плотности энергий
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-members-shared-secret-knowledge
+  claim_en: The author says the same member willingly shared many secret kinds of knowledge that later let him advance further.
+  claim_ru: Автор говорит, что тот же участник охотно делился множеством тайных знаний, позволивших ему впоследствии продвинуться
+    дальше.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:89
+    quote: охотно делился со мной множеством тайных знаний которые в последствии позволили мне продвинуться дальше
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-second-member-role-human-design
+  claim_en: A photo caption describes the woman who brought the author into the group as a certified analyst and Human Design
+    consultant and the member with the largest energy potential; the first line-up of the group had been formed long before
+    the author joined.
+  claim_ru: Подпись к фото описывает женщину, приведшую автора в группу, как дипломированного аналитика и консультанта системы
+    Human Design и участницу с наибольшим энергетическим потенциалом; первый состав группы сформирован задолго до его прихода.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: human-design-system
+    locator: documents/when-everything-fell-into-place/content.ru.md:91
+    quote: дипломированный аналитик, консультант системы Human Design
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:91
+    quote: Один из основных участников моей первой Магической группы с наибольшим энергетическим потенциалом
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:95
+    quote: первый состав группы был сформирован за долго до того, как в неё был добавлен я
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Merges a photo caption with narration from a different paragraph (who brought the author into the group; first
+      line-up formed earlier) under one claim and mixed sources; also carries identifying professional detail of a private
+      person.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-seer-member-experiments
+  claim_en: The author says that one member was a "Seer" and that, relying on his vision, the group made various experiments
+    and "a mass of discoveries"; no discovery is listed here.
+  claim_ru: Автор говорит, что один из участников был «Видящим» и что, опираясь на его видение, группа проводила эксперименты
+    и сделала «массу открытий»; ни одно открытие здесь не названо.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:95
+    quote: опираясь на его виденье делая различные эксперименты, нам удалось совершить массу открытий
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:95
+    quote: невероятные эксперименты
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-sessions-venue
+  claim_en: The author says all the group's classes and experiments on the study of human consciousness were held in a state
+    children's and youth creativity centre in Baikonur.
+  claim_ru: Автор говорит, что все занятия и эксперименты группы по изучению сознания человека проходили в государственном
+    центре развития творчества детей и юношества в Байконуре.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:97
+    quote: Именно тут проводились все наши занятия и эксперименты в области изучения сознания человека и его возможностей
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-group-topics-mudras-talismans
+  claim_en: The author says that the effect of mudras on energy channels and the making of the first talismans were only a
+    small part of what the group did.
+  claim_ru: Автор говорит, что влияние мудр на энергетические каналы и создание первых талисманов были лишь малой частью занятий
+    группы.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:101
+    quote: Каково влияния мудр на энергетические каналы, создание наших первых талисманов
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:101
+    quote: лишь малой частью того чем занималась наша группа
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-group-merged-into-egregore
+  claim_en: The author says that as the group merged ever more closely into an egregore, new properties appeared in each member.
+  claim_ru: Автор говорит, что по мере всё более тесного слияния группы в эгрегор у каждого проявились новые свойства.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:101
+    quote: По мере того как наша группа всё теснее и теснее сливалась в эгрегор, стали проявляться новые свойства в каждом
+      из нас
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-threads-from-hands-felt
+  claim_en: The author says that during a group Magic practice he felt threads coming out of his hands, fibres exactly as
+    Castaneda describes them.
+  claim_ru: Автор говорит, что во время групповой Магической практики почувствовал выходящие из рук нити, волокна в точности
+    такие, какими их описывал Кастанеда.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: castaneda-tradition
+    locator: documents/when-everything-fell-into-place/content.ru.md:101
+    quote: у меня из рук вдруг вышли по
+    relation: supports
+  - source: castaneda-tradition
+    locator: documents/when-everything-fell-into-place/content.ru.md:101
+    quote: ощущениям некие нити
+    relation: supports
+  - source: castaneda-tradition
+    locator: documents/when-everything-fell-into-place/content.ru.md:101
+    quote: или волокна были в точности такими, какими их описывал
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Basis changed from own-text: the claim compares the experience with what Castaneda describes, so it leans on the
+      recorded tradition source. | Source check 2026-12-11 (run-arcanum12th-documents-1101): castaneda-tradition — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-threads-caused-by-member-critical-mass
+  claim_en: The author states without doubt that the ability to feel energy threads arose because of one woman member, whose
+    special energetic configuration pushed the egregore past a critical mass and allowed a qualitative leap.
+  claim_ru: Автор без сомнений утверждает, что способность ощущать энергетические нити возникла из-за одной участницы, чья
+    особая энергетическая конфигурация привела эгрегор к критической массе и позволила качественный скачок.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:101
+    quote: Нет сомнения, что причиной их возникновения
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:101
+    quote: из-за её особой энергетической конфигурации, именно она преодолела критическую массу нашего эгрегора и позволила
+      совершить качественный скачок
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en:
+  - The sensation arose from suggestion, expectation or group dynamics; the first appearance of such sensations in a person
+    is common in group practice and no measurement separates these causes.
+  - The effect came from the practice itself (mudras, group exercises) and not from one member.
+  alternatives_ru:
+  - Ощущение возникло из внушения, ожидания или групповой динамики; измерений, разделяющих эти причины, нет.
+  - Эффект дала сама практика (мудры, групповые упражнения), а не один участник.
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-seeing-subtle-bodies
+  claim_en: The author says that, through exercises, he began to see not only people's physical bodies and actions but also
+    their subtle bodies, which performed their own actions during the practices.
+  claim_ru: Автор говорит, что в ходе упражнений начал видеть не только физические тела людей и их действия, но и их тонкие
+    тела, совершавшие свои действия во время практик.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:107
+    quote: я стал видеть не только физические тела людей и совершаемые ими действия, но и их тонкие тела
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-saw-blue-double
+  claim_en: The author says he once saw a blue double leave a person, connected to the physical body by an umbilical cord
+    at the level of the abdomen, and both stood at the same time; the photo is only an illustration.
+  claim_ru: Автор говорит, что однажды видел, как из человека вышел сине-голубой двойник, связанный с физическим телом пуповиной
+    на уровне живота, и оба стояли одновременно; фото лишь иллюстрация.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:107
+    quote: из человека вышел
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:107
+    quote: сине-голубой двойник
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:107
+    quote: и эти двое стояли одновременно
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:109
+    quote: Примерно такого
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-power-tasted-life-search
+  claim_en: The author says that "Power" let him taste it and that his whole later life became a single search for this Power
+    and its sources.
+  claim_ru: Автор говорит, что «Сила» дала себя попробовать, и вся дальнейшая жизнь выстроилась в единый поиск этой Силы и
+    её источников.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:113
+    quote: дала себя попробовать на вкус
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:113
+    quote: вся дальнейшая жизнь выстроится в единый поиск этой
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-cosmodrome-influence-unsure
+  claim_en: The author says he does not know how much it mattered that all these events happened at the cosmodrome and its
+    surroundings.
+  claim_ru: Автор говорит, что не знает, насколько повлиял тот факт, что все эти события произошли на космодроме и в его окрестностях.
+  type: opinion
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:113
+    quote: Не знаю на сколько оказал влиятние тот факт, что все эти события произошли со мной именно на
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-sylphs-seen-at-canyon
+  claim_en: The author says he first saw Elementals of the Air element, Sylphs, at a river crossing nicknamed "the Canyon",
+    and that they assembled and disassembled into particles; he calls the place "airy".
+  claim_ru: Автор говорит, что впервые увидел Элементалов стихии Воздух, Сильфов, у речной переправы, называемой «Каньон»,
+    и что они собирались и разбирались на частицы; он называет место «воздушным».
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:119
+    quote: именно тут я впервые увидел
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:119
+    quote: духов воздуха на местнойм каньёне
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:121
+    quote: они собирались и разбирались на
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:119
+    quote: Место это явно необычное и очень сильно
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-sylphs-interview
+  claim_en: The author says he tells who the Elementals of Air or Sylphs are, and about his meeting with them, in one of his
+    interviews, a recording with an international psychologist embedded below.
+  claim_ru: Автор говорит, что о том, кто такие Элементалы Воздуха или Сильфы, и о своей встрече с ними рассказывает в одном
+    из своих интервью, записи беседы с международным психологом, встроенной ниже.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sylphs-interview-video
+    locator: documents/when-everything-fell-into-place/content.ru.md:125
+    quote: и о своей встрече с ними я расказываю в одном из своих инттервью
+    relation: supports
+  - source: sylphs-interview-video
+    locator: documents/when-everything-fell-into-place/content.ru.md:129
+    quote: Запись интервью с международным психологом
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-sf-arrival-hardships
+  claim_en: The author says that on his first arrival in San Francisco at two in the morning, after a 20-hour trip, he could
+    not pay by card on the bus nor link the card to a taxi app, begged the driver for a free ride and spent the night in a
+    poor hotel.
+  claim_ru: Автор говорит, что при первом приезде в Сан-Франциско в два часа ночи, после 20 часов пути, не смог оплатить картой
+    в автобусе и привязать карту к приложению такси, упросил водителя провезти бесплатно и ночевал в плохом отеле.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:131
+    quote: в два часа ночи, с банковской картой
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:131
+    quote: я не только не смог оплатить в автобусе картой
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:131
+    quote: смог упросить водителя автобуса довести меня бесплатно
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:131
+    quote: Затем я заселился в какой-то клоповник
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-other-america
+  claim_en: The author says that a friend he met a couple of days before the flight home showed him "another America" through
+    national reserves and special places and introduced him to interesting people, which changed his view of the country for
+    the better.
+  claim_ru: Автор говорит, что друг, встреченный за пару дней до обратного рейса, показал ему «другую Америку» через заповедники
+    и особые места и познакомил с интересными людьми, что изменило его взгляд на страну к лучшему.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:137
+    quote: за пару дней до обратного рейса домой, я не встретил человека
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:137
+    quote: Он как проводник, провез меня через национальные заповедники и особые места
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:137
+    quote: я бы никогда не узнал красоту природы другого континента
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-first-american-group
+  claim_en: A photo caption says that the author held a lecture and practical class on "Magic" with his first American group
+    in the mountains of Los Angeles.
+  claim_ru: Подпись к фото говорит, что автор проводил лекционное и практическое занятие по «Магии» со своей первой американской
+    группой в горах Лос-Анджелеса.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:135
+    quote: на лекционном и практическом занятии по “Магии” , проводимым мной, с первой Американской группой в горах
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-castaneda-quote-warrior-knowledge
+  claim_en: 'The article quotes don Juan''s teaching from Castaneda''s first book: a man goes to knowledge as to war, fully
+    awake, afraid, reverent and resolute, and that any retreat from this rule is a fatal mistake.'
+  claim_ru: 'Статья цитирует учение дона Хуана из первой книги Кастанеды: человек идёт к знанию как на войну, полностью пробуждённый,
+    полный страха, благоговения и решимости, и любое отступление от этого правила — роковая ошибка.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: castaneda-teachings-of-don-juan
+    locator: documents/when-everything-fell-into-place/content.ru.md:139
+    quote: Человек идет к знанию так же, как он идет на войну
+    relation: supports
+  - source: castaneda-teachings-of-don-juan
+    locator: documents/when-everything-fell-into-place/content.ru.md:139
+    quote: Любое отступление от этого правила—роковая ошибка
+    relation: supports
+  - source: castaneda-teachings-of-don-juan
+    locator: documents/when-everything-fell-into-place/content.ru.md:141
+    quote: Отрывок из первой книги
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-teachings-film-and-wiki
+  claim_en: The article embeds the first series based on Castaneda's books ("The Spot"), a dramatisation of a fragment of
+    "The Teachings of Don Juan", and links the Russian Wikipedia page on that book.
+  claim_ru: Статья встраивает первый сериал по книгам Кастанеды («Пятно»), экранизацию фрагмента «Учения дона Хуана», и ссылается
+    на страницу ру-Википедии об этой книге.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: castaneda-teachings-film-pyatno
+    locator: documents/when-everything-fell-into-place/content.ru.md:61
+    quote: Первый сериал по книгам Карлоса Кастанеды
+    relation: supports
+  - source: castaneda-teachings-film-pyatno
+    locator: documents/when-everything-fell-into-place/content.ru.md:61
+    quote: Экранизация фрагмента из первой книги Карлоса Кастанеды
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim has two parts; the quotes show only the embedded film caption. The link to the Russian Wikipedia page is
+      not quoted.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-encounter-with-intent
+  claim_en: The author says that a few years after that night he would visit the places where Castaneda's story began and
+    meet what don Juan called a meeting with intent.
+  claim_ru: Автор говорит, что спустя несколько лет после той ночи побывает в местах, где началась история Кастанеды, и столкнётся
+    с тем, что дон Хуан называл встречей с намерением.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: castaneda-tradition
+    locator: documents/when-everything-fell-into-place/content.ru.md:57
+    quote: называл встреча с намерением
+    relation: supports
+  - source: castaneda-tradition
+    locator: documents/when-everything-fell-into-place/content.ru.md:57
+    quote: спустя всего несколько лет, я побываю в местах, где началась история
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Wrong type: a narrated personal event (visit to places, encounter with intent) is not a teaching; claim also rests
+      on a foreshadowing sentence, not a taught statement. | Source check 2026-12-11 (run-arcanum12th-documents-1101): castaneda-tradition
+      — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-most-go-home-to-usual-point
+  claim_en: The author says that with Magic, as with a tourist trip, most people fly home to their ordinary Assemblage Point
+    position without ever learning what they were really looking for.
+  claim_ru: Автор говорит, что с Магией, как с туристической поездкой, большинство возвращается домой в обычное положение
+    Точки Сборки, так и не узнав, что на самом деле искали.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-medium-assemblage-point
+    locator: documents/when-everything-fell-into-place/content.ru.md:145
+    quote: большинство улетает домой в своё обычное положение
+    relation: supports
+  - source: banchenko-medium-assemblage-point
+    locator: documents/when-everything-fell-into-place/content.ru.md:145
+    quote: так и не узнав, что же они на самом деле искали
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-medium-assemblage-point — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-magic-term-defiled
+  claim_en: The author says that the term "Magic" is blackened and defiled by laymen and religious fanatics, that nobody knows
+    what it really means, and that on that summer night he knew.
+  claim_ru: Автор говорит, что термин «Магия» очернён и опошлен профанами и религиозными фанатиками, что никто не знает, что
+    он означает на самом деле, и что в ту летнюю ночь он это знал.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:145
+    quote: очернён и испохаблен профанами и религиозными фанатиками
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:145
+    quote: что он означает на самом деле не знает никто
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:145
+    quote: но в эту летняя ночь всё было иначе
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-ucla-pilgrimage
+  claim_en: The author says that during a trip in which he spent days looking for business options he found himself in Los
+    Angeles, at UCLA, which he describes as the place where Castaneda's story and his own began.
+  claim_ru: Автор говорит, что во время поездки, когда несколько дней искал варианты построения бизнеса, оказался в Лос-Анджелесе,
+    в UCLA, и описывает это как место, где началась история Кастанеды и его собственная.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:151
+    quote: Вот уже несколько дней я искал варианты построения бизнеса
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:151
+    quote: в месте где всё началось, где начиналась история
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-places-of-power-elements
+  claim_en: The author says that Stanford and UCLA differ in "energy", that both are places of power, and that UCLA "shifts
+    by water" while Stanford is shifted by air; he promises to analyse the effect later.
+  claim_ru: Автор говорит, что Стэнфорд и UCLA различаются «энергетикой», что оба — места силы, и что UCLA «сдвигает по воде»,
+    а Стэнфорд — по воздуху; обещает проанализировать это позже.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:163
+    quote: Неделей ранее я был в
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:163
+    quote: эти учебные заведения вообще не похожи друг на друга по своей
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:163
+    quote: поэтому все и стремятся туда попасть
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:187
+    quote: но позже я конечно это проанализирую
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-ucla-signs-ravens
+  claim_en: The author says that he and his companions reached the anthropology building first but did not trust their feelings
+    and left, and that he read the cawing of ravens at both ends of the building as a sign that it was the wrong one; in fact
+    they were standing at the entrance.
+  claim_ru: Автор говорит, что он и спутники сначала подошли к зданию факультета антропологии, но не доверились ощущениям
+    и ушли, и что он истолковал карканье ворон на обоих концах здания как знак, что это не то здание; на деле они стояли у
+    входа.
+  type: personal-account
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:169
+    quote: Но Мы не доверились своим ощущениям и ушли от него
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:169
+    quote: закаркали вороны
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:169
+    quote: я истолковал это как то, что это не то здание
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:169
+    quote: Мы стояли у входа и дальше идти было просто не нужно
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-felt-old-spirit-university
+  claim_en: The author says that standing by a column at UCLA he felt a "Spirit" he had not felt for a long time, the same
+    feeling he had known more than 20 years earlier when studying at a university in Kazakhstan.
+  claim_ru: Автор говорит, что у колонны в UCLA почувствовал «Дух», которого давно не ощущал, то же чувство, что испытывал
+    более 20 лет назад, учась в университете в Казахстане.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:175
+    quote: В университете где я учился в
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:181
+    quote: тоже самое чувство которому было более 20 лет
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-department-found-after-hour
+  claim_en: The author says that after wandering for more than an hour and asking many people they were directed by a professor
+    to the department, on the third floor of the first building they had met, and a passer-by apparently a professor did not
+    know whom they meant when they asked where Castaneda had worked.
+  claim_ru: Автор говорит, что после более чем часа блужданий и вопросов людям профессор указал дорогу, и кафедра нашлась
+    на третьем этаже первого встреченного здания; прохожий, по-видимому профессор, не понял, о ком речь, когда спросили, где
+    работал Кастанеда.
+  type: personal-account
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:187
+    quote: Наконец пробродя более часа и задав много вопросов людям
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:187
+    quote: на третьем этаже первого встретившегося здания
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:187
+    quote: но, он не понимал, о ком идёт речь
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-ucla-mystical-today
+  claim_en: The author says that UCLA is a very "local" place where psychic gatherings, themed meetings and circles still
+    exist and everything still breathes mysticism.
+  claim_ru: Автор говорит, что UCLA — очень «местническое» место, где до сих пор есть слёты экстрасенсов, тематические встречи
+    и кружки и всё дышит мистикой.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:193
+    quote: слёты экстрасенсов, всевозможные тематические встречи и кружки, до сих пор всё дышит мистикой
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-castaneda-worked-at-ucla-anthropology
+  claim_en: The article states, in captions and narration, that Castaneda worked in the UCLA anthropology department and that
+    the building shown is the one; it gives no source for this.
+  claim_ru: Статья в подписях и тексте утверждает, что Кастанеда работал на факультете антропологии UCLA и что на фото именно
+    это здание; источника не указано.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:173
+    quote: тот самый где работал Кастанеда
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:165
+    quote: факультета антропологии, на котором работал Кастанеда
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-ucla-caption-facts
+  claim_en: A caption says that UCLA is a public research university in Los Angeles that joined the state university system
+    in 1919 as its second general-purpose campus; no source is named.
+  claim_ru: Подпись говорит, что UCLA — государственный исследовательский университет в Лос-Анджелесе, вошедший в систему
+    государственных университетов в 1919 году как второй кампус общего назначения; источник не назван.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:147
+    quote: Вошёл в систему государственных университетов в 1919 году, став вторым кампусом общего назначения
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-gagarin-pavilion-facts
+  claim_en: A caption says that Gagarin's Pavilion in Baikonur stands on the Syr Darya, and that in 1961, a few days before
+    the first space flight (Monday, 10 April), future cosmonauts and their backups met Soviet military commanders there.
+  claim_ru: Подпись говорит, что Гагаринская беседка в Байконуре стоит на Сырдарье и что в 1961 году, за несколько дней до
+    первого космического полёта (понедельник, 10 апреля), здесь встретились будущие космонавты и дублёры с советскими военачальниками.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: gagarin-pavilion-wikipedia
+    locator: documents/when-everything-fell-into-place/content.ru.md:31
+    quote: за несколько дней до первого космического полёта
+    relation: supports
+  - source: gagarin-pavilion-wikipedia
+    locator: documents/when-everything-fell-into-place/content.ru.md:31
+    quote: произошла встреча будущих космонавтов
+    relation: supports
+  - source: gagarin-pavilion-wikipedia
+    locator: documents/when-everything-fell-into-place/content.ru.md:39
+    quote: располагается на берегу Сырдарьи
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510
+- id: f-fellin-author-lived-in-zero-square
+  claim_en: The author says he lived in the "zero" square of Baikonur, within walking distance of the pavilion, and that all
+    the events described happened there, in present-day Kazakhstan; he left the city more than six years before.
+  claim_ru: Автор говорит, что жил в «нулевом» квадрате Байконура, в пешей доступности от беседки, что все описанные события
+    произошли там, на территории современного Казахстана, и что покинул город более шести лет назад.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:31
+    quote: в том же квадрате жил и я, в пешей доступности от беседки
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:31
+    quote: на территории современного Казахстана
+    relation: supports
+  - source: self
+    locator: documents/when-everything-fell-into-place/content.ru.md:27
+    quote: прошло более шести лет, с тех пор как я покинул город
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510

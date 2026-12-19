@@ -1,0 +1,126 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  title_en: How I found my way home or events that change us forever - part nine
+  title_ru: Как я нашёл дорогу домой, или События, которые меняют нас навсегда — часть девятая
+  genre: memoir
+  topic: memoir-and-reflections
+  author_en: Lord Banchenko Denis Yurievich (named in the photo credit as the author of the article)
+  series:
+    id: how-i-found-my-way-home
+    part: 9
+    of: 10
+  thesis_en: The author says that in a closed educational tradition he wore for about a year a 'Genetic Bracelet' that stored
+    alien genetic sequences meant to epigenetically activate abilities to control disc-shaped craft psychokinetically, and
+    links this to Lazar's account and to films 'District 9' and 'Taken' as evidence that fiction mirrors real events.
+  thesis_ru: Автор говорит, что в закрытой образовательной традиции около года носил «Генетический браслет» с инопланетными
+    генетическими последовательностями, призванными эпигенетически активировать способность психокинетически управлять дисковидными
+    аппаратами, и связывает это с рассказом Лазара и фильмами «Район 9» и «Захваченные» как с признаком того, что вымысел
+    отражает реальные события.
+  rests_on:
+  - finding: f-hm9-received-bracelet
+    relation: supports
+  - finding: f-hm9-stored-sequences
+    relation: supports
+  - finding: f-hm9-zeta-sequence
+    relation: supports
+  - finding: f-hm9-epigenetic-activation
+    relation: hypothesis_source
+  - finding: f-hm9-wore-it-a-year
+    relation: supports
+  - finding: f-hm9-fiction-near-truth
+    relation: hypothesis_source
+  - finding: f-hm9-bezrukov-hollywood
+    relation: supports
+  - finding: f-hm9-closed-market
+    relation: supports
+  - finding: f-hm9-origin-unknown
+    relation: qualifies
+  source_base_en: 'Mainly the author''s own account of a year wearing a device in an unnamed ''Tradition'', with no date,
+    place, device, photograph, data or independent witness; the picture is a stand-in. The article names its limits: the origin
+    of the sequences is ''truly unknown'' to him, mechanisms are what he ''understood'', and ''we genuinely do not know''.
+    Outside material is two fiction works (District 9, Taken), one unlocated interview of a public intelligence veteran, an
+    unidentified ''CIA archive'' link, and Lazar''s story from earlier parts, none of which tests the bracelet claim. Claims
+    about agencies, a closed market and trade in UAP technology are unsupported.'
+  source_base_ru: 'В основном собственный рассказ автора о годе ношения устройства в безымянной «Традиции»: ни даты, ни места,
+    ни устройства, ни фото, ни данных, ни независимого свидетеля; изображение — заменитель. Статья сама называет пределы:
+    происхождение последовательностей ему «действительно неизвестно», механизмы — это то, что он «понял», и «мы действительно
+    не знаем». Внешний материал — два художественных произведения («Район 9», «Захваченные»), одно не указанное интервью известного
+    разведчика в отставке, неопределённая ссылка на «архив ЦРУ» и история Лазара из прежних частей; ничто из этого не проверяет
+    утверждение о браслете. Утверждения о ведомствах, закрытом рынке и торговле технологиями НЛО ничем не подкреплены.'
+  links_internal:
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven
+    relation: related
+    note_en: Part seven retells Lazar's account; part nine says on careful reading of previous parts Lazar mentions a craft
+      from excavations (line 3) and lists part seven in the series (line 53).
+    evidence: content.en.md:53
+    note_ru: Часть седьмая пересказывает рассказ Лазара; часть девятая говорит, что при внимательном чтении предыдущих частей
+      Лазар упоминает аппарат из раскопок (строка 3), и перечисляет часть седьмую в цикле (строка 53).
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four
+    relation: related
+    note_en: Part four introduces the US Defense Department UAP terminology (PAT, AVF) that part nine uses with different
+      wording.
+    evidence: thematic
+    note_ru: Часть четвёртая вводит терминологию Минобороны США о неопознанных воздушных явлениях (ПАТ, АВФ), которую часть
+      девятая использует с иной формулировкой.
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five
+    relation: related
+    note_en: Part five (the author's sighting) is part of the same cycle tied to Lazar's craft.
+    evidence: thematic
+    note_ru: Часть пятая (наблюдение автора) входит в тот же цикл, связанный с аппаратом Лазара.
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten
+    relation: part_of_series
+    note_en: Next part, listed as 'Continuation (Part Ten)'.
+    evidence: content.en.md:58
+    note_ru: Следующая часть, указана как «Продолжение (часть десятая)».
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight
+    relation: part_of_series
+    note_en: Previous part ('Background (Part Eight)').
+    evidence: content.en.md:54
+    note_ru: Предыдущая часть («Предыстория (часть восьмая)»).
+  links_research:
+  - target: uap-reverse-engineering:t-main
+    relation: same_topic
+    strength: thematic
+    finding: f-hm9-zeta-sequence
+  - target: uap-reverse-engineering:p-archives-record-not-validate
+    relation: same_topic
+    strength: thematic
+    finding: f-hm9-zeta-sequence
+  links_other_hubs:
+  - target: 'films: District 9 (2009), Taken (Sci-Fi Channel, 2002)'
+    relation: cites
+    note_en: Used as parallels, not evidence.
+    note_ru: Использованы как параллели, не как доказательство.
+  - target: 'person: Andrey O. Bezrukov (public figure)'
+    relation: cites
+    note_en: Statement about Hollywood retold in the article.
+    note_ru: Высказывание о Голливуде пересказано в статье.
+  shielding_en: The article treats fiction and secrecy as supportive ('such a state of affairs is not far from the truth';
+    classified, closed market), which makes the account hard to test.
+  shielding_ru: Статья подаёт вымысел и секретность как подтверждение («недалеко от истины»; закрытый рынок), из-за чего рассказ
+    трудно проверить.
+  open_questions_en:
+  - Which institution is 'the Tradition', and in what year did the bracelet year happen?
+  - Can the genetic-sequence claim be tested (device, sequencing, wearer genomes)? Safety or legal aspects of an implanted/worn
+    genetic device are for the owner.
+  - Which interview of the intelligence veteran, and which 'CIA archive' link?
+  - The article cites 'previous parts' for Lazar; confirm against part seven.
+  - Terminology differs from part four (AATP vs AVF); this is a cross-article comparison, not an inconsistency inside the
+    text.
+  id: d-how-i-found-my-way-home-part-nine
+  path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+  open_questions_ru:
+  - Какое учреждение — «Традиция» и в каком году был год с браслетом?
+  - Можно ли проверить утверждение о генетических последовательностях (устройство, секвенирование, геномы носителей)? Вопросы
+    безопасности и права для носимого генетического устройства — для владельца.
+  - Какое интервью разведчика и какая ссылка на «архив ЦРУ»?
+  - Статья ссылается на «предыдущие части» по Лазару; сверить с частью седьмой.
+  - Терминология отличается от части четвёртой (AATP и АВФ) — это сравнение между статьями, а не внутри текста.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] document id d-how-i-found-my-way-home-or-events-that-change-us-forever-p → d-how-i-found-my-way-home-part-nine
+      (unique, at most 60 characters after d-).'

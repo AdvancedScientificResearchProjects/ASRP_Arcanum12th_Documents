@@ -1,0 +1,106 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-know-your-caste
+  title_en: Know Your "Caste"
+  title_ru: Знай свою «Касту»
+  genre: practice-guide
+  topic: magic-and-artifacts
+  author_en: Lord Denis Banchenko
+  series: null
+  thesis_en: A person's "caste" fixes the field of activity needed for his evolutionary development; it can be determined,
+    for a fee, by two duplicating methods (extrasensory tuning of assembly points and a system tarot layout with an artifact
+    deck), and the same skill can be learned in two courses.
+  thesis_ru: «Каста» человека задаёт область деятельности, нужную для его эволюционного развития; её можно определить за плату
+    двумя дублирующими методами (экстрасенсорная сонастройка точек сборки и системный расклад Таро с колодой-артефактом),
+    а сам навык можно освоить на двух курсах.
+  rests_on:
+  - finding: f-caste-caste-sets-field-of-activity
+    relation: supports
+  - finding: f-caste-best-field-gives-status-and-income
+    relation: supports
+  - finding: f-caste-two-duplicating-methods
+    relation: supports
+  - finding: f-caste-method-a-assembly-point-tuning
+    relation: supports
+  - finding: f-caste-energy-density-maps-chakra-and-caste
+    relation: supports
+  - finding: f-caste-method-b-tarot-deck-artifact
+    relation: supports
+  - finding: f-caste-tarologist-reads-collective-unconscious
+    relation: supports
+  source_base_en: Teaching and service description in the author's voice. It leans on the author's own articles and courses
+    (named, links not printed), on the Tarot tradition and the chakra and assembly-point notions (named, no teacher or text),
+    and says Gaia is backed by peer-reviewed journals in another article (not named here). No data on the accuracy of caste
+    determination is shown; the offer carries a price.
+  source_base_ru: Учение и описание услуги от лица автора. Опирается на собственные статьи и курсы автора (названы, ссылки
+    не напечатаны), на традицию Таро и понятия чакр и точки сборки (названы, без учителя и текста) и говорит, что о Гее есть
+    рецензируемые журналы в другой статье (здесь не названы). Данных о точности определения касты нет; предложение платное.
+  links_internal:
+  - document: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes
+    relation: part_of_series
+    note_en: Named at line 39 as part of the caste article cycle the reader must read first.
+    evidence: content.ru.md:39
+    note_ru: Названа в строке 39 как часть цикла статей о кастах, которые нужно прочитать до заказа услуги.
+  - document: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment
+    relation: cites
+    note_en: Cited for the concept of an Artifact and for Gaia material (lines 31, 61).
+    evidence: content.ru.md:61
+    note_ru: Ссылка дана для понятия «Артефакт» и материалов о Гее (строки 31, 61).
+  - document: documents/market-of-magical-forms-objects-and-technologies
+    relation: cites
+    note_en: '"Closed market of Artifacts" is cited for the concept of an Artifact (line 59).'
+    evidence: content.ru.md:59
+    note_ru: «Закрытый рынок Артефактов» дан по ссылке для понятия «Артефакт» (строка 59).
+  - document: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-
+    relation: related
+    note_en: Same tarot-as-systemic-channels teaching; not cited here.
+    evidence: thematic
+    note_ru: То же учение о Таро как системных каналах; в тексте не упомянута.
+  - document: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two
+    relation: related
+    note_en: Also mentions the lower castes and ends with the same Udemy course and the same tarot book.
+    evidence: thematic
+    note_ru: Тоже говорит о нижних кастах и заканчивается тем же курсом Udemy и книгой по Таро.
+  links_research: []
+  links_other_hubs:
+  - target: 'course: Tarot | Tarochi (Tarot as a science), Udemy'
+    relation: promotes
+    note_en: Line 106-108.
+    note_ru: Строки 106–108.
+  - target: 'course: Basics of extrasensory perception (live or video)'
+    relation: promotes
+    note_en: Line 110.
+    note_ru: Строка 110.
+  - target: 'book: A short course on fortune-telling with Tarot cards for beginners'
+    relation: promotes
+    note_en: Line 114-116.
+    note_ru: Строки 114–116.
+  - target: 'paid service: caste determination, 0.342 XAU (about 499 GBP)'
+    relation: promotes
+    note_en: Line 69.
+    note_ru: Строка 69.
+  open_questions_en:
+  - Is there any record of how often the two methods agree, or of how clients rated the result? None is shown.
+  - Which peer-reviewed journals about "Gaia" does the Artifacts | Amulets fragment name? Needed before the Gaia statement
+    can be resolved.
+  - Are the four-to-five "castes" defined here? The article defines the term only by reference to other articles (lines 35-41);
+    read the caste cycle documents to link the levels.
+  - The service price and payment terms (line 69) are a commercial item; route to the owner before any outside use.
+  - EN text is absent; only content.ru.md exists, all quotes are RU.
+  path: documents/know-your-caste
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+  author_ru: Лорд Денис Банченко
+  open_questions_ru:
+  - Есть ли данные о том, как часто два метода совпадают, или об оценке результата клиентами? Здесь их нет.
+  - Какие рецензируемые журналы о «Гее» названы во фрагменте «Артефакты | Амулеты»? Без этого утверждение о Гее не разрешить.
+  - Определены ли здесь «касты» (четыре–пять уровней)? Термин определён только ссылками на другие статьи (строки 35–41); нужно
+    прочитать цикл статей о кастах.
+  - Цена и условия оплаты (строка 69) — коммерческая информация; до внешнего использования передать владельцу.
+  - Английского текста нет; есть только content.ru.md, все цитаты на русском.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] links_other_hubs relation ''sells'' → ''promotes'' (closed list) for target ''paid service: caste determination,
+      0.342 XAU (about 499 GBP)''.'

@@ -1,0 +1,88 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-voice-ai-systems-based-on-jambonz-from-telephony-to-human
+  path: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue
+  title_en: 'Voice AI systems based on Jambonz: from telephony to human-machine dialogue'
+  title_ru: 'Voice AI-системы на базе Jambonz: от телефонии к диалогу человека и машины'
+  author_en: 'Mykhailo Kapustin (self-introduced in the text: CTO and co-founder of Advanced Scientific Research Projects)'
+  genre: explainer
+  topic: ai-and-software
+  series:
+    id: production-telephony-systems
+    part: 1
+    of: 4
+  thesis_en: 'Telephony is now programmable infrastructure: a call travels from the caller through PSTN/SIP and a SIP trunk
+    to Jambonz, which sends a webhook to the application and executes the JSON verbs it returns, so an LLM can hold a voice
+    dialogue; the author, a telecom-trained engineer, frames this as the same old signal engineering in a new form.'
+  thesis_ru: 'Телефония теперь — программируемая инфраструктура: звонок идёт от абонента через PSTN/SIP и SIP-транк в Jambonz,
+    который шлёт вебхук приложению и исполняет возвращённые JSON-глаголы, так что LLM может вести голосовой диалог; автор,
+    инженер с телекоммуникационным образованием, видит в этом всё ту же инженерию сигналов в новой форме.'
+  rests_on:
+  - finding: f-jambonz-telephony-digital-infrastructure
+    relation: supports
+  - finding: f-jambonz-same-principles
+    relation: supports
+  - finding: f-jambonz-five-stage-flow
+    relation: supports
+  - finding: f-jambonz-jambonz-def
+    relation: supports
+  - finding: f-jambonz-webhook-json-model
+    relation: supports
+  - finding: f-jambonz-verbs-declarative
+    relation: supports
+  - finding: f-jambonz-step2-llm-loop
+    relation: supports
+  - finding: f-jambonz-conclusion-radio-to-json
+    relation: supports
+  source_base_en: A practice tutorial resting on the author's training and on the Jambonz platform's own model, none of it
+    cited (no documentation link, version or reference). The code snippets and verb table are presented as fact without a
+    source. Personal claims (education, role at ASRP, laboratory memory) are the author's own. Speculation about BCI-era telepathy
+    is stated as the author's admission, not as research. The article is the first of a four-part series, but the text itself
+    carries no series label.
+  source_base_ru: Практический разбор, опирающийся на подготовку автора и модель самой платформы Jambonz, но без ссылок (нет
+    документации, версии, источников). Фрагменты кода и таблица глаголов поданы как факт без источника. Личные утверждения
+    (образование, роль в ASRP, лабораторные воспоминания) — собственные слова автора. Рассуждение о телепатии эпохи BCI дано
+    как допущение автора, а не как исследование. Статья — первая из четырёх частей серии, но сам текст метки серии не несёт.
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/anatomy-of-a-phone-call
+    relation: part_of_series
+    note_en: Part two of the series; the anatomy article links this one as its broader Jambonz article. (Series membership
+      is stated in the other article, not in this one.)
+    evidence: thematic
+    note_ru: Вторая часть серии; статья о звонке называет эту как более широкий материал о Jambonz. (Принадлежность к серии
+      заявлена в другой статье, не в этой.)
+  - document: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation
+    relation: part_of_series
+    note_en: Part three; cites this article as part one. (Series membership is stated in the other article, not in this one.)
+    evidence: thematic
+    note_ru: Третья часть серии; ссылается на эту статью как на первую часть. (Принадлежность к серии заявлена в другой статье,
+      не в этой.)
+  - document: documents/the-voice-ai-agent-that-doesnt-own-the-call
+    relation: part_of_series
+    note_en: Part four; builds on the Jambonz/SIP layer introduced here. (Series membership is stated in the other article,
+      not in this one.)
+    evidence: thematic
+    note_ru: Четвёртая часть; опирается на уровень Jambonz/SIP, введённый здесь. (Принадлежность к серии заявлена в другой
+      статье, не в этой.)
+  links_research: []
+  links_other_hubs:
+  - target: 'company: Advanced Scientific Research Projects (ASRP)'
+    relation: mentions
+    note_en: The author introduces himself as CTO and co-founder; a public role named in the text.
+    note_ru: Автор представляется как технический директор и сооснователь; публичная роль, названная в тексте.
+  open_questions_en:
+  - Which Jambonz documentation version are the verb list and webhook model taken from?
+  - Does the claim that SIP 'converts voice into digital format' mean the signalling protocol or the media path (the text
+    lists RTP separately)?
+  - Is the 'Describe your dream' example connected to any ASRP dream application?
+  - Why does the text carry no series label although siblings call it part one?
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  open_questions_ru:
+  - Из какой версии документации Jambonz взяты список глаголов и модель вебхуков?
+  - «SIP преобразует голос в цифровой формат» — имеется в виду сигнальный протокол или медиатракт (текст отдельно называет
+    RTP)?
+  - Связан ли пример «Describe your dream» с каким-либо приложением ASRP для сновидений?
+  - Почему в тексте нет метки серии, хотя соседние статьи называют эту первой частью?

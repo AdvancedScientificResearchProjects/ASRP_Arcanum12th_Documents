@@ -1,0 +1,53 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0615v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes
+  sha256: null
+- path: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk
+  sha256: null
+outputs:
+- path: knowledge/findings/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes.yaml
+  sha256: null
+- path: knowledge/findings/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk.yaml
+  sha256: null
+counts:
+  findings_checked: 83
+  passed: 81
+  failed: 2
+  promoted_core: 21
+  sources_added: 0
+  links_removed: 0
+documents:
+- path: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes
+  findings_checked: 49
+  passed: 47
+  failed: 2
+  failed_ids:
+  - f-caste-assembly-point-sets-caste
+  - f-caste-first-caste-red-colour
+  promoted_core: 11
+  sources_added: 0
+  links_removed: 0
+  notes_en: '2 of 49 findings failed: f-caste-assembly-point-sets-caste and f-caste-first-caste-red-colour merge text from
+    two places while quoting one. The rest pass as ''the article says this''; nothing is endorsed as true. Non-self own-text
+    findings became study-text; 11 core promoted, three given falsifiability fields; failed finding dropped from rests_on.
+    Links checked: all targets exist; ''illustrates'' replaced by ''mentions''; no research links.'
+- path: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk
+  findings_checked: 34
+  passed: 34
+  failed: 0
+  failed_ids: []
+  promoted_core: 10
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'All 34 findings pass: quotes stand at locators and the claims are in the article''s own words in context. Seven
+    findings that leaned on a recorded source were changed from own-text to study-text (or to self where no source is cited).
+    10 core promoted; two causal findings got falsifiability, alternatives and assumptions. Document links checked; ''describes''
+    relation replaced by ''mentions''.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

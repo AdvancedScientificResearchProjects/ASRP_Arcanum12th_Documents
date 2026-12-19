@@ -1,0 +1,1529 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-home6-lazar-claim-s4-reactor
+  claim_en: The article says Robert Scott "Bob" Lazar (born 1959), a designer of jet cars, claims that he worked as a physicist
+    and engineer at the S-4 site in Nevada near Area 51 on an anti-gravity flying saucer reactor. The article records this as
+    his claim, not as a verified fact.
+  claim_ru: Статья говорит, что Роберт Скотт «Боб» Лазар (род. 1959), конструктор реактивных автомобилей, утверждает, что работал
+    физиком и инженером на объекте S-4 в Неваде близ Зоны 51 над реактором антигравитационной летающей тарелки. Статья подаёт
+    это как его заявление, а не как проверенный факт.
+  type: observation
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-bob-lazar
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:3
+    quote: He claims that as a physicist and engineer, he worked on an anti-gravity flying saucer reactor
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The text not saying this at line 3; the claim itself is untested.
+  falsifiable_by_ru: Отсутствие этого в тексте (строка 3); само заявление не проверено.
+  alternatives_en:
+  - Lazar's claim is false or exaggerated.
+  alternatives_ru:
+  - Заявление Лазара ложно или преувеличено.
+  assumptions_en:
+  - The article reports its source faithfully; the source was not opened.
+  assumptions_ru:
+  - Статья верно передаёт источник; источник не открывался.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wp-bob-lazar — partly, see f-chk-wp-bob-lazar-1.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-home6-lazar-first-interview-1989
+  claim_en: It all started, the italic header says, in November 1989 with Lazar's television interview to George Knapp on
+    KLAS. Line 85 says he appeared on Knapp's programme in May and November 1989; the two statements differ in dates.
+  claim_ru: Всё началось, по курсивному вступлению, в ноябре 1989 года с телеинтервью Лазара Джорджу Кнеппу на KLAS. В строке
+    85 сказано, что он выступил в программе Кнеппа в мае и ноябре 1989 года; даты в двух утверждениях различаются.
+  type: observation
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-george-knapp-klas
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:3
+    quote: It all started in November 1989 , when Lazar gave a television interview to George Knapp on the KLAS channel
+    relation: supports
+  - source: wp-george-knapp-klas
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:85
+    quote: who in ***May*** and ***November 1989*** appeared on the program of journalist
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim merges two statements (line 3: it started in November 1989; line 85: he appeared in May and November 1989)
+      and itself asserts they differ; the text does not say so. Type observation does not fit; it would be internal-inconsistency.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-home6-area51-location
+  claim_en: Area 51 lies in southern Nevada approximately 135 km north of Las Vegas; Nevada has long been used by the US military
+    as a testing ground from aviation to nuclear missiles.
+  claim_ru: Зона 51 находится на юге Невады примерно в 135 км к северу от Лас-Вегаса; Невада давно служит военным полигоном
+    США, от авиации до ядерных ракет.
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-area-51
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:5
+    quote: approximately ***135 kilometers north*** of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wp-area-51 — supported, see f-chk-wp-area-51-1.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-home6-groom-lake-history-to-1942
+  claim_en: 'In the mid-19th century silver and lead deposits were found at the site; an English company, Groom Lead Mines,
+    developed them and named the dry lake after its founder; Jonas Osborne bought the rights and his son mined until 1918;
+    the first airfield near Groom Lake was built in 1942 as "Auxiliary Field #1" of the Indian Springs base.'
+  claim_ru: В середине XIX века там нашли залежи серебра и свинца; английская компания Groom Lead Mines разрабатывала их и
+    назвала высохшее озеро по имени основателя; права выкупил Джонас Осборн, его сын добывал руду до 1918 года; первый аэродром
+    у озера Грум построен в 1942 году как «вспомогательное поле № 1» базы Индиан-Спрингс.
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-area-51
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:5
+    quote: silver and lead deposits were discovered there
+    relation: supports
+  - source: wp-area-51
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:5
+    quote: The first airfield near
+    relation: supports
+  - source: wp-area-51
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:5
+    quote: his son continued mining until ***1918
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wp-area-51 — partly, see f-chk-wp-area-51-2.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-home6-u2-site-1955
+  claim_en: In April 1955 the developers of the U-2 sought a test site; the CIA officers dubbed the area Paradise Ranch, and
+    large-scale construction followed (runway, hangars, towers, power station, housing, roads).
+  claim_ru: В апреле 1955 года разработчики самолёта У-2 искали площадку; офицеры ЦРУ назвали место Райским ранчо, затем шла
+    крупная стройка (полоса, ангары, вышки, электростанция, жильё, дороги).
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-lockheed-u2
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:5
+    quote: In April ***1955***, when developers of the latest
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wp-lockheed-u2 — not-in-text-read, see f-chk-wp-lockheed-u2-1.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-home6-radioactive-waste-legend
+  claim_en: The article says the area was closed to aircraft without special permission; legally it belonged to the Atomic Energy
+    Commission, so outsiders spread a legend that it was used to store radioactive waste.
+  claim_ru: Статья говорит, что район закрыт для самолётов без особого разрешения; юридически он принадлежал Комиссии по атомной
+    энергии, поэтому посторонние распространили легенду о хранении там радиоактивных отходов.
+  type: review-statement
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-area-51
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:11
+    quote: outsiders spread the legend that the area was allegedly used to store radioactive waste
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Records showing the area was not under the Atomic Energy Commission or the legend arose otherwise.
+  falsifiable_by_ru: Документы, показывающие, что территория не принадлежала Комиссии по атомной энергии или легенда возникла
+    иначе.
+  alternatives_en:
+  - The linked source gives a different origin of the legend.
+  alternatives_ru:
+  - Источник даёт иное происхождение легенды.
+  assumptions_en:
+  - The article reports its source faithfully; the source was not opened.
+  assumptions_ru:
+  - Статья верно передаёт источник; источник не открывался.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wp-area-51 — not-in-text-read, see f-chk-wp-area-51-3.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-home6-u2-explains-sightings
+  claim_en: 'The article says most reports of strange aircraft came from civilian airline pilots, who saw the U-2 after sunset
+    on east-to-west flights: 1950s airliners flew below six kilometres and were already dark, while the U-2 at 20-21 km was
+    still lit by the sun and its long wings reflected the rays.'
+  claim_ru: 'Статья говорит, что большинство сообщений о странных самолётах поступали от гражданских лётчиков, видевших У-2
+    после заката при полётах с востока на запад: авиалайнеры 1950-х летали ниже шести километров и были уже в темноте, а У-2
+    на высоте 20-21 км ещё освещался солнцем, длинные крылья отражали лучи.'
+  type: causal
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: theoretical
+  evidence:
+  - source: wp-lockheed-u2
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:11
+    quote: Most reports of the strange aircraft came from civilian airline pilots
+    relation: supports
+  - source: wp-lockheed-u2
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:11
+    quote: Passenger planes of the ***1950s*** did not fly higher than six kilometers
+    relation: supports
+  - source: wp-lockheed-u2
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:17
+    quote: His long wings reflected the sun's rays
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Altitude, sunlight and sighting records showing that the airline-crew reports were not of a high aircraft
+    still lit by the sun after dusk.
+  falsifiable_by_ru: Данные о высотах, освещении и сообщениях экипажей, показывающие, что наблюдения лётчиков авиалиний были
+    не высотного самолёта, всё ещё освещённого солнцем после заката.
+  alternatives_en:
+  - Some or many sightings were of other aircraft, atmospheric phenomena or objects not identified; the text says 'most' without
+    a count.
+  alternatives_ru:
+  - Часть или многие наблюдения относились к другим самолётам, атмосферным явлениям или неопознанным объектам; в тексте «большинство»
+    без счёта.
+  assumptions_en:
+  - The figures given (airliners below 6 km, U-2 at 20-21 km) are right.
+  - The article follows its source (a linked Wikipedia page, not opened).
+  assumptions_ru:
+  - Приведённые цифры (авиалайнеры ниже 6 км, У-2 на 20–21 км) верны.
+  - Статья верно следует источнику (связанная страница Википедии, не открывалась).
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wp-lockheed-u2 — supported, see f-chk-wp-lockheed-u2-2.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-home6-ufology-peak-1950s
+  claim_en: In the 1950s Western society was at the peak of interest in ufology; the press carried eyewitness reports of "flying
+    saucers" and of grey dwarfs with huge heads, and books and films about aliens multiplied (from "The Day the Earth Stood
+    Still", 1951, to "Teenagers from Outer Space", 1959).
+  claim_ru: В 1950-е годы интерес к уфологии на Западе был на пике; пресса печатала рассказы очевидцев о «летающих тарелках»
+    и серых карликах с большими головами, множились книги и фильмы об пришельцах (от «Земля остановилась», 1951, до «Подростки
+    из космоса», 1959).
+  type: review-statement
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:17
+    quote: In those years, Western society was experiencing the peak of interest in ufology
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:17
+    quote: numerous books about aliens were published
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-home6-powers-u2-shootdown-1960
+  claim_en: The U-2 ceased to be a secret when on 1 May 1960 one, piloted by Francis Powers, was shot down over the Soviet
+    Union after flying over the Baikonur Cosmodrome; the pilot was captured and tried; flights stopped, but the CIA did everything
+    to keep the trial from being linked to the secret object near Lake Groom.
+  claim_ru: Тайна У-2 раскрылась, когда 1 мая 1960 года один из них, пилотируемый Фрэнсисом Пауэрсом, был сбит над СССР после
+    пролёта над Байконуром; пилота взяли в плен и судили; полёты прекратили, но ЦРУ сделало всё, чтобы суд не связали с секретным
+    объектом у озера Грум.
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-lockheed-u2
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:17
+    quote: on May 1, 1960, one of them, piloted by Francis Powers, was shot down over the Soviet Union
+    relation: supports
+  - source: wp-lockheed-u2
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:17
+    quote: the CIA did everything to prevent its trials from being linked
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wp-lockheed-u2 — partly, see f-chk-wp-lockheed-u2-3.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-home6-oxcart-a12-1959
+  claim_en: 'From August 1959 work was in full swing at the site on project OXCART: the A-12, invisible to radars and capable
+    of speeds over three times the speed of sound.'
+  claim_ru: 'С августа 1959 года на объекте шла работа над проектом OXCART: самолёт А-12, невидимый для радаров и способный
+    летать быстрее трёх скоростей звука.'
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-lockheed-a12
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:21
+    quote: From August ***1959***, work was in full swing on a new project
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-home6-codename-51-and-mig17
+  claim_en: The restructuring of the ranch for new tasks got codename 51, giving the base its unofficial name Zone-51; at
+    the beginning of 1969 two Syrian MiG-17 fighters, whose pilots got lost, landed at an Israeli airfield and then appeared
+    at Zone-51.
+  claim_ru: Перестройка ранчо под новые задачи получила кодовый номер 51, откуда неофициальное имя «Зона-51»; в начале 1969
+    года два сирийских МиГ-17, лётчики которых заблудились, сели на израильском аэродроме и затем оказались в Зоне-51.
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-area-51
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:27
+    quote: two Syrian MiG-17 fighters appeared
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-home6-have-drill-topgun
+  claim_en: To study the trophies the programme HAVE DRILL was launched; training battles over the ridge near the lake showed
+    the MiG-17's main drawback, poor controllability in active manoeuvring; because of the Vietnam War several Top Gun school
+    crews took part in the training battles, and the base later got the name Red Square.
+  claim_ru: Для изучения трофеев запустили программу HAVE DRILL; учебные бои над хребтом у озера выявили главный недостаток
+    МиГ-17 — плохую управляемость при активном маневрировании; из-за войны во Вьетнаме в учебных боях участвовали экипажи
+    школы Top Gun, а у базы появилось имя «Красная площадь».
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-have-drill
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:33
+    quote: allowed to identify the main drawback of
+    relation: supports
+  - source: wp-have-drill
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:39
+    quote: several crews were selected, who participated in training battles
+    relation: supports
+  - source: wp-have-drill
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:45
+    quote: another name was attached to the object
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-home6-stealth-f117-tests
+  claim_en: In December 1977 the prototype of the stealth fighter Have Blue appeared on the runway; its trials helped create
+    the F-117 Nighthawk, which used radar-invisibility technology whose concept was developed by Pyotr Ufimtsev; from June
+    1981 the F-117 also test-flew at Area 51 and stayed classified for a long time.
+  claim_ru: В декабре 1977 года на полосе появился прототип малозаметного истребителя Have Blue; его испытания помогли создать
+    F-117 Nighthawk, где использована технология радиолокационной невидимости, концепцию которой разработал Пётр Уфимцев;
+    с июня 1981 года F-117 также испытывали в Зоне 51, и он долго оставался засекреченным.
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-f117-have-blue
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:45
+    quote: in ***December 1977***, a prototype of the stealth fighter
+    relation: supports
+  - source: wp-f117-have-blue
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:51
+    quote: the concept of which was developed by
+    relation: supports
+  - source: wp-f117-have-blue
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:57
+    quote: Since ***June 1981
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-home6-black-projects-attract-researchers
+  claim_en: 'The article, retelling the Area 51 history it links to Wikipedia, says that by the early 1980s the base attracted
+    researchers interested in so-called black or grey projects, developments of advanced technology whose existence the authorities
+    deny, and gave enthusiasts abundant food for thought.'
+  claim_ru: 'Статья, пересказывая историю Зоны 51 по ссылкам на Wikipedia, говорит, что к началу 1980-х база привлекала
+    исследователей так называемых чёрных или серых проектов — разработок передовых технологий, существование которых власти
+    отрицают, и давала энтузиастам богатую пищу для размышлений.'
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells the Area 51 history from the Wikipedia page linked on the same line; that source was not
+    checked for this statement.
+  scope_ru: Статья пересказывает историю Зоны 51 по странице Wikipedia, на которую ссылается та же строка; источник для этого
+    утверждения не сверялся.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: wp-area-51
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:57
+    quote: the base began to attract the attention of researchers interested in the so-called
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The record is wrong if the text does not say this; the retold statement is wrong if the linked source
+    and the history of the base show no such interest by the early 1980s.
+  falsifiable_by_ru: Запись неверна, если текста нет; пересказанное утверждение неверно, если ссылка и история базы не показывают
+    такого интереса к началу 1980-х.
+  alternatives_en:
+  - Public interest in the base was driven by other events than those named.
+  alternatives_ru:
+  - Интерес к базе вызван иными событиями.
+  assumptions_en:
+  - The article reports its source faithfully; the source was not checked for this statement.
+  assumptions_ru:
+  - Статья верно передаёт источник; источник для этого утверждения не сверялся.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: 'Fixed 2026-12-19 after the independent spot check (pr6-opus-review): own-text proven → study-text stated, source
+      self → wp-area-51; quote and claim unchanged in substance; the semantic pass above predates the fix and needs re-verification.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-home6-aurora-discussion
+  claim_en: 'The hypothetical Aurora project caused wide discussion: experts claimed the authorities were developing a hypersonic
+    stealth aircraft able to reach space.'
+  claim_ru: 'Гипотетический проект «Аврора» вызвал широкое обсуждение: эксперты утверждали, что власти создают гиперзвуковой
+    самолёт с технологиями малозаметности, способный выходить в космос.'
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-aurora
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:63
+    quote: the hypothetical Aurora project caused a wide discussion
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wp-aurora — partly, see f-chk-wp-aurora-1.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-home6-aurora-budget-line
+  claim_en: The article says the reality of Aurora was indicated by the corresponding expenditure line of the American budget
+    for 1985, shown as page images from a 1984 review in the Soviet journal "Foreign Military Review". The Pentagon did not
+    acknowledge Aurora for a long time and later said it meant the B-2 Spirit bomber.
+  claim_ru: Статья говорит, что на реальность «Авроры» указывала соответствующая статья расходов американского бюджета на 1985
+    год, показанная страницами обзора 1984 года в советском журнале «Зарубежное военное обозрение». Пентагон долго не признавал
+    «Аврору», а позже сказал, что имел в виду бомбардировщик B-2 Spirit.
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: foreign-military-review-1984-8
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:73
+    quote: The reality of this project was indicated by the corresponding expenditure article
+    relation: supports
+  - source: foreign-military-review-1984-8
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:67
+    quote: Review of the US military budget for the year 1985 prepared by Major I. Vladimirov
+    relation: supports
+  - source: foreign-military-review-1984-8
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:73
+    quote: later claiming it was referring to the inconspicuous strategic bomber
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The 1985 budget pages (not read) showing no such expenditure line, or an official statement that Aurora
+    referred to the B-2 from the start.
+  falsifiable_by_ru: Страницы бюджета 1985 года (не читались), где такой статьи нет, либо официальное заявление, что «Аврора»
+    с самого начала означала B-2.
+  alternatives_en:
+  - The expenditure line concerned another programme.
+  alternatives_ru:
+  - Статья расходов относилась к другой программе.
+  assumptions_en:
+  - The article reports its source faithfully; the source was not opened.
+  assumptions_ru:
+  - Статья верно передаёт источник; источник не открывался.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): foreign-military-review-1984-8 — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-home6-researchers-say-aurora-still-flies
+  claim_en: The article says the prosaic B-2 explanation did not satisfy independent researchers, who believe Aurora continues
+    to fly, remaining classified, and associate numerous sightings of triangular UFOs with it. The researchers are not named.
+  claim_ru: Статья говорит, что прозаичное объяснение (B-2) не удовлетворило независимых исследователей, которые полагают, что
+    «Аврора» продолжает летать, оставаясь засекреченной, и связывают с ней многочисленные наблюдения треугольных НЛО. Исследователи
+    не названы.
+  type: hypothesis
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: wp-aurora
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:79
+    quote: continues to fly, remaining ***classified
+    relation: supports
+  - source: wp-aurora
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:79
+    quote: Numerous sightings of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Official disclosure showing that no such programme continues, or identification of the triangular-UFO
+    sightings with known aircraft.
+  falsifiable_by_ru: Официальное раскрытие, что такой программы нет, или опознание наблюдений треугольных НЛО как известных
+    самолётов.
+  alternatives_en:
+  - 'The Pentagon''s explanation is right: the budget line referred to the B-2 Spirit, and the sightings are of known aircraft.'
+  alternatives_ru:
+  - 'Объяснение Пентагона верно: статья бюджета относилась к B-2 Spirit, а наблюдения — известные самолёты.'
+  assumptions_en:
+  - The unnamed independent researchers exist and say this.
+  - The article reports their belief faithfully.
+  assumptions_ru:
+  - Безымянные независимые исследователи существуют и говорят это.
+  - Статья верно передаёт их мнение.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wp-aurora — partly, see f-chk-wp-aurora-2.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-home6-ufologists-alien-tech-in-hypersonics
+  claim_en: The article says some ufologists believe alien technologies were used in the creation of hypersonic aircraft. The
+    article reports the belief without naming the ufologists or any evidence.
+  claim_ru: Статья говорит, что некоторые уфологи полагают, что при создании гиперзвуковых самолётов использовали инопланетные
+    технологии. Статья передаёт это мнение, не называя уфологов и не давая доказательств.
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: ufologists-unnamed-implicit
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:79
+    quote: believe that ***alien technologies were used*** in the creation of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Disclosure that hypersonic aircraft were built with conventional human technology only; the record is
+    wrong only if the text does not say this (it does, line 79).
+  falsifiable_by_ru: Раскрытие того, что гиперзвуковые самолёты созданы только на обычных земных технологиях; запись неверна
+    лишь если текста нет (он есть, строка 79).
+  alternatives_en:
+  - Hypersonic aircraft were developed with conventional human technology, as the official account holds.
+  alternatives_ru:
+  - Гиперзвуковые самолёты созданы на обычных земных технологиях, как считает официальная версия.
+  assumptions_en:
+  - '''Some ufologists'' refers to real people whose belief is reported faithfully; none is named and no evidence is shown.'
+  assumptions_ru:
+  - «Некоторые уфологи» — реальные люди, чьё мнение передано верно; никто не назван, доказательств нет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): ufologists-unnamed-implicit — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-home6-no-one-linked-area51-to-extraterrestrials
+  claim_en: The article says that despite the secret activities, for a long time nobody could think that Area 51 might be related
+    to representatives of higher or extraterrestrial civilizations, their technologies and ancient highly advanced civilizations
+    of Earth. "Everything changed" with Bob Lazar, who appeared on Knapp's programme on KLAS-TV.
+  claim_ru: Статья говорит, что, несмотря на секретную деятельность, долгое время никто не мог и подумать, что Зона 51 связана
+    с представителями высших или внеземных цивилизаций, их технологиями и древними высокоразвитыми цивилизациями Земли. «Всё
+    изменилось» с Бобом Лазаром, выступившим в программе Кнеппа на KLAS-TV.
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:85
+    quote: for a long time no one could even think
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:85
+    quote: Everything changed with
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: 'None: it is the article''s narrative opinion; the record is wrong only if the text does not say it.'
+  falsifiable_by_ru: 'Нет: это повествовательное мнение статьи; запись неверна лишь если текста нет.'
+  alternatives_en:
+  - Alien links to Area 51 were made earlier than 1989 (the article's own ufology paragraph describes 1950s alien reports).
+  alternatives_ru:
+  - Связи зоны 51 с пришельцами делались до 1989 года (собственный абзац статьи об уфологии описывает сообщения 1950-х).
+  assumptions_en:
+  - The article reports its source faithfully; the source was not opened.
+  assumptions_ru:
+  - Статья верно передаёт источник; источник не открывался.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-home6-psychologist-podcast-caption
+  claim_en: A caption points to a podcast, an interview of the author with a psychologist about higher and extraterrestrial
+    civilizations, part one. Its content is not summarised.
+  claim_ru: Подпись указывает на подкаст, интервью автора с психологом о высших и внеземных цивилизациях, часть первая. Его
+    содержание не пересказано.
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-psychologist-podcast-1
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:87
+    quote: Podcast Lord Denis Banchenko
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says the podcast is an interview 'of the author' with a named guest; the caption names Lord Denis Banchenko
+      and a psychologist, the author is not printed in the text (author_en null), and the quote shown does not state the interview
+      or guest. Inferred identification.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-home6-series-structure-parts-1-10
+  claim_en: 'The article is part six of a series: links are given to the Beginning and Background parts two to five, and to
+    the Continuation parts seven to ten. This part ends at Lazar''s first appearance on television.'
+  claim_ru: 'Статья — шестая часть цикла: даны ссылки на начало и части со второй по пятую, а также на продолжение — части
+    с седьмой по десятую. Эта часть завершается первым появлением Лазара на телевидении.'
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: how-i-found-my-way-home-series
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:91
+    quote: Beginning
+    relation: supports
+  - source: how-i-found-my-way-home-series
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:99
+    quote: Continuation (seventh part)
+    relation: supports
+  - source: how-i-found-my-way-home-series
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:102
+    quote: Continuation (tenth part)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0611v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says 'This part ends at Lazar's first appearance on television'; the text does not say so, that is the writer's
+      inference. The quotes (list entries) do not state it.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-chk-wp-area-51-1
+  claim_en: 'Source check of f-home6-area51-location: what the article attributes to ''wp-area-51'' is supported as read (full
+    text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-home6-area51-location: то, что статья приписывает «wp-area-51», подтверждается источником
+    (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Wikipedia: Area 51 (with Groom Lake and Groom Mine, linked in the text). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia: Area 51 (with Groom Lake and Groom Mine, linked in the text). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-area-51
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:5
+    quote: approximately ***135 kilometers north*** of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wp-area-51 #1), verdict supported. Difference: Rounded 134 -> 135 km; page says ''north-northwest''.
+      Wording about Nevada Test Site/nuclear tests also on the page. Verifier: pass — Quote verbatim (''83 miles (134 km)
+      north-northwest of Las Vegas''). supported follows (135 km rounding).'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"83 miles (134 km) north-northwest of Las Vegas" — en.wikipedia.org/wiki/Area_51, lead'
+    result: consistent
+- id: f-chk-wp-area-51-2
+  claim_en: 'Source check of f-home6-groom-lake-history-to-1942: what the article attributes to ''wp-area-51'' is only partly
+    supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-home6-groom-lake-history-to-1942: то, что статья приписывает «wp-area-51», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Wikipedia: Area 51 (with Groom Lake and Groom Mine, linked in the text). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia: Area 51 (with Groom Lake and Groom Mine, linked in the text). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-area-51
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:5
+    quote: silver and lead deposits were discovered there
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wp-area-51 #2), verdict partly. Difference: Discovery 1864 (mid-19th c.), English company, Osborne
+      and son, mining to 1918, 1942 airfield: all present. Differences: company ''Groome'' and it ''financed the Conception
+      Mines'', giving the district its name (not the lake, no founder named); Osborne appears as ''J. B. Osborne'' not ''Jonas''
+      (on this page); mining ''resumed after World War II and continued until the early 1950s''; 1942 … Verifier: pass — Quote
+      verbatim (History section). Differences stated in the reading (Groome, Conception Mines, no founder) are real. partly
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Lead and silver were discovered in the southern part of the Groom Range in 1864, and the English company
+      Groome Lead Mines Limited financed the Conception Mines in the 1870s" — en.wikipedia.org/wiki/Area_51, section History'
+    result: partly
+    difference: [scope]
+- id: f-chk-wp-area-51-3
+  claim_en: 'Source check of f-home6-radioactive-waste-legend: what the article attributes to ''wp-area-51'' is not found
+    in the part of the source that was read as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-home6-radioactive-waste-legend: то, что статья приписывает «wp-area-51», не найдено
+    в прочитанной части источника (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Wikipedia: Area 51 (with Groom Lake and Groom Mine, linked in the text). One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia: Area 51 (with Groom Lake and Groom Mine, linked in the text). Одна атрибуция статьи, сверенная
+    с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-area-51
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:11
+    quote: outsiders spread the legend that the area was allegedly used to store radioactive waste
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wp-area-51 #3), verdict not-in-text-read. Difference: No radioactive-waste legend on the page.
+      Only partial overlap: ''The CIA asked the AEC to acquire the land ... and to add it to the Nevada Test Site'' and restricted
+      airspace R-4808N. (The word ''waste'' appears only for Yucca Mountain repository.) Verifier: pass — ''waste'' appears
+      only for Yucca Mountain; no waste legend. justified.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'no matching passage; read: en.wikipedia.org/wiki/Area_51 (full page)'
+    result: unconfirmed
+- id: f-chk-wp-aurora-1
+  claim_en: 'Source check of f-home6-aurora-discussion: what the article attributes to ''wp-aurora'' is only partly supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-home6-aurora-discussion: то, что статья приписывает «wp-aurora», лишь частично подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Wikipedia: Aurora (aircraft). One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia: Aurora (aircraft). Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-aurora
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:63
+    quote: the hypothetical Aurora project caused a wide discussion
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wp-aurora #1), verdict partly. Difference: Hypersonic (Mach 5) belief supported. ''Stealth'' and
+      ''reaching space''/suborbital are not on the page. Page opens with ''There is no substantial evidence that it was ever
+      built or flown and it has been termed a myth'', a caveat the ASRP statement omits. Verifier: pass — Quote verbatim;
+      ''no substantial evidence ... termed a myth'' is in the first sentence; ''stealth'' and ''space'' absent. partly follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"many aerospace industry observers believed that the U.S. had the technological capability to build a
+      Mach 5 (hypersonic speed) replacement for the aging Lockheed SR-71 Blackbird" — en.wikipedia.org/wiki/Aurora_(aircraft),
+      section Evidence'
+    result: partly
+    difference: [missing-caveat, scope]
+- id: f-chk-wp-aurora-2
+  claim_en: 'Source check of f-home6-researchers-say-aurora-still-flies: what the article attributes to ''wp-aurora'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-home6-researchers-say-aurora-still-flies: то, что статья приписывает «wp-aurora», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Wikipedia: Aurora (aircraft). One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia: Aurora (aircraft). Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-aurora
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:79
+    quote: continues to fly, remaining ***classified
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wp-aurora #2), verdict partly. Difference: Scope/strength: one named writer (2006) says ''most
+      likely in active development'', not ''continues to fly''. Page says ''Nothing ever linked any of these observations
+      to any program or aircraft type''; a triangle-shaped aircraft sighting (1989, North Sea) is reported, and ''Black triangle
+      (UFO)'' appears only under See also. The B-2 explanation is attributed to Ben Rich''s 1994 book, and the … Verifier:
+      pass — Quote verbatim (Sweetman 2006). Page notes Rich 1994 called it a myth and ''Black triangle (UFO)'' appears only
+      under See also. partly follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Aurora is most likely in active development" — en.wikipedia.org/wiki/Aurora_(aircraft), lead (aviation
+      writer Bill Sweetman, 2006)'
+    result: partly
+    difference: [strength, scope]
+- id: f-chk-wp-bob-lazar-1
+  claim_en: 'Source check of f-home6-lazar-claim-s4-reactor: what the article attributes to ''wp-bob-lazar'' is only partly
+    supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-home6-lazar-claim-s4-reactor: то, что статья приписывает «wp-bob-lazar», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Wikipedia: Bob Lazar. One attribution of the article, checked against the source text reached through
+    a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia: Bob Lazar. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент
+    загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-bob-lazar
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:3
+    quote: He claims that as a physicist and engineer, he worked on an anti-gravity flying saucer reactor
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wp-bob-lazar #1), verdict partly. Difference: Born 26 Jan 1959 (''reportedly''), S-4 near Area
+      51 and the ''claim'' framing are supported. Not on page: ''anti-gravity'' or ''reactor'' (page says the craft was fuelled
+      by Element 115); ''physicist'' is called ''self-proclaimed'' by the Smithsonian and others; jet cars: only ''a Honda
+      with a jet engine'' (1982), jet-powered vehicles at a festival; ''organizer of illegal races'' (line 3) … Verifier:
+      pass — Quote verbatim; S-4, ''physicist'' self-description and Honda with jet engine are on the page; ''reactor'' and
+      ''anti-gravity'' have 0 hits. I could not confirm the birth date 26 Jan 1959 (it is not in the plain-text extract);
+      that detail is …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Lazar said that his job was to help with the reverse engineering of one of nine flying saucers, which
+      he alleged were extraterrestrial in origin." — en.wikipedia.org/wiki/Bob_Lazar, section Claims'
+    result: partly
+    difference: [scope, missing-caveat]
+- id: f-chk-wp-lockheed-u2-1
+  claim_en: 'Source check of f-home6-u2-site-1955: what the article attributes to ''wp-lockheed-u2'' is not found in the part
+    of the source that was read as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-home6-u2-site-1955: то, что статья приписывает «wp-lockheed-u2», не найдено в прочитанной
+    части источника (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Wikipedia: Lockheed U-2. One attribution of the article, checked against the source text reached through
+    a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia: Lockheed U-2. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент
+    загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-lockheed-u2
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:5
+    quote: In April ***1955***, when developers of the latest
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wp-lockheed-u2 #1), verdict not-in-text-read. Difference: Page has no April 1955 site search,
+      no Paradise Ranch, no power station. It says ''The aircraft was renamed the U-2 in July 1955, the same month the first
+      aircraft, Article 341, was delivered to Groom Lake.'' The Area 51 page has April 1955 and Paradise Ranch, but says Kelly
+      Johnson (Lockheed) named it, not CIA officers. Wrong page cited … Verifier: pass — Page has no April 1955 site search,
+      Paradise Ranch (only in a video title) or power station; Area 51 page has them (April 1955; Johnson named Paradise Ranch).
+      not-in-text-read justified; ASRP says CIA officers dubbed it, Area 51 page says …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'no matching passage; read: en.wikipedia.org/wiki/Lockheed_U-2 (full page)'
+    result: unconfirmed
+- id: f-chk-wp-lockheed-u2-2
+  claim_en: 'Source check of f-home6-u2-explains-sightings: what the article attributes to ''wp-lockheed-u2'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-home6-u2-explains-sightings: то, что статья приписывает «wp-lockheed-u2», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Wikipedia: Lockheed U-2. One attribution of the article, checked against the source text reached through
+    a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia: Lockheed U-2. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент
+    загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-lockheed-u2
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:11
+    quote: Most reports of the strange aircraft came from civilian airline pilots
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wp-lockheed-u2 #2), verdict supported. Difference: Minor numbers: page gives airliners at 10,000-20,000
+      ft (about 6 km) and U-2 ''above 60,000 feet'' (about 18 km; design altitude 70,000 ft = 21 km); ''silver wings'' reflect
+      the sun (not ''long''). Verifier: pass — Quote verbatim. supported follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Such reports were most prevalent in the early evening hours from pilots of airliners flying from east
+      to west." — en.wikipedia.org/wiki/Lockheed_U-2, section on UFO reports'
+    result: consistent
+- id: f-chk-wp-lockheed-u2-3
+  claim_en: 'Source check of f-home6-powers-u2-shootdown-1960: what the article attributes to ''wp-lockheed-u2'' is only partly
+    supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-home6-powers-u2-shootdown-1960: то, что статья приписывает «wp-lockheed-u2», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Wikipedia: Lockheed U-2. One attribution of the article, checked against the source text reached through
+    a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia: Lockheed U-2. Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент
+    загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wp-lockheed-u2
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:17
+    quote: on May 1, 1960, one of them, piloted by Francis Powers, was shot down over the Soviet Union
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-20, wp-lockheed-u2 #3), verdict partly. Difference: Shootdown 1 May 1960 over Sverdlovsk, capture,
+      trial from 17 Aug 1960 and ''all overflights had been canceled'' are supported. Baikonur: the planned route ''would
+      permit visits to Tyuratam'' (the Baikonur area); the page does not say he overflew it before being hit. The CIA effort
+      to keep the trial unlinked from Groom Lake is not on the page. Verifier: pass — Quote verbatim; page says the route
+      ''would permit visits to Tyuratam, Sverdlovsk ...'' and the hit was over Sverdlovsk; all overflights cancelled. Baikonur
+      overflight not stated. partly follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Powers survived the near miss and was quickly captured" — en.wikipedia.org/wiki/Lockheed_U-2, section
+      on the 1960 incident'
+    result: partly
+    difference: [scope]

@@ -1,0 +1,140 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-adrenochrome-superhuman-art-of-dreaming-first-gate
+  path: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate
+  title_en: Adrenochrome, or how to become a superhuman — fragment of the course 'The Art of Dreaming — The First Gate'
+  title_ru: Адренохром, или как стать сверхчеловеком — фрагмент курса «Искусство сновидения — Первые Врата»
+  genre: course-fragment
+  topic: dreaming-and-consciousness
+  thesis_en: The article teaches that adrenochrome, an oxidation product of adrenaline that crosses the blood-brain barrier
+    and is made in the pineal gland, moves the brain into a 'Magical State' that can be reached by prolonged life-risk stress
+    or, in the course's practice, by controlled breathing that shifts blood pH and lowers tissue oxygen; the article builds
+    this on a mix of physiology facts retold from encyclopedic sources and the author's own 'Magic' system.
+  thesis_ru: Статья учит, что адренохром — продукт окисления адреналина, проходящий гематоэнцефалический барьер и образующийся
+    в эпифизе, — переводит мозг в «Магическое Состояние», достижимое длительным стрессом с риском для жизни или, в практике
+    курса, контролируемым дыханием, сдвигающим pH крови и снижающим кислород в тканях; статья строит это на смеси физиологических
+    фактов, пересказанных из энциклопедических источников, и собственной системы «Магии» автора.
+  rests_on:
+  - finding: f-adreno-adrenochrome-crosses-and-activates
+    relation: hypothesis_source
+  - finding: f-adreno-adrenochrome-produced-in-pineal
+    relation: supports
+  - finding: f-adreno-hypoxia-method
+    relation: hypothesis_source
+  - finding: f-adreno-breathing-ph-adrenochrome
+    relation: hypothesis_source
+  - finding: f-adreno-motionless-body-accumulation-quantum
+    relation: hypothesis_source
+  - finding: f-adreno-superhuman-state
+    relation: hypothesis_source
+  - finding: f-adreno-magical-state-effects
+    relation: hypothesis_source
+  - finding: f-adreno-self-generation-practice
+    relation: hypothesis_source
+  - finding: f-adreno-endogenous-vs-synthetic-adrenochrome
+    relation: hypothesis_source
+  - finding: f-adreno-gaia-proven
+    relation: hypothesis_source
+  - finding: f-adreno-restricted-access-system-operator
+    relation: hypothesis_source
+  - finding: f-adreno-disinformation-stance
+    relation: qualifies
+  source_base_en: The article mixes three kinds of text. (1) Physiology and biochemistry passages (pineal gland, adrenaline,
+    blood-brain barrier, hypoxia and ROS, the adrenochrome hypothesis of schizophrenia, the Cybulski history) are retold or
+    pasted from encyclopedic pages and a few named works (a circadian-clock study from the Sehgal lab, a Ukrainian neuroprotection
+    monograph, Smythies and Osmond 1952), most without author, year or page. (2) The central claims (adrenochrome opens the
+    Magical State, the breathing method, stress keeps the pineal alive, psychokinetic abilities) are the author's teaching
+    from his 'Magic' system and course lectures, with no data or protocol. (3) The closing paragraph relays unsourced information
+    about child abduction for adrenochrome, which the article treats as true and uses to argue that critics are part of a
+    disinformation system.
+  source_base_ru: Статья смешивает три вида текста. (1) Физиологические и биохимические фрагменты (эпифиз, адреналин, гематоэнцефалический
+    барьер, гипоксия и АФК, адренохромная гипотеза шизофрении, история Цыбульского) пересказаны или вставлены из энциклопедических
+    страниц и нескольких названных работ (исследование циркадных часов лаборатории Сегал, украинская монография по нейропротекции,
+    Смизис и Осмонд 1952), в большинстве без автора, года и страницы. (2) Центральные утверждения (адренохром открывает Магическое
+    Состояние, дыхательный метод, стресс сохраняет эпифиз, психокинетические способности) — учение автора из его системы «Магии»
+    и лекций курса, без данных и протокола. (3) Заключительный абзац передаёт неподкреплённые сведения о похищении детей ради
+    адренохрома, которые статья считает истинными и использует, чтобы объявить критиков частью системы дезинформации.
+  author_en: null
+  series: null
+  shielding_en: Says a system of disinformation ridicules and discredits Mages who know the truth, and that the main counter-argument
+    (adrenochrome can be synthesised cheaply) is wrong because 'endogenous' and chemical adrenochrome are different, so critics'
+    arguments are discounted in advance.
+  shielding_ru: Говорит, что система дезинформации высмеивает и дискредитирует Магов, знающих правду, а главный контраргумент
+    (адренохром можно дёшево синтезировать) неверен, так как «эндогенный» и химический адренохром различны, поэтому доводы
+    критиков заранее обесцениваются.
+  links_internal:
+  - document: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-
+    relation: cites
+    note_en: Named for details on the Gaia Hypothesis and the 'System' (Consciousness of planet Earth).
+    evidence: content.en.md:13
+    note_ru: Названа для подробностей о Гипотезе Геи и «Системе» (Сознание планеты Земля).
+  - document: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi
+    relation: related
+    note_en: Another fragment of the same course (same course_id in metadata); no textual link.
+    evidence: thematic
+    note_ru: Другой фрагмент того же курса (тот же course_id в метаданных); текстовой ссылки нет.
+  - document: documents/what-is-cocoon-the-art-of-dreaming-first-gate
+    relation: related
+    note_en: Another fragment of the same course (same course_id in metadata); no textual link.
+    evidence: thematic
+    note_ru: Другой фрагмент того же курса (тот же course_id в метаданных); текстовой ссылки нет.
+  - document: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir
+    relation: related
+    note_en: That article links back to this one (content.en.md:115) and belongs to the same course family.
+    evidence: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:115
+    note_ru: Та статья ссылается на эту (content.en.md:115) и относится к тому же семейству курса.
+  - document: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic
+    relation: related
+    note_en: Memoir that links to this article (content.en.md:138).
+    evidence: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:138
+    note_ru: Мемуарная статья, ссылающаяся на эту (content.en.md:138).
+  links_research:
+  - target: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-lovelock1989-gaia-not-intelligent
+    relation: same_topic
+    strength: thematic
+    finding: f-adreno-gaia-proven
+  - target: research-hub:c-dream-forecasting-mechanism-hypotheses-untested
+    relation: same_topic
+    strength: thematic
+    finding: f-adreno-gaia-proven
+  - target: research-hub:c-banchenko-papers-misstate-duane-kline-kox
+    relation: same_topic
+    strength: thematic
+    finding: f-adreno-breathing-ph-adrenochrome
+  links_other_hubs:
+  - target: 'course: The Art of Dreaming — The First Gate (ASRP school)'
+    relation: part_of
+    note_en: The article is a fragment of this course and refers to its lectures.
+    note_ru: Статья — фрагмент этого курса и ссылается на его лекции.
+  - target: 'media: TV series Fringe (2008, Fox)'
+    relation: mentions
+    note_en: Used as an illustration of the adrenochrome idea.
+    note_ru: Используется как иллюстрация идеи об адренохроме.
+  open_questions_en:
+  - The pineal-gland block (line 1) and the hypoxia/ROS paragraphs (lines 123-143) read as pasted text; which source were
+    they taken from?
+  - Does the Belenichev monograph say anything on adrenochrome or breathing practices, or only on hypoxia and ROS in neuroprotection?
+  - Which Smythies and Osmond paper (1952) and what is the later status of the adrenochrome hypothesis of schizophrenia (not
+    stated in the article)?
+  - What does 'fourth basic working mode' and 'the four states' refer to in the course lectures (which lecture)?
+  - The breathing practice is announced ('which we will learn to do'); any safety statement is in the course, not here (health
+    and safety, for owner).
+  - The closing paragraph alleges crimes against children without a source; it needs an owner decision before the corner is
+    used outside (sensitive).
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+  open_questions_ru:
+  - Блок об эпифизе (строка 1) и абзацы о гипоксии и АФК (строки 123–143) выглядят как вставленный текст; из какого источника
+    они взяты?
+  - Говорит ли монография Беленичева что-либо об адренохроме или дыхательных практиках, или только о гипоксии и АФК в нейропротекции?
+  - Какая именно работа Смизиса и Осмонда (1952) и каков дальнейший статус адренохромной гипотезы шизофрении (в статье не
+    сказано)?
+  - К чему относятся «четвёртый основной режим работы» и «четыре состояния» в лекциях курса (какая лекция)?
+  - Дыхательная практика анонсирована («мы научимся это делать»); заявление о безопасности — в курсе, не здесь (здоровье и
+    безопасность, для владельца).
+  - Заключительный абзац обвиняет в преступлениях против детей без источника; нужно решение владельца до использования уголка
+    вовне (чувствительное).
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'

@@ -1,0 +1,91 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0618v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens
+  sha256: null
+- path: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2
+  sha256: null
+- path: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p
+  sha256: null
+outputs:
+- path: knowledge/findings/secret-spell-known-to-all-ussr-citizens-from-tv-screens.yaml
+  sha256: null
+- path: knowledge/findings/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2.yaml
+  sha256: null
+- path: knowledge/findings/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p.yaml
+  sha256: null
+counts:
+  findings_checked: 108
+  passed: 97
+  failed: 11
+  promoted_core: 28
+  sources_added: 2
+  links_removed: 1
+documents:
+- path: documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens
+  findings_checked: 61
+  passed: 51
+  failed: 10
+  failed_ids:
+  - f-spell-true-names-on-genius
+  - f-spell-stonehenge-magic-machine
+  - f-spell-location-scan-practice
+  - f-spell-high-level-named-artifacts-needed
+  - f-spell-films-as-magic-specialisations
+  - f-spell-transition-needs-high-point-cocoon
+  - f-spell-castaneda-films-dream-diary
+  - f-spell-person-becomes-noisy-station
+  - f-spell-gurdjieff-movements
+  - f-spell-carroll-1989-kryon
+  promoted_core: 11
+  sources_added: 2
+  links_removed: 0
+  notes_en: 'All quotes stand at their locators; failures are semantic merges (a claim joins statements from separate paragraphs
+    or captions: stonehenge/Sun Temple, scan/recharge, six film classifications, Cocoon condition one plus left shift, Castaneda
+    films plus dream diary, Gurdjieff mage plus film, Castes parts, portal artifacts plus films, noisy station plus behaviour).
+    One finding (Lee Carroll channelling and heard voice) was deleted as the spiritual claim and health of a named person.
+    transition-needs-high-point-cocoon was in rests_on and was dropped; the thesis now rests on eleven passing findings (left-shift
+    and air-place findings added). Basis fixed for two own-text findings that lean on the unnamed Teacher and the author''s
+    earlier lectures (two sources appended, unresolved). Type fixes: epistemic-stance is not in the closed list, set to opinion;
+    USSR-spell claim set to opinion; order-matters set to hypothesis. Names of two private persons removed from source titles
+    and authors. Internal links verified (all target folders exist, linked titles match). Normalised: asrp_affiliated yes,
+    independent_sources 0 where all sources are ASRP or unnamed.'
+- path: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2
+  findings_checked: 25
+  passed: 24
+  failed: 1
+  failed_ids:
+  - f-ovs-p2-alignment-depends-on-subject-preparation
+  promoted_core: 10
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'All quotes stand at their locators. One finding failed (alignment depends on subject preparation: the claim adds
+    a link to Part I and an explanation of null results that the quote and Part II do not state); removed from rests_on and
+    from the research link. Own-text findings that leaned on a recorded source became study-text (shape effect, topological
+    physics, spin, distance interaction). The two self-limit findings were typed null-result although no study was run; retyped
+    review-statement. Core promoted from rests_on (ten) with falsifiers filled for six hypothesis findings; crystal-mediator-not-agent
+    added to rests_on because the thesis states it. Part I link kept as part_of_series on thematic evidence (Part II does
+    not name Part I); chakra article link downgraded to related; the expectancy hub link downgraded from qualifies to same_topic.
+    Normalised: n/a to words, asrp_affiliated yes, note_ru and open_questions_ru added.'
+- path: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p
+  findings_checked: 22
+  passed: 22
+  failed: 0
+  failed_ids: []
+  promoted_core: 7
+  sources_added: 0
+  links_removed: 1
+  notes_en: 'All quotes stand at their locators and every statement is carried in the article as claimed; all pass. Basis
+    fixed where a finding leaned on a recorded source (own-text to study-text for two), barrier-of-entry retyped to hypothesis
+    (it is an assertion about the world, not a taught practice), subjective-experience-as-data retyped to method. Core promoted
+    from rests_on with falsifiers filled for the four hypothesis findings; the irreproducibility finding is core and flagged
+    as shielding. Research link to c-uncontrolled-pilots removed (the article names no pilot or study). Two internal links
+    downgraded to related (no text names the other). Normalised: n/a to words, asrp_affiliated yes, note_ru and open_questions_ru
+    added.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

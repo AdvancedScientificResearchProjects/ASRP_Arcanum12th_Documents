@@ -1,0 +1,92 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one
+  title_en: How I found my way home or events that change us forever - part one
+  title_ru: Как я нашёл дорогу домой, или События, которые меняют нас навсегда — часть первая
+  genre: memoir
+  topic: memoir-and-reflections
+  author_en: null
+  series:
+    id: how-i-found-my-way-home
+    part: 1
+    of: 10
+  thesis_en: The 1974 Arecibo message was answered in August 2001 by a wheat-field pictogram of the same 73 x 23 layout which,
+    the article argues, was an altered reply from another civilisation, adding silicon and showing smaller beings, a larger
+    population and a planetary system with three inhabited planets.
+  thesis_ru: 'На послание Аресибо 1974 года в августе 2001 года ответила пиктограмма на пшеничном поле с той же раскладкой
+    73 x 23, которая, по мысли статьи, была изменённым ответом иной цивилизации: добавлен кремний, существа ниже ростом, население
+    больше, а в планетной системе обитаемы три планеты.'
+  rests_on:
+  - finding: f-hm1-pictogram-is-a-response
+    relation: supports
+  - finding: f-hm1-crop-picture-2001
+    relation: supports
+  - finding: f-hm1-silicon-added
+    relation: supports
+  - finding: f-hm1-height-population
+    relation: supports
+  - finding: f-hm1-planetary-system
+    relation: supports
+  - finding: f-hm1-arecibo-sent-1974
+    relation: supports
+  - finding: f-hm1-message-1679-digits
+    relation: supports
+  - finding: f-hm1-head-size-caveat
+    relation: qualifies
+  - finding: f-hm1-date-inconsistency
+    relation: undermines
+  source_base_en: Mostly background facts about the Arecibo message, the telescope and the cluster, each linked to an encyclopedia
+    page that was not opened here. The decisive claims (the pictogram is a reply, silicon was added, beings are 140 cm, population
+    is at least twice ours, three inhabited planets) are attributed only to unnamed 'researchers' or are the author's own
+    inference; no publication, decoding table or date is given. The text admits it cannot know the responders' appearance
+    and gives two different dates for the pictogram. This first part contains no personal memoir despite the series title.
+  source_base_ru: Преимущественно справочные факты об Аресибо, телескопе и скоплении, каждый со ссылкой на энциклопедию, которая
+    здесь не открывалась. Решающие утверждения (пиктограмма — ответ, добавлен кремний, рост 140 см, население не менее чем
+    вдвое больше, три обитаемые планеты) приписаны лишь безымянным «исследователям» либо являются выводом автора; публикации,
+    таблицы расшифровки и даты нет. Текст признаёт, что не знает внешности ответивших, и даёт две разные даты пиктограммы.
+    Личных воспоминаний в этой первой части, несмотря на название цикла, нет.
+  links_internal:
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two
+    relation: part_of_series
+    note_en: Next part of the same series; part one ends with 'a second message arrived' and lists all ten parts.
+    evidence: content.en.md:89
+    note_ru: Следующая часть того же цикла; первая часть заканчивается словами «через год пришло второе сообщение» и перечисляет
+      все десять частей.
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five
+    relation: part_of_series
+    note_en: Same series; later part turns to the author's own sighting.
+    evidence: content.en.md:92
+    note_ru: Тот же цикл; поздняя часть переходит к собственному наблюдению автора.
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven
+    relation: part_of_series
+    note_en: Same series; later part retells the Bob Lazar story.
+    evidence: content.en.md:94
+    note_ru: Тот же цикл; поздняя часть пересказывает историю Боба Лазара.
+  links_research: []
+  links_other_hubs:
+  - target: 'series: How I found my way home (parts 1-10, linked on Medium)'
+    relation: part_of
+    note_en: The part lists continuation links to parts two to ten.
+    note_ru: В части даны ссылки на продолжения — части со второй по десятую.
+  shielding_en: null
+  shielding_ru: null
+  open_questions_en:
+  - Who are the 'researchers' who decoded the 2001 pictogram, and is there a published decoding?
+  - Which date is right, 14 or 19 August 2001?
+  - Are the Chilbolton facts on the linked pages consistent with the article's reading of the pictogram as a reply? (outside
+    check, not done)
+  - No research link was found for this topic.
+  id: d-how-i-found-my-way-home-part-one
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+  open_questions_ru:
+  - Кто эти «исследователи», расшифровавшие пиктограмму 2001 года, и есть ли опубликованная расшифровка?
+  - 'Какая дата верна: 14 или 19 августа 2001 года?'
+  - Согласуются ли факты о Чилболтоне на связанных страницах с прочтением пиктограммы как ответа? (внешняя проверка не проводилась)
+  - Связи с исследованиями для этой темы не найдено.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] document id d-how-i-found-my-way-home-or-events-that-change-us-forever-p → d-how-i-found-my-way-home-part-one
+      (unique, at most 60 characters after d-).'

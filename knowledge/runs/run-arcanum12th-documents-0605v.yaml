@@ -1,0 +1,38 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0605v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif
+  sha256: null
+outputs:
+- path: knowledge/findings/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif.yaml
+  sha256: null
+counts:
+  findings_checked: 51
+  passed: 48
+  failed: 3
+  promoted_core: 12
+  sources_added: 1
+  links_removed: 0
+documents:
+- path: documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif
+  findings_checked: 51
+  passed: 48
+  failed: 3
+  failed_ids:
+  - f-crystal-chakra-biofield-not-fantasy-overreach
+  - f-crystal-chakra-satchakra-nirupana-symbolism
+  - f-crystal-chakra-tourmaline-far-infrared-negative-ions
+  promoted_core: 12
+  sources_added: 1
+  links_removed: 0
+  notes_en: Three findings failed on inferred or merged claim text. Eight own-text findings that lean on a recorded or implicit
+    source were turned into study-text (one implicit catch-all source added). Core findings carry falsifiability fields where
+    needed. Internal links contradicts/repeats_idea downgraded to related; one research link downgraded to same_topic and
+    one to thematic. Line 105 of the text is corrupted by an inlined link title.
+notes: Strict default-reject semantic verifier; not the writer of the records.

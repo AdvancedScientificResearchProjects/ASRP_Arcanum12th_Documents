@@ -1,0 +1,60 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0616v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/philosophy-and-the-secret-meaning-donation
+  sha256: null
+- path: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam
+  sha256: null
+outputs:
+- path: knowledge/findings/philosophy-and-the-secret-meaning-donation.yaml
+  sha256: null
+- path: knowledge/findings/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam.yaml
+  sha256: null
+counts:
+  findings_checked: 52
+  passed: 46
+  failed: 6
+  promoted_core: 20
+  sources_added: 0
+  links_removed: 1
+documents:
+- path: documents/philosophy-and-the-secret-meaning-donation
+  findings_checked: 28
+  passed: 23
+  failed: 5
+  failed_ids:
+  - f-don-widows-mite
+  - f-don-non-tourist-payers-difficulty
+  - f-don-payment-procedure-hard
+  - f-don-castes-cycle-pointer
+  - f-don-tension-needed-not-by-me-vs-motivation
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 1
+  notes_en: 'Four findings merged two statements from different paragraphs or quoted only part of the claim; one ''internal
+    inconsistency'' was the writer''s inference. Four own-text findings that named a recorded source were switched to study-text.
+    Two corner articles of the castes cycle (lines 44, 48) were added to links_internal. The text contains the author''s bank,
+    wallet, phone and e-mail details (not recorded in findings); one Tarot link title names the poisoning of a public person
+    (not recorded). links_research stays empty: ''Gaia'' here is the author''s own term, unrelated to the hub''s Gaia-superorganism
+    claim.'
+- path: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam
+  findings_checked: 24
+  passed: 23
+  failed: 1
+  failed_ids:
+  - f-aiinfra-agentops-natural-end
+  promoted_core: 11
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'One finding failed: its claim added the writer''s own comparison to the author''s statement. Seven findings that
+    lean on the recorded client-engagement, author-experience, MCP or npm/PyPI sources were switched from own-text to study-text.
+    The thesis no longer says AgentOps is the natural final stage (that finding failed). Both links_internal hold (same course,
+    shared AgentOps theme); links_research stays empty: the catalog has no entry on agent infrastructure, MCP or A2A. The
+    relation ''names'' on a standards link was changed to ''mentions''.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

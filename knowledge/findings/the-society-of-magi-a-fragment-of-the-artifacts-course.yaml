@@ -1,0 +1,1348 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-magi-society-mages-different-beings
+  claim_en: The school teaches that the 'Society of Mages' that lies above the 17th channel in the 'Magic area' is a society
+    of different beings from people; the author asks the reader to note 'Mages', not 'People'.
+  claim_ru: Школа учит, что «Социум Магов», лежащий выше 17-го канала в «Магической области», — социум существ иного вида, чем
+    люди; автор просит заметить «Маги», а не «Люди».
+  type: teaching
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:8
+    quote: pay special attention to this
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The quote ''pay special attention to this'' does not state that Mages are beings of a different kind; the text
+      only asks the reader to note ''Mages'', not ''People''. ''Different beings'' is an inference. | Source check 2026-12-11
+      (run-arcanum12th-documents-1101): banchenko-magic-teaching-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-mages-work-consciously
+  claim_en: The school teaches that Mages strive to perfect the use of the tool they have, the ability to work 'consciously'.
+  claim_ru: Школа учит, что Маги стремятся совершенствовать использование имеющегося у них инструмента — способности работать
+    «осознанно».
+  type: teaching
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:8
+    quote: strive to perfect the use of the available tool at their disposal
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-magic-teaching-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-tuning-channels-taking-arcana
+  claim_en: The school teaches that the work is done by tuning consciousness to specific 'Channels of the Genius of the Planet
+    Earth' through settings described by the corresponding Tarot arcana; this is called 'Taking the Arcana'.
+  claim_ru: Школа учит, что работа выполняется настройкой сознания на определённые «Каналы Гения планеты Земля» через настройки,
+    описанные соответствующими арканами Таро; это называется «взять аркан».
+  type: teaching
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:14
+    quote: through the use of settings described by the corresponding
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: None - normative teaching. The record would be wrong only if the article did not say this.
+  falsifiable_by_ru: Нет - нормативное учение. Запись была бы неверна только если бы статья этого не говорила.
+  alternatives_en:
+  - The passage may be read as figurative description of meditative practice, not as a literal statement about bodies.
+  alternatives_ru:
+  - Отрывок можно читать как образное описание медитативной практики, а не как буквальное утверждение о телах.
+  assumptions_en:
+  - The author's Magic framework (Tree of Sephiroth, Tarot arcana as channels of the Genius of the Earth) is presupposed and
+    not argued in this fragment.
+  assumptions_ru:
+  - Рамка Магии автора (Древо Сефирот, арканы Таро как каналы Гения Земли) предполагается и в этом фрагменте не обосновывается.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-magic-teaching-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-genius-describes-tree
+  claim_en: The school teaches that the Genius of Planet Earth ('Gaia') describes the Tree of Life and its connection with magic,
+    religions and secret societies.
+  claim_ru: Школа учит, что «Гений» планеты Земля («Гея») описывает Древо жизни и его связь с магией, религиями и тайными обществами.
+  type: teaching
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:12
+    quote: and their connection with
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-magic-teaching-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-satori-practice-association
+  claim_en: The school teaches that such magical practices are usually associated with a state called 'Satori'.
+  claim_ru: Школа учит, что такие магические практики обычно связаны с состоянием, называемым «Сатори».
+  type: teaching
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: wiki-satori
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:14
+    quote: are usually associated with a state called
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Wrong attribution: the statement is the author''s own teaching; the Wikipedia entry on Satori does not say that
+      magical practices are associated with it. Source wiki-satori is a gloss link only.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-satori-etymology
+  claim_en: Satori is given as Japanese satori, Chinese wu, Sanskrit sambodhi, literally 'enlightenment', in Zen practice
+    an inner experience of understanding the true nature of a person through the state of 'one thought'.
+  claim_ru: '«Сатори» дано как яп. satori, кит. wu, санскр. sambodhi, буквально «просветление»: в практике дзэн внутренний
+    опыт постижения истинной природы человека через состояние «одной мысли».'
+  type: definition
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-satori
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:20
+    quote: literal translation
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-satori-is-exit-from-body
+  claim_en: The school teaches that the meditative state 'Satori' is associated with the exit of consciousness from the physical
+    body; the 'Mental Mage' is then considered apart from the body, such states are temporary, not permanent, and are called
+    'Magical work'.
+  claim_ru: Школа учит, что медитативное состояние «Сатори» связано с выходом сознания из физического тела; «Ментальный Маг»
+    тогда рассматривается отдельно от тела, такие состояния временны, не постоянны и называются «Магической работой».
+  type: teaching
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:22
+    quote: is associated with the exit of
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: None - normative teaching. The record would be wrong only if the article did not say this.
+  falsifiable_by_ru: Нет - нормативное учение. Запись была бы неверна только если бы статья этого не говорила.
+  alternatives_en:
+  - The passage may be read as figurative description of meditative practice, not as a literal statement about bodies.
+  alternatives_ru:
+  - Отрывок можно читать как образное описание медитативной практики, а не как буквальное утверждение о телах.
+  assumptions_en:
+  - The author's Magic framework (Tree of Sephiroth, Tarot arcana as channels of the Genius of the Earth) is presupposed and
+    not argued in this fragment.
+  assumptions_ru:
+  - Рамка Магии автора (Древо Сефирот, арканы Таро как каналы Гения Земли) предполагается и в этом фрагменте не обосновывается.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-magic-teaching-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-less-physical-body-with-development
+  claim_en: The school teaches that as the Mage develops he is less and less present in the physical body and works less through
+    it and increasingly through consciousness.
+  claim_ru: Школа учит, что по мере развития Маг всё меньше присутствует в физическом теле и всё меньше работает через него,
+    всё больше — через сознание.
+  type: teaching
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:30
+    quote: while they increasingly work through their
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: None - normative teaching. The record would be wrong only if the article did not say this.
+  falsifiable_by_ru: Нет - нормативное учение. Запись была бы неверна только если бы статья этого не говорила.
+  alternatives_en:
+  - The passage may be read as figurative description of meditative practice, not as a literal statement about bodies.
+  alternatives_ru:
+  - Отрывок можно читать как образное описание медитативной практики, а не как буквальное утверждение о телах.
+  assumptions_en:
+  - The author's Magic framework (Tree of Sephiroth, Tarot arcana as channels of the Genius of the Earth) is presupposed and
+    not argued in this fragment.
+  assumptions_ru:
+  - Рамка Магии автора (Древо Сефирот, арканы Таро как каналы Гения Земли) предполагается и в этом фрагменте не обосновывается.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-magic-teaching-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-lenin-painting-caption
+  claim_en: A caption describes the 1965 painting by Viktor Ivanov showing V.I. Lenin at the first All-Russian Saturday on
+    1 May 1920, and uses it as an example where work is still done with the physical body.
+  claim_ru: Подпись описывает картину Виктора Иванова 1965 года «В. И. Ленин на первом Всероссийском субботнике 1 мая 1920
+    года» и берёт её как пример работы, ещё выполняемой физическим телом.
+  type: observation
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lenin-painting-ivanov
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:34
+    quote: As you can see, the work is still being done with the physical body
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-lenin-mummy-illustration
+  claim_en: The school teaches, in a caption, that the mummified body of V.I. Lenin in the Mausoleum continues to work with
+    consciousness that remains attached to the body.
+  claim_ru: Школа учит, в подписи, что мумифицированное тело В. И. Ленина в Мавзолее продолжает работать сознанием, оставшимся
+    привязанным к телу.
+  type: teaching
+  polarity: positive
+  scope_en: Illustration in the author's voice; no data; concerns a deceased public figure.
+  scope_ru: Иллюстрация от лица автора; данных нет; речь об умершем публичном лице.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:42
+    quote: continues to work, but no longer with a physical body
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-level-4-2-healer-mages
+  claim_en: There is a conditional boundary in Magic between 'Healer Mages' (the 'Mage Caste', level 4.2, assembly point at
+    the Vishuddha chakra, blue frequency range) and 'Alchemist Mages' (level 4.3, assembly point at the Ajna chakra, also
+    called the blue frequency range).
+  claim_ru: В Магии есть условная граница между «Магами-целителями» («Каста Магов», уровень 4.2, точка сборки в области чакры
+    Вишуддха, синий диапазон частот) и «Магами-алхимиками» (уровень 4.3, точка сборки в области чакры Аджна, тоже назван синий
+    диапазон частот).
+  type: definition
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:38
+    quote: a kind of conditional boundary
+    relation: supports
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:38
+    quote: Alchemist Mages
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-magic-teaching-implicit — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-level-4-3-out-of-body
+  claim_en: The school teaches that at level 4.3 Mages spend more and more time outside the body in a meditative state; their
+    presence in the body becomes much shorter than outside it, and the magical work done in such a state is much stronger and
+    more effective.
+  claim_ru: Школа учит, что на уровне 4.3 Маги всё больше времени проводят вне тела в медитативном состоянии; пребывание в теле
+    становится намного короче пребывания вне его, а магическая работа в таком состоянии намного сильнее и эффективнее.
+  type: teaching
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:44
+    quote: much stronger and more effective
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: None - normative teaching. The record would be wrong only if the article did not say this.
+  falsifiable_by_ru: Нет - нормативное учение. Запись была бы неверна только если бы статья этого не говорила.
+  alternatives_en:
+  - The passage may be read as figurative description of meditative practice, not as a literal statement about bodies.
+  alternatives_ru:
+  - Отрывок можно читать как образное описание медитативной практики, а не как буквальное утверждение о телах.
+  assumptions_en:
+  - The author's Magic framework (Tree of Sephiroth, Tarot arcana as channels of the Genius of the Earth) is presupposed and
+    not argued in this fragment.
+  assumptions_ru:
+  - Рамка Магии автора (Древо Сефирот, арканы Таро как каналы Гения Земли) предполагается и в этом фрагменте не обосновывается.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-magic-teaching-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-samadhi-near-coma
+  claim_en: The school teaches that Mages ultimately reach a state called 'Samadhi', somewhat close to a comatose state.
+  claim_ru: Школа учит, что в конечном итоге Маги достигают состояния «Самадхи», некоего состояния, близкого к коме.
+  type: teaching
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: wiki-samadhi
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:44
+    quote: a state somewhat close to a comatose or coma state
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Wrong attribution: the statement is the author''s teaching about Mages reaching Samadhi; the Wikipedia entry is
+      only a gloss link and does not say this.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-samadhi-irreversible-anabiosis
+  claim_en: The school teaches that Samadhi is a state of irreversible anabiosis or conservation of the physical body; after
+    entering it the Mage cannot return to the physical body or resume any action with it.
+  claim_ru: Школа учит, что Самадхи — состояние необратимого анабиоза или консервации физического тела; войдя в него, Маг не
+    может вернуться в физическое тело и снова действовать им.
+  type: teaching
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:48
+    quote: irreversible anabiosis
+    relation: supports
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:48
+    quote: cannot return to the
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: None - normative teaching. The record would be wrong only if the article did not say this.
+  falsifiable_by_ru: Нет - нормативное учение. Запись была бы неверна только если бы статья этого не говорила.
+  alternatives_en:
+  - The passage may be read as figurative description of meditative practice, not as a literal statement about bodies.
+  alternatives_ru:
+  - Отрывок можно читать как образное описание медитативной практики, а не как буквальное утверждение о телах.
+  assumptions_en:
+  - The author's Magic framework (Tree of Sephiroth, Tarot arcana as channels of the Genius of the Earth) is presupposed and
+    not argued in this fragment.
+  assumptions_ru:
+  - Рамка Магии автора (Древо Сефирот, арканы Таро как каналы Гения Земли) предполагается и в этом фрагменте не обосновывается.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-magic-teaching-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-samadhi-9th-channel
+  claim_en: The school teaches that Samadhi states belong to the '9th System Channel' and are described by the 9th Great Arcanum
+    of Tarot and by the arcana higher in the structure of the Tree of Sephiroth.
+  claim_ru: Школа учит, что состояния самадхи относятся к «9-му системному каналу» и описываются 9-м Великим Арканом Таро и
+    арканами выше в структуре Древа Сефирот.
+  type: teaching
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:48
+    quote: and are described by the
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-magic-teaching-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-body-of-light-instead-of-body
+  claim_en: The school teaches that a Mage in Samadhi no longer needs an active physical body because he has a 'Body of light',
+    also called the 'Mental body'; the physical body becomes dried and stony (illustrated by a Buddhist monk in Thailand whose
+    body was exhumed without signs of decay).
+  claim_ru: Школа учит, что Магу в самадхи не нужно активное физическое тело, так как у него есть «Тело света», или «Ментальное
+    тело»; физическое тело высыхает и каменеет (пример — буддийский монах в Таиланде, тело которого эксгумировали без признаков
+    тления).
+  type: teaching
+  polarity: positive
+  scope_en: Teaching with a caption about a named monk; the case was not checked and is not recorded by name.
+  scope_ru: Учение с подписью о названном монахе; случай не проверялся, имя не записано.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:55
+    quote: Тело света
+    relation: supports
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:53
+    quote: Его тело было эксгумированно через два месяца
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Merged claim: it joins the author''s teaching (Body of light, dried stony body) with a separate photo caption
+      about a Thai monk exhumed without decay. | Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-magic-teaching-implicit
+      — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-body-of-light-via-dreaming
+  claim_en: The school teaches that the 'Body of light' can also be formed through dreaming, by mastering the 'Art of Dreaming'
+    (lucid dreams), not only through meditation.
+  claim_ru: Школа учит, что «Тело света» можно сформировать и через «сновиденье», овладев «Искусством сновиденья» (осознанные
+    сновидения), а не только через медитацию.
+  type: teaching
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:59
+    quote: так же возможно и через так называемое
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-magic-teaching-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-castaneda-double-quote
+  claim_en: 'The text quotes Don Juan in Castaneda''s ''Tales of Power'': the ''double'' is the mage himself, developed through
+    his dreams, and in the case of the character Genaro the double is indistinguishable from the original.'
+  claim_ru: 'Текст цитирует дона Хуана из «Сказок о силе» Кастанеды: дубль — это сам маг, развившийся через свои сновидения,
+    и у Хенаро дубль неотличим от оригинала.'
+  type: review-statement
+  polarity: positive
+  scope_en: A quotation of a literary work used as support; the book is a narrative, the text does not say it is data.
+  scope_ru: Цитата литературного произведения как опора; книга — повествование, текст не называет её данными.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: castaneda-tales-of-power
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:67
+    quote: Дубль—это сам маг, развившийся через свои
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-samadhi-body-as-energy-container
+  claim_en: According to the school's teaching, the physical body of a Mage in Samadhi works as a high-quality, highly structured
+    container for storing energy and is placed in permanent safe storage; in Tibet the so-called 'Golden statues' are said to
+    be such bodies covered in gold to preserve them for thousands of years.
+  claim_ru: Школа учит, что физическое тело Мага в самадхи служит высококачественным высокоструктурированным контейнером для
+    хранения энергии и помещается на постоянное безопасное хранение; в Тибете так называемые «Золотые статуи» названы такими
+    телами, покрытыми золотом для сохранности на тысячи лет.
+  type: teaching
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:85
+    quote: высококачественного и высокоструктурированного контейнера
+    relation: supports
+  - source: ntv-buddha-statue-mummy
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:87
+    quote: В статуе Будды нашли тысячелетнюю мумию
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-magic-teaching-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-samadhi-main-task-energy-source
+  claim_en: The school teaches that the main task of a Mage in Samadhi is to keep the body from losing its conserved state (it
+    is often de-conserved by careless people or scientists); he draws energy directly from the 'external energy flows of the
+    Genius of Gaia' and near-Earth space with his mental body, which then densifies and can be used instead of the physical
+    body.
+  claim_ru: Школа учит, что главная задача Мага в самадхи — не дать телу потерять состояние консервации (его часто расконсервируют
+    неосторожные люди или учёные); энергию он берёт напрямую из «внешних энергетических потоков Гения Геи» и околоземного пространства
+    ментальным телом, которое уплотняется и заменяет физическое.
+  type: teaching
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:90
+    quote: не допустив его расконсервации
+    relation: supports
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:90
+    quote: Внешних энергетических потоков Гения Геи
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-magic-teaching-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-wrong-deconservation-limbo-rebirth
+  claim_en: The school teaches that if the Mage's body in Samadhi is de-conserved wrongly, he dies; his mental body and consciousness
+    go to 'Limbo' (Sephira Hod), he is born anew in another body on the planet and must pass the whole path again.
+  claim_ru: Школа учит, что если тело Мага в самадхи расконсервировано неправильно, он умирает; его ментальное тело и сознание
+    уходят в «Лимб» (сефира Ход), и он рождается заново в другом теле на планете и проходит весь путь заново.
+  type: teaching
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:94
+    quote: уйдут в
+    relation: supports
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:94
+    quote: Сефира Ход
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: None - normative teaching. The record would be wrong only if the article did not say this.
+  falsifiable_by_ru: Нет - нормативное учение. Запись была бы неверна только если бы статья этого не говорила.
+  alternatives_en:
+  - The passage may be read as figurative description of meditative practice, not as a literal statement about bodies.
+  alternatives_ru:
+  - Отрывок можно читать как образное описание медитативной практики, а не как буквальное утверждение о телах.
+  assumptions_en:
+  - The author's Magic framework (Tree of Sephiroth, Tarot arcana as channels of the Genius of the Earth) is presupposed and
+    not argued in this fragment.
+  assumptions_ru:
+  - Рамка Магии автора (Древо Сефирот, арканы Таро как каналы Гения Земли) предполагается и в этом фрагменте не обосновывается.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-magic-teaching-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-samadhi-thousands-of-years-magonia
+  claim_en: The school teaches that a Mage in Samadhi should stay in it for thousands of years to accumulate enough energy in
+    consciousness for the transition to 'Magonia'.
+  claim_ru: Школа учит, что Магу в самадхи важно оставаться в этом состоянии тысячи лет, чтобы накопить в сознании энергию,
+    достаточную для перехода в «Магонию».
+  type: teaching
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:100
+    quote: достаточную для осуществления перехода в
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: None - normative teaching. The record would be wrong only if the article did not say this.
+  falsifiable_by_ru: Нет - нормативное учение. Запись была бы неверна только если бы статья этого не говорила.
+  alternatives_en:
+  - The passage may be read as figurative description of meditative practice, not as a literal statement about bodies.
+  alternatives_ru:
+  - Отрывок можно читать как образное описание медитативной практики, а не как буквальное утверждение о телах.
+  assumptions_en:
+  - The author's Magic framework (Tree of Sephiroth, Tarot arcana as channels of the Genius of the Earth) is presupposed and
+    not argued in this fragment.
+  assumptions_ru:
+  - Рамка Магии автора (Древо Сефирот, арканы Таро как каналы Гения Земли) предполагается и в этом фрагменте не обосновывается.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-magic-teaching-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-itigelov-case-in-scientific-literature
+  claim_en: The text says the case of Lama Itigelov is well known and described in the scientific literature (a body found
+    without signs of decay, and many such bodies), but that such finds are dangerous for the Mages themselves because disturbing
+    the body's integrity sends the Mage to Limbo.
+  claim_ru: 'Текст говорит, что случай ламы Итигелова хорошо известен и описан в научной литературе (тело найдено без признаков
+    тления, таких тел найдено много), но такие находки опасны для самих Магов: нарушение целостности тела отправляет Мага
+    в Лимб.'
+  type: observation
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: itigelov-sources
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:106
+    quote: хорошо известен и описан
+    relation: supports
+  - source: banchenko-magic-teaching-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:106
+    quote: опасны они не для нашедших их учёных
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Merged claim: it joins a statement about what the scientific literature describes (retelling) with the author''s
+      teaching that such finds send the Mage to Limbo. | Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-magic-teaching-implicit
+      — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-gaia-publications-elsewhere
+  claim_en: The text says that the mechanisms and structure of Gaia, and scientific publications in peer-reviewed journals
+    on the topic, can be found in other fragments of the course; no journal is named here.
+  claim_ru: Текст говорит, что механизмы и структуру Геи, а также научные публикации в рецензируемых журналах по теме можно
+    найти в других фрагментах курса; ни один журнал здесь не назван.
+  type: review-statement
+  polarity: positive
+  scope_en: The article claims peer-reviewed support exists elsewhere; none is named.
+  scope_ru: Статья заявляет о рецензируемой опоре в других местах; ни одной не названо.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-peer-reviewed-gaia-implicit
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:106
+    quote: научными публикациями в рецензируемых журналах
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-memory-transfer-article
+  claim_en: The text points to one of the author's articles for mechanisms of memory transfer and consciousness transfer from
+    a dying object to a nascent one, with scientific publications.
+  claim_ru: Текст отсылает к одной из статей автора о механизмах переноса памяти и сознания от умирающего объекта к зарождающемуся,
+    с научными публикациями.
+  type: review-statement
+  polarity: positive
+  scope_en: The article names or leans on a source; the source was not opened.
+  scope_ru: Статья называет источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-mummy-seductress
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:106
+    quote: c использованием научных публикаций можно прочитать
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-seven-courses-second-market
+  claim_en: Those who complete all seven basic courses (Basics of extrasensory perception, Artifacts full course, Art of Dreaming,
+    Tarot as a science, History of Magic, Making and using potions, Magical technologies and machines) and pass all exams
+    gradually get a chance of access to the second level of the 'Market of Magic' institute, the 'Second Market of Magic'.
+  claim_ru: Прошедшие все семь базовых курсов («Основы экстрасенсорного восприятия», «Артефакты полный курс», «Искусство сновиденья»,
+    «Таро как наука», «История Магии», «Изготовление и использование зелий», «Магические технологии и Машины») и сдавшие все
+    экзамены постепенно получают шанс доступа ко второму уровню института «Рынка Магии» — «Второму рынку Магии».
+  type: observation
+  polarity: positive
+  scope_en: A statement about ASRP school courses and a closed market; not checked against course records.
+  scope_ru: Утверждение о курсах школы ASRP и закрытом рынке; со списками курсов не сверялось.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: artifacts-course
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:116
+    quote: Второму уровню института
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314
+- id: f-magi-society-en-ru-differ
+  claim_en: The English text ends at line 48 with a system message instead of the rest of the lecture, while the Russian text
+    continues (Body of light, Castaneda, golden statues, Limbo, Itigelov, course list); the EN file is incomplete.
+  claim_ru: Английский текст обрывается на строке 48 служебным сообщением вместо остатка лекции, а русский продолжается (Тело
+    света, Кастанеда, золотые статуи, Лимб, Итигелов, список курсов); EN-файл неполон.
+  type: observation
+  polarity: negative
+  scope_en: A defect of the English export; the Russian text was used for the statements after line 48.
+  scope_ru: Дефект английской выгрузки; утверждения после строки 48 взяты из русского текста.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:50
+    quote: The content provided does not match the required format.
+    relation: supports
+  - source: self
+    locator: documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:85
+    quote: Золотые статуи
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314

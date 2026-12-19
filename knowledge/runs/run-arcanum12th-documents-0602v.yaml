@@ -1,0 +1,39 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0602v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment
+  sha256: null
+outputs:
+- path: knowledge/findings/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml
+  sha256: null
+counts:
+  findings_checked: 35
+  passed: 33
+  failed: 2
+  promoted_core: 11
+  sources_added: 1
+  links_removed: 0
+documents:
+- path: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment
+  findings_checked: 35
+  passed: 33
+  failed: 2
+  failed_ids:
+  - f-amulets-gaia-confirm-year-2017-vs-2018
+  - f-amulets-gaia-2-caption-is-a-question
+  promoted_core: 11
+  sources_added: 1
+  links_removed: 0
+  notes_en: 'Two writer-made internal-inconsistency findings failed: the quotes do not contradict each other and the claims
+    merged unquoted facts. 15 statements recorded as own-text but resting on a recorded tradition, implicit source or own
+    publication became study-text. One source misattribution fixed (artifact definition now points to a new Wikipedia Artifact
+    source; the ether claim points to the author''s 6th-channel article). Two research links kept as same_topic (one downgraded
+    from qualifies). Course price in gold is a public offer (money, route to owner if needed). The corner checker''s JSON
+    schema rejects voice and the types internal-inconsistency and epistemic-stance, which the brief requires; not changed.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

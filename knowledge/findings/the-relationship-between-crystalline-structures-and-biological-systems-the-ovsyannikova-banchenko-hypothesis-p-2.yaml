@@ -1,0 +1,1252 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-ovs-p2-crystal-as-geometric-structure
+  claim_en: 'The article proposes: a crystal is treated not only as a substance but as a geometrically and topologically defined
+    structure with stable resonant and scalable properties that act at several levels of interaction with environment and biology.'
+  claim_ru: 'Статья предлагает: кристалл рассматривается не только как вещество, но как геометрически и топологически заданная
+    структура с устойчивыми резонансными и масштабируемыми свойствами, проявляющимися на разных уровнях взаимодействия со средой
+    и биологией.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:3
+    quote: a crystal is regarded not merely as a substance, but as a geometrically and topologically defined structure possessing
+      stable resonant and scalable properties
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: Crystals and non-crystalline objects of equal composition and mass show no difference in field, stress
+    or oscillation distribution attributable to geometry and topology.
+  falsifiable_by_ru: У кристаллов и некристаллических объектов равных состава и массы нет различий в распределении поля, напряжений
+    или колебаний, связанных с геометрией и топологией.
+  alternatives_en:
+  - The crystal acts only as a substance (composition, piezoelectric or thermal properties).
+  alternatives_ru:
+  - Кристалл действует лишь как вещество (состав, пьезоэлектрические или тепловые свойства).
+  assumptions_en:
+  - '"Stable resonant and scalable properties" are defined and measurable.'
+  assumptions_ru:
+  - «Устойчивые резонансные и масштабируемые свойства» определены и измеримы.
+- id: f-ovs-p2-form-has-functional-role
+  claim_en: The article says physics, materials science and complex-systems theory show that an object's form can play an
+    independent functional role, shaping fields, stress, flows and oscillation regimes; no work is cited.
+  claim_ru: Статья говорит, что физика, материаловедение и теория сложных систем показывают самостоятельную функциональную
+    роль формы объекта (поля, напряжения, потоки, колебательные режимы); работы не цитируются.
+  type: review-statement
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: shape-effect-literature
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:5
+    quote: the form of an object can play an independent functional role by shaping field configurations, stress distributions,
+      flows, and oscillatory regimes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): shape-effect-literature — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p2-shape-effect-definition
+  claim_en: 'Definition: the ''shape effect'' is a class of phenomena where geometric structures (pyramids, cones, honeycombs,
+    fractal and periodic surfaces) create stable zones of redistribution of physical parameters in space.'
+  claim_ru: 'Определение: «эффект формы» — класс явлений, при которых геометрические структуры (пирамиды, конусы, соты, фрактальные
+    и периодические поверхности) создают в пространстве устойчивые зоны перераспределения физических параметров.'
+  type: definition
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: shape-effect-literature
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:5
+    quote: geometric structures—such as pyramids, cones, honeycomb patterns, fractal and periodic surfaces—generate stable
+      zones of redistribution of physical parameters within space
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): shape-effect-literature — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: The record is wrong if the article does not define the shape effect this way; as a physical claim, shaped
+    objects show no stable zones of redistribution of physical parameters when measured.
+  falsifiable_by_ru: Запись неверна, если статья так не определяет эффект формы; как физическое утверждение — формы объектов
+    не дают устойчивых зон перераспределения физических параметров при измерении.
+  alternatives_en:
+  - Reported shape effects are artefacts or expectation.
+  alternatives_ru:
+  - Сообщаемые эффекты формы — артефакты или ожидание.
+  assumptions_en:
+  - The zones can be measured with defined instruments.
+  assumptions_ru:
+  - Зоны можно измерить заданными приборами.
+- id: f-ovs-p2-shape-effect-reaches-biology
+  claim_en: These zones are said to be able to influence material properties, chemical reaction dynamics and biological states
+    through the topology of interaction with fields, not by active emission; the article separates this from perception-based
+    cognitive or social effects of form.
+  claim_ru: Эти зоны, по статье, могут влиять на свойства материалов, динамику реакций и состояние биосистем через топологию
+    взаимодействия с полями, а не активным излучением; статья отделяет это от когнитивных и социальных эффектов восприятия
+    формы.
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: shape-effect-literature
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:5
+    quote: These zones may influence material properties, the dynamics of chemical reactions, and the states of biological
+      systems not through active emission
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): shape-effect-literature — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p2-lattice-amplifies-shape-effect
+  claim_en: The crystal lattice, by strict symmetry and periodicity, is said to strengthen the shape effect by giving a stable
+    architecture for interaction with electromagnetic, acoustic and possibly spin-related processes.
+  claim_ru: Кристаллическая решётка своей симметрией и периодичностью, по статье, усиливает эффект формы, задавая устойчивую
+    архитектуру взаимодействия с электромагнитными, акустическими и, возможно, спиновыми процессами.
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:7
+    quote: The crystalline lattice, characterized by strict symmetry and periodicity, enhances the manifestation of the shape
+      effect
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p2-crystal-stores-regime-not-emits
+  claim_en: A crystal is proposed to be a form that 'stores' and maintains an interaction regime, not a source of external
+    influence.
+  claim_ru: Кристалл предлагается понимать как форму, которая «запоминает» и поддерживает режим взаимодействия, а не как источник
+    внешнего воздействия.
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:7
+    quote: a crystal may be understood as a form that “stores” and maintains a particular interaction regime, rather than
+      as a source of external influence
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: No measurable interaction regime persists in or around a crystal beyond what its ordinary physical properties
+    give; a crystal-free control shows the same regime.
+  falsifiable_by_ru: Ни один измеримый режим взаимодействия не сохраняется в кристалле или вокруг него сверх обычных физических
+    свойств; контроль без кристалла показывает тот же режим.
+  alternatives_en:
+  - The crystal is an inert object; any "regime" is in the observer or the environment.
+  alternatives_ru:
+  - Кристалл — инертный объект; любой «режим» находится в наблюдателе или среде.
+  assumptions_en:
+  - '"Storing an interaction regime" has an operational meaning.'
+  assumptions_ru:
+  - У «хранения режима взаимодействия» есть операциональный смысл.
+- id: f-ovs-p2-link-to-topological-physics
+  claim_en: The article says its view lets empirical observations of form influencing system states be linked to contemporary
+    topological physics and nonlinear dynamics; the observations and models are not named.
+  claim_ru: Статья говорит, что её взгляд позволяет связать эмпирические наблюдения влияния формы на состояние систем с современной
+    топологической физикой и нелинейной динамикой; наблюдения и модели не названы.
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: topological-nonlinear-physics
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:7
+    quote: This perspective allows empirical observations concerning the influence of form and structure on system states
+      to be linked with contemporary models in topological physics and nonlinear dynamics.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p2-fractals-ubiquitous-in-biology
+  claim_en: 'Fractal structures (self-similar, scalable) are said to be ubiquitous in biology: vessel and bronchial branching,
+    neural networks, temporal physiological rhythms; no work is cited.'
+  claim_ru: 'Фрактальные структуры (самоподобные, масштабируемые), по статье, повсеместны в биологии: ветвление сосудов и
+    бронхов, нейронные сети, временные ритмы физиологии; работы не цитируются.'
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: fractal-physiology
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:9
+    quote: Fractal structures, defined by self-similarity and scalability, are ubiquitous in biology—from the branching of
+      blood vessels and bronchial trees to neural networks and the temporal rhythms of physiological processes.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p2-fractal-geometry-efficient-transfer
+  claim_en: Fractal geometry is said to allow efficient transfer of matter, energy and information across hierarchical levels
+    without central control.
+  claim_ru: Фрактальная геометрия, по статье, обеспечивает эффективную передачу вещества, энергии и информации между уровнями
+    иерархии без центрального управления.
+  type: mechanism
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: fractal-physiology
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:9
+    quote: Fractal geometry enables efficient transfer of matter, energy, and information across hierarchical levels without
+      the need for centralized control.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p2-distance-interaction-non-mystical
+  claim_en: 'The article reads ''distance interaction'' as non-mystical: connectivity of elements through a self-similar architecture,
+    so that local changes scale and integrate at organism level.'
+  claim_ru: 'Статья понимает «дистанционное взаимодействие» немистически: как связанность элементов через самоподобную архитектуру,
+    где локальные изменения масштабируются и интегрируются на уровне организма.'
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: fractal-physiology
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:9
+    quote: “distance interaction” does not imply a mystical transfer, but rather reflects the connectivity of system elements
+      through a self-similar architecture
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p2-complex-crystals-resonate-with-biology
+  claim_en: 'The article hypothesises: crystals, especially those grown to complex morphology, may be fractally and topologically
+    active elements able to enter resonance with the self-similar structures of biological systems.'
+  claim_ru: 'Статья выдвигает гипотезу: кристаллы, особенно выращенные до сложной морфологии, могут быть фрактально и топологически
+    активными элементами, способными входить в резонанс с самоподобными структурами биосистем.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:11
+    quote: Crystals, particularly those grown under conditions that generate complex morphology, may therefore be regarded
+      as fractally and topologically active elements capable of entering into resonance with the self-similar structures of
+      biological systems.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: A blinded comparison of complex-morphology crystals with shape-matched non-crystalline or amorphous objects
+    shows no difference in any measured state of the organism.
+  falsifiable_by_ru: Слепое сравнение кристаллов сложной морфологии с объектами той же формы, но без кристаллической структуры,
+    не показывает различий ни по одному измеренному состоянию организма.
+  alternatives_en:
+  - Expectation and placebo effects explain any reported change.
+  - Ordinary heat, vibration or mechanical contact, not resonance with self-similar structures.
+  alternatives_ru:
+  - Любое сообщаемое изменение объясняется ожиданием и плацебо.
+  - Обычное тепло, вибрация или механический контакт, а не резонанс с самоподобными структурами.
+  assumptions_en:
+  - '"Resonance" and "state alignment" can be measured with an operational criterion.'
+  - Complex morphology can be defined and reproduced.
+  assumptions_ru:
+  - «Резонанс» и «согласование состояний» можно измерить по операциональному критерию.
+  - Сложную морфологию можно определить и воспроизвести.
+- id: f-ovs-p2-crystal-mediator-not-agent
+  claim_en: The interaction is said to appear as state alignment (changed sensitivity, stability or dynamics of the organism-environment
+    system), not as direct causal influence; the crystal is a structural mediator, not an agent.
+  claim_ru: Взаимодействие, по статье, проявляется как согласование состояний (меняются чувствительность, устойчивость, динамика
+    системы «организм — среда»), а не как прямое причинное воздействие; кристалл — структурный посредник, не агент.
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:11
+    quote: the crystal functions not as an agent, but as a structural mediator embedded within a broader continuum of interactions
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: No change in sensitivity, stability or dynamics of the organism-environment system is found when a crystal
+    is present compared with an absent or sham crystal.
+  falsifiable_by_ru: Изменений чувствительности, устойчивости или динамики системы «организм — среда» нет при наличии кристалла
+    по сравнению с отсутствующим или имитацией.
+  alternatives_en:
+  - Any observed alignment is produced by expectation, context or the subject alone.
+  alternatives_ru:
+  - Любое наблюдаемое согласование создаёт ожидание, контекст или сам субъект.
+  assumptions_en:
+  - '"State alignment" can be measured without circularity.'
+  assumptions_ru:
+  - «Согласование состояний» можно измерить без круговой аргументации.
+- id: f-ovs-p2-spin-morphogenetic-processes-debated
+  claim_en: The article proposes, within 'certain theoretical frameworks', that form and structure may influence spin states,
+    surface effects and collective excitations and so add layers of connectivity; it calls these mechanisms debated.
+  claim_ru: Статья предполагает в «ряде подходов», что форма и структура могут влиять на спиновые состояния, поверхностные
+    эффекты и коллективные возбуждения, создавая дополнительные уровни связности; механизмы названы дискуссионными.
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: spin-collective-excitations
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:13
+    quote: it is proposed that form and structure may influence the distribution of spin states, surface effects, and collective
+      excitations
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): spin-collective-excitations — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p2-spin-no-direct-confirmation-in-biology
+  claim_en: 'Self-limit: direct experimental confirmation of the spin and morphogenetic mechanisms in biological contexts
+    is limited.'
+  claim_ru: 'Самоограничение: прямое экспериментальное подтверждение спиновых и морфогенетических механизмов в биологии ограничено.'
+  type: review-statement
+  polarity: negative
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: spin-collective-excitations
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:13
+    quote: direct experimental confirmation of such mechanisms in biological contexts remains limited
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): spin-collective-excitations — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: A direct biological experiment confirming the spin or morphogenetic mechanism would show this stated
+    limit outdated.
+  falsifiable_by_ru: Прямой биологический эксперимент, подтверждающий спиновый или морфогенетический механизм, сделает указанное
+    ограничение устаревшим.
+  alternatives_en:
+  - The mechanisms are not merely unconfirmed but implausible.
+  alternatives_ru:
+  - Механизмы не просто не подтверждены, а неправдоподобны.
+  assumptions_en:
+  - The article states the state of the evidence accurately.
+  assumptions_ru:
+  - Статья точно описывает состояние доказательств.
+- id: f-ovs-p2-significance-geometry-not-chemistry
+  claim_en: Crystals matter by geometry, structural order and ability to join fractal, nonlinear processes rather than by
+    chemical composition.
+  claim_ru: Значение кристаллов определяется геометрией, структурной упорядоченностью и способностью участвовать в фрактальных
+    нелинейных процессах, а не химическим составом.
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:15
+    quote: Their significance is determined not so much by chemical composition as by geometry, structural order, and the
+      capacity to participate in fractally organized and nonlinear processes.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p2-morphogenetic-fields-concept
+  claim_en: 'The article invokes the ''hypothetical concept of morphogenetic fields'': distributed informational structures
+    that help coordinate morphogenesis and functional organisation beyond chemical or neural mechanisms. No author or work
+    is named.'
+  claim_ru: 'Статья привлекает «гипотетическую концепцию морфогенетических полей»: распределённые информационные структуры,
+    участвующие в координации морфогенеза и функциональной организации сверх химических и нервных механизмов. Автор и работа
+    не названы.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: morphogenetic-fields
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:17
+    quote: the hypothetical concept of morphogenetic fields, which posits the existence of distributed informational structures
+      capable of participating in the coordination of morphogenesis and functional organization of living systems beyond purely
+      chemical or neural mechanisms
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): morphogenetic-fields — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: Morphogenesis and functional organisation are fully accounted for by chemical and neural mechanisms,
+    with no distributed informational field detectable.
+  falsifiable_by_ru: Морфогенез и функциональная организация полностью объясняются химическими и нервными механизмами, распределённое
+    информационное поле не обнаруживается.
+  alternatives_en:
+  - Known gene-regulatory and biochemical signalling explain coordination of morphogenesis.
+  alternatives_ru:
+  - Известная генная регуляция и биохимическая сигнализация объясняют координацию морфогенеза.
+  assumptions_en:
+  - Such fields are physical and detectable, not only a metaphor.
+  assumptions_ru:
+  - Такие поля физичны и обнаружимы, а не только метафора.
+- id: f-ovs-p2-distant-interaction-via-coherent-em-and-water
+  claim_en: Within the morphogenetic-field concept the article allows distant intercellular and intersystem interaction through
+    weak structured fields, including coherent electromagnetic emission and nonequilibrium water structures as carriers of
+    information.
+  claim_ru: В рамках концепции морфогенетических полей статья допускает дистанционное межклеточное и межсистемное взаимодействие
+    через слабые структурированные поля, включая когерентные электромагнитные излучения и неравновесные водные структуры как
+    носители информации.
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: coherent-em-and-water
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:17
+    quote: distant intercellular and intersystem interactions mediated by weak yet structured field processes, including coherent
+      electromagnetic emissions and nonequilibrium water structures
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): coherent-em-and-water — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: Shielded, controlled preparations show no distant intercellular effect through coherent electromagnetic
+    emission or nonequilibrium water structure.
+  falsifiable_by_ru: Экранированные контролируемые препараты не показывают дистантного межклеточного эффекта через когерентное
+    электромагнитное излучение или неравновесную структуру воды.
+  alternatives_en:
+  - Chemical diffusion, contamination or experimenter bias explain reported distant effects.
+  alternatives_ru:
+  - Химическая диффузия, загрязнение или предубеждение экспериментатора объясняют сообщаемые дистантные эффекты.
+  assumptions_en:
+  - Coherent emission and nonequilibrium water structures exist at biologically relevant strength.
+  assumptions_ru:
+  - Когерентное излучение и неравновесные структуры воды существуют на биологически значимом уровне.
+- id: f-ovs-p2-approaches-debated-need-validation
+  claim_en: 'Self-limit: the article admits that these approaches are debated and need further experimental validation.'
+  claim_ru: 'Самоограничение: статья признаёт, что эти подходы дискуссионны и требуют дальнейшей экспериментальной проверки.'
+  type: review-statement
+  polarity: negative
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:19
+    quote: Although these approaches remain the subject of ongoing scientific debate and require further experimental validation
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: Controlled experiments validating the field and morphogenetic approaches would show this self-limit outdated.
+  falsifiable_by_ru: Контролируемые эксперименты, подтверждающие полевые и морфогенетические подходы, сделают это самоограничение
+    устаревшим.
+  alternatives_en:
+  - The approaches are rejected rather than debated in the field.
+  alternatives_ru:
+  - Подходы в науке отвергнуты, а не дискутируются.
+  assumptions_en:
+  - The article states the debate accurately.
+  assumptions_ru:
+  - Статья точно описывает дискуссию.
+- id: f-ovs-p2-crystals-not-active-sources
+  claim_en: Crystalline forms are again said to be not active sources but geometrically defined elements interacting with
+    morphogenetic and coherent processes and affecting the conditions of state alignment.
+  claim_ru: Кристаллические формы снова названы не активными источниками, а геометрически определёнными элементами, взаимодействующими
+    с морфогенетическими и когерентными процессами и влияющими на условия согласования состояний.
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:19
+    quote: crystalline forms may function not as active sources of influence, but as geometrically and topologically defined
+      elements capable of interacting with morphogenetic and coherent processes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p2-unified-model-extends-biophysics
+  claim_en: The integration of crystals, fractal organisation, resonance and morphogenetic fields is offered as one unified
+    model that extends, not replaces, existing biophysical models and supports further study of weak processes.
+  claim_ru: Объединение кристаллов, фрактальной организации, резонанса и морфогенетических полей предлагается как единая модель,
+    расширяющая, а не заменяющая существующие биофизические модели.
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:21
+    quote: This approach does not replace existing biophysical models, but extends them
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p2-resonance-definition
+  claim_en: 'Definition: resonance here is contextual alignment of phases, rhythms and sensitivity in nonlinear, critical
+    regimes, not coincidence of fixed frequencies. No measurable criterion is given.'
+  claim_ru: 'Определение: резонанс здесь — контекстуальное согласование фаз, ритмов и чувствительности в нелинейных критических
+    режимах, а не совпадение фиксированных частот. Измеримого критерия не дано.'
+  type: definition
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:23
+    quote: Resonance is not defined here as the coincidence of fixed frequencies, but as contextual alignment of phases, rhythms,
+      and system sensitivity arising in nonlinear and critical operational regimes.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: The record is wrong if the article defines resonance differently; as a scientific definition it is untestable
+    until an operational criterion is given.
+  falsifiable_by_ru: Запись неверна, если статья определяет резонанс иначе; как научное определение оно непроверяемо, пока
+    нет операционального критерия.
+  alternatives_en:
+  - Standard definition of resonance as coincidence of frequencies.
+  alternatives_ru:
+  - Стандартное определение резонанса как совпадения частот.
+  assumptions_en:
+  - Contextual alignment of phases and sensitivity can be measured.
+  assumptions_ru:
+  - Контекстное согласование фаз и чувствительности можно измерить.
+- id: f-ovs-p2-organism-hierarchy-of-oscillators
+  claim_en: The organism is regarded as a hierarchy of interconnected oscillatory processes able to phase-synchronise without
+    rigid transfer of energy or information.
+  claim_ru: Организм рассматривается как иерархия связанных колебательных процессов, способных к фазовой синхронизации без
+    жёсткой передачи энергии или информации.
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:23
+    quote: The living organism is regarded as a hierarchy of interconnected oscillatory processes capable of phase synchronization
+      without rigid transfer of energy or information.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p2-crystals-raise-likelihood-of-states
+  claim_en: Crystalline and fractal structures are said to modify interaction conditions in the organism-environment system,
+    raising the stability or likelihood of specific states.
+  claim_ru: Кристаллические и фрактальные структуры, по статье, изменяют условия взаимодействия в системе «организм — среда»,
+    повышая устойчивость или вероятность определённых состояний.
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:23
+    quote: increasing the stability or likelihood of specific states
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p2-alignment-depends-on-subject-preparation
+  claim_en: State alignment is said to be individual and to depend on the subject's level of internal organisation and preparation,
+    which carries Part I's preparation hypothesis into the crystal claim; it also makes a null result explainable by unprepared
+    subjects.
+  claim_ru: Согласование, по статье, индивидуально и зависит от уровня внутренней организации и подготовки субъекта; так гипотеза
+    подготовки из части I переносится на кристаллы и делает нулевой результат объяснимым неподготовленностью.
+  type: hypothesis
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: ovs-part1
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:23
+    quote: exhibits an individual character dependent on the level of internal organization and preparation of the subject
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote states only that alignment is individual and depends on the subject's preparation. The claim adds, beyond
+      the cited line, that this carries Part I's preparation hypothesis into the crystal claim and makes a null result explainable
+      by unprepared subjects; neither is stated in Part II. Inferred and merged.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-ovs-p2-resonance-integrates-not-linear
+  claim_en: Resonance is presented as the mechanism integrating form, field and biology into one dynamic system, not a linear
+    external influence.
+  claim_ru: Резонанс представлен как механизм интеграции формы, поля и биологии в единую динамическую систему, а не как линейное
+    внешнее воздействие.
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, no citation.
+  scope_ru: Сказано от лица статьи; без данных и без ссылок.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md:23
+    quote: Resonance is thus considered a mechanism of integration of form, field, and biology into a unified dynamic system
+      rather than a linear external influence.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0618v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0101
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []

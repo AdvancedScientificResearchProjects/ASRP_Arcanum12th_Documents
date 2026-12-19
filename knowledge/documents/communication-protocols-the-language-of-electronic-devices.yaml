@@ -1,0 +1,58 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-communication-protocols-the-language-of-electronic-devices
+  path: documents/communication-protocols-the-language-of-electronic-devices
+  title_en: 'Communication Protocols: The Language of Electronic Devices'
+  title_ru: 'Протоколы связи: язык электронных устройств'
+  genre: explainer
+  topic: ai-and-software
+  author_en: null
+  series: null
+  thesis_en: Communication protocols are the languages in which electronic devices understand each other; devices can exchange
+    data effectively only if they share a protocol, and serial communication reduces the number of input/output lines.
+  thesis_ru: Протоколы связи — языки, на которых электронные устройства понимают друг друга; обмен данными эффективен только
+    при общем протоколе, а последовательная связь уменьшает число линий ввода-вывода.
+  rests_on:
+  - finding: f-comm-proto-protocols-are-languages
+    relation: supports
+  - finding: f-comm-proto-same-protocol-required
+    relation: supports
+  - finding: f-comm-proto-serial-fewer-io-lines
+    relation: supports
+  - finding: f-comm-proto-understanding-fundamental
+    relation: supports
+  source_base_en: An introductory lesson that attributes every technical statement to one unnamed source marked [1] and 'according
+    to the source'; no reference list, title, author or link exists in the text, so the source is unresolved. Analogies and
+    consequences are the author's own elaboration. The lesson exists only in Russian (content.ru.md); the English file is
+    absent. No numbers, standards documents or datasheets are named.
+  source_base_ru: Вводный урок, где каждое техническое утверждение приписано одному неназванному источнику с пометкой [1]
+    и «согласно источнику»; списка литературы, названия, автора и ссылки в тексте нет, поэтому источник не установлен. Аналогии
+    и следствия — собственные пояснения автора. Урок существует только на русском (content.ru.md); английского файла нет.
+    Цифр, стандартов и даташитов не названо.
+  links_internal:
+  - document: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics
+    relation: expands
+    note_en: Covers one of the serial protocols named here (I2C, also written ITC in that article) in detail.
+    note_ru: Подробно разбирает один из названных здесь последовательных протоколов (I2C, в той статье также записан как ITC).
+    evidence: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:1
+  links_research: []
+  links_other_hubs: []
+  shielding_en: null
+  shielding_ru: null
+  open_questions_en:
+  - What is source [1]? No reference list is given.
+  - '''One bit per clock pulse'' describes clocked serial links; UART is asynchronous and has no clock line: does the source
+    mean that, or is the statement simplified?'
+  - Is a content.en.md planned (metadata lists en but the file is absent)?
+  open_questions_ru:
+  - Что такое источник [1]? Списка литературы нет.
+  - '«Один бит за такт» описывает синхронные последовательные линии; UART асинхронен и тактовой линии не имеет: имеет ли источник
+    в виду именно это или утверждение упрощено?'
+  - Планируется ли content.en.md (в метаданных указан en, но файла нет)?
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301

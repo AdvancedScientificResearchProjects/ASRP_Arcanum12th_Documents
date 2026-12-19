@@ -1,0 +1,2971 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-magtech-series-aim
+  claim_en: The article opens a series on certain 'Magical technologies' that ordinary people were previously not meant to
+    know about, removing their mystical aura and describing mechanisms readers can understand.
+  claim_ru: Статья открывает серию о некоторых «магических технологиях», которые обычным людям раньше знать было не положено;
+    автор обещает убрать с них мистический ореол и описать понятные читателю механизмы.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article in its own words; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи своими словами; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:3
+    quote: я начинаю серию статей, в которых буду рассказывать о некоторых Магических технологиях
+    relation: supports
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:3
+    quote: технологиях, которые знать обычным людям раньше было не положено
+    relation: supports
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:3
+    quote: Описывая механизмы доступные для понимания многими читателями
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-promise-scientist-videos
+  claim_en: The author promises to include scientific videos of valuable programmes with real scientists talking about real
+    technologies, alternating scientific material with an equal amount of artistic material.
+  claim_ru: Автор обещает приводить научные видео ценных передач с участием реальных учёных о реальных технологиях и чередовать
+    научный материал с таким же количеством художественного.
+  type: method
+  polarity: positive
+  scope_en: Statement of the article in its own words; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи своими словами; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:3
+    quote: я буду приводить научные видео, действительно ценных передач, с участием реальных ученых
+    relation: supports
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:3
+    quote: таким же количеством художественного материала
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-two-hemispheres
+  claim_en: The author says he writes the article for both hemispheres of the reader's brain, for the conscious and the subconscious
+    mind, so as not to overload the reader.
+  claim_ru: Автор говорит, что пишет статью для обоих полушарий мозга читателя, то есть для сознания и подсознания, чтобы
+    не перегружать его.
+  type: method
+  polarity: positive
+  scope_en: Statement of the article in its own words; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи своими словами; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:3
+    quote: Данную статью я буду писать для обоих полушарий Вашего головного мозга
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-ancient-civilizations-premise
+  claim_en: The author says that as a boy he knew nothing about the 'super-advanced civilizations of the past' and their technologies;
+    the text treats their existence as given.
+  claim_ru: Автор говорит, что мальчиком ничего не знал о «сверхвысокоразвитых цивилизациях прошлого» и их технологиях; существование
+    таких цивилизаций в тексте принимается как данное.
+  type: definition
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magtech-magic-tradition-implicit
+    locator: documents/magical-technologies-part-one/content.ru.md:7
+    quote: ничего не зная, про сверхвысокоразвитые цивилизации прошлого и их технологии
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Inferred part: the quote (line 7) only says the author as a boy knew nothing about super-advanced civilizations
+      of the past; that ''the text treats their existence as given'' is the recorder''s inference, not stated at the locator.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): magtech-magic-tradition-implicit — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-childhood-tonkurush
+  claim_en: The author recounts his childhood in the Tonkurush district of the city of Dzhambul in the Kazakh SSR, and says
+    the meaning of the word 'Tonkurush' is still an unsolved secret to him.
+  claim_ru: Автор вспоминает детство в районе «Тонкуруш» города Джамбул Казахской ССР и говорит, что значение этого слова
+    до сих пор остаётся для него неразгаданным секретом.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article in its own words; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи своими словами; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:7
+    quote: я носился вместе с ребятами своего двора
+    relation: supports
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:13
+    quote: до сих пор остается не разгаданным секретом
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-earlier-article-school-31
+  claim_en: The author says he told about one of the mysterious events of the district in an earlier article of his, 'New
+    methods in teaching', linked at line 19 and about school no. 31 of the district.
+  claim_ru: Автор говорит, что об одном из загадочных событий района рассказал в своей прежней статье «Новые методы в обучении»
+    (ссылка в строке 19), посвящённой школе № 31 района.
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-banchenko-new-methods-article
+    locator: documents/magical-technologies-part-one/content.ru.md:13
+    quote: Об одном из таких событий я рассказывал в своей статье
+    relation: supports
+  - source: magtech-banchenko-new-methods-article
+    locator: documents/magical-technologies-part-one/content.ru.md:19
+    quote: автора Лорда Дениса Банченко
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Merged: the claim ties the earlier article ''New methods in teaching'' to school no. 31, but line 13/19 only says
+      the author told about one of the events in the district there; school no. 31 appears only as a separate image caption
+      (line 15), the text does not say the article is about it.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-strange-behaviour
+  claim_en: The author says that many residents of the district behaved strangely, unlike an average Soviet citizen, that
+    everyone from small children to elders noticed it, and that older boys and he discussed it.
+  claim_ru: Автор говорит, что многие жители района вели себя странно, не так, как средний гражданин СССР, что это замечали
+    все, от детей до стариков, и что он обсуждал это со старшими ребятами.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article in its own words; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи своими словами; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:21
+    quote: множество жителей этого района, порой вели себя очень странным образом
+    relation: supports
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:21
+    quote: Странность эту замечали все, от маленьких детей на улице до пожилых
+    relation: supports
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:21
+    quote: Мы часто обсуждали эти странности с более старшими ребятами
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-deviation-list
+  claim_en: As examples of the behavioural deviations the author lists hallucinations, mental disorders, outbursts of unfounded
+    aggression or excessive heroism and periodic suicides, and calls the list far from complete; no counts or records are
+    given.
+  claim_ru: В качестве примеров девиаций поведения автор называет галлюцинации, психические расстройства, вспышки необоснованной
+    агрессии или излишнего героизма и периодические суициды и называет список далеко не полным; числа и записи не приводятся.
+  type: observation
+  polarity: positive
+  scope_en: Childhood recollection; no counts, records or sources; the author does not say how the list was compiled.
+  scope_ru: Детское воспоминание; без чисел, записей и источников; автор не говорит, как составлен список.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:21
+    quote: периодические суициды, вот далеко не полный список всех
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-telecentre-description
+  claim_en: The author says the Telecentre included the cinema and a monumental TV tower with buildings housing the control
+    equipment, about ten minutes' walk from his house.
+  claim_ru: Автор говорит, что в Телецентр входили кинотеатр и монументальная телебашня со зданиями управляющего оборудования,
+    примерно в десяти минутах ходьбы от его дома.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article in its own words; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи своими словами; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:44
+    quote: Телецентр включал в себя кроме кинотеатра, так же еще одно монументальное сооружение времен
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-tower-experimental-equipment
+  claim_en: The author says the tower was once a very complex complex not only of communications but of scientific research,
+    hung with antennas of every band and experimental equipment that, as he now understands after fifteen years of life and
+    work at a cosmodrome, was dismantled and removed or destroyed.
+  claim_ru: Автор говорит, что башня была сложнейшим комплексом не только связи, но и научных исследований, обвешанным антеннами
+    всех диапазонов и экспериментальным оборудованием, которое, как он теперь понимает после пятнадцати лет жизни и работы
+    на космодроме, было демонтировано и вывезено или уничтожено.
+  type: observation
+  polarity: positive
+  scope_en: Recollection of a child, reinterpreted later; no photographs of the equipment or documents are cited.
+  scope_ru: Воспоминание ребёнка, позднее переосмысленное; фотографии оборудования и документы не приводятся.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:44
+    quote: это был сложнейший комплекс не только связи но и научных исследований
+    relation: supports
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:44
+    quote: после пятнадцати лет жизни и работы на космодроме
+    relation: supports
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:44
+    quote: были демонтированы и вывезены или уничтожены
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-inhabited-island-analogy
+  claim_en: The author says the Strugatskys' 'The Inhabited Island' (written in 1969) described not a distant future but the
+    past of the USSR, its technologies and the present of Russia and perhaps of the planet.
+  claim_ru: Автор говорит, что «Обитаемый остров» братьев Стругацких (написан в 1969 году) описывал не далёкое будущее, а
+    прошлое СССР, его технологий и настоящее России и, возможно, планеты в целом.
+  type: opinion
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magtech-strugatsky-inhabited-island
+    locator: documents/magical-technologies-part-one/content.ru.md:55
+    quote: оно уже было написано, издано и возможно даже переведено на другие языки
+    relation: supports
+  - source: magtech-strugatsky-inhabited-island
+    locator: documents/magical-technologies-part-one/content.ru.md:55
+    quote: была описана не далекая фантастика будущего, а прошлое
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-watch-the-film
+  claim_en: The author advises reading the book or, after reading the article, watching the film 'The Inhabited Island', attending
+    to the essence and not the special effects, and says it will turn the viewer's worldview upside down.
+  claim_ru: Автор советует прочитать книгу или, после статьи, посмотреть фильм «Обитаемый остров», обращая внимание не на
+    спецэффекты, а на суть, и говорит, что это перевернёт мировоззрение.
+  type: observation
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magtech-inhabited-island-film
+    locator: documents/magical-technologies-part-one/content.ru.md:63
+    quote: обязательно посмотрите одноименный художественный фильм
+    relation: supports
+  - source: magtech-inhabited-island-film
+    locator: documents/magical-technologies-part-one/content.ru.md:63
+    quote: это перевернет Ваше мировозрение
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-knowledge-base-understanding
+  claim_en: The author says that his electronics knowledge, later joined by amateur radio, helped him grasp the 'non-simple
+    nature' of the TV tower and its working principles.
+  claim_ru: Автор говорит, что багаж знаний по электронике, позже дополненный радиолюбительством, помог ему понять «непростую
+    природу» телебашни и принципы её работы.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article in its own words; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи своими словами; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:71
+    quote: Весь этот багаж знаний, а позже к нему добавилось увлечение радиолюбительством, помог мне понять не простую природу
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-tower-linked-to-behaviour
+  claim_en: The author says he linked the strange events in the district and the behaviour of people to some activity of the
+    TV tower, while not yet knowing that the whole district was the object of an experiment.
+  claim_ru: Автор говорит, что связал странные события в районе и поведение людей с некоторой активностью телебашни, ещё не
+    зная, что весь район был объектом эксперимента.
+  type: causal
+  polarity: positive
+  scope_en: Single-witness interpretation; no measurement, record or document is shown.
+  scope_ru: Интерпретация одного свидетеля; измерения, записи и документы не приводятся.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:71
+    quote: Безусловно я связал, странные события происходящие в районе
+    relation: supports
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:71
+    quote: что все Мы, и весь этот район являлись объектами эксперимента
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: Records of the district's behaviour compared with other districts, and of the tower's actual emissions,
+    showing no link, would show it false; the record is wrong if line 71 does not say it.
+  falsifiable_by_ru: Данные о поведении в районе в сравнении с другими районами и о реальном излучении башни, не показывающие
+    связи, опровергли бы утверждение; запись неверна, если строка 71 этого не говорит.
+  alternatives_en:
+  - Coincidence or selective memory linked the tower with the events.
+  - Local social conditions explain the behaviour.
+  alternatives_ru:
+  - Связь башни и событий — совпадение или избирательная память.
+  - Поведение объясняется местными социальными условиями.
+  assumptions_en:
+  - The 'strange events' were real and frequent.
+  - The author's boyhood connection was not a later reinterpretation.
+  assumptions_ru:
+  - «Странные события» были реальными и частыми.
+  - Связь, которую заметил мальчик, не была поздним переосмыслением.
+- id: f-magtech-radio-transparent-houses
+  claim_en: The author says that, unlike the reinforced-concrete districts, certain houses in the focus of individual tower
+    antennas were built of material radio-transparent in a certain band, asbestos for walls being often used.
+  claim_ru: Автор говорит, что, в отличие от железобетонных районов, некоторые дома в фокусе отдельных антенн башни строились
+    из материала, радиопрозрачного для определённой полосы частот, часто с асбестом в стенах.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article in its own words; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи своими словами; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:77
+    quote: были построены из радиопрозрачного материала для определенной полосы частот
+    relation: supports
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:77
+    quote: так очень часто использовался асбест например для стен
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-district-as-polygon
+  claim_en: The author states that the whole district was in fact a testing ground on which a technology of influencing people's
+    consciousness by irradiation with electromagnetic waves of a particular spectrum and modulation was refined, in order
+    to work out mechanisms of controlling them.
+  claim_ru: Автор утверждает, что весь район был полигоном, на котором отрабатывалась технология воздействия на сознание людей
+    облучением электромагнитными волнами определённого спектра и модуляции с целью отработки механизмов управления ими.
+  type: causal
+  polarity: positive
+  scope_en: Flat statement; no document, measurement or witness other than the author is cited.
+  scope_ru: Утверждение без смягчений; документы, измерения и свидетели помимо автора не приводятся.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:77
+    quote: Весь этот район был на самом деле полигон, на котором оттачивалась технология воздействие на сознание людей
+    relation: supports
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:77
+    quote: разумеется с целью отработки механизмов управления ими
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: A measurement, document or witness showing that the Tonkurush district had no radio-transparent housing,
+    no tower equipment aimed at it and no experiment would show the statement false; the record is wrong if line 77 does not
+    say it.
+  falsifiable_by_ru: Не найдя ни измерения, ни документа, ни свидетеля о радиопрозрачных домах, об аппаратуре башни, нацеленной
+    на район, и об эксперименте, мы бы опровергли утверждение; запись неверна, если строка 77 этого не говорит.
+  alternatives_en:
+  - The strange behaviour had ordinary social, medical or environmental causes.
+  - The author's memory of a Soviet district is reconstructed later with the knowledge he gained afterwards.
+  alternatives_ru:
+  - В странном поведении были обычные социальные, медицинские или средовые причины.
+  - Память автора о советском районе позже достроена знаниями, полученными потом.
+  assumptions_en:
+  - The district's residents did behave measurably differently from other districts.
+  - A tower can influence behaviour by radiation.
+  assumptions_ru:
+  - Жители района действительно вели себя заметно иначе, чем в других районах.
+  - Башня способна влиять на поведение излучением.
+- id: f-magtech-gordon-program-facts
+  claim_en: 'The article quotes Wikipedia: the programme ''Gordon'' (''Dialogues''), working title ''00:30'', was a popular-science
+    TV programme on NTV in the night time from 10 September 2001 to 25 December 2003, hosted by Alexander Gordon.'
+  claim_ru: 'Статья цитирует Википедию: передача «Гордон» («Диалоги», рабочее название «00:30») была научно-популярной телепередачей
+    на НТВ в ночное время с 10 сентября 2001 по 25 декабря 2003 года, ведущий Александр Гордон.'
+  type: observation
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-gordon-program-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:95
+    quote: выходившая на канале НТВ в ночное время с 10 сентября 2001 по 25 декабря 2003 года
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-gordon-ratings-claim
+  claim_en: The author says the programme broke all popularity records of night broadcasting at the time, which in his view
+    shows how much people strive for knowledge; no ratings are given.
+  claim_ru: Автор говорит, что передача била все рекорды популярности ночного эфира, что, по его мнению, показывает стремление
+    людей к знаниям; рейтинги не приводятся.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article in its own words; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи своими словами; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:89
+    quote: била все рекорды популярности ночного эфира в то время
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-gordon-episode-masterpiece
+  claim_en: The author calls the episode 'Physical fields of a person' a masterpiece of scientific dialogue and a must-watch
+    from beginning to end for anyone interested in the article.
+  claim_ru: Автор называет выпуск «Физические поля человека» шедевром научных диалогов и обязательным к просмотру от начала
+    до конца для всех, кого заинтересовала статья.
+  type: opinion
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magtech-gordon-physical-fields-video
+    locator: documents/magical-technologies-part-one/content.ru.md:89
+    quote: считается основным и обязательным к просмотру от начала и до конца
+    relation: supports
+  - source: magtech-gordon-physical-fields-video
+    locator: documents/magical-technologies-part-one/content.ru.md:91
+    quote: без сомнения являющеяся гедевром научных диалогов
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magtech-gordon-physical-fields-video — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-video-teaches-fields-and-influence
+  claim_en: The author says the episode will help the reader understand what a person's physical fields and body radiation
+    are, how a person's health can be diagnosed and how a subject's behavioural parameters can be influenced.
+  claim_ru: Автор говорит, что выпуск поможет понять, что такое физические поля человека и излучение его тела, как диагностировать
+    состояние здоровья и как влиять на параметры поведения субъекта.
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-gordon-physical-fields-video
+    locator: documents/magical-technologies-part-one/content.ru.md:93
+    quote: Она поможет Вам понять о том, чем являются физические поля человека
+    relation: supports
+  - source: magtech-gordon-physical-fields-video
+    locator: documents/magical-technologies-part-one/content.ru.md:93
+    quote: как можно влиять на параметры поведения субъекта
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magtech-gordon-physical-fields-video — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-human-ir-100-watt
+  claim_en: Retelling the video, the author says a person continuously radiates, for example in the infrared band, with a
+    power of 100 watts like a hundred-watt bulb, and under certain conditions one could even read a newspaper in this glow.
+  claim_ru: Пересказывая видео, автор говорит, что человек непрерывно излучает, например в инфракрасном диапазоне, мощностью
+    100 Вт, как стоваттная лампочка, и при определённых условиях в этом свечении можно даже читать газету.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of a TV programme without figures from the programme; the article does not separate what the guests
+    said from the author's own wording.
+  scope_ru: Пересказ телепередачи без цифр из самой передачи; статья не отделяет слова гостей от собственных формулировок
+    автора.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-gordon-physical-fields-video
+    locator: documents/magical-technologies-part-one/content.ru.md:97
+    quote: Если кратно суть заключается в следующем человек не прерывно излучает, например в инфракрасном диапазоне
+    relation: supports
+  - source: magtech-gordon-physical-fields-video
+    locator: documents/magical-technologies-part-one/content.ru.md:97
+    quote: как стоватная лампочка, и при определенных условиях, в этом свечении, возможно даже читать газету
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magtech-gordon-physical-fields-video — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: A published measurement of human infrared emission is about 100 W (blackbody emission of a body) and
+    is not unusual; the record is wrong if line 97 does not say what is quoted. The claim that one could read a newspaper
+    in this glow is checkable by experiment.
+  falsifiable_by_ru: Запись неверна, если строка 97 не говорит процитированного; утверждение, что при таком свечении можно
+    читать газету, проверяется опытом.
+  alternatives_en:
+  - The figure is ordinary thermal radiation of a warm body, with no special significance for influence.
+  - The programme did not say it in this form.
+  alternatives_ru:
+  - Цифра — обычное тепловое излучение тёплого тела и не имеет особого значения для воздействия.
+  - В передаче это сказано иначе.
+  assumptions_en:
+  - The article retells the programme faithfully.
+  - Total power equals visible-glow power.
+  assumptions_ru:
+  - Статья пересказывает передачу точно.
+  - Полная мощность равна мощности видимого свечения.
+- id: f-magtech-radiation-bands-deeper
+  claim_en: Retelling the video, the author says that with depth into the body the radiation bands shift towards EHF, microwave,
+    decimetre and centimetre ranges, and that a person radiates very much, forming a whole radiation background.
+  claim_ru: Пересказывая видео, автор говорит, что с погружением вглубь тела диапазоны смещаются в сторону КВЧ, СВЧ, дециметрового
+    и сантиметрового диапазонов и что человек очень много излучает, формируя целостный фон излучения.
+  type: observation
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-gordon-physical-fields-video
+    locator: documents/magical-technologies-part-one/content.ru.md:97
+    quote: С погружением вглубь тела, диапазоны смещаются
+    relation: supports
+  - source: magtech-gordon-physical-fields-video
+    locator: documents/magical-technologies-part-one/content.ru.md:97
+    quote: Человек вообще много излучает, очень много
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magtech-gordon-physical-fields-video — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-heart-fields-tori
+  claim_en: Retelling the video, the author says the human heart is an especially active emitter whose fields are two tori
+    nested in each other, that the brain also radiates actively, and that the heart has its own brain with fewer nerve cells.
+  claim_ru: Пересказывая видео, автор говорит, что сердце — особенно активный излучатель, поля которого представляют собой
+    два вложенных друг в друга тора, что мозг тоже активно излучает и что у сердца есть свой мозг с меньшим числом нервных
+    клеток.
+  type: observation
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-gordon-physical-fields-video
+    locator: documents/magical-technologies-part-one/content.ru.md:97
+    quote: Особенно активным излучателем является сердце человека, поля которого представляют собой два тора вложенных друг
+      в друга
+    relation: supports
+  - source: magtech-gordon-physical-fields-video
+    locator: documents/magical-technologies-part-one/content.ru.md:97
+    quote: у сердца так же имеется свой мозг, он содержит меньше нервных клеток но он есть
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magtech-gordon-physical-fields-video — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-remote-diagnosis
+  claim_en: The author says that with special equipment all these fields can be read remotely, without contact, and used to
+    diagnose a person's state of health and other psychophysical states with high accuracy.
+  claim_ru: Автор говорит, что специальной аппаратурой все эти поля можно считывать дистанционно, без контакта, и с высокой
+    точностью диагностировать состояние здоровья и иные психофизические состояния.
+  type: method
+  polarity: positive
+  scope_en: No accuracy figure, device or study is named; the claim leans on the unspecified video.
+  scope_ru: Точность, прибор и исследование не названы; утверждение опирается на видео без уточнения.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-gordon-physical-fields-video
+    locator: documents/magical-technologies-part-one/content.ru.md:103
+    quote: возможно все эти поля считывать, и дистанционно, без физических и иных контактов, диагностировать с высокой точностью
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magtech-gordon-physical-fields-video — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-reverse-process-influence
+  claim_en: 'The author claims that, knowing the frequencies at which organs radiate, one can run the reverse process: irradiating
+    a person with given frequencies and modulation to change their emotional and other psychophysical state.'
+  claim_ru: 'Автор утверждает, что, зная частоты излучения органов, можно провести обратный процесс: облучая человека определёнными
+    частотами с определённой модуляцией, менять его эмоциональное и иное психофизическое состояние.'
+  type: causal
+  polarity: positive
+  scope_en: Stated as a fact; no frequencies, doses, experiment or study are given.
+  scope_ru: Подано как факт; частоты, дозы, эксперимент и исследование не приводятся.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-gordon-physical-fields-video
+    locator: documents/magical-technologies-part-one/content.ru.md:103
+    quote: можно осуществить обратный процесс, облучая его определенными частотами с определенной модуляцией
+    relation: supports
+  - source: magtech-gordon-physical-fields-video
+    locator: documents/magical-technologies-part-one/content.ru.md:103
+    quote: вызывать у человека изменения его состояния, как эмоционального, так и других психо физических параметров
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magtech-gordon-physical-fields-video — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: A controlled study showing that irradiation at the frequencies and modulation of organ emissions does
+    not change emotional or psychophysical state beyond placebo would show it false; the record is wrong if line 103 does
+    not say it.
+  falsifiable_by_ru: Контролируемое исследование, показывающее, что облучение на частотах и с модуляцией излучения органов
+    не меняет эмоциональное и психофизическое состояние сверх плацебо, опровергло бы утверждение; запись неверна, если строка
+    103 этого не говорит.
+  alternatives_en:
+  - Low-intensity body emission carries no information that a transmitter could imitate.
+  - Reported mood effects come from expectation or from ordinary sensory causes.
+  alternatives_ru:
+  - Слабое излучение тела не несёт информации, которую можно имитировать передатчиком.
+  - Сдвиги настроения вызваны ожиданием или обычными сенсорными причинами.
+  assumptions_en:
+  - Organs emit characteristic frequencies the video describes correctly.
+  - Irradiating at those frequencies reproduces the state.
+  assumptions_ru:
+  - Органы излучают характерные частоты, как описано в видео.
+  - Облучение на этих частотах воспроизводит состояние.
+- id: f-magtech-metro-depression-hypothesis
+  claim_en: The author asks whether the reader has felt a depressed state in the metro or in a large city such as Moscow and
+    says that the urge to run away is a correct, purely animal protective mechanism against such radiation.
+  claim_ru: Автор спрашивает, замечал ли читатель подавленное состояние в метро или на улицах мегаполиса вроде Москвы, и говорит,
+    что желание убежать — правильный чисто животный защитный механизм от такого излучения.
+  type: hypothesis
+  polarity: positive
+  scope_en: Statement of the article in its own words; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи своими словами; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:109
+    quote: Замечали ли Вы когда нибудь спускаясь в метро, или идя по улицам мегаполиса
+    relation: supports
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:109
+    quote: являющиеся защитным механизмом от подобного рода излучений
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-metro-radiation-inconsistency
+  claim_en: 'The article is inconsistent about radiation in the metro: a caption says that in the metro it is often minimal
+    compared with telecentres and cell towers, while the text attributes the depressed feeling on descending into the metro
+    to such radiation.'
+  claim_ru: 'Статья непоследовательна в вопросе об излучении в метро: подпись говорит, что в метро оно часто минимально по
+    сравнению с телецентрами и сотовыми вышками, а текст объясняет подавленное состояние при спуске в метро именно таким излучением.'
+  type: observation
+  polarity: negative
+  scope_en: Statement of the article in its own words; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи своими словами; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:107
+    quote: часто в метро оно минимальное в отлиции от телецентров и сотовыхвышек
+    relation: supports
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:109
+    quote: являющиеся защитным механизмом от подобного рода излучений
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Inference and wrong type: the caption (line 107) says radiation in the metro is often minimal compared with telecentres,
+      while line 109 speaks of the depressed feeling in the metro or on city streets as a defence against ''such radiation'';
+      that these two contradict is the recorder''s reading, and the type should be internal-inconsistency, not observation.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-novel-plot-retold
+  claim_en: Retelling the film, the author says its hero finds on an unknown planet a civilization led by unknown 'fathers'
+    that uses a technology affecting its inhabitants' consciousness so that soldiers and security staff blindly follow orders
+    and ordinary citizens believe media nonsense.
+  claim_ru: Пересказывая фильм, автор говорит, что герой находит на неизвестной планете цивилизацию во главе с неизвестными
+    «отцами», использующую технологию воздействия на сознание, из-за которой военные и силовики слепо выполняют приказы, а
+    обычные граждане верят бреду из СМИ.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of a fictional film plot.
+  scope_ru: Пересказ сюжета художественного фильма.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-inhabited-island-film
+    locator: documents/magical-technologies-part-one/content.ru.md:115
+    quote: использует технологию влияющаю на сознание её обитателей
+    relation: supports
+  - source: magtech-inhabited-island-film
+    locator: documents/magical-technologies-part-one/content.ru.md:115
+    quote: заставляя верить в весь бред передаваемый средствами массовой информации
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-towers-resemble-tv-towers
+  claim_en: The author says the towers of the story, called 'anti-ballistic defence towers', strongly resemble television
+    towers, with a single centre that plays programmes or cassettes, and asks the reader whether this reminds them of anything.
+  claim_ru: Автор говорит, что башни из сюжета, названные «башнями противобаллистической защиты», сильно напоминают телевизионные
+    башни с единым центром воспроизведения программ или кассет, и спрашивает читателя, не напоминает ли это что-то.
+  type: opinion
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magtech-inhabited-island-film
+    locator: documents/magical-technologies-part-one/content.ru.md:115
+    quote: Вам это ничего не напоминает?
+    relation: supports
+  - source: magtech-inhabited-island-film
+    locator: documents/magical-technologies-part-one/content.ru.md:121
+    quote: но очень сильно напоминают
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-mechanism-record-and-broadcast
+  claim_en: 'The author explains the mechanism: knowing frequency bands and modulation types, one records parameters of people
+    in given psycho-emotional states on cassettes (USSR) or modern media into a computer database, plays them to a transmitter
+    with a power amplifier over a given territory, and this induces the recorded state in all people in the field of the emitter.'
+  claim_ru: 'Автор объясняет механизм: зная диапазоны частот и типы модуляции, снимают параметры людей в определённых психоэмоциональных
+    состояниях, записывают на кассеты (СССР) или современные носители в компьютерную базу, затем воспроизводят на передатчик
+    с усилителем мощности на заданную территорию, что вызывает записанное состояние у всех людей в поле излучателя.'
+  type: mechanism
+  polarity: positive
+  scope_en: Explanation in the author's words; no device, experiment, parameter set or study is named.
+  scope_ru: Объяснение словами автора; прибор, эксперимент, набор параметров и исследование не названы.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:121
+    quote: имеется база параметров людей в определенных психоэмоциональных состояниях или психофизических состояниях
+    relation: supports
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:121
+    quote: формируется компьютерная база состояний
+    relation: supports
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:121
+    quote: что в свою очередь вызывает состояние аналогичное записанное на носителе, у всех людей в поле действия излучателя
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: A test that broadcasting recorded brain and heart emission parameters through a transmitter induces no
+    matching state in people in its field, or that no such database exists, would show it false; the record is wrong if line
+    121 does not say it.
+  falsifiable_by_ru: Проверка, показывающая, что трансляция записанных параметров излучения мозга и сердца передатчиком не
+    вызывает у людей в поле действия соответствующего состояния, или что такой базы нет, опровергла бы утверждение; запись
+    неверна, если строка 121 этого не говорит.
+  alternatives_en:
+  - Recorded emission parameters do not carry or transfer a mental state.
+  - Mass moods follow content of programmes, not hidden carrier signals.
+  alternatives_ru:
+  - Записанные параметры излучения не несут и не переносят психическое состояние.
+  - Массовые настроения следуют за содержанием передач, а не за скрытым сигналом.
+  assumptions_en:
+  - A mental state is fully described by its electromagnetic emission.
+  - A weak broadcast field can induce that state at distance.
+  assumptions_ru:
+  - Психическое состояние полностью описывается его электромагнитным излучением.
+  - Слабое вещательное поле способно вызвать это состояние на расстоянии.
+- id: f-magtech-fm-radio-analogy
+  claim_en: The author compares the effect to the FM radio heard in cars, except that this radio is not heard but felt and
+    invisibly influences mood, motivation and behaviour.
+  claim_ru: Автор сравнивает эффект с FM-радио в автомобиле, только это радио не слышат, а чувствуют, и оно незримо влияет
+    на настроение, мотивацию и поведение.
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article in its own words; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи своими словами; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:121
+    quote: радио которое Вы все слышите в своих автомобилях, но только это радио Вы не слышите, а чувствуете
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-invitation-to-verify
+  claim_en: The author tells doubting readers to watch the video attached to the article and read the article to the end,
+    treating the video as the evidence.
+  claim_ru: Автор предлагает сомневающимся посмотреть приложенное к статье видео и дочитать статью до конца, считая видео
+    доказательством.
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article in its own words; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи своими словами; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:121
+    quote: Если не верите посмотрите видео прилагаемое к статье и дочитайте ее до конца
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: None - normative; the record is wrong only if line 121 does not say it. It records that the author offers
+    the attached video as the test of his claim.
+  falsifiable_by_ru: Нет — нормативное; запись неверна, только если строка 121 этого не говорит. Она фиксирует, что автор
+    предлагает приложенное видео как проверку своих утверждений.
+  alternatives_en:
+  - Watching a video is not an independent test of the claim.
+  alternatives_ru:
+  - Просмотр видео не является независимой проверкой утверждения.
+  assumptions_en:
+  - The attached video contains evidence for the broadcast-influence mechanism.
+  assumptions_ru:
+  - Приложенное видео содержит доказательства механизма воздействия вещанием.
+- id: f-magtech-why-not-used-for-good
+  claim_en: Asked why the state of a person in inspiration is not broadcast to everyone, the author answers that those who
+    now hold this 'Magical technology' did not invent or create it, only use it, are not morally high and aim to suppress
+    and control people.
+  claim_ru: На вопрос, почему не транслируют состояние вдохновения всем, автор отвечает, что нынешние владельцы этой «магической
+    технологии» её не придумывали и не создавали, а лишь используют, не отличаются нравственностью и стремятся подавлять и
+    контролировать людей.
+  type: opinion
+  polarity: positive
+  scope_en: Accusation against unnamed holders of the technology; no names, documents or evidence are given.
+  scope_ru: Обвинение неназванных владельцев технологии; имена, документы и доказательства не приводятся.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:125
+    quote: а не делают так потому, что те люди в чьих руках сейчас находиться данная Магическая технология ее не придумывали
+      и не создавали, они ее используют
+    relation: supports
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:125
+    quote: их задача подавлять и контролировать Вас
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-ussr-satellite-network
+  claim_en: The author says that in the USSR all television towers were linked by a satellite network ('Orbita'), each with
+    a specialised satellite antenna, so that all towers or each one could be controlled from the centre by playing cassettes
+    with parameters suited to the situation.
+  claim_ru: Автор говорит, что в СССР все телебашни были связаны спутниковой сетью («Орбита»), на каждой стояла специализированная
+    спутниковая антенна, и из центра можно было управлять всеми башнями сразу или каждой отдельно, воспроизводя кассеты с
+    нужными параметрами.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article in its own words; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи своими словами; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:125
+    quote: были связаны сетью спутников, помните такой да
+    relation: supports
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:125
+    quote: было возможно управлять, как всеми башнями по всей стране разом, так и каждой в отдельности
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-film-revolution-needs-centre
+  claim_en: Retelling the film, the author says a revolution or removal of the dictator was impossible without seizing and
+    destroying the broadcasting centre, and even then new dictators came to power and restored the network, which, he says,
+    has now happened to us again.
+  claim_ru: Пересказывая фильм, автор говорит, что революция или избавление от диктатора были невозможны без захвата и разрушения
+    центра вещания, но и тогда новые диктаторы пришли к власти и восстановили сеть, что, по его словам, произошло и с нами.
+  type: opinion
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magtech-inhabited-island-film
+    locator: documents/magical-technologies-part-one/content.ru.md:125
+    quote: невозможно было совершить революцию или избавиться от диктаторы не захватив и не разрушив центр
+    relation: supports
+  - source: magtech-inhabited-island-film
+    locator: documents/magical-technologies-part-one/content.ru.md:125
+    quote: новые диктаторы пришли к власти и восстановили сеть, что и произошло сейчас вновь с нами
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-smirnov-known-for-mind-control
+  claim_en: The article presents Igor Smirnov as a Russian scientist best known for his role in research on mind control in
+    the USSR and in a little-known field of studying human behaviour that he called psychoecology (quoting Wikipedia).
+  claim_ru: Статья представляет Игоря Смирнова как российского учёного, наиболее известного ролью в исследованиях контроля
+    над сознанием в СССР и малоизвестной областью изучения поведения человека, которую он называл психоэкологией (цитата Википедии).
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-smirnov-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:135
+    quote: наиболее известным своей ролью в исследованиях контроля над сознанием во времена СССР
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magtech-smirnov-wiki — supported, see f-chk-magtech-smirnov-wiki-1.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: 'None as a content claim of this record: it is wrong if the article does not quote this Wikipedia text
+    at line 135.'
+  falsifiable_by_ru: Запись неверна, если статья не цитирует этот текст Википедии в строке 135.
+  alternatives_en:
+  - The Wikipedia text is itself a loose or disputed description.
+  alternatives_ru:
+  - Сам текст Википедии — вольное или спорное описание.
+  assumptions_en:
+  - The article quotes the page accurately.
+  assumptions_ru:
+  - Статья цитирует страницу точно.
+- id: f-magtech-smirnov-obscurity-deliberate
+  claim_en: The author says that despite his fame the reader has never heard of Smirnov and that this is not accidental.
+  claim_ru: Автор говорит, что при всей известности Смирнова читатель никогда ничего о нём не слышал и что это не случайно.
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article in its own words; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи своими словами; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:133
+    quote: Вы никогда ничего про него не слышали и это не случайно
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-ornaldo-mental-magic
+  claim_en: The article says Nikolai Smirnov ('Ornaldo') was a Russian and Soviet stage artist of the original genre who specialised
+    in mental magic and hypnosis sessions, including mass sessions, and was in Stalin's close circle; it says literary scholars
+    consider his sessions to have inspired Bulgakov's Woland scene at the Variety Theatre, and that he was arrested in the
+    mid-1930s with a fate surrounded by legends.
+  claim_ru: Статья говорит, что Николай Смирнов («Орнальдо») был русским и советским артистом оригинального жанра, специализировавшимся
+    на ментальной магии и сеансах гипноза, в том числе массового, входил в ближний круг Сталина; литературоведы считают, что
+    его сеансы побудили Булгакова ввести сцену Воланда в Варьете; в середине 1930-х он был арестован, его судьба окружена
+    легендами.
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-ornaldo-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:145
+    quote: русский и советский артист оригинального жанра, специализировавшийся на ментальной магии и сеансах гипноза, в том
+      числе массового
+    relation: supports
+  - source: magtech-ornaldo-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:151
+    quote: побудили
+    relation: supports
+  - source: magtech-ornaldo-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:151
+    quote: окружена легендами и догадками
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-smirnov-vs-colleagues-methods
+  claim_en: The author says Smirnov's colleagues Yuri Gulyaev (academician of the Russian Academy of Sciences) and Eduard
+    Godik (doctor of physical and mathematical sciences) used the electromagnetic spectrum, as shared in the attached video,
+    while Smirnov himself uses acoustic and optical influence and reads feedback from the EEG and other biological parameters.
+  claim_ru: Автор говорит, что коллеги Смирнова Юрий Гуляев (академик РАН) и Эдуард Годик (доктор физико-математических наук)
+    использовали электромагнитный спектр, о чём рассказывают в приложенном видео, а сам Смирнов использует акустическое и
+    оптическое воздействие и считывает обратную связь по энцефалограмме и иным биологическим параметрам.
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-gordon-physical-fields-video
+    locator: documents/magical-technologies-part-one/content.ru.md:155
+    quote: использовали в своих работах электромагнитный спектр излучения
+    relation: supports
+  - source: magtech-gordon-physical-fields-video
+    locator: documents/magical-technologies-part-one/content.ru.md:155
+    quote: делятся своим богатым научным опытом в прилагаемом видео
+    relation: supports
+  - source: magtech-smirnov-videos
+    locator: documents/magical-technologies-part-one/content.ru.md:155
+    quote: использует акустическое и оптическое воздействие, а обратную связь считывает по энцефалограмме
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magtech-gordon-physical-fields-video — not-checkable.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): magtech-smirnov-videos — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-occult-beginning
+  claim_en: The author says one immediately sees an occult beginning not only in the origin of the technology's author but
+    in the research itself and in the technologies.
+  claim_ru: Автор говорит, что сразу видно оккультное начало не только в происхождении автора технологий, но и в самих исследованиях
+    и технологиях.
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article in its own words; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи своими словами; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:155
+    quote: Ну во первых, Мы сразу же видим оккультное начало
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-megalopolis-state-unchanged
+  claim_en: The author says that, for all the difference of method, the reader's state in a megalopolis will not change from
+    it.
+  claim_ru: Автор говорит, что при всей разнице методов состояние читателя в мегаполисе от этого не изменится.
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article in its own words; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи своими словами; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:161
+    quote: и твое состояние в мегаполисе от этого не поменяется
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-videos-convince-skeptic
+  claim_en: The author says both Smirnov videos (the film about his life and a personal interview) contain enough technical
+    information to convince any sceptic of the reality of influence by psychotronic technologies.
+  claim_ru: Автор говорит, что оба видео о Смирнове (фильм о его жизни и личное интервью) содержат достаточно технической
+    информации, чтобы убедить любого скептика в реальности воздействия психотронными технологиями.
+  type: opinion
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magtech-smirnov-videos
+    locator: documents/magical-technologies-part-one/content.ru.md:161
+    quote: В обоих видео достаточно технической информации, что бы убедить любого скептика в реальности воздействия психотронными
+      технологиями
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magtech-smirnov-videos — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-smirnov-no-law-against-influence
+  claim_en: The author says that in the interview Smirnov states that no law forbids unauthorised technogenic influence on
+    a person, and concludes that use of 'Magical technologies', including psychotropic influence, is legally permitted in
+    Russia and was in the USSR.
+  claim_ru: Автор говорит, что в интервью Смирнов говорит об отсутствии закона, запрещающего несанкционированное техногенное
+    воздействие на личность, и делает вывод, что использование «магических технологий», включая психотропное воздействие,
+    законодательно разрешено в России и было разрешено в СССР.
+  type: review-statement
+  polarity: positive
+  scope_en: Retold from an interview that was not opened; the legal claim is not checked against any statute.
+  scope_ru: Пересказ интервью, которое не открывалось; юридическое утверждение не сверено ни с одним законом.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-smirnov-videos
+    locator: documents/magical-technologies-part-one/content.ru.md:165
+    quote: не существует закона запрещающего несанкционированное техногенное воздействия на личность
+    relation: supports
+  - source: magtech-smirnov-videos
+    locator: documents/magical-technologies-part-one/content.ru.md:165
+    quote: законодательно это было разрешено и в
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magtech-smirnov-videos — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: The record is wrong if the interview does not contain this statement; the legal conclusion is the author's
+    and can be falsified by the text of the relevant law.
+  falsifiable_by_ru: Запись неверна, если в интервью нет этого высказывания; юридический вывод принадлежит автору и опровергается
+    текстом соответствующего закона.
+  alternatives_en:
+  - Existing law on personal liberty, medicine or data covers such influence.
+  - The author mis-hears or over-generalises the interview.
+  alternatives_ru:
+  - Действующее право о свободе личности, медицине или данных охватывает такое воздействие.
+  - Автор неточно понял интервью или обобщил его.
+  assumptions_en:
+  - The article's retelling of the interview is accurate.
+  - Absence of a dedicated law means permission.
+  assumptions_ru:
+  - Пересказ интервью в статье точен.
+  - Отсутствие специального закона означает разрешение.
+- id: f-magtech-unauthorised-influence-real
+  claim_en: The author tells the reader that unauthorised influence on one's personality is not a fairy tale but an objective
+    reality of one's life, and says that writing the text he recalled his long way out from under this influence.
+  claim_ru: Автор говорит читателю, что несанкционированное воздействие на личность — не сказка, а объективная реальность
+    его жизни, и что, создавая текст, вспоминал свой долгий путь выхода из-под этого воздействия.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article in its own words; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи своими словами; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:169
+    quote: несанкционированное воздействие на Твою личность это не сказка и не выдумка, а объективная реальность Твоей жизни
+    relation: supports
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:169
+    quote: я вспоминал весь свой долгий путь по выходу из под этого воздействия
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-disbelievers-brainwashed
+  claim_en: The author describes people who do not understand this as people with washed brains who do not realise they live
+    in pens and prisons ('humanpens') unlike the conscious life of a free person.
+  claim_ru: Автор описывает тех, кто этого не понимает, как людей с промытыми мозгами, не осознающих, что живут в загонах
+    и тюрьмах («человечниках»), в отличие от осознанной жизни свободного человека.
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article in its own words; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи своими словами; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/magical-technologies-part-one/content.ru.md:169
+    quote: людях с промытыми мозгами, которые до сих пор не в состоянии понять
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: None - opinion; the record is wrong only if line 169 does not say it.
+  falsifiable_by_ru: Нет — мнение; запись неверна, только если строка 169 этого не говорит.
+  alternatives_en:
+  - Disbelief reflects an absence of evidence, not brainwashing.
+  alternatives_ru:
+  - Неверие отражает отсутствие доказательств, а не промытые мозги.
+  assumptions_en:
+  - Disbelief of the thesis is a symptom of the influence it describes.
+  assumptions_ru:
+  - Неверие в тезис — симптом описываемого воздействия.
+- id: f-magtech-mind-control-idea-egypt
+  claim_en: 'The school teaches that the idea of controlling the consciousness of the masses originates in Ancient Egypt: after
+    the death of a super-advanced civilization and the incarnation of its product within the planetary consciousness, the first
+    ancient Mages launched expeditions to find surviving technologies.'
+  claim_ru: 'Школа учит, что идея управления сознанием масс берёт начало в Древнем Египте: после гибели сверхвысокоразвитой
+    цивилизации и воплощения её продукта внутри планетарного сознания первые древние маги начали экспедиции по поиску уцелевших
+    технологий.'
+  type: teaching
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magtech-magic-tradition-implicit
+    locator: documents/magical-technologies-part-one/content.ru.md:173
+    quote: Происхождение идеи управления сознаниями масс людей имеет свое начало в
+    relation: supports
+  - source: magtech-magic-tradition-implicit
+    locator: documents/magical-technologies-part-one/content.ru.md:173
+    quote: начались экспедиции по поиску уцелевших технологий
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magtech-magic-tradition-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-reading-machine-helm-of-ra
+  claim_en: The school teaches that one such technology is the 'Reading Machine of the Atlanteans', the so-called Helm of Ra,
+    called in Ancient Egypt the 'Crown of Upper Egypt'.
+  claim_ru: Школа учит, что одна из таких технологий — «Читающая машина атлантов», или «шлем Ра», который в Древнем Египте именовался
+    «короной Верхнего Египта».
+  type: teaching
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magtech-magic-tradition-implicit
+    locator: documents/magical-technologies-part-one/content.ru.md:173
+    quote: именуем в самом Древнем Египте не иначе как
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magtech-magic-tradition-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: None - teaching taught as fact; the record is wrong only if line 173 does not say it. No archaeological
+    or documentary source is given.
+  falsifiable_by_ru: Нет — учение подаётся как факт; запись неверна, только если строка 173 этого не говорит. Археологического
+    или документального источника не названо.
+  alternatives_en:
+  - The Egyptian crown is a ceremonial headdress with no such function.
+  - The idea comes from fiction such as Efremov's novel.
+  alternatives_ru:
+  - Египетская корона — церемониальный убор без такой функции.
+  - Идея пришла из фантастики, например из романа Ефремова.
+  assumptions_en:
+  - An ancient super-advanced civilization existed.
+  - The 'Helm of Ra' and the 'Crown of Upper Egypt' are the same object.
+  assumptions_ru:
+  - Существовала древняя сверхразвитая цивилизация.
+  - «Шлем Ра» и «Корона Верхнего Египта» — один предмет.
+- id: f-magtech-efremov-black-helmet
+  claim_en: The author says the device is described in science fiction too, in Ivan Efremov's 'The Razor's Edge' (1963), where
+    it is called the 'Black helmet'.
+  claim_ru: Автор говорит, что устройство описано и в научной фантастике, в романе Ивана Ефремова «Лезвие бритвы» (1963),
+    где оно названо «чёрным шлемом».
+  type: observation
+  polarity: positive
+  scope_en: The article says the novel describes the device; the novel itself was not opened and the passage is not cited.
+  scope_ru: Статья говорит, что роман описывает устройство; сам роман не открывался, место не указано.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-efremov-razors-edge
+    locator: documents/magical-technologies-part-one/content.ru.md:173
+    quote: Существует описание этого устройства, в том числе в научной художественной литературе
+    relation: supports
+  - source: magtech-efremov-razors-edge
+    locator: documents/magical-technologies-part-one/content.ru.md:173
+    quote: в этом произведени устройство именуется, как
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-efremov-authority
+  claim_en: The author stresses that Efremov was no ordinary writer but a distinguished scientist, founder of taphonomy, cosmist
+    philosopher and humanist, doctor of biological sciences in 1941 and professor in 1943, Stalin Prize laureate for the monograph
+    'Taphonomy and the Geological Record'.
+  claim_ru: Автор подчёркивает, что Ефремов был не заурядным писателем, а именитым учёным, основателем тафономии, философом-космистом
+    и гуманистом, доктором биологических наук (1941), профессором (1943), лауреатом Сталинской премии за монографию «Тафономия
+    и геологическая летопись».
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-efremov-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:181
+    quote: Следует понимать, что
+    relation: supports
+  - source: magtech-efremov-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:181
+    quote: не был заурядным писателем, он был именитым ученым он был основатель тафономии
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-helm-unscreening-purpose
+  claim_en: The school teaches that the Helm of Ra was originally used to un-shield the brain and give direct access to a person's
+    consciousness.
+  claim_ru: Школа учит, что шлем Ра изначально использовался для разэкранирования мозга и прямого доступа в сознание человека.
+  type: teaching
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magtech-magic-tradition-implicit
+    locator: documents/magical-technologies-part-one/content.ru.md:193
+    quote: использовался для разэкранировки головного мозга и прямого доступа в сознания человека
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magtech-magic-tradition-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-neuralink-closest-analogue
+  claim_en: The author names the technology of Neuralink, developed by Elon Musk's company, as the nearest modern analogue
+    of the Helm of Ra, still far from it.
+  claim_ru: Автор называет технологию компании Neuralink Илона Маска ближайшим современным аналогом шлема Ра, всё же далёким
+    от него.
+  type: opinion
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magtech-neuralink-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:193
+    quote: ближайший современный аналог этой технологии но все же все еще далекий от нее
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-neuralink-needs-surgery
+  claim_en: The author says that, unlike the ancient device, Neuralink today requires a brain operation to implant special
+    threads and a chip, while the Reading Machine used a non-implantable, indirect way of connecting to the brain and consciousness.
+  claim_ru: Автор говорит, что в отличие от древнего устройства Neuralink сегодня требует операции на мозге для имплантации
+    нитей и чипа, тогда как Читающая машина использовала неимплантируемый непрямой способ соединения с мозгом и сознанием.
+  type: observation
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-neuralink-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:207
+    quote: требует проведение операции на головном мозге для имплантации специальных нитей и чипа
+    relation: supports
+  - source: magtech-neuralink-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:207
+    quote: использовала не имплантируемый не прямой метод соединения с головным мозгом и сознанием
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Merged: one claim joins a Neuralink fact (Wikipedia-linked) with the author''s statement about the ancient Reading
+      Machine (tradition, no source); evidence names only the Neuralink source for both halves, and independence counts are
+      inconsistent with that.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-helm-direct-recording-purpose
+  claim_en: The school teaches that the Helm of Ra served for direct recording of knowledge into consciousness, its main purpose.
+  claim_ru: Школа учит, что шлем Ра применялся для прямой записи знания в сознание, это было его основное назначение.
+  type: teaching
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magtech-magic-tradition-implicit
+    locator: documents/magical-technologies-part-one/content.ru.md:213
+    quote: применялся для прямой записи знания в сознания это было его основное и главное предназначение
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magtech-magic-tradition-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: None - a taught claim without source; the record is wrong only if line 213 does not say it.
+  falsifiable_by_ru: Нет — утверждение учения без источника; запись неверна, только если строка 213 этого не говорит.
+  alternatives_en:
+  - No such device or storage existed; the account is a literary construct.
+  alternatives_ru:
+  - Такого устройства и хранилища не существовало; рассказ — литературная конструкция.
+  assumptions_en:
+  - Knowledge can be written directly into a consciousness.
+  - Electron-spin orientation can store personality-sized data in metal bars.
+  assumptions_ru:
+  - Знание можно записать прямо в сознание.
+  - Ориентация спина электрона может хранить данные объёма личности в металлических брусках.
+- id: f-magtech-spin-storage-bars
+  claim_en: The school teaches that the information for direct recording was kept in grey metal bars of 15 x 10 x 2 cm, recorded
+    by changing the orientation of the electron spin on atomic orbits, and links a Tomsk Polytechnic page on electron spin.
+  claim_ru: Школа учит, что информация для прямой записи хранилась в серых металлических брусках 15 × 10 × 2 см, запись шла
+    изменением ориентации спина электрона на орбитах атома, и даёт ссылку на страницу Томского политехнического университета
+    о спине электрона.
+  type: teaching
+  polarity: positive
+  scope_en: The linked page is a general electron-spin textbook page; the article does not say it describes the bars, and
+    the bars are asserted without any source.
+  scope_ru: Ссылка ведёт на общую страницу учебника о спине электрона; статья не говорит, что она описывает бруски, сами бруски
+    названы без источника.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magtech-magic-tradition-implicit
+    locator: documents/magical-technologies-part-one/content.ru.md:213
+    quote: фиксировалась в серых металических брусках размером
+    relation: supports
+  - source: magtech-magic-tradition-implicit
+    locator: documents/magical-technologies-part-one/content.ru.md:213
+    quote: запись информации на них осуществлялась путем изменения ориентации спина электрона на орбитах атома
+    relation: supports
+  - source: magtech-tpu-spin-lecture
+    locator: documents/magical-technologies-part-one/content.ru.md:219
+    quote: Спин электрона. Опыт Штерна и Герлаха
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magtech-magic-tradition-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-ancient-density-and-transfer
+  claim_en: The school teaches that the ancient technology reached recording density comparable to the volume of a human mind
+    and consisted in directly loading into a blank consciousness the parameters of another person who had mastered a field,
+    giving a ready specialist almost instantly, up to loading new parameters of the current personality.
+  claim_ru: Школа учит, что древняя технология достигала плотности записи, сопоставимой с объёмом памяти человеческого сознания,
+    и сводилась к прямой загрузке в чистое сознание параметров другой личности, овладевшей областью знаний, что давало готового
+    специалиста почти мгновенно, вплоть до полной загрузки новых параметров текущей личности.
+  type: teaching
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magtech-magic-tradition-implicit
+    locator: documents/magical-technologies-part-one/content.ru.md:221
+    quote: позволяло достичь плотности записи информации сопоставимой с объемом памяти человеческого сознания
+    relation: supports
+  - source: magtech-magic-tradition-implicit
+    locator: documents/magical-technologies-part-one/content.ru.md:221
+    quote: технология древних цивилизаций сводилась к прямой загрузке в сознание личности, параметров другой личности
+    relation: supports
+  - source: magtech-magic-tradition-implicit
+    locator: documents/magical-technologies-part-one/content.ru.md:221
+    quote: можно было получать готового специалиста, в какой либо области знаний почти мгновенно
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magtech-magic-tradition-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-mkultra-analogy
+  claim_en: The author says similar experiments are known from the now-declassified programme MK-Ultra, a CIA programme to
+    find and study means of manipulating consciousness.
+  claim_ru: Автор говорит, что подобные эксперименты известны по ныне рассекреченной программе МК-Ультра ЦРУ, целью которой
+    был поиск и изучение средств манипулирования сознанием.
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-mkultra-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:221
+    quote: Подобные эксперименты нам известны по нашумевшей и очень знаменитой ныне уже рассекреченной программе
+    relation: supports
+  - source: magtech-mkultra-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:221
+    quote: это кодовое название секретной программы американского Центрального Разведовательного Управления, имевшей целью
+      поиск и изучение средств манипулирования сознанием
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-mkultra-history
+  claim_en: Retelling Wikipedia, the article says MK-Ultra operated from the early 1950s until at least the late 1960s, the
+    CIA deliberately destroyed its key documents in 1973, which hampered the 1975 US Congress investigation.
+  claim_ru: Пересказывая Википедию, статья говорит, что МК-Ультра действовала с начала 1950-х как минимум до конца 1960-х,
+    ЦРУ намеренно уничтожило ключевые документы в 1973 году, что затруднило расследование Конгресса США в 1975 году.
+  type: observation
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-mkultra-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:221
+    quote: По имеющимся сведениям, программа существовала с начала
+    relation: supports
+  - source: magtech-mkultra-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:221
+    quote: намеренно уничтожило ключевые документы программы
+    relation: supports
+  - source: magtech-mkultra-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:221
+    quote: что значительно затруднило расследование её деятельности
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-mkultra-cameron
+  claim_en: Retelling Wikipedia, the article says that at the Allan Memorial Institute of McGill University in Montreal the
+    psychiatrist Donald Cameron ran experiments with chemicals, LSD and electroconvulsive therapy while subjects heard repeated
+    tape-recorded sounds or commands, aiming to erase memory and completely remake the personality.
+  claim_ru: Пересказывая Википедию, статья говорит, что в Аллан Мемориал Институте Университета Макгилла в Монреале психиатр
+    Дональд Камерон проводил эксперименты с химическими средствами, ЛСД и электросудорожной терапией, при которых испытуемым
+    многократно проигрывали записанные звуки или команды, с целью стереть память и полностью переделать личность.
+  type: observation
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-mkultra-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:221
+    quote: проводил эксперименты, применяя различные химические средства
+    relation: supports
+  - source: magtech-mkultra-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:221
+    quote: Целью данных экспериментов была разработка методов стирания памяти и полной переделки личности
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-helm-mass-control-danger
+  claim_en: The school teaches that the Helm of Ra also let its wearer control the masses, having a mechanism to amplify outgoing
+    brain signals; it destroyed two rulers of Ancient Egypt because influence works both ways, and it required a trained consciousness
+    that not all wearers had.
+  claim_ru: Школа учит, что шлем Ра позволял и управлять сознанием масс, так как усиливал исходящие сигналы мозга; это погубило
+    двух властителей Древнего Египта, поскольку воздействие идёт в обе стороны, и требовалось тренированное сознание, которым
+    обладали не все носители.
+  type: teaching
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magtech-magic-tradition-implicit
+    locator: documents/magical-technologies-part-one/content.ru.md:229
+    quote: так как имел механизм усиления сигналов мозга и сознания посылаемых во вне
+    relation: supports
+  - source: magtech-magic-tradition-implicit
+    locator: documents/magical-technologies-part-one/content.ru.md:229
+    quote: Что погубило в свое время двух властителей
+    relation: supports
+  - source: magtech-magic-tradition-implicit
+    locator: documents/magical-technologies-part-one/content.ru.md:229
+    quote: должно было быть тренированное сознание, которым обладали не все носители
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magtech-magic-tradition-implicit — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: None - a taught claim without source; the record is wrong only if line 229 does not say it.
+  falsifiable_by_ru: Нет — утверждение учения без источника; запись неверна, только если строка 229 этого не говорит.
+  alternatives_en:
+  - The deaths of rulers have ordinary historical causes.
+  alternatives_ru:
+  - Смерти правителей имеют обычные исторические причины.
+  assumptions_en:
+  - Two Egyptian rulers used such a device.
+  - Influence on the masses reacts back on the wearer.
+  assumptions_ru:
+  - Два египетских правителя пользовались таким устройством.
+  - Воздействие на массы обратно действует на носителя.
+- id: f-magtech-barchenko-ogpu-expeditions
+  claim_en: The author says that in Soviet times a hunt for ancient technologies was also deployed, Alexander Barchenko doing
+    research in a special department of the OGPU, equipping and joining expeditions to find them.
+  claim_ru: 'Автор говорит, что в советское время тоже велась охота за древними технологиями: Александр Барченко проводил
+    исследования в особом спецотделе ОГПУ, снаряжая экспедиции и участвуя в них.'
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-barchenko-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:237
+    quote: проводил исследовательские работы в рамках особого спецотдела
+    relation: supports
+  - source: magtech-barchenko-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:237
+    quote: снаряжая и участвуя в экспедициях по поиску древних технологий
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-barchenko-1911-article
+  claim_en: The author says Barchenko's article 'Transmission of thoughts at a distance' was published in the weekly illustrated
+    magazine 'Nature and People' in issue 31 of 1911.
+  claim_ru: Автор говорит, что статья Барченко «Передача мыслей на расстояние» была опубликована в еженедельном иллюстрированном
+    журнале «Природа и люди», № 31 за 1911 год.
+  type: observation
+  polarity: positive
+  scope_en: The article retells or leans on the named source; the source was not opened.
+  scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-barchenko-article
+    locator: documents/magical-technologies-part-one/content.ru.md:241
+    quote: широко известна его статья
+    relation: supports
+  - source: magtech-barchenko-article
+    locator: documents/magical-technologies-part-one/content.ru.md:241
+    quote: опубликованная в еженедельном иллюстрированном журнале
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-magtech-stalin-hitler-gurdjieff
+  claim_en: The author states that Stalin and Hitler themselves were pupils of Gurdjieff and shows a documentary 'Hitler,
+    Stalin and Gurdjieff'; the text does not say what in the linked pages supports the claim.
+  claim_ru: Автор утверждает, что и Сталин, и Гитлер были учениками Гурджиева, и приводит документальный фильм «Гитлер, Сталин
+    и Гурджиев»; текст не говорит, что именно в приведённых страницах это подтверждает.
+  type: observation
+  polarity: positive
+  scope_en: Stated in one line; the linked Wikipedia page and the film are not cited at a passage.
+  scope_ru: Утверждение в одну строку; страница Википедии и фильм не процитированы по месту.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-gurdjieff-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:249
+    quote: Следует обратить внимание но то, что и сам
+    relation: supports
+  - source: magtech-gurdjieff-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:249
+    quote: были учениками
+    relation: supports
+  - source: magtech-gurdjieff-film
+    locator: documents/magical-technologies-part-one/content.ru.md:257
+    quote: Документальный канала Россия, фильм
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0506
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-chk-magtech-smirnov-wiki-1
+  claim_en: 'Source check of f-magtech-smirnov-known-for-mind-control: what the article attributes to ''magtech-smirnov-wiki''
+    is supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-magtech-smirnov-known-for-mind-control: то, что статья приписывает «magtech-smirnov-wiki»,
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Igor Smirnov (scientist) - Wikipedia, as linked. One attribution of the article, checked against the
+    source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Igor Smirnov (scientist) - Wikipedia, as linked. Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: magtech-smirnov-wiki
+    locator: documents/magical-technologies-part-one/content.ru.md:135
+    quote: наиболее известным своей ролью в исследованиях контроля над сознанием во времена СССР
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-12, magtech-smirnov-wiki #1), verdict supported. Difference: The wording matches. This only shows
+      what Wikipedia says; it is not evidence that Smirnov did such research. The article''s "Russian scientist" and the "ru
+      mirror" quote were not checked. Verifier: pass — Quote re-found verbatim in the re-opened source; ASRP line read and
+      matches asrp_says; verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"best known for his role in Soviet-era mind control research" — en.wikipedia.org Igor_Smirnov_(scientist),
+      lead; also lead phrase "an obscure field of human behavior study he called ''psychoecology''"'
+    result: consistent

@@ -1,0 +1,73 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-biologically-harmonized-neurointerfaces-from-invasive-elec
+  path: documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids
+  title_en: 'Biologically harmonized neurointerfaces: from invasive electrodes to autologous organoids'
+  title_ru: 'Биологически согласованные нейроинтерфейсы: от инвазивных электродов к аутологичным органоидам'
+  genre: review
+  topic: ai-and-software
+  author_en: null
+  series: null
+  thesis_en: Rigid invasive electrodes (Utah array, Neuropixels, Neuralink) are limited by glial scarring, mechanical mismatch
+    and suppressed plasticity, so the article suggests the future of neurotechnology may lie in biohybrid interfaces built
+    on autologous neural organoids that integrate with the brain's own rhythms.
+  thesis_ru: Жёсткие инвазивные электроды (Utah array, Neuropixels, Neuralink) ограничены глиальным рубцом, механическим несоответствием
+    и подавлением пластичности, поэтому статья предполагает, что будущее нейротехнологий может лежать в биогибридных интерфейсах
+    на аутологичных нейрональных органоидах, согласованных с ритмами мозга.
+  rests_on:
+  - finding: f-neuro-organoid-foreign-body-glial-scar
+    relation: supports
+  - finding: f-neuro-organoid-mechanical-mismatch
+    relation: supports
+  - finding: f-neuro-organoid-electrodes-suppress-plasticity
+    relation: supports
+  - finding: f-neuro-organoid-long-term-stability-unresolved
+    relation: supports
+  - finding: f-neuro-organoid-organoids-oscillations
+    relation: supports
+  - finding: f-neuro-organoid-transplant-integration-claim
+    relation: hypothesis_source
+  - finding: f-neuro-organoid-autologous-no-rejection
+    relation: hypothesis_source
+  - finding: f-neuro-organoid-biological-ally-future
+    relation: hypothesis_source
+  source_base_en: 'A literature-style essay: about a dozen and a half works are cited in text by author and year, but only
+    seven are in the reference list (with PubMed, PMC or Nature links); seven in-text citations (Hochberg 2012, Campbell and
+    Wu 2018, Barrese 2013, Prasad 2014, Steinmetz 2021, Trujillo 2019, Neuralink 2024) have no entry. The step from electrode
+    limits (cited) to organoid solution (largely uncited for the transplant claims) is argued in the author''s own voice;
+    no own data, and no human result for autologous organoid interfaces.'
+  source_base_ru: 'Эссе в стиле обзора: около полутора десятков работ цитируется в тексте по автору и году, но в списке литературы
+    только семь (со ссылками PubMed, PMC, Nature); для семи цитат (Hochberg 2012, Campbell и Wu 2018, Barrese 2013, Prasad
+    2014, Steinmetz 2021, Trujillo 2019, Neuralink 2024) записей нет. Переход от ограничений электродов (с цитатами) к органоидному
+    решению (в части трансплантации без цитат) аргументирован голосом автора; собственных данных нет, результатов на человеке
+    для аутологичных органоидных интерфейсов нет.'
+  links_internal: []
+  links_research: []
+  links_other_hubs:
+  - target: 'company: Neuralink (clinical update, 2024)'
+    relation: cites
+    note_en: Named as a device maker whose first patient had thread retraction.
+    note_ru: Назван как производитель устройства, у первого пациента которого произошла ретракция нитей.
+  shielding_en: null
+  shielding_ru: null
+  open_questions_en:
+  - Which exact works are Hochberg 2012, Campbell and Wu 2018, Barrese 2013, Prasad 2014, Steinmetz 2021, Trujillo 2019 and
+    the Neuralink 2024 update (not in the reference list)?
+  - Does the cited micromotion paper support the Young's modulus figures?
+  - Which source supports the animal transplantation integration claim (angiogenesis, synapses, resonance)?
+  - Does ASRP have a project on neurointerfaces or organoids that this article feeds (asrp-drift is EEG neurofeedback, not
+    organoids)?
+  open_questions_ru:
+  - Какие именно работы скрываются за Hochberg 2012, Campbell и Wu 2018, Barrese 2013, Prasad 2014, Steinmetz 2021, Trujillo
+    2019 и обновлением Neuralink 2024 (в списке литературы их нет)?
+  - Подтверждает ли цитируемая работа о микродвижениях значения модуля Юнга?
+  - Какой источник подтверждает утверждение об интеграции при трансплантации у животных (ангиогенез, синапсы, резонанс)?
+  - Есть ли в ASRP проект по нейроинтерфейсам или органоидам, который питает эту статью (asrp-drift — это ЭЭГ-нейробиоуправление,
+    а не органоиды)?
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
