@@ -1481,13 +1481,18 @@ def build_series_page(sr, lang, h):
     words = sum(d.words for _, d in rows)
     shelves = sorted({d.shelf for _, d in rows})
     shelf_links = ", ".join(f"[{shelf_name(h, x, lang)}](../shelves/{x}{s}.md)" for x in shelves)
+    nd = sum(bool(d.date) for _, d in rows)
     if lang == "en":
+        span = (f"Published {first} to {last} (dates of the school's site)" if first != last or nd == n else
+                f"Date known for {nd} of {n} parts ({first})")
         out.append(f"{n} {plural(n, lang)}: {both} in Russian and English, {ru} Russian only, {en} English only. "
-                   f"Published {first} to {last} (dates of the school's site). About {num(words, lang)} words in the "
+                   f"{span}. About {num(words, lang)} words in the "
                    f"longer language of each text. Shelf: {shelf_links}.\n")
     else:
+        span = (f"Опубликованы {ru_date(first)} – {ru_date(last)} (даты сайта школы)" if first != last or nd == n else
+                f"Дата известна у {nd} из {n} частей ({ru_date(first)})")
         out.append(f"{n} {plural(n, lang)}: на русском и английском — {both}, только на русском — {ru}, только на "
-                   f"английском — {en}. Опубликованы {ru_date(first)} – {ru_date(last)} (даты сайта школы). Около "
+                   f"английском — {en}. {span}. Около "
                    f"{num(words, lang)} слов в более длинной версии каждого текста. Полка: {shelf_links}.\n")
     if sid in SERIES_FIG:
         out.append(fig(SERIES_FIG[sid], lang, "../../") + "\n")

@@ -6,7 +6,7 @@
 
 Four articles on voice AI over telephone lines; parts 3 and 4 name their predecessors in the text.
 
-4 texts: 4 in Russian and English, 0 Russian only, 0 English only. Published 2025-10-21 to 2025-10-21 (dates of the school's site). About 9,653 words in the longer language of each text. Shelf: [Telephony and voice AI](../shelves/telephony.md).
+4 texts: 4 in Russian and English, 0 Russian only, 0 English only. Date known for 1 of 4 parts (2025-10-21). About 9,653 words in the longer language of each text. Shelf: [Telephony and voice AI](../shelves/telephony.md).
 
 ## Reading order
 
