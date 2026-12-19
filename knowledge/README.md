@@ -11,7 +11,7 @@ Machine-readable knowledge of this repository under the ASRP knowledge standard 
 | Record status | proven 919 · stated 1399 · open 195 |
 | Basis | study-text 1458 · own-text 1040 · own-data 15 |
 | Sources (`sources.yaml`) | 799 (from 842 before merging duplicates) — resolved 212 · probable 330 · unresolved 257 |
-| Runs (`runs/`) | extract 29 · semantic 35 · sources 1 |
+| Runs (`runs/`) | extract 29 · semantic 35 · sources 1 · spot-check 1 |
 
 `manifest.yaml` holds the counts, the map of merged source ids (`source_aliases`) and documents not extracted.
 Check: `python3 tools/check_knowledge.py <this repo>` from asrp.memory (0 errors at assembly).
