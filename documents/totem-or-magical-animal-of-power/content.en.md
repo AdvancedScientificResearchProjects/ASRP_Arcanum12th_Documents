@@ -1,4 +1,3 @@
-Horizontal Rule
 ### "Totem" or "Magical Animal Powers"
 
 [An](images/1-grabwlyl82bexsenayw3vg/metadata.yaml)

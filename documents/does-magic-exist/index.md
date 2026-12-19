@@ -39,7 +39,7 @@ However, for most people, the moment of insight and enlightenment never comes. W
 
 Every day, these People encounter phenomena and objects directly related to both radio waves and Magic.
 
-[image](images/0-atwhgon1bvxal9g1/metadata.yaml) Translate to English
+[image](images/0-atwhgon1bvxal9g1/metadata.yaml)
 
 For example, the Schumann resonance is a radio wave that synchronizes the work of the human brain, biological beings worldwide. Or [***GSM***](https://en.wikipedia.org/wiki/GSM) networks of mobile operators that allow people to use mobile phones.
 
@@ -166,7 +166,7 @@ His name was [***Ignaz Semmelweis***](https://en.wikipedia.org/wiki/Ignaz_Semmel
 
 He was born in 1818 in the town of Oberdöbling near Vienna. He graduated from the University of Vienna, specializing as a physician-obstetrician. After graduation, he worked in a maternity hospital. From 1851, he headed the Hospital of St. Roch, and later began teaching at the University in Budapest as a professor. During his scientific career, he studied the causes of puerperal fever in women (sepsis). At that time, the mortality rate in maternity hospitals was very high, reaching about 30-50%! This significantly exceeded the mortality rate during home births. Investigating this issue, [***Ignaz***](https://en.wikipedia.org/wiki/Ignaz_Semmelweis) speculated that the lack of adherence to sanitary practices in hospitals during medical procedures could be the cause. Doctors could attend births immediately after performing autopsies or returning from infectious disease wards, merely wiping their hands with a cloth.
 
-[image](images/0-d-jvfwx-ozzedjyi/metadata.yaml) Translate to English
+[image](images/0-d-jvfwx-ozzedjyi/metadata.yaml)
 
 Ignaz Semmelweis required the staff to disinfect their hands using a solution of chlorinated lime. Thanks to this, he managed to reduce the mortality rate of mothers and newborns by more than 7 times—to 2.5%! This discovery seemed self-evident, but in the [***medical-scientific community***](https://en.wikipedia.org/wiki/Scientific_community), it was met not only with rejection but also sharp criticism, including towards the doctor himself. He was prohibited from publishing statistics on mortality reduction and furthermore, was dismissed from the clinic where he worked. Semmelweis participated in scientific and medical communities, organized physician training, and engaged in other educational activities. However, his efforts yielded no results during his lifetime, and maternal deaths continued. The medical community was so inflexible and unwilling to change established practices that not even the suicide of another doctor—Gustav Michaelis—could convince them. He was one of the few who began using antiseptics in his practice and achieved a reduction in patient mortality. The suicide of a close person due to puerperal fever and the realization of the community's unwillingness to change their views led him to commit suicide. There is information that a colleague and family physician of [***Semmelweis***](https://en.wikipedia.org/wiki/Ignaz_Semmelweis) prepared documents to have him sent to a psychiatric hospital. [***Semmelweis***](https://en.wikipedia.org/wiki/Ignaz_Semmelweis) was deceived into visiting a madhouse, and when he realized what was happening, he was beaten, put in a straitjacket, and placed in a dark room. He was treated with cold water dousing and laxatives. [***Semmelweis***](https://en.wikipedia.org/wiki/Ignaz_Semmelweis) died two weeks after such treatment. Recognition of [***Semmelweis***](https://en.wikipedia.org/wiki/Ignaz_Semmelweis) as the founder of asepsis and his contributions to medicine only occurred after his death. Today, in psychology, there is a concept of the [***“Semmelweis Reflex”***](http://neveev.ru/articles/Semmelweis%20reflex/)—it denotes the rejection of new data based on contradicting established beliefs.
 
@@ -194,7 +194,7 @@ And until there appear ***Magi*** so powerful that they cannot instantly summon 
 
 *Unlike Copernicus' works, Giordano Bruno's books remained on the Index of Forbidden Books until its final publication in 1948.*
 
-Translate to English [The Teachings of Don Juan: A Yaqui Way of Knowledge](images/0-qlsm-vxitxrashhm/metadata.yaml)
+[The Teachings of Don Juan: A Yaqui Way of Knowledge](images/0-qlsm-vxitxrashhm/metadata.yaml)
 
 *The Teachings of Don Juan: A Yaqui Way of Knowledge*
 

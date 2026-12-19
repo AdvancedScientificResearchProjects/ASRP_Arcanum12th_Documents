@@ -1,6 +1,6 @@
 # What is 'Cocoon'— a fragment of the course—'The Art of Dreaming'—'The First Gate' (second lecture, second cycle—part one)—'The Concept of “Cocoon” in “Magic”'
 
-Horizontal Rule
+---
 
 ### What is “The Cocoon” - a fragment of the course “The Art of Dreaming” - “The First Gates” (second lecture, second cycle - part one) - The Concept of “The Cocoon” in “Magic”
 

@@ -90,7 +90,7 @@ Despite the secret activities in [***Area 51***](https://en.wikipedia.org/wiki/A
 
 *Podcast Lord Denis Banchenko , interview with psychologist Yulia Khimyak about higher and extraterrestrial civilizations part one.*
 
-Horizontal Rule
+---
 
 - [***Beginning***](https://link.medium.com/MFPsYqmwVgb)
 - [***Background (Part Two)***](https://link.medium.com/kbFKJYwwVgb)
@@ -98,7 +98,7 @@ Horizontal Rule
 - [***Background (Part Four)***](https://link.medium.com/mdVSrgmaZgb)
 - [***Background (Part Five)***](https://link.medium.com/yJXF7I64chb)
 
-Horizontal Rule
+---
 
 - [***Continuation (seventh part)***](https://link.medium.com/8Yq7mUKNghb)
 - [***Continuation (eighth part)***](https://link.medium.com/NBQqrbaDihb)

@@ -60,25 +60,25 @@ Analyzing my experience, I distilled the following lessons as a CTO from my own 
 
 *10 Lessons of a CTO from an AI Exam*
 
-2. **Delegate tasks through agents.**Don’t try to pack all logic into one “super-agent” — such systems often collapse under their own weight due to overloaded instructions. A team of specialized agents provides better accuracy and scalability. Break the project into stages and wrap separate functionalities into individual agents.
+1. **Delegate tasks through agents.**Don’t try to pack all logic into one “super-agent” — such systems often collapse under their own weight due to overloaded instructions. A team of specialized agents provides better accuracy and scalability. Break the project into stages and wrap separate functionalities into individual agents.
 
-4. **Design architecture with tokens in mind.**Limit the size of requests and responses (configure `max_output_tokens`), and use session state and memory services to avoid sending redundant context to the model. This reduces computational costs and speeds up the system.
+2. **Design architecture with tokens in mind.**Limit the size of requests and responses (configure `max_output_tokens`), and use session state and memory services to avoid sending redundant context to the model. This reduces computational costs and speeds up the system.
 
-6. **Leverage ADK’s strengths.**Beyond `LlmAgent`, learn to use `SequentialAgent` and other workflow agents — they add reliability and predictability to processes. Transform agents into AgentTools for flexible interaction, so the main agent can call the right “specialist” at the right time.
+3. **Leverage ADK’s strengths.**Beyond `LlmAgent`, learn to use `SequentialAgent` and other workflow agents — they add reliability and predictability to processes. Transform agents into AgentTools for flexible interaction, so the main agent can call the right “specialist” at the right time.
 
-8. **Parallelize independent tasks.**If a chain has steps that don’t depend on each other, run them in parallel. ADK offers `ParallelAgent` for this. For example, searching for information and checking answers can be done simultaneously, saving time without compromising quality.
+4. **Parallelize independent tasks.**If a chain has steps that don’t depend on each other, run them in parallel. ADK offers `ParallelAgent` for this. For example, searching for information and checking answers can be done simultaneously, saving time without compromising quality.
 
-10. **Track session and state.**Store essential data (temporary results, counters, output keys) in `ctx.session.state`. This makes implementation more transparent and helps agents switch context. Clearly define output\_key to pass data between agents without unnecessary duplication.
+5. **Track session and state.**Store essential data (temporary results, counters, output keys) in `ctx.session.state`. This makes implementation more transparent and helps agents switch context. Clearly define output\_key to pass data between agents without unnecessary duplication.
 
-12. **Add feedback and validation.**A good agent double-checks its work: I created a separate reviewer agent that ensures quality before delivering the final result. This allows errors to be caught early and enables iterative improvement (e.g., returning “failure” and requesting refinement).
+6. **Add feedback and validation.**A good agent double-checks its work: I created a separate reviewer agent that ensures quality before delivering the final result. This allows errors to be caught early and enables iterative improvement (e.g., returning “failure” and requesting refinement).
 
-14. **Log and analyze.**Implement callbacks and logging (e.g., **AgentOps**, **Phoenix**, or custom solutions). Understanding how agents interact and how many resources are consumed is crucial for optimization and system stability.
+7. **Log and analyze.**Implement callbacks and logging (e.g., **AgentOps**, **Phoenix**, or custom solutions). Understanding how agents interact and how many resources are consumed is crucial for optimization and system stability.
 
-16. **Embrace experimentation.**Working with AI is a continuous experiment. Models can surprise you, so patience and adaptability are essential. Even failed attempts teach us something new.
+8. **Embrace experimentation.**Working with AI is a continuous experiment. Models can surprise you, so patience and adaptability are essential. Even failed attempts teach us something new.
 
-18. **Collaboration with AI is the new standard.**Learn to treat LLMs as “colleagues”: give clear tasks, verify results, and combine ideas. This shifts the culture of development from purely human-driven to a hybrid “human + AI” approach.
+9. **Collaboration with AI is the new standard.**Learn to treat LLMs as “colleagues”: give clear tasks, verify results, and combine ideas. This shifts the culture of development from purely human-driven to a hybrid “human + AI” approach.
 
-20. **The future belongs to learning.**From a philosophical perspective: invest in knowledge and knowledge-sharing. The exam as a project is not just a lesson for students, but also for developers. Continuous learning, readiness to adapt, and the ability to teach others are what will keep us in step with technology.
+10. **The future belongs to learning.**From a philosophical perspective: invest in knowledge and knowledge-sharing. The exam as a project is not just a lesson for students, but also for developers. Continuous learning, readiness to adapt, and the ability to teach others are what will keep us in step with technology.
 
 I invite everyone interested in creating LLM agents to join my author’s [course](https://arcanum12th.education/en/courses/8ca42d7c-962e-40bb-98ae-00bc8cb34ea1). In it, I share practical development experience, explain the capabilities of Google ADK, and demonstrate how to apply the techniques described here in practice. Together, we will learn how to build reliable systems!
 

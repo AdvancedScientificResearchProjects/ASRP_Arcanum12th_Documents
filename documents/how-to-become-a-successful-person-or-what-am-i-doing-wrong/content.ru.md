@@ -242,7 +242,7 @@
 
 > [\* Если Вы прочитали статью и она Вам очень понравилась. Поддержите Автора в виде donation, о философии и смысле donation, Вы можете прочитать по этой ссылке. Это позволит иметь стимул к дальнейшему развитию и написанию статей, по интересным Вам темам.](https://www.facebook.com/2230009027245337/posts/2414314442148127?sfns=mo)
 
-![](images/photo-by-the-author-of-this-article-lord-banchenko-denis-yurievich/original.bin)
+![](images/photo-by-the-author-of-this-article-lord-banchenko-denis-yurievich/original.jpeg)
 
 *© Фото автора данной статьи Лорд Банченко Дениса Юрьевича .*
 

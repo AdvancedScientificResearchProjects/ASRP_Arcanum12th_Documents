@@ -50,11 +50,11 @@ Since the book itself exists only in paper form, and in Russian there is only on
 
 > [**Our time's greatest task Edvard Neovius**—the original book in **Swedish** language.](https://www.sls.fi/sv/blogg/pa-bibliotekets-hyllor-var-tids-storsta-uppgift)
 
-Horizontal Rule
+---
 
 - [***Beginning***](https://link.medium.com/MFPsYqmwVgb)
 
-Horizontal Rule
+---
 
 - [***Continuation (Part Three)***](https://link.medium.com/tMiUPaiZWgb)
 - [***Continuation (Part Four)***](https://link.medium.com/mdVSrgmaZgb)
@@ -65,7 +65,9 @@ Horizontal Rule
 - [***Continuation (Part Nine)***](https://link.medium.com/kmAxssoAvhb)
 - [***Continuation (Part Ten)***](https://link.medium.com/kmAxssoAvhb)
 
-Horizontal Rule ["©](images/1-qob9hkf3hq688plfjrfz1w/metadata.yaml)
+---
+
+["©](images/1-qob9hkf3hq688plfjrfz1w/metadata.yaml)
 
 *© Photo by the author of this article - Lord Banchenko Denis Yurievich .*
 

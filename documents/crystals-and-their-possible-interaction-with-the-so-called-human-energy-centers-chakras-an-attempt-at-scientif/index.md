@@ -2,6 +2,8 @@
 
 ## EN
 
+*English translation pending; the text below is the Russian original.*
+
 ### Научная контекстуализации понятий: “Чакры”, “Аура” и “Каналы”
 
 В одной из статьей размещённой на ResaerchGate - [“Biofield and Electric Body: Bridging Ancient Knowledge and Modern Science, Contextualizing and Demystifying Energy Medicine”](https://www.researchgate.net/publication/393647950_BIOFIELD_AND_ELECTRIC_BODY_BRIDGING_ANCIENT_KNOWLEDGE_AND_MODERN_SCIENCE_CONTEXTUALIZING_AND_DEMYSTIFYING_ENERGY_MEDICINE) доктор философии из [Калифорнийского института гуманитарных наук Federico Emmanuel Miraglia](https://www.wscuc.org/institutions/california-institute-for-human-science/) предпринимает попытку переосмыслить абстрактные понятия такие как — “чакры”, “аура” и “энергетические каналы” (нади/меридианы) — через призму научного подхода, выявляя их возможные материальные основы в человеческом теле. Вместо мистических интерпретаций, которыми овеяна данная тема, он предлагает систематический анализ, основанный на физиологических и биофизических механизмах.

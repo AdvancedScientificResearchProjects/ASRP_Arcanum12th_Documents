@@ -46,7 +46,7 @@ The second is the film [***Taken***](https://en.wikipedia.org/wiki/Taken_%28mini
 
 In fact, such a state of affairs is not far from the truth, we genuinely do not know where in [***DNA***](https://en.wikipedia.org/wiki/Deoxyribonucleic_acid) of certain individuals these sequences are present, as a result of unknown ***genetic experiments conducted by representatives of other highly developed civilizations*** or as a result of ***humanity being descendants of previous highly developed civilizations*** that created [***flying saucers***](https://en.wikipedia.org/wiki/Flying_saucer) ***found in archaeological excavations***. Nevertheless, individual elements of this story come together to form a quite understandable mosaic. Thus, [***Andrey Olegovich Bezrukov—a Russian illegal intelligence officer, retired colonel of the Foreign Intelligence Service***](https://en.wikipedia.org/wiki/Andrey_Bezrukov), who spent most of his life on the [***territory*** ***of the USA***](https://en.wikipedia.org/wiki/Territories_of_the_United_States) as a ***undercover spy*** having access to ***classified information***, and also being part of ***closed layers of American elite society***, in one of his interviews states that the American film industry and Hollywood in particular have long ceased to be a factory of dreams in the classical sense of the term. Currently, the [***US film industry***](https://en.wikipedia.org/wiki/Film_industry) is a venture company that adapts quite real stories, or the probable real development of future events in certain situations. It has long ceased to be solely the fantasy of screenwriters. You can find photo materials from the official ***CIA archive*** on this topic by following [this link](https://www.cia.gov/static/105bd8290b90de13ee136fecc9fe863f/cia-role-study-UFOs.pdf).
 
-Horizontal Rule
+---
 
 - [***Beginning***](https://link.medium.com/MFPsYqmwVgb)
 - [***Background (Part Two)***](https://link.medium.com/kbFKJYwwVgb)
@@ -57,11 +57,13 @@ Horizontal Rule
 - [***Continuation (Part Seven)***](https://link.medium.com/8Yq7mUKNghb)
 - [***Background (Part Eight)***](https://link.medium.com/NBQqrbaDihb)
 
-Horizontal Rule
+---
 
 - [***Continuation (Part Ten)***](https://link.medium.com/kmAxssoAvhb)
 
-Horizontal Rule ["©](images/1-5yn37tr9gzchz6wdmo9zjq/metadata.yaml)
+---
+
+["©](images/1-5yn37tr9gzchz6wdmo9zjq/metadata.yaml)
 
 *© Photo of the author of this article - Lord Banchenko Denis Yurievich.*
 
