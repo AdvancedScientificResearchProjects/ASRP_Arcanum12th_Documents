@@ -1,0 +1,1987 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-magic-electricity-analogy
+  claim_en: 'The author argues that people do not doubt electricity although they do not see it, so doubting Magic is a paradox:
+    both are known only through derivatives.'
+  claim_ru: 'Автор доказывает, что люди не сомневаются в электричестве, хотя его не видят, поэтому сомнение в Магии парадоксально:
+    обе известны лишь через производные проявления.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:3
+    quote: they do not freeze in shock at the thought of whether electricity exists
+    relation: supports
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:11
+    quote: no one ever directly sees Magic, with rare exceptions, mostly just derivatives
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges line 3 (people do not doubt electricity) with line 11 (Magic seen only through derivatives); the quotes
+      do not state that electricity is unseen/known via derivatives (that is line 5), so 'both are known only through derivatives'
+      and 'doubting Magic is a paradox' are assembled, not quoted.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-electricity-not-understood
+  claim_en: The author says 99% of people, even professionals, do not know what electricity is, and that nobody really understands
+    it despite school teaching.
+  claim_ru: Автор говорит, что 99% людей, даже профессионалов, не знают, что такое электричество, и что его никто по-настоящему
+    не понимает, несмотря на школьное обучение.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:5
+    quote: 99% of people have no idea what electricity is, even those who are professionally involved with it
+    relation: supports
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:5
+    quote: no one really understands this phenomenon
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-author-electronics-background
+  claim_en: The author says he has long had a direct relationship with electronics, electricity and official energy-sector
+    work, and speaks from that.
+  claim_ru: Автор говорит, что давно напрямую связан с электроникой, электричеством и официальной энергетикой, и говорит исходя
+    из этого.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:5
+    quote: I can tell you this as someone who has had a direct relationship with electronics and electricity for a long time
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says 'official energy-sector work'; the text says only 'even with energy in its official sense', which does
+      not state sector work; claim goes beyond the quote.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-magic-derivatives
+  claim_en: 'The article lists what is seen of Magic: predictions, influence on situations, people, relationships, weather
+    and other biological objects, telepathy, clairvoyance and rarely telekinesis; none of it is shown with data.'
+  claim_ru: 'Статья перечисляет, что видно от Магии: предсказания, влияние на ситуации, людей, отношения, погоду и другие
+    биологические объекты, телепатию, ясновидение и редко телекинез; данные не приводятся.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:11
+    quote: predictions, influencing situations, influencing people, influencing relationships, influencing the weather
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim adds 'none of it is shown with data', which the text does not say (an absence inferred by the writer); the
+      quote also stops mid-list.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-not-faith
+  claim_en: The article says Magic has nothing to do with matters of faith in principle, and compares disbelief in it to doubting
+    radio waves that nobody touches.
+  claim_ru: Статья говорит, что Магия принципиально не связана с верой, и сравнивает неверие в неё с сомнением в радиоволнах,
+    которых никто не касается.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:26
+    quote: Magic has nothing to do with matters of faith in principle
+    relation: supports
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:26
+    quote: no one doubts the existence of radio waves, right, even though they have never seen them directly
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-test-daily
+  claim_en: The article says people "test Magic every day" and links a post inviting readers to put a question to a tarologist.
+  claim_ru: Статья говорит, что люди «проверяют Магию каждый день», и даёт ссылку на пост с приглашением задать вопрос тарологу.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-facebook-series
+    locator: documents/does-magic-exist/content.en.md:28
+    quote: 'Although here We test Magic every day:'
+    relation: supports
+  - source: banchenko-facebook-series
+    locator: documents/does-magic-exist/content.en.md:32
+    quote: WELL, WHO WILL DARE AND ASK A TAROLOGIST A QUESTION
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Text says ''here We test Magic every day'' (the author''s ''We''); claim turns it into ''people test Magic every
+      day'', changing who does it. | Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-facebook-series —
+      not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-schumann-resonance
+  claim_en: The article says the Schumann resonance is a radio wave that synchronizes the work of the human brain and of biological
+    beings worldwide.
+  claim_ru: Статья говорит, что резонанс Шумана — радиоволна, синхронизирующая работу мозга человека и биологических существ
+    по всему миру.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: science-literature-implicit
+    locator: documents/does-magic-exist/content.en.md:40
+    quote: the Schumann resonance is a radio wave that synchronizes the work of the human brain, biological beings worldwide
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): science-literature-implicit — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-gsm-example
+  claim_en: The article gives GSM mobile-operator networks as an example of radio waves people use but cannot see.
+  claim_ru: Статья приводит сети мобильных операторов GSM как пример радиоволн, которыми люди пользуются, но не видят их.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: gsm-wikipedia
+    locator: documents/does-magic-exist/content.en.md:40
+    quote: networks of mobile operators that allow people to use mobile phones
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-faith-in-scientists
+  claim_en: The article says laypeople believe in radio waves only because a number of more advanced scientists generated
+    the idea, researched, published, taught others and built devices and a production base, so the public receives only the
+    end product.
+  claim_ru: Статья говорит, что вера обывателей в радиоволны держится на том, что более развитые учёные придумали идею, исследовали,
+    опубликовали, обучили других и создали приборы и производственную базу, а публика получает лишь конечный продукт.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:46
+    quote: their entire faith is based on the fact that some number of scientists
+    relation: supports
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:46
+    quote: This product is education, structured knowledge
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-invisible-radiation-viruses
+  claim_en: The article says people do not see radiation, viruses, bacteria or some chemical substances and without devices
+    would not know of them.
+  claim_ru: Статья говорит, что люди не видят радиацию, вирусы, бактерии и некоторые химические вещества и без приборов не
+    знали бы о них.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: science-literature-implicit
+    locator: documents/does-magic-exist/content.en.md:46
+    quote: People also do not see radiation, and if they did not have devices, they would never have known about it
+    relation: supports
+  - source: science-literature-implicit
+    locator: documents/does-magic-exist/content.en.md:46
+    quote: The same story applies to viruses, bacteria, and some chemical substances.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): science-literature-implicit — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-chernobyl-fishermen
+  claim_en: The author recalls a documentary about Chernobyl in which fishermen watched the fire from dozens of kilometres
+    away and came home with charred skin without understanding what had happened.
+  claim_ru: Автор вспоминает документальный фильм о Чернобыле, где рыбаки наблюдали пожар за десятки километров и вернулись
+    домой с обожжённой кожей, не понимая, что произошло.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: chernobyl-documentary-unnamed
+    locator: documents/does-magic-exist/content.en.md:52
+    quote: Once I was watching a documentary film about
+    relation: supports
+  - source: chernobyl-documentary-unnamed
+    locator: documents/does-magic-exist/content.en.md:52
+    quote: fishermen saw a fire from dozens of kilometers away
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-decay-captions
+  claim_en: Image captions give a textbook-style account of radioactive decay (alpha, beta, gamma; neodymium-144, lithium-8,
+    sodium-24) and say a Geiger counter turns radiation into electrical signals.
+  claim_ru: Подписи к рисункам дают учебниковое описание радиоактивного распада (альфа, бета, гамма; неодим-144, литий-8,
+    натрий-24) и говорят, что счётчик Гейгера превращает излучение в электрические сигналы.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: science-literature-implicit
+    locator: documents/does-magic-exist/content.en.md:56
+    quote: Despite being invisible, radioactive radiation can be detected by electronic devices.
+    relation: supports
+  - source: science-literature-implicit
+    locator: documents/does-magic-exist/content.en.md:60
+    quote: the nucleus of neodymium-144 undergoes alpha decay
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): science-literature-implicit — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-fear-of-new-lower-castes
+  claim_en: The school teaches that the unknown is scary, new ideas are always rejected by insufficiently educated people, and
+    fear rules chiefly in the lower Castes; the author refers to his caste articles.
+  claim_ru: Школа учит, что неизвестное пугает, новое всегда отвергается недостаточно образованными людьми, а страх правит прежде
+    всего в низших Кастах; автор отсылает к своим статьям о кастах.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-facebook-series
+    locator: documents/does-magic-exist/content.en.md:66
+    quote: the unknown is always scary, especially for those with a strong animal instinct
+    relation: supports
+  - source: banchenko-facebook-series
+    locator: documents/does-magic-exist/content.en.md:66
+    quote: fear rules in the lower
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the lines cited do not tie fear of the unknown and rejection of novelty to insufficiently
+    educated people and to the lower Castes. The causal claim itself would be shown false by observing that rejection of novelty
+    is not more common among those with less education or a lower rank on the author's caste scale.
+  falsifiable_by_ru: Запись неверна, если в указанных строках страх перед неизвестным и отвержение нового не связаны с недостаточно
+    образованными людьми и низшими Кастами. Сама причинная идея опровергается наблюдением, что отвержение нового не чаще у
+    менее образованных или стоящих ниже по шкале каст автора.
+  alternatives_en:
+  - 'Rejection of novelty has other causes: vested interests, institutional inertia, lack of evidence.'
+  - Fear of the unknown is common to all groups, not tied to a caste.
+  alternatives_ru:
+  - 'Отвержение нового имеет другие причины: корыстные интересы, институциональная инерция, недостаток доказательств.'
+  - Страх перед неизвестным свойствен всем группам и не привязан к касте.
+  assumptions_en:
+  - The author's caste scheme is valid and measurable.
+  - Education level and caste can be told apart.
+  assumptions_ru:
+  - Схема каст автора верна и измерима.
+  - Уровень образования и касту можно различить.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-facebook-series — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-caste-reading-list
+  claim_en: Nine of the linked posts (items 3-9 and 1-2) are the author's own pieces on castes, motivation, relationships
+    of the second and third castes, a film example and a family example.
+  claim_ru: Ряд ссылок (пункты 3-9 и 1-2) — собственные тексты автора о кастах, мотивации, отношениях второй и третьей каст,
+    примере из кино и семейном примере.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-facebook-series
+    locator: documents/does-magic-exist/content.en.md:76
+    quote: MOTIVATION AND VALUE SCALE OR CONTINUATION OF THE STORY WITH CASTES
+    relation: supports
+  - source: banchenko-facebook-series
+    locator: documents/does-magic-exist/content.en.md:116
+    quote: EXAMPLE OF COMMUNICATION IN A FAMILY WHERE BOTH SPOUSES ARE OF THE THIRD CASTE
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim says nine linked posts (items 3-9 and 1-2) are the author''s pieces on castes; items 1-2 are not on castes,
+      3-9 are seven items, and the text does not say these are the author''s own pieces; the claim is inferred from titles.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-facebook-series — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-lack-of-magicians-science
+  claim_en: The article says people fear Magic because there are too few true Magicians who study Magic as a science and can
+    pass structured material on, as geometry or physics is taught at school.
+  claim_ru: Статья говорит, что люди не понимают Магию и боятся её из-за нехватки настоящих Магов, изучающих Магию как науку
+    и передающих структурированный материал, как в школе преподают геометрию и физику.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:124
+    quote: It all comes down to the lack of true
+    relation: supports
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:124
+    quote: explaining this knowledge just like the basics of geometry, mathematics, and physics are explained in school
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the lines cited do not give the lack of Magicians who study Magic as a science
+    as the reason people do not understand and fear it. The idea itself would be shown false if people's understanding of
+    and attitude to Magic did not change when structured, school-style teaching of it became available.
+  falsifiable_by_ru: Запись неверна, если в указанных строках причиной непонимания и страха не названа нехватка Магов, изучающих
+    Магию как науку. Сама идея опровергается, если понимание и отношение людей к Магии не меняются при появлении структурированного,
+    школьного преподавания.
+  alternatives_en:
+  - People distrust Magic because no effect of it has been shown, not because of too few teachers.
+  - Disbelief comes from worldview or upbringing.
+  alternatives_ru:
+  - Люди не доверяют Магии, потому что её действие не показано, а не из-за нехватки учителей.
+  - Неверие определяется мировоззрением или воспитанием.
+  assumptions_en:
+  - Magic exists and can be taught as a science.
+  - A larger supply of teachers would change public attitude.
+  assumptions_ru:
+  - Магия существует и её можно преподавать как науку.
+  - Больше учителей изменило бы отношение публики.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-artifacts-as-instruments
+  claim_en: The article says there are too few Wizards who both have Magic Abilities and can build Magical Machines, and that
+    Artifacts and Magical Devices are indispensable, like a microscope for bacteria.
+  claim_ru: Статья говорит, что мало Волшебников, обладающих Магическими Способностями и способных строить Магические Машины,
+    и что Артефакты и Магические Устройства необходимы, как микроскоп для бактерий.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:130
+    quote: Too few
+    relation: supports
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:130
+    quote: how will you study bacteria without a microscope
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-market-pricing-posts
+  claim_en: The author says another article of his discusses the Magic market, pricing and difficulties of such services,
+    and lists three posts on Artifacts and Parallel Worlds as his earlier treatment.
+  claim_ru: Автор говорит, что в другой его статье обсуждаются рынок Магии, ценообразование и трудности таких услуг, и перечисляет
+    три поста об Артефактах и параллельных мирах как свою прежнюю проработку.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-facebook-series
+    locator: documents/does-magic-exist/content.en.md:124
+    quote: the problems of the
+    relation: supports
+  - source: banchenko-facebook-series
+    locator: documents/does-magic-exist/content.en.md:126
+    quote: PRICE OF THE QUESTION
+    relation: supports
+  - source: banchenko-facebook-series
+    locator: documents/does-magic-exist/content.en.md:132
+    quote: ARTIFACTS AND PARALLEL WORLDS PART ONE
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-facebook-series — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-semmelweis-rejection
+  claim_en: 'The article tells the story of Ignaz Semmelweis as an example of official science rejecting a useful novelty:
+    he recommended thorough handwashing before medical procedures.'
+  claim_ru: 'Статья рассказывает историю Игнаца Земмельвайса как пример отвержения полезной новинки официальной наукой: он
+    рекомендовал тщательное мытьё рук перед медицинскими процедурами.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-wikipedia
+    locator: documents/does-magic-exist/content.en.md:156
+    quote: for recommending thorough handwashing before all medical procedures
+    relation: supports
+  - source: semmelweis-wikipedia
+    locator: documents/does-magic-exist/content.en.md:157
+    quote: Ignaz Semmelweis
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): semmelweis-wikipedia — partly, see f-chk-semmelweis-wikipedia-1.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-semmelweis-mortality
+  claim_en: The article says maternity-hospital mortality reached about 30-50%, and that chlorinated-lime hand disinfection
+    cut it more than 7 times, to 2.5%.
+  claim_ru: Статья говорит, что смертность в роддомах достигала около 30-50%, а дезинфекция рук хлорной известью снизила её
+    более чем в 7 раз — до 2,5%.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-wikipedia
+    locator: documents/does-magic-exist/content.en.md:163
+    quote: reaching about 30-50%
+    relation: supports
+  - source: semmelweis-wikipedia
+    locator: documents/does-magic-exist/content.en.md:167
+    quote: by more than 7 times
+    relation: supports
+  - source: semmelweis-wikipedia
+    locator: documents/does-magic-exist/content.en.md:167
+    quote: to 2.5%
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): semmelweis-wikipedia — partly, see f-chk-semmelweis-wikipedia-3.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): semmelweis-wikipedia — contradicted, see f-chk-semmelweis-wikipedia-6.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): semmelweis-wikipedia — supported, see f-chk-semmelweis-wikipedia-7.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): semmelweis-wikipedia — supported, see f-chk-semmelweis-wikipedia-10.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): semmelweis-wikipedia — supported, see f-chk-semmelweis-wikipedia-11.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-semmelweis-dismissed
+  claim_en: The article says Semmelweis was prohibited from publishing the mortality statistics and was dismissed from his
+    clinic, and that his efforts yielded no result in his lifetime.
+  claim_ru: Статья говорит, что Земмельвайсу запретили публиковать статистику смертности и уволили из клиники, а при жизни
+    его усилия не дали результата.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-wikipedia
+    locator: documents/does-magic-exist/content.en.md:167
+    quote: He was prohibited from publishing statistics on mortality reduction
+    relation: supports
+  - source: semmelweis-wikipedia
+    locator: documents/does-magic-exist/content.en.md:167
+    quote: his efforts yielded no results during his lifetime
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): semmelweis-wikipedia — partly, see f-chk-semmelweis-wikipedia-4.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): semmelweis-wikipedia — not-in-text-read, see f-chk-semmelweis-wikipedia-5.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): semmelweis-wikipedia — supported, see f-chk-semmelweis-wikipedia-10.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): semmelweis-wikipedia — supported, see f-chk-semmelweis-wikipedia-11.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-semmelweis-reflex
+  claim_en: 'The article says psychology has a concept, the Semmelweis reflex: rejecting new data because it contradicts established
+    beliefs.'
+  claim_ru: Статья говорит, что в психологии есть понятие «рефлекс Земмельвайса» — отвержение новых данных из-за противоречия
+    устоявшимся убеждениям.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-reflex-article
+    locator: documents/does-magic-exist/content.en.md:167
+    quote: it denotes the rejection of new data based on contradicting established beliefs
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): semmelweis-reflex-article — supported, see f-chk-semmelweis-reflex-article-1.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-world-of-apes
+  claim_en: The author concludes that nothing has changed since then, the world is a "World of Apes", and the attitude to
+    Magic is as in the Middle Ages despite impressive results in Magic.
+  claim_ru: Автор делает вывод, что с тех пор ничего не изменилось, мир — «Мир обезьян», а отношение к Магии такое же, как
+    в Средние века, несмотря на впечатляющие результаты в Магии.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:173
+    quote: despite the impressive results in Magic, the attitude towards it remains the same as in the Middle Ages
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-invisible-can-kill
+  claim_en: The article says that not seeing radiation, microbes or viruses does not mean they cannot kill you.
+  claim_ru: Статья говорит, что если не видишь радиацию, микробов и вирусов, это вовсе не значит, что они не могут тебя убить.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:173
+    quote: it doesn't mean at all that they can't kill you
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-persecution-of-scientists-and-magicians
+  claim_en: The article says people have always been eager to burn and destroy scientists of all kinds and Magicians, and
+    captions an image as Copernicus burned at the stake in Campo de' Fiori on 17 February 1600.
+  claim_ru: 'Статья говорит, что люди всегда стремились сжигать и уничтожать учёных всех видов и Магов, и подписывает изображение:
+    Коперник сожжён в Риме на площади Цветов 17 февраля 1600 года.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: copernicus-wikipedia
+    locator: documents/does-magic-exist/content.en.md:173
+    quote: People have always been eager to burn and destroy scientists of all kinds
+    relation: supports
+  - source: copernicus-wikipedia
+    locator: documents/does-magic-exist/content.en.md:177
+    quote: the scientist Nicolaus Copernicus was burned at the stake in the Campo
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Merges two statements (general persecution of scientists and Magicians; image caption about Copernicus) in one
+      claim.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-bruno-index
+  claim_en: The article says that, unlike the works of Copernicus, Giordano Bruno's books stayed on the Index of Forbidden
+    Books until its final publication in 1948.
+  claim_ru: Статья говорит, что в отличие от трудов Коперника книги Джордано Бруно оставались в Индексе запрещённых книг до
+    его последней публикации в 1948 году.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: bruno-wikipedia
+    locator: documents/does-magic-exist/content.en.md:191
+    quote: remained on the Index of Forbidden Books until its final publication in 1948
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-persecution-continues-until-critical-mass
+  claim_en: The article predicts persecution of Esotericism, Magic and Occultism will continue until Magi appear who are so
+    powerful that they instantly summon lightning with their gaze, and their number exceeds a critical value.
+  claim_ru: Статья предсказывает, что преследования Эзотерики, Магии и Оккультизма продолжатся, пока не появятся Маги, столь
+    сильные, что мгновенно вызывают молнию взглядом, и их число не превысит критического значения.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:183
+    quote: persecutions of
+    relation: supports
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:183
+    quote: by savages will continue
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Text says Magi 'so powerful that they cannot instantly summon lightning' and 'their number will not exceed a certain
+      critical value'; claim states the reverse reading (can summon; number exceeds), i.e. a repair of a garbled sentence,
+      not what the text says.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-castaneda-four-enemies
+  claim_en: 'The article retells don Juan''s teaching from Castaneda: the learner meets four natural enemies in turn, Fear,
+    Clarity, Strength and Old Age.'
+  claim_ru: 'Статья пересказывает учение дона Хуана из Кастанеды: ученик по очереди встречает четырёх естественных врагов —
+    Страх, Ясность, Силу и Старость.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: castaneda-teachings-of-don-juan
+    locator: documents/does-magic-exist/content.en.md:193
+    quote: 'The Teachings of Don Juan: A Yaqui Way of Knowledge'
+    relation: supports
+  - source: castaneda-teachings-of-don-juan
+    locator: documents/does-magic-exist/content.en.md:242
+    quote: Don Juan's Monologue from Carlos Castaneda's Book The Teachings of Don Juan.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-castaneda-fear
+  claim_en: 'The article retells don Juan''s teaching (Castaneda): to overcome the first enemy, Fear, one must not run away
+    and must take the next step of learning despite it; fear then disappears suddenly and is replaced by clarity.'
+  claim_ru: 'Статья пересказывает учение дона Хуана (Кастанеда): чтобы победить первого врага, Страх, нельзя убегать, нужно
+    делать следующий шаг в обучении вопреки ему; страх исчезает внезапно, и на его месте приходит ясность.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: castaneda-teachings-of-don-juan
+    locator: documents/does-magic-exist/content.en.md:208
+    quote: To overcome fear, one just needs to not run away.
+    relation: supports
+  - source: castaneda-teachings-of-don-juan
+    locator: documents/does-magic-exist/content.en.md:209
+    quote: fear disappears suddenly, in an instant
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-castaneda-clarity
+  claim_en: 'The article retells don Juan''s teaching (Castaneda): Clarity blinds and is an illusion; one must use it only to
+    see and wait patiently, knowing it is illusory, to defeat the second enemy.'
+  claim_ru: 'Статья пересказывает учение дона Хуана (Кастанеда): Ясность ослепляет и является иллюзией; её надо использовать
+    лишь чтобы видеть и терпеливо ждать, зная, что она иллюзорна, — так побеждают второго врага.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: castaneda-teachings-of-don-juan
+    locator: documents/does-magic-exist/content.en.md:219
+    quote: But all this is a deception.
+    relation: supports
+  - source: castaneda-teachings-of-don-juan
+    locator: documents/does-magic-exist/content.en.md:220
+    quote: know that their clarity is essentially illusory
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-castaneda-strength
+  claim_en: 'The article retells don Juan''s teaching (Castaneda): the third enemy, Strength, is defeated by understanding that
+    the power does not belong to the person and by self-control.'
+  claim_ru: 'Статья пересказывает учение дона Хуана (Кастанеда): третьего врага, Силу, побеждают пониманием, что сила человеку
+    не принадлежит, и самоконтролем.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: castaneda-teachings-of-don-juan
+    locator: documents/does-magic-exist/content.en.md:228
+    quote: To defeat the third enemy, understanding is necessary.
+    relation: supports
+  - source: castaneda-teachings-of-don-juan
+    locator: documents/does-magic-exist/content.en.md:228
+    quote: does not truly belong to them and never can
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-castaneda-old-age
+  claim_en: 'The article retells don Juan''s teaching (Castaneda): Old Age cannot be defeated, only postponed; a person who
+    shakes off fatigue and lives out his destiny can be called a person of knowledge, if only briefly.'
+  claim_ru: 'Статья пересказывает учение дона Хуана (Кастанеда): Старость нельзя победить, лишь отсрочить поражение; тот, кто
+    стряхнёт усталость и проживёт судьбу до конца, может зваться человеком знания, пусть ненадолго.'
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: castaneda-teachings-of-don-juan
+    locator: documents/does-magic-exist/content.en.md:239
+    quote: This is the cruelest enemy that cannot be defeated, only postponed one
+    relation: supports
+  - source: castaneda-teachings-of-don-juan
+    locator: documents/does-magic-exist/content.en.md:240
+    quote: they can truly be called a person of knowledge
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-study-path-recommendation
+  claim_en: The author invites those who decide to study to read his tarot beginner book and to take a Tarot course on Udemy.
+  claim_ru: Автор приглашает решивших учиться прочитать его книгу по Таро для начинающих и пройти курс по Таро на Udemy.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-tarot-course-and-book
+    locator: documents/does-magic-exist/content.en.md:244
+    quote: welcome to the path of knowledge
+    relation: supports
+  - source: banchenko-tarot-course-and-book
+    locator: documents/does-magic-exist/content.en.md:251
+    quote: COURSE TAROT | TAROT IN THE INTERNATIONAL ACADEMY UDEMY
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Text links a book and an Udemy course without saying either is the author's; claim says 'his tarot beginner book'
+      and a course, authorship inferred (book only from the encoded URL).
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-donation-request
+  claim_en: The article asks readers who liked it to support the author with a donation and links an article on the philosophy
+    and meaning of donation.
+  claim_ru: Статья просит понравившихся читателей поддержать автора пожертвованием и даёт ссылку на статью о философии и смысле
+    пожертвований.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:259
+    quote: Support the Author in the form of a donation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-magic-no-evidence-for-magic-effects
+  claim_en: The article never reports data, a test or a named case of any Magic effect; its case for Magic rests on analogy
+    with electricity, radio waves and radiation.
+  claim_ru: Статья не приводит ни данных, ни теста, ни названного случая какого-либо действия Магии; её довод опирается на
+    аналогию с электричеством, радиоволнами и радиацией.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:11
+    quote: But none of this has ever affected the belief in Magic, you see, paradox.
+    relation: supports
+  - source: self
+    locator: documents/does-magic-exist/content.en.md:36
+    quote: Every day, these People encounter phenomena and objects directly related to both radio waves and Magic.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Absence claim by the writer, not a statement of the article; the quotes (lines 11, 36) do not say the article gives
+      no data, test or case.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501
+- id: f-chk-semmelweis-reflex-article-1
+  claim_en: 'Source check of f-magic-semmelweis-reflex: what the article attributes to ''semmelweis-reflex-article'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-magic-semmelweis-reflex: то, что статья приписывает «semmelweis-reflex-article», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Article "Semmelweis reflex" on neveev.ru. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Article "Semmelweis reflex" on neveev.ru. Одна атрибуция статьи, сверенная с текстом источника, полученным
+    через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-reflex-article
+    locator: documents/does-magic-exist/content.en.md:167
+    quote: it denotes the rejection of new data based on contradicting established beliefs
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-15, semmelweis-reflex-article #1), verdict supported. Difference: The page says it is ''one of the
+      terms'' used, and that it is probably applied when rejection is accompanied by aggression toward the researcher; ASRP''s
+      one-line gloss drops the aggression condition. Also says the behaviour is typical of all people, not only scientists.
+      Verifier: pass — Wayback snapshot opened: the Russian first-paragraph sentence is verbatim; the aggression condition
+      and ''all people'' remarks are present.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"«Рефлекс Земмельвейса» или «эффект Земмельвейса» – это один из терминов, который используется для обозначения
+      ситуации, в которой ученые не спешат отказываться от своих представлений под влиянием новых данных" — neveev.ru, article
+      text, first paragraph (Wayback 2022-12-06 snapshot)'
+    result: consistent
+- id: f-chk-semmelweis-wikipedia-1
+  claim_en: 'Source check of f-magic-semmelweis-rejection: what the article attributes to ''semmelweis-wikipedia'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-magic-semmelweis-rejection: то, что статья приписывает «semmelweis-wikipedia», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Ignaz Semmelweis (Wikipedia, as linked in the article). One attribution of the article, checked against
+    the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Ignaz Semmelweis (Wikipedia, as linked in the article). Одна атрибуция статьи, сверенная с текстом
+    источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-wikipedia
+    locator: documents/does-magic-exist/content.en.md:156
+    quote: for recommending thorough handwashing before all medical procedures
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, semmelweis-wikipedia #1), verdict partly. Difference: Handwashing rejection is supported (his
+      ideas ''largely ignored, rejected, or ridiculed''). But the page gives the cause of committal as erratic behaviour and
+      a possible mental disorder (Alzheimer''s, syphilis or exhaustion are listed as possibilities), not the handwashing advice
+      itself. Causal link in the article is an oversimplification. Verifier: pass — ''In mid-1865 ... drink immoderately''
+      verbatim on the live page.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'quote withheld (health details of a historical person); locator: Wikipedia, section on his decline (para.
+      beginning ''In mid-1865'')'
+    result: partly
+    difference: [strength]
+- id: f-chk-semmelweis-wikipedia-10
+  claim_en: 'Source check of f-magic-semmelweis-dismissed, f-magic-semmelweis-mortality: what the article attributes to ''semmelweis-wikipedia''
+    is supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-magic-semmelweis-dismissed, f-magic-semmelweis-mortality: то, что статья приписывает
+    «semmelweis-wikipedia», подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Ignaz Semmelweis (Wikipedia, as linked in the article). One attribution of the article, checked against
+    the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Ignaz Semmelweis (Wikipedia, as linked in the article). Одна атрибуция статьи, сверенная с текстом
+    источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-wikipedia
+    locator: documents/does-magic-exist/content.en.md:167
+    quote: He was prohibited from publishing statistics on mortality reduction
+    relation: supports
+  - source: semmelweis-wikipedia
+    locator: documents/does-magic-exist/content.en.md:163
+    quote: reaching about 30-50%
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, semmelweis-wikipedia #10), verdict supported. Difference: Matches (castor oil is the laxative;
+      page says he died after two weeks of a gangrenous wound). Page also says some details are debated. Verifier: pass —
+      Page: beaten by guards, straitjacket, darkened cell, cold-water dousing and castor oil; died after two weeks.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'quote withheld (health details of a historical person); locator: Wikipedia, section on his illness and
+      death'
+    result: consistent
+- id: f-chk-semmelweis-wikipedia-11
+  claim_en: 'Source check of f-magic-semmelweis-dismissed, f-magic-semmelweis-mortality: what the article attributes to ''semmelweis-wikipedia''
+    is supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-magic-semmelweis-dismissed, f-magic-semmelweis-mortality: то, что статья приписывает
+    «semmelweis-wikipedia», подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Ignaz Semmelweis (Wikipedia, as linked in the article). One attribution of the article, checked against
+    the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Ignaz Semmelweis (Wikipedia, as linked in the article). Одна атрибуция статьи, сверенная с текстом
+    источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-wikipedia
+    locator: documents/does-magic-exist/content.en.md:167
+    quote: He was prohibited from publishing statistics on mortality reduction
+    relation: supports
+  - source: semmelweis-wikipedia
+    locator: documents/does-magic-exist/content.en.md:163
+    quote: reaching about 30-50%
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, semmelweis-wikipedia #11), verdict supported. Difference: none noted Verifier: pass — Legacy section
+      sentence verbatim.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"a cognitive bias called the Semmelweis reflex has been established, which describes a trait of human
+      behaviour characterized by an automatic rejection of new knowledge" — Wikipedia, section on legacy'
+    result: consistent
+- id: f-chk-semmelweis-wikipedia-3
+  claim_en: 'Source check of f-magic-semmelweis-mortality: what the article attributes to ''semmelweis-wikipedia'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-magic-semmelweis-mortality: то, что статья приписывает «semmelweis-wikipedia», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Ignaz Semmelweis (Wikipedia, as linked in the article). One attribution of the article, checked against
+    the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Ignaz Semmelweis (Wikipedia, as linked in the article). Одна атрибуция статьи, сверенная с текстом
+    источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-wikipedia
+    locator: documents/does-magic-exist/content.en.md:163
+    quote: reaching about 30-50%
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, semmelweis-wikipedia #3), verdict partly. Difference: Same direction and order of magnitude (about
+      8x from 18.3% to 2.2%), but the page does not give 2.5% or ''7 times''; figures are from one clinic in 1847 months,
+      not a general result. Verifier: pass — ''dropped from 18% to less than 2%'' verbatim; monthly figures June 2.2, July
+      1.2, Aug 1.9 confirmed.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The maternal mortality rate dropped from 18% to less than 2%" — Wikipedia, lead section; monthly figures
+      June 2.2%, July 1.2%, August 1.9% in the 1847 section'
+    result: partly
+    difference: [number, scope]
+- id: f-chk-semmelweis-wikipedia-4
+  claim_en: 'Source check of f-magic-semmelweis-dismissed: what the article attributes to ''semmelweis-wikipedia'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-magic-semmelweis-dismissed: то, что статья приписывает «semmelweis-wikipedia», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Ignaz Semmelweis (Wikipedia, as linked in the article). One attribution of the article, checked against
+    the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Ignaz Semmelweis (Wikipedia, as linked in the article). Одна атрибуция статьи, сверенная с текстом
+    источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-wikipedia
+    locator: documents/does-magic-exist/content.en.md:167
+    quote: He was prohibited from publishing statistics on mortality reduction
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, semmelweis-wikipedia #4), verdict partly. Difference: Dismissal is supported, but the page gives
+      political reasons (the 1848 turmoil), not rejection of the handwashing results as the cause. Verifier: pass — ''dismissed
+      from the hospital for political reasons'' verbatim.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"He was dismissed from the hospital for political reasons and harassed by the medical community in Vienna"
+      — Wikipedia, section ''Efforts to reduce childbed fever'''
+    result: partly
+    difference: [strength]
+- id: f-chk-semmelweis-wikipedia-5
+  claim_en: 'Source check of f-magic-semmelweis-dismissed: what the article attributes to ''semmelweis-wikipedia'' is not
+    found in the part of the source that was read as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-magic-semmelweis-dismissed: то, что статья приписывает «semmelweis-wikipedia», не найдено
+    в прочитанной части источника (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Ignaz Semmelweis (Wikipedia, as linked in the article). One attribution of the article, checked against
+    the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Ignaz Semmelweis (Wikipedia, as linked in the article). Одна атрибуция статьи, сверенная с текстом
+    источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-wikipedia
+    locator: documents/does-magic-exist/content.en.md:167
+    quote: He was prohibited from publishing statistics on mortality reduction
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, semmelweis-wikipedia #5), verdict not-in-text-read. Difference: Full page read: no statement of
+      a publishing ban. The page says his early work was spread by secondhand reports and he published his own account in
+      1858 and his book in 1861. Verifier: pass — Searched page for prohibit/forbid/ban: no hit. Not-in-text is right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'no matching passage; read: None'
+    result: unconfirmed
+- id: f-chk-semmelweis-wikipedia-6
+  claim_en: 'Source check of f-magic-semmelweis-mortality: what the article attributes to ''semmelweis-wikipedia'' is contradicted
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-magic-semmelweis-mortality: то, что статья приписывает «semmelweis-wikipedia», опровергается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source: Ignaz Semmelweis (Wikipedia, as linked in the article). One attribution of the article, checked against
+    the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Ignaz Semmelweis (Wikipedia, as linked in the article). Одна атрибуция статьи, сверенная с текстом
+    источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-wikipedia
+    locator: documents/does-magic-exist/content.en.md:163
+    quote: reaching about 30-50%
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, semmelweis-wikipedia #6), verdict contradicted. Difference: Birth year right; place wrong (Buda,
+      Hungary, not Oberdöbling near Vienna). Döbling is where the asylum was. Verifier: pass — ''born on 1 July 1818 ... Tabán,
+      a neighbourhood of Buda'' on page; infobox lists death place Oberdöbling.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Ignaz Philipp Semmelweis was born on 1 July 1818 into a prosperous grocer family in the Tabán, a neighbourhood
+      of Buda" — Wikipedia, section ''Early life'''
+    result: contradicted
+- id: f-chk-semmelweis-wikipedia-7
+  claim_en: 'Source check of f-magic-semmelweis-mortality: what the article attributes to ''semmelweis-wikipedia'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-magic-semmelweis-mortality: то, что статья приписывает «semmelweis-wikipedia», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Ignaz Semmelweis (Wikipedia, as linked in the article). One attribution of the article, checked against
+    the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Ignaz Semmelweis (Wikipedia, as linked in the article). Одна атрибуция статьи, сверенная с текстом
+    источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: semmelweis-wikipedia
+    locator: documents/does-magic-exist/content.en.md:163
+    quote: reaching about 30-50%
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-16, semmelweis-wikipedia #7), verdict supported. Difference: none noted Verifier: pass — 20 May 1851
+      unpaid honorary post at Szent Rókus verbatim; professor in Pest also on page.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"On 20 May 1851, Semmelweis took the relatively insignificant, unpaid, honorary head-physician position
+      of the obstetric ward of Pest''s small Szent Rókus Hospital." — Wikipedia, section on his return to Pest; professor
+      appointment in 1855 in the following paragraphs'
+    result: consistent

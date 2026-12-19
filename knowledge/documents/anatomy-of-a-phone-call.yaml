@@ -1,0 +1,89 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-anatomy-of-a-phone-call
+  path: documents/anatomy-of-a-phone-call
+  title_en: 'How a Call Works in Programmable Telephony: Inbound, Outbound, Leg A, and Leg B'
+  title_ru: 'Как устроен звонок в программируемой телефонии: inbound, outbound, Leg A и Leg B'
+  genre: practice-guide
+  topic: ai-and-software
+  author_en: Mykhailo Kapustin
+  series:
+    id: production-telephony-systems
+    part: 2
+    of: null
+  thesis_en: One call that a user experiences as a single conversation must be modelled in the backend as at least two calls,
+    Leg A (inbound) and Leg B (outbound), joined by a bridge, each with its own timestamps, provider id and lifecycle.
+  thesis_ru: Звонок, который пользователь воспринимает как один разговор, в бэкенде нужно моделировать как минимум как два
+    звонка — Leg A (входящий) и Leg B (исходящий), соединённые бриджем, каждый со своими метками времени, provider id и жизненным
+    циклом.
+  rests_on:
+  - finding: f-call-anatomy-one-conversation-two-calls
+    relation: supports
+  - finding: f-call-anatomy-leg-a-definition
+    relation: supports
+  - finding: f-call-anatomy-leg-b-definition
+    relation: supports
+  - finding: f-call-anatomy-outbound-own-lifecycle
+    relation: supports
+  - finding: f-call-anatomy-store-legs-separately
+    relation: supports
+  - finding: f-call-anatomy-bridge-definition
+    relation: supports
+  - finding: f-call-anatomy-timestamps-three-concepts
+    relation: supports
+  - finding: f-call-anatomy-provider-ids-per-leg
+    relation: supports
+  - finding: f-call-anatomy-conclusion-model
+    relation: supports
+  - finding: f-call-anatomy-model-not-universal
+    relation: qualifies
+  source_base_en: A practice guide resting on the author's production experience (named only as 'production practice') and
+    on Jambonz documentation and RFC 3261, which are listed explicitly at the end but cited only loosely in the text. Most
+    statements are design recommendations (E0) with no data, benchmark or named product; the article itself says its record
+    shape is simplified and not a universal schema.
+  source_base_ru: Практическое руководство, опирающееся на производственный опыт автора (названный лишь «практикой продакшена»),
+    документацию Jambonz и RFC 3261; они явно перечислены в конце, но в тексте цитируются свободно. Большинство утверждений
+    — проектные рекомендации (E0) без данных, замеров и названного продукта; сама статья говорит, что форма записи упрощена
+    и не универсальна.
+  links_internal:
+  - document: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue
+    relation: part_of_series
+    note_en: Part 1 of the series; this article links to it for the wider PSTN/SIP trunk to Jambonz to backend to AI/LLM path.
+    evidence: content.en.md:11
+    note_ru: Часть 1 серии; статья отсылает к ней за более широким путём PSTN/SIP-транк – Jambonz – бэкенд – AI/LLM.
+  - document: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation
+    relation: part_of_series
+    note_en: Part 3 of the series; it names this article as part two and builds on the Leg A/Leg B model.
+    evidence: thematic (named in that article's content.en.md:13)
+    note_ru: Часть 3 серии; называет эту статью частью 2 и опирается на модель Leg A/Leg B.
+  - document: documents/the-voice-ai-agent-that-doesnt-own-the-call
+    relation: part_of_series
+    note_en: Part four of the series; it names this article as part two and says Leg A/Leg B are explained here.
+    evidence: thematic (named in that article's content.en.md:9)
+    note_ru: Часть 4 серии; называет эту статью частью 2 и говорит, что Leg A/Leg B объяснены здесь.
+  links_research: []
+  links_other_hubs:
+  - target: 'publication: Voice AI Systems Powered by Jambonz (author''s GitHub publications, Kapustin2000)'
+    relation: cites
+    note_en: Linked by URL in the text and in Sources.
+    note_ru: Дана ссылка по URL в тексте и в разделе Sources.
+  - target: 'standard: IETF RFC 3261 (SIP)'
+    relation: cites
+    note_en: Named in Sources.
+    note_ru: Названа в разделе Sources.
+  shielding_en: null
+  shielding_ru: null
+  open_questions_en:
+  - Which product or system is the 'production practice' behind the call record shape?
+  - Which exact Jambonz documentation statements support the verb and call_sid claims (pages not opened)?
+  - Confirm the series length (part 2 per metadata; the number of parts is not stated).
+  open_questions_ru:
+  - Какой продукт или система стоит за «практикой продакшена», из которой взята форма записи звонка?
+  - Какие именно утверждения документации Jambonz подтверждают claims про verbs и call_sid (страницы не открывались)?
+  - Подтвердить длину серии (часть 2 по метаданным; число частей не названо).
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601v
+    verified_at: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301

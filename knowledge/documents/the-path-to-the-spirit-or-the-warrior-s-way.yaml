@@ -1,0 +1,88 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-the-path-to-the-spirit-or-the-warrior-s-way
+  path: documents/the-path-to-the-spirit-or-the-warrior-s-way
+  title_en: The Path to the Spirit or the Warrior's Way
+  title_ru: Путь к Духу или Путь Воина
+  genre: opinion
+  topic: memoir-and-reflections
+  author_en: Lord Denis Banchenko
+  series: null
+  thesis_en: The author holds that a subtle 'right side' of reality exists and acts on us, that academic science's denial
+    of it serves the interests of those who rule, and that his group, after 25 years of research confirming Castaneda, will
+    tell the real story of its path in a comic.
+  thesis_ru: Автор считает, что тонкая 'правая сторона' реальности существует и воздействует на нас, что отрицание её академической
+    наукой выгодно правящим, и что его группа, после 25 лет исследований, подтвердивших Кастанеду, расскажет реальную историю
+    своего пути в комиксе.
+  rests_on:
+  - finding: f-warrior-path-right-side-term
+    relation: supports
+  - finding: f-warrior-path-castaneda-confirmed
+    relation: supports
+  - finding: f-warrior-path-academic-science-mafia
+    relation: supports
+  - finding: f-warrior-path-denial-benefits-rulers
+    relation: supports
+  - finding: f-warrior-path-people-devoured
+    relation: supports
+  - finding: f-warrior-path-siamese-twins
+    relation: supports
+  - finding: f-warrior-path-comic-plan
+    relation: supports
+  - finding: f-warrior-path-places-not-equivalent
+    relation: supports
+  - finding: f-warrior-path-cleansing-depression
+    relation: supports
+  - finding: f-warrior-path-epistemic-critics
+    relation: qualifies
+  source_base_en: A short announcement-essay resting on the author's and his group's own experience over 25 years (no publication
+    cited), on the teachings of Carlos Castaneda (named, no titles), an epigraph attributed to Baudelaire and one unreferenced
+    medical claim about separated Siamese twins. Most statements are opinions or hypotheses (E0). No data, no study and no
+    external reference is given; the text also pre-classifies critics as agents of the other side.
+  source_base_ru: Короткое эссе-анонс, опирающееся на опыт автора и его группы за 25 лет (публикации не названы), учение Карлоса
+    Кастанеды (названо, без заглавий), эпиграф, приписанный Бодлеру, и одно утверждение о разделённых сиамских близнецах без
+    ссылки. Большинство утверждений - мнения или гипотезы (E0). Данных, исследований и внешних ссылок нет; текст заранее относит
+    критиков к агентам другой стороны.
+  shielding_en: Critics and discreditors are pre-assigned to the right side (obsessed, inadequate people), so objection is
+    explained in advance as part of the story.
+  shielding_ru: Критики и дискредитаторы заранее отнесены к правой стороне (одержимые, неадекватные люди), так что возражения
+    объяснены заранее как часть сюжета.
+  links_internal:
+  - document: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment
+    relation: related
+    note_en: 'Same theme: the article defends amulets and artifacts against the ''charlatan'' view; that course fragment teaches
+      their manufacture and use.'
+    note_ru: 'Та же тема: статья защищает амулеты и артефакты от взгляда ''шарлатанство''; тот фрагмент курса учит их изготовлению
+      и применению.'
+    evidence: thematic
+  - document: documents/what-is-cocoon-the-art-of-dreaming-first-gate
+    relation: related
+    note_en: Same author and the same Castaneda-derived vocabulary (the dream path); no textual link.
+    note_ru: Тот же автор и та же лексика, восходящая к Кастанеде (путь сновидения); текстуальной связи нет.
+    evidence: thematic
+  - document: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-
+    relation: related
+    note_en: Same author; also contrasts Magic with academic science and uses the 'subtle bodies' view.
+    note_ru: Тот же автор; также противопоставляет Магию академической науке и использует взгляд на 'тонкие тела'.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'product: comic about the author''s real events (announced)'
+    relation: promotes
+    note_en: The article announces a comic that is to tell the real story of the group's path; no title or date is given.
+    note_ru: Статья анонсирует комикс о реальной истории пути группы; название и срок не указаны.
+  open_questions_en:
+  - Which publication, if any, documents the 25 years of research and the 'confirmation' of Castaneda's facts?
+  - Which clinics or studies stand behind the Siamese-twin statistics?
+  - Was the announced comic published, and under what title?
+  open_questions_ru:
+  - Какая публикация, если есть, документирует 25 лет исследований и 'подтверждение' фактов Кастанеды?
+  - Какие клиники или исследования стоят за статистикой по сиамским близнецам?
+  - Вышел ли анонсированный комикс и под каким названием?
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507

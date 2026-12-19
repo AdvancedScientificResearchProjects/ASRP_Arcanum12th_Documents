@@ -1,0 +1,1024 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-hm1-arecibo-sent-1974
+  claim_en: The Arecibo Observatory sent a message on 16 November 1974 towards the M13 cluster (25,000 light years away, Hercules),
+    composed by Frank Drake and Carl Sagan, lasting 169 seconds, on a 12.6 cm wave.
+  claim_ru: Обсерватория Аресибо 16 ноября 1974 года послала в направлении скопления M13 (25 000 световых лет, созвездие Геркулеса)
+    сообщение, составленное Фрэнком Дрейком и Карлом Саганом, длительностью 169 секунд, на волне 12,6 см.
+  type: observation
+  polarity: positive
+  scope_en: Background fact retold from a linked encyclopedia page; the article does not quote the page.
+  scope_ru: Справочный факт, пересказанный по ссылке на энциклопедию; статья страницу не цитирует.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arecibo-message-1974
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:3
+    quote: November 16, 1974
+    relation: supports
+  - source: arecibo-message-1974
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:3
+    quote: lasting 169 seconds
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): arecibo-message-1974 — partly, see f-chk-arecibo-message-1974-1.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm1-message-1679-digits
+  claim_en: The message contained 1679 digits, a semiprime equal to 23 x 73, and could be arranged as a rectangle in only
+    two ways.
+  claim_ru: Сообщение содержало 1679 цифр — полупростое число, произведение 23 и 73; расположить его прямоугольником можно
+    только двумя способами.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arecibo-message-1974
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:9
+    quote: 1679 digits
+    relation: supports
+  - source: arecibo-message-1974
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:9
+    quote: message was arranged in the form of a
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm1-ordered-layout-informative
+  claim_en: When the message is laid out correctly the density of numbers is non-constant (the system is ordered); incorrectly,
+    it is almost constant and chaotic; because information is tied to orderliness, the first layout is about an order of magnitude
+    more likely to contain information.
+  claim_ru: При правильной раскладке плотность чисел непостоянна (система упорядочена), при неправильной — почти постоянна
+    и хаотична; поскольку информация связана с упорядоченностью, вероятность того, что информацию содержит первый вариант,
+    примерно на порядок выше.
+  type: hypothesis
+  polarity: positive
+  scope_en: Presented without calculation or source; used to justify that a recipient would choose the right rectangle.
+  scope_ru: Подано без расчёта и источника; нужно, чтобы обосновать, что получатель выберет верный прямоугольник.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:15
+    quote: When the message is correctly positioned, the density of numbers is non-constant
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:21
+    quote: Considering that the amount of information is determined by the degree of orderliness of the system
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:21
+    quote: the probability that the first option contains information is an order of magnitude higher
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm1-message-contents
+  claim_en: 'The message encoded, top to bottom: numbers one to ten in binary, atomic numbers of hydrogen, carbon, nitrogen,
+    oxygen and phosphorus, DNA nucleotide components, the number of nucleotide pairs in the human genome and the DNA structure,
+    information about humans and humanity, the Solar System, and the Arecibo telescope with its antenna dimensions.'
+  claim_ru: 'В сообщении сверху вниз закодированы: числа от одного до десяти в двоичной системе, атомные числа водорода, углерода,
+    азота, кислорода и фосфора, компоненты нуклеотидов ДНК, число пар нуклеотидов в геноме человека и структура ДНК, сведения
+    о человеке и человечестве, о Солнечной системе, радиотелескоп в Аресибо и размеры передающей антенны.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arecibo-message-1974
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:29
+    quote: Numbers from one to ten in
+    relation: supports
+  - source: arecibo-message-1974
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:34
+    quote: Information about the
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm1-demonstration-not-contact
+  claim_en: The article says the Arecibo message was a demonstration of humanity's capabilities, not a real attempt to make
+    contact; the signal needs 25,000 years to arrive and as many for a possible reply.
+  claim_ru: Статья говорит, что послание Аресибо было демонстрацией возможностей человечества, а не реальной попыткой установить
+    контакт; сигналу нужно 25 000 лет, столько же — возможному ответу.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arecibo-message-1974
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:37
+    quote: was a demonstration of humanity's capabilities, not a real attempt to make contact
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): arecibo-message-1974 — supported, see f-chk-arecibo-message-1974-4.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm1-crop-picture-2001
+  claim_en: In August 2001 a huge picture made of 73 lines with 23 points in each was found in a wheat field near the Chilbolton
+    Radio Telescope in England, the same 73 x 23 layout as the Arecibo message.
+  claim_ru: В августе 2001 года на пшеничном поле в Англии возле радиотелескопа Чилболтон обнаружена громадная картина из
+    73 строк по 23 точки в каждой — та же раскладка 73 x 23, что у послания Аресибо.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: chilbolton-crop-circle-2001
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:49
+    quote: was discovered, consisting just like the message from
+    relation: supports
+  - source: chilbolton-crop-circle-2001
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:47
+    quote: Response to the message Arecibo that appeared on August 19, 2001
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): chilbolton-crop-circle-2001 — partly, see f-chk-chilbolton-crop-circle-2001-1.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm1-date-inconsistency
+  claim_en: 'The article dates the pictogram''s appearance twice and differently: 19 August 2001 in one caption, 14 August
+    2001 in another.'
+  claim_ru: 'Статья даёт две разные даты появления пиктограммы: 19 августа 2001 года в одной подписи и 14 августа 2001 года
+    в другой.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:47
+    quote: appeared on August 19, 2001
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:59
+    quote: appeared on August 14, 2001
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm1-aerial-photo-copy
+  claim_en: The article says that once the picture was photographed from the air there was no doubt it was a copy of the message
+    sent to the stars 27 years earlier.
+  claim_ru: 'Статья утверждает, что после съёмки картины с самолёта сомнений не осталось: это копия послания, ушедшего к звёздам
+    27 лет назад.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: chilbolton-crop-circle-2001
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:61
+    quote: 'When the picture was taken from the plane, there was no doubt: it was a copy of the message to'
+    relation: supports
+  - source: chilbolton-crop-circle-2001
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:61
+    quote: which was sent to the stars
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): chilbolton-crop-circle-2001 — partly, see f-chk-chilbolton-crop-circle-2001-2.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm1-pictogram-is-a-response
+  claim_en: 'The article concludes that the pictogram was not a copy but a response: another advanced civilisation read the
+    message and told ours about itself in a similar way, which indicates a fairly high level of its development.'
+  claim_ru: 'Статья заключает, что пиктограмма — не копия, а ответ: иная высокоразвитая цивилизация прочла послание и аналогичным
+    способом рассказала о себе, что говорит о её достаточно высоком уровне развития.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:67
+    quote: it was not a copy, it was a response
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:67
+    quote: Another advanced civilization not only managed to read the message, but also communicated about its civilization
+      to ours in a similar way
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Evidence that the pictogram was made by people (e.g. a maker or a demonstration reproducing the 73 x
+    23 layout with the same changes), or a decoding showing the differences from the Arecibo message are not a consistent
+    encoding of elements, heights and planets.
+  falsifiable_by_ru: Свидетельство, что пиктограмму сделали люди (например, автор или демонстрация, воспроизводящая раскладку
+    73 x 23 с теми же изменениями), либо расшифровка, показывающая, что отличия от послания Аресибо не образуют последовательного
+    кода элементов, роста и планет.
+  alternatives_en:
+  - A human-made field design that copied and modified the published Arecibo message.
+  - The decoding (silicon, 140 cm, three planets) is a reading projected onto an ambiguous pattern.
+  alternatives_ru:
+  - Рукотворный рисунок на поле, скопировавший и изменивший опубликованное послание Аресибо.
+  - Расшифровка (кремний, 140 см, три планеты) — прочтение, наложенное на неоднозначный рисунок.
+  assumptions_en:
+  - The decoding attributed to unnamed researchers is correct.
+  - The pictogram could not have been produced by people with access to the published Arecibo message.
+  assumptions_ru:
+  - Расшифровка, приписанная безымянным исследователям, верна.
+  - Люди, знавшие опубликованное послание Аресибо, не могли создать такую пиктограмму.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm1-silicon-added
+  claim_en: The article says the pictogram's decoded element list matches the earthly message (hydrogen, carbon, nitrogen,
+    oxygen, phosphorus) with one added element, silicon, and that researchers were surprised to find the one-element difference.
+  claim_ru: Статья говорит, что расшифрованный перечень элементов в пиктограмме совпадает с земным (водород, углерод, азот,
+    кислород, фосфор) плюс один добавленный — кремний; исследователи с удивлением обнаружили это отличие в один элемент.
+  type: observation
+  polarity: positive
+  scope_en: '''Researchers'' are not named; no decoding table or publication is cited.'
+  scope_ru: «Исследователи» не названы; таблицы расшифровки или публикации нет.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: unnamed-researchers-decoding
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:73
+    quote: researchers were surprised to find that they differed by one element
+    relation: supports
+  - source: unnamed-researchers-decoding
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:73
+    quote: The new element is silicon.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): unnamed-researchers-decoding — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm1-height-population
+  claim_en: The article says the pictogram encodes a being height of 140 centimetres, significantly less than ours, and a
+    population at least twice that of our civilisation.
+  claim_ru: Статья говорит, что в пиктограмме закодирован рост существ 140 сантиметров, существенно меньше нашего, и численность
+    популяции не менее чем вдвое больше нашей.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: unnamed-researchers-decoding
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:79
+    quote: turned out to be significantly less than ours
+    relation: supports
+  - source: unnamed-researchers-decoding
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:79
+    quote: The population size was also indicated, which is at least twice the size of our civilization's population.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): unnamed-researchers-decoding — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm1-head-size-inference
+  claim_en: From the decoded data the article infers that the responders' head size and brain volume significantly exceed
+    ours, citing technological superiority.
+  claim_ru: Из расшифрованных данных статья делает вывод, что размер головы и объём мозга ответивших значительно превышают
+    наши, ссылаясь на технологическое превосходство.
+  type: hypothesis
+  polarity: positive
+  scope_en: Inference by the author; no data on head size in the pictogram is shown.
+  scope_ru: Вывод автора; данных о размере головы из пиктограммы не приводится.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:83
+    quote: their head size, and therefore the volume of the brain significantly exceeds the sizes and volumes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type hypothesis makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm1-head-size-caveat
+  claim_en: The article admits it does not know and cannot know what the responders look like, and that brain volume and head
+    size may not be related.
+  claim_ru: Статья признаёт, что не знает и пока не может знать, как выглядят ответившие, и что объём мозга и размер головы
+    могут быть не связаны.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:83
+    quote: We do not know and at this stage cannot know what the representatives
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:83
+    quote: these parameters, such as brain volume and head size, may not be related
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm1-planetary-system
+  claim_en: The article says the response shows a planetary system with the same number of objects as our Solar System, where
+    three planets (not one, as in Arecibo) are marked as inhabited.
+  claim_ru: Статья говорит, что в ответе изображена планетная система с тем же числом объектов, что в Солнечной, где обитаемыми
+    отмечены три планеты (а не одна, как в Аресибо).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: unnamed-researchers-decoding
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:85
+    quote: The number of objects in their stellar system turned out to be completely identical to our Solar System.
+    relation: supports
+  - source: unnamed-researchers-decoding
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:85
+    quote: exactly three planets of their stellar system are marked as inhabited
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): unnamed-researchers-decoding — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm1-second-message
+  claim_en: The article states that a year later a second message arrived, and leaves the details to later parts.
+  claim_ru: Статья сообщает, что год спустя пришло второе послание, подробности отложены на следующие части.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:85
+    quote: a year later, a second message arrived
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds 'leaves the details to later parts', which line 85 does not state; the text says only 'a year later,
+      a second message arrived'. Inferred addition.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm1-m13-cluster
+  claim_en: M13 is a globular cluster in Hercules, one of the most famous and best-studied in the Northern Hemisphere.
+  claim_ru: M13 — шаровое скопление в созвездии Геркулеса, одно из самых известных и изученных в Северном полушарии.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: messier-13-page
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:1
+    quote: It is one of the most famous and well-studied globular clusters in the Northern Hemisphere.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm1-chilbolton-facility
+  claim_en: Chilbolton is an observatory for atmospheric and radio research in Hampshire, UK, run by the Radio Communications
+    Research Division of STFC (Rutherford Appleton Laboratory).
+  claim_ru: Чилболтон — обсерватория для изучения атмосферных явлений и радиоисследований в Хэмпшире, Великобритания, под
+    управлением отдела радиосвязи STFC (лаборатория Резерфорда–Эпплтона).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: chilbolton-observatory-stfc
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:55
+    quote: is an observatory that serves as a facility for studying atmospheric phenomena and radio research, located on the
+      edge of the village
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-hm1-no-source-for-decoding
+  claim_en: No decoding table, publication, author or date for the pictogram decoding (silicon, height, population, planets)
+    is given anywhere in the article, which attributes it only to 'researchers'.
+  claim_ru: Ни таблицы расшифровки, ни публикации, ни автора, ни даты расшифровки пиктограммы (кремний, рост, популяция, планеты)
+    в статье нет; она ссылается лишь на «исследователей».
+  type: epistemic-stance
+  polarity: negative
+  scope_en: Recorded by the extractor as an absence in the text, anchored to the only attribution the text gives.
+  scope_ru: Отмечено составителем как отсутствие в тексте; привязано к единственной атрибуции в тексте.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:73
+    quote: researchers were surprised to find
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Absence claim ('no decoding table, publication, author or date ... anywhere in the article') that the quote does
+      not state; the quote shows only that 'researchers' are named. A claim about what the article lacks is the verifier's
+      observation, not the text's statement.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0216
+- id: f-chk-arecibo-message-1974-1
+  claim_en: 'Source check of f-hm1-arecibo-sent-1974: what the article attributes to ''arecibo-message-1974'' is only partly
+    supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm1-arecibo-sent-1974: то, что статья приписывает «arecibo-message-1974», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Arecibo message (Arecibo Observatory transmission of 16 Nov 1974 towards M13). One attribution of the
+    article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Arecibo message (Arecibo Observatory transmission of 16 Nov 1974 towards M13). Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arecibo-message-1974
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:3
+    quote: November 16, 1974
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-01, arecibo-message-1974 #1), verdict partly. Difference: Date, M13 and distance supported (Cornell:
+      "25,000 light-years away"). Composition: Cornell says "The content of the message was developed by Frank Drake" with
+      Isaacman, May, Walker and Sagan contributing; "composed by Drake and Sagan" overstates two people. "169 seconds" not
+      on the English page or Cornell (only "less than three" / "about three" minutes); it appears on the Russian page. … Verifier:
+      pass — ''The total broadcast was less than three minutes.'' verbatim on en page. Cornell confirms 25,000 light-years,
+      ''developed by Frank Drake'' plus others, ''about three minutes''. en page has no ''169 seconds'' or ''12.6 cm'' (uses
+      126 mm); ru page has …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The total broadcast was less than three minutes." — en.wikipedia.org/wiki/Arecibo_message, transmission
+      section; Cornell: "over a period of about three minutes."'
+    result: partly
+    difference: [scope, number]
+- id: f-chk-arecibo-message-1974-4
+  claim_en: 'Source check of f-hm1-demonstration-not-contact: what the article attributes to ''arecibo-message-1974'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm1-demonstration-not-contact: то, что статья приписывает «arecibo-message-1974», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Arecibo message (Arecibo Observatory transmission of 16 Nov 1974 towards M13). One attribution of the
+    article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Arecibo message (Arecibo Observatory transmission of 16 Nov 1974 towards M13). Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arecibo-message-1974
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:37
+    quote: was a demonstration of humanity's capabilities, not a real attempt to make contact
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-01, arecibo-message-1974 #4), verdict supported. Difference: Travel time of at least 25,000 years
+      is on the English page. Verifier: pass — ''a demonstration of human technological achievement'' and ''at least 25,000
+      years'' verbatim; Cornell ''strictly a symbolic event'' confirmed.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"a demonstration of human technological achievement" — en.wikipedia.org/wiki/Arecibo_message, purpose;
+      Cornell quotes a project figure: "strictly a symbolic event, to show that we could do it"'
+    result: consistent
+- id: f-chk-chilbolton-crop-circle-2001-1
+  claim_en: 'Source check of f-hm1-crop-picture-2001: what the article attributes to ''chilbolton-crop-circle-2001'' is only
+    partly supported as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm1-crop-picture-2001: то, что статья приписывает «chilbolton-crop-circle-2001», лишь
+    частично подтверждается источником (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Chilbolton crop circle (August 2001 wheat-field pictogram near the Chilbolton telescope). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Chilbolton crop circle (August 2001 wheat-field pictogram near the Chilbolton telescope). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: chilbolton-crop-circle-2001
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:49
+    quote: was discovered, consisting just like the message from
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-06, chilbolton-crop-circle-2001 #1), verdict partly. Difference: Event, date (Aug 2001), place and
+      73 x 23 grid match the secondary works. The cited page itself does not exist (404), so the attribution to it cannot
+      be confirmed. The article omits that the SETI Institute called it a hoax and that the pictogram differs from the Arecibo
+      message (silicon for carbon, altered DNA and figure). Internal inconsistency: captions … Verifier: pass — Cited Wikipedia
+      page 404 confirmed. Quote ''undoubtedly perpetrated by the same people who had made crop circles in the same area during
+      the previous two years'' is verbatim in Universe Today. The same page says the Answer used the same …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"undoubtedly perpetrated by the same people who had made crop circles in the same area during the previous
+      two years" — Universe Today, "What is the Arecibo message", section Response Hoax (grid 73 x 23 and year 2001 are stated
+      there too; I could only see that via fetch-tool summary, not verbatim)'
+    result: partly
+    difference: [wrong-work, missing-caveat]
+- id: f-chk-chilbolton-crop-circle-2001-2
+  claim_en: 'Source check of f-hm1-aerial-photo-copy: what the article attributes to ''chilbolton-crop-circle-2001'' is only
+    partly supported as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm1-aerial-photo-copy: то, что статья приписывает «chilbolton-crop-circle-2001», лишь
+    частично подтверждается источником (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Chilbolton crop circle (August 2001 wheat-field pictogram near the Chilbolton telescope). One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: Chilbolton crop circle (August 2001 wheat-field pictogram near the Chilbolton telescope). Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: chilbolton-crop-circle-2001
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:61
+    quote: 'When the picture was taken from the plane, there was no doubt: it was a copy of the message to'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-06, chilbolton-crop-circle-2001 #2), verdict partly. Difference: "Copy" overstates: the same sources
+      say it is near-copy with deliberate changes (silicon for carbon, altered figure, different telescope image). 1974 to
+      2001 is 27 years, so that number is right. The article attributes none of this to the cited page. Verifier: pass — Quote
+      ''The atomic code for carbon had been replaced with silicon.'' is verbatim in Skeptic UK (''Then, in 2001'' paragraph).
+      ASRP line 59 says ''a copy of the message''. ''Copy'' vs near-copy with changes: partly follows. Minor error in the
+      …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The atomic code for carbon had been replaced with silicon." — Skeptic (UK) article "The Arecibo Reply",
+      paragraph beginning "Then, in 2001" (via fetch-tool extraction)'
+    result: partly
+    difference: [strength, wrong-work]

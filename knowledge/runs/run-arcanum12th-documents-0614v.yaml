@@ -1,0 +1,59 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0614v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/know-your-caste
+  sha256: null
+- path: documents/market-of-magical-forms-objects-and-technologies
+  sha256: null
+outputs:
+- path: knowledge/findings/know-your-caste.yaml
+  sha256: null
+- path: knowledge/findings/market-of-magical-forms-objects-and-technologies.yaml
+  sha256: null
+counts:
+  findings_checked: 65
+  passed: 61
+  failed: 4
+  promoted_core: 18
+  sources_added: 2
+  links_removed: 1
+documents:
+- path: documents/know-your-caste
+  findings_checked: 22
+  passed: 21
+  failed: 1
+  failed_ids:
+  - f-caste-classical-definition
+  promoted_core: 7
+  sources_added: 0
+  links_removed: 0
+  notes_en: All quotes stand at their locators. One finding failed (claim merges the definition with an inferred statement).
+    Own-text findings whose evidence pointed at a linked source were moved to source self where the statement is the article's
+    own offer or teaching; three statements that lean on a named source became study-text. The Tarot deck finding no longer
+    cites Crowley's deck (the artifact deck is not Crowley's). Wrong schema values normalised; RU twins added to link notes
+    and open questions. Price and service terms are a commercial item.
+- path: documents/market-of-magical-forms-objects-and-technologies
+  findings_checked: 43
+  passed: 40
+  failed: 3
+  failed_ids:
+  - f-market-only-a-wizard-can-tell
+  - f-market-tarot-as-glyphs-of-systemic-channels
+  - f-market-regeneration-and-invulnerability-forms
+  promoted_core: 11
+  sources_added: 2
+  links_removed: 1
+  notes_en: 'All quotes stand at their locators. Three findings failed (an inference added to an epistemic-stance claim; a
+    merged and partly misattributed tarot-caption claim; an inferred ''third-level'' label). Own-text findings pointing at
+    linked articles moved to source self; caste-doctrine and Gei-channel statements became study-text with their sources;
+    the Milonov bill quote now cites the RIA source. Added Wikipedia IBM and Milonov sources. Removed the UAP reverse-engineering
+    research link (shared phrase only); the DAAT link lowered to thematic. Thesis narrowed: courses are said to give a chance
+    of access to the second level only. Money items, named organisations as market participants and trade in people and organs
+    are flagged for the owner.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

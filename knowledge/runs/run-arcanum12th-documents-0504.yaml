@@ -1,0 +1,24 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0504
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three
+  sha256: null
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two
+  sha256: null
+- path: documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong
+  sha256: null
+outputs:
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-three.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-two.yaml
+  sha256: null
+- path: knowledge/findings/how-to-become-a-successful-person-or-what-am-i-doing-wrong.yaml
+  sha256: null
+counts:
+  findings: 91
+notes: Writer run; the model is not recorded in `origin`.

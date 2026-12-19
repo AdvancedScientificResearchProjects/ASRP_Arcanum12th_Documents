@@ -1,0 +1,1168 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-resume-trpc-built-matcher
+  claim_en: The author built a small resume matcher app in TypeScript that compares PDF resumes to job postings, using tRPC
+    for the backend to prototype an API quickly.
+  claim_ru: Автор собрал небольшое приложение на TypeScript, сравнивающее PDF-резюме с вакансиями, и выбрал tRPC для бэкенда,
+    чтобы быстро прототипировать API.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 1 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 1 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - The article is a tutorial-style write-up of a technical-task style project; the app may be a demo with no real users.
+  alternatives_ru:
+  - Статья — руководство в виде описания проекта в стиле технического задания; приложение может быть демо без реальных пользователей.
+  assumptions_en:
+  - The author's account of the build is accurate; the repository was not opened.
+  assumptions_ru:
+  - Рассказ автора о сборке точен; репозиторий не открывался.
+  evidence:
+  - source: author-build-experience
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:1
+    quote: I recently built a small resume matcher app in TypeScript that compares PDF resumes to job postings.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): author-build-experience — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-resume-trpc-trpc-definition
+  claim_en: 'tRPC is a TypeScript-first RPC framework promising end-to-end typesafe APIs: client and server share types without
+    OpenAPI schemas or GraphQL SDL, and the server exposes procedures (functions) instead of a generic schema.'
+  claim_ru: 'tRPC — TypeScript-first RPC-фреймворк с «сквозной типобезопасностью»: клиент и сервер делят типы без схем OpenAPI
+    или GraphQL SDL, а сервер открывает процедуры (функции), а не общую схему.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 1 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 1 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - The sentence is the author's paraphrase, not a quotation of the tRPC site or the blog post.
+  alternatives_ru:
+  - Предложение — пересказ автора, а не цитата сайта tRPC или поста в блоге.
+  assumptions_en:
+  - The cited pages say what the article attributes to them; they were not opened.
+  assumptions_ru:
+  - Цитируемые страницы говорят то, что им приписывает статья; они не открывались.
+  evidence:
+  - source: trpc-site
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:1
+    quote: tRPC is a TypeScript-first RPC framework that promises “end-to-end typesafe APIs”
+    relation: supports
+  - source: kuosmanen-2023
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:1
+    quote: it just exposes procedures (essentially functions) on the server
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): kuosmanen-2023 — supported, see f-chk-kuosmanen-2023-2.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): trpc-site — partly, see f-chk-trpc-site-1.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-resume-trpc-types-warn-client
+  claim_en: If a server function's input or output changes, TypeScript warns on the client before any request is sent, which
+    the article calls a big win for catching bugs early.
+  claim_ru: Если вход или выход серверной функции меняется, TypeScript предупреждает клиент ещё до отправки запроса; статья
+    считает это большим плюсом для раннего поиска ошибок.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: trpc-site
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:3
+    quote: TypeScript will warn me on the client before I even send a request
+    relation: supports
+  - source: author-build-experience
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:91
+    quote: my React UI immediately failed to compile until I adjusted the UI types
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): trpc-site — supported, see f-chk-trpc-site-2.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-resume-trpc-coupling-limit
+  claim_en: tRPC ties the API and client code closely (it is not a language-agnostic API), so it suits TypeScript-first projects
+    and not public cross-platform APIs.
+  claim_ru: tRPC тесно связывает API и клиентский код (это не языко-независимый API), поэтому подходит для TypeScript-first
+    проектов, а не для публичных кросс-платформенных API.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: gillespie-2025
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:3
+    quote: it’s not a language-agnostic API
+    relation: supports
+  - source: gillespie-2025
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:93
+    quote: it “limits your options” if you need broad compatibility
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Attribution is wrong: the quote at line 3 is the author''s own parenthesis (''it''s not a language-agnostic API''),
+      not a statement of the Directus blog, which is named only at line 93 for a different formulation; the claim also merges
+      the author''s conclusion about TypeScript-first projects with the blog''s ''limits your options''.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-resume-trpc-zod-form-data-validation
+  claim_en: Using tRPC with Zod-form-data, the author validates that uploaded files are PDFs; the analyzePdfs mutation takes
+    two PDFs (CV and vacancy) as a multipart form.
+  claim_ru: С tRPC и Zod-form-data автор проверяет, что загруженные файлы — PDF; мутация analyzePdfs принимает два PDF (резюме
+    и вакансию) как multipart-форму.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:7
+    quote: Using tRPC with Zod-form-data, I could validate file uploads easily.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim merges statements from two places (line 7: file uploads validated; line 31: two PDFs as multipart form,
+      PDF check); the quote states only that file uploads can be validated easily, not that they are PDFs.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-resume-trpc-typed-results-no-dto
+  claim_en: Because tRPC knows the input and output types, the frontend gets typed results without extra DTOs, which saved
+    a lot of time on the MVP.
+  claim_ru: Поскольку tRPC знает типы входа и выхода, фронтенд получает типизированные результаты без отдельных DTO, что сэкономило
+    много времени на MVP.
+  type: personal-account
+  polarity: positive
+  scope_en: No time measurement given.
+  scope_ru: Измерения времени нет.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: author-build-experience
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:31
+    quote: my frontend gets fully typed results without me writing extra DTOs
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-resume-trpc-skills-extraction-method
+  claim_en: 'Skills are extracted with simple NLP: natural for tokenisation, compromise for nouns, a stopword filter, plus
+    a regex for capitalised words (often technology names), merged into a lowercased set.'
+  claim_ru: 'Навыки извлекаются простым NLP: natural для токенизации, compromise для существительных, фильтр стоп-слов и regex
+    для слов с заглавной буквы (часто названия технологий); результат — множество в нижнем регистре.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 35 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 35 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - The code excerpt uses compromise nouns and a regex; natural and the stopword filter described in the text do not appear
+    in the excerpt.
+  alternatives_ru:
+  - Во фрагменте кода используются существительные compromise и регулярное выражение; natural и фильтр стоп-слов из текста
+    во фрагменте не видны.
+  assumptions_en:
+  - The author's account of the build is accurate; the repository was not opened.
+  assumptions_ru:
+  - Рассказ автора о сборке точен; репозиторий не открывался.
+  evidence:
+  - source: self
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:35
+    quote: I used a combination of *natural* (for tokenization), *compromise* (for part-of-speech like nouns), and a stopword
+      filter.
+    relation: supports
+  - source: self
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:41
+    quote: const capitalizedWords = text.match
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-resume-trpc-heuristic-not-ml
+  claim_en: The keyword extraction is a heuristic, not fancy ML; it is fast and served well for highlighting matching skills,
+    and no external model is needed for this step.
+  claim_ru: Извлечение ключевых слов — эвристика, а не сложное ML; оно быстрое и хорошо подошло для подсветки совпадающих
+    навыков, внешняя модель на этом шаге не нужна.
+  type: personal-account
+  polarity: positive
+  scope_en: No precision or recall reported.
+  scope_ru: Точность и полнота не приведены.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: author-build-experience
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:47
+    quote: This basic keyword extraction isn’t fancy ML — it’s just a heuristic — but it’s fast and served well for highlighting
+      matching skills.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-resume-trpc-gemini-for-matching
+  claim_en: For the core matching the author calls Google's Vertex AI with the Gemini 1.5 Flash model to get a structured
+    comparison (score and suggestions) without implementing complex NLP logic.
+  claim_ru: Для основного сопоставления автор вызывает Vertex AI от Google с моделью Gemini 1.5 Flash, чтобы получить структурированное
+    сравнение (оценку и рекомендации) без сложной NLP-логики.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 51 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 51 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - The choice of Gemini 1.5 Flash is the author's design decision; other models could do the same matching.
+  alternatives_ru:
+  - Выбор Gemini 1.5 Flash — проектное решение автора; то же сопоставление могли бы выполнить другие модели.
+  assumptions_en:
+  - The author's account of the build is accurate; the repository was not opened.
+  assumptions_ru:
+  - Рассказ автора о сборке точен; репозиторий не открывался.
+  evidence:
+  - source: self
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:51
+    quote: I decided to call out to Google’s Vertex AI with the new Gemini 1.5 Flash model.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-resume-trpc-prompt-json-output
+  claim_en: The prompt gives the model the job description and the CV and asks for a structured analysis in JSON with the
+    fields score, strengths and suggestions; the response is parsed from the first candidate's text.
+  claim_ru: Промпт передаёт модели описание вакансии и резюме и просит структурированный анализ в JSON с полями score, strengths
+    и suggestions; ответ разбирается из текста первого кандидата.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:63
+    quote: Provide a structured analysis in JSON format with fields "score", "strengths", and "suggestions".
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-resume-trpc-black-box-comparator
+  claim_en: 'The author treats the model as a black-box comparator and notes that this means trusting the AI: output sometimes
+    needed cleaning or validation, and errors and rate limiting had to be handled.'
+  claim_ru: 'Автор относится к модели как к «чёрному ящику»-сравнивателю и отмечает, что это значит доверять ИИ: вывод иногда
+    требовал очистки или проверки, пришлось обрабатывать ошибки и лимиты.'
+  type: personal-account
+  polarity: negative
+  scope_en: Self-limiting caveat; no error rates.
+  scope_ru: Самоограничение; частоты ошибок нет.
+  tier: core
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 87 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 87 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - The author gives no rate of cleaning or validation failures, so 'sometimes' is anecdotal.
+  alternatives_ru:
+  - Автор не приводит доли случаев очистки или проверки, поэтому «иногда» — анекдотично.
+  assumptions_en:
+  - The author's account of the build is accurate; the repository was not opened.
+  assumptions_ru:
+  - Рассказ автора о сборке точен; репозиторий не открывался.
+  evidence:
+  - source: author-build-experience
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:87
+    quote: this means I’m trusting the AI, and sometimes the output needed cleaning or validation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-resume-trpc-no-ranking-algorithm
+  claim_en: The author says Gemini produced a result without a hand-written ranking algorithm, which was 'super helpful'.
+  claim_ru: Автор говорит, что Gemini выдал результат без собственного алгоритма ранжирования, что было «очень полезно».
+  type: personal-account
+  polarity: positive
+  scope_en: No check of whether the scores were correct.
+  scope_ru: Правильность оценок не проверялась.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: author-build-experience
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:87
+    quote: Gemini churned out a result without me writing a ranking algorithm.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-resume-trpc-trpc-sped-development
+  claim_en: 'tRPC sped up development: no API schemas to write, an endpoint in minutes, shared router code on the client with
+    compile-time checks, and zero boilerplate (no controller classes, no code generation).'
+  claim_ru: 'tRPC ускорил разработку: не нужно писать схемы API, эндпоинт поднимается за минуты, код роутера доступен клиенту
+    с проверками на этапе компиляции, нет шаблонного кода (контроллеров, кодогенерации).'
+  type: personal-account
+  polarity: positive
+  scope_en: Single small project; no comparison timings.
+  scope_ru: Один небольшой проект; сравнительных замеров нет.
+  tier: core
+  basis: own-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: The record would be wrong if the quoted passage (line 91 of the text of record) did not say this in context.
+  falsifiable_by_ru: Запись неверна, если процитированный фрагмент (строка 91 основного текста) в контексте не говорит этого.
+  alternatives_en:
+  - The speed-up is the author's impression on one small MVP; no timings or comparison with REST or GraphQL are given.
+  alternatives_ru:
+  - Ускорение — впечатление автора на одном небольшом MVP; ни времени, ни сравнения с REST или GraphQL не приведено.
+  assumptions_en:
+  - The author's account of the build is accurate; the repository was not opened.
+  assumptions_ru:
+  - Рассказ автора о сборке точен; репозиторий не открывался.
+  evidence:
+  - source: author-build-experience
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:91
+    quote: Using tRPC definitely sped up development.
+    relation: supports
+  - source: author-build-experience
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:91
+    quote: I could spin up the endpoint in minutes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-resume-trpc-trpc-no-caching
+  claim_en: tRPC does not do caching out of the box like GraphQL might, so caching and rate limits had to be handled by the
+    author; a simple rate limiter middleware was added in case Vertex AI calls overwhelmed the quota.
+  claim_ru: tRPC «из коробки» не кэширует, как может GraphQL, поэтому кэширование и лимиты пришлось продумывать самому; добавлен
+    простой middleware-ограничитель на случай перегрузки квоты Vertex AI.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: author-build-experience
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:93
+    quote: I also had to think about caching and rate limits myself (tRPC doesn’t do caching out of the box like GraphQL might).
+    relation: supports
+  - source: author-build-experience
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:93
+    quote: I even implemented a simple rate limiter middleware
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-resume-trpc-directus-fit
+  claim_en: Per the Directus blog, tRPC is great for internal TypeScript-heavy tools but limits options when broad compatibility
+    is needed; for this internal demo the trade-offs were acceptable.
+  claim_ru: По блогу Directus tRPC хорош для внутренних инструментов на TypeScript, но ограничивает варианты при нужде в широкой
+    совместимости; для этого внутреннего демо компромиссы приемлемы.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: gillespie-2025
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:93
+    quote: tRPC is great for internal, TypeScript-heavy tools
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-resume-trpc-simple-heuristics-passable
+  claim_en: Even simple heuristics (nouns plus capitalised words) can do a passable job of keyword extraction in a pinch.
+  claim_ru: Даже простые эвристики (существительные плюс слова с заглавной буквы) могут сносно справляться с извлечением ключевых
+    слов в крайнем случае.
+  type: personal-account
+  polarity: positive
+  scope_en: Hedged ('passable', 'in a pinch'); not measured.
+  scope_ru: Оговорено («сносно», «в крайнем случае»); не измерялось.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: author-build-experience
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:97
+    quote: even simple heuristics (nouns + capitalized words) can do a passable job of keyword extraction in a pinch
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-resume-trpc-ai-magic-outsourced
+  claim_en: Much of the 'AI magic' can be outsourced to a model with a well-crafted prompt.
+  claim_ru: Значительную часть «магии ИИ» можно переложить на модель с удачно составленным промптом.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: The record would be wrong if line 97 did not say this; as an opinion it is not testable by itself.
+  falsifiable_by_ru: Запись неверна, если строка 97 этого не говорит; как мнение утверждение само по себе непроверяемо.
+  alternatives_en:
+  - The author gives no accuracy data, so the match quality may be poor and hidden by the polished output.
+  alternatives_ru:
+  - Автор не приводит данных о точности, поэтому качество сопоставления может быть низким и скрытым гладким выводом.
+  assumptions_en:
+  - The author's account of the build is accurate; the repository was not opened.
+  assumptions_ru:
+  - Рассказ автора о сборке точен; репозиторий не открывался.
+  evidence:
+  - source: self
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:97
+    quote: a lot of the “AI magic” can be outsourced with a well-crafted prompt
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-resume-trpc-no-silver-bullet
+  claim_en: 'The author says nothing is a silver bullet: with more time they would refine AI error handling and cache results
+    (PDF-to-text and AI calls are expensive), and for a public interface might swap tRPC for REST or GraphQL.'
+  claim_ru: 'Автор признаёт, что серебряной пули нет: будь больше времени, он улучшил бы обработку ошибок ИИ и добавил кэш
+    (PDF-в-текст и вызовы ИИ дороги), а для публичного интерфейса мог бы заменить tRPC на REST или GraphQL.'
+  type: review-statement
+  polarity: negative
+  scope_en: Self-limiting statement.
+  scope_ru: Самоограничение.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: The record would be wrong if line 99 did not say this; the statement is the author's reflection, not
+    testable.
+  falsifiable_by_ru: Запись неверна, если строка 99 этого не говорит; утверждение — размышление автора, непроверяемое.
+  alternatives_en:
+  - The author may overstate the need for caching and REST; for an internal demo the current setup may suffice.
+  alternatives_ru:
+  - Автор может преувеличивать потребность в кэше и REST; для внутреннего демо текущей схемы может хватать.
+  assumptions_en:
+  - The author's account of the build is accurate; the repository was not opened.
+  assumptions_ru:
+  - Рассказ автора о сборке точен; репозиторий не открывался.
+  evidence:
+  - source: self
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:99
+    quote: nothing is a silver bullet
+    relation: supports
+  - source: self
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:99
+    quote: maybe add caching of results
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-resume-trpc-tradeoffs-for-demo
+  claim_en: For an internal demo the tight coupling between frontend and server was an acceptable trade-off; a public REST
+    or mobile client would require rethinking.
+  claim_ru: Для внутреннего демо тесная связь фронтенда и сервера была приемлемым компромиссом; для публичного REST- или мобильного
+    клиента пришлось бы пересматривать решение.
+  type: opinion
+  polarity: negative
+  scope_en: Scope of use named as demo.
+  scope_ru: 'Область применения названа: демо.'
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: The record would be wrong if line 93 did not say this; as an opinion it is normative.
+  falsifiable_by_ru: Запись неверна, если строка 93 этого не говорит; как мнение утверждение нормативно.
+  alternatives_en:
+  - For a public or mobile client tRPC coupling is a bigger cost than the author assumes.
+  alternatives_ru:
+  - Для публичного или мобильного клиента связность tRPC обходится дороже, чем считает автор.
+  assumptions_en:
+  - The author's account of the build is accurate; the repository was not opened.
+  assumptions_ru:
+  - Рассказ автора о сборке точен; репозиторий не открывался.
+  evidence:
+  - source: self
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:93
+    quote: For this project — essentially an internal demo — those trade-offs were acceptable.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-resume-trpc-sources-leaned-on
+  claim_en: The author says the tRPC site and blog posts that compare tRPC with REST and GraphQL were the resources leaned
+    on, noting its TypeScript-first advantages and constraints.
+  claim_ru: Автор говорит, что опирался на сайт tRPC и блог-посты, сравнивающие tRPC с REST и GraphQL, где отмечены его TypeScript-first
+    преимущества и ограничения.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: trpc-site
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:103
+    quote: I leaned on several resources while exploring this setup.
+    relation: supports
+  - source: kuosmanen-2023
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:107
+    quote: Comparing REST, GraphQL & tRPC
+    relation: supports
+  - source: gillespie-2025
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:109
+    quote: REST vs. GraphQL vs. tRPC
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): kuosmanen-2023 — supported, see f-chk-kuosmanen-2023-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): kuosmanen-2023 — supported, see f-chk-kuosmanen-2023-3.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): trpc-site — supported, see f-chk-trpc-site-3.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0301
+- id: f-chk-kuosmanen-2023-1
+  claim_en: 'Source check of f-resume-trpc-sources-leaned-on: what the article attributes to ''kuosmanen-2023'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-resume-trpc-sources-leaned-on: то, что статья приписывает «kuosmanen-2023», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Comparing REST, GraphQL & tRPC. One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Comparing REST, GraphQL & tRPC. Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kuosmanen-2023
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:107
+    quote: Comparing REST, GraphQL & tRPC
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-10, kuosmanen-2023 #1), verdict supported. Difference: none noted Verifier: pass — quote found verbatim
+      at the URL (or no quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"tRPC allows direct sharing of types between both the client and server, without relying on code generation."
+      — dev.to page, section ''tRPC'''
+    result: consistent
+- id: f-chk-kuosmanen-2023-2
+  claim_en: 'Source check of f-resume-trpc-trpc-definition: what the article attributes to ''kuosmanen-2023'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-resume-trpc-trpc-definition: то, что статья приписывает «kuosmanen-2023», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Comparing REST, GraphQL & tRPC. One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Comparing REST, GraphQL & tRPC. Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kuosmanen-2023
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:1
+    quote: it just exposes procedures (essentially functions) on the server
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-10, kuosmanen-2023 #2), verdict supported. Difference: The ASRP evidence quote (''it just exposes
+      procedures (essentially functions) on the server'') is the article author''s own wording, not a verbatim quote from
+      this source; the content matches. ''End-to-end typesafe'' is the tRPC site''s phrase, not in this post. Verifier: pass
+      — quote found verbatim at the URL (or no quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"tRPC doesn''t expose a standard machine-readable API schema to be consumed by clients, instead taking
+      a more straightforward approach of exposing endpoints or procedures, essentially "just functions"" — dev.to page, section
+      ''tRPC'''
+    result: consistent
+- id: f-chk-kuosmanen-2023-3
+  claim_en: 'Source check of f-resume-trpc-sources-leaned-on: what the article attributes to ''kuosmanen-2023'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-resume-trpc-sources-leaned-on: то, что статья приписывает «kuosmanen-2023», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Comparing REST, GraphQL & tRPC. One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Comparing REST, GraphQL & tRPC. Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kuosmanen-2023
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:107
+    quote: Comparing REST, GraphQL & tRPC
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-10, kuosmanen-2023 #3), verdict supported. Difference: Advantages (type sharing, speed for full-stack
+      teams) and one constraint (no machine-readable schema, less suited to reusable APIs) are both present. Verifier: pass
+      — quote found verbatim at the URL (or no quote needed), ASRP line says what asrp_says claims, verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"teams looking to build robust, re-usable APIs may better be served by the API design first approach
+      of GraphQL or OpenAPI." — dev.to page, section ''tRPC'''
+    result: consistent
+- id: f-chk-trpc-site-1
+  claim_en: 'Source check of f-resume-trpc-trpc-definition: what the article attributes to ''trpc-site'' is only partly supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-resume-trpc-trpc-definition: то, что статья приписывает «trpc-site», лишь частично подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: tRPC official site: ''Move Fast and Break Nothing. End-to-end typesafe APIs made easy.''. One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: tRPC official site: ''Move Fast and Break Nothing. End-to-end typesafe APIs made easy.''. Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: trpc-site
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:1
+    quote: tRPC is a TypeScript-first RPC framework that promises “end-to-end typesafe APIs”
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-17, trpc-site #1), verdict partly. Difference: Tagline and procedures-as-functions are on the page
+      ("Procedures are the functions we will use to build your backend"; "without requiring any code generation"). The page
+      does not mention OpenAPI or GraphQL SDL, and does not use the words "TypeScript-first", so those parts are the author
+      comparison, not the site claim. Verifier: pass — trpc.io reopened; tagline verbatim; no OpenAPI, GraphQL or TypeScript-first
+      on page (0 hits); partly is right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Move Fast and Break Nothing. End-to-end typesafe APIs made easy." — trpc.io home page, hero heading'
+    result: partly
+    difference: [scope]
+- id: f-chk-trpc-site-2
+  claim_en: 'Source check of f-resume-trpc-types-warn-client: what the article attributes to ''trpc-site'' is supported as
+    read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-resume-trpc-types-warn-client: то, что статья приписывает «trpc-site», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: tRPC official site: ''Move Fast and Break Nothing. End-to-end typesafe APIs made easy.''. One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: tRPC official site: ''Move Fast and Break Nothing. End-to-end typesafe APIs made easy.''. Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: trpc-site
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:3
+    quote: TypeScript will warn me on the client before I even send a request
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-17, trpc-site #2), verdict supported. Difference: The site says "before you even save the file"; the
+      article says "before I even send a request" (paraphrase, site claim is even earlier in the workflow). Verifier: pass
+      — Quote verbatim on trpc.io; supported.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Made a server side change? TypeScript will warn you of errors on your client before you even save the
+      file!" — trpc.io home page, "Features" > "Automatic typesafety"'
+    result: consistent
+- id: f-chk-trpc-site-3
+  claim_en: 'Source check of f-resume-trpc-sources-leaned-on: what the article attributes to ''trpc-site'' is supported as
+    read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-resume-trpc-sources-leaned-on: то, что статья приписывает «trpc-site», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: tRPC official site: ''Move Fast and Break Nothing. End-to-end typesafe APIs made easy.''. One attribution
+    of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found by a second
+    agent.'
+  scope_ru: 'Источник: tRPC official site: ''Move Fast and Break Nothing. End-to-end typesafe APIs made easy.''. Одна атрибуция
+    статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым
+    агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: trpc-site
+    locator: documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/content.en.md:103
+    quote: I leaned on several resources while exploring this setup.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-17, trpc-site #3), verdict supported. Difference: That the author "leaned on" the site is a statement
+      about the author, not checkable here; the content description matches. Verifier: pass — Quote verbatim; supported for
+      the site content description.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Experience the full power of TypeScript inference to boost productivity for your full-stack application."
+      — trpc.io home page, hero text'
+    result: consistent

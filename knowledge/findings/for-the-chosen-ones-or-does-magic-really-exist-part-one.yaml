@@ -1,0 +1,2166 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-chosen1-what-author-studies
+  claim_en: The author says he studies occultism, esotericism, psychokinetics, Magic and witchcraft exclusively from a scientific
+    point of view, and that this is more a scientific work than anything else.
+  claim_ru: Автор говорит, что изучает оккультизм, эзотерику, психокинетику, Магию и колдовство исключительно с научной точки
+    зрения и что это скорее научный труд, чем что-либо другое.
+  type: personal-account
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, test or named case shown.
+  scope_ru: Сказано от лица статьи; данных, проверки и названного случая нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:5
+    quote: я изучаю такие
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-two-frequent-questions
+  claim_en: In his practice of dealing with people, teaching and authorship the two most frequent and interesting questions
+    are what he actually does and (as the title says) whether Magic exists.
+  claim_ru: 'В его практике общения, преподавания и авторской работы чаще всего задают два вопроса: чем он на самом деле занимается
+    и (по названию статьи) существует ли Магия.'
+  type: personal-account
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, test or named case shown. Only the first question is named in the
+    text.
+  scope_ru: Сказано от лица статьи; данных, проверки и названного случая нет. Назван только первый вопрос.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:5
+    quote: наиболее частыми и интересными являются два вопроса
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim names a second question ("whether Magic exists") that part one never states; it is inferred from the title
+      (line 5 names only the first question).
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-divination-misnamed
+  claim_en: The school teaches that the word "divination" (гадание) is common but does not reflect the nature, processes and
+    mechanisms of the activity; the correct phrase for working with the unconscious is "working with Tarot".
+  claim_ru: Школа учит, что слово «гадание» общеупотребительно, но не отражает природы, процессов и механизмов этой деятельности;
+    правильное название работы с бессознательным — «работа с Таро».
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, test or named case shown. No mechanism of Tarot work is described
+    here.
+  scope_ru: Сказано от лица статьи; данных, проверки и названного случая нет. Механизм работы с Таро здесь не описан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:5
+    quote: совершенно не отражает природы, процессов и механизмов
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-magic-just-a-word
+  claim_en: The author says that "Magic" and "witchcraft" are only words and each person puts a different meaning into them.
+  claim_ru: Автор говорит, что «Магия» и «колдовство» — всего лишь слова, каждый вкладывает в них свой смысл.
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, test or named case shown.
+  scope_ru: Сказано от лица статьи; данных, проверки и названного случая нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:11
+    quote: это всего лишь слова, люди в них вкладывают каждый свой разный смысл
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: none — it is a statement about how people use words; the record is wrong only if the article does not
+    say it.
+  falsifiable_by_ru: нет — это утверждение об употреблении слов; запись неверна, лишь если статьи так не говорится.
+  alternatives_en:
+  - Most people share one fairly stable meaning of 'Magic', which the Wikipedia definition reflects.
+  alternatives_ru:
+  - Большинство людей вкладывает в «Магию» один довольно устойчивый смысл, что и отражает определение из Википедии.
+  assumptions_en:
+  - Meanings of a word differ between speakers.
+  assumptions_ru:
+  - Значения слова у разных говорящих различаются.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-wikipedia-definition
+  claim_en: 'The article quotes the Wikipedia definition: Magic is the supposed art of manipulating reality by means of special
+    objects, spells and rituals, based on secret knowledge and forces, in a supernatural way.'
+  claim_ru: 'Статья приводит определение из Википедии: Магия — предполагаемое искусство манипулирования реальностью с помощью
+    специальных предметов, заклинаний и ритуалов, основанных на тайных знаниях и силах, сверхъестественным путём.'
+  type: definition
+  polarity: positive
+  scope_en: The article's retelling of an encyclopedia entry; the page was not opened.
+  scope_ru: Пересказ энциклопедической статьи; страница не открывалась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wikipedia-magia
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:15
+    quote: это предполагаемое искусство манипулирования реальностью с помощью специальных предметов, заклинаний и ритуалов
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-method-redefinition
+  claim_en: The article builds its answer by taking the Wikipedia definition and replacing its phrases one by one with modern
+    or technical equivalents, then reading the result as a new definition.
+  claim_ru: 'Статья строит ответ так: берёт определение из Википедии, заменяет его обороты один за другим современными и техническими
+    эквивалентами и читает итог как новое определение.'
+  type: method
+  polarity: positive
+  scope_en: Describes the article's own argument method; the replacements are the author's choice, not derived from a source.
+  scope_ru: Описан метод рассуждения самой статьи; замены выбраны автором, а не выведены из источника.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:85
+    quote: заменим некоторые слова и фразы в определении
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: none — it describes what the article does; the record is wrong only if the article does not replace the
+    Wikipedia phrases this way.
+  falsifiable_by_ru: нет — это описание действий статьи; запись неверна, лишь если статья не заменяет фразы определения так.
+  alternatives_en:
+  - Replacing phrases changes the meaning of the definition rather than clarifying it.
+  alternatives_ru:
+  - Замена фраз меняет смысл определения, а не проясняет его.
+  assumptions_en:
+  - Replacing words keeps the meaning of the definition.
+  assumptions_ru:
+  - Замена слов сохраняет смысл определения.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-agamotto-fictional-real-basis
+  claim_en: The Eye of Agamotto is a fictional mystical artifact of Marvel comics, but the article says it rests on a really
+    existing object.
+  claim_ru: «Глаз Агамотто» — вымышленный мистический артефакт комиксов Marvel, но, по словам статьи, в основе его появления
+    лежит реально существующий предмет.
+  type: observation
+  polarity: positive
+  scope_en: The "real object" is not identified at this line; line 47 names it.
+  scope_ru: «Реальный предмет» в этой строке не назван; он назван в строке 47.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: wikipedia-eye-of-agamotto
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:27
+    quote: реально существующий предмет
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-first-appearance-strange
+  claim_en: 'Doctor Strange, created by Stan Lee and Steve Ditko, first appeared in an eight-page story in Strange Tales #115
+    in December 1963.'
+  claim_ru: 'Доктор Стрэндж, созданный Стэном Ли и Стивом Дитко, впервые появился в восьмистраничном рассказе в Strange Tales
+    #115 в декабре 1963 года.'
+  type: observation
+  polarity: positive
+  scope_en: Retelling of a Wikipedia fact; not checked against the comic.
+  scope_ru: Пересказ факта из Википедии; по самому комиксу не проверялось.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: wikipedia-eye-of-agamotto
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:39
+    quote: 'Strange Tales #115'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-ditko-inspired-by-amulet
+  claim_en: When designing the Eye of Agamotto, Ditko drew inspiration from a real talisman, the "All-seeing eye of Buddha",
+    also called the "Amulet of the martyr snails", a symbol of the Nepalese meant to protect its owner from evil.
+  claim_ru: При создании «Глаза Агамотто» Дитко черпал вдохновение в настоящем талисмане «Всевидящее око Будды», известном
+    как «Амулет мучеников улиток», символе непальцев, защищающем владельца от зла.
+  type: observation
+  polarity: positive
+  scope_en: No reference is printed at this line; the Wikipedia link at line 21 is the nearest pointer.
+  scope_ru: В этой строке ссылки нет; ближайшая отсылка — Википедия в строке 21.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: wikipedia-eye-of-agamotto
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:47
+    quote: черпал вдохновение из настоящего талисмана
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-snail-legend
+  claim_en: The article retells the legend that the Buddha meditated so long under a tree that 108 snails settled on his head
+    to cool it and died of the heat; they are honoured as martyrs and shown on Buddha statues.
+  claim_ru: 'Статья пересказывает легенду: Будда медитировал под деревом так долго, что 108 улиток села ему на голову, охлаждая
+    её, и высохли от жара; их чтят как мучеников и изображают на статуях Будды.'
+  type: teaching
+  polarity: positive
+  scope_en: A legend retold with no source; recorded as what the article says the tradition holds.
+  scope_ru: Легенда без источника; записано как то, что, по статье, говорит предание.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: buddhist-snail-legend
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:53
+    quote: он узнал, что на нем колпак из
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-all-seeing-eye-masonic
+  claim_en: The "All-seeing eye" or "Radiant delta" is a Masonic symbol of the Great Architect of the Universe watching the
+    work of the "Free Masons", drawn as an eye in a triangle.
+  claim_ru: «Всевидящее око» или «Лучезарная дельта» — масонский символ «Великого Архитектора Вселенной», наблюдающего за
+    трудами «Вольных каменщиков»; изображается как глаз в треугольнике.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of encyclopedia material.
+  scope_ru: Пересказ энциклопедического материала.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: wikipedia-all-seeing-eye
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:59
+    quote: масонский
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-eye-of-horus-origin
+  claim_en: The Masonic symbol originates in the ancient Egyptian "Eye of Horus" (Wadjet); the eye healed by the god Thoth
+    became a powerful amulet worn by pharaohs and stood for aspects of divine order from royal power to fertility.
+  claim_ru: Масонский символ восходит к древнеегипетскому «Глазу Гора» (Уаджет); глаз, исцелённый богом Тотом, стал могущественным
+    амулетом фараонов и олицетворял разные стороны божественного миропорядка — от царской власти до плодородия.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of encyclopedia material.
+  scope_ru: Пересказ энциклопедического материала.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: wikipedia-wadjet-eye-of-horus
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:67
+    quote: исцелённый богом
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-eye-of-horus-true-meaning
+  claim_en: The author says the true meaning of the Eye of Horus is revealed in his own article "Ancient Egypt and the pineal
+    gland" and does not state it here.
+  claim_ru: Автор говорит, что истинное значение «Глаза Гора» раскрыто в его статье «Древний Египет и эпифиз», и здесь его
+    не излагает.
+  type: opinion
+  polarity: positive
+  scope_en: The claim is deferred to another article; its content is not given in this one.
+  scope_ru: Утверждение отсылает к другой статье; её содержания здесь нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: banchenko-eye-of-horus-epiphysis
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:75
+    quote: Истенное же значение символа
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-film-fiction-to-object
+  claim_en: The second half of the opening video is said to show an attempt to turn a cinematic fiction about Magic into a
+    real object; the author calls it far from genuine Magic and not a full Artifact, but an example of an idea becoming a
+    physical object.
+  claim_ru: Во второй части видео, по словам автора, показана попытка превратить кинематографическую выдумку о Магии в реальный
+    предмет; он называет это далёким от подлинной Магии и не полноценным Артефактом, но примером превращения идеи в физический
+    предмет.
+  type: observation
+  polarity: positive
+  scope_en: The video is not available as text; the article does not say which object it is.
+  scope_ru: Видео как текст недоступно; какой именно предмет, статья не говорит.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:79
+    quote: далеко не подлинная
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-taxi-medieval-view
+  claim_en: A person from the Middle Ages seeing someone summon a taxi with a smartphone could not explain it and would call
+    him a sorcerer.
+  claim_ru: Человек из Средневековья, увидев, как кто-то вызывает такси смартфоном, не смог бы это объяснить и счёл бы его
+    чародеем.
+  type: opinion
+  polarity: positive
+  scope_en: A thought experiment; no historical source.
+  scope_ru: Мысленный эксперимент; исторического источника нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:89
+    quote: Представь точку зрения среднестатистического человека средневековья
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-acid-is-science
+  claim_en: Dissolving a metal spoon in sulfuric acid looks like mysticism but is science.
+  claim_ru: Растворение металлической ложки в серной кислоте выглядит мистикой, но это наука.
+  type: opinion
+  polarity: positive
+  scope_en: Chemistry fact stated without a source; used as an analogy.
+  scope_ru: Факт химии без источника; использован как аналогия.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:97
+    quote: Нет же, наука
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-magic-definition-unexplained
+  claim_en: The school teaches that "Magic" is everything that works but whose mechanisms and principles a person cannot yet
+    explain; it cannot be explained logically at a given stage of development, only at that stage, as a child cannot be explained
+    a nuclear reactor.
+  claim_ru: Школа учит, что «Магия» — это всё, что работает, но механизмы и принципы чего человек пока объяснить не может; на
+    данном этапе развития это нельзя объяснить логически, но только на данном этапе, как ребёнку нельзя объяснить работу атомного
+    реактора.
+  type: teaching
+  polarity: positive
+  scope_en: The article's own working definition; it is the step on which the later redefinition rests.
+  scope_ru: Рабочее определение самой статьи; на нём держится дальнейшая переформулировка.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:97
+    quote: это все то, что работает, но человек пока не в состоянии объяснить механизмы и принципы этой работы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A phenomenon shown to work and to be explained, yet still called 'Magic' by the article's own rule, would
+    show the definition empty; or a claimed 'Magic' effect shown not to work would show it does not apply.
+  falsifiable_by_ru: Явление, которое показано как работающее и объяснённое, но по правилу статьи всё ещё названо «Магией»,
+    показало бы определение пустым; а заявленный эффект «Магии», показанный как не работающий, показал бы, что определение
+    к нему неприменимо.
+  alternatives_en:
+  - '''Magic'' keeps its ordinary meaning of a supposed, unreal art, and the redefinition is only a change of words.'
+  alternatives_ru:
+  - «Магия» сохраняет обычный смысл предполагаемого, нереального искусства, а переопределение — лишь смена слов.
+  assumptions_en:
+  - A thing that works but is not yet explained is what the word should mean.
+  - Whether something 'works' can be judged without a test.
+  assumptions_ru:
+  - Словом следует называть то, что работает, но ещё не объяснено.
+  - Работает ли явление, можно судить без проверки.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-voice-commands-are-spells
+  claim_en: According to the school's teaching, giving voice commands to assistants such as Siri or Alisa is offered as an analogue
+    of "spells"; the mechanism of creating spells and processes close to "rituals" is said to be described in the author's article
+    on spells.
+  claim_ru: Согласно учению школы, голосовые команды помощникам Siri или Алиса предложены как аналог «заклинаний»; механизм
+    создания заклинаний и процессы, близкие к «ритуалам», по словам автора, описаны в его статье о заклинаниях.
+  type: teaching
+  polarity: positive
+  scope_en: The mechanism itself is not given here; the article points to another one.
+  scope_ru: Сам механизм здесь не изложен; статья отсылает к другой.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: banchenko-spells-article
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:103
+    quote: механизм и процесс создания
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-ritual-is-action-sequence
+  claim_en: A ritual is only a sequence of actions, like cooking soup or buying in an online shop.
+  claim_ru: Ритуал — это всего лишь последовательность действий, как приготовление супа или покупка в интернет-магазине.
+  type: definition
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data, test or named case shown.
+  scope_ru: Сказано от лица статьи; данных, проверки и названного случая нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:111
+    quote: это в свою очередь, это всего лишь последовательность действий
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-soli-would-look-magic
+  claim_en: The Google ATAP project "Soli" (radar-based contactless sensors, headed by Ivan Poupyrev) would have looked like
+    Magic to people even in the 1990s, let alone the Middle Ages.
+  claim_ru: Проект Google ATAP «Soli» (бесконтактные радарные сенсоры, руководитель Ivan Poupyrev) показался бы людям Магией
+    даже в 90-е, не говоря о Средневековье.
+  type: observation
+  polarity: positive
+  scope_en: The technology is described by the article; the statement about how people would react is the author's opinion.
+  scope_ru: Технология описана статьёй; суждение о реакции людей — мнение автора.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: google-atap-soli
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:111
+    quote: интерактивные не контактные сенсоры на основе радарных технологий
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-ritual-bio-technology
+  claim_en: The school teaches that a "ritual" works the same way as such sensors but with a much higher-level technology that
+    is based on biological systems, not on silicon crystals.
+  claim_ru: Школа учит, что «Ритуал» работает таким же образом, но технология в нём намного более высокого уровня и основана
+    на биологических системах, а не на кристаллах кремния.
+  type: teaching
+  polarity: positive
+  scope_en: Stated without a mechanism or test; the article points to Gaia articles for detail.
+  scope_ru: Сказано без механизма и проверки; за подробностями статья отсылает к статьям о Гее.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: banchenko-gaia-articles
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:117
+    quote: основана на биологических системах
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-gaia-articles — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-gaia-feedback-mechanism
+  claim_en: The school teaches that a person is part of the nervous system of the planet; even a body or finger position and
+    activity of brain areas can evoke a response in the system called "Gaia", and this biological and energy-informational feedback
+    makes a "ritual" a working tool and mechanism.
+  claim_ru: Школа учит, что человек — часть нервной системы планеты; даже положение тела или пальцев и активность отделов мозга
+    способны вызывать отклик в системе «Гея», и эта биологическая и энергоинформационная обратная связь делает «ритуал» рабочим
+    инструментом и механизмом.
+  type: teaching
+  polarity: positive
+  scope_en: Stated as fact; no data, device or measurement is shown, and Gaia is defined only in other articles.
+  scope_ru: Подано как факт; данных, прибора или измерения нет, а «Гея» определена только в других статьях.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: banchenko-gaia-articles
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:117
+    quote: способны вызывать отклик внутри системы именуемой
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A controlled test in which body position, finger position or brain-area activity is varied and no measurable
+    response of any kind in a defined 'Gaia' system is found, or the article's own defined response is shown not to exist;
+    the article gives no way to measure it, so the claim is currently untestable.
+  falsifiable_by_ru: Контролируемая проверка, в которой меняют положение тела, пальцев или активность отделов мозга и не находят
+    измеримого отклика какой-либо определённой системы «Гея», либо показано, что заявленного отклика нет; статья не даёт способа
+    его измерить, поэтому утверждение сейчас непроверяемо.
+  alternatives_en:
+  - The 'ritual' effect is ordinary psychological suggestion, attention or expectation, with no planetary feedback involved.
+  - Any observed effect comes from the participant's own physiology and context, not from a response of a larger system.
+  alternatives_ru:
+  - Эффект «ритуала» — обычное внушение, внимание или ожидание, без какой-либо обратной связи планеты.
+  - Любой наблюдаемый эффект вызван физиологией и обстановкой самого участника, а не откликом более крупной системы.
+  assumptions_en:
+  - '''Gaia'' is a single system with a nervous system in which a person is a part.'
+  - The response can be evoked by body position and brain activity and is biological and energy-informational.
+  assumptions_ru:
+  - «Гея» — единая система с нервной системой, частью которой является человек.
+  - Отклик вызывается положением тела и активностью мозга и имеет биологическую и энергоинформационную природу.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-gaia-articles — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-secret-knowledge-redefined
+  claim_en: The phrase "secret knowledge and forces" is replaced by "closed or classified information passed only to those
+    with access or a secrecy clearance".
+  claim_ru: Оборот «тайные знания и силы» заменён на «закрытую или засекреченную информацию, передаваемую только тем, кто
+    имеет допуск или соответствующую группу секретности».
+  type: definition
+  polarity: positive
+  scope_en: Step of the article's own redefinition; the replacement is the author's.
+  scope_ru: Шаг собственной переформулировки статьи; замена принадлежит автору.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:123
+    quote: Основанных на закрытой или засекреченной информации
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: none — it records the article's replacement; the record is wrong only if the article does not make it.
+  falsifiable_by_ru: нет — запись замены статьи; неверна, лишь если статья её не делает.
+  alternatives_en:
+  - '''Secret knowledge'' of magic is not the state-secret type of classified information.'
+  alternatives_ru:
+  - «Тайные знания» магии — не то же, что информация под грифом государственной тайны.
+  assumptions_en:
+  - Classified information held under clearance is what 'secret knowledge' means here.
+  assumptions_ru:
+  - Информация, закрытая допуском, и есть «тайные знания» в этом тексте.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-secrecy-classification-law
+  claim_en: The article illustrates classified information with the scheme of degrees of secrecy in the law of the Russian
+    Federation of 21.07.1993 No. 5485-1 "On state secrets", article 8, and with US classification markings.
+  claim_ru: Статья иллюстрирует закрытую информацию схемой степеней секретности в законе РФ от 21.07.1993 N 5485-1 «О государственной
+    тайне», статья 8, и американскими грифами секретности.
+  type: observation
+  polarity: positive
+  scope_en: Image captions only; the law text was not opened.
+  scope_ru: Только подписи к изображениям; текст закона не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: russian-state-secrets-law
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:127
+    quote: Закон РФ от 21.07.1993 N 5485–1
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-few-know-bomb-and-vaccines
+  claim_en: Everyone has heard of the nuclear bomb or some vaccines, but only a few hold the real information to create them,
+    and, with rare exceptions, they can do so only in proper institutions with proper equipment.
+  claim_ru: Все слышали про ядерную бомбу или некоторые вакцины, но реальными знаниями для их создания обладают единицы, и
+    создать их они могут, за редким исключением, лишь в соответствующих учреждениях с соответствующим оборудованием.
+  type: opinion
+  polarity: positive
+  scope_en: No figures or sources; used to compare with who knows Magic.
+  scope_ru: Без цифр и источников; используется для сравнения с тем, кто знает Магию.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: science-literature-implicit-chosen1
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:131
+    quote: реальной информацией и знаниями способными создать подобные вещи обладают единицы
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-impostors-everywhere
+  claim_en: There are impostor doctors, surgeons and pseudo-scientists, and in the same way impostor fortune-tellers and sorcerers.
+  claim_ru: Есть врачи-самозванцы, хирурги и лжеучёные, и точно так же есть самозваные гадалки, чародеи и подобные.
+  type: observation
+  polarity: negative
+  scope_en: A concession that fraud exists in the field; no count or case is named.
+  scope_ru: Признание, что в этой области есть мошенничество; ни числа, ни случая не названо.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:139
+    quote: самозванцы гадалки, чародеи
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-forces-discovered-later
+  claim_en: In the 12th century nobody knew of nuclear repulsion, the electroweak interaction, the Coriolis force or gravity;
+    these forces were discovered later but existed before their discovery.
+  claim_ru: В XII веке никто не знал о силе ядерного отталкивания, электрослабом взаимодействии, силе Кориолиса и силе тяготения;
+    эти силы открыли позже, но они существовали и до открытия.
+  type: observation
+  polarity: positive
+  scope_en: Physics stated without a source; used as the base of an analogy.
+  scope_ru: Физика без источника; основа аналогии.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: science-literature-implicit-chosen1
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:145
+    quote: В XII веке никто понятия не имел
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-magic-forces-will-be-opened
+  claim_en: The article predicts that the forces spoken of in "Magic" will likewise be "discovered" for the wider public, but
+    later.
+  claim_ru: Статья предсказывает, что силы, о которых говорится в «Магии», точно так же будут «открыты» для широкой общественности,
+    но позже.
+  type: prediction
+  polarity: positive
+  scope_en: A prediction without a date, a test or a named force.
+  scope_ru: Предсказание без срока, проверки и названной силы.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:145
+    quote: для широкой общественности, но позже
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: No physical forces or principles of the kind the article calls 'Magic' are ever described and accepted
+    by academic science; the statement gives no date, so it can only be tested in the long run and is hard to refute.
+  falsifiable_by_ru: Физические силы и принципы того рода, что статья называет «Магией», так и не описаны и не приняты академической
+    наукой; даты нет, поэтому проверка возможна только в долгой перспективе и опровергнуть утверждение трудно.
+  alternatives_en:
+  - The phenomena called 'Magic' are explained by already known forces, psychology or error, so nothing new is discovered.
+  - The phenomena do not exist as described, so there is nothing to discover.
+  alternatives_ru:
+  - Явления, названные «Магией», объясняются уже известными силами, психологией или ошибкой, и ничего нового не открывают.
+  - Явлений в описанном виде нет, поэтому открывать нечего.
+  assumptions_en:
+  - Real, still unknown forces behind the phenomena exist.
+  - The analogy with forces discovered after the 12th century carries over to 'Magic'.
+  assumptions_ru:
+  - За явлениями стоят реальные, пока неизвестные силы.
+  - Аналогия с силами, открытыми после XII века, переносится на «Магию».
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-magic-ahead-8000-years
+  claim_en: '"Magic" is said to be ahead of science by 8000 years of continuous development of all fields of knowledge.'
+  claim_ru: По словам автора, «Магия» опережает науку на 8000 лет непрерывного развития всех областей знаний.
+  type: opinion
+  polarity: positive
+  scope_en: No source or basis for the number 8000 is given.
+  scope_ru: Основание для числа 8000 не указано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:145
+    quote: опережает науку на
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-manipulating-reality-redefined
+  claim_en: '"Manipulating reality" is replaced by "changing the surrounding space and objects in it, living and non-living,
+    of biological, crystalline, electromagnetic and other nature"; moving to another city, planting a tree or rearranging
+    furniture are given as examples.'
+  claim_ru: «Манипулирование реальностью» заменено на «изменение окружающего пространства и отдельных объектов в нём, живых
+    и неживых, биологической, кристаллической, электромагнитной и иной природы»; примеры — переезд, посадка дерева, перестановка
+    мебели.
+  type: definition
+  polarity: positive
+  scope_en: Step of the redefinition; it widens the term to ordinary acts.
+  scope_ru: Шаг переформулировки; он расширяет термин до обычных действий.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:145
+    quote: Изменения окружающего пространства и отдельных объектов в нём
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: none — it records the article's replacement; the record is wrong only if the article does not make it.
+  falsifiable_by_ru: нет — запись замены статьи; неверна, лишь если статья её не делает.
+  alternatives_en:
+  - Moving or planting a tree is not what 'manipulating reality' means in the Wikipedia definition.
+  alternatives_ru:
+  - Переезд или посадка дерева — не то, что имеет в виду «манипулирование реальностью» в определении из Википедии.
+  assumptions_en:
+  - The broad reading of 'changing the surroundings' is the meaning intended.
+  assumptions_ru:
+  - Подразумевается широкое прочтение «изменения окружения».
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-supernatural-redefined
+  claim_en: '"Supernatural" is replaced by "paths of solving a task and mechanisms of that solution unknown to official science,
+    to you personally or to anyone you know".'
+  claim_ru: «Сверхъестественным» заменено на «пути решения задачи и механизмы этого решения, неизвестные официальной науке,
+    лично вам или кому-либо, кого вы знаете».
+  type: definition
+  polarity: positive
+  scope_en: The redefinition makes "unknown to you" enough for the label.
+  scope_ru: Переформулировка делает достаточным «неизвестно вам» для этого ярлыка.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:145
+    quote: не известные официальной науке, лично Вам или кому либо кого Вы знаете
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: none — it records the article's replacement; the record is wrong only if the article does not make it.
+  falsifiable_by_ru: нет — запись замены статьи; неверна, лишь если статья её не делает.
+  alternatives_en:
+  - '''Supernatural'' means beyond nature, not ''unknown to someone'', so the replacement changes the meaning.'
+  alternatives_ru:
+  - «Сверхъестественное» значит «вне природы», а не «неизвестное кому-то», так что замена меняет смысл.
+  assumptions_en:
+  - '''Unknown to you or anyone you know'' is what ''supernatural'' means here.'
+  assumptions_ru:
+  - «Неизвестное вам или вашим знакомым» — это и есть «сверхъестественное» в этом тексте.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-final-definition
+  claim_en: 'The school teaches this definition: Magic is the art of manipulating and changing the surrounding space with super
+    high-tech devices, using voice and audio commands and set sequences of actions, based on closed information held only by
+    people with special clearance and on knowledge of real physical forces and laws not yet discovered or studied by official
+    academic science.'
+  claim_ru: 'Школа учит такому определению: Магия — искусство изменения окружающего пространства с помощью сверхвысокотехнологичных
+    устройств, голосовых и аудиокоманд и определённых последовательностей действий, основанных на закрытой информации лиц со
+    специальным допуском и на знании реальных физических сил и законов, которые официальной академической наукой пока не открыты
+    или не изучены.'
+  type: teaching
+  polarity: positive
+  scope_en: The conclusion of the substitution argument; it is a definition, not a result.
+  scope_ru: Вывод цепочки подстановок; это определение, а не результат.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:153
+    quote: это искусство манипулированием и изменением окружающего пространства
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: none — it is the article's stated definition; the record is wrong only if the text differs. Whether the
+    definition describes anything real is not tested here.
+  falsifiable_by_ru: нет — это заявленное определение статьи; запись неверна, лишь если текст иной. Описывает ли определение
+    что-то реальное, здесь не проверяется.
+  alternatives_en:
+  - The result is the original Wikipedia definition with different words, so it no longer defines Magic.
+  alternatives_ru:
+  - Получено исходное определение из Википедии другими словами, так что оно уже не определяет Магию.
+  assumptions_en:
+  - The five replacements keep the original meaning.
+  - Super high-tech devices and closed information of that kind exist.
+  assumptions_ru:
+  - Пять замен сохраняют исходный смысл.
+  - Сверхвысокотехнологичные устройства и закрытая информация такого рода существуют.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-seraphim-bear-story
+  claim_en: According to a religious story, when some people mocked and abused Saint Seraphim of Sarov, a she-bear ran out
+    of the forest and tore the offenders apart.
+  claim_ru: Согласно религиозной истории, когда некие люди насмехались над святым Серафимом Саровским, из леса выбежала медведица
+    и разорвала обидчиков.
+  type: observation
+  polarity: positive
+  scope_en: A religious legend, not evidence of an event; no text named.
+  scope_ru: Религиозная легенда, не свидетельство события; текст не назван.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: seraphim-sarov-bear-story
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:161
+    quote: из леса выбежал
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-avanpost-bear-control
+  claim_en: The Russian TV series "Avanpost" shows a technology of controlling bears and their behaviour through psionic abilities
+    by joining the system of "Totems" inside "Gaia"; the author links it with the bear story.
+  claim_ru: Российский сериал «Аванпост» показывает технологию управления сознанием и поведением медведей с помощью псионических
+    способностей через систему «Тотемов» внутри «Геи»; автор связывает это с историей о медведице.
+  type: observation
+  polarity: positive
+  scope_en: A work of fiction; the article reads it as a new telling of the legend.
+  scope_ru: Художественное произведение; статья читает его как новый пересказ легенды.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: avanpost-tv-series
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:161
+    quote: показана технология управления сознанием
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-totem-article
+  claim_en: The author says what a "Totem" is can be read in his article "Totem or Magical Animal of Power" and does not explain
+    it here.
+  claim_ru: Автор говорит, что о «Тотеме» можно прочитать в его статье «Тотем, или магическое животное силы», и здесь его
+    не поясняет.
+  type: opinion
+  polarity: positive
+  scope_en: The content is deferred to another article.
+  scope_ru: Содержание отнесено к другой статье.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: banchenko-totem-article
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:161
+    quote: О том что такое
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-only-legend-admission
+  claim_en: The author admits that the second technology (control of bears through Gaia) exists so far only as a legend, a
+    religious tradition and a work of fiction, and that most living people have met nothing like it, whereas the first (Soli)
+    is explainable by everyday experience and current academic science.
+  claim_ru: Автор признаёт, что вторая технология (управление медведями через «Гею») пока существует лишь в виде легенды,
+    религиозного предания и художественного произведения и что большинство живущих людей ничего подобного не встречали, тогда
+    как первая (Soli) объяснима повседневным опытом и нынешней академической наукой.
+  type: observation
+  polarity: negative
+  scope_en: A self-limiting statement of the article.
+  scope_ru: Самоограничивающее утверждение статьи.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:171
+    quote: пока имеется только в виде легенды
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: none — it records an admission of the article; the record is wrong only if the article does not say it.
+  falsifiable_by_ru: нет — запись признания статьи; неверна, лишь если статья этого не говорит.
+  alternatives_en:
+  - The admission lowers the claim, so the article does not itself rest the Gaia technology on evidence.
+  alternatives_ru:
+  - 'Признание снижает вес утверждения: статья сама не опирает технологию «Геи» на доказательства.'
+  assumptions_en:
+  - The author means by legend all forms of tradition.
+  assumptions_ru:
+  - Автор называет легендой любую форму предания.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-no-experience-not-no-phenomenon
+  claim_en: The article says that not meeting a technology does not mean it does not exist, as with Soli or with radiation
+    levels that peel skin, which most people never meet and which cannot be seen or felt but do kill.
+  claim_ru: 'Статья говорит, что отсутствие встреч с технологией не значит, что её нет: как с Soli или с уровнями радиации,
+    от которой слезает кожа, — большинство их не встречало, радиацию нельзя увидеть или ощутить, но она убивает.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: Protects the existence claim from the lack of anyone's experience; the radiation comparison is not sourced.
+  scope_ru: Защищает тезис о существовании от отсутствия чьего-либо опыта; сравнение с радиацией не подкреплено источником.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:171
+    quote: отсутсвие подобного опыта не значит, что сомой технологии не существует
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A case in which a technology claimed to exist is shown, by a test that could detect it, not to exist
+    would show that the lack of experience was in fact the lack of the thing.
+  falsifiable_by_ru: Случай, когда проверка, способная обнаружить технологию, показала бы, что заявленной технологии нет,
+    показал бы, что отсутствие опыта и было отсутствием предмета.
+  alternatives_en:
+  - Lack of experience of a technology is ordinary evidence that it may not exist, as with anything unseen.
+  alternatives_ru:
+  - Отсутствие опыта встречи с технологией — обычный довод, что её, возможно, нет, как и с любым невидимым.
+  assumptions_en:
+  - The comparison with Soli and radiation fits a technology with no demonstration.
+  assumptions_ru:
+  - Сравнение с Soli и радиацией подходит технологии, у которой нет демонстрации.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-magic-depends-on-caste
+  claim_en: The school teaches that ability to do "Magic" is pronounced in far from everyone, and the possibility of using it
+    depends on a "Caste", i.e. the level of access inside "Gaia".
+  claim_ru: Школа учит, что способности к «Магии» ярко выражены далеко не у каждого, и возможность её применения обусловлена
+    «Кастой», то есть уровнем доступа внутри «Геи».
+  type: teaching
+  polarity: positive
+  scope_en: Taught in the author's caste series; no data or test of caste is shown here.
+  scope_ru: Преподано в цикле статей автора о кастах; данных и проверки каст здесь нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: banchenko-caste-articles
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:173
+    quote: возможность её применения обусловлена
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: 'none for the record: it is wrong only if the article does not say it. The claim itself is not measurable
+    here, because ''Caste'' and ''access inside Gaia'' are defined only in other articles.'
+  falsifiable_by_ru: 'нет для записи: она неверна, лишь если статьи этого не говорит. Само утверждение здесь не измеримо,
+    так как «Каста» и «уровень доступа внутри Геи» определены только в других статьях.'
+  alternatives_en:
+  - Differences in ability come from practice, motivation or belief, not from a caste.
+  alternatives_ru:
+  - Различия в способностях объясняются практикой, мотивацией или верой, а не кастой.
+  assumptions_en:
+  - '''Caste'' as the article''s other pieces define it is a real, measurable level.'
+  assumptions_ru:
+  - «Каста» в понимании других статей автора — реальный измеримый уровень.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-caste-articles — partly, see f-chk-banchenko-caste-articles-2.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-caste-series-pointer
+  claim_en: The author lists three of his articles as a series where castes are repeatedly and in detail explained.
+  claim_ru: Автор указывает три своих статьи как цикл, где касты неоднократно и подробно разъяснены.
+  type: opinion
+  polarity: positive
+  scope_en: A pointer; the series is not summarised here.
+  scope_ru: Отсылка; цикл здесь не пересказан.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: banchenko-caste-articles
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:173
+    quote: не однократно
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-caste-articles — partly, see f-chk-banchenko-caste-articles-1.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-caste-identification-service
+  claim_en: Because of frequent requests from people, a service to identify one's personal "Caste" was created and introduced;
+    it is described in a separate article.
+  claim_ru: Из-за частых обращений людей создана и введена услуга по определению своей персональной «Касты»; она описана в
+    отдельной статье.
+  type: personal-account
+  polarity: positive
+  scope_en: No price, method or result of the service is given in this article.
+  scope_ru: Цена, метод и результаты услуги в этой статье не указаны.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: banchenko-know-your-caste
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:181
+    quote: была сформирована и введена услуга
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-caste-interviews
+  claim_en: Video interviews on "Castes" in three parts with an international psychologist are embedded for those who prefer
+    video to text.
+  claim_ru: Для тех, кто предпочитает видео, встроены видеоинтервью о «Кастах» в трёх частях с международным психологом.
+  type: observation
+  polarity: positive
+  scope_en: Only captions; the content of the interviews is not available here, so nothing it says is recorded.
+  scope_ru: Только подписи; содержания интервью здесь нет, поэтому сказанное в них не записано.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: caste-interviews-video
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:185
+    quote: Для тех кто предпочитает тексту видео
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-artifacts-articles-recommended
+  claim_en: To become acquainted with the concept "Artifacts" the author recommends reading three articles from the full course
+    "Artifacts" (closed market, amulets, society of Magi).
+  claim_ru: Чтобы познакомиться с понятием «Артефакты», автор рекомендует прочитать три статьи из полного курса «Артефакты»
+    (закрытый рынок, амулеты, социум магов).
+  type: observation
+  polarity: positive
+  scope_en: A pointer to the author's own course.
+  scope_ru: Отсылка к собственному курсу автора.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: banchenko-artifacts-course-fragments
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:27
+    quote: Для того чтобы познакомиться с понятием
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chosen1-video-recommended-for-branches
+  claim_en: To understand in more detail how Magic and its branches (Tarot System, extrasensory perception, Artifacts) work,
+    the author recommends a four-part video series on the basics of extrasensory perception and an introductory lecture "Tarot
+    as a science".
+  claim_ru: Чтобы подробнее разобраться, как работает Магия и её направления («Система Таро», экстрасенсорное восприятие,
+    «Артефакты»), автор рекомендует четырёхчастный видеокурс «Основы экстрасенсорики» и вводную лекцию «Таро как наука».
+  type: observation
+  polarity: positive
+  scope_en: A pointer; only captions are present, so what the videos teach is not recorded.
+  scope_ru: Отсылка; есть только подписи, поэтому чему учат видео, не записано.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: extrasensory-and-tarot-video-series
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:193
+    quote: как работает
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502
+- id: f-chk-banchenko-caste-articles-1
+  claim_en: 'Source check of f-chosen1-caste-series-pointer: what the article attributes to ''banchenko-caste-articles'' is
+    only partly supported as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-chosen1-caste-series-pointer: то, что статья приписывает «banchenko-caste-articles»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Banchenko caste series: "Как стать успешным человеком...", "Мотивация и шкала ценностей...", "Для чего
+    орлу бинокль...". One attribution of the article, checked against the source text reached through a summarising fetch
+    tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Banchenko caste series: "Как стать успешным человеком...", "Мотивация и шкала ценностей...", "Для чего
+    орлу бинокль...". Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом;
+    цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-caste-articles
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:173
+    quote: не однократно
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-03, banchenko-caste-articles #1), verdict partly. Difference: Scope. Only the motivation article defines
+      and describes the castes in detail (a full section per caste). The how-to-become article describes castes 1-3 in the
+      context of success and refers readers to "one of my articles" for the definition (:13). The eagle article mentions castes
+      in passing (:47, :79, :113, :121) with no definition. So the "series" is two articles … Verifier: pass — Quote verbatim
+      at motivation content.ru.md:15. how-to-become :13 refers readers to another article for the definition (confirmed).
+      The eagle article uses castes more than ''in passing'' (about 27 mentions, lines 47, 79, 113, 121, 127) but gives no
+      definition and points …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Каст всего 4-ре. Три касты людей и одна Каста Магов или Мудрецов внутри которой она делится на четыре
+      подкасты" — corner copy of the motivation article, content.ru.md:15'
+    result: partly
+    difference: [scope]
+- id: f-chk-banchenko-caste-articles-2
+  claim_en: 'Source check of f-chosen1-magic-depends-on-caste: what the article attributes to ''banchenko-caste-articles''
+    is only partly supported as read (no copy reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-chosen1-magic-depends-on-caste: то, что статья приписывает «banchenko-caste-articles»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: копия не найдена).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Banchenko caste series: "Как стать успешным человеком...", "Мотивация и шкала ценностей...", "Для чего
+    орлу бинокль...". One attribution of the article, checked against the source text reached through a summarising fetch
+    tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Banchenko caste series: "Как стать успешным человеком...", "Мотивация и шкала ценностей...", "Для чего
+    орлу бинокль...". Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом;
+    цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-caste-articles
+    locator: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:173
+    quote: возможность её применения обусловлена
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-03, banchenko-caste-articles #2), verdict partly. Difference: The cited articles say there is a Caste
+      of Mages and that the fourth caste is separate from human castes. The motivation article mentions Gaia (:37, :171) but
+      I did not find the phrase "level of access inside Gaia" in any of the three copies (searched Гея/Gaia and "level of
+      access"). This is the author''s doctrine with no data; the … Verifier: pass — ASRP text at part-one :173 says ''уровнем
+      доступа внутри Геи''. Fragment quote verbatim. No ''level of access inside Gaia'' wording found in the motivation and
+      eagle copies by my grep; ''partly'' follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Каст всего 4-ре. Три касты людей и одна Каста Магов или Мудрецов" — corner copy of the motivation article,
+      content.ru.md:15'
+    result: partly
+    difference: [scope]

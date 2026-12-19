@@ -1,0 +1,1149 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-hm3-photos-removed
+  claim_en: The author says that when he later studied the issue in a "serious scientific study", all high-resolution, good-quality
+    photos had been removed from public access, including from Wikipedia.
+  claim_ru: Автор говорит, что когда позже занялся вопросом в рамках «серьёзного научного исследования», все качественные
+    фото высокого разрешения оказались удалены из открытого доступа, в том числе из Википедии.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:5
+    quote: it turned out that all high-resolution and quality photos had been removed from public access
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0504
+- id: f-hm3-sabotage-claim
+  claim_en: The author says it is obvious to any serious researcher that the issue is being actively sabotaged.
+  claim_ru: 'Автор говорит, что любому серьёзному исследователю очевидно: вопрос активно саботируется.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:5
+    quote: For any somewhat serious researcher, it is obvious that this issue is being actively sabotaged.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Evidence that the photos were never public or were removed for routine reasons (copyright, hosting loss).
+  falsifiable_by_ru: Свидетельства, что фото никогда не были открыты или удалены по обычным причинам (авторские права, потеря
+    хостинга).
+  alternatives_en:
+  - Routine removal of images, link rot, or copyright takedowns.
+  alternatives_ru:
+  - Обычное удаление изображений, гниение ссылок, удаление по авторским правам.
+  assumptions_en:
+  - The photos once existed in high resolution on public pages.
+  assumptions_ru:
+  - Фото ранее существовали в высоком разрешении на открытых страницах.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0504
+- id: f-hm3-gather-remaining-data
+  claim_en: The author says he will gather the remaining shreds of data so that later researchers do not start from scratch.
+  claim_ru: Автор говорит, что соберёт оставшиеся крупицы данных, чтобы будущие исследователи не начинали с нуля.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:5
+    quote: I will try to gather all the remaining shreds of data together
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0504
+- id: f-hm3-pictogram-caption
+  claim_en: A caption says an aerial photo shows a pictogram that appeared near the Chilbolton Observatory telescope and reflects
+    the transmitting antenna used "by representatives of another civilization" to respond, analogous to the antenna image
+    in the Arecibo message.
+  claim_ru: Подпись говорит, что аэрофото показывает пиктограмму у телескопа обсерватории Чилболтон, отражающую передающую
+    антенну, использованную «представителями другой цивилизации» для ответа, по аналогии с изображением антенны в послании
+    Аресибо.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: crop-circle-literature-implicit
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:3
+    quote: the transmitting antenna used by representatives of another civilization to respond
+    relation: supports
+  - source: arecibo-message-wikipedia
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:3
+    quote: analogous to the image of the transmitting antennas of Earthlings encrypted in the message
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A documented human origin of the pictogram, or showing that the shape is not an antenna.
+  falsifiable_by_ru: Документированное человеческое происхождение пиктограммы либо показ, что форма не является антенной.
+  alternatives_en:
+  - A human-made field pattern (hoax or art).
+  alternatives_ru:
+  - Рукотворный узор на поле (розыгрыш или арт).
+  assumptions_en:
+  - The pattern is a reply to Arecibo and not a coincidence.
+  assumptions_ru:
+  - Узор есть ответ на Аресибо, а не совпадение.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): arecibo-message-wikipedia — not-in-text-read, see f-chk-arecibo-message-wikipedia-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): crop-circle-literature-implicit — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0504
+- id: f-hm3-device-not-antenna
+  claim_en: 'The author deliberately does not call the depicted device an "antenna": sources write that it is a microwave
+    antenna of the other civilization, but humanity does not know what technology the responders used or which device the
+    answer image encodes.'
+  claim_ru: 'Автор намеренно не называет изображённое устройство «антенной»: источники пишут, что это микроволновая антенна
+    другой цивилизации, но человечество не знает, какую технологию использовали ответившие и какое устройство закодировано
+    в ответном изображении.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: crop-circle-literature-implicit
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:9
+    quote: everywhere it is written that this is an
+    relation: supports
+  - source: crop-circle-literature-implicit
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:9
+    quote: has no idea what technology was used to transmit the signal
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): crop-circle-literature-implicit — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0504
+- id: f-hm3-response-pages-deleted
+  claim_en: The article says there is much information about the Arecibo message but almost nothing about the response, that
+    Wikipedia pages about the response are being deleted, and that the discussion of the message was moved to a separate talk
+    page.
+  claim_ru: Статья говорит, что о самом послании Аресибо информации много, а об ответе почти нет, что страницы Википедии об
+    ответе удаляются, а обсуждение послания перенесено на отдельную страницу.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-afd-arecibo-reply
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:9
+    quote: and almost nothing about the response to it, Wikipedia pages dedicated specifically to the response are being deleted
+    relation: supports
+  - source: wiki-talk-arecibo-message
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:9
+    quote: The discussion of the message on Wikipedia has been moved to a separate thread
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wiki-afd-arecibo-reply — partly, see f-chk-wiki-afd-arecibo-reply-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): wiki-talk-arecibo-message — partly, see f-chk-wiki-talk-arecibo-message-1.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0504
+- id: f-hm3-information-war
+  claim_en: The author says forces oppose spreading information about the response, that it has become a full-scale information
+    war, and that there are already real casualties.
+  claim_ru: Автор говорит, что есть силы, противодействующие распространению информации об ответе, что это стало полномасштабной
+    информационной войной и что уже есть реальные жертвы.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:9
+    quote: there are forces opposing the spread of information on this issue
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:9
+    quote: in which there are already real casualties
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Showing the deletions followed ordinary Wikipedia notability rules and that no casualty is linked to
+    the topic.
+  falsifiable_by_ru: Показ, что удаления шли по обычным правилам значимости Википедии и что ни одна жертва не связана с темой.
+  alternatives_en:
+  - Pages deleted under notability or sourcing rules.
+  alternatives_ru:
+  - Страницы удалены по правилам значимости или источников.
+  assumptions_en:
+  - Deletions are coordinated, not independent editor decisions.
+  assumptions_ru:
+  - Удаления согласованы, а не независимые решения редакторов.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0504
+- id: f-hm3-crabwood-field-2002
+  claim_en: The article says that in 2002, in a wheat field five miles from the first response, an information circle resembling
+    a huge CD appeared with a portrait of the sender, and a strange creature's head looked out of the field.
+  claim_ru: Статья говорит, что в 2002 году на пшеничном поле в пяти милях от первого ответа появился информационный круг,
+    похожий на огромный CD, с портретом отправителя, а из поля смотрела голова странного существа.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: crop-circle-literature-implicit
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:15
+    quote: in a wheat field, five miles from the first message, an information circle appeared, resembling a huge
+    relation: supports
+  - source: crop-circle-literature-implicit
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:15
+    quote: From the field, the head of a strange creature looked at people
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): crop-circle-literature-implicit — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0504
+- id: f-hm3-decoding-community
+  claim_en: The article says almost all people actively studying extraterrestrial civilizations contributed to deciphering
+    this message.
+  claim_ru: Статья говорит, что почти все активно изучающие внеземные цивилизации люди участвовали в расшифровке этого послания.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: crop-circle-literature-implicit
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:15
+    quote: Almost all people actively engaged in the study of extraterrestrial civilizations contributed to deciphering this
+      message.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): crop-circle-literature-implicit — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0504
+- id: f-hm3-vigay-first-ascii
+  claim_en: Paul Vigay, a British computer consultant and long-time researcher, was first to discover that the message was
+    encoded in binary ASCII.
+  claim_ru: Пол Вигей, британский компьютерный консультант и многолетний исследователь, первым обнаружил, что послание закодировано
+    в двоичном ASCII.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: vigay-crabwood-decoding
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:21
+    quote: was the first to discover that the message in the photo above was encoded in binary
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): vigay-crabwood-decoding — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0504
+- id: f-hm3-vigay-profile
+  claim_en: A caption describes Paul Vigay (24 October 1964 - 20 February 2009) as a British computer consultant known for
+    RISC OS work and a leading expert on UFOs and crop circles.
+  claim_ru: Подпись описывает Пола Вигея (24 октября 1964 - 20 февраля 2009) как британского компьютерного консультанта, известного
+    работой над RISC OS, и ведущего эксперта по НЛО и кропсёркл.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-paul-vigay
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:19
+    quote: recognized as a leading expert on UFOs and crop circles
+    relation: supports
+  - source: wiki-paul-vigay
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:19
+    quote: was a British computer consultant known for his work in the development and support of RISC OS software
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0504
+- id: f-hm3-message-structure
+  claim_en: The Crabwood message has two parts, an image of an unknown creature and a spiral sequence of bits starting at
+    the centre and running counterclockwise, assumed to be a 9-bit code whose 8-bit parts follow ASCII.
+  claim_ru: 'Послание Crabwood состоит из двух частей: изображения неизвестного существа и спиральной последовательности битов
+    от центра против часовой стрелки; предполагается 9-битный код, 8-битные части которого следуют ASCII.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: vigay-crabwood-decoding
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:27
+    quote: The sequence starts from the center of the image and continues counterclockwise.
+    relation: supports
+  - source: wiki-ascii
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:27
+    quote: It was assumed that the message is encoded using a
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): vigay-crabwood-decoding — partly, see f-chk-vigay-crabwood-decoding-2.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): wiki-ascii — not-in-text-read, see f-chk-wiki-ascii-1.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0504
+- id: f-hm3-decoded-text
+  claim_en: 'Under that assumption the message reads in English: "Beware the bearers of FALSE gifts & their BROKEN PROMISES.
+    Much PAIN But Still time. (unclear word). There is GOOD out there. We oppose DECEPTION. Conduit CLOSING".'
+  claim_ru: 'При этом допущении послание читается по-английски: «Beware the bearers of FALSE gifts & their BROKEN PROMISES.
+    Much PAIN But Still time. (unclear word). There is GOOD out there. We oppose DECEPTION. Conduit CLOSING».'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: vigay-crabwood-decoding
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:29
+    quote: Beware the bearers of FALSE gifts & their BROKEN PROMISES.
+    relation: supports
+  - source: vigay-crabwood-decoding
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:29
+    quote: We oppose DECEPTION. Conduit CLOSING
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): vigay-crabwood-decoding — partly, see f-chk-vigay-crabwood-decoding-3.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0504
+- id: f-hm3-multi-level-encoding
+  claim_en: The author says the message encoding has several levels not deciphered to this day, as shown by different writing
+    styles (capitals or mixed case) and symbols.
+  claim_ru: Автор говорит, что в кодировке послания несколько уровней, не расшифрованных до сих пор, на что указывают разные
+    стили написания (заглавные или смешанный регистр) и символы.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:35
+    quote: Obviously, the message encoding has several levels that have not been deciphered to this day.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A complete reading of the pattern showing no further layers.
+  falsifiable_by_ru: Полное прочтение узора, показывающее отсутствие дополнительных слоёв.
+  alternatives_en:
+  - The style variations are artefacts of the pattern maker or of reading errors.
+  alternatives_ru:
+  - Вариации стиля — особенности автора узора или ошибки чтения.
+  assumptions_en:
+  - The bit sequence was read correctly.
+  assumptions_ru:
+  - Последовательность битов прочитана правильно.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0504
+- id: f-hm3-creators-knew-english
+  claim_en: The author infers that because the message could be minimally understood through ASCII, its creators were at least
+    familiar with English and with Latin-alphabet encoding standards.
+  claim_ru: Автор делает вывод, что раз послание удалось минимально понять через ASCII, его создатели были знакомы как минимум
+    с английским языком и стандартами кодировки латиницы.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: wiki-ascii
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:35
+    quote: those who created it were at least familiar with both the English language
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Evidence that the pattern was made by people who knew both English and ASCII (a human origin explains
+    the same fact).
+  falsifiable_by_ru: Свидетельство, что узор сделали люди, знавшие английский и ASCII (человеческое происхождение объясняет
+    тот же факт).
+  alternatives_en:
+  - Human authors who knew English and ASCII.
+  alternatives_ru:
+  - Люди-авторы, знавшие английский и ASCII.
+  assumptions_en:
+  - The decoding is correct and the pattern is not of human origin.
+  assumptions_ru:
+  - Расшифровка верна и узор не человеческого происхождения.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wiki-ascii — not-in-text-read, see f-chk-wiki-ascii-2.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0504
+- id: f-hm3-vigay-death
+  claim_en: The article says Paul Vigay died on 20 February 2009 and that the circumstances of his death remain undisclosed.
+  claim_ru: Статья говорит, что Пол Вигей умер 20 февраля 2009 года и что обстоятельства его смерти остаются нераскрытыми.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: telegraph-2010-01-21
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:35
+    quote: he tragically passed away on
+    relation: supports
+  - source: telegraph-2010-01-21
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:35
+    quote: the circumstances of his death remain undisclosed
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0504
+- id: f-hm3-press-coverage
+  claim_en: 'Three publications wrote about it: Portsmouth News on 30 December 2009, United Press International on 21 January
+    2010, and the London edition of The Telegraph on 21 January 2010.'
+  claim_ru: 'Об этом писали три издания: Portsmouth News 30 декабря 2009, United Press International 21 января 2010 и лондонское
+    издание The Telegraph 21 января 2010.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: portsmouth-news-2009-12-30
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:35
+    quote: Three publications wrote about this on
+    relation: supports
+  - source: upi-2010-01-21
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:35
+    quote: United Press International
+    relation: supports
+  - source: telegraph-2010-01-21
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:35
+    quote: Death of UFO expert Paul Vigay
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0504
+- id: f-hm3-press-edits
+  claim_en: The article says the Portsmouth News article was later withdrawn and the UPI article was corrected on 6 January
+    2011.
+  claim_ru: Статья говорит, что материал Portsmouth News позже был снят, а материал UPI исправлен 6 января 2011.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: portsmouth-news-2009-12-30
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:35
+    quote: later the article was withdrawn
+    relation: supports
+  - source: upi-2010-01-21
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:35
+    quote: and the article was corrected
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0604x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0504
+- id: f-chk-arecibo-message-wikipedia-1
+  claim_en: 'Source check of f-hm3-pictogram-caption: what the article attributes to ''arecibo-message-wikipedia'' is not
+    found in the part of the source that was read as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm3-pictogram-caption: то, что статья приписывает «arecibo-message-wikipedia», не найдено
+    в прочитанной части источника (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Arecibo message (Wikipedia page, linked through a vk.com redirect to the Russian-language page). One
+    attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were re-found
+    by a second agent.'
+  scope_ru: 'Источник: Arecibo message (Wikipedia page, linked through a vk.com redirect to the Russian-language page). Одна
+    атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены
+    вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arecibo-message-wikipedia
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:3
+    quote: analogous to the image of the transmitting antennas of Earthlings encrypted in the message
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-01, arecibo-message-wikipedia #1), verdict not-in-text-read. Difference: The cited page has no Chilbolton,
+      crop-circle or reply content. English Wikipedia says of the formation: "Arecibo Answer crop circle hoax"; the SETI Institute:
+      "There is no evidence to suggest an other-than-earthly origin for these graphics." The caption states a contested interpretation
+      as fact. Verifier: pass — ru page has no Chilbolton or crop-circle text (fetched). Caption line 3 matches.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'no matching passage; read: ru.wikipedia.org/wiki/Послание_Аресибо'
+    result: unconfirmed
+- id: f-chk-vigay-crabwood-decoding-2
+  claim_en: 'Source check of f-hm3-message-structure: what the article attributes to ''vigay-crabwood-decoding'' is only partly
+    supported as read (only a catalogue or metadata record reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm3-message-structure: то, что статья приписывает «vigay-crabwood-decoding», лишь частично
+    подтверждается источником (прочитано 2026-12-11: найдена только запись каталога или метаданные).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Paul Vigay''s decoding of the Crabwood crop-circle message as binary ASCII. One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Paul Vigay''s decoding of the Crabwood crop-circle message as binary ASCII. Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: vigay-crabwood-decoding
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:27
+    quote: The sequence starts from the center of the image and continues counterclockwise.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-18, vigay-crabwood-decoding #2), verdict partly. Difference: Third-party page confirms a spiral ''compact
+      disc'' image, binary and 8-bit ASCII and extra digits; it gives 1368 digits, and ''counterclockwise'' and ''9-bit''
+      were not confirmed in what I read. Not Vigay''s own text. Verifier: pass — Quote verbatim; 8-bit ASCII and 1368 digits
+      confirmed; counterclockwise and 9-bit have 0 hits; partly right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"from 8-bit binary ASCII code" — cropcircleconnector.com/anasazi/time2007n.html'
+    result: partly
+    difference: [number, wrong-work]
+- id: f-chk-vigay-crabwood-decoding-3
+  claim_en: 'Source check of f-hm3-decoded-text: what the article attributes to ''vigay-crabwood-decoding'' is only partly
+    supported as read (only a catalogue or metadata record reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm3-decoded-text: то, что статья приписывает «vigay-crabwood-decoding», лишь частично
+    подтверждается источником (прочитано 2026-12-11: найдена только запись каталога или метаданные).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Paul Vigay''s decoding of the Crabwood crop-circle message as binary ASCII. One attribution of the article,
+    checked against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Paul Vigay''s decoding of the Crabwood crop-circle message as binary ASCII. Одна атрибуция статьи,
+    сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: vigay-crabwood-decoding
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:29
+    quote: Beware the bearers of FALSE gifts & their BROKEN PROMISES.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-18, vigay-crabwood-decoding #3), verdict partly. Difference: Only the first two sentences were seen
+      on the third-party page; the rest was not verified; the page is not Vigay''s own. Verifier: pass — Quote verbatim. Note:
+      the page actually gives the whole message through "COnduit CLOSING", not just two sentences, but it is still a third-party
+      page, so partly stands.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Beware the bearers of FALSE gifts & their BROKEN PROMISES.Much PAIN but still time." — cropcircleconnector.com/anasazi/time2007n.html'
+    result: partly
+    difference: [wrong-work]
+- id: f-chk-wiki-afd-arecibo-reply-1
+  claim_en: 'Source check of f-hm3-response-pages-deleted: what the article attributes to ''wiki-afd-arecibo-reply'' is only
+    partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm3-response-pages-deleted: то, что статья приписывает «wiki-afd-arecibo-reply», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Wikipedia:Articles for deletion/Arecibo reply. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Wikipedia:Articles for deletion/Arecibo reply. Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-afd-arecibo-reply
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:9
+    quote: and almost nothing about the response to it, Wikipedia pages dedicated specifically to the response are being deleted
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-18, wiki-afd-arecibo-reply #1), verdict partly. Difference: Scope and tense: one page was deleted
+      in 2008 on notability and original-research grounds (fringe guideline), not several pages ''being deleted'' now. The
+      page does not say the discussion was moved elsewhere; that claim is credited to another source (wiki-talk-arecibo-message),
+      not this one. Verifier: pass — AfD raw text reopened; quote verbatim; delete result 16 Nov 2008 by one admin; one page
+      only; partly right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Original research into a "crop circle" that has received NO notability outside of crop circle enthusiast
+      circles." — AfD page, nomination by ScienceApologist, 11 Nov 2008; result ''delete'', 16 Nov 2008'
+    result: partly
+    difference: [scope]
+- id: f-chk-wiki-ascii-1
+  claim_en: 'Source check of f-hm3-message-structure: what the article attributes to ''wiki-ascii'' is not found in the part
+    of the source that was read as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm3-message-structure: то, что статья приписывает «wiki-ascii», не найдено в прочитанной
+    части источника (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: ASCII (Wikipedia, as linked). One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: ASCII (Wikipedia, as linked). Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-ascii
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:27
+    quote: It was assumed that the message is encoded using a
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-19, wiki-ascii #1), verdict not-in-text-read. Difference: The page only defines ASCII. It says ASCII
+      is a seven-bit code: ''ASCII itself remained a seven-bit code'' (section 8-bit codes). It says nothing about the Crabwood
+      message or a 9-bit layout. The ASCII link supports only the background term, not the claim about the message. Verifier:
+      pass — Quote ''ASCII itself remained a seven-bit code'' is on the page. ''95 (English-language-focused) printable''
+      is in the lead. Crabwood, 9-bit and extraterrestrial do not occur (0 hits). ASRP line 27 says what asrp_says claims.
+      not-in-text-read is justified: the whole page …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'no matching passage; read: https://en.wikipedia.org/wiki/ASCII, whole page'
+    result: unconfirmed
+- id: f-chk-wiki-ascii-2
+  claim_en: 'Source check of f-hm3-creators-knew-english: what the article attributes to ''wiki-ascii'' is not found in the
+    part of the source that was read as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm3-creators-knew-english: то, что статья приписывает «wiki-ascii», не найдено в прочитанной
+    части источника (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: ASCII (Wikipedia, as linked). One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: ASCII (Wikipedia, as linked). Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-ascii
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:35
+    quote: those who created it were at least familiar with both the English language
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-19, wiki-ascii #2), verdict not-in-text-read. Difference: The inference is the article author''s.
+      The page''s only related statement is that ASCII has ''95 (English-language-focused) printable'' characters (lead),
+      which concerns the code, not who made the message. The page does not discuss message creators. Verifier: pass — ASRP
+      line 35 draws the inference itself; the ASCII page has nothing on message creators. Verdict follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: 'no matching passage; read: https://en.wikipedia.org/wiki/ASCII, whole page'
+    result: unconfirmed
+- id: f-chk-wiki-talk-arecibo-message-1
+  claim_en: 'Source check of f-hm3-response-pages-deleted: what the article attributes to ''wiki-talk-arecibo-message'' is
+    only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm3-response-pages-deleted: то, что статья приписывает «wiki-talk-arecibo-message»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Talk:Arecibo message (Wikipedia). One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Talk:Arecibo message (Wikipedia). Одна атрибуция статьи, сверенная с текстом источника, полученным
+    через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-talk-arecibo-message
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:9
+    quote: The discussion of the message on Wikipedia has been moved to a separate thread
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-19, wiki-talk-arecibo-message #1), verdict partly. Difference: Supported only in part: one article
+      on the ''Arecibo reply'' was deleted in 2008 (and now redirects), not an ongoing series of deletions. A 2008 comment
+      also asks why the reply gets no mention in the article. No text on the talk page or Archives 1-2 says the discussion
+      ''was moved to a separate thread''. The ''quote'' in the finding … Verifier: pass — Quote verbatim in Archive 2 (14
+      Sep 2012 comment). partly is right: one 2008 deletion, not an ongoing series. Nuance the reading missed: the ASRP link
+      for ''moved to a separate thread'' points to the live Talk:Arecibo_message page, and the …'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"An article was deleted in 2008 at Wikipedia:Articles for deletion/Arecibo reply. The current redirect
+      at Arecibo reply was created in 2011." — https://en.wikipedia.org/wiki/Talk:Arecibo_message/Archive_2, thread on the
+      ''Arecibo reply'' hoax heading (2012)'
+    result: partly
+    difference: [scope]

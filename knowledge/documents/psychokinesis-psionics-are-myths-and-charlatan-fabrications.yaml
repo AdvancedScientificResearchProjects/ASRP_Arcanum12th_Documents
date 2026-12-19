@@ -1,0 +1,114 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-psychokinesis-psionics-are-myths-and-charlatan-fabrications
+  path: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications
+  title_en: '''Psychokinesis'', ''Psionics'' are myths and charlatan fabrications?'
+  title_ru: «Психокинез», «Псионика» — мифы и выдумки шарлатанов?
+  genre: opinion
+  topic: magic-and-artifacts
+  thesis_en: 'Psychokinesis and psionics are not myths: the article gathers Soviet-era bio-radiation and rabbit-communication
+    work, intelligence-service interest, police use and a large paid market as support, adds the author''s own field claims,
+    and says such abilities can be trained through the Art of Dreaming.'
+  thesis_ru: 'Психокинез и псионика не мифы: статья собирает биорадиационные и «кроличьи» работы советского времени, интерес
+    спецслужб, использование в полиции и крупный платный рынок, добавляет собственные заявления автора и говорит, что такие
+    способности можно тренировать через «Искусство сновидения».'
+  rests_on:
+  - finding: f-pk-perov-rabbits-7km
+    relation: supports
+  - finding: f-pk-kaznacheev-1981-discovery
+    relation: supports
+  - finding: f-pk-first-publications-dates
+    relation: supports
+  - finding: f-pk-stargate-cia
+    relation: supports
+  - finding: f-pk-metacommunication-combat-use
+    relation: supports
+  - finding: f-pk-allison-4000-cases
+    relation: supports
+  - finding: f-pk-market-billions
+    relation: supports
+  - finding: f-pk-magic-as-psionics-provided
+    relation: qualifies
+  - finding: f-pk-stance-ignorance-uninitiated
+    relation: qualifies
+  - finding: f-pk-rem-single-network
+    relation: hypothesis_source
+  source_base_en: 'The article rests on a mix: named Soviet-era research (Gurwitsch 1923, Kaznacheev and Mikhailova 1981,
+    the Krasnogorskaya volumes with the Perov rabbit experiments), a Russian Ministry of Defense article, Der Spiegel 1974,
+    declassified CIA material on Stargate, a US Justice Department abstract, news items on the Russian market for psychics,
+    four DOIs listed with no stated finding, and the author''s own unreferenced claims (combat use of Metacommunication, informal
+    agency work, team research on dreaming). Most outside items are cited with links but only as titles or scans; their content
+    is not stated, and the step from bio-radiation to psychokinesis is the author''s. The article admits one condition: ''provided
+    that such abilities actually exist''.'
+  source_base_ru: 'Статья опирается на смесь: названные работы советского времени (Гурвич 1923, Казначеев и Михайлова 1981,
+    тома Красногорской с опытами Перова на кроликах), статья Минобороны РФ, Der Spiegel 1974, рассекреченные материалы ЦРУ
+    о Stargate, аннотация Минюста США, новости о российском рынке экстрасенсов, четыре DOI без названных результатов и собственные
+    недокументированные заявления автора (боевое применение «Метакоммуникации», неформальная работа «агентами», исследования
+    команды о сновидениях). Большинство внешних источников приведено ссылками, но лишь как названия или сканы, содержание
+    не излагается, а переход от биорадиации к психокинезу сделан автором. Статья признаёт одно условие: «при условии, что
+    такие способности действительно существуют».'
+  author_en: null
+  series: null
+  shielding_en: The article assigns disbelief to ignorance and lack of initiation, which shields the thesis from sceptical
+    testing.
+  shielding_ru: Статья объясняет неверие невежеством и отсутствием посвящения, что защищает тезис от скептической проверки.
+  links_internal:
+  - document: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi
+    relation: cites
+    note_en: The article refers to this course fragment for the explanation of the dream space and biological communication
+      systems.
+    evidence: content.en.md:156
+    note_ru: Статья отсылает к этому фрагменту курса за объяснением пространства сновидений и биологических систем связи.
+  - document: documents/market-of-magical-forms-objects-and-technologies
+    relation: cites
+    note_en: The article links to the author's piece on the closed market of artifacts at the sentence about a functioning
+      market (the URL slug decodes to "closed market of artifacts").
+    evidence: content.en.md:144
+    note_ru: Статья ссылается на материал автора о закрытом рынке артефактов в предложении о функционирующем рынке (слаг URL
+      расшифровывается как «закрытый рынок артефактов»).
+  - document: documents/does-magic-exist
+    relation: related
+    note_en: Same question (does magic or paranormal ability exist) addressed in the school; no textual link.
+    evidence: thematic
+    note_ru: Тот же вопрос (существуют ли магия или паранормальные способности) рассматривается в школе; текстовой ссылки
+      нет.
+  links_research:
+  - target: research-hub:c-percipient-and-psi-style-reports-unestablished
+    relation: same_topic
+    strength: thematic
+    finding: f-pk-stargate-cia
+  - target: research-hub:c-em-schumann-mechanism-is-hypothesis
+    relation: same_topic
+    strength: thematic
+    finding: f-pk-rem-single-network
+  links_other_hubs:
+  - target: 'course: The Art of Dreaming (first gates)'
+    relation: promotes
+    note_en: Dream training is offered as the route to developing psychokinetic skills.
+    note_ru: Обучение сновидениям предлагается как путь развития психокинетических навыков.
+  - target: 'institutions: IONS; Monroe Institute; DARPA'
+    relation: mentions
+    note_en: Named as leaders or collaborators, no reference.
+    note_ru: Названы как лидеры или партнёры, без ссылок на документы.
+  open_questions_en:
+  - What exactly do the four DOIs show, and do they bear on psychokinesis?
+  - Does the Krasnogorskaya volume call the rabbit experiments psychokinetic, or only a biological communication test (the
+    article equates them)?
+  - Which 'Army Collection' article is meant, and does it say what the article says it says?
+  - Why is a Polish book said to be published by a Soviet publishing house in Poland (line 83)?
+  - Does the IONS diploma claim (government positions) have a source?
+  origin: agent:2026-12-09:run-arcanum12th-documents-0312
+  open_questions_ru:
+  - Что именно показывают четыре DOI и относятся ли они к психокинезу?
+  - Называет ли том Красногорской опыты на кроликах психокинетическими или только проверкой биологической связи (статья их
+    отождествляет)?
+  - Какая именно статья «Армейского сборника» имеется в виду и говорит ли она то, что ей приписывает статья?
+  - Почему польская книга названа изданной в Польше советским издательством (строка 83)?
+  - Есть ли источник у утверждения о дипломе IONS (государственные должности)?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] links_other_hubs relation ''names'' → ''mentions'' (closed list) for target ''institutions: IONS; Monroe
+      Institute; DARPA''.'

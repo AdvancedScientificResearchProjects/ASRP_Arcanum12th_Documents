@@ -1,0 +1,59 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0605x
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus
+  sha256: null
+- path: documents/liberate-yourself
+  sha256: null
+outputs:
+- path: knowledge/findings/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus.yaml
+  sha256: null
+- path: knowledge/findings/liberate-yourself.yaml
+  sha256: null
+counts:
+  findings_checked: 85
+  passed: 79
+  failed: 6
+  promoted_core: 17
+  sources_added: 1
+  links_removed: 0
+documents:
+- path: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus
+  findings_checked: 59
+  passed: 55
+  failed: 4
+  failed_ids:
+  - f-iseeyou-deeper-meaning-mu
+  - f-iseeyou-gai-spirits-contact-africa
+  - f-iseeyou-scope-not-origins
+  - f-iseeyou-extrasensory-course-taught
+  promoted_core: 12
+  sources_added: 1
+  links_removed: 0
+  notes_en: 'Four findings fail: Mu/deeper-meaning (merged), Omo-as-spirits (subject inferred), scope statement (wrong referent),
+    extrasensory course (quote is only a title). Pineal and Eye-of-Horus findings were re-pointed from Wikipedia to the author''s
+    esoteric system because the linked page does not state them. All twelve rests_on findings pass and are core. One internal
+    link (Cocoon article) downgraded from expands to related; Omo dropped from the thesis because no passing finding carries
+    it. The author''s substance-use account (line 215) is his own public statement and was left as a personal-account finding.'
+- path: documents/liberate-yourself
+  findings_checked: 26
+  passed: 24
+  failed: 2
+  failed_ids:
+  - f-liberate-procedure-three-days
+  - f-liberate-service-practice-unsupported
+  promoted_core: 5
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Eight of ten rests_on findings pass; the Goethe epigraph and the Sword of Fire service claims are recorded as
+    the article words them. Two findings fail: the three-day procedure (the article itself lists 2+1+1 days, an internal inconsistency
+    not recorded as a finding) and the "no data" absence claim (a quote cannot show absence). Prices in XAU are an offer,
+    not a fact about outcomes. Five core findings (thesis cannot be broken alone; heart-centre energy loss; natural decay;
+    Sword of Fire; predicted outcome).'
+notes: Strict default-reject semantic verifier; not the writer of the records.

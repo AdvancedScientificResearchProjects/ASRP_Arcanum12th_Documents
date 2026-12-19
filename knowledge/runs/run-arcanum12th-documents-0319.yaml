@@ -1,0 +1,16 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0319
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: documents/hard-in-learning-easy-in-space
+  sha256: null
+outputs:
+- path: knowledge/findings/hard-in-learning-easy-in-space.yaml
+  sha256: null
+counts:
+  findings: 35
+notes: Writer run; the model is not recorded in `origin`.

@@ -1,0 +1,74 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0617v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future
+  sha256: null
+- path: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications
+  sha256: null
+- path: documents/rs-latch-explained-how-the-simplest-memory-element-works
+  sha256: null
+outputs:
+- path: knowledge/findings/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future.yaml
+  sha256: null
+- path: knowledge/findings/psychokinesis-psionics-are-myths-and-charlatan-fabrications.yaml
+  sha256: null
+- path: knowledge/findings/rs-latch-explained-how-the-simplest-memory-element-works.yaml
+  sha256: null
+counts:
+  findings_checked: 64
+  passed: 55
+  failed: 9
+  promoted_core: 25
+  sources_added: 2
+  links_removed: 1
+documents:
+- path: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future
+  findings_checked: 24
+  passed: 21
+  failed: 3
+  failed_ids:
+  - f-qnx-autopilot-demands
+  - f-qnx-amentum-no-confirmation
+  - f-qnx-blackberry-nvidia-deal
+  promoted_core: 10
+  sources_added: 1
+  links_removed: 0
+  notes_en: 'Added a catch-all implicit source: several statements without a link in the text were attributed to web pages
+    the text does not cite there; they now point to it as study-text. Failed: one claim with an unquoted second statement,
+    one with an inferred "only", one with an unattributed conditional. Mixed own-text/source findings became study-text.'
+- path: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications
+  findings_checked: 29
+  passed: 24
+  failed: 5
+  failed_ids:
+  - f-pk-wojciechowski-1974
+  - f-pk-further-reading
+  - f-pk-ions-diploma-monroe-darpa
+  - f-pk-deputies-legalisation
+  - f-pk-dreaming-develops-pk
+  promoted_core: 10
+  sources_added: 1
+  links_removed: 1
+  notes_en: 'Five findings failed (inferred topic, merged DOI list, inferred subject of the diploma, reversed agent, unquoted
+    second statement). Added resolution_note_ru to all sources and an elibrary source for line 21. Research links downgraded
+    to same_topic; the anticipation-psi link removed (article only lists DOIs). Evidence levels were not changed: hypothesis
+    and opinion findings carry E1 where the standard (K21) expects E0.'
+- path: documents/rs-latch-explained-how-the-simplest-memory-element-works
+  findings_checked: 11
+  passed: 10
+  failed: 1
+  failed_ids:
+  - f-rslatch-ancestor-of-memory
+  promoted_core: 5
+  sources_added: 0
+  links_removed: 0
+  notes_en: Short textbook-style explainer, text only in Russian. All own-text findings leaning on the implicit textbook source
+    became study-text. The ancestor finding failed (two merged statements). Thesis still mentions the ancestor claim; it is
+    no longer in rests_on.
+notes: Strict default-reject semantic verifier; not the writer of the records.

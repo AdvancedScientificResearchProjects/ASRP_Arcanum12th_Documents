@@ -1,0 +1,131 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  title_en: '"What Are Dreams" - a fragment of the course "The Art of Dreaming" - "First Gates" (first lecture, first cycle,
+    part one) - "Biological communication systems"'
+  title_ru: «Что такое сны» — фрагмент курса «Искусство сновидений» — «Первые врата» (первая лекция, первого цикла, часть
+    первая) — «Биологические системы связи»
+  genre: course-fragment
+  topic: electronics-and-systems
+  author_en: Lord Denis Banchenko (as printed in the text)
+  series: null
+  thesis_en: The lecture teaches that the active right hemispheres and subcortex of all REM sleepers join through biological
+    communication systems into one network, a "biological mainframe", and supports the plausibility of such distant biological
+    links with press reports and Soviet studies of rabbit "telepathy", of ultraweak optical radiation between cells and of
+    an electromagnetic channel.
+  thesis_ru: Лекция учит, что активные правые полушария и подкорка всех спящих в фазе быстрого сна объединяются через системы
+    биологической связи в единую сеть — «биологический мэйнфрейм», и подкрепляет правдоподобие таких дистантных биологических
+    связей сообщениями прессы, советскими опытами по «телепатии» кроликов, работами о сверхслабом оптическом излучении клеток
+    и об электромагнитном канале связи.
+  rests_on:
+  - finding: f-dreams-bio-rem-network-mainframe
+    relation: hypothesis_source
+  - finding: f-dreams-bio-first-literature-mention-wojciechowski
+    relation: supports
+  - finding: f-dreams-bio-butterflies-electromagnetic-link
+    relation: supports
+  - finding: f-dreams-bio-nautilus-reports-since-1970
+    relation: supports
+  - finding: f-dreams-bio-watson-rabbit-method-quote
+    relation: supports
+  - finding: f-dreams-bio-eisenbud-eighth-department
+    relation: supports
+  - finding: f-dreams-bio-psi-particles-are-optical-quanta
+    relation: supports
+  - finding: f-dreams-bio-kaznacheev-discovery-1973-book-1981
+    relation: supports
+  - finding: f-dreams-bio-rabbit-blind-protocol
+    relation: supports
+  - finding: f-dreams-bio-rabbit-results-535-periods
+    relation: supports
+  - finding: f-dreams-bio-perov-reproducible-method
+    relation: supports
+  - finding: f-dreams-bio-perov-em-hypothesis-not-excluded
+    relation: supports
+  - finding: f-dreams-bio-rabbit-period-count-mismatch
+    relation: undermines
+  source_base_en: 'A teaching (E0) held up by a long chain of named works: a Polish engineering book (1974), a TV programme
+    (2011), a Russian book on psychotronic war, Watson''s Supernature (1976, quoted at length), Ebon''s Psychic Warfare (1983),
+    a 1985 review, Spiegel 1974, three linked CIA Reading Room PDFs, the Kaznacheev-Mikhailova monograph (1981) and the Perov
+    rabbit experiments (1965-67, published 1978 and 1984). About three quarters of the text is explicit attribution with links,
+    and the Perov experiment is retold in detail (design, 535 periods, 70 percent). None of it is about sleeping humans: the
+    text never states the step from rabbits and cells to REM-sleep brains, and no source was opened. The author''s own earlier
+    courses (Tarot, Artifacts, Art of Dreaming 2020) are the only support for the teaching as such.'
+  source_base_ru: 'Учение (E0), поддержанное длинной цепочкой названных работ: польская инженерная книга (1974), телепередача
+    (2011), российская книга о психотронной войне, «Суперприрода» Уотсона (1976, цитата), «Парапсихическая война» Эбона (1983),
+    рецензия 1985 года, «Шпигель» 1974, три ссылки на PDF читального зала ЦРУ, монография Казначеева и Михайловой (1981) и
+    опыты Перова с кроликами (1965–67, публикации 1978 и 1984). Около трёх четвертей текста — явные атрибуции со ссылками,
+    опыт Перова пересказан подробно (дизайн, 535 периодов, 70 %). Ничто из этого не относится к спящим людям: переход от кроликов
+    и клеток к мозгу в фазе быстрого сна в тексте не сформулирован, ни один источник не открывался. Единственная опора самого
+    учения — собственные прежние курсы автора (Таро, Артефакты, Искусство сновидений 2020).'
+  links_internal:
+  - document: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir
+    relation: related
+    note_en: Another fragment of the same author's dreaming course ("First Gates").
+    evidence: thematic
+    note_ru: Другой фрагмент курса сновидений того же автора («Первые врата»).
+  - document: documents/what-is-cocoon-the-art-of-dreaming-first-gate
+    relation: related
+    note_en: Another lecture of "The Art of Dreaming - The First Gate" (second lecture, second cycle).
+    evidence: thematic
+    note_ru: Другая лекция «Искусство сновидений — Первые врата» (вторая лекция, второй цикл).
+  - document: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate
+    relation: related
+    note_en: Another fragment of the same course.
+    evidence: thematic
+    note_ru: Другой фрагмент того же курса.
+  links_research:
+  - target: research-hub:c-em-schumann-mechanism-is-hypothesis
+    relation: same_topic
+    strength: thematic
+    finding: f-dreams-bio-rem-network-mainframe
+  - target: research-hub:c-percipient-and-psi-style-reports-unestablished
+    relation: same_topic
+    strength: thematic
+    finding: f-dreams-bio-rabbit-results-535-periods
+  links_other_hubs:
+  - target: 'course: Tarot | Tarot as Science (Udemy)'
+    relation: cites
+    note_en: Said to have taught the REM-network idea.
+    note_ru: Сказано, что идея сети в фазе быстрого сна излагалась на этом курсе.
+  - target: 'course: Artifacts | Amulets (Udemy)'
+    relation: cites
+    note_en: Said to have taught the REM-network idea.
+    note_ru: Сказано, что идея сети в фазе быстрого сна излагалась на этом курсе.
+  - target: 'course: The Art of Dreaming - First Gates (27 June - 8 August 2020)'
+    relation: promotes
+    note_en: Duration, schedule and price are given at the end of the article.
+    note_ru: Длительность, расписание и цена даны в конце статьи.
+  - target: 'media: soundcloud introductory lecture "The Art of Dreaming"'
+    relation: cites
+    note_en: An audio lecture linked at the end.
+    note_ru: Аудиолекция, на которую дана ссылка в конце.
+  shielding_en: null
+  shielding_ru: null
+  open_questions_en:
+  - Does any source retold here involve sleeping humans? The text does not state the step from rabbit and cell studies to
+    REM-sleep brains.
+  - What do the three CIA Reading Room PDFs actually say about the submarine and rabbit reports?
+  - Which 1978 publication carries the Perov experiment, and was it ever replicated independently?
+  - Is 535 periods a misprint (35 experiments x 15 periods = 525)?
+  - Are the exponents of Perov's power estimate lost in the article (10^-11 mW vs 10-11 mW)?
+  - 'Money: the course price is a public offer in gold; route to owner if prices of products are policy-sensitive.'
+  - Who wrote the two long radio-propagation captions (lines 106 and 112)? The text gives no author or source.
+  id: d-what-are-dreams-a-fragment-of-the-course-the-art-of-dream
+  path: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+  open_questions_ru:
+  - Относится ли какой-либо из пересказанных здесь источников к спящим людям? Текст не формулирует перехода от опытов с кроликами
+    и клетками к мозгу в фазе быстрого сна.
+  - Что на самом деле говорят три PDF читального зала ЦРУ о подводной лодке и кроликах?
+  - В какой публикации 1978 года опыт Перова, и повторялся ли он независимо?
+  - Не опечатка ли 535 периодов (35 опытов x 15 периодов = 525)?
+  - Не потеряны ли в статье показатели степени в оценке мощности Перова (10^-11 мВт против 10–11 мВт)?
+  - 'Деньги: цена курса — публичное предложение в золоте; передать владельцу, если цены продуктов чувствительны для политики.'
+  - Кто автор двух длинных подписей о распространении радиоволн (строки 106 и 112)? Текст не называет автора или источника.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] links_other_hubs relation ''links'' → ''cites'' (closed list) for target ''media: soundcloud introductory
+      lecture "The Art of Dreaming"''.'

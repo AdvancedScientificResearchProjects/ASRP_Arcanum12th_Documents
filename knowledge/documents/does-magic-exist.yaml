@@ -1,0 +1,126 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-does-magic-exist
+  path: documents/does-magic-exist
+  title_en: Does Magic Exist
+  title_ru: Существует ли Магия
+  genre: opinion
+  topic: magic-and-artifacts
+  author_en: Denis Yuryevich Banchenko
+  series: null
+  thesis_en: 'Magic exists in the same way as electricity or radio waves: it is seen only through its derivatives, and disbelief
+    comes from ignorance, fear and the lack of Magicians who treat it as a science; people reject whatever is new, as the
+    Semmelweis story shows.'
+  thesis_ru: 'Магия существует так же, как электричество или радиоволны: она видна лишь через производные проявления, а неверие
+    вызвано невежеством, страхом и нехваткой Магов, изучающих её как науку; люди отвергают всё новое, как показывает история
+    Земмельвайса.'
+  rests_on:
+  - finding: f-magic-not-faith
+    relation: supports
+  - finding: f-magic-electricity-not-understood
+    relation: supports
+  - finding: f-magic-invisible-radiation-viruses
+    relation: supports
+  - finding: f-magic-faith-in-scientists
+    relation: supports
+  - finding: f-magic-fear-of-new-lower-castes
+    relation: supports
+  - finding: f-magic-lack-of-magicians-science
+    relation: supports
+  - finding: f-magic-semmelweis-rejection
+    relation: supports
+  - finding: f-magic-semmelweis-reflex
+    relation: supports
+  source_base_en: Opinion essay in the author's voice. It argues by analogy with electricity, radio waves and radiation (physics
+    facts stated without sources, plus Wikipedia links), retells the Semmelweis story with Wikipedia and one article link,
+    and quotes a teaching from Castaneda's book. It points to fifteen of the author's own posts and to his tarot book and
+    Udemy course. No data, test or named case of a Magic effect is given. Some historical statements (Copernicus burned in
+    1600) are given without a check.
+  source_base_ru: Эссе-мнение от лица автора. Аргументирует по аналогии с электричеством, радиоволнами и радиацией (факты
+    физики без источников и ссылки на Википедию), пересказывает историю Земмельвайса со ссылками на Википедию и статью и цитирует
+    учение из книги Кастанеды. Отсылает к пятнадцати собственным постам автора, его книге по Таро и курсу на Udemy. Данных,
+    теста или названного случая действия Магии нет. Часть исторических утверждений (Коперник сожжён в 1600) дана без проверки.
+  shielding_en: The article attributes disbelief to ignorance, fear and low "caste" and says not seeing Magic is no reason
+    to doubt it, which keeps the thesis from being tested by the absence of observation.
+  shielding_ru: Статья приписывает неверие невежеству, страху и низкой «касте» и говорит, что невидимость Магии не повод сомневаться
+    в ней, что защищает тезис от проверки отсутствием наблюдений.
+  links_internal:
+  - document: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes
+    relation: cites
+    note_en: Listed as item 4 among the caste posts the reader is sent to.
+    note_ru: Назван как пункт 4 среди постов о кастах, куда отправляется читатель.
+    evidence: content.en.md:76
+  - document: documents/philosophy-and-the-secret-meaning-donation
+    relation: cites
+    note_en: The closing donation request links an article on the philosophy and meaning of donation (the match is by topic;
+      the post title is not printed).
+    note_ru: Просьба о пожертвовании в конце ссылается на статью о философии и смысле пожертвований (совпадение по теме; название
+      поста не напечатано).
+    evidence: content.en.md:259
+  - document: documents/know-your-caste
+    relation: related
+    note_en: Same caste teaching the article refers to ("I have written in detail about the Castes").
+    note_ru: То же учение о кастах, на которое ссылается статья («я подробно писал о Кастах»).
+    evidence: content.en.md:66
+  - document: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one
+    relation: related
+    note_en: Item 1 "For selected" is probably the same post (not confirmed); same question, does Magic exist.
+    note_ru: Пункт 1 «For selected», вероятно, тот же пост (не подтверждено); тот же вопрос — существует ли Магия.
+    evidence: thematic
+  - document: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two
+    relation: related
+    note_en: Same question and the same author.
+    note_ru: Тот же вопрос и тот же автор.
+    evidence: thematic
+  - document: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment
+    relation: related
+    note_en: The article calls Artifacts indispensable and points to its Artifacts posts; this fragment teaches them.
+    note_ru: Статья называет Артефакты необходимыми и отсылает к постам об Артефактах; этот фрагмент их преподаёт.
+    evidence: thematic
+  - document: documents/market-of-magical-forms-objects-and-technologies
+    relation: related
+    note_en: The article mentions the Magic market and pricing; this lesson is about the market.
+    note_ru: Статья упоминает рынок Магии и цены; этот урок посвящён рынку.
+    evidence: thematic
+  - document: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications
+    relation: related
+    note_en: 'Same broad theme: Magic and psychokinesis as real phenomena (thematic; no textual link).'
+    note_ru: 'Общая тема: Магия и психокинез как реальные явления (тематически; прямой ссылки в тексте нет).'
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-em-schumann-mechanism-is-hypothesis
+    relation: same_topic
+    strength: thematic
+    finding: f-magic-schumann-resonance
+  links_other_hubs:
+  - target: 'course: Tarot, Udemy'
+    relation: promotes
+    note_en: Item 20, line 251.
+    note_ru: Пункт 20, строка 251.
+  - target: 'book: A short course on fortune-telling with Tarot cards for beginners'
+    relation: promotes
+    note_en: Item 19, line 246.
+    note_ru: Пункт 19, строка 246.
+  - target: 'article series: author''s Facebook posts, items 1-18'
+    relation: cites
+    note_en: Castes, tarot question, price, Artifacts and Parallel Worlds.
+    note_ru: Касты, вопрос тарологу, цена, Артефакты и параллельные миры.
+  open_questions_en:
+  - Which of the linked posts, if any, is the same text as an article in this corner (item 1 "For selected", items 4 and 10)?
+  - Copernicus died in 1543; the caption gives 17 February 1600 and Campo de' Fiori, which is where Bruno was executed. The
+    caption and linked page need a check against a primary source.
+  - The article gives no case, data or test of a Magic effect; any evidence for it sits in the linked posts, not here.
+  - The Semmelweis passage includes his death and mental-health details; they were not recorded as findings (see sensitive).
+  open_questions_ru:
+  - Какие из ссылочных постов, если есть, совпадают с текстами этого уголка (пункт 1 «For selected», пункты 4 и 10)?
+  - Коперник умер в 1543 году; в подписи указаны 17 февраля 1600 года и Кампо-деи-Фьори — место казни Бруно. Подпись и страницу
+    нужно сверить с первоисточником.
+  - В статье нет случая, данных или теста действия Магии; любые доказательства находятся в ссылочных постах, а не здесь.
+  - В отрывке о Земмельвайсе есть подробности его смерти и психического здоровья; они не записаны как выводы (см. sensitive).
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0601x
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0501

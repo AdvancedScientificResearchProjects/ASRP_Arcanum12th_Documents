@@ -1,0 +1,156 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-for-the-chosen-ones-part-one
+  path: documents/for-the-chosen-ones-or-does-magic-really-exist-part-one
+  title_en: '"For the Chosen Ones" or does "Magic" really exist — Part One'
+  title_ru: «Для избранных» или существует ли «Магия» на самом деле — часть первая
+  genre: opinion
+  topic: magic-and-artifacts
+  author_en: null
+  series:
+    id: for-the-chosen-ones
+    part: 1
+    of: 2
+  thesis_en: '"Magic" is a word without a fixed meaning; if its encyclopedia definition is re-read with modern technology,
+    classified information and not-yet-discovered forces in place of "special objects", "secret knowledge" and "supernatural",
+    it describes real things that science has not yet explained, and it works through a feedback between the human and the
+    planet ("Gaia") that depends on caste.'
+  thesis_ru: «Магия» — слово без устойчивого смысла; если определение из энциклопедии перечитать, заменив «специальные предметы»,
+    «тайные знания» и «сверхъестественное» на современные технологии, закрытую информацию и пока не открытые силы, оно описывает
+    реальное, но наукой ещё не объяснённое, и работает через обратную связь человека с планетой («Геей»), зависящую от касты.
+  rests_on:
+  - finding: f-chosen1-magic-just-a-word
+    relation: supports
+  - finding: f-chosen1-magic-definition-unexplained
+    relation: supports
+  - finding: f-chosen1-method-redefinition
+    relation: supports
+  - finding: f-chosen1-final-definition
+    relation: supports
+  - finding: f-chosen1-gaia-feedback-mechanism
+    relation: supports
+  - finding: f-chosen1-magic-forces-will-be-opened
+    relation: supports
+  - finding: f-chosen1-no-experience-not-no-phenomenon
+    relation: supports
+  - finding: f-chosen1-only-legend-admission
+    relation: qualifies
+  - finding: f-chosen1-magic-depends-on-caste
+    relation: supports
+  - finding: f-chosen1-manipulating-reality-redefined
+    relation: supports
+  - finding: f-chosen1-supernatural-redefined
+    relation: supports
+  - finding: f-chosen1-secret-knowledge-redefined
+    relation: supports
+  source_base_en: Argument by redefinition and analogy in the author's voice (medieval person and taxi, voice assistants,
+    Soli sensors, 12th-century physics, radiation). Cited material is Wikipedia pages, a Russian secrecy law, a TV series
+    and a film, a Buddhist and a religious legend, and many links to the author's own articles and videos, none of which are
+    shown. The key mechanism (feedback with "Gaia") and the caste claim are deferred to those articles. No data, test or named
+    case of a Magic effect is given; the article admits the bear-control technology exists only as legend and fiction. The
+    text exists only in Russian.
+  source_base_ru: Рассуждение через переопределение и аналогию от лица автора (средневековый человек и такси, голосовые помощники,
+    сенсоры Soli, физика XII века, радиация). Приведены страницы Википедии, российский закон о гостайне, сериал и фильм, буддийская
+    и религиозная легенды и множество ссылок на собственные статьи и видео автора, содержание которых не показано. Ключевой
+    механизм (обратная связь с «Геей») и утверждение о кастах отнесены к этим статьям. Данных, проверки и названного случая
+    действия Магии нет; статья признаёт, что технология управления медведями существует лишь как легенда и вымысел. Текст
+    есть только на русском.
+  shielding_en: Lack of anyone's experience of the technology is declared no evidence against it, and ability is tied to a
+    caste, so disbelief or failure can be explained away.
+  shielding_ru: Отсутствие у кого-либо опыта объявлено не доводом против технологии, а способность привязана к касте, так
+    что неверие или неудачу можно объяснить заранее.
+  links_internal:
+  - document: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two
+    relation: part_of_series
+    note_en: Part two continues this article and says part one holds the detailed argument that Magic exists.
+    note_ru: Часть вторая продолжает эту статью и говорит, что подробное рассуждение о существовании Магии в первой части.
+    evidence: thematic
+  - document: documents/does-magic-exist
+    relation: repeats_idea
+    note_en: Same question, whether Magic exists, argued with the same analogies of an unexplained working technology.
+    note_ru: Тот же вопрос о существовании Магии, с теми же аналогиями о работающей, но пока не объяснённой технологии.
+    evidence: thematic
+  - document: documents/totem-or-magical-animal-of-power
+    relation: cites
+    note_en: Sends the reader to the "Totem" article.
+    note_ru: Отправляет читателя к статье «Тотем».
+    evidence: content.ru.md:163
+  - document: documents/know-your-caste
+    relation: cites
+    note_en: Links the caste-identification service article.
+    note_ru: Даёт ссылку на статью об услуге определения касты.
+    evidence: content.ru.md:183
+  - document: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes
+    relation: cites
+    note_en: One of three caste articles linked.
+    note_ru: Одна из трёх ссылок на статьи о кастах.
+    evidence: content.ru.md:177
+  - document: documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong
+    relation: cites
+    note_en: First of the three caste articles linked (matched by title).
+    note_ru: Первая из трёх ссылок на статьи о кастах (совпадение по названию).
+    evidence: content.ru.md:175
+  - document: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment
+    relation: cites
+    note_en: Linked as a fragment of the "Artifacts" course.
+    note_ru: Дана как фрагмент курса «Артефакты».
+    evidence: content.ru.md:31
+  - document: documents/the-society-of-magi-a-fragment-of-the-artifacts-course
+    relation: cites
+    note_en: Linked as a fragment of the "Artifacts" course.
+    note_ru: Дана как фрагмент курса «Артефакты».
+    evidence: content.ru.md:33
+  - document: documents/market-of-magical-forms-objects-and-technologies
+    relation: cites
+    note_en: The "Closed market of Artifacts" link matches the heading of this document ("Closed Market of Artifacts - Fragment
+      of the Course 'Artifacts'"); the document title differs.
+    note_ru: Ссылка «Закрытый рынок Артефактов» совпадает с заголовком этого документа («Closed Market of Artifacts - Fragment
+      of the Course 'Artifacts'»); название документа иное.
+    evidence: content.ru.md:29
+  - document: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications
+    relation: related
+    note_en: Same question of whether psychokinesis and related phenomena are real.
+    note_ru: Тот же вопрос о реальности психокинеза и сходных явлений.
+    evidence: thematic
+  - document: documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird
+    relation: cites
+    note_en: Third of the three caste articles linked (matched by title).
+    note_ru: Третья из трёх ссылок на статьи о кастах (совпадение по названию).
+    evidence: content.ru.md:179
+  links_research: []
+  links_other_hubs:
+  - target: 'course: Artifacts'
+    relation: promotes
+    note_en: Three fragments of the full "Artifacts" course are linked.
+    note_ru: Даны три фрагмента полного курса «Артефакты».
+  - target: 'course: Tarot'
+    relation: promotes
+    note_en: An introductory lecture "Tarot as a science" is embedded.
+    note_ru: Встроена вводная лекция «Таро как наука».
+  - target: 'course: Foundations of extrasensory perception'
+    relation: promotes
+    note_en: A four-part video series is embedded.
+    note_ru: Встроен видеокурс из четырёх частей.
+  - target: 'service: Know your Caste'
+    relation: promotes
+    note_en: The service of identifying a personal caste is offered.
+    note_ru: Предложена услуга определения персональной касты.
+  open_questions_en:
+  - The text exists only in Russian (content.ru.md); an English version is missing.
+  - What is "Gaia" and how is any response of it measured? Defined only in other articles.
+  - Which "real object" and which video fragment the article means in the opening and at line 79.
+  - Are the Medium titles the same as the corner documents with matching names?
+  - Author name is not printed in this text; the series and links point to Banchenko.
+  open_questions_ru:
+  - Текст есть только на русском (content.ru.md); английской версии нет.
+  - Что такое «Гея» и как измеряется её отклик? Определено только в других статьях.
+  - Какой «реальный предмет» и какой видеофрагмент имеются в виду в начале и в строке 79.
+  - Совпадают ли названия на Medium с документами уголка с похожими названиями?
+  - Имя автора в этом тексте не напечатано; серия и ссылки указывают на Банченко.
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0602x
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0502

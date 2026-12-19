@@ -1,0 +1,1061 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-caste-classical-definition
+  claim_en: 'The article quotes the classical definition: a caste is a general name for social groups characterised by endogamy,
+    hereditary fixing and limits on choice of profession. It then says the "magical" use is different.'
+  claim_ru: 'Статья приводит классическое определение: каста — общее название социальных групп с эндогамией, наследственным
+    закреплением и ограничением выбора профессии. Затем говорит, что «магическое» понимание иное.'
+  type: definition
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wiki-caste-definition
+    locator: documents/know-your-caste/content.ru.md:9
+    quote: общее название социальных групп. Касты характеризуются эндогамией , наследственным закреплением и ограничениями
+      по выбору профессии
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim merges two statements: the quote gives only the definition; that the ''magical'' use is different is inferred
+      from the label ''classical, not magical'' on another line (11) and is not quoted.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-caste-needed-for-career-layout
+  claim_en: For several tarot layouts, for example the "Career" layout system, the caste of the person or of the partners
+    must be determined first.
+  claim_ru: Для ряда раскладов, например системы раскладов Таро «Карьера», необходимо сначала определить касту человека или
+    партнёров.
+  type: method
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/know-your-caste/content.ru.md:13
+    quote: в обязательном порядке необходимо определить
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-career-layout-castes-1-3
+  claim_en: The school teaches that the "Career" tarot layout system is meant for people of the first, second and third caste.
+  claim_ru: Школа учит, что Система раскладов Таро «Карьера» предназначена для представителей первой, второй и третьей касты.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/know-your-caste/content.ru.md:17
+    quote: предназначена для представителей первой , второй и третьей “Касты” людей
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-destiny-layout-needs-caste
+  claim_en: The "Search for Destiny" layout system also requires the subject's caste to be determined.
+  claim_ru: Для системы раскладов на поиск «Предназначения» также нужно определить касту субъекта.
+  type: method
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/know-your-caste/content.ru.md:21
+    quote: так же необходимо определение
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-arcanum18-siddha
+  claim_en: According to the school's teaching, the 18th Major Arcanum of Crowley's deck is taught as describing the tuning
+    of a Mage's consciousness to the 18th systemic channel of Gaia; the match gives a "Siddha" through which the Mage sees his
+    own destiny and that of others in the Gaia system.
+  claim_ru: Школа учит, что 18-й Великий Аркан колоды Кроули описан как настройка сознания Мага на 18-й системный канал Геи;
+    их совмещение даёт «Сиддху», благодаря которой Маг видит своё предназначение и предназначение других в Системе Геи.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: crowley-thoth-tarot
+    locator: documents/know-your-caste/content.ru.md:25
+    quote: позволяет обрести “Сиддху” благодаря которой “Маг” обретает возможность видеть своё предназначение
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-caste-sets-field-of-activity
+  claim_en: The school teaches that a person's caste determines the field of activity needed for his further evolutionary development
+    in the current incarnation.
+  claim_ru: Школа учит, что каста человека определяет область деятельности, необходимую для его дальнейшего эволюционного развития
+    в текущем воплощении.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/know-your-caste/content.ru.md:29
+    quote: Так как именно “Кастой” определяется необходимая область деятельности для дальнейшего эволюционного развития человека,
+      в текущем воплощении
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-best-field-gives-status-and-income
+  claim_en: The school teaches that the field of activity given by the caste suits the person best and brings him the greatest
+    moral satisfaction, social status and the material equivalent of his usefulness inside the "Gaia System".
+  claim_ru: Школа учит, что область деятельности, заданная кастой, подходит человеку лучше всего и приносит наибольшее моральное
+    удовлетворение, социальный статус и материальный эквивалент его полезности в «Системе Геи».
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/know-your-caste/content.ru.md:31
+    quote: будет наиболее лучшим образом подходить человеку
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-gaia-peer-reviewed-claim
+  claim_en: The article says that its own articles, in particular the Artifacts | Amulets fragment, give scientific materials
+    from peer-reviewed journals on what "Gaia" is. No journal or paper is named here.
+  claim_ru: Статья говорит, что в её собственных статьях, в частности во фрагменте «Артефакты | Амулеты», есть научные материалы
+    из рецензируемых журналов о том, что такое «Гея». Ни журнал, ни работа здесь не названы.
+  type: review-statement
+  polarity: positive
+  scope_en: The article retells or names a source; the source was not opened.
+  scope_ru: Статья пересказывает или называет источник; источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-artifacts-amulets-fragment
+    locator: documents/know-your-caste/content.ru.md:31
+    quote: с предоставлением научных материалов опубликованных в рецензируемых журналах по исследованиям на эту тематику
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-read-caste-series-before-ordering
+  claim_en: The reader must first study the author's series of caste articles before ordering the service.
+  claim_ru: Читателю нужно сначала изучить цикл статей автора о кастах и только потом заказывать услугу.
+  type: method
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/know-your-caste/content.ru.md:35
+    quote: в обязательном порядке следует ознакомиться, прежде чем заказывать данную услугу
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-two-duplicating-methods
+  claim_en: The school teaches that the caste is determined by two duplicating methods, extrasensory and a tarot layout, to
+    reach a more accurate result. No accuracy figure or comparison between the two methods is given.
+  claim_ru: Школа учит, что каста определяется двумя дублирующими методами, экстрасенсорным и раскладом Таро, ради более точного
+    результата. Ни показателей точности, ни сравнения методов не приведено.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/know-your-caste/content.ru.md:43
+    quote: определяется двумя дублирующими методами для достижения более точного результата
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-method-a-assembly-point-tuning
+  claim_en: 'The school teaches the extrasensory method (a): the caste is read through a short-term tuning together of the assembly
+    points of the person and of a Mage or Medium; the first extrasensory channel is used, processed by the lowest-frequency
+    region of the brain responsible for sensations.'
+  claim_ru: 'Школа учит экстрасенсорному методу (а): каста считывается через кратковременную сонастройку точек сборки человека
+    и Мага или Медиума; используется первый экстрасенсорный канал, обрабатываемый самой низкочастотной областью мозга, отвечающей
+    за ощущения.'
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: banchenko-assembly-point
+    locator: documents/know-your-caste/content.ru.md:45
+    quote: эффекта кратковременной сонастройки
+    relation: supports
+  - source: banchenko-assembly-point
+    locator: documents/know-your-caste/content.ru.md:45
+    quote: При просмотре человека используется первый экстрасенсорный канал
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-assembly-point — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-energy-density-maps-chakra-and-caste
+  claim_en: The school teaches that the channel shows the area of greatest concentration of energy and structure; this area
+    corresponds both to the range of a particular chakra and to the caste, and is where the assembly point currently sits, because
+    the assembly point always moves to the area of greatest energy density.
+  claim_ru: Школа учит, что канал показывает область наибольшей концентрации энергии и структуры; эта область соответствует
+    и диапазону чакры, и касте, и является текущим положением точки сборки, потому что точка сборки всегда смещается в область
+    наибольшей энергетической плотности.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: chakra-tradition
+    locator: documents/know-your-caste/content.ru.md:49
+    quote: эта ***область*** соответствуют, как диапазону конкретной
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Blind readings of the same person by independent practitioners fail to agree on the area of greatest
+    energy density, chakra range or caste, or the reported area has no relation to the person's independently assessed field
+    of activity.
+  falsifiable_by_ru: Слепые определения одного и того же человека независимыми практиками не совпадают по области наибольшей
+    плотности энергии, диапазону чакры или касте, либо найденная область не связана с независимо оценённой областью деятельности
+    человека.
+  alternatives_en:
+  - The match between reading and person comes from cold reading, expectation or post-hoc fitting rather than from any energy
+    density.
+  alternatives_ru:
+  - Совпадение определения с человеком объясняется холодным чтением, ожиданием или подгонкой постфактум, а не плотностью энергии.
+  assumptions_en:
+  - Assembly points, chakras and an energy density that can be perceived extrasensorily exist and are mapped to castes as
+    the author describes.
+  assumptions_ru:
+  - Точки сборки, чакры и воспринимаемая экстрасенсорно плотность энергии существуют и соотносятся с кастами так, как описывает
+    автор.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): chakra-tradition — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-method-b-tarot-deck-artifact
+  claim_en: The school teaches method (b), a system tarot layout with a "Tarot deck artifact", each card of which has a subtle-material
+    structure tied in one part of its range to one of the systemic channels of Gaia and in another to the physical card; the
+    assembled deck is called the "Volt of the System" or "Volt of the Consciousness of Gaia".
+  claim_ru: 'Школа учит методу (б): системный расклад Таро с «колодой Таро — артефактом»; у каждой карты есть тонкоматериальная
+    структура, одной частью диапазона связанная с одним из системных каналов Геи, другой — с самой физической картой; собранная
+    колода названа «Вольтом Системы» или «Вольтом Сознания Геи».'
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/know-your-caste/content.ru.md:53
+    quote: каждая карта которой имеет тонкоматериальную структуру
+    relation: supports
+  - source: self
+    locator: documents/know-your-caste/content.ru.md:53
+    quote: Колода в сборе представляет собой
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-tarologist-reads-collective-unconscious
+  claim_en: The school teaches that working together with a tarologist, the deck artifact gives access to the collective unconscious
+    and lets the tarologist read the area of highest energy and structure density in each energy-information range, matching
+    a chakra range and a caste.
+  claim_ru: Школа учит, что работая с Тарологом, колода-артефакт даёт доступ к коллективному бессознательному и позволяет считать
+    область наибольшей плотности энергии и структуры в каждом энергоинформационном диапазоне, соответствующем диапазону чакры
+    и касте.
+  type: teaching
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/know-your-caste/content.ru.md:57
+    quote: получить доступ к
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A tarologist with the deck, tested blind, reads the area of highest energy and structure density no better
+    than a tarologist without the deck or than chance, or the deck adds nothing to the result.
+  falsifiable_by_ru: Таролог с колодой в слепом тесте определяет область наибольшей плотности энергии и структуры не лучше
+    таролога без колоды или случайности, либо колода ничего не добавляет к результату.
+  alternatives_en:
+  - The tarologist's judgement and suggestion produce the result; the deck is an ordinary prompt without any access to a collective
+    unconscious.
+  alternatives_ru:
+  - Результат создаёт суждение и внушение таролога; колода — обычный стимул, доступа к коллективному бессознательному нет.
+  assumptions_en:
+  - A collective unconscious exists and can be read through a deck artifact; the deck has the subtle-material structure the
+    article describes.
+  assumptions_ru:
+  - Коллективное бессознательное существует и считывается через колоду-артефакт; колода обладает тонкоматериальной структурой,
+    как её описывает статья.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-tarot-as-science-lecture
+  claim_en: The article sends the reader to a video lecture "Tarot as a science" for the mechanism of the Tarot system.
+  claim_ru: Статья отсылает читателя к видеолекции «Таро как наука» за подробностями механизма системы Таро.
+  type: review-statement
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/know-your-caste/content.ru.md:63
+    quote: Подробнее о механизме работы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-caste-result-is-objective
+  claim_en: After the two readings are combined, the article says an "objective value" of the subject's caste is derived.
+    No check of this objectivity is shown.
+  claim_ru: Статья говорит, что после объединения двух считываний выводится «объективное значение» касты субъекта. Проверка
+    этой объективности не показана.
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/know-your-caste/content.ru.md:67
+    quote: выводится объективное значение
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-service-price
+  claim_en: 'Offer terms: the caste determination costs 0.342 troy ounces of gold, stated as equal to 499 British pounds;
+    payment is accepted in any freely convertible currency, including gems, metals and land plots.'
+  claim_ru: 'Условия предложения: определение касты стоит 0,342 тройской унции золота, что названо эквивалентом 499 британских
+    фунтов; оплата принимается в любой свободно конвертируемой валюте, включая драгоценные камни, металлы и земельные участки.'
+  type: method
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/know-your-caste/content.ru.md:69
+    quote: Стоимость услуги оценивается в
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-service-duration
+  claim_en: 'Session plan: 30 minutes of extrasensory work, 30 minutes of tarot work, one hour in total for the determination,
+    plus 15 minutes to explain the results.'
+  claim_ru: 'План сеанса: 30 минут экстрасенсорной работы, 30 минут работы с Таро, всего час на определение, плюс 15 минут
+    на разъяснение результатов.'
+  type: method
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/know-your-caste/content.ru.md:71
+    quote: Время экстрасенсорной работы 30 минут
+    relation: supports
+  - source: self
+    locator: documents/know-your-caste/content.ru.md:72
+    quote: Время работы с Таро 30 минут
+    relation: supports
+  - source: self
+    locator: documents/know-your-caste/content.ru.md:74
+    quote: Разъяснение результатов 15 минут
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-psychologist-interview-cycle
+  claim_en: The article presents a full cycle of interviews between the author and a psychologist and hypnologist on castes;
+    eleven parts are embedded. The article does not state what the interviews conclude.
+  claim_ru: Статья приводит полный цикл интервью автора с психологом и гипнологом о кастах; встроено одиннадцать частей. Выводы
+    интервью в статье не пересказаны.
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/know-your-caste/content.ru.md:76
+    quote: полный цикл интервью с международным психологом и гипнологом
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-two-courses-teach-caste-reading
+  claim_en: 'The article says that one can learn to determine one''s own caste and the castes of others by taking two courses:
+    "Tarot as a science" (Udemy) and "Basics of extrasensory perception".'
+  claim_ru: 'Статья говорит, что научиться определять свою касту и касты других можно, пройдя два курса: «Таро как наука» (Udemy)
+    и «Основы экстрасенсорного восприятия».'
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/know-your-caste/content.ru.md:106
+    quote: Научиться определять свою
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-esp-course-format
+  claim_en: The article says that the "Basics of extrasensory perception" course is taught in person or by live video; it takes
+    longer, and seminars are sometimes held in different countries (a part of a Moscow seminar is embedded).
+  claim_ru: Курс «Основы экстрасенсорного восприятия» проходит очно или по живой видеосвязи; он дольше, а семинары иногда
+    проходят в разных странах (встроен фрагмент московского семинара).
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/know-your-caste/content.ru.md:110
+    quote: изучается он очно или в режиме живой видеосвязи
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211
+- id: f-caste-self-study-by-book
+  claim_en: The article says that the Tarot System can also be tried by self-study with the author's book "A short course on
+    fortune-telling with Tarot cards for beginners".
+  claim_ru: Статья говорит, что Систему Таро можно также попробовать освоить самостоятельно по книге автора «Краткий курс по
+    гаданию на картах Таро для начинающих».
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice; no data shown.
+  scope_ru: Сказано от лица статьи; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/know-your-caste/content.ru.md:114
+    quote: Так же можно попробовать освоить
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0614v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0211

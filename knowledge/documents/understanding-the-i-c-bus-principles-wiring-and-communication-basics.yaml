@@ -1,0 +1,69 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-understanding-the-i-c-bus-principles-wiring-and-communicat
+  path: documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics
+  title_en: 'Understanding the I²C Bus: Principles, Wiring, and Communication Basics'
+  title_ru: 'Понимание шины I²C: принципы, подключение и основы обмена данными'
+  author_en: null
+  genre: course-fragment
+  topic: ai-and-software
+  series: null
+  thesis_en: I2C is a simple two-wire (SDA data, SCL clock) master-slave bus with pull-up resistors, used to connect integrated
+    devices at low speed; its practical limits are about 100 kbit/s in standard mode, seven-bit addressing, a 400 pF capacitance
+    ceiling and roughly one metre of length.
+  thesis_ru: I2C — простая двухпроводная (SDA — данные, SCL — такт) шина «ведущий–ведомый» с подтягивающими резисторами для
+    соединения интегральных устройств на малой скорости; её практические пределы — около 100 кбит/с в стандартном режиме,
+    семибитная адресация, потолок ёмкости 400 пФ и около одного метра длины.
+  rests_on:
+  - finding: f-i2c-purpose
+    relation: supports
+  - finding: f-i2c-two-wires
+    relation: supports
+  - finding: f-i2c-master-slave
+    relation: supports
+  - finding: f-i2c-pullups-role
+    relation: supports
+  - finding: f-i2c-speed
+    relation: supports
+  - finding: f-i2c-length
+    relation: supports
+  - finding: f-i2c-addressing
+    relation: supports
+  - finding: f-i2c-capacitance-limit
+    relation: supports
+  source_base_en: 'A lesson that is a reference summary: every technical statement carries a numbered marker [1] or [2] but
+    the text prints no reference list, so the two underlying sources are unidentified. Only the Russian text exists as the
+    original; the English text in index.md is labelled a machine translation from Russian. No ASRP study, experiment or author
+    experience is involved. The numbers (100 kbit/s, 7-bit, 128 addresses, 400 pF, one metre) match common I2C specification
+    figures, but this record does not check them against a standard.'
+  source_base_ru: 'Урок — справочный конспект: каждое техническое утверждение несёт номерной маркер [1] или [2], но перечня
+    источников в тексте нет, поэтому два источника не определены. Оригинал — только русский текст; английский в index.md помечен
+    как машинный перевод с русского. Исследований, экспериментов или опыта автора ASRP здесь нет. Числа (100 кбит/с, 7 бит,
+    128 адресов, 400 пФ, один метр) совпадают с обычными значениями спецификации I2C, но эта запись их по стандарту не проверяет.'
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/electronics-and-microelectronics
+    relation: related
+    note_en: Another electronics lesson in the same school section; thematic only.
+    evidence: thematic
+    note_ru: Другой урок по электронике в том же разделе школы; только тематическая связь (урок описывает I2C среди протоколов).
+  - document: documents/bits-and-bytes-demystified-understanding-how-digital-information-forms
+    relation: related
+    note_en: Digital-information lesson in the same electronics topic; thematic only.
+    evidence: thematic
+    note_ru: Урок о цифровой информации в той же теме электроники; только тематическая связь.
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - What are the sources [1] and [2] (the text prints no list)?
+  - Is 'ITC' a real alternative abbreviation of I2C or a slip?
+  - Who wrote the lesson (author_id is null in the metadata)?
+  - The 400 pF and 100 kbit/s figures should be checked against the I2C specification by a human or a later run.
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  open_questions_ru:
+  - Что такое источники [1] и [2] (в тексте нет списка)?
+  - Является ли «ITC» реальным альтернативным обозначением I2C или опиской?
+  - Кто автор урока (author_id в метаданных пуст)?
+  - Цифры 400 пФ и 100 кбит/с должен проверить по спецификации I2C человек или следующий прогон.

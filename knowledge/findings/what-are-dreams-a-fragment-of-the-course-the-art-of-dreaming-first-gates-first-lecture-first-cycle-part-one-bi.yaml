@@ -1,0 +1,1868 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-dreams-bio-rem-network-mainframe
+  claim_en: The school teaches that during REM sleep the active right hemispheres and subcortex of all sleeping people join,
+    by means of biological communication systems, into one network, a kind of biological mainframe.
+  claim_ru: Школа учит, что во время фазы быстрого сна активные правые полушария и подкорка всех спящих людей объединяются посредством
+    систем биологической связи в единую сеть — своего рода биологический мэйнфрейм.
+  type: teaching
+  polarity: positive
+  scope_en: Central teaching of the article; stated as fact, with no measurement of it in the text.
+  scope_ru: Центральное учение статьи; подано как факт, измерений в тексте нет.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:7
+    quote: Активные правые полушария головного мозга и подкорки всех спящих людей во время “Фазы быстрого сна” объединяются
+      по средствам систем биологической связи в единуюсеть.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A sleep study with simultaneous recordings of many sleepers in REM sleep that shows no coupling between
+    their brain signals beyond what chance or shared external cues give (a preregistered, blinded design).
+  falsifiable_by_ru: Исследование сна с одновременной записью многих спящих в фазе быстрого сна, где связь между сигналами
+    их мозга не превышает случайной и не объясняется общими внешними сигналами (предрегистрированный дизайн с ослеплением).
+  alternatives_en:
+  - Dream content of different people can be similar because of shared culture, shared daytime events or suggestion, without
+    any physical link.
+  - Reports of "network" experience may be interpretation of ordinary dreams.
+  alternatives_ru:
+  - Сходство снов разных людей может объясняться общей культурой, общими событиями дня или внушением без какой-либо физической
+    связи.
+  - Сообщения об «опыте сети» могут быть истолкованием обычных снов.
+  assumptions_en:
+  - Biological communication between brains exists at a distance.
+  - A shared medium (electromagnetic or other) can carry information between sleeping brains.
+  - Only right-hemisphere and subcortical activity in REM takes part.
+  assumptions_ru:
+  - Между мозгами существует биологическая связь на расстоянии.
+  - Общая среда (электромагнитная или иная) может переносить информацию между спящими мозгами.
+  - Участвует только активность правого полушария и подкорки в фазе быстрого сна.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-biological-mainframe-analogy
+  claim_en: The joined sleeping brains are described by analogy as a "biological mainframe" (the word links to the Wikipedia
+    entry on mainframes).
+  claim_ru: Объединённые спящие мозги по аналогии названы «биологическим мэйнфреймом» (слово ведёт на статью Википедии о мэйнфреймах).
+  type: definition
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:9
+    quote: образуя своего рода биологический
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-taught-in-earlier-courses
+  claim_en: The author says he told students the REM-network idea earlier, in the courses "Tarot as Science" and "Artifacts
+    | Amulets", in person and remotely at the International Academy on Udemy.
+  claim_ru: Автор говорит, что излагал идею сети быстрого сна раньше на курсах «Таро как наука» и «Артефакты | Амулеты» —
+    очно и заочно в Международной академии на Udemy.
+  type: personal-account
+  polarity: positive
+  scope_en: 'ASRP history: the idea precedes this lecture in two named courses; no dates or recordings given.'
+  scope_ru: 'История ASRP: идея звучала раньше на двух названных курсах; дат и записей нет.'
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:9
+    quote: я рассказывал, что
+    relation: supports
+  - source: self
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:9
+    quote: при очном обучении, или в заочно в
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-first-literature-mention-wojciechowski
+  claim_en: The article says biological communication systems were first described in the literature of the former socialist
+    bloc in the book of the Polish inventor and engineer Janusz Wojciechowski, published in Poland in 1974 and translated
+    into Russian in 1978.
+  claim_ru: Статья говорит, что о системах биологической связи в литературе стран бывшего социалистического блока впервые
+    можно прочесть в книге польского изобретателя и инженера Януша Войцеховского, изданной в Польше в 1974 году и переведённой
+    на русский в 1978 году.
+  type: observation
+  polarity: positive
+  scope_en: '"First" is the author''s claim; the book was not opened.'
+  scope_ru: «Впервые» — утверждение автора; книга не открывалась.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wojciechowski-electronic-toys-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:15
+    quote: Впервые о системах биологической связи в литературе стран бывшего
+    relation: supports
+  - source: wojciechowski-electronic-toys-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:15
+    quote: Книга была выпущена в Польше в 1974 года
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): wojciechowski-electronic-toys-dreams-bio — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-book-serious-despite-title
+  claim_en: The author judges that, despite its playful title, the Wojciechowski book is a serious work covering biology,
+    robotics, electronics and their interaction (sections 15.7 and 15.8 on bionic navigation and biological communication,
+    pages 454 and 456).
+  claim_ru: Автор считает, что, несмотря на забавное название, книга Войцеховского — серьёзная работа о биологии, робототехнике,
+    электронике и их взаимодействии (разделы 15.7 и 15.8 о бионических навигационных системах и биологической связи, стр.
+    454 и 456).
+  type: opinion
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: wojciechowski-electronic-toys-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:21
+    quote: данная книга является серьёзной работой и затрагивает множество проблем биологии, робототехники, электроники и
+      их взаимодействия
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-butterflies-electromagnetic-link
+  claim_en: Per the article, the Wojciechowski book, in the section "Bionics - living electronics", describes an electromagnetic
+    nature of biological communication between butterflies over very long distances.
+  claim_ru: По статье, книга Войцеховского в разделе «Бионика — живая электроника» рассказывает об электромагнитной природе
+    биологической связи между бабочками на сверхдальних расстояниях.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of a published work as printed in the article; the work was not opened.
+  scope_ru: Пересказ опубликованной работы так, как он напечатан в статье; работа не открывалась.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: wojciechowski-electronic-toys-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:21
+    quote: электромагнитной природе биологической связи между бабочками на сверхдальних расстояниях
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-butterflies-find-each-other-km
+  claim_en: Butterflies can find each other unerringly at a distance of several kilometres; the article points to a Pervyi
+    Kanal programme "Zhivotnye-telepaty" of 25 August 2011.
+  claim_ru: Бабочки способны безошибочно находить друг друга на расстоянии нескольких километров; статья ссылается на передачу
+    Первого канала «Животные-телепаты» от 25 августа 2011 года.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of a published work as printed in the article; the work was not opened.
+  scope_ru: Пересказ опубликованной работы так, как он напечатан в статье; работа не открывалась.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: 1tv-zhivotnye-telepaty
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:23
+    quote: Бабочки способны безошибочно найти друг друга на расстоянии нескольких километров
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-nautilus-reports-since-1970
+  claim_en: The article says Vinokurov and Gurtovoi write that from 1970, after the "Nautilus" telepathy story, international
+    press began to report Soviet experiments to set up telepathic communication between a shore base and a submerged submarine.
+  claim_ru: 'Статья говорит, что Винокуров и Гуртовой пишут: с 1970 года, в связи с историей о подводной телепатии на «Наутилусе»,
+    в международной печати стали появляться сообщения о советских экспериментах по телепатической связи между береговой базой
+    и погружённой подводной лодкой.'
+  type: observation
+  polarity: positive
+  scope_en: Reports in the press, as retold from a book; the article does not say the experiments are confirmed.
+  scope_ru: Сообщения в прессе в пересказе книги; статья не утверждает, что эксперименты подтверждены.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: vinokurov-gurtovoi-psychotronic-war
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:30
+    quote: стали появляться сообщения о проводившихся в СССР экспериментах по установлению телепатической связи между береговой
+      базой и погружённой подводной лодкой
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): vinokurov-gurtovoi-psychotronic-war — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-authors-credentials
+  claim_en: 'The article gives credentials of the two authors: Vinokurov as a physiologist in bioenergoinformatics since the
+    early 1960s, and Gurtovoi as a candidate of physico-mathematical and doctor of biological sciences, head of a biophysics
+    laboratory 1957-1983, with 6 books and 120 papers; the biographical blocks carry no source.'
+  claim_ru: 'Статья приводит регалии двух авторов: Винокуров — физиолог, с начала 1960-х работающий в биоэнергоинформатике;
+    Гуртовой — кандидат физико-математических и доктор биологических наук, зав. лабораторией биофизики 1957–1983, автор 6
+    книг и 120 работ; биографические блоки без источника.'
+  type: observation
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: dreams-literature-implicit
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:38
+    quote: кандидат физико-математических и доктор биологических наук
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim merges and adds: the quote covers only Gurtovoi''s degrees, not Vinokurov''s career or the 1957-1983 post,
+      and ''the biographical blocks carry no source'' is the recorder''s inference, not text. [assemble] basis own-text →
+      study-text: rests on recorded source(s) [''dreams-literature-implicit''] (Addendum C rule 3).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-rabbit-submarine-design-as-reported
+  claim_en: As reported ("as they wrote"), the link was set up by recording psychophysiological reactions of a female rabbit
+    that responded to painful stimulation of her newborn rabbits placed on the submarine.
+  claim_ru: По сообщениям («как писали»), связь устанавливалась регистрацией психофизиологических реакций крольчихи, отвечавшей
+    на болевое раздражение её новорождённых крольчат, размещённых на подводной лодке.
+  type: observation
+  polarity: positive
+  scope_en: The article itself words this as press reporting ("as they wrote"); no data from the experiment.
+  scope_ru: Сама статья подаёт это как сообщения прессы («как писали»); данных эксперимента нет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: vinokurov-gurtovoi-psychotronic-war
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:46
+    quote: Связь эта, как писали, устанавливалась посредством регистрации
+    relation: supports
+  - source: vinokurov-gurtovoi-psychotronic-war
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:46
+    quote: отвечавшей таким образом на болевое раздражение её новорожденных крольчат
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-watson-supernature-publication
+  claim_en: Lyall Watson's book "Supernature" appeared in London in 1976; its preface, dated 1971, mentions the "Nautilus"
+    story.
+  claim_ru: Книга Лайелла Уотсона «Сверхъестественное» («Суперприрода») вышла в Лондоне в 1976 году; её предисловие, датированное
+    1971 годом, упоминает историю с «Наутилусом».
+  type: observation
+  polarity: positive
+  scope_en: Retelling of a published work as printed in the article; the work was not opened.
+  scope_ru: Пересказ опубликованной работы так, как он напечатан в статье; работа не открывалась.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: watson-supernature
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:52
+    quote: в 1976 году в Лондоне вышла
+    relation: supports
+  - source: watson-supernature
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:52
+    quote: не прошёл мимо истории с
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): watson-supernature — partly, see f-chk-watson-supernature-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): watson-supernature — contradicted, see f-chk-watson-supernature-2.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-watson-biological-terms-hundredth-monkey
+  claim_en: Watson tried to find meaning of natural and supernatural phenomena in biological terms and, per the article, was
+    the first to use the term "hundredth monkey", in "Lifetide" (1979); his life dates 1939-2008 and professions are given
+    in a caption.
+  claim_ru: Уотсон пытался найти смысл природных и сверхъестественных явлений в биологических терминах и, по статье, первым
+    использовал термин «сотая обезьяна» в книге «Течение жизни» (1979); годы жизни 1939–2008 и профессии указаны в подписи.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of a published work as printed in the article; the work was not opened.
+  scope_ru: Пересказ опубликованной работы так, как он напечатан в статье; работа не открывалась.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: watson-lifetide
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:58
+    quote: попытался найти смысл природных и сверхъестественных явлений в биологических терминах
+    relation: supports
+  - source: watson-lifetide
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:58
+    quote: Он был первым, кто использовал термин
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-watson-rabbit-method-quote
+  claim_en: 'The article quotes Watson: the Soviet method used rabbits; newborn rabbits were put on a submarine while their
+    mother stayed in a shore laboratory with electrodes deep in her brain, and the young were killed one by one, with electrical
+    reactions seen in the mother''s brain waves at the matching times.'
+  claim_ru: 'Статья цитирует Уотсона: советский метод использует кроликов; новорождённых крольчат помещали на подводную лодку,
+    а мать держали в береговой лаборатории с глубоко вживлёнными в мозг электродами; крольчат умерщвляли поодиночке, и в точное
+    время в мозговых волнах матери наблюдались электрические реакции.'
+  type: observation
+  polarity: positive
+  scope_en: A quotation of a 1976 book retelling press reports; no protocol, number of trials or control is given.
+  scope_ru: Цитата из книги 1976 года, пересказывающей сообщения прессы; протокола, числа проб и контроля нет.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: watson-supernature
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:64
+    quote: Советский метод включает использование кроликов. Они помещали новорожденных крольчат на подводную лодку, а их мать-крольчиху
+      содержали в лаборатории на берегу с электродами, глубоко вживлёнными в её мозг.
+    relation: supports
+  - source: watson-supernature
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:64
+    quote: Время от времени крольчата на подводной лодке умерщвлялись один за другим и в соответствующее умерщвлениям точное
+      время в электрических мозговых волнах крольчихи наблюдались электрические реакции
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): watson-supernature — supported, see f-chk-watson-supernature-4.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-watson-us-denial-russian-claim
+  claim_en: In the quoted passage, American authorities at once denied the reports, while "the Russians reported that they
+    had for many years used a similar communication system".
+  claim_ru: В цитируемом отрывке американские авторитетные лица сразу отрицали эти сообщения, тогда как «русские сообщили,
+    что уже много лет используют подобную систему связи».
+  type: observation
+  polarity: negative
+  scope_en: Retelling of a published work as printed in the article; the work was not opened.
+  scope_ru: Пересказ опубликованной работы так, как он напечатан в статье; работа не открывалась.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: watson-supernature
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:64
+    quote: Американские авторитетные лица стали тут же отрицать эти сообщения
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): watson-supernature — supported, see f-chk-watson-supernature-4.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-spiegel-1974-similar-trials
+  claim_en: In January 1974 the magazine Der Spiegel wrote about similar experiments.
+  claim_ru: В январе 1974 года о подобных опытах писал журнал «Шпигель».
+  type: observation
+  polarity: positive
+  scope_en: Retelling of a published work as printed in the article; the work was not opened.
+  scope_ru: Пересказ опубликованной работы так, как он напечатан в статье; работа не открывалась.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: spiegel-1974-parapsychology
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:64
+    quote: В январе 1974 года о подобных опытах писал журнал “Шпигель”
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-ebon-1983-book-and-author
+  claim_en: 'In 1983 a book "Psychic Warfare: Threat or Illusion?" by the professional writer and parapsychology expert Martin
+    Ebon (1917-2006) was published in New York; it also wrote about the secret rabbit telepathy experiments in the USSR.'
+  claim_ru: 'В 1983 году в Нью-Йорке издана книга «Парапсихическая война: угроза или иллюзия?» профессионального писателя
+    и эксперта по парапсихологии Мартина Эбона (1917–2006); в ней тоже писалось о секретных опытах с кроликами в СССР.'
+  type: observation
+  polarity: positive
+  scope_en: Retelling of a published work as printed in the article; the work was not opened.
+  scope_ru: Пересказ опубликованной работы так, как он напечатан в статье; работа не открывалась.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ebon-psychic-warfare
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:70
+    quote: В 1983 году в Нью-Йорке
+    relation: supports
+  - source: ebon-psychic-warfare
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:70
+    quote: профессиональный писатель
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-ebon-identity-partly-classified
+  claim_en: The author says that while preparing the material it turned out that Ebon's identity was partly "classified" and
+    no photographs of him could be found in open sources.
+  claim_ru: Автор говорит, что при подготовке материала выяснилось, что личность Эбона была частично «засекречена» и фотографий
+    в открытых источниках найти нельзя.
+  type: observation
+  polarity: positive
+  scope_en: The author's own search observation; no method or sources checked are described.
+  scope_ru: Наблюдение автора по результатам его поиска; метод и проверенные источники не описаны.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:70
+    quote: выяснилось, что его личность была частично
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-ebon-career-and-earlier-book
+  claim_en: Ebon worked from 1955 to 1965 as administrative secretary of the Parapsychology Foundation (founded in the USA
+    in 1951) and in 1971 published in Canada a book titled in the article "Psychic Discoveries of the Russians".
+  claim_ru: Эбон с 1955 по 1965 год был административным секретарём Фонда парапсихологии (основан в США в 1951 году), а в
+    1971 году издал в Канаде книгу, названную в статье «Парапсихологические открытия русских».
+  type: observation
+  polarity: positive
+  scope_en: Retelling of a published work as printed in the article; the work was not opened.
+  scope_ru: Пересказ опубликованной работы так, как он напечатан в статье; работа не открывалась.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ebon-psychic-discoveries-russians
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:72
+    quote: он успешно работал в качестве административного секретаря
+    relation: supports
+  - source: ebon-psychic-discoveries-russians
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:72
+    quote: издал в Канаде
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-eisenbud-eighth-department
+  claim_en: Per a 1985 reviewer of Ebon's book (Jule Eisenbud) and "according to Ebon", in a special "Eighth Department" of
+    the Siberian Akademgorodok physicists were trying to find "psi-particles", biologists unknown channels of information
+    between living cells, and rabbit young were killed to study their mothers' reactions.
+  claim_ru: По рецензенту книги Эбона 1985 года (Жюль Айзенбад) и «согласно Эбону», в особом «Восьмом отделе» сибирского Академгородка
+    физики пытались найти «пси-частицы», биологи — неизвестные каналы передачи информации между живыми клетками, а крольчат
+    убивали для изучения реакции матерей.
+  type: observation
+  polarity: positive
+  scope_en: 'Third-hand: a reviewer reporting an author who reports Soviet work; nothing was verified in the article.'
+  scope_ru: 'Из третьих рук: рецензент пересказывает автора, который пересказывает советские работы; статья ничего не проверяет.'
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: eisenbud-1985-review
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:78
+    quote: физики и в настоящее время пытаются найти “Пси-частицы”, биологи пробуют обнаружить неизвестные каналы связи, ответственные
+      за передачу информации между живыми клетками, а крольчата убиваются с целью исследования реакции их матерей
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): eisenbud-1985-review — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-psi-particles-are-optical-quanta
+  claim_en: The article says the mysterious "psi-particles" supposedly tied to information transfer between living cells turned
+    out to be quanta of optical-range electromagnetic radiation, and that it was shown that distant intercellular interaction
+    is realised through an electromagnetic channel (Novosibirsk group of V. P. Kaznacheev).
+  claim_ru: 'Статья говорит, что загадочные «пси-частицы», предположительно связанные с передачей информации между живыми
+    клетками, оказались квантами электромагнитного излучения оптического диапазона, и что показано: дистантные межклеточные
+    взаимодействия реализуются через электромагнитный канал (новосибирская группа В. П. Казначеева).'
+  type: mechanism
+  polarity: positive
+  scope_en: Retold as established; the article gives no data and does not mention replications or critiques.
+  scope_ru: Пересказано как установленное; данных статья не даёт, о повторениях и критике не упоминает.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kaznacheev-mikhailova-1981-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:84
+    quote: феномен дистантных межклеточных взаимодействий реализуется посредством электромагнитного канала связи
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An independent replication, with blinding and controls, that finds no distant intercellular effect through
+    an optical electromagnetic channel (e.g. when cultures are separated by opaque barriers).
+  falsifiable_by_ru: Независимое повторение с ослеплением и контролями, не находящее дистантного межклеточного эффекта через
+    оптический электромагнитный канал (например, при разделении культур непрозрачными барьерами).
+  alternatives_en:
+  - Contact-mediated, chemical or thermal effects between nearby cultures.
+  - Experimenter or measurement artefacts.
+  alternatives_ru:
+  - Контактные, химические или тепловые эффекты между близкими культурами.
+  - Артефакты экспериментатора или измерения.
+  assumptions_en:
+  - The Novosibirsk results are accurately retold.
+  - Registration as a discovery in 1973 reflects replicated evidence.
+  assumptions_ru:
+  - Новосибирские результаты пересказаны верно.
+  - Регистрация открытия в 1973 году отражает воспроизведённые данные.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): kaznacheev-mikhailova-1981-dreams-bio — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-kaznacheev-first-pub-1966
+  claim_en: The first publication on these studies is dated 1966; they continue to this day and were published in the USSR
+    before Ebon's book.
+  claim_ru: Первая публикация об этих исследованиях датирована 1966 годом; они продолжаются до сих пор и были опубликованы
+    в СССР до выхода книги Эбона.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of a published work as printed in the article; the work was not opened.
+  scope_ru: Пересказ опубликованной работы так, как он напечатан в статье; работа не открывалась.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kaznacheev-mikhailova-1981-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:84
+    quote: Первая публикация об этих исследованиях датирована ещё
+    relation: supports
+  - source: kaznacheev-mikhailova-1981-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:84
+    quote: ещё до выхода в свет книги
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-kaznacheev-discovery-1973-book-1981
+  claim_en: In 1973 the results were registered as a discovery and in 1981 summed up in the book by V. P. Kaznacheev and L.
+    P. Mikhailova "Ultraweak radiation in intercellular interactions".
+  claim_ru: В 1973 году результаты этих работ зарегистрированы в качестве открытия, а в 1981 году обобщены в книге В. П. Казначеева
+    и Л. П. Михайловой «Сверхслабые излучения в межклеточных взаимодействиях».
+  type: observation
+  polarity: positive
+  scope_en: Registration as a discovery is an administrative act, not a replication; the link is to a library record.
+  scope_ru: Регистрация открытия — административный акт, а не воспроизведение; ссылка ведёт на библиотечную запись.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kaznacheev-mikhailova-1981-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:90
+    quote: В 1973 году результаты этих работ зарегистрированы в качестве открытия
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-rabbit-experiments-published-1978-1984
+  claim_en: Land-based rabbit telepathy experiments (rabbits as inductors and percipients) were published twice, in 1978 and
+    in 1984 (vol. 1 of "Electromagnetic fields in the biosphere"); the experiments were run in 1965-1967 by a team led by
+    Doctor of Technical Sciences V. P. Perov.
+  claim_ru: Наземные опыты по «телепатии» кроликов (кролики-индукторы и кролики-перципиенты) опубликованы дважды — в 1978
+    и 1984 годах (том 1 «Электромагнитных полей в биосфере»); опыты проведены в 1965–1967 годах коллективом под руководством
+    доктора технических наук В. П. Перова.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of a published work as printed in the article; the work was not opened.
+  scope_ru: Пересказ опубликованной работы так, как он напечатан в статье; работа не открывалась.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: em-fields-biosphere-1984-vol1
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:96
+    quote: но наземных телепатических экспериментов с использованием кроликов в качестве индукторов и перципиентов были опубликованы
+      дважды
+    relation: supports
+  - source: em-fields-biosphere-1984-vol1
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:96
+    quote: Опыты на кроликах были проведены ещё в 1965–1967 годах коллективом специалистов под руководством доктора технических
+      наук В.П. Перова
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-rabbit-pre-series-distances
+  claim_en: The control series was preceded by over two years of methodological work with distances raised from 5 to 40, 800
+    and 3000 metres; preliminary results confirmed an influence of the inductor rabbit on the percipient rabbit up to three
+    kilometres.
+  claim_ru: Контрольной серии предшествовали более чем двухлетние методические исследования с увеличением расстояния от 5
+    до 40, 800 и 3000 метров; предварительные результаты подтвердили влияние кролика-индуктора на кролика-перципиента до трёх
+    километров.
+  type: observation
+  polarity: positive
+  scope_en: Retelling of a published work as printed in the article; the work was not opened.
+  scope_ru: Пересказ опубликованной работы так, как он напечатан в статье; работа не открывалась.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: perov-rabbit-experiments-1965-67-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:102
+    quote: Проведению контрольной серии телепатических опытов с кроликами предшествовали более чем двухлетние исследования
+    relation: supports
+  - source: perov-rabbit-experiments-1965-67-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:102
+    quote: Предварительные результаты подтвердили влияние кролика-индуктора на кролика-перципиента при расстоянии до трёх
+      километров между ними
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): perov-rabbit-experiments-1965-67-dreams-bio — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-rabbit-control-series-setup
+  claim_en: In the control series of autumn 1967, 7 percipient rabbits and usually 3 inductor rabbits (aged 8 months to 3
+    years) were used; electrodes in the inductors' brains were stimulated to cause alertness, which stopped when the stimulation
+    stopped.
+  claim_ru: В контрольной серии осенью 1967 года одновременно использовали 7 кроликов-перципиентов и, как правило, 3 кролика-индуктора
+    (возраст от 8 месяцев до 3 лет); электрическое раздражение электродов в мозге индукторов вызывало реакцию настораживания,
+    которая пропадала при прекращении раздражения.
+  type: method
+  polarity: positive
+  scope_en: Retelling of a published work as printed in the article; the work was not opened.
+  scope_ru: Пересказ опубликованной работы так, как он напечатан в статье; работа не открывалась.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: perov-rabbit-experiments-1965-67-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:102
+    quote: В контрольной серии экспериментов, проведённых
+    relation: supports
+  - source: perov-rabbit-experiments-1965-67-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:102
+    quote: электрораздражение которых вызывало у кроликов реакцию настораживания
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): perov-rabbit-experiments-1965-67-dreams-bio — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-rabbit-blind-protocol
+  claim_en: The percipients' site was 7 km from the inductors; each experiment had 15 periods, active (brain stimulation of
+    the inductor) or passive; the order was drawn by lot at the transmitting point, the receiving point knew only the start
+    times, and the order was inferred from the percipients' brain biocurrents.
+  claim_ru: Пункты находились в 7 км друг от друга; каждый опыт делился на 15 периодов, активных (электрораздражение мозга
+    индуктора) или пассивных; порядок задавался по жребию на передающем пункте, на приёмном знали только время начала, а порядок
+    определяли по биотокам мозга кроликов-перципиентов.
+  type: method
+  polarity: positive
+  scope_en: Design as retold; no information on how the lot, the records or the analysis were protected from leaks.
+  scope_ru: Дизайн в пересказе; нет сведений о защите жребия, записей и анализа от утечек.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: perov-rabbit-experiments-1965-67-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:108
+    quote: Программа чередования активных и пассивных периодов задавалась на передающем пункте по жребию.
+    relation: supports
+  - source: perov-rabbit-experiments-1965-67-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:108
+    quote: На приёмном пункте, где располагались
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): perov-rabbit-experiments-1965-67-dreams-bio — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-rabbit-chance-baseline
+  claim_en: Without a link between the two groups, blind classification of periods as active or passive would be right on
+    average in only half the cases; a link should push the number of correct calls above that level.
+  claim_ru: Без связи между группами кроликов правильная «слепая» классификация периодов на активные и пассивные была бы верной
+    в среднем лишь в половине случаев; при наличии связи число верных определений должно превышать этот уровень.
+  type: method
+  polarity: positive
+  scope_en: Retelling of a published work as printed in the article; the work was not opened.
+  scope_ru: Пересказ опубликованной работы так, как он напечатан в статье; работа не открывалась.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: perov-rabbit-experiments-1965-67-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:114
+    quote: При отсутствии связи между обеими группами кроликов правильная классификация периодов на активные и пассивные
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): perov-rabbit-experiments-1965-67-dreams-bio — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-rabbit-results-535-periods
+  claim_en: In 35 experiments of the control series 535 periods were obtained; six classification algorithms were proposed,
+    the probability of the no-link hypothesis was "very small", and one algorithm classified over 70 percent of periods correctly,
+    which chance could give once in a billion similar series.
+  claim_ru: В 35 опытах контрольной серии получено 535 периодов; предложено 6 алгоритмов классификации, вероятность гипотезы
+    об отсутствии связи «весьма мала», а один алгоритм верно классифицировал более 70 % периодов, что по случайности возможно
+    лишь однажды из миллиарда подобных серий.
+  type: observation
+  polarity: positive
+  scope_en: Retold results; six algorithms were tried, so a multiple-comparisons problem is not addressed in the text; no
+    raw data.
+  scope_ru: Пересказ результатов; опробовано шесть алгоритмов, проблема множественных сравнений в тексте не рассматривается;
+    сырых данных нет.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: perov-rabbit-experiments-1965-67-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:114
+    quote: В 35 опытах контрольной серии было получено 535 периодов
+    relation: supports
+  - source: perov-rabbit-experiments-1965-67-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:114
+    quote: Один из алгоритмов позволил правильно классифицировать более 70 % периодов
+    relation: supports
+  - source: perov-rabbit-experiments-1965-67-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:114
+    quote: вероятность гипотезы
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-rabbit-period-count-mismatch
+  claim_en: The text says each experiment was split into 15 periods, so 35 experiments give 525 periods, but it then reports
+    535 periods from 35 experiments.
+  claim_ru: В тексте каждый опыт делится на 15 периодов, то есть 35 опытов дают 525 периодов, но далее сообщается о 535 периодах
+    в 35 опытах.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Arithmetic mismatch inside the retelling; may be a misprint or a difference in counting, which the text does not
+    explain.
+  scope_ru: Арифметическое несоответствие внутри пересказа; может быть опечаткой или разницей в подсчёте, текст этого не объясняет.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: perov-rabbit-experiments-1965-67-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:108
+    quote: Каждый опыт разбивался на
+    relation: supports
+  - source: perov-rabbit-experiments-1965-67-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:114
+    quote: В 35 опытах контрольной серии было получено 535 периодов
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): perov-rabbit-experiments-1965-67-dreams-bio — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-perov-reproducible-method
+  claim_en: Perov concludes that an objective experimental method has been developed that can be used to reproduce the results
+    in independent experiments, which statistically confirm a link between two groups of rabbits far apart.
+  claim_ru: Перов заключает, что разработана объективная экспериментальная методика, пригодная для воспроизведения результатов
+    в независимых экспериментах; результаты статистически подтверждают связь между двумя удалёнными группами кроликов.
+  type: method
+  polarity: positive
+  scope_en: A call for replication in the source; the article gives no replication.
+  scope_ru: В источнике это призыв к воспроизведению; воспроизведения статья не приводит.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: perov-rabbit-experiments-1965-67-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:124
+    quote: разработана объективная экспериментальная методика, которая может быть использована для воспроизведения в независимых
+      экспериментах
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): perov-rabbit-experiments-1965-67-dreams-bio — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-perov-em-hypothesis-not-excluded
+  claim_en: In Perov's view there is as yet no ground to exclude even the simplest electromagnetic hypothesis for the physical
+    nature of the link between the rabbits.
+  claim_ru: По мнению Перова, пока нет оснований исключать даже простейшую электромагнитную гипотезу о физической природе
+    связи между кроликами.
+  type: hypothesis
+  polarity: positive
+  scope_en: A possibility left open by the experimenter; not a result.
+  scope_ru: Возможность, оставленная открытой экспериментатором; не результат.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: perov-rabbit-experiments-1965-67-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:124
+    quote: электромагнитную гипотезу о физической природе подобной связи
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A shielding test (Faraday cage or distance beyond any plausible radio range) in which the percipients
+    still classify periods above chance, or a test with the known radio band blocked in which the effect disappears.
+  falsifiable_by_ru: Опыт с экранированием (клетка Фарадея или расстояние за пределами возможной радиосвязи), в котором перципиенты
+    всё равно классифицируют периоды выше случайного, либо опыт с заглушённым радиодиапазоном, в котором эффект исчезает.
+  alternatives_en:
+  - Non-electromagnetic cues (sound, smell, vibration, schedule regularities).
+  - Statistical artefacts of the choice among six algorithms.
+  alternatives_ru:
+  - Неэлектромагнитные сигналы (звук, запах, вибрация, регулярность расписания).
+  - Статистические артефакты выбора среди шести алгоритмов.
+  assumptions_en:
+  - A real link exists.
+  - It can be carried by a low-power radio-band signal.
+  assumptions_ru:
+  - Связь реально существует.
+  - Её может нести маломощный сигнал радиодиапазона.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type hypothesis makes no empirical claim (K21). | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      perov-rabbit-experiments-1965-67-dreams-bio — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-perov-power-estimate
+  claim_en: 'Perov''s estimate, as printed: at 7 km one bit per second would need a radiated power of about 10-11 mW at wavelengths
+    near 30 m and 10-12 mW near 300 m (exponents apparently lost in the text); such signals are hard to detect even next to
+    the source without the code.'
+  claim_ru: 'Оценка Перова в том виде, как напечатано: на 7 км для скорости один бит в секунду нужна излучаемая мощность около
+    10–11 мВт на волнах порядка 30 м и 10–12 мВт на волнах порядка 300 м (показатели степени, по-видимому, потеряны); такие
+    сигналы трудно обнаружить даже рядом с источником, не зная кода.'
+  type: observation
+  polarity: positive
+  scope_en: Numbers as printed in the article; the exponents look lost, so the magnitude cannot be read from the text.
+  scope_ru: Числа как напечатаны в статье; показатели степени, похоже, потеряны, порядок величины по тексту не прочесть.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: perov-rabbit-experiments-1965-67-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:124
+    quote: 10–11 мВт
+    relation: supports
+  - source: perov-rabbit-experiments-1965-67-dreams-bio
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:124
+    quote: без знания кода трудно обнаружить даже в непосредственной близости от излучающего их объекта
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim contains the recorder''s inference ''(exponents apparently lost in the text)'' which the text does not state;
+      the printed figures ''10-11 mW'' and ''10-12 mW'' cannot be confirmed as the author''s own numbers. | Source check 2026-12-11
+      (run-arcanum12th-documents-1101): perov-rabbit-experiments-1965-67-dreams-bio — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-radio-propagation-captions
+  claim_en: 'Two long captions give a textbook account of radio propagation: long and medium waves depend mainly on transmitter
+    power and, at night, on ionospheric refraction; short waves can be heard thousands of kilometres away even at low power
+    and have silent zones.'
+  claim_ru: 'Две длинные подписи дают учебниковое описание распространения радиоволн: дальность длинных и средних волн зависит
+    главным образом от мощности и ночью от преломления в ионосфере; короткие волны слышны за тысячи километров даже при малой
+    мощности и имеют зоны молчания.'
+  type: definition
+  polarity: positive
+  scope_en: Technical background given without a source; included to explain how a signal of tiny power could cross distance.
+  scope_ru: Техническая справка без источника; приведена, чтобы пояснить, как сигнал малой мощности может пройти расстояние.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: radio-propagation-textbook-implicit
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:112
+    quote: Передача радиостанции, работающей на короткой волне даже с очень малой мощностью в антенне, может быть услышана
+      на расстоянии в несколько тысяч километров
+    relation: supports
+  - source: radio-propagation-textbook-implicit
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:106
+    quote: Дальность приема радиостанций, работающих на ДВ и СВ, зависит главным образом от их мощности.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-earlier-course-2020-first-gates
+  claim_en: The author names as a previous event the course "The Art of Dreaming - First Gates", which ran from 27 June to
+    8 August 2020, with student reviews on his Facebook profile.
+  claim_ru: Автор называет одним из прошлых мероприятий курс «Искусство сновидений — Первые врата», шедший с 27 июня по 8
+    августа 2020 года, с отзывами студентов в его профиле Facebook.
+  type: personal-account
+  polarity: positive
+  scope_en: 'ASRP history: dates as printed; reviews not read.'
+  scope_ru: 'История ASRP: даты как напечатано; отзывы не читались.'
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:126
+    quote: с 27 июня 2020 года по 08 августа 2020 года
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-first-published-medium-2020
+  claim_en: The article states that it was first published on Medium on 14 November 2020 and that any reuse must credit the
+    author and the source.
+  claim_ru: Статья указывает, что впервые материал опубликован на Medium 14 ноября 2020 года и что при использовании обязательна
+    ссылка на автора и источник.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:130
+    quote: впервые публикация данного материала осуществлена на ресурсе Medium 14 ноября 2020 года
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-course-format-six-weeks
+  claim_en: The course "The Art of Dreaming - First Gates" lasts six weeks; groups meet on Saturdays and Sundays, 11:00-13:00,
+    the rest is self-practice; individual lessons are possible; sessions have a lecture and a practical part.
+  claim_ru: Курс «Искусство сновидений — Первые врата» длится шесть недель; группы занимаются по субботам и воскресеньям с
+    11:00 до 13:00, остальное время — самостоятельная практика; возможны индивидуальные уроки; занятия включают лекционную
+    и практическую части.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement as made in the article; no data or reference behind it in the text.
+  scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:135
+    quote: составляет шесть недель
+    relation: supports
+  - source: self
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:135
+    quote: Возможны индивидуальные уроки
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-dreams-bio-course-price-xau
+  claim_en: The article prices the course at two troy ounces of gold or an equivalent in any freely convertible currency,
+    and asks readers who like the article to donate.
+  claim_ru: Статья оценивает курс в две тройские унции золота или эквивалент в любой свободно конвертируемой валюте и просит
+    понравившихся читателей поддержать автора донатом.
+  type: personal-account
+  polarity: positive
+  scope_en: Price printed in a 2020 public offer; money item for the coordinator.
+  scope_ru: Цена из публичной оферты 2020 года; денежный пункт для координатора.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:135
+    quote: Стоимость курса оценивается в
+    relation: supports
+  - source: self
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:135
+    quote: эквивалент в любой свободно конвертируемой валюте мира
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0622v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0310
+- id: f-chk-watson-supernature-1
+  claim_en: 'Source check of f-dreams-bio-watson-supernature-publication: what the article attributes to ''watson-supernature''
+    is only partly supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-dreams-bio-watson-supernature-publication: то, что статья приписывает «watson-supernature»,
+    лишь частично подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Lyall Watson, "Supernature" (London, 1976; preface dated 1971). One attribution of the article, checked
+    against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Lyall Watson, "Supernature" (London, 1976; preface dated 1971). Одна атрибуция статьи, сверенная с
+    текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: watson-supernature
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:52
+    quote: в 1976 году в Лондоне вышла
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-18, watson-supernature #1), verdict partly. Difference: Preface date 1971 is confirmed. The 1976 London
+      date was not confirmed: the opened scan is dated 1973 and the catalog shows editions from 1973 and 1974; 1976 may be
+      a later reprint, not opened. Verifier: pass — Archive.org djvu text reopened: preface signed "Los, Greece, 1971" verbatim,
+      front matter 1973, no 1976 string; partly right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"LYALL WATSON, PH.D. Los, Greece, 1971" — Introduction, end of preface, djvu text of the 1973 scan'
+    result: partly
+    difference: [number]
+- id: f-chk-watson-supernature-2
+  claim_en: 'Source check of f-dreams-bio-watson-supernature-publication: what the article attributes to ''watson-supernature''
+    is contradicted as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-dreams-bio-watson-supernature-publication: то, что статья приписывает «watson-supernature»,
+    опровергается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Source: Lyall Watson, "Supernature" (London, 1976; preface dated 1971). One attribution of the article, checked
+    against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Lyall Watson, "Supernature" (London, 1976; preface dated 1971). Одна атрибуция статьи, сверенная с
+    текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: watson-supernature
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:52
+    quote: в 1976 году в Лондоне вышла
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-18, watson-supernature #2), verdict contradicted. Difference: The Nautilus story is in the body of
+      the book, not in the 1971-dated preface. Caveat: this is the 1973 edition, and a later edition could have changed the
+      preface. Verifier: pass — Quote verbatim. Nautilus occurs once, in the body after the Introduction, so ASRP claim that
+      the preface mentions it is contradicted for this edition. Caveat on edition stands.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"In 1960 a French magazine splashed the news that the United States Navy was using telepathy to solve
+      the old problem of communication between a submarine under water and its base on the shore." — Main text, passage on
+      alarm signals and telepathy (djvu line ~14165, chapter not identified); the word ''Nautilus'' occurs once in the whole
+      text, outside the Introduction'
+    result: contradicted
+- id: f-chk-watson-supernature-4
+  claim_en: 'Source check of f-dreams-bio-watson-rabbit-method-quote, f-dreams-bio-watson-us-denial-russian-claim: what the
+    article attributes to ''watson-supernature'' is supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-dreams-bio-watson-rabbit-method-quote, f-dreams-bio-watson-us-denial-russian-claim:
+    то, что статья приписывает «watson-supernature», подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Lyall Watson, "Supernature" (London, 1976; preface dated 1971). One attribution of the article, checked
+    against the source text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Lyall Watson, "Supernature" (London, 1976; preface dated 1971). Одна атрибуция статьи, сверенная с
+    текстом источника, полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: watson-supernature
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:64
+    quote: Советский метод включает использование кроликов. Они помещали новорожденных крольчат на подводную лодку, а их мать-крольчиху
+      содержали в лаборатории на берегу с электродами, глубоко вживлёнными в её мозг.
+    relation: supports
+  - source: watson-supernature
+    locator: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:64
+    quote: Американские авторитетные лица стали тут же отрицать эти сообщения
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-18, watson-supernature #4), verdict supported. Difference: ASRP quotes a Russian translation of the
+      passage. The source says the French magazine story was in 1960, not 1970 as at line 30. Verifier: pass — Quote verbatim;
+      rabbit passage follows; source says 1960 for the French story; supported.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"The American authorities were quick to deny the reports, but the Russians were equally quick to point
+      out that they had been using the system for years." — djvu text of 1973 scan, line ~14172; rabbit passage follows'
+    result: consistent

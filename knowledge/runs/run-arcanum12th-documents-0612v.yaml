@@ -1,0 +1,44 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0612v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice
+  sha256: null
+outputs:
+- path: knowledge/findings/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice.yaml
+  sha256: null
+counts:
+  findings_checked: 72
+  passed: 63
+  failed: 9
+  promoted_core: 11
+  sources_added: 0
+  links_removed: 0
+documents:
+- path: documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice
+  findings_checked: 72
+  passed: 63
+  failed: 9
+  failed_ids:
+  - f-evp-hope-magic-tech-return
+  - f-evp-raudive-book-1968
+  - f-evp-bacci-medium-stance
+  - f-evp-bacci-quality-factors
+  - f-evp-edison-scientific-american-claim
+  - f-evp-edison-senses-not-adapted-art-of-dreaming
+  - f-evp-spiricom-device-and-hours
+  - f-evp-barus-failure-to-replicate-title
+  - f-evp-internet-new-elites
+  promoted_core: 11
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Strict pass: 9 of 72 findings failed (inferred glosses, merged statements, misattributed voice). Own-text findings
+    with a recorded source were converted to study-text (7). Core: 11 statements of the thesis that passed. No research-hub link holds. Sensitive prologue material (voices heard in childhood, mother) was
+    never recorded as a finding. Five Wikipedia/biography URLs removed from source ids because they point to a person or organisation,
+    not the cited work; Russian resolution notes added to all sources; two series links turned to thematic/line evidence.'
+notes: Strict default-reject semantic verifier; not the writer of the records. Study text removed 2026-12-19 (ADR-0007 D9).

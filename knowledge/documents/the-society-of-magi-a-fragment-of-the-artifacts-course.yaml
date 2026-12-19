@@ -1,0 +1,119 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-the-society-of-magi-artifacts-course-fragment
+  title_en: The Society of 'Magi' — a fragment of the 'Artifacts' course
+  title_ru: Социум «Магов» — фрагмент курса «Артефакты»
+  genre: course-fragment
+  topic: magic-and-artifacts
+  author_en: null
+  series: null
+  thesis_en: A Mage works more and more through consciousness tuned to the channels of the Genius of the Earth rather than
+    through the physical body, and at the end of the path enters Samadhi, an irreversible conservation of the physical body
+    that waits for a transition to 'Magonia'; this is a teaching, shown with no data.
+  thesis_ru: Маг всё больше работает сознанием, настроенным на каналы Гения Земли, а не физическим телом, и в конце пути входит
+    в самадхи — необратимую консервацию физического тела, ожидающую перехода в «Магонию»; это учение, данных нет.
+  rests_on:
+  - finding: f-magi-society-tuning-channels-taking-arcana
+    relation: supports
+  - finding: f-magi-society-satori-is-exit-from-body
+    relation: supports
+  - finding: f-magi-society-less-physical-body-with-development
+    relation: supports
+  - finding: f-magi-society-level-4-3-out-of-body
+    relation: supports
+  - finding: f-magi-society-samadhi-irreversible-anabiosis
+    relation: supports
+  - finding: f-magi-society-samadhi-thousands-of-years-magonia
+    relation: supports
+  - finding: f-magi-society-wrong-deconservation-limbo-rebirth
+    relation: supports
+  source_base_en: A teaching in the author's voice. It rests on the author's Magic framework (Tree of Sephiroth, Tarot arcana
+    as system channels of the Genius of the Earth), named but with no teacher or text; on Wikipedia entries for terms (Satori,
+    Samadhi); on one quotation from Castaneda's Tales of Power; and on a TV film and a news video about preserved bodies of
+    monks. 'Peer-reviewed journals' are said to exist in other fragments and are not named. No data, no measurement is shown.
+    The English file is truncated; the Russian file is complete.
+  source_base_ru: Учение от лица автора. Опирается на рамку Магии автора (Древо Сефирот, арканы Таро как системные каналы
+    Гения Земли) — названа, без учителя и текста; на статьи Википедии для терминов (Сатори, Самадхи); на одну цитату из «Сказок
+    о силе» Кастанеды; на телефильм и новостной сюжет о сохранившихся телах монахов. «Рецензируемые журналы» названы существующими
+    в других фрагментах и не перечислены. Данных и измерений нет. Английский файл обрезан, русский полон.
+  links_internal:
+  - document: documents/market-of-magical-forms-objects-and-technologies
+    relation: cites
+    note_en: The 'Closed market of Artifacts' fragment is listed as another fragment of the course (RU line 112).
+    note_ru: «Закрытый рынок Артефактов» назван другим фрагментом курса (RU 112).
+    evidence: content.ru.md:112
+  - document: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment
+    relation: cites
+    note_en: Listed as another fragment of the course (RU line 114).
+    note_ru: Назван другим фрагментом курса (RU 114).
+    evidence: content.ru.md:114
+  - document: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped
+    relation: cites
+    note_en: The article on memory and consciousness transfer is linked for the rebirth mechanism (RU line 108).
+    note_ru: Статья о переносе памяти и сознания приведена для механизма перерождения (RU 108).
+    evidence: content.ru.md:108
+  - document: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir
+    relation: cites
+    note_en: Linked as a fragment of the Art of Dreaming course (RU line 77).
+    note_ru: Приведён как фрагмент курса «Искусство сновиденья» (RU 77).
+    evidence: content.ru.md:77
+  - document: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate
+    relation: cites
+    note_en: Linked as a fragment of the Art of Dreaming course (RU line 79).
+    note_ru: Приведён как фрагмент курса «Искусство сновиденья» (RU 79).
+    evidence: content.ru.md:79
+  - document: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-
+    relation: related
+    note_en: Same teaching of Tarot arcana as system channels of the Genius of the Earth (here the 9th channel, there the
+      6th); not cited.
+    note_ru: То же учение об арканах Таро как системных каналах Гения Земли (здесь 9-й, там 6-й); не цитируется.
+    evidence: thematic
+  - document: documents/know-your-caste
+    relation: related
+    note_en: The Mage Caste and assembly point levels are the same scale of castes; not cited.
+    note_ru: Каста Магов и уровни точки сборки — та же шкала каст; не цитируется.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'course: Artifacts (full course, all sublevels)'
+    relation: part_of
+    note_en: The document is an excerpt of this course.
+    note_ru: Документ — фрагмент этого курса.
+  - target: 'institute: Market of Magic, second level (''Second Market of Magic'')'
+    relation: mentions
+    note_en: Access is said to follow seven base courses and exams (RU line 116).
+    note_ru: Доступ назван после семи базовых курсов и экзаменов (RU 116).
+  - target: 'course: Art of Dreaming'
+    relation: promotes
+    note_en: Fragments linked (RU lines 77-79).
+    note_ru: Фрагменты приведены (RU 77-79).
+  open_questions_en:
+  - The English file is truncated at line 48 (a system message stands in the text); a later run should regenerate it from
+    the Russian text.
+  - Which peer-reviewed journals about Gaia and about memory transfer are meant (RU lines 106, 108)? None is named; needed
+    before any statement can be resolved.
+  - The caption defines Satori as an inner understanding of one's nature, while the text equates it with exit from the body;
+    the two senses are not reconciled.
+  - Levels 4.2 and 4.3 both carry the label 'blue frequency range' (line 38) with different assembly-point positions; the
+    colour scale is defined elsewhere.
+  - Is the 'Mummy' article linked at RU line 108 the corner document the-seductive-mummy-...? Titles look alike; confirm.
+  open_questions_ru:
+  - Английский файл обрезан на строке 48 (в тексте стоит служебное сообщение); следующий прогон должен перегенерировать его
+    из русского текста.
+  - Какие рецензируемые журналы о Гее и о переносе памяти имеются в виду (RU 106, 108)? Ни один не назван; нужно, чтобы утверждение
+    можно было разрешить.
+  - Подпись определяет Сатори как внутреннее постижение своей природы, а текст приравнивает его к выходу из тела; два смысла
+    не согласованы.
+  - Уровни 4.2 и 4.3 оба помечены «синий диапазон частот» (строка 38) при разных положениях точки сборки; цветовая шкала определена
+    в другом месте.
+  - Та ли статья «Мумия» в RU 108, что документ уголка the-seductive-mummy-...? Названия похожи; подтвердить.
+  shielding_en: null
+  shielding_ru: null
+  path: documents/the-society-of-magi-a-fragment-of-the-artifacts-course
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0619v
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0314

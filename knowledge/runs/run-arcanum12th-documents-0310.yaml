@@ -1,0 +1,24 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0310
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment
+  sha256: null
+- path: documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya
+  sha256: null
+- path: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi
+  sha256: null
+outputs:
+- path: knowledge/findings/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml
+  sha256: null
+- path: knowledge/findings/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.yaml
+  sha256: null
+- path: knowledge/findings/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi.yaml
+  sha256: null
+counts:
+  findings: 106
+notes: Writer run; the model is not recorded in `origin`.

@@ -1,0 +1,1597 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-aiinfra-author-asrp
+  claim_en: The author presents himself as Co-Founder and CTO of the transatlantic holding of companies ASRP (Advanced Scientific
+    Research Projects), an AI and blockchain enthusiast.
+  claim_ru: Автор представляется Co-Founder и CTO трансатлантического холдинга компаний ASRP (Advanced Scientific Research
+    Projects), энтузиастом AI и блокчейна.
+  type: personal-account
+  polarity: positive
+  scope_en: Stated in the article's own voice; text exists only in Russian (quotes are from content.ru.md).
+  scope_ru: Сказано от лица статьи; текст существует только на русском.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:1
+    quote: Co-Founder & CTO трансатлантического холдинга компаний
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-colleague-help
+  claim_en: The author credits a senior AI/ML engineer colleague at ASRP with advice and technical vision that shaped the
+    proposed solutions.
+  claim_ru: Автор благодарит коллегу, старшего AI/ML-инженера ASRP, за советы и техническое видение, повлиявшие на предложенные
+    решения.
+  type: personal-account
+  polarity: positive
+  scope_en: Stated in the article's own voice; text exists only in Russian (quotes are from content.ru.md).
+  scope_ru: Сказано от лица статьи; текст существует только на русском.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:1
+    quote: Senior Artificial Intelligence Engineer (AI/ML) ASRP
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-client-case
+  claim_en: A client who built over years on the German market a large set of internal tools (PDF, image and data libraries,
+    automation and analysis systems) recently approached ASRP; its team is adopting agent technologies and wants agents to
+    use the tools as modules and build new action chains without developers.
+  claim_ru: К ASRP недавно обратился клиент, за годы работы на немецком рынке создавший большой набор внутренних инструментов
+    (библиотеки для PDF, изображений и данных, системы автоматизации и анализа); его команда внедряет агентные технологии
+    и хочет, чтобы агенты использовали инструменты как модули и сами строили новые цепочки без разработчиков.
+  type: personal-account
+  polarity: positive
+  scope_en: Client is unnamed; no date beyond 'recently'; no contract or result described. Content is ASRP consulting; commercial
+    terms not stated.
+  scope_ru: Клиент не назван; дата только «недавно»; договор и результат не описаны.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-client-engagement
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:3
+    quote: Недавно к ASRP обратился клиент, который за годы работы на немецком рынке разработал обширный набор внутренних
+      инструментов
+    relation: supports
+  - source: asrp-client-engagement
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:3
+    quote: самостоятельно строить новые цепочки действий без участия разработчиков
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): asrp-client-engagement — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-monorepo-setup
+  claim_en: The client put agents and tools into one large monorepo so agents could talk locally and use tools from neighbouring
+    folders; for a new agent the client simply copied the needed tools into its directory and adapted the configuration.
+  claim_ru: Клиент разместил агентов и инструменты в одном большом монорепозитории, чтобы агенты общались локально и брали
+    инструменты из соседних папок; для нового агента нужные инструменты просто копировались в его директорию с адаптацией
+    конфигурации.
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice; text exists only in Russian (quotes are from content.ru.md).
+  scope_ru: Сказано от лица статьи; текст существует только на русском.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-client-engagement
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:5
+    quote: в котором разместил и агентов, и инструменты
+    relation: supports
+  - source: asrp-client-engagement
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:5
+    quote: клиент просто копировал нужные инструменты в его директорию
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): asrp-client-engagement — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-deployment-plan
+  claim_en: The software was installed locally at partners; a large SaaS platform with a custom interface and central agent
+    management was planned.
+  claim_ru: ПО устанавливалось локально у партнёров; планировалась масштабная SaaS-платформа с собственным интерфейсом и централизованным
+    управлением агентами.
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice; text exists only in Russian (quotes are from content.ru.md).
+  scope_ru: Сказано от лица статьи; текст существует только на русском.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-client-engagement
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:11
+    quote: в планах была масштабная SaaS-платформа с кастомным интерфейсом и централизованным управлением агентами
+    relation: supports
+  - source: asrp-client-engagement
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:11
+    quote: устанавливала этот софт
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): asrp-client-engagement — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-monorepo-does-not-scale
+  claim_en: 'The article says the monorepo-and-copying approach did not scale, naming four problems: no single standard or
+    registry of tools, no list of available agents, constant code copying that clutters the repo, and no version control of
+    tools.'
+  claim_ru: 'Статья говорит, что подход «монорепозиторий и копирование» не масштабируется, и называет четыре проблемы: нет
+    единого стандарта или реестра инструментов, нет списка агентов, постоянное копирование кода засоряет репозиторий, нет
+    контроля версий инструментов.'
+  type: observation
+  polarity: positive
+  scope_en: Stated in the article's own voice; text exists only in Russian (quotes are from content.ru.md).
+  scope_ru: Сказано от лица статьи; текст существует только на русском.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-client-engagement
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:13
+    quote: Со временем стало ясно, что такой подход не масштабируется.
+    relation: supports
+  - source: asrp-client-engagement
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:17
+    quote: где можно было бы увидеть, какие инструменты уже реализованы
+    relation: supports
+  - source: asrp-client-engagement
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:21
+    quote: — каждый жил изолированно.
+    relation: supports
+  - source: asrp-client-engagement
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:25
+    quote: Процесс создания новых агентов требовал
+    relation: supports
+  - source: asrp-client-engagement
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:29
+    quote: из-за чего сложно было развивать и поддерживать их дальше
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): asrp-client-engagement — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-analysis-and-criteria
+  claim_en: After analysing the project the author formed recommendations for maintenance and scaling and singled out three
+    strategic lines, weighing local installs at partners, a future SaaS move and simple support without dependence between
+    agents; the aim was central management of agents and tools with flexibility, versioning and fast rollout.
+  claim_ru: После анализа проекта автор сформировал рекомендации по сопровождению и масштабированию и выделил три стратегические
+    линии, учитывая локальные установки у партнёров, будущий переход к SaaS и простоту поддержки без зависимостей между агентами;
+    цель — централизованное управление агентами и инструментами при гибкости, версионности и скорости внедрения.
+  type: personal-account
+  polarity: positive
+  scope_en: Stated in the article's own voice; text exists only in Russian (quotes are from content.ru.md).
+  scope_ru: Сказано от лица статьи; текст существует только на русском.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-client-engagement
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:35
+    quote: я сформировал ряд
+    relation: supports
+  - source: asrp-client-engagement
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:35
+    quote: необходимость локальных установок у партнёров, будущий переход к SaaS-модели и простоту поддержки без зависимости
+      между агентами
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): asrp-client-engagement — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-three-paths
+  claim_en: 'The article offers three paths: (1) AgentOps-level infrastructure on MCP and A2A, agents as a distributed network
+    of services with central monitoring, versioning and orchestration; (2) a package manager and modular tool ecosystem; (3)
+    a local file solution with lazy import, an automatic tool index and a manual manifest.'
+  claim_ru: 'Статья предлагает три пути: (1) инфраструктура уровня AgentOps на MCP и A2A — агенты как распределённая сеть
+    сервисов с централизованным мониторингом, версионированием и оркестрацией; (2) пакетный менеджер и модульная экосистема
+    тулзов; (3) локальное файловое решение с ленивой загрузкой, автоматическим индексом и ручным манифестом.'
+  type: definition
+  polarity: positive
+  scope_en: Stated in the article's own voice; text exists only in Russian (quotes are from content.ru.md).
+  scope_ru: Сказано от лица статьи; текст существует только на русском.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:41
+    quote: агенты становятся распределённой сетью сервисов, взаимодействующих между собой по протоколам
+    relation: supports
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:45
+    quote: система управления зависимостями и версиями
+    relation: supports
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:49
+    quote: Автоматический индекс инструментов и наличие ручного манифеста
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-mcp-definition
+  claim_en: 'MCP (Model Context Protocol) is defined as an open standard that lets language models and agents connect to external
+    data sources, tools and APIs in one format: the agent knows which functions exist, how to call them and how to receive
+    results.'
+  claim_ru: 'MCP (Model Context Protocol) определён как открытый стандарт, позволяющий языковым моделям и агентам подключаться
+    к внешним источникам данных, инструментам и API в едином формате: агент знает доступные функции, как их вызывать и как
+    получить результат.'
+  type: definition
+  polarity: positive
+  scope_en: Definition without a link to the specification; not checked.
+  scope_ru: Определение без ссылки на спецификацию; не проверялось.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mcp-standard
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:59
+    quote: это открытый стандарт, который позволяет языковым моделям (LLMs) и агентам подключаться к внешним источникам данных,
+      инструментам и API
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): mcp-standard — partly, see f-chk-mcp-standard-1. | Source
+      check 2026-12-11 (run-arcanum12th-documents-1101): mcp-standard — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-mcp-pdf-example
+  claim_en: 'The article gives an example: an agent for PDF analysis calls a text-extraction tool through MCP, passes the result
+    to a semantic-analysis agent and then to a visualisation agent, with no manual links between modules.'
+  claim_ru: 'Статья приводит пример: агент анализа PDF через MCP вызывает инструмент извлечения текста, передаёт результат агенту
+    семантического анализа, а затем агенту визуализации — без ручных связей между модулями.'
+  type: method
+  polarity: positive
+  scope_en: Illustrative scenario, not a reported implementation.
+  scope_ru: Иллюстративный сценарий, не описание реализации.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mcp-standard
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:61
+    quote: агент, отвечающий за анализ PDF-документов, может через MCP вызвать инструмент для извлечения текста
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): mcp-standard — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-a2a-definition
+  claim_en: 'A2A (Agent-to-Agent) is described as the next level after MCP: agents delegate tasks to each other, build joint
+    action chains and call agents written on other frameworks, enabling integration between companies, for example using an
+    external financial agent just by giving a link and protocol.'
+  claim_ru: 'A2A (Agent-to-Agent) описан как следующий уровень после MCP: агенты делегируют друг другу задачи, выстраивают
+    совместные цепочки и обращаются к агентам на других фреймворках, что позволяет интеграцию между компаниями, например использовать
+    внешнего финансового агента, указав ссылку и протокол.'
+  type: definition
+  polarity: positive
+  scope_en: Described without a link to the specification; not checked.
+  scope_ru: Описание без ссылки на спецификацию; не проверялось.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: a2a-protocol
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:65
+    quote: один агент может делегировать задачу другому, выстраивать совместные цепочки действий и даже обращаться к агентам,
+      написанным на других фреймворках
+    relation: supports
+  - source: a2a-protocol
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:67
+    quote: ваш агент может использовать, например, внешнего финансового агента другой организации
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): a2a-protocol — supported, see f-chk-a2a-protocol-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): a2a-protocol — supported, see f-chk-a2a-protocol-2. | Source
+      check 2026-12-11 (run-arcanum12th-documents-1101): a2a-protocol — partly, see f-chk-a2a-protocol-3.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-agentops-benefits
+  claim_en: 'The article lists benefits of the AgentOps path: split the repo into independent components, hire separate teams
+    per agent or business line, pin and roll back model and tool versions, and get microservice-like independent deployment
+    and load balancing.'
+  claim_ru: 'Статья перечисляет выгоды пути AgentOps: разделение репозитория на независимые компоненты, отдельные команды
+    под агентов или направления, фиксация и откат версий моделей и инструментов, независимое развёртывание и балансировка
+    нагрузки как в микросервисах.'
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; text exists only in Russian (quotes are from content.ru.md).
+  scope_ru: Сказано от лица статьи; текст существует только на русском.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:71
+    quote: Репозиторий можно разделить на независимые компоненты — агенты, инструменты, библиотеки
+    relation: supports
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:73
+    quote: под конкретных агентов или направления бизнеса
+    relation: supports
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:75
+    quote: Теперь можно фиксировать, какая версия модели используется в каждом агенте
+    relation: supports
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:77
+    quote: Система становится ближе к архитектуре микросервисов, где агенты можно разворачивать независимо
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-agentops-cost
+  claim_en: 'Limit stated by the article: the AgentOps path needs investment in DevOps, CI/CD, containerisation and orchestration,
+    careful infrastructure and more time to adopt.'
+  claim_ru: 'Ограничение, названное статьёй: путь AgentOps требует инвестиций в DevOps, CI/CD, контейнеризацию и оркестрацию,
+    продуманной инфраструктуры и больше времени на внедрение.'
+  type: opinion
+  polarity: negative
+  scope_en: Stated in the article's own voice; text exists only in Russian (quotes are from content.ru.md).
+  scope_ru: Сказано от лица статьи; текст существует только на русском.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:83
+    quote: 'Да, это решение требует инвестиций: внедрение DevOps-практик, CI/CD-процессов, контейнеризации и систем оркестрации.'
+    relation: supports
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:97
+    quote: требует продуманной инфраструктуры и большего времени на внедрение
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-agentops-ecosystem-claim
+  claim_en: The author calls AgentOps an investment in sustainability and manageability that builds an internal intelligent
+    ecosystem where each agent knows who it is, whom it can talk to and which tools are available.
+  claim_ru: Автор называет AgentOps инвестицией в устойчивость и управляемость, создающей внутреннюю интеллектуальную экосистему,
+    где каждый агент знает, кто он, с кем общается и какие инструменты доступны.
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; text exists only in Russian (quotes are from content.ru.md).
+  scope_ru: Сказано от лица статьи; текст существует только на русском.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:85
+    quote: внутреннюю интеллектуальную экосистему
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-package-manager-path
+  claim_en: 'The article recommends: treat tools as versioned packages, group them into domain packages such as pdf-toolset,
+    image-processing, data-analysis, publish them via a corporate package manager like npm or PyPI, and let each agent list
+    dependencies in package.json or requirements.txt and pull them from an internal registry at start, keeping dependencies
+    out of Git.'
+  claim_ru: 'Статья рекомендует: относиться к инструментам как к версионируемым пакетам, группировать их в доменные пакеты (pdf-toolset,
+    image-processing, data-analysis), распространять через корпоративный пакетный менеджер по образцу npm или PyPI, а агенту
+    указывать зависимости в package.json или requirements.txt и подтягивать из внутреннего реестра при старте, не храня зависимости
+    в Git.'
+  type: method
+  polarity: positive
+  scope_en: Stated in the article's own voice; text exists only in Russian (quotes are from content.ru.md).
+  scope_ru: Сказано от лица статьи; текст существует только на русском.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: npm-pypi-named
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:109
+    quote: по тому же принципу, как это делают разработчики с `npm` или `PyPI`
+    relation: supports
+  - source: npm-pypi-named
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:111
+    quote: '`package.json` или `requirements.txt`'
+    relation: supports
+  - source: npm-pypi-named
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:112
+    quote: зависимости не попадают в Git
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): npm-pypi-named — supported, see f-chk-npm-pypi-named-1.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): npm-pypi-named — supported, see f-chk-npm-pypi-named-2.
+      | Source check 2026-12-11 (run-arcanum12th-documents-1101): npm-pypi-named — partly, see f-chk-npm-pypi-named-3.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-package-manager-cost
+  claim_en: 'Limit stated by the article: the package path needs real engineering work (moving tools out of the monorepo,
+    an internal registry, adapting agents and CI/CD) and is an architectural change, not cosmetic.'
+  claim_ru: 'Ограничение, названное статьёй: путь пакетов требует реальной инженерной работы (вынос инструментов из монорепозитория,
+    внутренний реестр, адаптация агентов и CI/CD) и является архитектурным изменением, а не косметикой.'
+  type: opinion
+  polarity: negative
+  scope_en: Stated in the article's own voice; text exists only in Russian (quotes are from content.ru.md).
+  scope_ru: Сказано от лица статьи; текст существует только на русском.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:119
+    quote: Инструменты нужно вынести из монорепозитория, сгруппировать по доменам, развернуть внутренний реестр пакетов и
+      автоматизировать процесс обновлений.
+    relation: supports
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:122
+    quote: архитектурное изменение
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-package-manager-benefit
+  claim_en: The author says packages make agents independent and predictable, give tools version control and the repo a clean
+    structure, and form a transitional stage cheaper and more accessible than full AgentOps while preparing for it.
+  claim_ru: Автор говорит, что пакеты делают агентов независимыми и предсказуемыми, дают инструментам контроль версий, а репозиторию
+    — чистую структуру, и образуют переходный этап, более дешёвый и доступный, чем полноценный AgentOps, но готовящий к нему.
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; text exists only in Russian (quotes are from content.ru.md).
+  scope_ru: Сказано от лица статьи; текст существует только на русском.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:125
+    quote: инструменты получают контроль версий, а репозиторий — чистую, управляемую структуру
+    relation: supports
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:127
+    quote: более доступный и дешёвый, чем полноценный AgentOps
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-file-registry-method
+  claim_en: 'The article recommends: keep all tools in one folder (e.g. library/tools); at start the system scans it and builds
+    an index (e.g. tools_index.json) with paths, versions and types; agents read the index and lazily load only the tools they
+    need.'
+  claim_ru: 'Статья рекомендует: хранить все инструменты в одной папке (например, library/tools); при запуске система сканирует
+    её и строит индекс (например, tools_index.json) с путями, версиями и типами; агенты читают индекс и лениво подгружают только
+    нужные инструменты.'
+  type: method
+  polarity: positive
+  scope_en: Stated in the article's own voice; text exists only in Russian (quotes are from content.ru.md).
+  scope_ru: Сказано от лица статьи; текст существует только на русском.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:148
+    quote: а при запуске система автоматически сканирует этот каталог и формирует индекс
+    relation: supports
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:150
+    quote: подгружают только те инструменты, которые им действительно нужны
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-file-registry-fit
+  claim_en: The file registry needs no CI/CD, private registry or complex environment and is said to suit local installs,
+    pilot projects and isolated environments with dozens of agents.
+  claim_ru: Файловый реестр не требует CI/CD, приватного registry или сложной среды и, по словам статьи, подходит для локальных
+    установок, пилотов и изолированных сред с десятками агентов.
+  type: opinion
+  polarity: positive
+  scope_en: Stated in the article's own voice; text exists only in Russian (quotes are from content.ru.md).
+  scope_ru: Сказано от лица статьи; текст существует только на русском.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:156
+    quote: всё работает «из коробки»
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-file-registry-limits
+  claim_en: 'Limits stated by the article: version control is minimal (an update hits all agents at once, rollback is manual)
+    and stability gets harder as the project grows; it is called a temporary fix.'
+  claim_ru: 'Ограничения, названные статьёй: контроль версий минимален (обновление сразу влияет на всех агентов, откат вручную),
+    а с ростом проекта труднее сохранять стабильность; решение названо временным.'
+  type: opinion
+  polarity: negative
+  scope_en: Stated in the article's own voice; text exists only in Russian (quotes are from content.ru.md).
+  scope_ru: Сказано от лица статьи; текст существует только на русском.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:162
+    quote: 'Контроль версий минимальный: обновление инструмента мгновенно влияет на всех агентов, а откат возможен только
+      вручную.'
+    relation: supports
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:166
+    quote: по мере роста проекту всё труднее сохранять стабильность
+    relation: supports
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:154
+    quote: не обеспечивает полноценного контроля версий
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-file-registry-upgrade
+  claim_en: 'Prediction: a file-registry layer can later be transformed easily into a package registry or AgentOps infrastructure
+    without abrupt migrations or loss of stability.'
+  claim_ru: 'Прогноз: слой файлового реестра можно позднее легко преобразовать в реестр пакетов или инфраструктуру AgentOps
+    без резких миграций и потери стабильности.'
+  type: prediction
+  polarity: positive
+  scope_en: Stated in the article's own voice; text exists only in Russian (quotes are from content.ru.md).
+  scope_ru: Сказано от лица статьи; текст существует только на русском.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:170
+    quote: В будущем такой слой легко трансформируется в полноценный реестр пакетов или AgentOps-инфраструктуру — без резких
+      миграций и потери стабильности.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-three-stages
+  claim_en: 'General claim: every agent ecosystem passes three stages: simplified chaos (works on enthusiasm), controlled
+    order (registries, versions, dependencies) and intelligent infrastructure AgentOps (agents as services that interact,
+    scale and learn).'
+  claim_ru: 'Общее утверждение: любая экосистема агентов проходит три стадии: упрощённый хаос (работает на энтузиазме), контролируемый
+    порядок (реестры, версии, зависимости) и интеллектуальная инфраструктура AgentOps (агенты как сервисы, взаимодействующие,
+    масштабирующиеся и обучающиеся).'
+  type: hypothesis
+  polarity: positive
+  scope_en: Generalised from one client case and the author's view; no survey of other ecosystems.
+  scope_ru: Обобщение одного кейса и взгляда автора; обзора других экосистем нет.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:174
+    quote: 'Любая экосистема агентов проходит три стадии:'
+    relation: supports
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:178
+    quote: всё работает, но на энтузиазме
+    relation: supports
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:182
+    quote: появляются реестры, версии, зависимости
+    relation: supports
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:186
+    quote: агенты становятся сервисами, способными взаимодействовать, масштабироваться и обучаться
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A population of agent ecosystems observed over time in which mature ones do not pass through a registry
+    or version-control stage, or in which they reach a stable state at stage one or two and stay there without loss, or in
+    which AgentOps-style services are not the end point of maturity.
+  falsifiable_by_ru: Наблюдение за набором экосистем агентов во времени, где зрелые не проходят стадию реестров и версий,
+    либо остаются стабильными на первой или второй стадии без потерь, либо где сервисная архитектура AgentOps не является
+    конечной точкой зрелости.
+  alternatives_en:
+  - 'Stages are not universal: many teams stay at a monorepo or file registry for good because their scale does not call for
+    more (the article itself says lighter options fit pilot projects and local installs).'
+  - The three stages describe this one client case and are generalised from it.
+  alternatives_ru:
+  - 'Стадии не универсальны: многие команды остаются на монорепозитории или файловом реестре, потому что масштаб не требует
+    большего (статья сама говорит, что лёгкие варианты подходят пилотам и локальным установкам).'
+  - Три стадии описывают случай одного клиента и обобщены из него.
+  assumptions_en:
+  - That a single engagement represents agent ecosystems in general.
+  - That 'maturity' has one direction toward service-based infrastructure.
+  assumptions_ru:
+  - Что один проект представляет экосистемы агентов вообще.
+  - Что у «зрелости» одно направление — к сервисной инфраструктуре.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-agentops-natural-end
+  claim_en: The author asserts AgentOps is not a buzzword but the natural final stage of system maturity, giving a basis for
+    an AI ecosystem where agents grow with the business. This is stronger than his own advice that lighter options may suffice
+    for some businesses.
+  claim_ru: Автор утверждает, что AgentOps — не модный термин, а естественный финал зрелости системы, основа экосистемы ИИ,
+    где агенты растут вместе с бизнесом. Это сильнее его же совета, что для части бизнесов достаточно более лёгких вариантов.
+  type: opinion
+  polarity: positive
+  scope_en: No outcome of the client's choice or any measured result is reported.
+  scope_ru: Выбор клиента и измеренные результаты не описаны.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:188
+    quote: AgentOps — это не модный термин, а естественный финал зрелости системы.
+    relation: supports
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:139
+    quote: Однако не всем бизнесам нужна столь глубокая перестройка прямо сейчас.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The first sentence of the claim is stated at lines 188-190, but the second ('this is stronger than his own advice
+      that lighter options may suffice') is the writer's comparison; the quote at line 139 speaks of not every business needing
+      a deep restructuring, not of lighter AgentOps alternatives. Inference merged into the claim.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-aiinfra-team-photo
+  claim_en: The closing photo caption shows two ASRP team members (the author and the colleague) in Berlin on 23 August 2025.
+  claim_ru: Подпись к заключительному фото показывает двух членов команды ASRP (автора и коллегу) в Берлине 23 августа 2025.
+  type: personal-account
+  polarity: positive
+  scope_en: Names appear in the caption; they are not copied here.
+  scope_ru: Имена есть в подписи; здесь не копируются.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:194
+    quote: команда ASRP. Berlin, Museum Island, Berlin Cathedral, August 23, 2025.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0616v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0305
+- id: f-chk-a2a-protocol-1
+  claim_en: 'Source check of f-aiinfra-a2a-definition: what the article attributes to ''a2a-protocol'' is supported as read
+    (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-aiinfra-a2a-definition: то, что статья приписывает «a2a-protocol», подтверждается источником
+    (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Agent-to-Agent (A2A) communication protocol. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Agent-to-Agent (A2A) communication protocol. Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: a2a-protocol
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:65
+    quote: один агент может делегировать задачу другому, выстраивать совместные цепочки действий и даже обращаться к агентам,
+      написанным на других фреймворках
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-01, a2a-protocol #1), verdict supported. Difference: "Joint chains of actions" is not stated in those
+      words; delegation and cross-framework use are. Verifier: pass — Both quotes found verbatim on what-is-a2a page; content.ru.md:65
+      says what asrp_says says.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"A2A supports "complex, multi-turn interactions where agents reason, plan, and delegate tasks."; gives
+      agents "a common language, whatever framework or vendor built them."" — what-is-a2a page, sections on delegation and
+      frameworks'
+    result: consistent
+- id: f-chk-a2a-protocol-2
+  claim_en: 'Source check of f-aiinfra-a2a-definition: what the article attributes to ''a2a-protocol'' is supported as read
+    (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-aiinfra-a2a-definition: то, что статья приписывает «a2a-protocol», подтверждается источником
+    (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: Agent-to-Agent (A2A) communication protocol. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Agent-to-Agent (A2A) communication protocol. Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: a2a-protocol
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:65
+    quote: один агент может делегировать задачу другому, выстраивать совместные цепочки действий и даже обращаться к агентам,
+      написанным на других фреймворках
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-01, a2a-protocol #2), verdict supported. Difference: The financial-agent example is the article author''s
+      illustration, not in the source. Verifier: pass — ''connects agents across teams, projects, and companies'' verbatim;
+      content.ru.md:67 matches.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"A2A "connects agents across teams, projects, and companies."" — what-is-a2a page, section on organisations'
+    result: consistent
+- id: f-chk-a2a-protocol-3
+  claim_en: 'Source check of f-aiinfra-a2a-definition: what the article attributes to ''a2a-protocol'' is only partly supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-aiinfra-a2a-definition: то, что статья приписывает «a2a-protocol», лишь частично подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Agent-to-Agent (A2A) communication protocol. One attribution of the article, checked against the source
+    text reached through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Agent-to-Agent (A2A) communication protocol. Одна атрибуция статьи, сверенная с текстом источника,
+    полученным через инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: a2a-protocol
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:65
+    quote: один агент может делегировать задачу другому, выстраивать совместные цепочки действий и даже обращаться к агентам,
+      написанным на других фреймворках
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-01, a2a-protocol #3), verdict partly. Difference: Source frames the two as complementary and distinct,
+      not as successive levels. "Next level" is the article''s framing (strength/wording). Verifier: pass — ''A2A complements
+      MCP'' verbatim; ru lines 57 and 63 say ''next level''; partly is right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"A2A "complements MCP." (MCP connects agents to tools and data; A2A handles communication between agents.)"
+      — what-is-a2a page, MCP relationship section'
+    result: partly
+    difference: [strength]
+- id: f-chk-mcp-standard-1
+  claim_en: 'Source check of f-aiinfra-mcp-definition: what the article attributes to ''mcp-standard'' is only partly supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-aiinfra-mcp-definition: то, что статья приписывает «mcp-standard», лишь частично подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Model Context Protocol (MCP). One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: Model Context Protocol (MCP). Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mcp-standard
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:59
+    quote: это открытый стандарт, который позволяет языковым моделям (LLMs) и агентам подключаться к внешним источникам данных,
+      инструментам и API
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-12, mcp-standard #1), verdict partly. Difference: Core is supported. The page names data sources,
+      tools and workflows, not "APIs"; the statement that the agent learns which functions exist and how to call them is not
+      on the page read (deeper pages not opened). Verifier: pass — Quote re-found verbatim in the re-opened source; ASRP line
+      read and matches asrp_says; verdict follows from the differences stated.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"MCP (Model Context Protocol) is an open-source standard for connecting AI applications to external systems."
+      — https://modelcontextprotocol.io/ , first paragraph (and "data sources ... tools ... and workflows")'
+    result: partly
+    difference: [scope]
+- id: f-chk-npm-pypi-named-1
+  claim_en: 'Source check of f-aiinfra-package-manager-path: what the article attributes to ''npm-pypi-named'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-aiinfra-package-manager-path: то, что статья приписывает «npm-pypi-named», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: npm and PyPI package registries. One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: npm and PyPI package registries. Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: npm-pypi-named
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:109
+    quote: по тому же принципу, как это делают разработчики с `npm` или `PyPI`
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, npm-pypi-named #1), verdict supported. Difference: Private/internal registries are a documented
+      npm use. The recommendation itself (domain packages such as pdf-toolset) is the article''s design advice, not a claim
+      about npm. Verifier: pass — npm "about" page re-fetched; quote verbatim. ASRP line 109 matches.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"many organizations use npm to manage private development as well" — https://docs.npmjs.com/about-npm'
+    result: consistent
+- id: f-chk-npm-pypi-named-2
+  claim_en: 'Source check of f-aiinfra-package-manager-path: what the article attributes to ''npm-pypi-named'' is supported
+    as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-aiinfra-package-manager-path: то, что статья приписывает «npm-pypi-named», подтверждается
+    источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: positive
+  scope_en: 'Source: npm and PyPI package registries. One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: npm and PyPI package registries. Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: npm-pypi-named
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:109
+    quote: по тому же принципу, как это делают разработчики с `npm` или `PyPI`
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, npm-pypi-named #2), verdict supported. Difference: Accurate description of the two files. Verifier:
+      pass — package.json quote verbatim; the pip guide text "just a list of pip install arguments" also verbatim. Supported.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Dependencies are specified in a simple object that maps a package name to a version range." — https://docs.npmjs.com/cli/v10/configuring-npm/package-json
+      (npm); pip user guide: a requirements file is ''just a list of pip install arguments placed in a file'''
+    result: consistent
+- id: f-chk-npm-pypi-named-3
+  claim_en: 'Source check of f-aiinfra-package-manager-path: what the article attributes to ''npm-pypi-named'' is only partly
+    supported as read (full text reached, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-aiinfra-package-manager-path: то, что статья приписывает «npm-pypi-named», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитан полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: npm and PyPI package registries. One attribution of the article, checked against the source text reached
+    through a summarising fetch tool; quotes were re-found by a second agent.'
+  scope_ru: 'Источник: npm and PyPI package registries. Одна атрибуция статьи, сверенная с текстом источника, полученным через
+    инструмент загрузки с пересказом; цитаты заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: npm-pypi-named
+    locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:109
+    quote: по тому же принципу, как это делают разработчики с `npm` или `PyPI`
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-13, npm-pypi-named #3), verdict partly. Difference: The manifest files (package.json, requirements.txt)
+      are normally committed to Git; what stays out of Git are the installed packages (e.g. node_modules). The article''s
+      wording ''dependencies do not enter Git'' is true only for installed code, not for the dependency list. This is convention;
+      the docs pages do not state it as a rule (not-in-text for the Git claim). Verifier: pass — Docs do not say dependencies
+      stay out of Git; partly is fair and the reader explains it.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Dependencies are specified in a simple object that maps a package name to a version range." — https://docs.npmjs.com/cli/v10/configuring-npm/package-json'
+    result: partly
+    difference: [scope]

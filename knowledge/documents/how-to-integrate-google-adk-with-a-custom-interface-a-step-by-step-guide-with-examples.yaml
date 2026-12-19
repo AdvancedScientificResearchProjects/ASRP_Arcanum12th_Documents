@@ -1,0 +1,87 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-how-to-integrate-google-adk-with-a-custom-interface-a-step
+  path: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples
+  title_en: 'How to Integrate Google ADK with a Custom Interface: A Step-by-Step Guide with Examples'
+  title_ru: 'Как интегрировать Google ADK с собственным интерфейсом: пошаговое руководство с примерами'
+  genre: practice-guide
+  topic: ai-and-software
+  thesis_en: 'An agent built with Google ADK can be put behind a custom UI: ADK exposes a FastAPI server, the agent can be
+    deployed to Vertex AI Agent Engine and reached through its API, a proxy backend adds authentication, logging and filtering,
+    and callbacks update the session state so the agent keeps memory.'
+  thesis_ru: 'Агента на Google ADK можно подключить к собственному интерфейсу: ADK поднимает FastAPI-сервер, агента можно
+    развернуть в Vertex AI Agent Engine и работать с ним через его API, прокси-бэкенд добавляет аутентификацию, логирование
+    и фильтрацию, а колбэки обновляют состояние сессии, давая агенту память.'
+  rests_on:
+  - finding: f-adk-ui-little-public-guidance
+    relation: supports
+  - finding: f-adk-ui-fastapi-server-custom-ui
+    relation: supports
+  - finding: f-adk-ui-agent-engine-api-differs-from-adk-api
+    relation: supports
+  - finding: f-adk-ui-author-chose-proxy-backend
+    relation: supports
+  - finding: f-adk-ui-callbacks-update-state
+    relation: supports
+  - finding: f-adk-ui-conclusion-flexible-architecture
+    relation: supports
+  source_base_en: A practice guide in the author's voice (a developer who says he built this for his project's infrastructure).
+    The method claims rest on the author's own experiments and on Google ADK and Agent Engine, with links printed to the adk-python
+    and adk-samples repositories and to the ADK deployment, callbacks and Agent Engine pages; none was opened here. The launch
+    date of ADK is given with no source. A private engineer is mentioned as a discussion partner (role only). Code and JSON
+    responses are illustrative, not logs. The architecture comparison and the benefits of memory are opinions without measurements.
+    No ASRP study is involved.
+  source_base_ru: Практическое руководство от первого лица (разработчик, строивший это для инфраструктуры своего проекта).
+    Утверждения о методе опираются на собственные эксперименты автора и на Google ADK и Agent Engine; ссылки напечатаны на
+    репозитории adk-python и adk-samples и страницы документации по развёртыванию, колбэкам и Agent Engine, но в этом прогоне
+    не открывались. Дата запуска ADK дана без источника. Упомянут частный инженер как собеседник (только роль). Код и JSON-ответы
+    иллюстративные, не логи. Сравнение архитектур и польза памяти — мнения без измерений. Исследований ASRP нет.
+  author_en: Mykhailo Kapustin
+  series: null
+  links_internal:
+  - document: documents/google-adk-and-startup-technical-guide-ai-agents
+    relation: expands
+    note_en: The later article cites this one (its Medium version) and widens the topic to Google's agent guide.
+    evidence: documents/google-adk-and-startup-technical-guide-ai-agents/content.en.md:3
+    note_ru: Более поздняя статья ссылается на эту (её версию на Medium) и расширяет тему до руководства Google по агентам.
+  - document: documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk
+    relation: related
+    note_en: Same theme (Google ADK agent built by the same CTO); no textual link seen.
+    evidence: thematic
+    note_ru: Та же тема (агент на Google ADK, тот же CTO); текстовой ссылки не найдено.
+  links_research: []
+  links_other_hubs:
+  - target: 'product: Google Agent Development Kit (ADK)'
+    relation: mentions
+    note_en: Main subject.
+    note_ru: Основной предмет статьи.
+  - target: 'product: Vertex AI Agent Engine, Cloud Run (Google Cloud)'
+    relation: mentions
+    note_en: Deployment targets compared.
+    note_ru: Сравниваемые варианты развёртывания.
+  open_questions_en:
+  - Which ASRP product or study was the custom agent built for (the text says 'our project' only)?
+  - The text says save_to_state is connected through after_model_callback but shows no registration line, and passes a callback
+    context where memorize_list expects a tool context; check the code.
+  - Check the ADK launch date (9 April 2025) and the endpoint list against the official documentation.
+  - 'Systematic: several opinion findings carry evidence_level E1 although the standard (K21) fixes opinion at E0; the verifier
+    was told not to change levels.'
+  shielding_en: null
+  shielding_ru: null
+  origin: agent:2026-12-09:run-arcanum12th-documents-0304
+  open_questions_ru:
+  - Для какого продукта или исследования ASRP строился собственный агент (в тексте только «наш проект»)?
+  - В тексте сказано, что save_to_state подключается через after_model_callback, но строки регистрации нет, а memorize_list
+    ожидает контекст инструмента, тогда как передаётся контекст колбэка; код нужно проверить.
+  - Сверить дату запуска ADK (9 апреля 2025) и список эндпоинтов с официальной документацией.
+  - 'Системное: у нескольких находок типа opinion стоит E1, хотя стандарт (K21) требует E0; верификатору запрещено менять
+    уровни.'
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0613v
+    verified_at: '2026-12-09'
+    mechanical: pass
+    notes: '[assemble] document id d-how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step → d-how-to-integrate-google-adk-with-a-custom-interface-a-step
+      (unique, at most 60 characters after d-).'
+  as_of: '2026-12-09'

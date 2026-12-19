@@ -1,0 +1,79 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0610v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four
+  sha256: null
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine
+  sha256: null
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one
+  sha256: null
+outputs:
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-four.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine.yaml
+  sha256: null
+- path: knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-one.yaml
+  sha256: null
+counts:
+  findings_checked: 60
+  passed: 52
+  failed: 8
+  promoted_core: 27
+  sources_added: 1
+  links_removed: 0
+documents:
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four
+  findings_checked: 19
+  passed: 17
+  failed: 2
+  failed_ids:
+  - f-hm4-churchill-secrecy
+  - f-hm4-no-explanation-offered
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Two findings failed: a merge of three statements by different voices (Churchill secrecy) and an absence claim
+    no quote states. Quotes stand at their locators (RU file is the only text). Clarke''s statements became own-text/self
+    with speaker; the author''s interpretation findings point to self. One hub link (archives-record-not-validate) overstated
+    as qualifies and downgraded to same_topic. Link relations ''speakers'' set to ''mentions''. Missing RU fields written.
+    No sensitive items.'
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine
+  findings_checked: 23
+  passed: 19
+  failed: 4
+  failed_ids:
+  - f-hm9-vimana-terminology
+  - f-hm9-no-vimana-control
+  - f-hm9-psychokinetic-control
+  - f-hm9-term-discrepancy
+  promoted_core: 9
+  sources_added: 1
+  links_removed: 0
+  notes_en: 'Four findings failed: two merge statements of different voices or sources, one infers a link (psychokinetic control
+    after activation), one is a cross-article inconsistency not stated in this text. Personal-account findings now cite self;
+    the Tradition''s concept and the navigation-computer block quote are study-text with their sources (one source added).
+    Part-seven link downgraded from continues to related (line 3 names only ''previous parts''). The hub links stay same_topic.
+    Hypothesis/mechanism core findings have falsifiability, alternatives and assumptions filled. Sensitive: none; the bracelet
+    account is a personal claim about an unnamed institution, no named private persons.'
+- path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one
+  findings_checked: 18
+  passed: 16
+  failed: 2
+  failed_ids:
+  - f-hm1-second-message
+  - f-hm1-no-source-for-decoding
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Two findings failed: one adds an unstated ''leaves the details to later parts'', one is an absence claim no quote
+    states. Quotes stand at their locators. Author-interpretation evidence moved to self (own-text strict); shared_authors
+    ''n/a'' normalised; missing RU written. The pictogram-as-reply hypothesis is core with falsifiability, alternatives and
+    assumptions filled. Internal links verified (lines 89, 92, 94 name parts two, five, seven). No research links, none removed.
+    Type epistemic-stance is not in the closed list of standard 1.2 section 8 (checker will flag). No sensitive items.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

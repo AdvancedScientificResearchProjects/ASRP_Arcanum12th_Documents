@@ -1,0 +1,1569 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-statesync-pbx-defined
+  claim_en: A cloud PBX is a separate service that actually connects calls and knows which agent is logged into which queue
+    and which phone device; the product is a web platform on its own database, and the supervisor's screen reads from that
+    database.
+  claim_ru: Облачная PBX — отдельный сервис, который реально соединяет звонки и знает, какой агент в какой очереди и на каком
+    телефонном устройстве; продукт — веб-платформа на собственной базе, и экран супервайзера читает из этой базы.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:5
+    quote: 'a cloud PBX (a Private Branch Exchange, an automated telephone exchange): a separate service that actually connects
+      calls'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): production-integration — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-first-week-illusion
+  claim_en: The integration looks simple (get a token, call a couple of endpoints, handle a webhook) in the first week of
+    development; the real difficulty is elsewhere.
+  claim_ru: В первую неделю разработки интеграция кажется простой (получить токен, вызвать пару эндпоинтов, обработать вебхук);
+    настоящая сложность в другом.
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:7
+    quote: That's exactly how it looks in the first week of development.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-two-truths
+  claim_en: The PBX and the product are each convinced they know the truth, and sometimes the two versions diverge; the integration
+    problem is this divergence, not the HTTP call.
+  claim_ru: PBX и продукт оба уверены, что знают правду, и иногда эти версии расходятся; проблема интеграции — в расхождении,
+    а не в HTTP-вызове.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:9
+    quote: the PBX and the product are both equally convinced they know the truth
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong only if the article does not say this. The claim itself would be shown false by incident
+    data that the PBX and the product state never diverge in the described setup, or that every screen mismatch comes from
+    the HTTP call.
+  falsifiable_by_ru: 'Запись неверна, только если статья этого не говорит. Само утверждение опровергли бы данные об инцидентах:
+    состояния PBX и продукта в описанной схеме никогда не расходятся, либо любое расхождение на экране вызвано самим HTTP-вызовом.'
+  alternatives_en:
+  - Divergence may come from plain bugs inside one system rather than from two sources of truth.
+  alternatives_ru:
+  - Расхождение может быть вызвано обычными ошибками внутри одной системы, а не двумя источниками правды.
+  assumptions_en:
+  - The author's integration is representative of cloud-PBX call centres.
+  assumptions_ru:
+  - Интеграция автора типична для колл-центров на облачной PBX.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-statesync-symptom-screen-mismatch
+  claim_en: 'Typical symptom: an agent is already talking to a customer but the supervisor''s screen shows the call unanswered;
+    or the screen shows an agent busy who has been free for a while.'
+  claim_ru: 'Типичный симптом: агент уже говорит с клиентом, а на экране супервайзера звонок не отвечен; или экран показывает
+    занятым агента, давно свободного.'
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:9
+    quote: an agent is already talking to a customer, but on the supervisor's screen the call still looks unanswered
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-series-part-three
+  claim_en: The article is part three of the series; part one covers the basic Jambonz call flow, part two the anatomy of
+    a single call (Leg A/Leg B, timestamps, provider identifiers).
+  claim_ru: Статья — третья часть серии; часть 1 — базовый поток звонка в Jambonz, часть 2 — анатомия одного звонка (Leg A/Leg
+    B, временные метки, идентификаторы провайдера).
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: series-part-1
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:13
+    quote: covers the basic Jambonz call flow
+    relation: supports
+  - source: series-part-2
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:13
+    quote: covers the anatomy of a single call
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-direct-query-naive
+  claim_en: The most obvious first approach is to ask the PBX directly on every screen refresh, on the logic that the PBX
+    already knows everything in real time.
+  claim_ru: Самый очевидный первый подход — спрашивать PBX на каждом обновлении экрана, исходя из того, что PBX и так знает
+    всё в реальном времени.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:19
+    quote: The most obvious path is to ask the PBX directly on every screen refresh
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-direct-query-problems
+  claim_en: 'Querying the PBX on every refresh fails for three reasons: latency and blast radius (the UI becomes as slow and
+    unreliable as the PBX on its worst day), rate limits (the PBX API does not scale to many supervisors), and missing data
+    (who took a call in the product''s own terms, call history).'
+  claim_ru: 'Опрос PBX на каждом обновлении не работает по трём причинам: задержка и радиус поражения (интерфейс становится
+    таким же медленным и ненадёжным, как PBX в худший день), лимиты (API PBX не масштабируется на множество супервайзеров)
+    и отсутствие данных (кто принял звонок в терминах продукта, история).'
+  type: causal
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:21
+    quote: First — latency and blast radius
+    relation: supports
+  - source: self
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:21
+    quote: Second — rate limits
+    relation: supports
+  - source: self
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:21
+    quote: 'Third, and less obvious: the screen needs data the PBX simply doesn''t have'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Load and latency measurements showing that querying the PBX on every refresh stays fast, within its rate
+    limits, and supplies all the data the screen needs.
+  falsifiable_by_ru: Замеры нагрузки и задержек, показывающие, что запрос к PBX при каждом обновлении остаётся быстрым, укладывается
+    в лимиты и даёт все данные для экрана.
+  alternatives_en:
+  - A short-lived cache of PBX reads instead of a full local mirror.
+  alternatives_ru:
+  - Короткоживущий кэш чтений из PBX вместо полного локального зеркала.
+  assumptions_en:
+  - The PBX API has rate limits and lacks product-side data (who took the call, history); many supervisors read at once.
+  assumptions_ru:
+  - У API PBX есть лимиты и нет продуктовых данных (кто принял звонок, история); одновременно читают много супервайзеров.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-statesync-local-mirror-architecture
+  claim_en: The real architecture keeps a local mirror of agent and call state that can be read instantly, while the PBX stays
+    authoritative only for the live external state; every screen read comes from the local copy.
+  claim_ru: Реальная архитектура держит локальное зеркало состояния агентов и звонков, читаемое мгновенно, а PBX остаётся
+    авторитетной только для живого внешнего состояния; каждое чтение экрана идёт из локальной копии.
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:23
+    quote: the platform keeps its own **local mirror** of state
+    relation: supports
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:23
+    quote: while the PBX stays authoritative only for the live external state
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A measured comparison of a PBX-direct design and a local-mirror design showing the mirror is neither
+    faster nor more reliable for the screens.
+  falsifiable_by_ru: Измеренное сравнение схемы с прямыми запросами к PBX и схемы с локальным зеркалом, показывающее, что
+    зеркало не быстрее и не надёжнее для экранов.
+  alternatives_en:
+  - Reading through to the PBX with caching, or a PBX-hosted supervisor view.
+  alternatives_ru:
+  - Чтение напрямую из PBX с кэшем или экран супервайзера на стороне PBX.
+  assumptions_en:
+  - The PBX is authoritative only for live external state; the product needs its own readable copy.
+  assumptions_ru:
+  - PBX авторитетна только для живого внешнего состояния; продукту нужна собственная читаемая копия.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-statesync-three-paths
+  claim_en: 'The mirror is kept truthful by three independent paths that back each other up: direct mutations, inbound webhooks
+    and a scheduled reaper.'
+  claim_ru: 'Зеркало поддерживается в верном состоянии тремя независимыми путями, страхующими друг друга: прямыми мутациями,
+    входящими вебхуками и плановым «жнецом» (reaper).'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:27
+    quote: The answer isn't to rely on a single mechanism, but to run three independent paths at once, each one backing up
+      the others.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Incident data showing that the three paths together still leave lasting divergence, or that a single
+    path alone keeps the mirror truthful.
+  falsifiable_by_ru: 'Данные об инцидентах: три пути вместе всё равно оставляют устойчивое расхождение, либо одного пути достаточно,
+    чтобы зеркало оставалось верным.'
+  alternatives_en:
+  - A single event stream from the PBX, or polling only.
+  alternatives_ru:
+  - Единый поток событий из PBX или только опрос.
+  assumptions_en:
+  - Webhooks can be lost, and the PBX agent list is authoritative for reconciliation.
+  assumptions_ru:
+  - Вебхуки могут теряться, а список агентов PBX авторитетен для сверки.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-statesync-path-direct
+  claim_en: 'Direct mutations: when the platform itself logs an agent in or out of a queue or transfers a call, it updates
+    the local database and tells the PBX at once; this is the happy path.'
+  claim_ru: 'Прямые мутации: когда платформа сама логинит или разлогинивает агента из очереди или переводит звонок, она сразу
+    обновляет локальную базу и сообщает PBX; это счастливый путь.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:29
+    quote: when the platform itself performs an agent's queue login, logout, or a call transfer, it immediately updates both
+      the local database and tells the external PBX about it
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-path-webhooks
+  claim_en: 'Inbound webhooks: the PBX sends events about calls, agents and audit trails that heal the local database almost
+    in real time.'
+  claim_ru: 'Входящие вебхуки: PBX присылает события о звонках, агентах и аудите, которые почти в реальном времени «лечат»
+    локальную базу.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:31
+    quote: these events "heal" the local database almost in real time
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-path-reaper
+  claim_en: 'A scheduled reaper runs every fifteen minutes, walks every active login and reconciles it against the PBX''s
+    authoritative agent list: it closes logins the PBX no longer confirms and pulls in drifted state.'
+  claim_ru: 'Плановый reaper запускается каждые пятнадцать минут, обходит все активные логины и сверяет их с авторитетным
+    списком агентов PBX: закрывает логины, которых PBX больше не подтверждает, и подтягивает дрейфовавшее состояние.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:33
+    quote: a job that runs every fifteen minutes, walks every active login
+    relation: supports
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:33
+    quote: if the PBX no longer confirms some login, the reaper closes it
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-no-single-point-of-failure
+  claim_en: 'None of the three paths is a single point of failure: a missed event is caught by the reaper, and a lagging reaper
+    leaves a small, temporary difference.'
+  claim_ru: 'Ни один из трёх путей не является единой точкой отказа: пропущенное событие поймает reaper, а отстающий reaper
+    оставляет небольшое временное расхождение.'
+  type: causal
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:50
+    quote: None of these three paths is a single point of failure
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-design-rule
+  claim_en: 'The architecture reduces to one rule: read locally, converge to the truth continuously, and never let a reconciliation
+    step destroy valid live state.'
+  claim_ru: 'Архитектура сводится к одному правилу: читать локально, непрерывно сходиться к истине и никогда не давать шагу
+    сверки уничтожать валидное живое состояние.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:50
+    quote: '**read locally, converge to the truth continuously, and never let a reconciliation step destroy valid live state**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A production design that reads the PBX directly or lets reconciliation overwrite live state and still
+    shows no wrong statuses under load.
+  falsifiable_by_ru: Рабочая схема, которая читает PBX напрямую или позволяет сверке затирать живое состояние и при этом не
+    показывает неверных статусов под нагрузкой.
+  alternatives_en:
+  - Strong consistency through a single store that both sides write to.
+  alternatives_ru:
+  - Строгая согласованность через одно общее хранилище.
+  assumptions_en:
+  - The PBX owns live state and the product owns the projection for the interface.
+  assumptions_ru:
+  - PBX владеет живым состоянием, продукт владеет проекцией для интерфейса.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-statesync-race-event-before-write
+  claim_en: 'Case 1: calls entering a queue are sometimes answered faster than the platform writes the identifier it needs
+    to match the PBX event; the ''queued call is active'' event found no key, was lost, and the call looked unclaimed while
+    a human was already talking.'
+  claim_ru: 'Случай 1: звонки, попавшие в очередь, иногда отвечаются быстрее, чем платформа записывает идентификатор для сопоставления
+    события PBX; событие «звонок из очереди активен» не находило ключа, терялось, и звонок выглядел непринятым, хотя человек
+    уже говорил.'
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:54
+    quote: The PBX would send a "this queued call is already active" event before the database had the key that event could
+      be looked up by.
+    relation: supports
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:54
+    quote: the event — the one that assigns the call to the agent who answered — was simply lost
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-race-diagnosis
+  claim_en: 'The diagnosis: a third system, a media gateway that carries the conversation and eventually produces the correlation
+    key, races against the PBX event; nothing guarantees arrival order, so ''just write faster'' does not fix it.'
+  claim_ru: 'Диагноз: третья система — медиашлюз, который несёт разговор и в итоге порождает ключ корреляции, — состязается
+    с событием PBX; порядок прибытия не гарантирован, поэтому «писать быстрее» не помогает.'
+  type: causal
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:56
+    quote: This is a classic race between two independent sources
+    relation: supports
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:56
+    quote: '"Just write faster" doesn''t fix this race'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Logs showing the lost events had another cause (a missing handler, a dropped webhook), or that writing
+    the key earlier removes all of them.
+  falsifiable_by_ru: Логи, показывающие другую причину потерянных событий (нет обработчика, потерян вебхук), либо что более
+    ранняя запись ключа устраняет их все.
+  alternatives_en:
+  - Slow database writes, dropped webhooks or a handler bug.
+  alternatives_ru:
+  - Медленная запись в базу, потеря вебхуков или ошибка обработчика.
+  assumptions_en:
+  - The media gateway and the PBX emit independent events with no guaranteed order.
+  assumptions_ru:
+  - Медиашлюз и PBX шлют независимые события без гарантированного порядка.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-statesync-race-fix-buffer-replay
+  claim_en: 'The fix: an unmatched PBX event is buffered in Redis under the call identifier for about an hour and replayed
+    per event once the correlation key appears; unmatched events are re-queued with an extended shelf life, so correlation
+    no longer depends on arrival order.'
+  claim_ru: 'Исправление: несопоставленное событие PBX буферизуется в Redis по идентификатору звонка примерно на час и воспроизводится
+    по событию, когда появляется ключ корреляции; несопоставленные возвращаются в очередь с продлённым сроком, так что корреляция
+    больше не зависит от порядка прибытия.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:71
+    quote: it's **buffered in Redis** under the call's identifier for about an hour
+    relation: supports
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:71
+    quote: correlation stops depending on arrival order at all
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Production logs after the buffer-and-replay change still showing events lost or unmatched because of
+    arrival order.
+  falsifiable_by_ru: Продакшен-логи после внедрения буфера и повторного проигрывания, где события всё равно теряются или не
+    сопоставляются из-за порядка прихода.
+  alternatives_en:
+  - Retry polling of the database, or ordering through one queue, or an idempotent upsert on arrival.
+  alternatives_ru:
+  - Повторные опросы базы, упорядочивание через одну очередь или идемпотентный upsert при приходе.
+  assumptions_en:
+  - A Redis buffer of about an hour is long enough and replay per event is safe to repeat.
+  assumptions_ru:
+  - Redis-буфера на около часа достаточно, а повторная обработка каждого события безопасна.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-statesync-drift-reverse
+  claim_en: 'Case 2: drift also runs the other way: a device re-registers, the PBX considers the agent logged into the queue,
+    and the local database has no login record because an event was lost, a restart occurred or someone changed state manually
+    on the PBX.'
+  claim_ru: 'Случай 2: дрейф идёт и в обратную сторону: устройство перерегистрировалось, PBX считает агента залогиненным в
+    очередь, а в локальной базе записи о логине нет — потерялось событие, был рестарт или состояние изменили вручную в PBX.'
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:75
+    quote: the PBX already considers them logged into the queue, and the platform's local database has **no login record at
+      all**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-db-not-strictly-downstream
+  claim_en: Treating the database as strictly downstream, containing only what the platform wrote, was a mistake from the
+    start; if the PBX is authoritative for live state, the platform must be willing to learn about state it did not create.
+  claim_ru: Считать базу строго вторичной, содержащей только записанное платформой, было ошибкой с самого начала; если PBX
+    авторитетна для живого состояния, платформа должна уметь узнавать о состоянии, которое сама не создавала.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:77
+    quote: treating the database as strictly downstream
+    relation: supports
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:77
+    quote: the platform has to be willing to learn about state it didn't create itself
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong only if the text does not say this; the author's retrospective would be contradicted
+    by evidence that the database never needed to learn state it did not write.
+  falsifiable_by_ru: Запись неверна, только если текст этого не говорит; ретроспективу автора опровергло бы то, что базе никогда
+    не требовалось узнавать состояние, которое она не создавала.
+  alternatives_en:
+  - Keep the database strictly downstream and fix lost events at their source.
+  alternatives_ru:
+  - Оставить базу строго вторичной и чинить потерю событий у источника.
+  assumptions_en:
+  - The PBX state can change without the platform acting (restart, manual change, lost event).
+  assumptions_ru:
+  - Состояние PBX может меняться без действий платформы (перезапуск, ручное изменение, потерянное событие).
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: 'Type changed from opinion to personal-account: it is the author''s retrospective of his own project (an opinion
+      must stay E0, the finding is E1).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-statesync-fix-create-missing-login
+  claim_en: 'The fix: on a device-registration event the platform checks the PBX''s authoritative agent list and, if the PBX
+    considers the agent logged in while no local record exists, creates the missing login record itself.'
+  claim_ru: 'Исправление: по событию регистрации устройства платформа сверяется с авторитетным списком агентов PBX и, если
+    PBX считает агента залогиненным, а локальной записи нет, сама создаёт недостающую запись о логине.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:79
+    quote: the platform **creates the missing login record itself**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-rule-no-logout-on-call
+  claim_en: An agent who looks unavailable by a transient signal but is on a call at that moment is never automatically logged
+    out; real state is determined by the active call, not a naive presence check.
+  claim_ru: Агент, который выглядит недоступным по кратковременному сигналу, но в этот момент на звонке, никогда не разлогинивается
+    автоматически; реальное состояние определяется активным звонком, а не наивной проверкой присутствия.
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:79
+    quote: is never automatically logged out
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-claim-two-steps-false-positive
+  claim_en: 'Case 3: taking a call from the queue is two steps (mark it claimed in the database, then ask the PBX to transfer
+    the live call); if the transfer failed after the first step committed, the platform kept showing the call as claimed by
+    an agent who was never connected.'
+  claim_ru: 'Случай 3: взятие звонка из очереди — два шага (пометить как принятый в базе, затем попросить PBX перевести живой
+    звонок); если перевод провалился после коммита первого шага, платформа продолжала показывать звонок принятым агентом,
+    которого не соединили.'
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:85
+    quote: If the second step failed — the transfer returned an error, or the routing data was missing — the first step had
+      already committed.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-fix-rollback-and-lock
+  claim_en: 'The fix: treat the PBX transfer as the point of no return and roll back the local claim if it errors, throws
+    or lacks routing data, reporting the error; the whole claiming process is also serialised under a distributed lock so
+    two agents cannot claim the same call.'
+  claim_ru: 'Исправление: считать перевод через PBX точкой невозврата и откатывать локальный захват при ошибке, исключении
+    или отсутствии данных маршрутизации, сообщая об ошибке; весь процесс захвата сериализован распределённой блокировкой,
+    чтобы два агента не взяли один звонок.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:87
+    quote: the platform **rolls back its own local claim** and clearly reports the error
+    relation: supports
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:87
+    quote: serialized under a distributed lock
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-lesson-local-vs-remote
+  claim_en: 'Lesson: a local mutation and a remote side effect cannot be treated as if they always succeed together.'
+  claim_ru: 'Урок: локальную мутацию и удалённый побочный эффект нельзя считать всегда успешными вместе.'
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:87
+    quote: a local mutation and a remote side effect can't be treated as if they always succeed together
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-ring-all-goal
+  claim_en: 'The ambitious task is proactive routing: ring every agent currently active in the queue at once, give the call
+    to whoever answers first, and guarantee exactly one winner even if two answer within milliseconds.'
+  claim_ru: 'Более амбициозная задача — проактивная маршрутизация: звонить одновременно всем активным в очереди агентам, отдавать
+    звонок ответившему первым и гарантировать ровно одного победителя, даже если двое ответили с разницей в миллисекунды.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:91
+    quote: '**ring every agent who''s currently active in the queue at the same time**'
+    relation: supports
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:91
+    quote: you have to guarantee exactly one winner
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-ring-all-mechanism
+  claim_en: 'The mechanism uses a single dial verb on the telephony engine with an array of targets, a confirmation hook per
+    target and a Redis distributed lock at the moment of claiming: the first to answer takes the lock; a later answer finds
+    the call taken and its leg is hung up.'
+  claim_ru: 'Механизм использует один глагол dial телефонного движка с массивом целей, подтверждающий хук на каждую цель и
+    распределённую блокировку в Redis в момент захвата: первый ответивший берёт блокировку; поздний ответ видит, что звонок
+    занят, и его плечо сбрасывается.'
+  type: mechanism
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:93
+    quote: relies on a single `dial` verb on the telephony engine with an array of targets
+    relation: supports
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:93
+    quote: a distributed lock in Redis that serializes the moment of claiming
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A load test with near-simultaneous answers showing two winners or a stranded caller under the described
+    single-dial plus Redis-lock design.
+  falsifiable_by_ru: Нагрузочный тест с почти одновременными ответами, показывающий двух победителей или оставшегося без ответа
+    звонящего при описанной схеме с одним dial и блокировкой Redis.
+  alternatives_en:
+  - The earlier conference bridge with a keypress, or a one-by-one queue dispatch.
+  alternatives_ru:
+  - Прежний вариант с конференц-мостом и нажатием клавиши или поочерёдная раздача из очереди.
+  assumptions_en:
+  - The Redis lock is atomic and available, and a confirmation hook fires for each target.
+  assumptions_ru:
+  - Блокировка Redis атомарна и доступна, а для каждой цели срабатывает хук подтверждения.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-statesync-ring-all-fallback-flags
+  claim_en: If nobody answers in time, a fallback route fires, guarded by an idempotent Redis key so a duplicated webhook
+    cannot send the caller down two routes; a two-level feature flag (organisation and phone number) is rechecked at call
+    entry, claim confirmation and fallback.
+  claim_ru: Если никто не ответил вовремя, срабатывает запасной маршрут, защищённый идемпотентным ключом в Redis, чтобы дублированный
+    вебхук не отправил звонящего по двум маршрутам; двухуровневый флаг функции (организация и номер телефона) перепроверяется
+    при входе звонка, подтверждении захвата и в запасном маршруте.
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:93
+    quote: guarded by an idempotent key in Redis
+    relation: supports
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:93
+    quote: 'rechecked at three independent points: on call entry, on claim confirmation, and on fallback'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-first-version-built-merged
+  claim_en: The first version used a conference bridge and an explicit 'press 1 to accept'; it was fully built (confirmation
+    routes, an events table, a database migration, a design document of a couple of thousand lines) and merged into the main
+    branch.
+  claim_ru: Первая версия использовала конференц-мост и явное «нажмите 1, чтобы принять»; она была полностью построена (маршруты
+    подтверждения, таблица событий, миграция БД, проектный документ на пару тысяч строк) и влита в основную ветку.
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:118
+    quote: a conference bridge and an explicit "press 1 to accept"
+    relation: supports
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:118
+    quote: a hefty design document running a couple thousand lines — and all of it was merged into the main branch
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-fully-reverted
+  claim_en: The entire merge was then fully reverted in one revert; this was not a technical dead end, because the same need
+    was already being met by an external-PBX integration built in parallel, so the team shipped on the PBX and set the in-house
+    queue aside.
+  claim_ru: 'Затем весь мерж был полностью откачен одним ревертом; это не был технический тупик: ту же потребность уже закрывала
+    интеграция с внешней PBX, строившаяся параллельно, поэтому команда выпустила решение на PBX и отложила собственную очередь.'
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:120
+    quote: the entire merge was **fully reverted**
+    relation: supports
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:120
+    quote: this wasn't a technical dead end
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong only if the text does not say this; it is the author's account of his own project
+    history and names no repository or merge to check.
+  falsifiable_by_ru: Запись неверна, только если текст этого не говорит; это рассказ автора о собственном проекте, репозиторий
+    и мерж не названы, проверить нечего.
+  alternatives_en:
+  - The revert had other, unstated reasons (cost, schedule, ownership).
+  alternatives_ru:
+  - У отката были другие, не названные причины (стоимость, сроки, владение).
+  assumptions_en:
+  - The author's account of the history is accurate.
+  assumptions_ru:
+  - Рассказ автора об истории проекта точен.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-statesync-rebuilt-simpler
+  claim_en: Later the queue was rebuilt from scratch without a conference bridge and without a keypad step (confirmation on
+    the mere fact of an answer), because 'press 1' added friction on the fast path; the data model stayed modest, reusing
+    an existing configuration table without a new column.
+  claim_ru: 'Позже очередь перестроили с нуля без конференц-моста и без шага с клавиатурой (подтверждение по самому факту
+    ответа), потому что «нажмите 1» добавляло трение на быстром пути; модель данных осталась скромной: использовали существующую
+    таблицу конфигурации без новых колонок.'
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:122
+    quote: no conference bridge, and, more importantly, no keypad step
+    relation: supports
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:122
+    quote: without adding a single new column to it
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-answer-supervision-caveat
+  claim_en: Without a keypress the system must infer 'a human answered' from the carrier's answered signal, and some routes
+    signal 'answered' before a person has physically picked up; so removing 'press 1' makes answer supervision hard.
+  claim_ru: Без нажатия клавиши система вынуждена выводить «человек ответил» из сигнала оператора связи об ответе, а некоторые
+    маршруты сигнализируют «ответ» до того, как человек физически снял трубку; поэтому отказ от «нажмите 1» усложняет контроль
+    ответа (answer supervision).
+  type: observation
+  polarity: negative
+  scope_en: The article's own caveat on its rebuilt design; no measured rate of false answers.
+  scope_ru: Собственная оговорка статьи о перестроенной схеме; измеренной доли ложных ответов нет.
+  tier: core
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: production-integration
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:124
+    quote: some routes signal "answered" before a person has actually physically picked up the receiver
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Carrier call-detail records showing that the 'answered' signal always coincides with a person picking
+    up on the described routes.
+  falsifiable_by_ru: Детализация звонков оператора, показывающая, что сигнал «answered» всегда совпадает с тем, что человек
+    снял трубку, на описанных маршрутах.
+  alternatives_en:
+  - Early media, voicemail or auto-answer may produce the signal; speech detection could supervise instead.
+  alternatives_ru:
+  - Сигнал может давать ранняя медиа, голосовая почта или автоответ; контролировать можно детекцией речи.
+  assumptions_en:
+  - The author's carrier routes behave as he describes.
+  assumptions_ru:
+  - Маршруты операторов автора ведут себя так, как он описывает.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-statesync-takeaway-convergence
+  claim_en: The complexity of a telephony integration is almost never in the HTTP call but in the PBX, media gateway, backend
+    and interface each holding their own opinion about call state, which must converge after every delay, duplicate, race
+    and even a full revert.
+  claim_ru: Сложность телефонной интеграции почти никогда не в HTTP-вызове, а в том, что PBX, медиашлюз, бэкенд и интерфейс
+    одновременно имеют своё мнение о состоянии звонка, и оно должно сходиться после каждой задержки, дубликата, гонки и даже
+    полного реверта.
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:128
+    quote: the complexity of a telephony integration is almost never in the HTTP call itself
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-statesync-takeaway-rules
+  claim_en: 'Closing rules: do not design an API integration, design a convergence system around an external source of facts;
+    if the first architecture works but adds friction, be ready to revert it entirely rather than defend a wrong decision.'
+  claim_ru: 'Заключительные правила: не проектируйте API-интеграцию — проектируйте систему сходимости вокруг внешнего источника
+    фактов; если первая архитектура работает, но добавляет трение, будьте готовы откатить её целиком, а не защищать уже неверное
+    решение.'
+  type: method
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:132
+    quote: Design a convergence system around an external source of facts.
+    relation: supports
+  - source: self
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:134
+    quote: be ready to revert it entirely, rather than defending a decision that's already wrong.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None — a normative maxim; the record is wrong only if the text does not say it.
+  falsifiable_by_ru: Нет — нормативная максима; запись неверна, только если текст этого не говорит.
+  alternatives_en:
+  - An API-first integration with strong contract tests may suffice for simple PBXs.
+  alternatives_ru:
+  - Для простых PBX может хватить API-интеграции с сильными контрактными тестами.
+  assumptions_en:
+  - The integration depends on an external system that owns live state.
+  assumptions_ru:
+  - Интеграция зависит от внешней системы, владеющей живым состоянием.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-statesync-takeaway-boundaries
+  claim_en: A call becomes a manageable object if the architecture separates who owns live state from who owns the interface
+    projection, handles out-of-order events, heals in both directions and is willing to revert; mixing the boundaries sooner
+    or later shows wrong statuses, at higher cost under heavier load.
+  claim_ru: Звонок становится управляемым объектом, если архитектура разделяет владельца живого состояния и владельца проекции
+    для интерфейса, обрабатывает события не по порядку, лечит в обе стороны и не боится реверта; смешение границ рано или
+    поздно покажет неверные статусы, тем дороже, чем выше нагрузка.
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/content.en.md:137
+    quote: Mix up those boundaries, and the product will sooner or later start showing the wrong statuses
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []

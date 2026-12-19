@@ -1,0 +1,16 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0508
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped
+  sha256: null
+outputs:
+- path: knowledge/findings/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped.yaml
+  sha256: null
+counts:
+  findings: 38
+notes: Writer run; the model is not recorded in `origin`.

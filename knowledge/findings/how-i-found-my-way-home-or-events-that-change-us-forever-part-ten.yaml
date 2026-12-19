@@ -1,0 +1,712 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-hm10-silicon-life-theories
+  claim_en: The author says there are many theories proving that biological life can exist not only on carbon and hydrogen
+    as on Earth but also on silicon-hydrogen; no theory is named.
+  claim_ru: Автор говорит, что существует много теорий, доказывающих, что биологическая жизнь возможна не только на углероде
+    и водороде, как на Земле, но и на кремнии и водороде; ни одна теория не названа.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: hm10-literature-implicit
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:5
+    quote: There are many theories proving that biological life can exist not only based on carbon and hydrogen
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10-volcani-1969
+  claim_en: The author says that as early as 1969 the microbiologist B. E. Volcani of the Scripps Institution of Oceanography
+    revealed the crucial role of silicon in the foundation of carbon-based life.
+  claim_ru: Автор говорит, что ещё в 1969 году микробиолог Б. Э. Волкани из Океанографического института Скриппса выявил решающую
+    роль кремния в основе углеродной жизни.
+  type: observation
+  polarity: positive
+  scope_en: No paper title is given for the 1969 result.
+  scope_ru: Название работы 1969 года не дано.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: volcani-silicon-biology
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:5
+    quote: As early as
+    relation: supports
+  - source: volcani-silicon-biology
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:5
+    quote: a renowned microbiologist from the
+    relation: supports
+  - source: volcani-silicon-biology
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:5
+    quote: revealed the crucial role of
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): volcani-silicon-biology — partly, see f-chk-volcani-silicon-biology-1.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10-volcani-bio
+  claim_en: The caption describes Volcani as an Israeli microbiologist (1915-1999) who discovered life in the Dead Sea and
+    first conducted research on biological silicon at Scripps, University of California, San Diego.
+  claim_ru: Подпись описывает Волкани как израильского микробиолога (1915-1999), открывшего жизнь в Мёртвом море и первым
+    начавшего исследования биологического кремния в Скриппсе, Калифорнийский университет в Сан-Диего.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: volcani-silicon-biology
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:9
+    quote: was an Israeli microbiologist who discovered life in the Dead Sea
+    relation: supports
+  - source: volcani-silicon-biology
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:9
+    quote: first conducted research on biological silicon
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): volcani-silicon-biology — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10-silicon-in-human-cells
+  claim_en: The author says the work of the scientist and colleagues showed that silicon is crucial in various earthly life
+    forms and in human cell structures, for instance for binding cartilage and the mineral part of bones.
+  claim_ru: 'Автор говорит, что работа учёного и коллег показала: кремний важен для разных земных форм жизни и клеточных структур
+    человека, например для связывания хряща и минеральной части костей.'
+  type: observation
+  polarity: positive
+  scope_en: The colleagues' names are garbled in the text ('Scripps' appears as a person's name).
+  scope_ru: Имена коллег в тексте искажены («Скриппс» стоит как имя человека.)
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: volcani-silicon-biology
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:11
+    quote: is crucial in various earthly life forms, as well as
+    relation: supports
+  - source: volcani-silicon-biology
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:11
+    quote: for instance, for binding
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): volcani-silicon-biology — partly, see f-chk-volcani-silicon-biology-3.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10-arecibo-reply-caption
+  claim_en: A caption says a reply to the Arecibo message appeared on 19 August 2001 in a cornfield near the Chilbolton radio
+    telescope in the United Kingdom.
+  claim_ru: Подпись говорит, что ответ на послание Аресибо появился 19 августа 2001 года на кукурузном поле возле радиотелескопа
+    Чилболтон в Великобритании.
+  type: observation
+  polarity: positive
+  scope_en: The article treats it as a reply from another civilisation; the caption does not say who made the formation.
+  scope_ru: Статья считает это ответом другой цивилизации; подпись не говорит, кто сделал формацию.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: chilbolton-2001-formation
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:15
+    quote: Reply to the message Arecibo that appeared on August 19, 2001 in a cornfield near the Chilbolton radio telescope
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10-reply-same-molecule
+  claim_en: The author says that, according to the first article of the series, the response message from another highly developed
+    civilisation stated that the molecular structure was identical to the human one, only the DNA spiral itself was different.
+  claim_ru: Автор говорит, что, согласно первой статье серии, в ответном послании другой высокоразвитой цивилизации сказано,
+    что молекулярная структура идентична человеческой, отличается лишь сама спираль ДНК.
+  type: observation
+  polarity: positive
+  scope_en: Retold from part one; the decoding of the formation is not shown here.
+  scope_ru: Пересказ из первой части; расшифровка формации здесь не показана.
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: hm10-series-part-one
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:17
+    quote: was identical to the human one, only the
+    relation: supports
+  - source: hm10-series-part-one
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:17
+    quote: highly developed civilization
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): hm10-series-part-one — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10-mars-race
+  claim_en: 'The author says a serious race for colonising Mars has ignited: the USA, China, Russia, the EU and the Emirates
+    have sent probes, and the USA, China and Russia are preparing piloted expeditions.'
+  claim_ru: 'Автор говорит, что разгорелась серьёзная гонка за колонизацию Марса: США, Китай, Россия, ЕС и Эмираты отправили
+    зонды, а США, Китай и Россия готовят пилотируемые экспедиции.'
+  type: observation
+  polarity: positive
+  scope_en: Written about 2021; no source cited.
+  scope_ru: Написано около 2021 года; источник не указан.
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:23
+    quote: has ignited between countries
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:23
+    quote: have sent their probes to
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10-mars-not-chance
+  claim_en: The author says the race for Mars 'is not happening by chance', that many wrongly assume Mars has always been
+    uninhabited with no life or civilisation, and that watching a 1968 film will bring the reader's perception to adequacy;
+    he does not say what he believes happened on Mars.
+  claim_ru: Автор говорит, что гонка за Марс «не случайна», что многие по невежеству считают Марс всегда необитаемым, без
+    жизни и цивилизации, и что просмотр фильма 1968 года приведёт восприятие читателя в адекватность; что именно, по его мнению,
+    было на Марсе, он не говорит.
+  type: opinion
+  polarity: positive
+  scope_en: 'Implied, not stated: the link from silicon life to a Martian civilisation is left to the reader.'
+  scope_ru: 'Подразумевается, но не сказано: связь от кремниевой жизни к марсианской цивилизации оставлена читателю.'
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:29
+    quote: All this is not happening by chance, many are still in absolute ignorance
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:29
+    quote: there has never been any life or civilization there
+    relation: qualifies
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:29
+    quote: it is essential to carefully watch the film
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None — normative statement of the author's opinion; the record would be wrong only if the article does
+    not say this.
+  falsifiable_by_ru: Нет — нормативное мнение автора; запись была бы неверной, только если в статье этого не сказано.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10-film-mars-1968
+  claim_en: The author names the 1968 film 'Mars' by Pavel Klushantsev (Leningrad Studio of Popular Science and Educational
+    Films) as the film to watch, and describes it as seven segments based on 1960s scientific data about conditions on Mars,
+    possible life and vegetation, 'canals' and 'seas', plus the director's fantasies about colonisation.
+  claim_ru: Автор называет фильм «Марс» (1968) Павла Клушанцева (Ленинградская студия научно-популярных фильмов) тем, что
+    нужно смотреть, и описывает его как семь частей на основе научных данных 1960-х об условиях на Марсе, возможной жизни
+    и растительности, «каналах» и «морях», плюс фантазии режиссёра о колонизации.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: klushantsev-mars-1968
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:35
+    quote: It consists of seven segments that, based on
+    relation: supports
+  - source: klushantsev-mars-1968
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:35
+    quote: and the director's fantasies on the subject of colonizing
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): klushantsev-mars-1968 — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10-film-hybrid-genre
+  claim_en: The text itself says the film was made at the intersection of science-popular cinema and science fiction art,
+    and the caption calls its director the founder of that genre; so the film is a mix of 1960s data and fiction, not an evidence
+    document.
+  claim_ru: Сам текст говорит, что фильм создан на стыке научно-популярного кино и научной фантастики, а подпись называет
+    режиссёра основателем этого жанра; значит, фильм — смесь данных 1960-х и вымысла, а не документ-доказательство.
+  type: observation
+  polarity: negative
+  scope_en: Self-limiting detail of the source the author asks the reader to rely on.
+  scope_ru: Самоограничивающая деталь источника, на который автор просит опереться.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: klushantsev-mars-1968
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:35
+    quote: was created at the intersection of
+    relation: supports
+  - source: klushantsev-mars-1968
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:27
+    quote: Considered the founder of this genre in world cinema
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Not stated by the quotes: the conclusion ''the film is a mix of 1960s data and fiction, not an evidence document''
+      is an inference of the writer; the ''founder of that genre'' caption refers to the director''s genre and is merged with
+      a text statement. | Source check 2026-12-11 (run-arcanum12th-documents-1101): klushantsev-mars-1968 — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10-soviet-cinema-specific
+  claim_en: The author says that, speaking of art rather than science, Soviet cinema was quite specific and that he often
+    recalls phrases from its 'masterpieces'.
+  claim_ru: Автор говорит, что, если говорить об искусстве, а не науке, советское кино было довольно специфичным и что он
+    часто вспоминает фразы из его «шедевров».
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:41
+    quote: it should be noted that it was quite specific
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:41
+    quote: Very often throughout my life, I recall some phrases
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10-carnival-night-quote
+  claim_en: The author recalls the line 'Is there life on Mars, is there no life on Mars, science doesn't know this' from
+    the 1956 comedy 'Carnival Night' (director E. Ryazanov, spoken by an actor) and finds it amusing; he cites it for humour,
+    not as evidence.
+  claim_ru: Автор вспоминает реплику «Есть ли жизнь на Марсе, нет ли жизни на Марсе, науке это неизвестно» из комедии 1956
+    года «Карнавальная ночь» (режиссёр Э. Рязанов, произносит актёр) и находит её забавной; он приводит её ради юмора, а не
+    как доказательство.
+  type: personal-account
+  polarity: negative
+  scope_en: The quote says science does not know whether there is life on Mars; the author uses it as a joke.
+  scope_ru: Реплика говорит, что наука не знает, есть ли жизнь на Марсе; автор использует её как шутку.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: carnival-night-1956
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:41
+    quote: Is there life on Mars, is there no life on Mars, science doesn't know this
+    relation: supports
+  - source: carnival-night-1956
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:45
+    quote: from the 1956 Soviet comedic musical film directed by Eldar Ryazanov
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-hm10-to-be-continued
+  claim_en: The article ends with 'To be continued...' and lists nine earlier parts, while its metadata description calls
+    it the final events of the story; the series continues in a 'part ten part II'.
+  claim_ru: Статья заканчивается «To be continued...» и перечисляет девять предыдущих частей, тогда как описание в метаданных
+    называет её завершающими событиями; серия продолжается в «части десятой, части II».
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:67
+    quote: To be continued...
+    relation: supports
+  - source: self
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:63
+    quote: Background (Part Nine)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Merged and not stated by the quotes: the claim adds the metadata description and the existence of ''part ten part
+      II'', neither of which stands at the quoted lines.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503
+- id: f-chk-volcani-silicon-biology-1
+  claim_en: 'Source check of f-hm10-volcani-1969: what the article attributes to ''volcani-silicon-biology'' is only partly
+    supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm10-volcani-1969: то, что статья приписывает «volcani-silicon-biology», лишь частично
+    подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Research of B. E. Volcani and colleagues at Scripps on silicon in biology (1969 and later; no paper cited).
+    One attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were
+    re-found by a second agent.'
+  scope_ru: 'Источник: Research of B. E. Volcani and colleagues at Scripps on silicon in biology (1969 and later; no paper
+    cited). Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты
+    заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: volcani-silicon-biology
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:5
+    quote: As early as
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-18, volcani-silicon-biology #1), verdict partly. Difference: Scope: the candidate 1969 work is about
+      one diatom species needing silicon for DNA synthesis, not about silicon underlying carbon-based life in general. Only
+      title read, so this is limited evidence. Verifier: pass — PubMed record reopened; title quote verbatim; diatom-only
+      scope; partly right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"A silicon requirement for deoxyribonucleic acid synthesis in the diatom Cylindrotheca fusiformis" —
+      PubMed 5404077, title of Darley and Volcani, Exp Cell Res 1969'
+    result: partly
+    difference: [scope, population]
+- id: f-chk-volcani-silicon-biology-3
+  claim_en: 'Source check of f-hm10-silicon-in-human-cells: what the article attributes to ''volcani-silicon-biology'' is
+    only partly supported as read (abstract or summary reached, not the full text, 2026-12-11).'
+  claim_ru: 'Проверка источника для f-hm10-silicon-in-human-cells: то, что статья приписывает «volcani-silicon-biology», лишь
+    частично подтверждается источником (прочитано 2026-12-11: прочитаны аннотация или резюме, не полный текст).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Research of B. E. Volcani and colleagues at Scripps on silicon in biology (1969 and later; no paper cited).
+    One attribution of the article, checked against the source text reached through a summarising fetch tool; quotes were
+    re-found by a second agent.'
+  scope_ru: 'Источник: Research of B. E. Volcani and colleagues at Scripps on silicon in biology (1969 and later; no paper
+    cited). Одна атрибуция статьи, сверенная с текстом источника, полученным через инструмент загрузки с пересказом; цитаты
+    заново найдены вторым агентом.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: volcani-silicon-biology
+    locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:11
+    quote: is crucial in various earthly life forms, as well as
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:run-arcanum12th-documents-1102
+    verified_at: '2026-12-11'
+    notes: 'Reader (src-18, volcani-silicon-biology #3), verdict partly. Difference: Abstract-only. Related work exists (Carlisle
+      1970 on bone calcification, 1972 on chicks) but the papers list Carlisle alone as author, not Volcani; the abstract
+      speaks of localization ''associated with calcium in an early stage'', not of ''crucial'' or of cartilage binding; ''Charles
+      Mechar'' is not identified; ''Scripps'' is listed as a person. Verifier: pass — Carlisle Science 1970 abstract quote
+      verbatim; Carlisle sole author; partly right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-arcanum12th-documents-1101
+  check:
+    external_value: '"Silicon, a relatively unknown trace element in nutritional research, has been uniquely localized in
+      active calcification sites in young bone." — Carlisle EM, Science 167(3916):279-280, 1970, PubMed abstract 5410261'
+    result: partly
+    difference: [strength, scope, wrong-work]

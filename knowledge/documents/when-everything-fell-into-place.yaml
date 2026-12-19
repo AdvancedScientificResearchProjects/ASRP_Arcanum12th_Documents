@@ -1,0 +1,120 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-when-everything-fell-into-place
+  path: documents/when-everything-fell-into-place
+  title_en: When everything fell into place
+  title_ru: Когда всё встало на свои места
+  genre: memoir
+  topic: memoir-and-reflections
+  author_en: null
+  series: null
+  thesis_en: In the author's account, reading a Russian translation of Castaneda's "The Art of Dreaming" in one night shifted
+    his Assemblage Point through a "Spell", turned his life into a search for "Power", led him to form his first Magic group
+    at Baikonur and to a visit to the UCLA anthropology department; it is told as personal experience with no data.
+  thesis_ru: По рассказу автора, чтение русского перевода «Искусства сновидения» Кастанеды за одну ночь сместило его Точку
+    Сборки через «Заклинание», превратило жизнь в поиск «Силы», привело к созданию первой Магической группы в Байконуре и
+    к поездке на факультет антропологии UCLA; это личный опыт без данных.
+  rests_on:
+  - finding: f-fellin-translation-key-spell-active
+    relation: supports
+  - finding: f-fellin-spell-moved-assemblage-point
+    relation: supports
+  - finding: f-fellin-read-book-all-night
+    relation: supports
+  - finding: f-fellin-realised-what-sought
+    relation: supports
+  - finding: f-fellin-egregore-of-mages-contact
+    relation: supports
+  - finding: f-fellin-first-group-formed
+    relation: supports
+  - finding: f-fellin-power-tasted-life-search
+    relation: supports
+  - finding: f-fellin-threads-from-hands-felt
+    relation: supports
+  - finding: f-fellin-seeing-subtle-bodies
+    relation: supports
+  - finding: f-fellin-ucla-pilgrimage
+    relation: supports
+  source_base_en: First-person memoir. The main weight is the author's own experience (no dates, witnesses or data), plus
+    the Castaneda tradition and book named without page references, two of the author's own Medium articles linked for the
+    terms Spell and Assemblage Point (not defined in the text), a Wikipedia note on the book and on the pavilion, embedded
+    videos, and one block quote with no named book. Claims of energy sight, a Spell kept active by a translation, an egregore
+    and Sylphs rest on experience only; the article itself notes that Castaneda's claim of reality is doubted by readers and
+    science.
+  source_base_ru: Мемуар от первого лица. Основная опора — собственный опыт автора (без дат, свидетелей и данных), а также
+    традиция и книги Кастанеды без ссылок на страницы, две собственные статьи автора на Medium по терминам Заклинание и Точка
+    Сборки (в тексте не определены), заметки Википедии о книге и беседке, встроенные видео и одна блок-цитата без названия
+    книги. Утверждения о видении энергий, Заклинании, сохранённом переводом, эгрегоре и Сильфах держатся только на опыте;
+    сама статья отмечает, что реальность описанного Кастанедой ставится под сомнение читателями и наукой.
+  shielding_en: The article says the correct translation, made privately by a high-caste Magician, kept the Spell active and
+    that the right shift of the Assemblage Point is what makes the knowledge understandable, so outsiders who read it without
+    that shift would not see it.
+  shielding_ru: Статья говорит, что правильный перевод, сделанный в частном порядке Магом высокой касты, сохранил Заклинание
+    активным и что нужный сдвиг Точки Сборки делает знание понятным, поэтому те, кто читает без такого сдвига, его не увидят.
+  links_internal:
+  - document: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m
+    relation: related
+    note_en: The link at line 19 is to a Medium article on the Assemblage Point whose slug names a fragment of the course
+      "The Art of Dreaming, First Gate"; it may be the same text as this corner document (not confirmed), so the link is only
+      related.
+    note_ru: Ссылка в строке 19 ведёт на статью Medium о Точке Сборки, адрес которой называет фрагмент курса «Искусство сновидений,
+      Первые врата»; возможно, это тот же текст, что документ этого уголка (не подтверждено), поэтому связь только related.
+    evidence: content.ru.md:19
+  - document: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic
+    relation: related
+    note_en: That article links this one by title (its line 107); same author voice and story.
+    note_ru: Та статья ссылается на эту по названию (её строка 107); тот же автор и сюжет.
+    evidence: thematic
+  - document: documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens
+    relation: related
+    note_en: Both use the idea of a "Spell"; whether it is the Medium article linked here is not known.
+    note_ru: В обеих используется понятие «Заклинание»; совпадает ли оно со ссылкой на Medium, неизвестно.
+    evidence: thematic
+  - document: documents/the-path-to-the-spirit-or-the-warrior-s-way
+    relation: related
+    note_en: 'Same author theme: the warrior''s path of knowledge after Castaneda.'
+    note_ru: 'Та же тема автора: путь воина к знанию по Кастанеде.'
+    evidence: thematic
+  - document: documents/market-of-magical-forms-objects-and-technologies
+    relation: related
+    note_en: Links the same Medium article "Spell" (its line 253).
+    note_ru: Ссылается на ту же статью Medium «Заклинание» (его строка 253).
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'media: Medium article "Assemblage Point" by Lord Denis Banchenko'
+    relation: cites
+    note_en: Line 19.
+    note_ru: Строка 19.
+  - target: 'media: Medium article "Spell" by Lord Denis Banchenko'
+    relation: cites
+    note_en: Line 21.
+    note_ru: Строка 21.
+  - target: 'video: Касты. Часть X (interview on Elementals of Air)'
+    relation: cites
+    note_en: Embedded below the Sylphs passage.
+    note_ru: Встроено под рассказом о Сильфах.
+  - target: 'book: The Art of Dreaming (Castaneda)'
+    relation: mentions
+    note_en: The book the story turns on.
+    note_ru: Книга, вокруг которой строится рассказ.
+  open_questions_en:
+  - Which translation of "The Art of Dreaming" was on the disc, who made it, and how does it differ from the Sofia print edition?
+  - Are the Medium articles on the Assemblage Point and the Spell the same texts as documents of this corner?
+  - Castaneda's link to the UCLA anthropology department (the article says he "worked" there) is unsourced and needs checking
+    against a primary source.
+  - No date is given for the reading night, the first Magic group, or the trips to the USA.
+  - The interview with Roszak is dated 1968 in one place and 1969 in another.
+  open_questions_ru:
+  - Какой перевод «Искусства сновидения» был на диске, кто его сделал и чем он отличается от печатного издания София?
+  - Совпадают ли статьи Medium о Точке Сборки и Заклинании с документами этого уголка?
+  - Связь Кастанеды с факультетом антропологии UCLA (в статье «работал») не подкреплена и требует проверки по первоисточнику.
+  - Нет дат ночи чтения, первой Магической группы и поездок в США.
+  - Интервью с Роззаком датировано 1968 годом в одном месте и 1969 в другом.
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0610x
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0510

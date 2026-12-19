@@ -1,0 +1,80 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-liberate-yourself
+  path: documents/liberate-yourself
+  title_en: Liberate Yourself
+  title_ru: Освободи себя
+  genre: explainer
+  topic: memoir-and-reflections
+  author_en: Lord Denis Banchenko
+  series: null
+  thesis_en: Parasitic emotional-energy ties between people (especially on the heart and sacral centres) cannot be broken
+    by an ordinary person alone, and the author offers a paid three-day service that severs them with a magical artifact,
+    the "Sword of Fire".
+  thesis_ru: Паразитические эмоционально-энергетические связи между людьми (особенно на сердечном и сакральном центрах) обычный
+    человек не может разорвать сам, и автор предлагает платную трёхдневную услугу их разрыва магическим артефактом «Меч Огня».
+  rests_on:
+  - finding: f-liberate-ordinary-person-cannot
+    relation: supports
+  - finding: f-liberate-heart-center-energy-loss
+    relation: hypothesis_source
+  - finding: f-liberate-tools-sword-of-fire
+    relation: supports
+  - finding: f-liberate-outcome-surge
+    relation: supports
+  - finding: f-liberate-natural-decay-entropy
+    relation: qualifies
+  source_base_en: A service description resting on the author's own esoteric system (chakras, subtle bodies, "Castes", artifacts)
+    and on his own earlier articles, which are linked but only loosely cited, plus a video of the artifact and a Goethe epigraph.
+    The author's own practice is the implicit source of the outcome claims; no data, case counts or independent confirmation
+    are shown. Prices are stated in troy ounces of gold.
+  source_base_ru: Описание услуги, опирающееся на собственную эзотерическую систему автора (чакры, тонкие тела, «Касты», артефакты)
+    и его прежние статьи, которые приведены ссылками, но цитируются свободно, а также на видео об артефакте и эпиграф из Гёте.
+    Неявный источник утверждений об исходе — собственная практика автора; данных, числа случаев и независимого подтверждения
+    нет. Цены указаны в тройских унциях золота.
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes
+    relation: cites
+    note_en: Linked as an article on the "Castes" to read for the first three castes.
+    note_ru: Приведена ссылкой как статья о «Кастах» для первых трёх каст.
+    evidence: content.en.md:17
+  - document: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-
+    relation: cites
+    note_en: Linked for the emotional tone scale and the mechanisms of forming relationships.
+    note_ru: Приведена ссылкой для шкалы эмоциональных тонов и механизмов формирования отношений.
+    evidence: content.en.md:23
+  - document: documents/philosophy-and-the-secret-meaning-donation
+    relation: cites
+    note_en: Linked for the philosophy and meaning of donation.
+    note_ru: Приведена ссылкой для философии и смысла пожертвования.
+    evidence: content.en.md:63
+  - document: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment
+    relation: related
+    note_en: Same author and the same artifact theme; this article does not link it.
+    note_ru: Тот же автор и тема артефактов; статья на него не ссылается.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'artifact: Sword of Fire'
+    relation: promotes
+    note_en: The tool used by the service; a video is embedded.
+    note_ru: Инструмент услуги; встроено видео.
+  - target: 'service: Free Yourself (paid, priced in XAU)'
+    relation: promotes
+    note_en: The article is a service offer with prices.
+    note_ru: Статья — предложение услуги с ценами.
+  open_questions_en:
+  - Is there any record of outcomes of the service, and how would "all parasitic connections severed" be established?
+  - Which tradition, if any, supplies the chakra-frequency pricing scheme?
+  open_questions_ru:
+  - Есть ли записи об исходах услуги и как установить, что «все паразитические связи разорваны»?
+  - Какая традиция, если есть, даёт схему цен по частотам чакр?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0505

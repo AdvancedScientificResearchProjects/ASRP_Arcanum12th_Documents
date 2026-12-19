@@ -1,0 +1,46 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0601x
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/does-magic-exist
+  sha256: null
+outputs:
+- path: knowledge/findings/does-magic-exist.yaml
+  sha256: null
+counts:
+  findings_checked: 34
+  passed: 25
+  failed: 9
+  promoted_core: 8
+  sources_added: 0
+  links_removed: 0
+documents:
+- path: documents/does-magic-exist
+  findings_checked: 34
+  passed: 25
+  failed: 9
+  failed_ids:
+  - f-magic-electricity-analogy
+  - f-magic-author-electronics-background
+  - f-magic-magic-derivatives
+  - f-magic-test-daily
+  - f-magic-caste-reading-list
+  - f-magic-persecution-of-scientists-and-magicians
+  - f-magic-persecution-continues-until-critical-mass
+  - f-magic-study-path-recommendation
+  - f-magic-no-evidence-for-magic-effects
+  promoted_core: 8
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Opinion essay. 9 findings failed (merged or inferred claims, subject changed, garbled sentence "cannot instantly
+    summon", absence claim). Core: the radio-wave/electricity analogy rests on f-magic-electricity-analogy, which failed,
+    so the analogy is carried by electricity-not-understood and invisible-radiation-viruses. Source banchenko-tarot-course-and-book:
+    authorship of the Udemy course is not stated, so authors cleared. Semmelweis-rejection is core and cites a Wikipedia web
+    source with no appraisal (K15), left for the appraisal step. All findings set asrp_affiliated yes; own-post findings set
+    shared_authors yes, independent_sources 0. Wikipedia-linked history (Copernicus date) not checked.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

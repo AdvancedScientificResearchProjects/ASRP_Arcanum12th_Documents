@@ -1,0 +1,59 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0608v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two
+  sha256: null
+- path: documents/google-adk-and-startup-technical-guide-ai-agents
+  sha256: null
+outputs:
+- path: knowledge/findings/for-the-chosen-ones-or-does-magic-really-exist-part-two.yaml
+  sha256: null
+- path: knowledge/findings/google-adk-and-startup-technical-guide-ai-agents.yaml
+  sha256: null
+counts:
+  findings_checked: 66
+  passed: 57
+  failed: 9
+  promoted_core: 16
+  sources_added: 0
+  links_removed: 0
+documents:
+- path: documents/for-the-chosen-ones-or-does-magic-really-exist-part-two
+  findings_checked: 30
+  passed: 26
+  failed: 4
+  failed_ids:
+  - f-chosen2-electricity-analogy
+  - f-chosen2-magic-is-not-about-belief
+  - f-chosen2-unlearned-reject-new-fear-lower-castes
+  - f-chosen2-semmelweis-rejection-and-death
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 0
+  notes_en: Deleted one finding (labelled analyses of named political figure and event posts) as sensitive. Four findings
+    failed (merged or inferred claims, lost hedge). Own-text findings with a stray source id set to self; the tarot post list
+    became study-text with author-affiliated source. Donation and market links downgraded to related/thematic.
+- path: documents/google-adk-and-startup-technical-guide-ai-agents
+  findings_checked: 36
+  passed: 31
+  failed: 5
+  failed_ids:
+  - f-adk-startup-agent-vs-gpt-script
+  - f-adk-startup-no-memory-no-orchestration-fails
+  - f-adk-startup-workflows-not-conversations-moat
+  - f-adk-startup-agents-fail-for-ops-not-models
+  - f-adk-startup-reddit-opposite-of-move-fast
+  promoted_core: 7
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Five findings failed (misattribution, merged statements, inferred causal link). Author-experience findings set
+    to own-text/self; adk-tracing finding became study-text on adk-framework. Core promoted: seven findings that carry the
+    thesis; guide-sets-industry-standard demoted to raw. Both internal links hold; links_other_hubs relation changed to mentions;
+    no research links.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

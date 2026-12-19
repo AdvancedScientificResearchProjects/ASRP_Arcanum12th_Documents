@@ -1,0 +1,86 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-you-have-the-right
+  path: documents/you-have-the-right
+  title_en: You Have the Right
+  title_ru: Имеешь право
+  genre: news
+  topic: ai-and-software
+  thesis_en: The author announces that his Tarot book and course were deposited with the Russian copyright society Copyrus
+    (No. 019–007925, 26 February 2019) and registered in the US Library of Congress (TXu 2–122–428, 23 October 2018), and
+    says this protects the book, the course and the technologies described in them under Russian and US law.
+  thesis_ru: Автор сообщает, что его книга и курс по Таро депонированы в российском обществе КОПИРУС (№ 019–007925 от 26 февраля
+    2019 года) и зарегистрированы в Библиотеке Конгресса США (TXu 2–122–428 от 23 октября 2018 года), и говорит, что это защищает
+    книгу, курс и описанные в них технологии по российскому и американскому праву.
+  rests_on:
+  - finding: f-right-us-registration-txu
+    relation: supports
+  - finding: f-right-rf-deposit-number-copyrus
+    relation: supports
+  - finding: f-right-rf-certificate-26-feb-2019
+    relation: supports
+  - finding: f-right-technologies-protected-two-states
+    relation: supports
+  - finding: f-right-russian-protection-weak
+    relation: qualifies
+  source_base_en: The article rests on two printed document identifiers (a Russian copyright deposit number with date and
+    a US Copyright Office registration number with date) shown as certificate images that were not opened here, plus the author's
+    own statements. No law, court case or text of the certificates is cited. The wider claim that the technologies described
+    are protected is the author's opinion; the article names no patent. The rest is promotion of his course, book and audio
+    book.
+  source_base_ru: Статья опирается на два напечатанных идентификатора документов (номер российского депонирования с датой
+    и номер регистрации в Бюро авторских прав США с датой), показанных изображениями сертификатов, которые здесь не открывались,
+    и на собственные утверждения автора. Закон, судебное дело и тексты сертификатов не приведены. Более широкое утверждение
+    о защите описанных технологий — мнение автора; патент в статье не назван. Остальное — продвижение его курса, книги и аудиокниги.
+  author_en: Lord Denis Banchenko
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird
+    relation: related
+    note_en: Same author; both end with the same promotion of the Tarot as a Science course, the Fundamentals of Extrasensory
+      Perception course and the Tarot book.
+    evidence: thematic
+    note_ru: Тот же автор; обе статьи заканчиваются одним и тем же продвижением курса «Таро как наука», курса «Основы экстрасенсорного
+      восприятия» и книги по Таро.
+  links_research: []
+  links_other_hubs:
+  - target: 'course: Tarot | Tarot | Tarochi (Tarot as a Science), Udemy'
+    relation: promotes
+    note_en: Course whose text is said to be registered.
+    note_ru: Курс, текст которого, по словам автора, зарегистрирован.
+  - target: 'course: Fundamentals of Extrasensory Perception'
+    relation: promotes
+    note_en: Postscript.
+    note_ru: Постскриптум.
+  - target: 'book: Short course on Tarot card reading for beginners'
+    relation: promotes
+    note_en: Subject of the deposit and registration.
+    note_ru: Предмет депонирования и регистрации.
+  - target: 'registrations: Copyrus No. 019-007925; US Copyright Office TXu 2-122-428'
+    relation: mentions
+    note_en: Legal items printed in the text; owner proposal needed before reuse (memory schema section 8).
+    note_ru: Юридические сведения, напечатанные в тексте; перед использованием нужно предложение владельцу (схема памяти,
+      раздел 8).
+  open_questions_en:
+  - Does the Copyrus certificate record a deposit (a proof of priority) or a registration, and what exactly was deposited?
+  - What does the US registration TXu 2-122-428 cover (text only, status unpublished or published) and is it in the US Copyright
+    Office public catalogue?
+  - Does the claim that 'technologies described' are protected rest on any patent or only on copyright, which covers expression
+    and not methods?
+  - The EN version of the article is missing (metadata lists ru only), so quotes point to content.ru.md.
+  origin: agent:2026-12-09:run-arcanum12th-documents-0307
+  author_ru: Лорд Денис Банченко
+  open_questions_ru:
+  - Фиксирует ли свидетельство КОПИРУС депонирование (доказательство приоритета) или регистрацию и что именно было депонировано?
+  - Что охватывает американская регистрация TXu 2-122-428 (только текст, статус неопубликованного или опубликованного) и есть
+    ли она в публичном каталоге Бюро авторских прав США?
+  - Опирается ли утверждение о защите «описанных технологий» на какой-либо патент или только на авторское право, которое защищает
+    выражение, а не методы?
+  - Английской версии статьи нет (в метаданных только ru), поэтому цитаты указывают на content.ru.md.
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'

@@ -1,0 +1,106 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-what-is-cocoon-the-art-of-dreaming-first-gate
+  path: documents/what-is-cocoon-the-art-of-dreaming-first-gate
+  title_en: What is 'Cocoon' - a fragment of the course 'The Art of Dreaming' - 'The First Gate' (second lecture, second cycle,
+    part one) - The concept of 'Cocoon' in 'Magic'
+  title_ru: Что такое «Кокон» - фрагмент курса «Искусство сновидений» - «Первые врата» (вторая лекция второго цикла, часть
+    первая) - понятие «Кокон» в «магии»
+  genre: course-fragment
+  topic: dreaming-and-consciousness
+  author_en: Lord Denis Banchenko
+  series:
+    id: art-of-dreaming-first-gates
+    part: 1
+    of: 2
+  thesis_en: Every object and person has an egg-shaped energy 'cocoon' woven from threads of an information structure of the
+    universe; in living beings it is dynamic and carries the Assembly Point, and it is part of seven subtle bodies, a picture
+    the article draws mainly from Carlos Castaneda and the author's own Tarot and chakra teaching.
+  thesis_ru: У каждого объекта и человека есть яйцевидный энергетический «кокон», сплетённый из нитей информационной структуры
+    Вселенной; у живых существ он динамичен и несёт Точку сборки, и он входит в семь тонких тел; эту картину статья берёт
+    в основном у Карлоса Кастанеды и из собственного учения автора о Таро и чакрах.
+  rests_on:
+  - finding: f-cocoon-energy-cocoon-definition
+    relation: hypothesis_source
+  - finding: f-cocoon-castaneda-popularised-term
+    relation: supports
+  - finding: f-cocoon-castaneda-threads-egg
+    relation: supports
+  - finding: f-cocoon-castaneda-egg-shell-break
+    relation: supports
+  - finding: f-cocoon-living-vs-inanimate
+    relation: hypothesis_source
+  - finding: f-cocoon-world-is-information
+    relation: hypothesis_source
+  - finding: f-cocoon-cocoon-in-seven-bodies
+    relation: hypothesis_source
+  - finding: f-cocoon-seven-bodies-udemy
+    relation: supports
+  source_base_en: The article rests on author's own teaching and on Castaneda's books, quoted at length (The Power of Silence,
+    The Eagle's Gift); the only outside reference work is a Great Soviet Encyclopedia entry on the biological cocoon. About
+    a dozen pointers lead to the author's own Medium and Facebook articles, YouTube lectures, a Udemy course and a Google
+    Play book; none was opened. Claim of peer-reviewed support for 'Gaia' is not backed by any named journal. No measurement
+    or observation is given. The text ends with a paid-course offer.
+  source_base_ru: Статья опирается на собственное учение автора и книги Кастанеды, процитированные подробно («Сила безмолвия»,
+    «Дар Орла»); единственная внешняя справочная работа — статья БСЭ о биологическом коконе. Около дюжины указателей ведут
+    к статьям автора на Medium и Facebook, лекциям на YouTube, курсу на Udemy и книге в Google Play; ни один не открывался.
+    Заявление о рецензируемых работах по «Гайе» не подкреплено ни одним названным журналом. Измерений и наблюдений нет. Текст
+    заканчивается предложением платного курса.
+  links_internal:
+  - document: documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m
+    relation: part_of_series
+    note_en: Second part of the same lecture; this article links to it for the Assembly Point (line 25) and it links back
+      to this article for the cocoon (its content.ru.md:91).
+    evidence: content.en.md:25
+    note_ru: Вторая часть той же лекции; эта статья отсылает к ней за Точкой сборки (строка 25), а она отсылает к этой статье
+      за коконом (её content.ru.md:91).
+  - document: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-
+    relation: cites
+    note_en: Linked for the system channels of the Genius of Earth.
+    evidence: content.en.md:41
+    note_ru: Дана ссылка за системными каналами Гения Земли.
+  - document: documents/totem-or-magical-animal-of-power
+    relation: cites
+    note_en: Linked for what a Totem is.
+    evidence: content.en.md:123
+    note_ru: Дана ссылка за тем, что такое Тотем.
+  - document: documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi
+    relation: cites
+    note_en: Linked as another part of the same course (first lecture, first cycle).
+    evidence: content.en.md:137
+    note_ru: Дана ссылка как на другую часть того же курса (первая лекция, первый цикл).
+  - document: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm
+    relation: related
+    note_en: Another fragment of the same course with the same closing offer.
+    evidence: thematic
+    note_ru: Другой фрагмент того же курса с тем же завершающим предложением.
+  links_research:
+  - target: hyperbolic-daat-crystal:t-main
+    relation: same_topic
+    strength: thematic
+    finding: f-cocoon-living-vs-inanimate
+  links_other_hubs:
+  - target: 'course: The Art of Dreaming - The First Gates'
+    relation: promotes
+    note_en: Priced at 1.00 XAU here.
+    note_ru: 'Курс «Искусство сновидений — Первые врата»: цена 1.00 XAU.'
+  - target: 'course: Udemy TAROT | TAROCCHI | ТАРО'
+    relation: cites
+    note_en: Named as prerequisite knowledge for the seven-bodies claim.
+    note_ru: Назван как предварительное знание для утверждения о семи телах.
+  - target: 'book: Short course on Tarot card reading for beginners (Google Play)'
+    relation: cites
+    note_en: Named for details on chakras and bodies.
+    note_ru: Названа для подробностей о чакрах и телах.
+  open_questions_en:
+  - Which of the linked author articles support the 15th/6th/3rd channel numbering?
+  - Is 'peer-reviewed journals on Gaia' backed by any named paper anywhere in the corner?
+  - Does the Eagle's Gift and Power of Silence quotation match the books (not opened)?
+  shielding_en: null
+  shielding_ru: null
+  origin: agent:2026-12-09:run-arcanum12th-documents-0208
+  open_questions_ru:
+  - Какие из связанных статей автора подтверждают нумерацию каналов 15-й/6-й/3-й?
+  - Подкреплено ли «рецензируемые журналы о Гайе» хоть одной названной работой где-либо в корпусе?
+  - Совпадают ли цитаты из «Дара Орла» и «Силы безмолвия» с книгами (не открывались)?

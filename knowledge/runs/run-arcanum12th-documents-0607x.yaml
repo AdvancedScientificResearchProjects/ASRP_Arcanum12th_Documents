@@ -1,0 +1,55 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0607x
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/the-path-to-the-spirit-or-the-warrior-s-way
+  sha256: null
+- path: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-
+  sha256: null
+outputs:
+- path: knowledge/findings/the-path-to-the-spirit-or-the-warrior-s-way.yaml
+  sha256: null
+- path: knowledge/findings/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.yaml
+  sha256: null
+counts:
+  findings_checked: 119
+  passed: 115
+  failed: 4
+  promoted_core: 21
+  sources_added: 1
+  links_removed: 1
+documents:
+- path: documents/the-path-to-the-spirit-or-the-warrior-s-way
+  findings_checked: 30
+  passed: 28
+  failed: 2
+  failed_ids:
+  - f-warrior-path-subtle-level-exploration
+  - f-warrior-path-technologies-25-years
+  promoted_core: 10
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Two findings failed: one merges several statements, one adds an absence clause not in the quote. Comic-plan type
+    changed from definition to prediction. No research links existed; the three internal links (related) hold. No health,
+    family, religion or politics of named persons recorded.'
+- path: documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-
+  findings_checked: 89
+  passed: 87
+  failed: 2
+  failed_ids:
+  - f-attraction-ch6-calculable-by-gravity-formula
+  - f-attraction-ch6-certified-psychic-condition
+  promoted_core: 11
+  sources_added: 1
+  links_removed: 1
+  notes_en: Two findings failed on added absence clauses not in the quotes. same-nature-planet-emotion moved from own-text
+    to study-text on magic-tradition; layout-purpose repointed from rider-waite-tarot to magic-tradition; science-attraction-chemical
+    repointed to the new wikipedia-attraction source; a second evidence added to the Sephiroth inconsistency. The same_topic
+    research link to the dream-forecasting claim removed (the article does not concern dream forecasting). magic-tradition
+    findings set asrp_affiliated yes. Core findings carry falsifiability, alternatives, assumptions.
+notes: Strict default-reject semantic verifier; not the writer of the records.

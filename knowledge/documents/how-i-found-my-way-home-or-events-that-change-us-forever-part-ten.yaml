@@ -1,0 +1,97 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-how-i-found-my-way-home-part-ten
+  path: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten
+  title_en: How I found my way home or events that change us forever - part ten
+  title_ru: Как я нашёл дорогу домой, или События, которые меняют нас навсегда - часть десятая
+  genre: memoir
+  topic: memoir-and-reflections
+  author_en: null
+  series:
+    id: how-i-found-my-way-home
+    part: 10
+    of: 10
+  thesis_en: Starting from silicon-based life theories and the 2001 'reply to Arecibo', the author points to the current race
+    for Mars and to a 1968 Soviet film as a reason to doubt that Mars was always uninhabited; the link between the parts is
+    implied rather than argued.
+  thesis_ru: Исходя из теорий кремниевой жизни и «ответа на Аресибо» 2001 года, автор указывает на нынешнюю гонку за Марс
+    и на советский фильм 1968 года как на повод усомниться, что Марс всегда был необитаем; связь между частями подразумевается,
+    а не доказывается.
+  rests_on:
+  - finding: f-hm10-mars-not-chance
+    relation: supports
+  - finding: f-hm10-mars-race
+    relation: supports
+  - finding: f-hm10-reply-same-molecule
+    relation: hypothesis_source
+  - finding: f-hm10-volcani-1969
+    relation: supports
+  - finding: f-hm10-silicon-in-human-cells
+    relation: supports
+  - finding: f-hm10-film-mars-1968
+    relation: supports
+  source_base_en: Short piece with no first-person experience of its own. It leans on named scientist Volcani (no paper cited),
+    a crop-formation caption, a retelling of part one, and two Soviet films (one popular-science/fiction hybrid, one comedy
+    used for a joke). Claims about the Mars race and about silicon theories are given without sources. The article does not
+    say what happened on Mars.
+  source_base_ru: Короткий текст без собственного опыта автора. Опирается на названного учёного Волкани (статья не указана),
+    подпись к формации на поле, пересказ части первой и два советских фильма (научно-популярная/фантастическая смесь и комедия
+    ради шутки). Утверждения о гонке за Марс и о теориях кремниевой жизни даны без источников. Статья не говорит, что произошло
+    на Марсе.
+  links_internal:
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one
+    relation: cites
+    note_en: The reply message is said to be known 'from the first article of this series'.
+    note_ru: Об ответном послании сказано, что оно известно «из первой статьи этой серии».
+    evidence: content.en.md:17
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine
+    relation: part_of_series
+    note_en: Listed as 'Background (Part Nine)'.
+    note_ru: В списке как «Background (Part Nine)».
+    evidence: content.en.md:63
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight
+    relation: part_of_series
+    note_en: Listed as 'Background (Part Eight)'.
+    note_ru: В списке как «Background (Part Eight)».
+    evidence: content.en.md:62
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven
+    relation: part_of_series
+    note_en: Listed as 'Continuation (Part Seven)'.
+    note_ru: В списке как «Continuation (Part Seven)».
+    evidence: content.en.md:61
+  - document: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii
+    relation: continues
+    note_en: '''Part ten part II'' carries the series on after this ''To be continued...''.'
+    note_ru: «Часть десятая, часть II» продолжает серию после этого «To be continued...».
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'film: Mars (1968), P. Klushantsev'
+    relation: cites
+    note_en: Named as the film to watch (lines 29, 35).
+    note_ru: Назван фильмом, который стоит посмотреть (строки 29, 35).
+  - target: 'film: Carnival Night (1956), E. Ryazanov'
+    relation: cites
+    note_en: Quoted for humour (lines 41, 45).
+    note_ru: Процитирован ради юмора (строки 41, 45).
+  open_questions_en:
+  - Which paper of Volcani and colleagues is meant, and does it say what the article says (1969, role of silicon)?
+  - How does the article connect silicon-based life, the 2001 reply and Mars? The text implies it but never states it.
+  - Is the first-article claim about the reply message traceable to a primary description of the formation?
+  - Why does the metadata call this 'final events' while the text says 'To be continued...'?
+  open_questions_ru:
+  - Какая именно работа Волкани и коллег имеется в виду и говорит ли она то, что пишет статья (1969, роль кремния)?
+  - Как статья связывает кремниевую жизнь, ответ 2001 года и Марс? Текст подразумевает связь, но не формулирует её.
+  - Прослеживается ли утверждение об ответном послании из первой статьи до первичного описания формации?
+  - Почему метаданные называют это «завершающими событиями», а текст говорит «To be continued...»?
+  shielding_en: null
+  shielding_ru: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] document id d-how-i-found-my-way-home-or-events-that-change-us-forever-p → d-how-i-found-my-way-home-part-ten
+      (unique, at most 60 characters after d-).'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0503

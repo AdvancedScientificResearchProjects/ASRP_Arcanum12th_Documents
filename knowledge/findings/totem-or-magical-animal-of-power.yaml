@@ -1,0 +1,1609 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-totem-framing-magic
+  claim_en: The article presents its statements from the perspective of the tradition it calls 'Magic' and refers to what
+    is 'described in the concept of Magic'; it does not present them as measured results.
+  claim_ru: Статья подаёт свои утверждения с точки зрения традиции, которую называет «Магия», и ссылается на то, что «описано
+    в концепции Магии»; как измеренные результаты она их не подаёт.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magic-tradition-totem
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:14
+    quote: from the perspective of ***“Magic”***, everything that exists has an ***informational nature***
+    relation: supports
+  - source: magic-tradition-totem
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:98
+    quote: In the concept of "Magic", it is described that
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim adds that the article does not present its statements as measured results; that is an inference about presentation,
+      not stated at the locator. The quotes only show the Magic framing. | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      magic-tradition-totem — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-totem-civilizations-contrast
+  claim_en: The school teaches that unlike the 'Technogenic civilization' that humanity is building, the 'Magical civilization'
+    and its predecessor the 'Biogenic civilization' operate with completely different tools and abstract concepts.
+  claim_ru: Школа учит, что в отличие от «техногенной цивилизации», которую строит человечество, «магическая цивилизация» и
+    её предшественница «биогенная цивилизация» оперируют совершенно иными инструментами и абстрактными понятиями.
+  type: teaching
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magic-tradition-totem
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:8
+    quote: operate with completely different tools and abstract concepts
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magic-tradition-totem — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-informational-mental-reality
+  claim_en: The school teaches that everything that exists has an informational nature, and the only 'real world' is the mental
+    plane; everything we see, feel and experience unfolds in someone's or something's supraconsciousness.
+  claim_ru: Школа учит, что всё существующее имеет информационную природу, единственный «реальный мир» — ментальный план; всё,
+    что мы видим, чувствуем и переживаем, разворачивается в чьём-то или чего-то сверхсознании.
+  type: teaching
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magic-tradition-totem
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:14
+    quote: everything that exists has an ***informational nature***
+    relation: supports
+  - source: magic-tradition-totem
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:14
+    quote: unfolds in someone's or something's ***supraconsciousness***
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None — a teaching of a tradition, not an empirical claim; the record is wrong only if the quoted lines
+    do not state it.
+  falsifiable_by_ru: Нет — учение традиции, а не эмпирическое утверждение; запись ошибочна, только если цитируемые строки
+    этого не говорят.
+  alternatives_en:
+  - Mainstream science holds that physical matter exists independently of any mind; the claim is one metaphysical position
+    among others (idealism).
+  alternatives_ru:
+  - Господствующая наука считает, что материя существует независимо от какого-либо сознания; утверждение — одна из метафизических
+    позиций (идеализм).
+  assumptions_en:
+  - The tradition the article calls 'Magic' is taken as the framework; no outside text or study is cited for it.
+  assumptions_ru:
+  - Рамкой принята традиция, которую статья называет «Магия»; внешний текст или исследование для неё не приводятся.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magic-tradition-totem — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-totem-macro-consciousness-control
+  claim_en: The school teaches that magical civilizations, of which there are many in the universe, can control the trajectories
+    of meteorites and other bodies by involving the corresponding 'Geniuses' (macro consciousness) of planets or star systems.
+  claim_ru: Школа учит, что магические цивилизации, которых во Вселенной много, умеют управлять траекториями метеоритов и других
+    тел, привлекая соответствующих «Гениев» (макросознание) планет или звёздных систем.
+  type: teaching
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:20
+    quote: there is nothing surprising in being able to control the trajectories of, for example, meteorites or other celestial
+      bodies
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-solar-system-managing
+  claim_en: The school teaches that the Solar System skilfully manages the positions of its bodies and adjusts the trajectories
+    of incoming comets and meteorites while safeguarding life.
+  claim_ru: Школа учит, что Солнечная система умело управляет положением своих тел и корректирует траектории приходящих комет
+    и метеоритов, оберегая жизнь.
+  type: teaching
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:26
+    quote: magnificently managing the positions of celestial bodies within itself
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-own-articles-peer-reviewed-claim
+  claim_en: The author points to two of his own articles on the 'Planetary Genius', 'Gaia' and 'Systemic Channels', saying
+    they include scientific research published in globally recognised peer-reviewed journals; no journal or reference is given
+    here.
+  claim_ru: Автор отсылает к двум своим статьям о «Гении планеты», «Гайе» и «системных каналах», говоря, что они включают
+    научные исследования, опубликованные в признанных рецензируемых журналах; журнал и ссылка здесь не названы.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-attraction-article
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:26
+    quote: including, by the way, scientific research published in globally recognized peer-reviewed journals
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-attraction-article-ref
+  claim_en: The article links the author's text on the force of attraction, or the 6th systemic channel 'Genius of the planet
+    Earth', and its layout in the Tarot system.
+  claim_ru: Статья ссылается на текст автора о силе притяжения, или 6-м системном канале «Гений планеты Земля», и его раскладе
+    в системе Таро.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-attraction-article
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:32
+    quote: The force of attraction or the 6th systemic channel 'Genius of the planet Earth' and the layout in the 'Tarot System'
+      reflecting its operation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-gaia-superorganism
+  claim_en: The article shows 'Gaia' or 'Planet Earth' as a living superorganism and links the Wikipedia article on the Gaia
+    hypothesis.
+  claim_ru: Статья изображает «Гайю», или «планету Земля», как живой суперорганизм и даёт ссылку на статью Википедии о гипотезе
+    Геи.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lovelock-margulis-gaia
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:38
+    quote: Living superorganism ‘Gaia’ or ‘Planet Earth’
+    relation: supports
+  - source: lovelock-margulis-gaia
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:40
+    quote: https://en.wikipedia.org/wiki/Gaia_hypothesis
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-mass-consciousness-impact
+  claim_en: 'Hypothesis: the consciousness of a large group of people united by a common intention and motive can greatly
+    impact the environment, and the effect is amplified, positively or negatively, in large masses.'
+  claim_ru: 'Гипотеза: сознание большой группы людей, объединённых общим намерением и мотивом, может сильно влиять на среду,
+    а в больших массах эффект усиливается — как положительно, так и отрицательно.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:42
+    quote: can greatly impact the environment
+    relation: supports
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:42
+    quote: the impact is amplified, both positively and negatively
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A controlled study in which groups sharing a declared common intention show no difference in a pre-defined
+    environmental or health outcome versus matched groups without it.
+  falsifiable_by_ru: Контролируемое исследование, где группы с заявленным общим намерением не отличаются по заранее заданному
+    показателю среды или здоровья от сопоставимых групп без него.
+  alternatives_en:
+  - Shared social conditions, policies and expectancy effects, not collective consciousness, could explain any group-level
+    difference.
+  - Selection of people into like-minded groups could explain it.
+  alternatives_ru:
+  - Общие социальные условия, политика и эффекты ожидания, а не коллективное сознание, могут объяснять групповые различия.
+  - Объяснением может быть самоотбор людей в единомыслящие группы.
+  assumptions_en:
+  - '''Impact on the environment'' can be defined and measured.'
+  - Group intention is observable independent of its supposed effect.
+  assumptions_ru:
+  - «Влияние на среду» можно определить и измерить.
+  - Групповое намерение наблюдаемо независимо от предполагаемого эффекта.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-totem-stress-lifespan
+  claim_en: Stress can significantly shorten lifespan, while a sense of self-realisation and satisfaction can prolong life;
+    no study is cited.
+  claim_ru: Стресс может заметно сокращать жизнь, а чувство самореализации и удовлетворённости — продлевать; исследование
+    не названо.
+  type: causal
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:42
+    quote: stress can significantly shorten lifespan, while the sense of self-realization and satisfaction can prolong life
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-lagom-sweden
+  claim_en: The philosophy of a stress-free life has gained popularity in Scandinavian countries, specifically in Sweden as
+    'Lagom', with a Wikipedia link.
+  claim_ru: Философия жизни без стресса стала популярна в скандинавских странах, а в Швеции — как «лагом»; дана ссылка на
+    Википедию.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lagom
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:42
+    quote: the philosophy of a stress-free life has gained popularity in the ***Scandinavian countries***
+    relation: supports
+  - source: lagom
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:44
+    quote: https://en.wikipedia.org/wiki/Lagom
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-scandinavian-economic-claim
+  claim_en: Scientists in these countries have calculated that the economic benefit of healthy, stress-free people outweighs
+    all costs of maintaining a good mood among citizens; no author, country or figure is named.
+  claim_ru: Учёные этих стран подсчитали, что экономическая выгода от здоровых и свободных от стресса людей перевешивает все
+    затраты на поддержание хорошего настроения граждан; автор, страна и цифра не названы.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: scandinavian-economic-calculation
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:42
+    quote: Scientists in these countries have calculated the economic benefit of healthy and stress-free individuals
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-egregores-ancient-discovery
+  claim_en: The school teaches that ancient civilizations discovered that the planet is inhabited not so much by biological
+    beings as by 'Egregores' (called 'Swingers' by Vadim Zeland), formed by large accumulations of beings with consciousness
+    through biological communication systems.
+  claim_ru: Школа учит, что древние цивилизации открыли, что планета населена не столько биологическими существами, сколько
+    «эгрегорами» (Вадим Зеланд называет их «качелями»), которые образуются большими скоплениями существ с сознанием через биологические
+    системы связи.
+  type: teaching
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magic-tradition-totem
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:50
+    quote: the planet is actually inhabited not so much by biological beings as by ***"Egregores"***
+    relation: supports
+  - source: zeland-swingers
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:50
+    quote: '***Vadim Zeland*** likes to affectionately call them - ***"Swingers"***'
+    relation: supports
+  - source: banchenko-art-of-dreaming-fragment
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:50
+    quote: a link to the fragment is provided below
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magic-tradition-totem — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-totem-animals-no-individual-consciousness
+  claim_en: The school teaches that animals do not have individual consciousness like a human but are united in a super-consciousness
+    called a 'Totem' ('Magami').
+  claim_ru: Школа учит, что у животных нет индивидуального сознания, как у человека, они объединены в сверхсознание, называемое
+    «тотем» («Магами»).
+  type: teaching
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:58
+    quote: animals do not have their own individual consciousness, like, say, ***“Human”***, but are united in some super-consciousness
+      called ***“Magami” “Totem”***
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None — a teaching of a tradition, not an empirical claim; the record is wrong only if the quoted lines
+    do not state it.
+  falsifiable_by_ru: Нет — учение традиции, а не эмпирическое утверждение; запись ошибочна, только если цитируемые строки
+    этого не говорят.
+  alternatives_en:
+  - Animal cognition research documents individual animal minds and individual behaviour, which the claim denies.
+  alternatives_ru:
+  - Исследования познания животных описывают индивидуальный ум и поведение животных, что утверждение отрицает.
+  assumptions_en:
+  - The tradition the article calls 'Magic' is taken as the framework; no outside text or study is cited for it.
+  assumptions_ru:
+  - Рамкой принята традиция, которую статья называет «Магия»; внешний текст или исследование для неё не приводятся.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-totem-totem-controls-species
+  claim_en: The school teaches that a Totem controls all animals of the same species at once; the author supports this with
+    his own observation of small birds flying in unbelievably synchronised flocks that react instantly to threats as if they
+    were one organism.
+  claim_ru: Школа учит, что тотем управляет сразу всеми животными одного вида; в подтверждение автор приводит собственное наблюдение
+    за стаями мелких птиц, летящих невероятно синхронно и мгновенно реагирующих на угрозу, как один организм.
+  type: teaching
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magic-tradition-totem
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:64
+    quote: controls all animals of the same species at once
+    relation: supports
+  - source: author-observations
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:64
+    quote: I have often observed flocks of birds
+    relation: supports
+  - source: author-observations
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:64
+    quote: as if it were not a flock at all, but one organism
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Observed flocking is explained by local interaction rules between neighbours; a model reproducing the
+    flocks without any shared consciousness would remove the need for a Totem.
+  falsifiable_by_ru: Наблюдаемое поведение стай объясняется локальными правилами взаимодействия соседей; модель, воспроизводящая
+    стаи без общего сознания, снимает необходимость в тотеме.
+  alternatives_en:
+  - Self-organised collective motion (neighbour-following rules) produces synchronised flocks without central control.
+  alternatives_ru:
+  - Самоорганизованное коллективное движение (следование соседям) даёт синхронные стаи без центрального управления.
+  assumptions_en:
+  - The author's personal observation of flocks is accurate and is read as evidence of one controlling consciousness.
+  assumptions_ru:
+  - Личное наблюдение автора за стаями точно и читается как свидетельство единого управляющего сознания.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21). | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      author-observations — not-checkable. | Source check 2026-12-11 (run-arcanum12th-documents-1101): magic-tradition-totem
+      — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-totem-totem-complexity-evolution
+  claim_en: The school teaches that the more complex the animal, the more complex its Totem's consciousness; a Totem can also
+    evolve, which the author illustrates with 'fish with legs'.
+  claim_ru: Школа учит, что чем сложнее животное, тем сложнее сознание его тотема; тотем тоже способен эволюционировать, что
+    автор иллюстрирует «рыбами с ногами».
+  type: teaching
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:70
+    quote: The more complex the animal, the more complex the consciousness of its ***"Totem"***
+    relation: supports
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:70
+    quote: there are fish with legs, meaning that a ***"Totem"*** is also capable of evolution
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-human-egregore-mobility
+  claim_en: The school teaches that unlike an animal, a human can leave any Egregore and join another much faster, even several
+    at once; the author's example is a person from Russia who gains US citizenship by work visa, military service and an oath.
+  claim_ru: Школа учит, что в отличие от животного, человек может покинуть любой эгрегор и перейти в другой гораздо быстрее,
+    даже состоять в нескольких одновременно; пример автора — человек из России, получающий гражданство США через рабочую визу,
+    службу в армии и присягу.
+  type: teaching
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:70
+    quote: a ***"Human"*** is capable of leaving any ***"Egregore"*** or ***"Pendulum"*** and transitioning to another much
+      faster than animals
+    relation: supports
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:76
+    quote: performs the ritual of oath, and thus becomes a part of another
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-animal-cannot-change-totem
+  claim_en: The school teaches that an animal cannot change its Totem (a cat cannot choose to become a dog); it can only form
+    a close bond with another species, for example by being nursed by a dog.
+  claim_ru: Школа учит, что животное не может сменить свой тотем (кошка не может решить стать собакой); оно может лишь сблизиться
+    с другим видом, например будучи вскормленной собакой.
+  type: teaching
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:82
+    quote: but it cannot change its ***“Totem”***
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-monad-formation
+  claim_en: The school teaches that an animal can evolve to an individual consciousness called a 'Monad'; animals that watch
+    humans closely and interact continuously, such as cats, go through this fastest, and are then embodied in the 'First Caste'
+    of humans.
+  claim_ru: Школа учит, что животное может эволюционировать до индивидуального сознания — «монады»; быстрее всего это проходят
+    животные, пристально наблюдающие людей и постоянно с ними взаимодействующие, например кошки, и затем воплощаются в «Первую
+    касту» людей.
+  type: teaching
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:82
+    quote: an animal is capable of evolving to the level of developing ***individual consciousness*** known as a ***“Monad”***
+    relation: supports
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:82
+    quote: the embodiment of this animal occurs in the ***“First Caste”*** of humans
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None — a teaching of a tradition, not an empirical claim; the record is wrong only if the quoted lines
+    do not state it.
+  falsifiable_by_ru: Нет — учение традиции, а не эмпирическое утверждение; запись ошибочна, только если цитируемые строки
+    этого не говорят.
+  alternatives_en:
+  - Affinity for a species can come from upbringing, culture or experience, with no animal-to-person embodiment.
+  alternatives_ru:
+  - Склонность к виду животных может объясняться воспитанием, культурой или опытом без воплощения животного в человека.
+  assumptions_en:
+  - The tradition the article calls 'Magic' is taken as the framework; no outside text or study is cited for it.
+  assumptions_ru:
+  - Рамкой принята традиция, которую статья называет «Магия»; внешний текст или исследование для неё не приводятся.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-totem-castes-articles-ref
+  claim_en: For details on 'Castes' the author points to three of his articles and to an interview with a psychologist; none
+    is summarised in this article.
+  claim_ru: Для подробностей о «кастах» автор отсылает к трём своим статьям и интервью с психологом; здесь ни одна из них
+    не пересказывается.
+  type: definition
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-castes-articles
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:84
+    quote: How to become a successful person or what I'm doing wrong
+    relation: supports
+  - source: banchenko-castes-articles
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:86
+    quote: Motivation and Value Scale or Again on Castes
+    relation: supports
+  - source: castes-interview
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:96
+    quote: Castes . Part I . Interview recording with international psychologist
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-magical-animal-of-power-def
+  claim_en: The school teaches that when a Monad formed from an animal's collective consciousness is embodied in the First Caste
+    with its Totem, the person's 'Animal mental body' has that Totem, called the 'Magical animal of power'.
+  claim_ru: Школа учит, что когда монада, сформированная из коллективного сознания животных, воплощается в Первой касте вместе
+    с тотемом, «животное ментальное тело» человека имеет этот тотем, называемый «магическим животным силы».
+  type: teaching
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:90
+    quote: the so-called "Magical animal of power"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None — a definition inside the tradition; the record is wrong only if the quoted line does not define
+    the term so.
+  falsifiable_by_ru: Нет — определение внутри традиции; запись ошибочна, только если цитируемая строка не определяет термин
+    так.
+  alternatives_en:
+  - The term may be used differently elsewhere in the author's other articles.
+  alternatives_ru:
+  - Термин может использоваться иначе в других статьях автора.
+  assumptions_en:
+  - The tradition the article calls 'Magic' is taken as the framework; no outside text or study is cited for it.
+  assumptions_ru:
+  - Рамкой принята традиция, которую статья называет «Магия»; внешний текст или исследование для неё не приводятся.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-totem-monad-totem-affinity
+  claim_en: 'Teaching: people whose Monads formed this way feel an inexplicably strong connection with animals of their Totem
+    (felines for tiger, puma or jaguar origin; canines for wolf origin); the article says more is in one of the author''s
+    interviews.'
+  claim_ru: 'Учение: люди, чьи монады сформировались таким путём, чувствуют необъяснимо сильную связь с животными своего тотема
+    (кошачьи — для происхождения от тигров, пум, ягуаров; собачьи — от волков); больше сказано в одном из интервью автора.'
+  type: prediction
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:94
+    quote: feel a strong connection with animals that are representatives of their ***"Totem"***
+    relation: supports
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:94
+    quote: More details on this point can be found by watching one of my interviews.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-ten-men-egregor
+  claim_en: 'Teaching: ten or more men with Yan energy gathered in unified prayer form an Egregor able to connect directly
+    to the planet''s Genius and influence, for example, the Totem; the article says monks use this in collective meditations.'
+  claim_ru: 'Учение: десять и более мужчин с энергией Ян, собранных в единой молитве, образуют эгрегор, способный напрямую
+    подключаться к Гению планеты и влиять, например, на тотем; статья говорит, что монахи используют это в коллективных медитациях.'
+  type: hypothesis
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magic-tradition-totem
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:98
+    quote: if ten men, as carriers of the Yan energy type, gather in a unified prayer, they form an "Egregor"
+    relation: supports
+  - source: magic-tradition-totem
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:98
+    quote: which is actually very effectively used in collective meditations of monks
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magic-tradition-totem — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-devices-fewer-mages
+  claim_en: The school teaches that magical civilizations built artificial devices, biological and non-biological, to connect
+    directly to the planet's Genius and control Totems and Egregores with fewer than ten Mages or a single Mage; the article
+    compares the film device 'Cerebro' as a depiction.
+  claim_ru: Школа учит, что магические цивилизации создали искусственные устройства, биологические и небиологические, чтобы
+    напрямую подключаться к Гению планеты и управлять тотемами и эгрегорами при числе магов меньше десяти или одном; статья
+    приводит как иллюстрацию устройство «Церебро» из фильма.
+  type: teaching
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magic-tradition-totem
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:102
+    quote: created artificial devices, of biological and non-biological origin
+    relation: supports
+  - source: films-illustrations
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:108
+    quote: Cerebro (Marvel Comics)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): films-illustrations — not-checkable. | Source check
+      2026-12-11 (run-arcanum12th-documents-1101): magic-tradition-totem — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: None — a teaching of a tradition, not an empirical claim; the record is wrong only if the quoted lines
+    do not state it.
+  falsifiable_by_ru: Нет — учение традиции, а не эмпирическое утверждение; запись ошибочна, только если цитируемые строки
+    этого не говорят.
+  alternatives_en:
+  - No such devices are documented archaeologically; the film device Cerebro is fiction.
+  alternatives_ru:
+  - Такие устройства не подтверждены археологически; устройство Cerebro из фильма — вымысел.
+  assumptions_en:
+  - The tradition the article calls 'Magic' is taken as the framework; no outside text or study is cited for it.
+  assumptions_ru:
+  - Рамкой принята традиция, которую статья называет «Магия»; внешний текст или исследование для неё не приводятся.
+- id: f-totem-idols-as-terminals
+  claim_en: The school teaches that non-biological devices included idols or animal figurines of a specific material, with which
+    the Totem was associated through rituals; the idol served as an access terminal through which Mages could control animal
+    groups, whole populations and individual animals, whence stylised stone and wooden bird monuments.
+  claim_ru: Школа учит, что небиологические устройства включали идолов или фигурки животных из определённого материала, с которыми
+    ритуалами связывали тотем; идол служил терминалом доступа, через который маги управляли группами животных, целыми популяциями
+    и отдельными животными, откуда произошли стилизованные каменные и деревянные памятники птицам.
+  type: teaching
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:110
+    quote: '***Non-biological devices included idols or animal figurines***'
+    relation: supports
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:110
+    quote: It served as an access terminal.
+    relation: supports
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:110
+    quote: Hence arose stylized stone and wooden bird monuments.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None — a teaching of a tradition, not an empirical claim; the record is wrong only if the quoted lines
+    do not state it.
+  falsifiable_by_ru: Нет — учение традиции, а не эмпирическое утверждение; запись ошибочна, только если цитируемые строки
+    этого не говорят.
+  alternatives_en:
+  - Totem-like animal figures can be explained as art, religious symbolism or clan emblems without any control function.
+  alternatives_ru:
+  - Фигуры тотемных животных можно объяснить искусством, религиозной символикой или родовыми эмблемами без функции управления.
+  assumptions_en:
+  - The tradition the article calls 'Magic' is taken as the framework; no outside text or study is cited for it.
+  assumptions_ru:
+  - Рамкой принята традиция, которую статья называет «Магия»; внешний текст или исследование для неё не приводятся.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-totem-stanley-park-idol
+  claim_en: The article shows an 'Idol-Totem' in Stanley Park, Vancouver, and states that the park was named best in the world
+    in 2013 and covers 405 hectares; no source is cited for these facts.
+  claim_ru: Статья показывает «идола-тотем» в парке Стэнли в Ванкувере и утверждает, что парк назван лучшим в мире в 2013
+    году и занимает 405 гектаров; источник этих фактов не назван.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:114
+    quote: Stanley Park was named the best park in the world in 2013
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-earthquake-account
+  claim_en: 'Personal account: before an earthquake in the author''s childhood, the family cat disappeared for days and reappeared
+    afterwards, and dogs barked incessantly the previous night.'
+  claim_ru: 'Личный рассказ: перед землетрясением в детстве автора семейная кошка исчезла на несколько дней и потом вернулась,
+    а накануне ночью собаки непрерывно лаяли.'
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:122
+    quote: our cat had simply disappeared a few days before
+    relation: supports
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:122
+    quote: the dogs barked incessantly
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-earthquake-totem-explanation
+  claim_en: The school teaches that a Totem integrated with the planet's Genius receives a catastrophe signal, leads the animals
+    to a safe place and temporarily withdraws its consciousness from the animal so it does not suffer, leaving it in a state
+    akin to suspended animation.
+  claim_ru: Школа учит, что тотем, тесно связанный с Гением планеты, получает сигнал о катастрофе, уводит животных в безопасное
+    место и временно отзывает сознание из животного, чтобы оно не страдало, оставляя его в состоянии, подобном анабиозу.
+  type: teaching
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:122
+    quote: receives a signal of a catastrophe, leads the animals to a safe place, and temporarily withdraws its consciousness
+      from the animal
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Controlled records of animal behaviour before earthquakes showing no unusual precursor behaviour, or
+    behaviour fully explained by detectable physical signals (small tremors, gas or electromagnetic changes); the withdrawal
+    of a Totem's consciousness itself is not testable by the article's methods.
+  falsifiable_by_ru: Контрольные записи поведения животных перед землетрясениями без необычного предвестникового поведения
+    либо полностью объяснимого регистрируемыми физическими сигналами (слабые толчки, газы, электромагнитные изменения); сам
+    уход сознания тотема методами статьи не проверяется.
+  alternatives_en:
+  - Animals may sense early seismic waves or environmental changes; the cat's absence may have had an ordinary cause.
+  alternatives_ru:
+  - Животные могут ощущать ранние сейсмические волны или изменения среды; отсутствие кошки могло иметь обычную причину.
+  assumptions_en:
+  - A single childhood memory is accurate and the cause of the cat's absence was the earthquake.
+  assumptions_ru:
+  - Единичное детское воспоминание точно, а причиной отсутствия кошки было землетрясение.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-totem-animals-predict-quakes-media
+  claim_en: The author says it is no secret that animals can predict natural disasters, and points to a video story by Azattyk
+    Radio, Almaty, 'Animals predicting earthquakes', as how the scientific community sees it.
+  claim_ru: Автор говорит, что способность животных предсказывать стихийные бедствия ни для кого не секрет, и указывает на
+    видеосюжет «Азаттык радио» (Алматы) «Животные, предсказывающие землетрясения» как на взгляд научного сообщества.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: azattyk-video
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:122
+    quote: The fact that animals can predict natural disasters is no secret to anyone.
+    relation: supports
+  - source: azattyk-video
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:124
+    quote: Azattyk Radio . Video story recording "Animals predicting earthquakes" .
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-animal-mental-body-anahata
+  claim_en: The school teaches that in 'Magic' the human physical body belongs to the animal kingdom and has its own consciousness
+    operating at the frequency of the Anahata Chakra, the 'Animal Mental', which is the consciousness of the 'Magical Animal
+    Power' and is connected to a specific Totem, sometimes more than one.
+  claim_ru: Школа учит, что в «Магии» физическое тело человека относится к животному царству и имеет собственное сознание, работающее
+    на частоте чакры Анахата, — «животный ментал»; это сознание «магической животной силы», связанное с определённым тотемом,
+    иногда не одним.
+  type: teaching
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magic-tradition-totem
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:126
+    quote: the “Physical Body of the Human”*** is related to the ***animal kingdom***
+    relation: supports
+  - source: magic-tradition-totem
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:126
+    quote: operates at the frequency of the ***“Anahata Chakra”***
+    relation: supports
+  - source: magic-tradition-totem
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:126
+    quote: sometimes more than one
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None — a teaching of a tradition, not an empirical claim; the record is wrong only if the quoted lines
+    do not state it.
+  falsifiable_by_ru: Нет — учение традиции, а не эмпирическое утверждение; запись ошибочна, только если цитируемые строки
+    этого не говорят.
+  alternatives_en:
+  - Human behaviour and physiology are explained by neuroscience and evolution without an 'animal mental body' tied to a chakra.
+  alternatives_ru:
+  - Поведение и физиологию человека объясняют нейронаука и эволюция без «животного ментального тела», связанного с чакрой.
+  assumptions_en:
+  - The tradition the article calls 'Magic' is taken as the framework; no outside text or study is cited for it.
+  assumptions_ru:
+  - Рамкой принята традиция, которую статья называет «Магия»; внешний текст или исследование для неё не приводятся.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magic-tradition-totem — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-totem-thought-forms-eagle-eyes
+  claim_en: The school teaches that ancient Mages created thought forms that allow connecting to the eyes of animals such as
+    an eagle, which is why technological civilizations 'endlessly lose' to magical ones; the author refers to a course fragment
+    on 'Artifacts' for forms, spells and thought forms.
+  claim_ru: Школа учит, что древние маги создали мыслеформы, позволяющие подключаться к глазам животных, например орла, поэтому
+    технологические цивилизации «бесконечно проигрывают» магическим; для форм, заклинаний и мыслеформ автор отсылает к фрагменту
+    курса «Артефакты».
+  type: teaching
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: magic-tradition-totem
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:130
+    quote: There are certain ***thought forms*** created by ancient ***“Mages”*** that allow connecting to the eyes of animals
+    relation: supports
+  - source: magic-tradition-totem
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:130
+    quote: technological civilizations endlessly lose to ***“Magical”***
+    relation: supports
+  - source: banchenko-artifacts-articles
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:132
+    quote: Closed Market **“Artifacts”**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magic-tradition-totem — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-eagle-vs-drone
+  claim_en: The author compares an observation drone, which needs fuel or charging and is noisy, with an eagle that finds
+    food anywhere and has unlimited flight, and says biogenic-magical civilizations could summon rain to extinguish fires
+    and relocate animals through their Totems.
+  claim_ru: Автор сравнивает наблюдательный дрон, которому нужны топливо или зарядка и который шумит, с орлом, находящим пищу
+    где угодно и летающим без предела, и говорит, что биогенно-магические цивилизации могли вызывать дождь для тушения пожаров
+    и перемещать животных через тотемы.
+  type: opinion
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:134
+    quote: could summon rain in a specific location to extinguish a fire
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-everyone-has-totem
+  claim_en: 'Teaching: surely everyone has a tendency towards a specific Totem and an ability to communicate with it; the
+    author says he loves all animals equally and once lived in a connection with them so deep that he now barely believes
+    it himself.'
+  claim_ru: 'Учение: наверняка у каждого есть склонность к определённому тотему и способность с ним общаться; автор говорит,
+    что любит всех животных одинаково и когда-то жил в такой тесной связи с ними, что теперь сам с трудом в это верит.'
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:134
+    quote: Surely everyone has a tendency towards a specific ***“Totem”*** and the ability to communicate with it.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Merges a teaching (everyone has a tendency towards a Totem) with the author's personal statements about loving
+      animals and a past lifestyle, under the type personal-account; the quote covers only the teaching sentence.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-totem-owl-account
+  claim_en: 'Personal account with a video from the author''s archive: he raised and fed a long-eared owl and released it,
+    and says that in the wild steppes only one bird in ten survives to the first frost, that starving birds dive to die quickly,
+    and that an injured one sometimes came to him and was saved.'
+  claim_ru: 'Личный рассказ с видео из архива автора: он вырастил и выкормил ушастую сову и выпустил её, и говорит, что в
+    диких степях до первых морозов доживает одна птица из десяти, что голодающие птицы бросаются вниз, чтобы умереть быстро,
+    а раненые иногда приходили к нему и он их спасал.'
+  type: personal-account
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:138
+    quote: in the wild steppes, out of ten birds, only one survives until the first frosts
+    relation: supports
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:138
+    quote: my ***long-eared owl***, which I raised and fed, and then released into the wild
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+- id: f-totem-totem-looks-through-eyes
+  claim_en: The school teaches that when an animal or bird looks at you, its Totem looks through its eyes, and sometimes an
+    'Ancient Mage' looks at you through the Totem; the author urges appreciation of biological diversity.
+  claim_ru: Школа учит, что когда на вас смотрит животное или птица, через его глаза смотрит тотем, а иногда через тотем на
+    вас может смотреть «древний маг»; автор призывает ценить биологическое разнообразие.
+  type: teaching
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:138
+    quote: through its eyes ***“Totem”*** looks and sometimes through ***“Totem”*** ***“Ancient Mage”*** can look at ***You***
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None — a teaching of a tradition, not an empirical claim; the record is wrong only if the quoted lines
+    do not state it.
+  falsifiable_by_ru: Нет — учение традиции, а не эмпирическое утверждение; запись ошибочна, только если цитируемые строки
+    этого не говорят.
+  alternatives_en:
+  - An animal's gaze is explained by its own perception and behaviour; no second observer is needed.
+  alternatives_ru:
+  - Взгляд животного объясняется его собственным восприятием и поведением; второй наблюдатель не нужен.
+  assumptions_en:
+  - The tradition the article calls 'Magic' is taken as the framework; no outside text or study is cited for it.
+  assumptions_ru:
+  - Рамкой принята традиция, которую статья называет «Магия»; внешний текст или исследование для неё не приводятся.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+- id: f-totem-films-as-illustrations
+  claim_en: 'The article uses scenes from commercial films (People-X/X-Men ''Cerebro'', ''King Arthur: Legend of the Sword'',
+    2017) as visual illustrations of its claims about magical technology and Mage-Totem connection, saying they ''attempt''
+    to show them.'
+  claim_ru: Статья использует сцены из коммерческих фильмов («Люди Икс»/«Церебро», «Меч короля Артура», 2017) как наглядные
+    иллюстрации утверждений о магической технологии и связи мага с тотемом, говоря, что они «пытаются» это показать.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the article; no data, protocol or reference shown.
+  scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: films-illustrations
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:106
+    quote: Fragment from the movie 'People-X'
+    relation: supports
+  - source: films-illustrations
+    locator: documents/totem-or-magical-animal-of-power/content.en.md:128
+    quote: 'Clip from the movie "King Arthur: Legend of the Sword" released in 2017'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0621v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim names the film as People-X/X-Men; X-Men is not in the text (it only says People-X and links Cerebro (Marvel
+      Comics)). Inferred identification, not stated at the locator. | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      films-illustrations — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306

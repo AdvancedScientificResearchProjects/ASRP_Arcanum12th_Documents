@@ -1,0 +1,72 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-0613v
+date: '2026-12-09'
+corner: arcanum12th-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples
+  sha256: null
+- path: documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026
+  sha256: null
+- path: documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026
+  sha256: null
+outputs:
+- path: knowledge/findings/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples.yaml
+  sha256: null
+- path: knowledge/findings/how-to-run-llms-locally-with-lm-studio-complete-guide-2026.yaml
+  sha256: null
+- path: knowledge/findings/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026.yaml
+  sha256: null
+counts:
+  findings_checked: 111
+  passed: 107
+  failed: 4
+  promoted_core: 27
+  sources_added: 0
+  links_removed: 0
+documents:
+- path: documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples
+  findings_checked: 33
+  passed: 32
+  failed: 1
+  failed_ids:
+  - f-adk-ui-discussions-with-engineers
+  promoted_core: 6
+  sources_added: 0
+  links_removed: 0
+  notes_en: 32 of 33 findings pass; the one that fails adds 'before writing' not in the text. Method claims about ADK and
+    Agent Engine rest on the author's own descriptions and printed Google links, not opened. Several opinion findings sit
+    at E1 (K21 wants E0); levels left untouched as instructed. No research links; internal links checked (the later article
+    names this one at line 3).
+- path: documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026
+  findings_checked: 36
+  passed: 35
+  failed: 1
+  failed_ids:
+  - f-lmstudio-continuous-batching-claim
+  promoted_core: 11
+  sources_added: 0
+  links_removed: 0
+  notes_en: 35 of 36 findings pass; the one that fails merges the article's own batching claim with a retelling of LMDeploy's
+    claim and adds a caveat not in the text. Product facts rest on the article's own words and printed links, not opened.
+    The NVIDIA model name and speeds are flagged in open questions. Opinion findings at E1 conflict with K21 (E0); levels
+    left untouched as instructed. No research links.
+- path: documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026
+  findings_checked: 42
+  passed: 40
+  failed: 2
+  failed_ids:
+  - f-lms-perf-table-vs-blog
+  - f-lms-asrp-licence-reading
+  promoted_core: 10
+  sources_added: 0
+  links_removed: 0
+  notes_en: '40 of 42 findings pass. Failed: the table-versus-blog inconsistency (adds hardware the blog passage does not
+    name) and the licence reading (adds a caveat not in the text). Evidence that had been attached to official docs for the
+    author''s own commands, definition, layers and matrix was moved to self (own-text), since the article does not cite those
+    pages there. The URL groups lms-official-docs and competitor-repos are kept as recorded. Near-identical to the EN counterpart;
+    internal link holds. No research links. Opinion findings at E1 elsewhere conflict with K21; levels untouched.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

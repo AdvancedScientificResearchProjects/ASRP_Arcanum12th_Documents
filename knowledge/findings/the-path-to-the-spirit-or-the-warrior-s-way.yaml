@@ -1,0 +1,1306 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+findings:
+- id: f-warrior-path-baudelaire-epigraph
+  claim_en: 'The article opens with an epigraph attributed to Charles Baudelaire, French poet 1821-1867: the devil''s most
+    cunning trick is to convince you that he does not exist.'
+  claim_ru: 'Статья открывается эпиграфом, приписанным Шарлю Бодлеру (французский поэт, 1821-1867): самая хитрая уловка дьявола
+    - убедить, что его не существует.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: baudelaire-epigraph
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:3
+    quote: The most cunning trick of the devil is to convince you that he does not exist.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-trigger-comic
+  claim_en: The author says that work on a comic script about an episode from his real life and recent events prompted the
+    reflection.
+  claim_ru: Автор говорит, что работа над сценарием комикса об эпизоде его реальной жизни и недавних событиях побудила к этим
+    размышлениям.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:7
+    quote: The work on the script for a comic describing an episode from my real life and a series of recent events prompted
+      me to reflect on this topic.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-subtle-level-exploration
+  claim_en: 'Since youth the author and like-minded friends have explored the subtle level of reality: the energy-information
+    level, Vernadsky''s noosphere, dream worlds and other realities, which he says undoubtedly exist.'
+  claim_ru: 'С юности автор и единомышленники исследуют тонкий уровень реальности: энергоинформационный уровень, ноосферу
+    Вернадского, миры сновидений и другие реальности, которые, по его словам, несомненно существуют.'
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: author-experience-warrior-path
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:7
+    quote: Since my youth, we, I and my like-minded friends, have been engaged in exploring the subtle level of the surrounding
+      reality.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim merges the exploration since youth with the list of levels (energy-information level, noosphere, dream worlds)
+      and with "undoubtedly exist"; the quote states only the exploration, and the existence claim has its own finding. |
+      Source check 2026-12-11 (run-arcanum12th-documents-1101): author-experience-warrior-path — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-realities-exist
+  claim_en: The author asserts without data that the noosphere, dream worlds and other realities 'undoubtedly exist'.
+  claim_ru: Автор без данных утверждает, что ноосфера, миры сновидений и другие реальности 'несомненно существуют'.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:7
+    quote: dream worlds, and other realities that undoubtedly exist
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-noosphere-vernadsky
+  claim_en: The article names Vernadsky's noosphere as one name for the subtle energy-information level it explores.
+  claim_ru: Статья называет ноосферу Вернадского одним из имён тонкого энергоинформационного уровня, который она исследует.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: vernadsky-noosphere
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:7
+    quote: Vernadsky's noosphere
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-others-hypothetical
+  claim_en: Most people around the author treated the subtle plane as purely hypothetical, distant and without influence on
+    physical reality.
+  claim_ru: Большинство окружающих автора считали тонкий план чисто гипотетическим, далёким и не влияющим на физическую реальность.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:9
+    quote: it was purely hypothetical
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-academic-science-mafia
+  claim_en: The author claims that academic science, in his personal research, turned out to be a mafia-like mercenary structure
+    of religious persuasion, with committees against pseudoscience made of members of the same structure living on grants.
+  claim_ru: Автор утверждает, что академическая наука, по его личным исследованиям, оказалась мафиозной корыстной структурой
+    религиозного толка, а комитеты по борьбе с лженаукой состоят из членов той же структуры, живущих на гранты.
+  type: opinion
+  polarity: positive
+  scope_en: Sweeping claim about academic science as a whole; no case, name or data is given.
+  scope_ru: Огульное утверждение обо всей академической науке; ни случая, ни имени, ни данных не приведено.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: 'none — normative: the record is wrong only if the document does not say this'
+  falsifiable_by_ru: 'нет — нормативное: запись неверна, только если документ этого не говорит'
+  alternatives_en:
+  - Academic science is a self-correcting institution whose committees rest on evidence rather than money.
+  alternatives_ru:
+  - Академическая наука - самокорректирующийся институт, чьи комитеты опираются на данные, а не на деньги.
+  assumptions_en:
+  - The author's personal research found this.
+  assumptions_ru:
+  - Личное исследование автора это обнаружило.
+  evidence:
+  - source: self
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:11
+    quote: it turned out to be a mafia-like mercenary structure of religious persuasion
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-academic-denies-esoterics
+  claim_en: The author says official academic science considers esoterics, occultism and Magic as having no right to exist.
+  claim_ru: Автор говорит, что официальная академическая наука считает эзотерику, оккультизм и Магию не имеющими права на
+    существование.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:11
+    quote: considers everything related to esoterics, occultism, Magic, and other spiritual disciplines as not having the
+      right to exist
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-science-exceptions
+  claim_en: 'Self-limit: the author names exceptions, a few scientists who independently and usually at their own expense
+    do real research.'
+  claim_ru: 'Самоограничение: автор допускает исключения - немногих учёных, самостоятельно и обычно за свой счёт ведущих реальные
+    исследования.'
+  type: opinion
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:11
+    quote: The only exceptions are a few scientists who independently and usually at their own expense, conduct real research
+      work.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-denial-benefits-rulers
+  claim_en: The author argues that denying the enemy's existence benefits those who really rule, because without an enemy
+    there is no need to develop new methods of struggle.
+  claim_ru: Автор доказывает, что отрицание врага выгодно тем, кто на деле правит, ведь без врага не нужно разрабатывать новые
+    методы борьбы.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: Showing that those in power do not gain from the disbelief in the subtle plane, or that fighting methods
+    on that plane are developed and used openly by official institutions.
+  falsifiable_by_ru: Показать, что отрицание тонкого плана не выгодно властям, либо что методы борьбы на этом плане открыто
+    разрабатываются и применяются официальными институтами.
+  alternatives_en:
+  - Disbelief in the subtle plane follows from the lack of reproducible evidence, not from an interest of rulers.
+  alternatives_ru:
+  - Неверие в тонкий план вытекает из отсутствия воспроизводимых свидетельств, а не из интереса правящих.
+  assumptions_en:
+  - An enemy on the right side exists and acts.
+  - Those who rule are connected to it.
+  assumptions_ru:
+  - Враг на правой стороне существует и действует.
+  - Правящие с ним связаны.
+  evidence:
+  - source: self
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:13
+    quote: After all, if there is no enemy, then there is no need to fight with them, right.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-people-devoured
+  claim_en: The author claims that on the other side of reality people are not just manipulated but devoured alive, the sweetest
+    left for a feast when a person dies.
+  claim_ru: Автор утверждает, что по другую сторону реальности людей не просто манипулируют ими, а пожирают заживо, оставляя
+    самое сладкое на пир в момент смерти.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: No observation of the claimed process is offered; it would be shown false only by an independent test
+    that finds no such devouring, which the text does not allow for.
+  falsifiable_by_ru: Наблюдений заявленного процесса не приводится; ложным его показал бы только независимый тест, не находящий
+    такого поедания, чего текст не допускает.
+  alternatives_en:
+  - A metaphor for manipulation and fear of death, not a literal process.
+  alternatives_ru:
+  - Метафора манипуляции и страха смерти, а не буквальный процесс.
+  assumptions_en:
+  - A higher form of life exists on the other side.
+  - People feed it at death.
+  assumptions_ru:
+  - По ту сторону существует высшая форма жизни.
+  - Люди служат ей пищей в момент смерти.
+  evidence:
+  - source: self
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:13
+    quote: people are not just manipulated, but simply devoured alive
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-amulets-charlatan-view
+  claim_en: The article says representatives of the human race with high social status claim from childhood that amulets,
+    talismans, Kris blades, Vajras and artifacts are inventions of charlatans, and that their consciousness is controlled
+    mentally.
+  claim_ru: Статья говорит, что люди с высоким социальным статусом с детства твердят, что амулеты, талисманы, крисы, ваджры
+    и артефакты - выдумки шарлатанов, а их сознание контролируется на ментальном уровне.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:15
+    quote: all of these are inventions of charlatans
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-status-from-mind-control
+  claim_en: The author claims that the social status and power of such people are direct consequences of mental control from
+    the other reality.
+  claim_ru: Автор утверждает, что социальный статус и власть этих людей - прямое следствие ментального контроля из той реальности.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:15
+    quote: their social status and existing social power are direct consequences of mental control from that reality
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-right-side-term
+  claim_en: The term 'right side' is defined as all phenomena beyond our reality; the author says what happens there affects
+    us more than what happens here.
+  claim_ru: Термин 'правая сторона' определён как все явления за пределами нашей реальности; автор говорит, что происходящее
+    там влияет на нас сильнее, чем происходящее здесь.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: 'none — normative: the record is wrong only if the document does not say this'
+  falsifiable_by_ru: 'нет — нормативное: запись неверна, только если документ этого не говорит'
+  alternatives_en:
+  - The term is a coined label for any phenomena beyond ordinary reality, with no independent referent.
+  alternatives_ru:
+  - Термин - придуманная метка для любых явлений вне обычной реальности, без независимого референта.
+  assumptions_en:
+  - Such phenomena exist and affect us.
+  assumptions_ru:
+  - Такие явления существуют и влияют на нас.
+  evidence:
+  - source: self
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:16
+    quote: We introduced this concept to describe all phenomena beyond our reality.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-right-hemisphere-naming
+  claim_en: The author explains the name 'right side' by saying that on brief access there the right hemisphere is highly
+    active and systemically has an outlet to that reality.
+  claim_ru: Автор объясняет название 'правая сторона' тем, что при кратком доступе туда правое полушарие высоко активно и
+    системно имеет выход в ту реальность.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:16
+    quote: our right hemisphere is highly active, and it systemically has an outlet to that reality
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-siamese-twins
+  claim_en: 'The article cites statistics from clinics separating Siamese twins: blood pressure and pulse rise sharply during
+    separation and stabilise only when the twins are together again or hold hands; it reads this as the twins remaining a
+    whole on the right side.'
+  claim_ru: 'Статья приводит статистику клиник по разделению сиамских близнецов: давление и пульс резко растут при разделении
+    и стабилизируются лишь когда близнецы снова вместе или держатся за руки; это трактуется как то, что близнецы остаются
+    целым на правой стороне.'
+  type: causal
+  polarity: positive
+  scope_en: No clinic, study, year or figure is named; the physiological claim is stated without a reference.
+  scope_ru: Ни клиника, ни исследование, ни год, ни цифры не названы; физиологическое утверждение дано без ссылки.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: Published clinical records of separations showing no such rise and stabilisation pattern, or a pattern
+    that depends on touch or proximity alone rather than on a right-side unity.
+  falsifiable_by_ru: Опубликованные клинические данные о разделениях, где такого роста и стабилизации нет, либо картина объясняется
+    одним лишь касанием или близостью, а не единством на правой стороне.
+  alternatives_en:
+  - Stress and relief of physical contact explain the vital signs of separated twins.
+  alternatives_ru:
+  - Стресс и успокаивающий физический контакт объясняют показатели близнецов при разделении.
+  assumptions_en:
+  - The cited statistics exist and show this pattern.
+  - The twins remain whole on the right side.
+  assumptions_ru:
+  - Упомянутая статистика существует и показывает такую картину.
+  - Близнецы остаются целым на правой стороне.
+  evidence:
+  - source: siamese-twins-statistics-implicit
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:16
+    quote: their stabilization occurs only when they are back together after the operation or hold hands again
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'yes'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): siamese-twins-statistics-implicit — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-doctors-do-not-understand
+  claim_en: The author says doctors do not understand that physically separating twins on the left side leaves them whole
+    on the right side, and that science and technology to separate things there do not exist.
+  claim_ru: 'Автор говорит, что врачи не понимают: физически разделяя близнецов слева, они оставляют их целыми справа, а науки
+    и технологий для разделения там нет.'
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:16
+    quote: doctors do not understand that by physically separating them here on the left side, they remain a whole on the
+      right side
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-paradigm-blocks
+  claim_en: The author argues that science cannot start forming anything there because the accepted paradigm says that plane
+    does not exist, while that paradigm is itself imposed from the right side.
+  claim_ru: Автор доказывает, что наука не может начать там ничего строить, потому что принятая парадигма отрицает эту плоскость,
+    а сама парадигма навязана с правой стороны.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:16
+    quote: How can we start forming something if the paradigm is accepted that it does not exist?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-technologies-25-years
+  claim_en: The author and colleagues say they have developed numerous technologies and conducted many studies over more than
+    25 years and identified patterns between the left and right sides of reality; no study is named.
+  claim_ru: Автор с коллегами говорит, что за более чем 25 лет разработал множество технологий и провёл много исследований
+    и выявил закономерности между левой и правой сторонами реальности; ни одно исследование не названо.
+  type: personal-account
+  polarity: positive
+  scope_en: Self-reported by the research group of the author; no data or publication is referenced.
+  scope_ru: Самоотчёт исследовательской группы автора; данные и публикации не указаны.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: author-experience-warrior-path
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:18
+    quote: Over the course of more than 25 years of conducting them, we have identified many patterns and interconnections
+      between the left and right sides of reality.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim adds "no study is named", which the quote does not state (absence is not in the text); the quote itself
+      supports only the 25 years of technologies and patterns. | Source check 2026-12-11 (run-arcanum12th-documents-1101):
+      author-experience-warrior-path — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-castaneda-confirmed
+  claim_en: The author says his group found confirmation for practically all facts and phenomena described in the books of
+    Carlos Castaneda, linking left and right sides to Don Juan's Tonal and Nagual.
+  claim_ru: Автор говорит, что его группа нашла подтверждение практически всем фактам и явлениям из книг Карлоса Кастанеды
+    и сопоставляет левую и правую стороны с тоналем и нагуалем дона Хуана.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: An independent check of the group's records against Castaneda's books finding no matching facts, or the
+    group publishing none of its records.
+  falsifiable_by_ru: Независимая сверка записей группы с книгами Кастанеды, не находящая совпадений, либо отсутствие публикации
+    записей группы.
+  alternatives_en:
+  - The match is produced by reading the books in a way that fits any result.
+  alternatives_ru:
+  - Совпадение возникает из прочтения книг так, что подходит любой результат.
+  assumptions_en:
+  - Castaneda's books describe facts, not fiction.
+  - The group's observations are comparable with them.
+  assumptions_ru:
+  - Книги Кастанеды описывают факты, а не вымысел.
+  - Наблюдения группы с ними сопоставимы.
+  evidence:
+  - source: castaneda-books
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:18
+    quote: we have found confirmation for practically all the facts and phenomena described in the books of Carlos Castaneda
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): castaneda-books — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-places-not-equivalent
+  claim_en: 'The author reports that not all places in physical space are equivalent: people feel and act differently in different
+    places, even when brought there blindfolded, because each place has its own right side.'
+  claim_ru: 'Автор сообщает, что не все места физического плана равноценны: люди по-разному чувствуют и действуют в разных
+    местах, даже если их привели туда с завязанными глазами, ведь у каждого места своя правая сторона.'
+  type: observation
+  polarity: positive
+  scope_en: No procedure, sample or measurement given.
+  scope_ru: Методика, выборка и измерения не приведены.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: Blind placement of people in different places with recorded states and actions showing no difference
+    between places.
+  falsifiable_by_ru: Слепое размещение людей в разных местах с записью состояний и действий, не показывающее различий между
+    местами.
+  alternatives_en:
+  - Expectation, noise, light, temperature and smell differ between places.
+  alternatives_ru:
+  - Различаются ожидания, шум, свет, температура и запах мест.
+  assumptions_en:
+  - The group's observations were made under the conditions described.
+  assumptions_ru:
+  - Наблюдения группы сделаны в описанных условиях.
+  evidence:
+  - source: author-experience-warrior-path
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:20
+    quote: People experience not only different psychoemotional states in different places, even if they are brought there
+      blindfolded
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): author-experience-warrior-path — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-cleansing-depression
+  claim_en: The author reports that in practice with people many pathological mental problems, including severe depression,
+    can be alleviated by a cleansing procedure with elementary makeshift means.
+  claim_ru: Автор сообщает, что в практике работы с людьми многие патологические психические проблемы, включая тяжёлую депрессию,
+    можно легко облегчить процедурой очищения простыми подручными средствами.
+  type: observation
+  polarity: positive
+  scope_en: A health-related claim made without cases, numbers or controls; it is not medical evidence.
+  scope_ru: Утверждение о здоровье без случаев, чисел и контроля; это не медицинское свидетельство.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: A controlled comparison of the cleansing with a sham procedure showing no difference in depression scores.
+  falsifiable_by_ru: Контролируемое сравнение очищения с имитацией, не показывающее различий в оценках депрессии.
+  alternatives_en:
+  - Attention, expectation and the passing of the episode explain the relief.
+  alternatives_ru:
+  - Внимание, ожидание и естественное проходящее течение эпизода объясняют облегчение.
+  assumptions_en:
+  - Cases were severe depression, correctly identified, and relief was due to the cleansing.
+  assumptions_ru:
+  - Случаи были тяжёлой депрессией, диагностированной верно, а облегчение вызвано очищением.
+  evidence:
+  - source: author-experience-warrior-path
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:22
+    quote: many pathological problems of a mental nature, including severe cases of depression, can be easily alleviated through
+      a cleansing procedure
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): author-experience-warrior-path — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-cleansing-castaneda-smoke
+  claim_en: The article retells Castaneda's teaching that this cleansing is done by being in rarefied environments such as the
+    smoke of leaves, and that it avoids heavy tranquilizers.
+  claim_ru: Статья пересказывает учение Кастанеды, что такое очищение — пребывание в разрежённой среде, например в дыму листьев,
+    и что это позволяет избежать тяжёлых транквилизаторов.
+  type: teaching
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: castaneda-books
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:22
+    quote: Carlos Castaneda describes this as being in rarefied environments, for example, in the smoke of leaves.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): castaneda-books — not-checkable.'
+  external: caveat
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-egregores-struggle-studied
+  claim_en: The author says his group studied egregores and their influence on consciousness, and technologies of struggle,
+    resistance and strategy for actions on the right side.
+  claim_ru: Автор говорит, что его группа изучала эгрегоры и их влияние на сознание, а также технологии борьбы, сопротивления
+    и стратегии действий на правой стороне.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: author-experience-warrior-path
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:24
+    quote: We have studied the work of egregores, and their influence on consciousness
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): author-experience-warrior-path — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-comic-plan
+  claim_en: The author announces a comic that will tell the real story of events on the group's way to the Spirit, as a way
+    to tell the world about it with texts and pictures.
+  claim_ru: Автор анонсирует комикс, в котором расскажет реальную историю событий на пути группы к Духу, чтобы рассказать
+    миру в текстах с картинками.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: 'none — normative: the record is wrong only if the document does not say this'
+  falsifiable_by_ru: 'нет — нормативное: запись неверна, только если документ этого не говорит'
+  alternatives_en:
+  - The comic is never published.
+  alternatives_ru:
+  - Комикс не будет опубликован.
+  assumptions_en:
+  - The author and group carry out the announced plan.
+  assumptions_ru:
+  - Автор и группа выполнят заявленный план.
+  evidence:
+  - source: self
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:24
+    quote: We will create a comic, in it, we will tell the real story of events that happened to us on our way to the Spirit.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-comic-teaches-magic
+  claim_en: The article promises that readers will learn about the world of Magic and Mages and the right side from the comics,
+    which would arm them to fight for their souls.
+  claim_ru: Статья обещает, что читатели узнают из комиксов о мире Магии и Магов и о правой стороне, что вооружит их для борьбы
+    за свои души.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:26
+    quote: You will learn much about the world of Magic and Mages
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-opposition-expected
+  claim_en: The author foresees that those on the right side do not want readers free and will try to stop the project.
+  claim_ru: Автор предвидит, что те, кто на правой стороне, не желают читателям свободы и будут пытаться остановить проект.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:26
+    quote: We foresee that those on the right side do not wish you freedom.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-discredit-expected
+  claim_en: The author predicts that obsessed and inadequate people and their communities will be drawn in to discredit the
+    authors in every possible way.
+  claim_ru: Автор предсказывает, что одержимых и неадекватных людей и их сообщества вовлекут, чтобы всячески дискредитировать
+    авторов.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: self
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:28
+    quote: They will discredit us in every possible way.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-epistemic-critics
+  claim_en: 'Critics of the project are pre-classified as instruments of the right side: obsessed and inadequate people who
+    will be involved in the matter, so objections are anticipated as part of the story.'
+  claim_ru: 'Критики проекта заранее отнесены к орудиям правой стороны: одержимым и неадекватным людям, которых вовлекут в
+    дело, так что возражения предусмотрены сюжетом.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: Critics being shown to act independently of any right-side influence would not matter to the text; the
+    record is wrong only if the text does not pre-classify critics.
+  falsifiable_by_ru: Независимость критиков от влияния правой стороны текста не затрагивает; запись неверна, только если текст
+    не относит критиков заранее к ней.
+  alternatives_en:
+  - Critics object for ordinary reasons of evidence.
+  alternatives_ru:
+  - Критики возражают по обычным причинам, связанным с доказательствами.
+  assumptions_en:
+  - Objections are part of the story told.
+  assumptions_ru:
+  - Возражения - часть рассказываемой истории.
+  evidence:
+  - source: self
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:28
+    quote: They will involve all obsessed and inadequate people in the matter.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507
+- id: f-warrior-path-castaneda-as-part-of-path
+  claim_en: The author likens the comic to Castaneda's works, which became part of the group's own path.
+  claim_ru: Автор уподобляет комикс трудам Кастанеды, которые стали частью пути группы.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  evidence:
+  - source: castaneda-books
+    locator: documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:28
+    quote: just as Carlos Castaneda's works became part of our path in their time
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): castaneda-books — not-checkable.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-arcanum12th-documents-0507

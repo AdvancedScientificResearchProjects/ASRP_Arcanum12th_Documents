@@ -1,0 +1,100 @@
+standard: asrp-knowledge/1.2
+corner: arcanum12th-documents
+document:
+  id: d-why-production-telephony-breaks-not-on-the-api-but-on-stat
+  path: documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation
+  title_en: Why Production Telephony Breaks Not on the API, But on State Reconciliation
+  title_ru: Почему production-телефония ломается не на API, а на сверке состояний
+  author_en: 'Mykhailo Kapustin (metadata: ''Original work by Mykhailo Kapustin''; the text itself has no byline)'
+  genre: practice-guide
+  topic: ai-and-software
+  series:
+    id: production-telephony-systems
+    part: 3
+    of: 4
+  thesis_en: Integrating a call centre with an external cloud PBX is hard not because of API calls but because the PBX, media
+    gateway, backend and UI each hold their own version of call state; the answer is a convergence system (local mirror, direct
+    mutations, webhooks and a reaper, with buffering of out-of-order events, rollback of failed claims and a willingness to
+    revert a whole design), not a thin API integration.
+  thesis_ru: Интеграция колл-центра с внешней облачной PBX сложна не вызовами API, а тем, что PBX, медиашлюз, бэкенд и интерфейс
+    держат каждый свою версию состояния звонка; ответ — система сходимости (локальное зеркало, прямые мутации, вебхуки и reaper,
+    буферизация событий не по порядку, откат неудачных захватов и готовность откатить весь дизайн), а не тонкая API-интеграция.
+  rests_on:
+  - finding: f-statesync-two-truths
+    relation: supports
+  - finding: f-statesync-direct-query-problems
+    relation: supports
+  - finding: f-statesync-local-mirror-architecture
+    relation: supports
+  - finding: f-statesync-three-paths
+    relation: supports
+  - finding: f-statesync-design-rule
+    relation: supports
+  - finding: f-statesync-race-event-before-write
+    relation: supports
+  - finding: f-statesync-race-diagnosis
+    relation: supports
+  - finding: f-statesync-race-fix-buffer-replay
+    relation: supports
+  - finding: f-statesync-db-not-strictly-downstream
+    relation: supports
+  - finding: f-statesync-claim-two-steps-false-positive
+    relation: supports
+  - finding: f-statesync-ring-all-mechanism
+    relation: supports
+  - finding: f-statesync-fully-reverted
+    relation: supports
+  - finding: f-statesync-takeaway-rules
+    relation: supports
+  - finding: f-statesync-answer-supervision-caveat
+    relation: qualifies
+  source_base_en: 'The article rests entirely on the author''s experience of one unnamed production integration: three bug
+    cases, a ring-all queue, and a reverted and rebuilt design. No vendor, number, date, repository or log is given (only
+    ''every fifteen minutes'' and ''about an hour'' as parameters). Explicit citations are only links to parts one and two
+    of the author''s own series. The claims are engineering lessons (E0/E1) that cannot be checked from the text; one caveat
+    (answer supervision on some routes) is stated against its own rebuilt design.'
+  source_base_ru: 'Статья целиком опирается на опыт автора по одной безымянной production-интеграции: три случая багов, очередь
+    «звонить всем», откаченный и перестроенный дизайн. Не названы поставщик, числа, даты, репозиторий и логи (параметры —
+    только «каждые пятнадцать минут» и «около часа»). Явные ссылки — только на части 1 и 2 собственной серии автора. Утверждения
+    — инженерные уроки (E0/E1), проверить их по тексту нельзя; одна оговорка (контроль ответа на некоторых маршрутах) высказана
+    против собственного перестроенного дизайна.'
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue
+    relation: part_of_series
+    note_en: Part one of the series, linked at line 13.
+    evidence: content.en.md:13
+    note_ru: Часть первая серии, ссылка в строке 13.
+  - document: documents/anatomy-of-a-phone-call
+    relation: part_of_series
+    note_en: Part two, linked at line 13; Leg A/Leg B model this article assumes.
+    evidence: content.en.md:13
+    note_ru: Часть вторая, ссылка в строке 13; модель Leg A/Leg B, на которую опирается эта статья.
+  - document: documents/the-voice-ai-agent-that-doesnt-own-the-call
+    relation: part_of_series
+    note_en: Part four of the series; its own text (line 9 of that document) names this article as part three.
+    evidence: thematic
+    note_ru: Четвёртая часть серии; она называет эту статью частью третьей (см. строку 9 той статьи).
+  links_research: []
+  links_other_hubs:
+  - target: 'publication: Kapustin2000 technical-articles series ''Production Telephony Systems'''
+    relation: part_of
+    note_en: Part three of four per the sibling articles; the series lives in the author's GitHub publications.
+    note_ru: Часть третья из четырёх по соседним статьям; серия живёт в публикациях автора на GitHub.
+  open_questions_en:
+  - Which PBX, media gateway and product are meant (none is named)?
+  - How often did the three failure cases occur, and how was the fix verified?
+  - Which merge was reverted, and in which repository?
+  - How is answer supervision resolved after the rebuild?
+  origin: agent:2026-12-09:run-arcanum12th-documents-0306
+  author_ru: 'Михаил Капустин (метаданные: «Original work by Mykhailo Kapustin»; в самом тексте подписи нет)'
+  open_questions_ru:
+  - Какие именно PBX, медиашлюз и продукт имеются в виду (ничего не названо)?
+  - Как часто случались три описанных сбоя и как проверялось исправление?
+  - Какой мерж был откачен и в каком репозитории?
+  - Как решена проблема контроля ответа (answer supervision) после перестройки?
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-arcanum12th-documents-0623v
+    verified_at: '2026-12-09'
