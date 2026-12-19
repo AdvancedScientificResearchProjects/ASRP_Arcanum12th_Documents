@@ -9,8 +9,8 @@ All 68 texts of the hub, grouped by the year the school's site first published t
 | | |
 |---|---:|
 | Texts | 68 |
-| In Russian and English | 47 |
-| Russian only | 20 |
+| In Russian and English | 46 |
+| Russian only | 21 |
 | English only | 1 |
 | Picture records | 874 |
 | Picture files kept in the hub | 220 |
@@ -81,7 +81,7 @@ All 68 texts of the hub, grouped by the year the school's site first published t
 - [RS Latch Explained: How the Simplest Memory Element Works](../documents/rs-latch-explained-how-the-simplest-memory-element-works/README.md) — shelf: [Electronics and operating systems](shelves/electronics-and-systems.md) · Russian only · explainer · pictures kept / recorded: 0 / 0
 - [Understanding the I²C Bus: Principles, Wiring, and Communication Basics](../documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/README.md) — shelf: [Electronics and operating systems](shelves/electronics-and-systems.md) · Russian only · course fragment · pictures kept / recorded: 0 / 0
 - [Profiling Autopilot Systems on QNX with Intel SEAPI: QNX – Remarkable Present or Brilliant Future?](../documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/README.md) — shelf: [Electronics and operating systems](shelves/electronics-and-systems.md) · RU and EN · explainer · pictures kept / recorded: 0 / 0
-- [Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives](../documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/README.md) — shelf: [ASRP research and biomedicine](shelves/asrp-research.md) · RU and EN · review · pictures kept / recorded: 0 / 0
+- [Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives](../documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/README.md) — shelf: [ASRP research and biomedicine](shelves/asrp-research.md) · Russian only · review · pictures kept / recorded: 0 / 0
 - [Voice AI systems based on Jambonz: from telephony to human-machine dialogue](../documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/README.md) — shelf: [Telephony and voice AI](shelves/telephony.md) · RU and EN · explainer · pictures kept / recorded: 0 / 5
 - [Building AI Agent Infrastructure: Three Paths from Chaos to Scalable Systems](../documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/README.md) — shelf: [AI and software engineering](shelves/ai-and-software.md) · Russian only · explainer · pictures kept / recorded: 0 / 6
 - [TRON - Japan, the 1980s: the birth of an OS that was ahead of its time](../documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/README.md) — shelf: [Electronics and operating systems](shelves/electronics-and-systems.md) · Russian only · explainer · pictures kept / recorded: 0 / 0
