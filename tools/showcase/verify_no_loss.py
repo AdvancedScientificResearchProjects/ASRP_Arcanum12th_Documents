@@ -14,6 +14,7 @@ Ported from ASRP_Agents_Hierarchy tools/showcase/verify_no_loss.py. Differences,
     spaces, such as the old STRUCTURE tree);
   * a pre-existing file other than README.md may differ only if listed with a reason under "modified" in
     waivers.json (one pure broken-link fix);
+  * a rename may be waived with a reason under "renamed" (from/to) in waivers.json (one portrait .bin -> .jpeg);
   * optional H14 runs the hierarchy's SVG instrument on guide/figures/*.svg (--audit-svg <hierarchy checkout>).
 
 Hard checks (exit 1 on any failure):
@@ -128,14 +129,15 @@ def main():
     wmod = {w["path"] for w in waivers.get("modified", [])}
     wadd = [w["path"] for w in waivers.get("added", [])]
     allowed_mod = {OLD} | wmod
+    wren = {w["from"]: w["to"] for w in waivers.get("renamed", [])}
 
     t0, t1 = tree(base), tree(ref)
-    bad = [p for p, v in t0.items() if p not in allowed_mod and t1.get(p) != v]
+    bad = [p for p, v in t0.items() if p not in allowed_mod and t1.get(p) != v and p not in wren]
     check("H2 all base files unchanged at ref (blob ids)", not bad, f"{len(t0)} files at base; {len(bad)} differ: {bad[:5]}; {len(wmod)} waived link fix")
 
     ns = [ln.split("\t") for ln in git("diff", "--name-status", "-M", base, ref).splitlines()]
     mod = sorted(x[1] for x in ns if x[0] == "M")
-    other = [x for x in ns if x[0] not in ("M", "A")]
+    other = [x for x in ns if x[0] not in ("M", "A") and not (x[0].startswith("R") and wren.get(x[1]) == x[2])]
     check("H3 only README.md (and waived fixes) modified, nothing deleted or renamed", set(mod) <= allowed_mod and not other,
           f"modified={mod} other={other[:3]}")
     added = sorted(x[1] for x in ns if x[0] == "A")

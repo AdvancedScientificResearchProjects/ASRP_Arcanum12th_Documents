@@ -15,14 +15,13 @@
 | Вид текста | обзор |
 | Тип в выгрузке сайта | `lesson` |
 | Опубликован | 2025-09-29 |
-| Языки | русский и английский |
+| Языки | только русский |
 | Изображения | записей: 0, файлов в хабе: 0, утеряно в источнике: 0 |
 | Слов в тексте | 3 723 |
 
 ## Читать
 
 - [Текст на русском](../../documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md)
-- [Текст на английском](../../documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md)
 - [Обе версии на одной странице](../../documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/index.md)
 
 ## Файлы

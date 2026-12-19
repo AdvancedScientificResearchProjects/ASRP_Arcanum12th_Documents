@@ -461,7 +461,7 @@ Serotonin, produced by the pineal gland, is responsible for the following proces
 - ***stimulation of digestion***;
 - ***impact on egg cell maturation in women***.
 
-Translate to English ["Spatial](images/1-klrqig4pet1kqh2abt-how/metadata.yaml)
+["Spatial](images/1-klrqig4pet1kqh2abt-how/metadata.yaml)
 
 *Spatial model of the molecule dimethyltryptamine .*
 

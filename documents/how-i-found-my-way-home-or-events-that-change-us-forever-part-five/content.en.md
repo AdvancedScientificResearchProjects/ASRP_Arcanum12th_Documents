@@ -44,14 +44,12 @@ And at that moment, as soon as the beams of the spotlights illuminated this bird
 
 He was not large, about four meters in diameter and a meter in height, silver or steel-colored, without any distinguishing marks or identification, no drawings, no paint. I did not understand the principles on which it flew, there was no sound at all, something similar I only observed later when watching an owl fly at night. And then it began to smoothly drift away from me, towards the poplars planted like a hedge around a house, as tall as a five-story building. Suddenly I realized that everyone had to see this. I started shouting at the top of my lungs—***saucer***, and ran into the house, causing a commotion among all the household members. My maneuver was foolish and useless; it would have been better to just observe it for as long as possible without scaring anyone with my crazy behavior. And then simply come and sketch everything; if I had the experience I have now, that's exactly what I would have done. Running out onto the street from this contraption, I only found broken branches between the poplars in the direction the contraption flew off. And the event remained etched in my memory forever. As I wrote this material and conducted research, I also tried to find the most rational earthly origin of this object in order to maintain adequate criticism. I managed to discover something, but that will be discussed in the next part.
 
-Translate to English
-
 - [***Beginning***](https://link.medium.com/MFPsYqmwVgb)
 - [***Background (Part Two)***](https://link.medium.com/kbFKJYwwVgb)
 - [***Background (Part Three)***](https://link.medium.com/tMiUPaiZWgb)
 - [***Background (Part Four)***](https://link.medium.com/mdVSrgmaZgb)
 
-Horizontal Rule
+---
 
 - [***Continuation (Part Six)***](https://link.medium.com/a1HGMI84ehb)
 - [***Continuation (Part Seven)***](https://link.medium.com/8Yq7mUKNghb)

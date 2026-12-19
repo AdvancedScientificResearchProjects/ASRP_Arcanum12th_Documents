@@ -278,7 +278,7 @@ We’ll use the `query` mode to initialize a session with a predefined state:
     "lastUpdateTime": 1753711142.2750449,
     "userId": "user_id",
     "appName": "app_name",
-    "id": "2971967285494808576",
+    "id": "<session-id>",
     "events": []
   }
 }
@@ -369,12 +369,12 @@ After this interaction, you can query the session state again using `query` mode
       "customMetadata": null,
       "actions": [Object],
       "partial": null,
-      "id": "2337804162965700608"
+      "id": "<session-id>"
     }
   ],
   "appName": "app_name",
   "userId": 'bec12377-b51e-4172-b7f3-d287012490f6',
-  "id": '8160114056225619968',
+  "id": '<session-id>',
   "state": {
      "user": {
             "gender": "man",

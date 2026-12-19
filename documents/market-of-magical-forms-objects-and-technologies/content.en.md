@@ -1,4 +1,3 @@
-Horizontal Rule
 ### Closed Market of Artifacts - Fragment of the Course 'Artifacts'
 
 [Campbell](images/1-isz0d-1qe-avhwmhd-ufeg/metadata.yaml)

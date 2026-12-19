@@ -2,7 +2,6 @@
 
 ## EN
 
-Horizontal Rule
 ### How to Call the “Other Side,” or the Phenomenon of Electronic Voice
 
 [Stylized](images/0-braxwpyqighnb2vv/metadata.yaml)
