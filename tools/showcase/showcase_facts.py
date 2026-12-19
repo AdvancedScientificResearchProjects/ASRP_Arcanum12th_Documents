@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parents[2]
 # Base of the showcase layer: the hub's README as on the default branch (main), at the tip of the
 # knowledge-corner branch this layer is stacked on (README.md there is byte-identical to main's).
 TAG = "pre-showcase-2026-12"
-TAG_COMMIT = "52d1e4fd7ab8453eed98a8bcdcd1dee683c62136"
+TAG_COMMIT = "e9b53298d0a345ab08685ee1a24d9e725bc2179c"
 LANGS = ("en", "ru")
 SHELVES = ROOT / "guide" / "data" / "shelves.yaml"
 

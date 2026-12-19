@@ -6,7 +6,7 @@
 
 Sources cited by the most texts, what rests on each, and the heavily used ones nobody identified.
 
-799 sources: unresolved 317 · probable 294 · resolved 188. Reach = texts citing the source (`cited_in`). If it fell = findings whose evidence names it.
+799 sources: probable 330 · unresolved 257 · resolved 212. Reach = texts citing the source (`cited_in`). If it fell = findings whose evidence names it.
 
 ## Widest reach (top 25)
 
@@ -23,12 +23,12 @@ Sources cited by the most texts, what rests on each, and the heavily used ones n
 - `series-part-1` Voice AI Systems Powered by Jambonz (author's earlier article) — kind: own-publication · identified: resolved · texts: 3 · if it fell: findings: 3
 - `lmstudio-docs` LM Studio official site and developer docs — kind: web · identified: resolved · texts: 2 · if it fell: findings: 18
 - `arecibo-message-1974` Arecibo message (Arecibo Observatory transmission of 16 Nov 1974 towards M13) — kind: web · identified: resolved · texts: 2 · if it fell: findings: 9
-- `nvidia-blog` NVIDIA Blog: Accelerate Larger LLMs Locally on RTX With LM Studio — kind: web · identified: resolved · texts: 2 · if it fell: findings: 7
+- `nvidia-blog` How to Accelerate Larger LLMs Locally on RTX With LM Studio — kind: web · identified: resolved · texts: 2 · if it fell: findings: 7
 - `castaneda-teachings-of-don-juan` The Teachings of Don Juan: A Yaqui Way of Knowledge — kind: book · identified: resolved · texts: 2 · if it fell: findings: 6
 - `castaneda-eagles-gift` The Eagle's Gift (Carlos Castaneda, first published 1981) — kind: book · identified: resolved · texts: 2 · if it fell: findings: 4
 - `rfc-3261` RFC 3261 - SIP: Session Initiation Protocol — kind: other · identified: resolved · texts: 2 · if it fell: findings: 4
 - `castaneda-power-of-silence` The Power of Silence (Carlos Castaneda) — kind: book · identified: resolved · texts: 2 · if it fell: findings: 2
-- `series-part-2` How a Call Works in Programmable Telephony — kind: own-publication · identified: unresolved · texts: 2 · if it fell: findings: 1
+- `series-part-2` How a Call Works in Programmable Telephony: Inbound, Outbound, Leg A, and Leg B — kind: own-publication · identified: probable · texts: 2 · if it fell: findings: 1
 - `banchenko-artifacts-course` 'Artifacts \| Amulets' - technologies of creation and usage, fragment of the course 'Artifacts' (Medium) — kind: course · identified: probable · texts: 2 · if it fell: findings: 0
 - `banchenko-tarot-book-litres` "A short course on fortune-telling with Tarot cards for beginners" (Litres) — kind: book · identified: probable · texts: 2 · if it fell: findings: 0
 - `magic-tradition` 'Magic' as understood and applied by Mages (the author's school): seven bodies, Genius, Sephiroth, Tarot system — kind: tradition · identified: unresolved · texts: 1 · if it fell: findings: 32
@@ -36,6 +36,4 @@ Sources cited by the most texts, what rests on each, and the heavily used ones n
 - `production-integration` The author's production call-centre telephony integration (cloud PBX, media gateway, backend), unnamed and unreferenced — kind: personal-experience · identified: unresolved · texts: 1 · if it fell: findings: 26
 - `docling` Docling (open-source platform, as described in the article) — kind: other · identified: probable · texts: 1 · if it fell: findings: 25
 
-## Gaps: unresolved sources cited by two or more texts · 1
-
-- `series-part-2` How a Call Works in Programmable Telephony — kind: own-publication · texts: 2 · findings: 1
+## Gaps: unresolved sources cited by two or more texts · 0

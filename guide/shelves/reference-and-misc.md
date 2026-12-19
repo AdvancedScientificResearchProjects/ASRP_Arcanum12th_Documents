@@ -16,11 +16,11 @@ Texts that fit none of the other shelves.
 
 ## What the corpus-level claims say about this shelf
 
-8 of the hub's 51 claims about the whole corpus rest on texts of this shelf. `stated`: passed an independent check. `open`: failed it; a lead, not a finding. Full wording, members and the checker's notes: [`knowledge/claims.yaml`](../../knowledge/claims.yaml).
+8 of the hub's 48 claims about the whole corpus rest on texts of this shelf. `stated`: passed an independent check. `open`: failed it; a lead, not a finding. Full wording, members and the checker's notes: [`knowledge/claims.yaml`](../../knowledge/claims.yaml).
 
 - `stated` · `c-assembly-point-castaneda-plus-chakras`: The assembly point rests on Castaneda for the term (a luminous point on the cocoon seen by seers), while the chakra scale (Anahata, Ajna), the extrasensory channels and the link to castes are the author's own additions that the quoted Castaneda passages do not contain.
 - `stated` · `c-assembly-point-central`: Seven documents make the position of the assembly point the master variable of the teaching: it decides what a person perceives, which caste and abilities they have, and Magic is defined as its controlled movement by spells, artifacts and practice.
-- `stated` · `c-chakra-gland-map`: The chakra-to-plexus-and-gland map is stated in the crystals article as a hypothesis in its own voice, and the pineal gland is tied to Ajna and 'true vision' in the 2020 teaching; the DAAT study's audit counts zero empirical sources for the map and finds no glands or plexuses in the Sanskrit source.
+- `stated` · `c-chakra-gland-map`: The chakra-to-plexus-and-gland map is stated in the crystals article as a hypothesis in its own voice, and the pineal gland is tied to Ajna and 'true vision' in the 2020 teaching.
 - `stated` · `c-commercial-frame`: Twenty-five documents promote the author's courses, books, services or donations, and the 2020-2021 teaching texts often end in a paid offer; several price courses and services in troy ounces of gold.
 - `stated` · `c-mechanisms-deferred-to-own-articles`: Six documents defer their key mechanisms (Gaia feedback, castes, the assembly point, the Spell, the seven bodies) to the author's own other articles, posts and courses, which are linked but not reproduced; the corpus holds 102 own-publication sources in 36 documents.
 - `open` · `c-ancient-civilisations-ahead`: Five documents teach that earlier civilisations (Atlantis, Egypt, civilisations that perished before ours) had a science ahead of today's — biogenic Atlantis, the Helm of Ra, mummification for rebirth, Mages who kept their memory — on the authority of an unnamed tradition.

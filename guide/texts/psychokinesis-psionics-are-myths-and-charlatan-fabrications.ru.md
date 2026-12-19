@@ -4,7 +4,7 @@
 
 > [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Магия, артефакты и эзотерические системы](../shelves/magic-and-artifacts.ru.md) · [English](../../documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/README.md) | Русский
 >
-> **Запись уголка знаний:** [psychokinesis-psionics-are-myths-and-charlatan-fabrications.yaml](../../knowledge/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications.yaml) · [находок: 36](../../knowledge/findings/psychokinesis-psionics-are-myths-and-charlatan-fabrications.yaml), основных: 10, ни одна не выше E1.
+> **Запись уголка знаний:** [psychokinesis-psionics-are-myths-and-charlatan-fabrications.yaml](../../knowledge/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications.yaml) · [находок: 37](../../knowledge/findings/psychokinesis-psionics-are-myths-and-charlatan-fabrications.yaml), основных: 10, ни одна не выше E1.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Психокинез и псионика не мифы: статья собирает биорадиационные и «кроличьи» работы советского времени, интерес спецслужб, использование в полиции и крупный платный рынок, добавляет собственные заявления автора и говорит, что такие способности можно тренировать через «Искусство сновидения».
 
 Узнайте больше о дебатах вокруг психокинеза и псионики: являются ли они реальными явлениями или просто продуктами воображения?

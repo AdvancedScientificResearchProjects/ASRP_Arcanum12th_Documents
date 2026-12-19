@@ -30,7 +30,7 @@ AI agents, local language models, developer tools, NLP pipelines and voice syste
 
 ## What the corpus-level claims say about this shelf
 
-9 of the hub's 51 claims about the whole corpus rest on texts of this shelf. `stated`: passed an independent check. `open`: failed it; a lead, not a finding. Full wording, members and the checker's notes: [`knowledge/claims.yaml`](../../knowledge/claims.yaml).
+8 of the hub's 48 claims about the whole corpus rest on texts of this shelf. `stated`: passed an independent check. `open`: failed it; a lead, not a finding. Full wording, members and the checker's notes: [`knowledge/claims.yaml`](../../knowledge/claims.yaml).
 
 - `stated` · `c-asrp-self-description-varies`: When ASRP is named, it is described differently from text to text: a transatlantic research infrastructure for AI, blockchain and consciousness research, a transatlantic holding of companies, a company developing educational projects, the builder of the journal ASRP.science, and a house with a biomedical department developing time-based therapies.
 - `stated` · `c-decomposition-without-metric`: Two articles report that splitting one overloaded agent into several narrow agents improved quality, and neither gives a metric for the decline or the improvement.
@@ -38,6 +38,5 @@ AI agents, local language models, developer tools, NLP pipelines and voice syste
 - `open` · `c-architecture-not-model`: Five technical articles make one point: AI agents become reliable through architecture — clear ownership, decomposition into narrow agents, infrastructure, convergence and testing — not through a better model.
 - `open` · `c-asrp-named-only-from-2025`: ASRP is named in the text of 8 documents, all dated 2025 or later or undated technical articles; none of the 43 documents dated 2020-2024 names ASRP, which there appears only as the author's Magic school, courses and social-media series.
 - `open` · `c-asrp-products-running-vs-planned`: ASRP products are presented both as running and as plans: Arcanum12th is said to already use LLM agents with students and to rest on the ADK prototype, while the Docling article states its journal pilot and teaching modules are plans and its main use case is imagined.
-- `open` · `c-gfs-motivates-app-review-signal`: The App Store review pipeline names GFS research as its motivation and proposes cross-app sentiment as an early social signal for forecasting, while the GFS study records that no aggregate forecast accuracy is stated for GFS and lists no app-review input.
 - `open` · `c-production-experience-unnamed`: The production lessons in four technical articles rest on one unnamed integration or client each: no vendor, date, call count, error rate or log is given, and one article states its record shape is simplified.
 - `open` · `c-telephony-series-one-model`: The four-part Production Telephony series keeps one model throughout: the telephony gateway owns the call legs, the backend owns state and decisions, each leg is stored separately, and the local state converges to the PBX rather than querying it.

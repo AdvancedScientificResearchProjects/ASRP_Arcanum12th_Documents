@@ -9,12 +9,12 @@ Counted from the files of [`knowledge/`](../knowledge/README.md) (the corner's o
 | What | Count |
 |---|---|
 | Document records (`knowledge/documents/`) | 68 |
-| Findings (`knowledge/findings/`) | 2,504: core 618, raw 1886 |
-| Record status | proven 920 · stated 1,389 · open 195 |
-| Basis | study-text 1,449 · own-text 1,040 · own-data 15 |
-| Sources (`knowledge/sources.yaml`) | 799: unresolved 317 · probable 294 · resolved 188 |
-| Claims about the whole corpus (`knowledge/claims.yaml`) | 51: stated 22 · open 29 |
-| Runs (`knowledge/runs/`) | 65 |
+| Findings (`knowledge/findings/`) | 2,513: core 618, raw 1895 |
+| Record status | proven 919 · stated 1,399 · open 195 |
+| Basis | study-text 1,458 · own-text 1,040 · own-data 15 |
+| Sources (`knowledge/sources.yaml`) | 799: probable 330 · unresolved 257 · resolved 212 |
+| Claims about the whole corpus (`knowledge/claims.yaml`) | 48: stated 20 · open 28 |
+| Runs (`knowledge/runs/`) | 67 |
 
 ## Views
 
@@ -24,6 +24,6 @@ Generated from the corner by `tools/build_knowledge_views.py`, in English and Ru
 
 <details><summary>Figure description</summary>
 
-Evidence levels E0 to E4 of the 618 core findings, per shelf. Bars share one scale; empty levels are printed as 0. Below: the 51 claims about the whole corpus, stated or open.
+Evidence levels E0 to E4 of the 618 core findings, per shelf. Bars share one scale; empty levels are printed as 0. Below: the 48 claims about the whole corpus, stated or open.
 
 </details>

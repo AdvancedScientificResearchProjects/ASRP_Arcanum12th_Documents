@@ -6,7 +6,7 @@
 
 The series "How I found my way home", personal stories and essays on one's own path.
 
-18 texts: 15 in Russian and English, 3 Russian only, 0 English only. The knowledge corner keeps 146 core findings for them (E0 68, E1 78; [what the levels mean](../../knowledge/views/README.md)).
+18 texts: 15 in Russian and English, 3 Russian only, 0 English only. The knowledge corner keeps 146 core findings for them (E0 69, E1 77; [what the levels mean](../../knowledge/views/README.md)).
 
 
 ## Series: How I found my way home · 11 texts
@@ -35,7 +35,7 @@ The series "How I found my way home", personal stories and essays on one's own p
 
 ## What the corpus-level claims say about this shelf
 
-26 of the hub's 51 claims about the whole corpus rest on texts of this shelf. `stated`: passed an independent check. `open`: failed it; a lead, not a finding. Full wording, members and the checker's notes: [`knowledge/claims.yaml`](../../knowledge/claims.yaml).
+26 of the hub's 48 claims about the whole corpus rest on texts of this shelf. `stated`: passed an independent check. `open`: failed it; a lead, not a finding. Full wording, members and the checker's notes: [`knowledge/claims.yaml`](../../knowledge/claims.yaml).
 
 - `stated` · `c-assembly-point-castaneda-plus-chakras`: The assembly point rests on Castaneda for the term (a luminous point on the cocoon seen by seers), while the chakra scale (Anahata, Ajna), the extrasensory channels and the link to castes are the author's own additions that the quoted Castaneda passages do not contain.
 - `stated` · `c-assembly-point-central`: Seven documents make the position of the assembly point the master variable of the teaching: it decides what a person perceives, which caste and abilities they have, and Magic is defined as its controlled movement by spells, artifacts and practice.
@@ -55,7 +55,7 @@ The series "How I found my way home", personal stories and essays on one's own p
 - `open` · `c-caste-doctrine-recurs`: Seven documents from 2020-2023 teach that people belong by birth to castes (three human castes plus a caste of Magi) that fix their field of activity, their values and their access to Magic; the doctrine is stated the same way in all of them and rests on no cited work.
 - `open` · `c-closed-citation-network`: The Magic texts cite each other more than any outside work: the Artifacts | Amulets fragment and the Power of Attraction fragment are each cited by 12 documents of the corpus, and the caste articles point to one another and to the paid caste service.
 - `open` · `c-closed-elite-markets`: Four documents describe advanced technologies (magical artifacts, contact with other planes, UAP technology) as held by initiated elites and traded on closed markets, up to trade with extraterrestrial civilisations; no market data or witness is given.
-- `open` · `c-daat-crystal-sold-before-study`: In 2020 texts the DAAT crystal is already a working artifact — grown in a 'Magic Machine', auctioned to students, and said by the author to have 'helped a lot' — while the ASRP DAAT crystal study still has no human data.
+- `open` · `c-daat-crystal-sold-before-study`: In 2020 texts the DAAT crystal is already a working artifact — grown in a 'Magic Machine', auctioned to students, and said by the author to have 'helped a lot'.
 - `open` · `c-evidence-offered-is-own-media`: Where a document offers evidence for a magical effect, it is the author's own media: a video of flame temperature changing, a video the reader is told to watch, a list of the author's tarot posts, and links to student reviews.
 - `open` · `c-personal-accounts-without-witness`: The memoirs' strongest events — a silent disc passing within arm's reach, a 1998 flying object, a year wearing a 'Genetic Bracelet', a winning lottery ticket, threads felt from the hands — rest on the author's recollection alone, and several texts admit gaps in that memory.
 - `open` · `c-pineal-organ-of-magic`: Four documents make the pineal gland the organ of magical perception: it produces adrenochrome for the 'Magical State', its calcification blocks lucid dreaming and extrasensory abilities, it is the organ of 'multidimensional vision' drawn as the Egyptian eye, and it degenerates by 25 in most people.

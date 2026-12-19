@@ -7,7 +7,7 @@
 Where the texts rest on the author's own publications or on ASRP itself.
 
 - Sources of kind `own-publication` or `asrp-study`: 104 of 799.
-- Findings marked ASRP-affiliated (`independence.asrp_affiliated`): yes 2205 · no 294 · unknown 5.
+- Findings marked ASRP-affiliated (`independence.asrp_affiliated`): yes 2215 · no 293 · unknown 5.
 - Findings marked circular (`independence.circular: yes`): 0. In this corner a finding records what a text says, so the text quoting itself is not marked circular; the self-support shows in the table below instead.
 
 ## Own publications cited by the most texts
@@ -20,7 +20,7 @@ Where the texts rest on the author's own publications or on ASRP itself.
 | `asrp-art-know-caste` Know your 'Caste' (service description, author's article on Medium / Facebook) | own-publication | 3 |
 | `lib-force-of-attraction` "The force of attraction or the 6th systemic channel Genius of the planet Earth and the layout in the Tarot System", Medium | own-publication | 3 |
 | `series-part-1` Voice AI Systems Powered by Jambonz (author's earlier article) | own-publication | 3 |
-| `series-part-2` How a Call Works in Programmable Telephony | own-publication | 2 |
+| `series-part-2` How a Call Works in Programmable Telephony: Inbound, Outbound, Leg A, and Leg B | own-publication | 2 |
 | `asrp-adrenochrome-article` Adrenochrome, or how to become a superhuman - fragment of the course 'The Art of Dreaming - The First Gate' | own-publication | 1 |
 | `asrp-art-gaia-channel` The power of attraction or the 6th systemic channel 'Genius of the planet Earth' and the layout in the 'Tarot System' reflecting its work (Medium and Facebook) | own-publication | 1 |
 | `asrp-artifacts-course-fragment` 'Artifacts \| Amulets - technologies of making and use - course fragment' (Medium, author Denis Banchenko) | own-publication | 1 |
