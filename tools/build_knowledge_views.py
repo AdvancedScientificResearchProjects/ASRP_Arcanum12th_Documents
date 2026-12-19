@@ -166,8 +166,8 @@ def frame(view: str, lang: str, body: list[str]) -> str:
 def tlink(c: Corner, slug: str, lang: str) -> str:
     d = c.docs.get(slug, {})
     title = d.get(f"title_{lang}") or d.get("title_en") or slug
-    # English card: the text's own documents/<slug>/README.md; Russian card: guide/texts/<slug>.ru.md (showcase layer)
-    target = f"../../documents/{slug}/README.md" if lang == "en" else f"../../guide/texts/{slug}.ru.md"
+    # card with the reading frame (showcase layer): guide/texts/<slug>.md (English) or <slug>.ru.md (Russian)
+    target = f"../../guide/texts/{slug}.md" if lang == "en" else f"../../guide/texts/{slug}.ru.md"
     return f"[{esc(title)}]({target})"
 
 

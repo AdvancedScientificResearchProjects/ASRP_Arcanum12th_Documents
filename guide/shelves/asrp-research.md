@@ -10,16 +10,16 @@ Hypothesis essays and literature reviews by ASRP authors on crystals, biological
 
 5 texts: 4 in Russian and English, 1 Russian only, 0 English only. The knowledge corner keeps 47 core findings for them (E0 43, E1 4; [what the levels mean](../../knowledge/views/README.md)).
 
-⚠ marks a text with a reading notice (health, archived offer, named organisations, editor's note, no data); the notices are on the Russian card and on [reading notices](../NOTICES.md).
+⚠ marks a text with a reading notice (health, archived offer, named organisations, editor's note, no data); the notices are on the text's card and on [reading notices](../NOTICES.md).
 
 
 ## Texts · 5
 
-- **[Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives](../../documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/README.md)**<br>2025-09-29 · Russian only · hypothesis essay · ⚠ [no data · health](../NOTICES.md#crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif)
-- **[The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis. Part I](../../documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/README.md)**<br>2026-01-11 · RU and EN · hypothesis essay · ⚠ [no data](../NOTICES.md#the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p)
-- **[The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis. Part II](../../documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/README.md)**<br>2026-01-11 · RU and EN · hypothesis essay · ⚠ [no data](../NOTICES.md#the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2)
-- **[Biologically harmonized neurointerfaces: from invasive electrodes to autologous organoids](../../documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/README.md)**<br>— · RU and EN · technical article
-- **[Time as Medicine: Prospective ASRP Research in Biomedicine](../../documents/time-as-medicine-prospective-asrp-research-in-biomedicine/README.md)**<br>— · RU and EN · hypothesis essay · ⚠ [no data · health](../NOTICES.md#time-as-medicine-prospective-asrp-research-in-biomedicine)
+- **[Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives](../../guide/texts/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif.md)**<br>2025-09-29 · Russian only · hypothesis essay · ⚠ [no data · health](../NOTICES.md#crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif)
+- **[The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis. Part I](../../guide/texts/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p.md)**<br>2026-01-11 · RU and EN · hypothesis essay · ⚠ [no data](../NOTICES.md#the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p)
+- **[The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis. Part II](../../guide/texts/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2.md)**<br>2026-01-11 · RU and EN · hypothesis essay · ⚠ [no data](../NOTICES.md#the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2)
+- **[Biologically harmonized neurointerfaces: from invasive electrodes to autologous organoids](../../guide/texts/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids.md)**<br>— · RU and EN · technical article
+- **[Time as Medicine: Prospective ASRP Research in Biomedicine](../../guide/texts/time-as-medicine-prospective-asrp-research-in-biomedicine.md)**<br>— · RU and EN · hypothesis essay · ⚠ [no data · health](../NOTICES.md#time-as-medicine-prospective-asrp-research-in-biomedicine)
 
 ## What the corpus-level claims say about this shelf
 

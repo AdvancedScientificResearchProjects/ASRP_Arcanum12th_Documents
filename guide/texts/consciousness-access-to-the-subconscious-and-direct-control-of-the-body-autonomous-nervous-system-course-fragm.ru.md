@@ -8,12 +8,12 @@
 >
 > ⚠ **Архивное предложение.** Цены, платные услуги, объявления о курсах и просьбы о пожертвованиях в этом тексте сохранены в опубликованном виде, как архив. Advanced Scientific Research Projects LLC их не предлагает; здесь ничего не продаётся.
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Сновидения и сознание](../shelves/dreaming-and-consciousness.ru.md) · [English](../../documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Сновидения и сознание](../shelves/dreaming-and-consciousness.ru.md) · [English](consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm.md) | Русский
 >
 > **Запись уголка знаний:** [consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm.yaml](../../knowledge/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm.yaml) · [находок: 35](../../knowledge/findings/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm.yaml), основных: 9, ни одна не выше E1.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Сознание способно произвольно управлять вегетативной нервной системой и иммунным ответом, как показывают (в прочтении статьи) исследования Вима Хофа и случай Порфирия Иванова; доступ идёт через вызванные дыханием изменения pH крови и биохимии мозга, начиная с гипервентиляции типа пранаямы.
 
-До сегодняшнего дня, современная наука, с пеной у рта, уверяла нас всех, что на вегетативную нервную систему невозможно влиять сознанием.
+**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла): До сегодняшнего дня, современная наука, с пеной у рта, уверяла нас всех, что на вегетативную нервную систему невозможно влиять сознанием.
 
 | Поле | Значение |
 |---|---|
@@ -36,3 +36,4 @@
 
 - [Запись из выгрузки сайта](../../documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/metadata.yaml)
 - [Изображения](../../documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/images/)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/README.md)

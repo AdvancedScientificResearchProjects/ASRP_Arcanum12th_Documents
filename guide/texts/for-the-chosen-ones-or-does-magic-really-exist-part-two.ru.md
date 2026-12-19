@@ -6,12 +6,12 @@
 >
 > ⚠ **Архивное предложение.** Цены, платные услуги, объявления о курсах и просьбы о пожертвованиях в этом тексте сохранены в опубликованном виде, как архив. Advanced Scientific Research Projects LLC их не предлагает; здесь ничего не продаётся.
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Магия, артефакты и эзотерические системы](../shelves/magic-and-artifacts.ru.md) · [English](../../documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Магия, артефакты и эзотерические системы](../shelves/magic-and-artifacts.ru.md) · [English](for-the-chosen-ones-or-does-magic-really-exist-part-two.md) | Русский
 >
 > **Запись уголка знаний:** [for-the-chosen-ones-or-does-magic-really-exist-part-two.yaml](../../knowledge/documents/for-the-chosen-ones-or-does-magic-really-exist-part-two.yaml) · [находок: 39](../../knowledge/findings/for-the-chosen-ones-or-does-magic-really-exist-part-two.yaml), основных: 9, ни одна не выше E0.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Магия существует, и сомнение — не довод: напрямую её никто не видел, как никто не видел электричество и радиоволны, только их действие; её отвергают из невежества и страха, как врачи отвергли Земмельвейса, а настоящих Магов, способных преподавать её как науку и строить нужные Машины и Артефакты, слишком мало.
 
-В моей практике общения с людьми, преподавательской и авторской деятельности наиболее частыми и интересными являются два вопроса, первый…
+**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла): В моей практике общения с людьми, преподавательской и авторской деятельности наиболее частыми и интересными являются два вопроса, первый…
 
 | Поле | Значение |
 |---|---|
@@ -34,3 +34,4 @@
 
 - [Запись из выгрузки сайта](../../documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/metadata.yaml)
 - [Изображения](../../documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/images/)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/README.md)

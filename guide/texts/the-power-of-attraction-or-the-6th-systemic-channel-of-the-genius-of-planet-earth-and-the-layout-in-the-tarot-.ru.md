@@ -6,12 +6,12 @@
 >
 > ⚠ **Архивное предложение.** Цены, платные услуги, объявления о курсах и просьбы о пожертвованиях в этом тексте сохранены в опубликованном виде, как архив. Advanced Scientific Research Projects LLC их не предлагает; здесь ничего не продаётся.
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Магия, артефакты и эзотерические системы](../shelves/magic-and-artifacts.ru.md) · [English](../../documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Магия, артефакты и эзотерические системы](../shelves/magic-and-artifacts.ru.md) · [English](the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md) | Русский
 >
 > **Запись уголка знаний:** [the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.yaml](../../knowledge/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.yaml) · [находок: 92](../../knowledge/findings/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.yaml), основных: 11, ни одна не выше E1.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): В рамках традиции Магии автор учит, что притяжение между людьми - это гравитационная сила между их тонкими телами, обладающими массой, поэтому оно подчиняется закону Ньютона, а 6-й Старший аркан Таро описывает эту силу как 6-й системный канал Гения Земли и даёт расклад для её оценки.
 
-Изучите 6-й системный канал 'Гения планеты Земля' и как Система Таро отражает его воздействие.
+**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла): Изучите 6-й системный канал 'Гения планеты Земля' и как Система Таро отражает его воздействие.
 
 | Поле | Значение |
 |---|---|
@@ -34,3 +34,4 @@
 
 - [Запись из выгрузки сайта](../../documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/metadata.yaml)
 - [Изображения](../../documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/images/)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/README.md)

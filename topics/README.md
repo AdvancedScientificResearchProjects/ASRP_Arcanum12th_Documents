@@ -6,7 +6,7 @@ These topic pages provide curated entry points across the active migrated archiv
 | --- | ---: | --- |
 | [AI & Software Engineering](ai-and-software.md) | 19 | AI agents, local LLMs, developer tools, NLP pipelines, automation, and applied software systems. |
 | [Electronics & Operating Systems](electronics-and-systems.md) | 5 | Electronics fundamentals, protocols, operating systems, embedded systems, and low-level engineering topics. |
-| [ASRP Research & Biomedicine](asrp-research.md) | 4 | ASRP-oriented research articles touching biomedicine, biological systems, crystals, neurointerfaces, and time-based hypotheses. |
+| [Hypotheses and reviews by ASRP authors (no data)](asrp-research.md) | 4 | Hypotheses and reviews by ASRP authors touching biomedicine, biological systems, crystals, neurointerfaces, and time; no data, not clinically validated. |
 | [Dreaming & Consciousness](dreaming-and-consciousness.md) | 4 | Course fragments and articles about dreaming, perception, the assemblage point, consciousness, and related practices. |
 | [Magic, Artifacts & Esoteric Systems](magic-and-artifacts.md) | 15 | Articles about magic, artifacts, Tarot, amulets, forms, technologies, and esoteric social systems. |
 | [Memoir & Reflections](memoir-and-reflections.md) | 15 | Autobiographical series, personal stories, worldview essays, and reflective articles. |

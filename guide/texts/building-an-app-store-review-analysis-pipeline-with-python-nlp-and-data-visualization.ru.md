@@ -4,12 +4,12 @@
 
 > **Техническая статья, без даты.** Инженерный текст; сверяйте версии и даты.
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [ИИ и программная инженерия](../shelves/ai-and-software.ru.md) · [English](../../documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [ИИ и программная инженерия](../shelves/ai-and-software.ru.md) · [English](building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization.md) | Русский
 >
 > **Запись уголка знаний:** [building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization.yaml](../../knowledge/documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization.yaml) · [находок: 27](../../knowledge/findings/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization.yaml), основных: 8, ни одна не выше E1.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Детерминированный Python-конвейер (RSS, тональность VADER плюс оценка в звёздах, TF-IDF для проблем) за несколько часов превращает около 500 отзывов одного приложения в приоритизированные проблемы; автор предлагает тот же метод в агрегате по приложениям как возможный социальный сигнал для Global Forecasting System.
 
-Эксперимент на основе ИИ о том, как данные App Store могут выявить рыночные, социальные и потребительские тенденции
+**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла): Эксперимент на основе ИИ о том, как данные App Store могут выявить рыночные, социальные и потребительские тенденции
 
 | Поле | Значение |
 |---|---|
@@ -32,3 +32,4 @@
 
 - [Запись из выгрузки сайта](../../documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/metadata.yaml)
 - [Изображения](../../documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/images/)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/README.md)

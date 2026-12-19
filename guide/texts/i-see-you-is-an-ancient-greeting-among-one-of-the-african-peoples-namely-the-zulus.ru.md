@@ -11,12 +11,12 @@
 > - Вуду (водун) — религия Западной Африки и Гаити, а не зулусов; цивилизации «Омо», «Му» и «Пацифида» — эзотерический взгляд автора, а не история.
 > - Приветствие из заголовка — «Савубона» (Sawubona, «я вижу тебя»); ответ — «Сикхона» (Sikhona). В тексте этого слова нет.
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Справка и прочее](../shelves/reference-and-misc.ru.md) · [English](../../documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Справка и прочее](../shelves/reference-and-misc.ru.md) · [English](i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus.md) | Русский
 >
 > **Запись уголка знаний:** [i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus.yaml](../../knowledge/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus.yaml) · [находок: 58](../../knowledge/findings/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus.yaml), основных: 12, ни одна не выше E0.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): «Видение» — восприятие Магом многомерного энергетического плана; оно становится доступным по мере подъёма точки сборки (фантомные ощущения на Анахате, «Истинное Видение» на Аджне через шишковидную железу, «орган многомерного зрения», закодированный в египетском Оке), знание, которое автор возводит к Атлантиде и Египту.
 
-”Я Тебя Вижу”—это древнее приветствие у одного из народов Африки, а именно “Зулусов”.
+**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла): ”Я Тебя Вижу”—это древнее приветствие у одного из народов Африки, а именно “Зулусов”.
 
 | Поле | Значение |
 |---|---|
@@ -39,3 +39,4 @@
 
 - [Запись из выгрузки сайта](../../documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/metadata.yaml)
 - [Изображения](../../documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/images/)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/README.md)

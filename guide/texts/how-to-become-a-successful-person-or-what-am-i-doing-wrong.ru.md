@@ -6,12 +6,12 @@
 >
 > ⚠ **Архивное предложение.** Цены, платные услуги, объявления о курсах и просьбы о пожертвованиях в этом тексте сохранены в опубликованном виде, как архив. Advanced Scientific Research Projects LLC их не предлагает; здесь ничего не продаётся.
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Воспоминания и размышления](../shelves/memoir-and-reflections.ru.md) · [English](../../documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Воспоминания и размышления](../shelves/memoir-and-reflections.ru.md) · [English](how-to-become-a-successful-person-or-what-am-i-doing-wrong.md) | Русский
 >
 > **Запись уголка знаний:** [how-to-become-a-successful-person-or-what-am-i-doing-wrong.yaml](../../knowledge/documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong.yaml) · [находок: 47](../../knowledge/findings/how-to-become-a-successful-person-or-what-am-i-doing-wrong.yaml), основных: 8, ни одна не выше E0.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Успех относителен к «Касте» в теории Магии автора: удовлетворение приходит только от развития качеств своей Касты (Работник, Торговец, Воин), а человек, не знающий свою Касту, может узнать её у мага или на курсах автора.
 
-Успешность человека понятие относительное, когда люди задаются вопросом, как стать успешным, чаще всего, они говорят о деньгах.
+**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла): Успешность человека понятие относительное, когда люди задаются вопросом, как стать успешным, чаще всего, они говорят о деньгах.
 
 | Поле | Значение |
 |---|---|
@@ -34,3 +34,4 @@
 
 - [Запись из выгрузки сайта](../../documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/metadata.yaml)
 - [Изображения](../../documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/images/)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/README.md)

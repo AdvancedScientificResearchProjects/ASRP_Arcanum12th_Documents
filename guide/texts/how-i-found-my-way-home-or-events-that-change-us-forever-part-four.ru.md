@@ -4,14 +4,14 @@
 
 > **Воспоминания, 2021.** Личный рассказ; события и эффекты описаны со слов автора.
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Воспоминания и размышления](../shelves/memoir-and-reflections.ru.md) · [English](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Воспоминания и размышления](../shelves/memoir-and-reflections.ru.md) · [English](how-i-found-my-way-home-or-events-that-change-us-forever-part-four.md) | Русский
 >
 > **Запись уголка знаний:** [how-i-found-my-way-home-or-events-that-change-us-forever-part-four.yaml](../../knowledge/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four.yaml) · [находок: 30](../../knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-four.yaml), основных: 9, ни одна не выше E1.
 >
 > **Серия:** [Как я нашёл дорогу домой](../series/how-i-found-my-way-home.ru.md), часть 4 из 11 · [← часть 3: Как я нашел дорогу домой или события, которые меняют нас навсегда—часть третья](how-i-found-my-way-home-or-events-that-change-us-forever-part-three.ru.md) · [часть 5: Как я нашел дорогу домой или события, которые меняют нас навсегда—часть пятая →](how-i-found-my-way-home-or-events-that-change-us-forever-part-five.ru.md)
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Правительства относятся к НЛО серьёзно: Британия обсуждала сообщения на уровне разведки с 1950-х и в 2010 году раскрыла документы, а в 2020 году Минобороны США создало целевую группу и опубликовало три видео ВМС, что автор трактует как официальное признание и смену терминологии.
 
-Британское правительство в 1950-е серьезно относилось к угрозе со стороны инопланетян, этот вопрос обсуждался официально.
+**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла): Британское правительство в 1950-е серьезно относилось к угрозе со стороны инопланетян, этот вопрос обсуждался официально.
 
 | Поле | Значение |
 |---|---|
@@ -34,3 +34,4 @@
 
 - [Запись из выгрузки сайта](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/metadata.yaml)
 - [Изображения](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/images/)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/README.md)

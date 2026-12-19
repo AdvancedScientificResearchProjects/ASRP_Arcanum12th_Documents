@@ -260,7 +260,7 @@
   {
    "path": "metadata.yaml",
    "commit": "HEAD",
-   "reason": "metadata truth: rights holder Advanced Scientific Research Projects LLC (Florida, ROR 03v7hjb52) with the KZ LLP only as patent correspondence address; patents block says patent applications by inventors (individuals), drift KZ 2026/0347.1, ASRP.art PCT withdrawn 2026-05-12, Body Food marked as no application; repo url ASRP_Arcanum12th_Documents; hub_snapshot is now written by tools/showcase/build_pages.py (was hand-typed and stale). Further changes only in a reviewed PR (AGENTS.md). data_classification INTERNAL -> PUBLIC: the owner decided to publish the hub (2026-12-19)."
+   "reason": "metadata truth: rights holder Advanced Scientific Research Projects LLC (Florida, ROR 03v7hjb52) with the KZ LLP only as patent correspondence address; patents block says patent applications by inventors (individuals), drift KZ 2026/0347.1, ASRP.art PCT withdrawn 2026-05-12, Body Food marked as no application; repo url ASRP_Arcanum12th_Documents; hub_snapshot is now written by tools/showcase/build_pages.py (was hand-typed and stale). Further changes only in a reviewed PR (AGENTS.md). data_classification INTERNAL -> PUBLIC: the owner decided to publish the hub (2026-12-19). Stale comment on visibility_intended dropped (2026-12-19, pre-publication audit H1)."
   },
   {
    "path": "knowledge/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.yaml",
@@ -321,6 +321,356 @@
    "path": "knowledge/sources.yaml",
    "commit": "HEAD",
    "reason": "quote locators remapped after the MT artefact cleanup (#9) shifted document lines; one quote follows the note that replaced a model error line. No finding meaning changed."
+  },
+  {
+   "path": "topics/asrp-research.md",
+   "commit": "HEAD",
+   "reason": "reading frame (pre-publication audit H2): one frame line under the heading says these are hypotheses and reviews by ASRP authors with no data, and links the shelf page with genre and notices; every other byte kept."
+  },
+  {
+   "path": "topics/README.md",
+   "commit": "HEAD",
+   "reason": "reading frame (pre-publication audit H2): the asrp-research row now carries the shelf's current name and scope (no data, not clinically validated) instead of 'ASRP Research & Biomedicine ... research articles'; link target and count unchanged."
+  },
+  {
+   "path": "documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/anatomy-of-a-phone-call/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/communication-protocols-the-language-of-electronic-devices/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/docling-in-working-with-texts-languages-and-knowledge/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/does-magic-exist/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/electronics-and-microelectronics/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/google-adk-and-startup-technical-guide-ai-agents/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/hard-in-learning-easy-in-space/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/know-your-caste/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/liberate-yourself/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/magical-technologies-part-one/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/market-of-magical-forms-objects-and-technologies/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/philosophy-and-the-secret-meaning-donation/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/rs-latch-explained-how-the-simplest-memory-element-works/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/the-path-to-the-spirit-or-the-warrior-s-way/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/the-society-of-magi-a-fragment-of-the-artifacts-course/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/the-voice-ai-agent-that-doesnt-own-the-call/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/time-as-medicine-prospective-asrp-research-in-biomedicine/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/totem-or-magical-animal-of-power/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/what-is-cocoon-the-art-of-dreaming-first-gate/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/when-everything-fell-into-place/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/why-am-i-so-complicated/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "documents/you-have-the-right/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
   }
  ],
  "added": [
@@ -639,6 +989,14 @@
   {
    "path": "documents/you-have-the-right/metadata.jsonld",
    "reason": "schema.org JSON-LD generated by tools/geo/build_geo.py; new file, no existing byte changed"
+  },
+  {
+   "path": "LICENSE",
+   "reason": "CC BY 4.0 licence chosen by the owner (2026-12-19)"
+  },
+  {
+   "path": "NOTICE",
+   "reason": "rights notice: licence split, third-party material not covered, takedown contact"
   }
  ],
  "renamed": [

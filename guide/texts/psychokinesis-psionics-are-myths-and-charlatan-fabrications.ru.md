@@ -6,12 +6,12 @@
 >
 > ⚠ **Названные организации.** Текст называет реальные организации (DARPA, Институт Монро, IONS, Министерство юстиции США) в подписях и утверждениях. Это утверждения автора, ASRP их не проверяла. ASRP не связана с этими организациями, и ни одна из них не одобряла этот текст.
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Магия, артефакты и эзотерические системы](../shelves/magic-and-artifacts.ru.md) · [English](../../documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Магия, артефакты и эзотерические системы](../shelves/magic-and-artifacts.ru.md) · [English](psychokinesis-psionics-are-myths-and-charlatan-fabrications.md) | Русский
 >
 > **Запись уголка знаний:** [psychokinesis-psionics-are-myths-and-charlatan-fabrications.yaml](../../knowledge/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications.yaml) · [находок: 37](../../knowledge/findings/psychokinesis-psionics-are-myths-and-charlatan-fabrications.yaml), основных: 10, ни одна не выше E1.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Психокинез и псионика не мифы: статья собирает биорадиационные и «кроличьи» работы советского времени, интерес спецслужб, использование в полиции и крупный платный рынок, добавляет собственные заявления автора и говорит, что такие способности можно тренировать через «Искусство сновидения».
 
-Узнайте больше о дебатах вокруг психокинеза и псионики: являются ли они реальными явлениями или просто продуктами воображения?
+**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла): Узнайте больше о дебатах вокруг психокинеза и псионики: являются ли они реальными явлениями или просто продуктами воображения?
 
 | Поле | Значение |
 |---|---|
@@ -34,3 +34,4 @@
 
 - [Запись из выгрузки сайта](../../documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/metadata.yaml)
 - [Изображения](../../documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/images/)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/README.md)

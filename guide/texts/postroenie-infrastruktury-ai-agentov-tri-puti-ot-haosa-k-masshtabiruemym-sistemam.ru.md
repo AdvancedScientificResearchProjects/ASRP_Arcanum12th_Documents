@@ -4,12 +4,12 @@
 
 > **Техническая статья, 2025.** Инженерный текст; сверяйте версии и даты.
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [ИИ и программная инженерия](../shelves/ai-and-software.ru.md) · [English](../../documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [ИИ и программная инженерия](../shelves/ai-and-software.ru.md) · [English](postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam.md) | Русский
 >
 > **Запись уголка знаний:** [postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam.yaml](../../knowledge/documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam.yaml) · [находок: 31](../../knowledge/findings/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam.yaml), основных: 11, ни одна не выше E1.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Монорепозиторий агентов и инструментов у клиента перестал масштабироваться, и автор из ASRP предлагает три пути: инфраструктуру AgentOps на MCP и A2A, пакетный менеджер с модульными тулзами или локальный файловый реестр с ленивой загрузкой; любая экосистема агентов, по его словам, идёт от упрощённого хаоса через контролируемый порядок к AgentOps.
 
-Наш опыт работы с клиентом, которому мы помогли превратить один большой AI-монорепозиторий в структурированную экосистему агентов, инструментов и регистров.
+**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла): Наш опыт работы с клиентом, которому мы помогли превратить один большой AI-монорепозиторий в структурированную экосистему агентов, инструментов и регистров.
 
 | Поле | Значение |
 |---|---|
@@ -31,3 +31,4 @@
 
 - [Запись из выгрузки сайта](../../documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/metadata.yaml)
 - [Изображения](../../documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/images/)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/README.md)

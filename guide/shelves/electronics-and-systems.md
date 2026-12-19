@@ -8,18 +8,18 @@ Electronics basics, buses and protocols, memory elements, operating systems and 
 
 7 texts: 1 in Russian and English, 6 Russian only, 0 English only. The knowledge corner keeps 51 core findings for them (E0 25, E1 26; [what the levels mean](../../knowledge/views/README.md)).
 
-⚠ marks a text with a reading notice (health, archived offer, named organisations, editor's note, no data); the notices are on the Russian card and on [reading notices](../NOTICES.md).
+⚠ marks a text with a reading notice (health, archived offer, named organisations, editor's note, no data); the notices are on the text's card and on [reading notices](../NOTICES.md).
 
 
 ## Texts · 7
 
-- **[Bits and Bytes Demystified: Understanding How Digital Information Forms](../../documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/README.md)**<br>2025-08-10 · Russian only · technical article
-- **[Communication Protocols: The Language of Electronic Devices](../../documents/communication-protocols-the-language-of-electronic-devices/README.md)**<br>2025-08-10 · Russian only · technical article
-- **[RS Latch Explained: How the Simplest Memory Element Works](../../documents/rs-latch-explained-how-the-simplest-memory-element-works/README.md)**<br>2025-08-10 · Russian only · technical article
-- **[Understanding the I²C Bus: Principles, Wiring, and Communication Basics](../../documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/README.md)**<br>2025-08-10 · Russian only · technical article · ⚠ [editor's note](../NOTICES.md#understanding-the-i-c-bus-principles-wiring-and-communication-basics)
-- **[Profiling Autopilot Systems on QNX with Intel SEAPI: QNX – Remarkable Present or Brilliant Future?](../../documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/README.md)**<br>2025-09-24 · RU and EN · technical article · ⚠ [editor's note](../NOTICES.md#profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future)
-- **[TRON - Japan, the 1980s: the birth of an OS that was ahead of its time](../../documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/README.md)**<br>2025-12-15 · Russian only · technical article
-- **[Electronics and Microelectronics](../../documents/electronics-and-microelectronics/README.md)**<br>— · Russian only · technical article
+- **[Bits and Bytes Demystified: Understanding How Digital Information Forms](../../guide/texts/bits-and-bytes-demystified-understanding-how-digital-information-forms.md)**<br>2025-08-10 · Russian only · technical article
+- **[Communication Protocols: The Language of Electronic Devices](../../guide/texts/communication-protocols-the-language-of-electronic-devices.md)**<br>2025-08-10 · Russian only · technical article
+- **[RS Latch Explained: How the Simplest Memory Element Works](../../guide/texts/rs-latch-explained-how-the-simplest-memory-element-works.md)**<br>2025-08-10 · Russian only · technical article
+- **[Understanding the I²C Bus: Principles, Wiring, and Communication Basics](../../guide/texts/understanding-the-i-c-bus-principles-wiring-and-communication-basics.md)**<br>2025-08-10 · Russian only · technical article · ⚠ [editor's note](../NOTICES.md#understanding-the-i-c-bus-principles-wiring-and-communication-basics)
+- **[Profiling Autopilot Systems on QNX with Intel SEAPI: QNX – Remarkable Present or Brilliant Future?](../../guide/texts/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future.md)**<br>2025-09-24 · RU and EN · technical article · ⚠ [editor's note](../NOTICES.md#profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future)
+- **[TRON - Japan, the 1980s: the birth of an OS that was ahead of its time](../../guide/texts/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.md)**<br>2025-12-15 · Russian only · technical article
+- **[Electronics and Microelectronics](../../guide/texts/electronics-and-microelectronics.md)**<br>— · Russian only · technical article
 
 ## What the corpus-level claims say about this shelf
 

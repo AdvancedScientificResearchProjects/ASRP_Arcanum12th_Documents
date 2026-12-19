@@ -7,12 +7,12 @@
 > ⚠ **Примечание редактора.** Текст автора не изменён. Проверка фактов нашла такие ошибки:
 > - «George U. Mick» — это George W. Meek; дальше в тексте имя написано верно. (Только в английском тексте.)
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Магия, артефакты и эзотерические системы](../shelves/magic-and-artifacts.ru.md) · [English](../../documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Магия, артефакты и эзотерические системы](../shelves/magic-and-artifacts.ru.md) · [English](how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice.md) | Русский
 >
 > **Запись уголка знаний:** [how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice.yaml](../../knowledge/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice.yaml) · [находок: 77](../../knowledge/findings/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice.yaml), основных: 11, ни одна не выше E1.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Пересказывая историю феномена электронного голоса и инструментальной транскоммуникации (Юргенсон, Раудиве, Баччи, «Спириком», AA-EVP, RAIT, Тесла), статья утверждает, что технологический двусторонний контакт с умершими и другими планами реальности существует, стратегически ценен и скрыт от публики, и объясняет, как он мог бы работать, через учение ASRP о семи телах (эфирное тело в радиодиапазоне, астральное — в оптическом).
 
-Как выглядел бы наш мир если бы у нас были мобильные телефоны по которым можно было позвонить умершим родственникам или знаменитым…
+**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла): Как выглядел бы наш мир если бы у нас были мобильные телефоны по которым можно было позвонить умершим родственникам или знаменитым…
 
 | Поле | Значение |
 |---|---|
@@ -36,3 +36,4 @@
 
 - [Запись из выгрузки сайта](../../documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/metadata.yaml)
 - [Изображения](../../documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/images/)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/README.md)

@@ -9,12 +9,12 @@
 > - ISO/SAE 21434 — стандарт кибербезопасности; стандарт функциональной безопасности — ISO 26262.
 > - Замечания о возможной покупке QNX компанией NVIDIA — предположение без источника.
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Электроника и операционные системы](../shelves/electronics-and-systems.ru.md) · [English](../../documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Электроника и операционные системы](../shelves/electronics-and-systems.ru.md) · [English](profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future.md) | Русский
 >
 > **Запись уголка знаний:** [profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future.yaml](../../knowledge/documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future.yaml) · [находок: 41](../../knowledge/findings/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future.yaml), основных: 10, ни одна не выше E1.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): ОСРВ QNX — сертифицированная основа для автопилотов, робототехники, медицинских и аэрокосмических систем, а открытая библиотека инструментирования IntelSEAPI, хотя и прекращена Intel, могла бы дать партнёрам QNX и NVIDIA трассировку с малыми накладными расходами в сочетании с трассами ядра QNX; статья рекомендует раннее инструментирование и совместные открытые инструменты профилирования и добавляет открыто гипотетический раздел о QNX и неопознанных воздушных явлениях.
 
-Современные системы автопилотирования в автомобильной и не только отраслях предъявляют высокие требования к производительности и надёжности программного обеспечения. В таких решениях часто используются высокопроизводительные аппаратные платформы — например, вычислительные комплексы на базе процессоров NVIDIA, работающие под управлением операционной системы реального времени QNX.
+**Описание с сайта школы, как опубликовано** (слова автора, ASRP их не проверяла): Современные системы автопилотирования в автомобильной и не только отраслях предъявляют высокие требования к производительности и надёжности программного обеспечения. В таких решениях часто используются высокопроизводительные аппаратные платформы — например, вычислительные комплексы на базе процессоров NVIDIA, работающие под управлением операционной системы реального времени QNX.
 
 | Поле | Значение |
 |---|---|
@@ -36,3 +36,4 @@
 ## Файлы
 
 - [Запись из выгрузки сайта](../../documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/metadata.yaml)
+- [Прежняя карточка (сохранена как была, без жанра и предупреждений)](../../documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/README.md)
