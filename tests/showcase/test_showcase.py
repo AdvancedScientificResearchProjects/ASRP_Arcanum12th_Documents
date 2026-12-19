@@ -48,6 +48,23 @@ class ShowcaseTests(unittest.TestCase):
         self.assertIn(f"| {f['texts']} |", readme)
         self.assertIn(f"| {f['img_records']} / {f['img_local']} / {f['img_missing']} |", readme)
 
+    def test_metadata_snapshot_is_computed(self):
+        import yaml
+        f = F.facts()
+        snap = yaml.safe_load((ROOT / "metadata.yaml").read_text(encoding="utf-8"))["hub_snapshot"]
+        self.assertEqual((snap["active_articles"], snap["articles_en_and_ru"], snap["articles_ru_only"],
+                          snap["articles_en_only"], snap["image_metadata_records"], snap["local_image_binaries"],
+                          snap["missing_source_image_placeholders"], snap["shelves"]),
+                         (f["texts"], f["both"], f["ru_only"], f["en_only"], f["img_records"], f["img_local"],
+                          f["img_missing"], f["shelves"]))
+
+    def test_old_page_has_no_patent_portfolio_or_llp(self):
+        for name in ("README.md", "README.ru.md"):
+            t = (ROOT / name).read_text(encoding="utf-8")
+            for bad in ("patent portfolio", "патентное портфолио", "KZ 413554", "+ PCT", "Research Projects LLP",
+                        "provisional/pending", "asrp-portfolio-public", "Investment inquiries"):
+                self.assertNotIn(bad, t, f"{name}: {bad}")
+
     def test_archive_is_byte_identical(self):
         for name, arch in B.ARCHIVE.items():
             old = subprocess.run(["git", "-C", str(ROOT), "show", f"{F.base_ref()}:{name}"], capture_output=True, check=True).stdout

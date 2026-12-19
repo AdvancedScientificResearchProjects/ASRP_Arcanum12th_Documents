@@ -1,6 +1,148 @@
 {
- "links": [],
- "segments": [],
+ "links": [
+  {
+   "file": "README.md",
+   "text": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public",
+   "reason": "private repository listed as public (404 for readers); row replaced by ASRP_Research_Hub"
+  },
+  {
+   "file": "README.ru.md",
+   "text": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public",
+   "reason": "private repository listed as public (404 for readers); row replaced by ASRP_Research_Hub"
+  }
+ ],
+ "segments": [
+  {
+   "file": "README.md",
+   "text": "**Investment inquiries / Инвестиционные запросы:**",
+   "reason": "the investment line was an empty placeholder ('pending'); an open investment call does not belong on a public archive of texts, so the line is dropped"
+  },
+  {
+   "file": "README.ru.md",
+   "text": "**Investment inquiries / Инвестиционные запросы:**",
+   "reason": "the investment line was an empty placeholder ('pending'); an open investment call does not belong on a public archive of texts, so the line is dropped"
+  },
+  {
+   "file": "README.md",
+   "text": "Related repos + patent portfolio / Сопутствующие репозитории + патентное портфолио",
+   "reason": "patent wording: the applications are filed by the inventors as individuals, not by an ASRP company, and none is granted; 'portfolio' and 'Patent' are replaced by 'patent applications' (tools/showcase/build_pages.py OLD_PAGE_FIXES)"
+  },
+  {
+   "file": "README.ru.md",
+   "text": "Related repos + patent portfolio / Сопутствующие репозитории + патентное портфолио",
+   "reason": "patent wording: the applications are filed by the inventors as individuals, not by an ASRP company, and none is granted; 'portfolio' and 'Patent' are replaced by 'patent applications' (tools/showcase/build_pages.py OLD_PAGE_FIXES)"
+  },
+  {
+   "file": "README.md",
+   "text": "[`asrp-portfolio-public`](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public)",
+   "reason": "asrp-portfolio-public is a private repository and was listed under public repositories; its row is replaced by the public ASRP_Research_Hub"
+  },
+  {
+   "file": "README.ru.md",
+   "text": "[`asrp-portfolio-public`](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public)",
+   "reason": "asrp-portfolio-public is a private repository and was listed under public repositories; its row is replaced by the public ASRP_Research_Hub"
+  },
+  {
+   "file": "README.md",
+   "text": "Public engineering portfolio / Публичный инженерный портфель",
+   "reason": "the role cell of the same private asrp-portfolio-public row"
+  },
+  {
+   "file": "README.ru.md",
+   "text": "Public engineering portfolio / Публичный инженерный портфель",
+   "reason": "the role cell of the same private asrp-portfolio-public row"
+  },
+  {
+   "file": "README.md",
+   "text": "Patent portfolio / Патентное портфолио",
+   "reason": "patent wording: the applications are filed by the inventors as individuals, not by an ASRP company, and none is granted; 'portfolio' and 'Patent' are replaced by 'patent applications' (tools/showcase/build_pages.py OLD_PAGE_FIXES)"
+  },
+  {
+   "file": "README.ru.md",
+   "text": "Patent portfolio / Патентное портфолио",
+   "reason": "patent wording: the applications are filed by the inventors as individuals, not by an ASRP company, and none is granted; 'portfolio' and 'Patent' are replaced by 'patent applications' (tools/showcase/build_pages.py OLD_PAGE_FIXES)"
+  },
+  {
+   "file": "README.md",
+   "text": "It sits within the broader ASRP patent portfolio listed below for context only.",
+   "reason": "patent wording: the applications are filed by the inventors as individuals, not by an ASRP company, and none is granted; 'portfolio' and 'Patent' are replaced by 'patent applications' (tools/showcase/build_pages.py OLD_PAGE_FIXES)"
+  },
+  {
+   "file": "README.ru.md",
+   "text": "It sits within the broader ASRP patent portfolio listed below for context only.",
+   "reason": "patent wording: the applications are filed by the inventors as individuals, not by an ASRP company, and none is granted; 'portfolio' and 'Patent' are replaced by 'patent applications' (tools/showcase/build_pages.py OLD_PAGE_FIXES)"
+  },
+  {
+   "file": "README.md",
+   "text": "Он входит в более широкое патентное портфолио ASRP, приведённое ниже, только для контекста.",
+   "reason": "patent wording: the applications are filed by the inventors as individuals, not by an ASRP company, and none is granted; 'portfolio' and 'Patent' are replaced by 'patent applications' (tools/showcase/build_pages.py OLD_PAGE_FIXES)"
+  },
+  {
+   "file": "README.ru.md",
+   "text": "Он входит в более широкое патентное портфолио ASRP, приведённое ниже, только для контекста.",
+   "reason": "patent wording: the applications are filed by the inventors as individuals, not by an ASRP company, and none is granted; 'portfolio' and 'Patent' are replaced by 'patent applications' (tools/showcase/build_pages.py OLD_PAGE_FIXES)"
+  },
+  {
+   "file": "README.md",
+   "text": "Patent / Патент",
+   "reason": "column header: every row is an application, not a patent; now 'Application / Заявка'"
+  },
+  {
+   "file": "README.ru.md",
+   "text": "Patent / Патент",
+   "reason": "column header: every row is an application, not a patent; now 'Application / Заявка'"
+  },
+  {
+   "file": "README.md",
+   "text": "ASRP.art KZ 2025/0592.1 + PCT",
+   "reason": "the PCT application PCT/KZ2026/000010 is deemed withdrawn since 2026-05-12; the row now says so"
+  },
+  {
+   "file": "README.ru.md",
+   "text": "ASRP.art KZ 2025/0592.1 + PCT",
+   "reason": "the PCT application PCT/KZ2026/000010 is deemed withdrawn since 2026-05-12; the row now says so"
+  },
+  {
+   "file": "README.md",
+   "text": "ASRP.drift KZ 413554",
+   "reason": "413554 was only the incoming number; the application is KZ 2026/0347.1, and its status after the 2026-08-18 reply deadline is not confirmed"
+  },
+  {
+   "file": "README.ru.md",
+   "text": "ASRP.drift KZ 413554",
+   "reason": "413554 was only the incoming number; the application is KZ 2026/0347.1, and its status after the 2026-08-18 reply deadline is not confirmed"
+  },
+  {
+   "file": "README.md",
+   "text": "**EN:** Patent status should be read as provisional/pending unless marked granted",
+   "reason": "'provisional' is not a KZ status and the sentence implied that some items might be granted; replaced by: applications, no grant documented, status unconfirmed after mid-2026"
+  },
+  {
+   "file": "README.ru.md",
+   "text": "**EN:** Patent status should be read as provisional/pending unless marked granted",
+   "reason": "'provisional' is not a KZ status and the sentence implied that some items might be granted; replaced by: applications, no grant documented, status unconfirmed after mid-2026"
+  },
+  {
+   "file": "README.md",
+   "text": "**RU:** Статус патентов следует трактовать как предварительный/на рассмотрении",
+   "reason": "Russian half of the same status sentence"
+  },
+  {
+   "file": "README.ru.md",
+   "text": "**RU:** Статус патентов следует трактовать как предварительный/на рассмотрении",
+   "reason": "Russian half of the same status sentence"
+  },
+  {
+   "file": "README.md",
+   "text": "ТОО «Перспективные Научно-Исследовательские Разработки» / Advanced Scientific Research Projects LLP",
+   "reason": "contact: the rights holder is Advanced Scientific Research Projects LLC (Florida, Sunbiz L17000209665); the KZ LLP is kept, spelled as before, only as the patent correspondence address"
+  },
+  {
+   "file": "README.ru.md",
+   "text": "ТОО «Перспективные Научно-Исследовательские Разработки» / Advanced Scientific Research Projects LLP",
+   "reason": "contact: the rights holder is Advanced Scientific Research Projects LLC (Florida, Sunbiz L17000209665); the KZ LLP is kept, spelled as before, only as the patent correspondence address"
+  }
+ ],
  "modified": [
   {
    "path": "documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md",
@@ -256,6 +398,11 @@
    "path": "documents/what-is-cocoon-the-art-of-dreaming-first-gate/index.md",
    "commit": "HEAD",
    "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "metadata.yaml",
+   "commit": "HEAD",
+   "reason": "metadata truth: rights holder Advanced Scientific Research Projects LLC (Florida, ROR 03v7hjb52) with the KZ LLP only as patent correspondence address; patents block says patent applications by inventors (individuals), drift KZ 2026/0347.1, ASRP.art PCT withdrawn 2026-05-12, Body Food marked as no application; repo url ASRP_Arcanum12th_Documents; hub_snapshot is now written by tools/showcase/build_pages.py (was hand-typed and stale). Further changes only in a reviewed PR (AGENTS.md)."
   }
  ],
  "added": [
