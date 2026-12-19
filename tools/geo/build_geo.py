@@ -95,7 +95,7 @@ def llms(docs, shelves, full):
     o = [f"""# {TITLE}
 
 > {n} free public texts of the Arcanum12th school (English and Russian) as Markdown, plus a knowledge corner that
-> records what each text says. Publisher: {ORG} (ASRP), Florida, USA. Repository: {REPO}
+> records what each text says. Publisher: {ORG} (ASRP, {ROR}), Florida, USA. Repository: {REPO}
 
 {HOWTO}
 
@@ -129,12 +129,11 @@ def llms(docs, shelves, full):
 def jsonld(d):
     hub = {"@type": "WebSite", "name": TITLE, "url": REPO}
     j = {
-        "@context": "https://schema.org",
         "@type": "Article",
         "headline": d["title_en"] or d["title_ru"],
         "inLanguage": d["langs"],
         "isPartOf": [hub] + ([{"@type": "CreativeWorkSeries", "name": d["series"]["en"]}] if d["series"] else []),
-        "publisher": {"@type": "Organization", "name": ORG, "url": ORG_URL, "identifier": ROR, "sameAs": ROR},
+        "publisher": {"@id": ROR},
         "url": f"{BLOB}documents/{d['slug']}/README.md",
     }
     if d["title_en"] and d["title_ru"]:
@@ -147,7 +146,9 @@ def jsonld(d):
         j["author"] = {"@type": "Person", "name": d["author_en"]}
     if d["genre"]:
         j["genre"] = d["genre"]
-    return json.dumps(j, ensure_ascii=False, indent=2) + "\n"
+    org = {"@type": "Organization", "@id": ROR, "name": ORG, "alternateName": "ASRP", "url": ORG_URL}
+    g = {"@context": "https://schema.org", "@graph": [j, org]}
+    return json.dumps(g, ensure_ascii=False, indent=2) + "\n"
 
 
 def outputs():

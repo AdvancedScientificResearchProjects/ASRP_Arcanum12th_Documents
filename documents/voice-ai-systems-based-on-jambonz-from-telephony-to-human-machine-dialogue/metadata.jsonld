@@ -1,36 +1,43 @@
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Voice AI systems based on Jambonz: from telephony to human-machine dialogue",
-  "inLanguage": [
-    "en",
-    "ru"
-  ],
-  "isPartOf": [
+  "@graph": [
     {
-      "@type": "WebSite",
-      "name": "Arcanum12th Documents Hub",
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+      "@type": "Article",
+      "headline": "Voice AI systems based on Jambonz: from telephony to human-machine dialogue",
+      "inLanguage": [
+        "en",
+        "ru"
+      ],
+      "isPartOf": [
+        {
+          "@type": "WebSite",
+          "name": "Arcanum12th Documents Hub",
+          "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+        },
+        {
+          "@type": "CreativeWorkSeries",
+          "name": "Production Telephony Systems"
+        }
+      ],
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/README.md",
+      "alternativeHeadline": "Voice AI-системы на базе Jambonz: от телефонии к диалогу человека и машины",
+      "description": "From Popov's experiments with radio communication to AI calls — how telephony became the foundation of smart communications",
+      "datePublished": "2025-10-21",
+      "author": {
+        "@type": "Person",
+        "name": "Mykhailo Kapustin (self-introduced in the text: CTO and co-founder of Advanced Scientific Research Projects)"
+      },
+      "genre": "explainer"
     },
     {
-      "@type": "CreativeWorkSeries",
-      "name": "Production Telephony Systems"
+      "@type": "Organization",
+      "@id": "https://ror.org/03v7hjb52",
+      "name": "Advanced Scientific Research Projects LLC",
+      "alternateName": "ASRP",
+      "url": "https://asrp.tech"
     }
-  ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "identifier": "https://ror.org/03v7hjb52",
-    "sameAs": "https://ror.org/03v7hjb52"
-  },
-  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/README.md",
-  "alternativeHeadline": "Voice AI-системы на базе Jambonz: от телефонии к диалогу человека и машины",
-  "description": "From Popov's experiments with radio communication to AI calls — how telephony became the foundation of smart communications",
-  "datePublished": "2025-10-21",
-  "author": {
-    "@type": "Person",
-    "name": "Mykhailo Kapustin (self-introduced in the text: CTO and co-founder of Advanced Scientific Research Projects)"
-  },
-  "genre": "explainer"
+  ]
 }

@@ -1,27 +1,34 @@
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Bits and Bytes Demystified: Understanding How Digital Information Forms",
-  "inLanguage": [
-    "ru"
-  ],
-  "isPartOf": [
+  "@graph": [
     {
-      "@type": "WebSite",
-      "name": "Arcanum12th Documents Hub",
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+      "@type": "Article",
+      "headline": "Bits and Bytes Demystified: Understanding How Digital Information Forms",
+      "inLanguage": [
+        "ru"
+      ],
+      "isPartOf": [
+        {
+          "@type": "WebSite",
+          "name": "Arcanum12th Documents Hub",
+          "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+        }
+      ],
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/README.md",
+      "alternativeHeadline": "Биты и байты: понимание формирования цифровой информации",
+      "description": "An introductory lesson on how bits—the smallest digital units—combine to create meaningful information. Learn how individual bits (0 or 1) form numbers when grouped, how bytes (groups of eight bits) expand data range to values up to 255, and how character encoding systems like ASCII and UTF-8 turn byte sequences into readable text.",
+      "datePublished": "2025-08-10",
+      "genre": "explainer"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v7hjb52",
+      "name": "Advanced Scientific Research Projects LLC",
+      "alternateName": "ASRP",
+      "url": "https://asrp.tech"
     }
-  ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "identifier": "https://ror.org/03v7hjb52",
-    "sameAs": "https://ror.org/03v7hjb52"
-  },
-  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/README.md",
-  "alternativeHeadline": "Биты и байты: понимание формирования цифровой информации",
-  "description": "An introductory lesson on how bits—the smallest digital units—combine to create meaningful information. Learn how individual bits (0 or 1) form numbers when grouped, how bytes (groups of eight bits) expand data range to values up to 255, and how character encoding systems like ASCII and UTF-8 turn byte sequences into readable text.",
-  "datePublished": "2025-08-10",
-  "genre": "explainer"
+  ]
 }

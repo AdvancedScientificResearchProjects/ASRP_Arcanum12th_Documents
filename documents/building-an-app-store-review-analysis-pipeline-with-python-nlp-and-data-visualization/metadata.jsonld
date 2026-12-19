@@ -1,27 +1,34 @@
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Building an App Store Review Analysis Pipeline with Python NLP & Data Visualization",
-  "inLanguage": [
-    "en",
-    "ru"
-  ],
-  "isPartOf": [
+  "@graph": [
     {
-      "@type": "WebSite",
-      "name": "Arcanum12th Documents Hub",
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+      "@type": "Article",
+      "headline": "Building an App Store Review Analysis Pipeline with Python NLP & Data Visualization",
+      "inLanguage": [
+        "en",
+        "ru"
+      ],
+      "isPartOf": [
+        {
+          "@type": "WebSite",
+          "name": "Arcanum12th Documents Hub",
+          "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+        }
+      ],
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/README.md",
+      "alternativeHeadline": "Создание конвейера анализа отзывов App Store с помощью Python NLP и визуализации данных",
+      "description": "An AI-driven experiment on how App Store data can reveal market, social, and consumer trends",
+      "genre": "practice-guide"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v7hjb52",
+      "name": "Advanced Scientific Research Projects LLC",
+      "alternateName": "ASRP",
+      "url": "https://asrp.tech"
     }
-  ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "identifier": "https://ror.org/03v7hjb52",
-    "sameAs": "https://ror.org/03v7hjb52"
-  },
-  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/README.md",
-  "alternativeHeadline": "Создание конвейера анализа отзывов App Store с помощью Python NLP и визуализации данных",
-  "description": "An AI-driven experiment on how App Store data can reveal market, social, and consumer trends",
-  "genre": "practice-guide"
+  ]
 }

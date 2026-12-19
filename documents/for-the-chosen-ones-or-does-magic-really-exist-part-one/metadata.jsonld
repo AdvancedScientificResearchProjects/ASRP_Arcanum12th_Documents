@@ -1,31 +1,38 @@
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "“For the Chosen Ones” or does “Magic” really exist — Part One",
-  "inLanguage": [
-    "ru"
-  ],
-  "isPartOf": [
+  "@graph": [
     {
-      "@type": "WebSite",
-      "name": "Arcanum12th Documents Hub",
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+      "@type": "Article",
+      "headline": "“For the Chosen Ones” or does “Magic” really exist — Part One",
+      "inLanguage": [
+        "ru"
+      ],
+      "isPartOf": [
+        {
+          "@type": "WebSite",
+          "name": "Arcanum12th Documents Hub",
+          "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+        },
+        {
+          "@type": "CreativeWorkSeries",
+          "name": "For the chosen ones"
+        }
+      ],
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/README.md",
+      "alternativeHeadline": "“Для избранных” или существует ли “Магия” на самом деле — часть первая",
+      "description": "In my practice of interacting with people, teaching, and authoring, the most frequent and interesting questions are two.",
+      "datePublished": "2020-12-20",
+      "genre": "opinion"
     },
     {
-      "@type": "CreativeWorkSeries",
-      "name": "For the chosen ones"
+      "@type": "Organization",
+      "@id": "https://ror.org/03v7hjb52",
+      "name": "Advanced Scientific Research Projects LLC",
+      "alternateName": "ASRP",
+      "url": "https://asrp.tech"
     }
-  ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "identifier": "https://ror.org/03v7hjb52",
-    "sameAs": "https://ror.org/03v7hjb52"
-  },
-  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/README.md",
-  "alternativeHeadline": "“Для избранных” или существует ли “Магия” на самом деле — часть первая",
-  "description": "In my practice of interacting with people, teaching, and authoring, the most frequent and interesting questions are two.",
-  "datePublished": "2020-12-20",
-  "genre": "opinion"
+  ]
 }

@@ -1,27 +1,34 @@
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Communication Protocols: The Language of Electronic Devices",
-  "inLanguage": [
-    "ru"
-  ],
-  "isPartOf": [
+  "@graph": [
     {
-      "@type": "WebSite",
-      "name": "Arcanum12th Documents Hub",
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+      "@type": "Article",
+      "headline": "Communication Protocols: The Language of Electronic Devices",
+      "inLanguage": [
+        "ru"
+      ],
+      "isPartOf": [
+        {
+          "@type": "WebSite",
+          "name": "Arcanum12th Documents Hub",
+          "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+        }
+      ],
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/communication-protocols-the-language-of-electronic-devices/README.md",
+      "alternativeHeadline": "Протоколы связи: язык электронных устройств",
+      "description": "An introductory lesson on communication protocols as the ‘language’ enabling electronic devices to understand each other. It explains how serial protocols like SPI, I²C (ITC), UART, and RS-485 transmit data sequentially—one bit per clock cycle—and highlights their advantages: reduced I/O pin count, simplified circuitry, lower production cost, and increased reliability. Applications include flash memory, Wi-Fi chips, displays, and various sensors.",
+      "datePublished": "2025-08-10",
+      "genre": "explainer"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v7hjb52",
+      "name": "Advanced Scientific Research Projects LLC",
+      "alternateName": "ASRP",
+      "url": "https://asrp.tech"
     }
-  ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "identifier": "https://ror.org/03v7hjb52",
-    "sameAs": "https://ror.org/03v7hjb52"
-  },
-  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/communication-protocols-the-language-of-electronic-devices/README.md",
-  "alternativeHeadline": "Протоколы связи: язык электронных устройств",
-  "description": "An introductory lesson on communication protocols as the ‘language’ enabling electronic devices to understand each other. It explains how serial protocols like SPI, I²C (ITC), UART, and RS-485 transmit data sequentially—one bit per clock cycle—and highlights their advantages: reduced I/O pin count, simplified circuitry, lower production cost, and increased reliability. Applications include flash memory, Wi-Fi chips, displays, and various sensors.",
-  "datePublished": "2025-08-10",
-  "genre": "explainer"
+  ]
 }

@@ -1,27 +1,34 @@
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Biologically harmonized neurointerfaces: from invasive electrodes to autologous organoids",
-  "inLanguage": [
-    "en",
-    "ru"
-  ],
-  "isPartOf": [
+  "@graph": [
     {
-      "@type": "WebSite",
-      "name": "Arcanum12th Documents Hub",
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+      "@type": "Article",
+      "headline": "Biologically harmonized neurointerfaces: from invasive electrodes to autologous organoids",
+      "inLanguage": [
+        "en",
+        "ru"
+      ],
+      "isPartOf": [
+        {
+          "@type": "WebSite",
+          "name": "Arcanum12th Documents Hub",
+          "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+        }
+      ],
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/README.md",
+      "alternativeHeadline": "Биологически согласованные нейроинтерфейсы: от инвазивных электродов к аутологичным органоидам",
+      "description": "Invasive neurointerfaces (Utah array, Neuropixels, Neuralink) demonstrate remarkable outcomes in short-term experiments; however, their durability and biocompatibility remain limited. The formation of glial scars, mechanical mismatch, and chronic inflammation reduce signal quality and constrain neuroplasticity. This article discusses the prospects of transitioning from rigid electrode-based systems to biological solutions, including autologous neural organoids and hybrid tissue interfaces, which are capable of integrating into the brain and supporting natural mechanisms of self-learning. Keywords: Neurointerfaces, BCI, brain, biohybrid",
+      "genre": "review"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v7hjb52",
+      "name": "Advanced Scientific Research Projects LLC",
+      "alternateName": "ASRP",
+      "url": "https://asrp.tech"
     }
-  ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "identifier": "https://ror.org/03v7hjb52",
-    "sameAs": "https://ror.org/03v7hjb52"
-  },
-  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/README.md",
-  "alternativeHeadline": "Биологически согласованные нейроинтерфейсы: от инвазивных электродов к аутологичным органоидам",
-  "description": "Invasive neurointerfaces (Utah array, Neuropixels, Neuralink) demonstrate remarkable outcomes in short-term experiments; however, their durability and biocompatibility remain limited. The formation of glial scars, mechanical mismatch, and chronic inflammation reduce signal quality and constrain neuroplasticity. This article discusses the prospects of transitioning from rigid electrode-based systems to biological solutions, including autologous neural organoids and hybrid tissue interfaces, which are capable of integrating into the brain and supporting natural mechanisms of self-learning. Keywords: Neurointerfaces, BCI, brain, biohybrid",
-  "genre": "review"
+  ]
 }

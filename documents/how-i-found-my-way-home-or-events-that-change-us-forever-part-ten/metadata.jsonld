@@ -1,32 +1,39 @@
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "How I found my way home or events that change us forever—part ten",
-  "inLanguage": [
-    "en",
-    "ru"
-  ],
-  "isPartOf": [
+  "@graph": [
     {
-      "@type": "WebSite",
-      "name": "Arcanum12th Documents Hub",
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+      "@type": "Article",
+      "headline": "How I found my way home or events that change us forever—part ten",
+      "inLanguage": [
+        "en",
+        "ru"
+      ],
+      "isPartOf": [
+        {
+          "@type": "WebSite",
+          "name": "Arcanum12th Documents Hub",
+          "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+        },
+        {
+          "@type": "CreativeWorkSeries",
+          "name": "How I found my way home"
+        }
+      ],
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/README.md",
+      "alternativeHeadline": "Как я нашел дорогу домой или события, которые меняют нас навсегда—часть десятая",
+      "description": "Learn more about the final events of this gripping story and how they have forever changed the protagonists.",
+      "datePublished": "2021-06-30",
+      "genre": "memoir"
     },
     {
-      "@type": "CreativeWorkSeries",
-      "name": "How I found my way home"
+      "@type": "Organization",
+      "@id": "https://ror.org/03v7hjb52",
+      "name": "Advanced Scientific Research Projects LLC",
+      "alternateName": "ASRP",
+      "url": "https://asrp.tech"
     }
-  ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "identifier": "https://ror.org/03v7hjb52",
-    "sameAs": "https://ror.org/03v7hjb52"
-  },
-  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/README.md",
-  "alternativeHeadline": "Как я нашел дорогу домой или события, которые меняют нас навсегда—часть десятая",
-  "description": "Learn more about the final events of this gripping story and how they have forever changed the protagonists.",
-  "datePublished": "2021-06-30",
-  "genre": "memoir"
+  ]
 }
