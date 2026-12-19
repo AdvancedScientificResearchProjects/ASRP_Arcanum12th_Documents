@@ -1029,11 +1029,11 @@ findings:
   assumptions_en: []
   assumptions_ru: []
 - id: f-lucid-dim-calcification-blocks-lucid-dreaming
-  claim_en: The article presents pineal calcification as the cause of the absence of lucid dreaming and of the loss of extrasensory
-    abilities, and lists the main reasons for the calcification.
-  claim_ru: Статья представляет кальцификацию эпифиза как причину отсутствия осознанных сновидений и утраты экстрасенсорных
-    способностей и перечисляет основные причины кальцификации.
-  type: causal
+  claim_en: The school teaches that pineal calcification causes the absence of lucid dreaming and the loss of extrasensory abilities;
+    the article lists the main reasons for the calcification.
+  claim_ru: Школа учит, что кальцификация эпифиза вызывает отсутствие осознанных сновидений и утрату экстрасенсорных способностей;
+    статья перечисляет основные причины кальцификации.
+  type: teaching
   polarity: positive
   scope_en: Section heading plus the sentence that follows; no study links calcification to lucid dreaming.
   scope_ru: Заголовок раздела и следующее предложение; исследования связи кальцификации с осознанными сновидениями не приведено.
@@ -1081,7 +1081,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0303

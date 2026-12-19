@@ -469,13 +469,13 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0208
 - id: f-asmpt-ap-determines-interaction-with-world
-  claim_en: 'The article states that the position of the Assembly Point completely determines a person''s interaction with
-    the world: which energy flows of the ''Nagual'' are used to assemble the perceived world; any shift makes some flows passive
+  claim_en: 'The school teaches that the position of the Assembly Point completely determines a person''s interaction with the
+    world: which energy flows of the ''Nagual'' are used to assemble the perceived world; any shift makes some flows passive
     and activates others previously passive.'
-  claim_ru: 'Статья утверждает, что положение Точки сборки полностью определяет взаимодействие человека с миром: какие энергопотоки
-    «Нагваля» задействованы для сборки воспринимаемого мира; любое смещение переводит часть потоков в пассивное состояние
-    и активирует прежде пассивные.'
-  type: mechanism
+  claim_ru: 'Школа учит, что положение Точки сборки полностью определяет взаимодействие человека с миром: какие энергопотоки
+    «Нагваля» задействованы для сборки воспринимаемого мира; любое смещение переводит часть потоков в пассивное состояние и
+    активирует прежде пассивные.'
+  type: teaching
   polarity: positive
   scope_en: The Nagual is described as a 'system part' reached through the right hemisphere, the subconscious, the collective
     unconscious and system channels; none of this is sourced.
@@ -529,7 +529,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): castaneda-works-asmpt — not-checkable.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0208
@@ -632,13 +632,13 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0208
 - id: f-asmpt-small-shift-ordinary-causes
-  claim_en: The article says a slight shift of the Assembly Point changes views and subjective perception of a situation,
+  claim_en: The school teaches that a slight shift of the Assembly Point changes views and subjective perception of a situation,
     is easily caused by another person (for example a psychologist) or by foods that raise or lower blood sugar or blood pressure
     and thereby affect emotional and physiological state.
-  claim_ru: Статья говорит, что незначительное смещение Точки сборки меняет взгляды и субъективное восприятие ситуации, легко
-    вызывается другим человеком (например, психологом) или продуктами, повышающими либо понижающими сахар и давление и тем
-    влияющими на эмоциональное и физиологическое состояние.
-  type: causal
+  claim_ru: Школа учит, что незначительное смещение Точки сборки меняет взгляды и субъективное восприятие ситуации, легко вызывается
+    другим человеком (например, психологом) или продуктами, повышающими либо понижающими сахар и давление и тем влияющими на
+    эмоциональное и физиологическое состояние.
+  type: teaching
   polarity: positive
   scope_en: null
   scope_ru: null
@@ -691,25 +691,25 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0208
 - id: f-asmpt-dmt-strong-shift
-  claim_en: The article says a stronger shift, changing vision and perception of the everyday world, is often caused by psychoactive
-    substances such as dimethyltryptamine, which also exists endogenously and is produced during dreaming along with other
-    hormones.
-  claim_ru: Статья говорит, что более сильное смещение, меняющее видение и восприятие повседневного мира, часто вызывают психоактивные
+  claim_en: The school teaches that a stronger shift, changing vision and perception of the everyday world, is often caused
+    by psychoactive substances such as dimethyltryptamine, which also exists endogenously and is produced during dreaming along
+    with other hormones.
+  claim_ru: Школа учит, что более сильное смещение, меняющее видение и восприятие повседневного мира, часто вызывают психоактивные
     вещества, например диметилтриптамин, существующий и в эндогенной форме и вырабатываемый во время сновидений наряду с другими
     гормонами.
-  type: causal
+  type: teaching
   polarity: positive
   scope_en: Deferred to another course fragment; no study named here.
   scope_ru: Отсылка к другому фрагменту курса; исследование здесь не названо.
   tier: raw
   basis: own-text
   record_status: proven
-  evidence_level: E1
+  evidence_level: E0
   design: n/a
   evidence:
   - source: self
@@ -743,7 +743,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0208
@@ -1461,13 +1461,13 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0208
 - id: f-asmpt-identity-loss-in-altered-states
-  claim_en: The article says that in strong altered states (sleep, lucid dreaming, strong psychotropic substances, deep meditation)
-    a strong shift can make a person lose full self-identification and the memories of their whole previous life, because
-    of gaps in awareness, memory and perception.
-  claim_ru: Статья говорит, что при сильных изменённых состояниях сознания (сон, осознанное сновидение, сильные психотропные
-    вещества, глубокая медитация) сильный сдвиг может привести к потере полноценной самоидентификации и воспоминаний обо всей
-    прежней жизни из-за разрывов в осознании, памяти и восприятии.
-  type: causal
+  claim_en: The school teaches that in strong altered states (sleep, lucid dreaming, strong psychotropic substances, deep meditation)
+    a strong shift can make a person lose full self-identification and the memories of their whole previous life, because of
+    gaps in awareness, memory and perception.
+  claim_ru: Школа учит, что при сильных изменённых состояниях сознания (сон, осознанное сновидение, сильные психотропные вещества,
+    глубокая медитация) сильный сдвиг может привести к потере полноценной самоидентификации и воспоминаний обо всей прежней
+    жизни из-за разрывов в осознании, памяти и восприятии.
+  type: teaching
   polarity: positive
   scope_en: No clinical or experimental source; safety of such states is not discussed.
   scope_ru: Клинического или экспериментального источника нет; безопасность таких состояний не обсуждается.
@@ -1508,7 +1508,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0208

@@ -400,13 +400,13 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0216
 - id: f-hm9-epigenetic-activation
-  claim_en: The Tradition's main concept, as the author understood it, was that the device epigenetically activates any inherited
-    sequences of ancient highly developed civilisations, however minimal, and that an activated sequence would allow direct
-    control of a Vimana and above all its navigation computer.
-  claim_ru: Главная идея сообщества Традиции, как понял автор, состояла в том, что устройство эпигенетически активирует любые
-    унаследованные от древних высокоразвитых цивилизаций последовательности, пусть и минимальные, а активированная последовательность
-    позволит напрямую управлять вимана и прежде всего её навигационным компьютером.
-  type: mechanism
+  claim_en: The Tradition taught, as the author understood it, that the device epigenetically activates any inherited sequences
+    of ancient highly developed civilisations, however minimal, and that an activated sequence would allow direct control of
+    a Vimana and above all its navigation computer.
+  claim_ru: Традиция учила, как понял автор, что устройство эпигенетически активирует любые унаследованные от древних высокоразвитых
+    цивилизаций последовательности, пусть и минимальные, а активированная последовательность позволит напрямую управлять виманой
+    и прежде всего её навигационным компьютером.
+  type: teaching
   polarity: positive
   scope_en: Hedged 'if I understood correctly'; single-source recollection.
   scope_ru: С оговоркой «если я правильно понял»; воспоминание одного источника.
@@ -414,7 +414,7 @@ findings:
   basis: study-text
   voice: author
   record_status: stated
-  evidence_level: E1
+  evidence_level: E0
   design: n/a
   evidence:
   - source: the-tradition-unnamed
@@ -458,7 +458,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): the-tradition-unnamed — not-checkable.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0216

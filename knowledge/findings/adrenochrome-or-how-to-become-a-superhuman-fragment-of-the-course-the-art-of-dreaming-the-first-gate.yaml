@@ -1122,11 +1122,11 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0307
 - id: f-adreno-hypoxia-method
-  claim_en: The article says a large amount of adrenochrome, needed to move brain function into the fourth Magical mode, can
-    be obtained by lowering the oxygen concentration in body tissues after first changing blood pH.
-  claim_ru: Статья говорит, что большое количество адренохрома, необходимое для перевода работы мозга в четвёртый Магический
-    режим, можно получить, снизив концентрацию кислорода в тканях тела после предварительного изменения pH крови.
-  type: mechanism
+  claim_en: The school teaches that a large amount of adrenochrome, needed to move brain function into the fourth Magical mode,
+    can be obtained by lowering the oxygen concentration in body tissues after first changing blood pH.
+  claim_ru: Школа учит, что большое количество адренохрома, необходимое для перевода работы мозга в четвёртый Магический режим,
+    можно получить, снизив концентрацию кислорода в тканях тела после предварительного изменения pH крови.
+  type: teaching
   polarity: positive
   scope_en: null
   scope_ru: null
@@ -1167,7 +1167,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0307
