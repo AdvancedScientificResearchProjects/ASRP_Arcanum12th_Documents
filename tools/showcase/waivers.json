@@ -260,7 +260,7 @@
   {
    "path": "metadata.yaml",
    "commit": "HEAD",
-   "reason": "metadata truth: rights holder Advanced Scientific Research Projects LLC (Florida, ROR 03v7hjb52) with the KZ LLP only as patent correspondence address; patents block says patent applications by inventors (individuals), drift KZ 2026/0347.1, ASRP.art PCT withdrawn 2026-05-12, Body Food marked as no application; repo url ASRP_Arcanum12th_Documents; hub_snapshot is now written by tools/showcase/build_pages.py (was hand-typed and stale). Further changes only in a reviewed PR (AGENTS.md). data_classification INTERNAL -> PUBLIC: the owner decided to publish the hub (2026-12-19). Stale comment on visibility_intended dropped (2026-12-19, pre-publication audit H1)."
+   "reason": "metadata truth: rights holder Advanced Scientific Research Projects LLC (Florida, ROR 03v7hjb52) with the KZ LLP only as patent correspondence address; patents block says patent applications by inventors (individuals), drift KZ 2026/0347.1, ASRP.art PCT withdrawn 2026-05-12, Body Food marked as no application; repo url ASRP_Arcanum12th_Documents; hub_snapshot is now written by tools/showcase/build_pages.py (was hand-typed and stale). Further changes only in a reviewed PR (AGENTS.md). data_classification INTERNAL -> PUBLIC: the owner decided to publish the hub (2026-12-19). Stale comment on visibility_intended dropped (2026-12-19, pre-publication audit H1). Patent applications (2026-12-19): each carries review_status: overdue and last_checked_at: null, with a comment that the owner must check its status in the Kazpatent registry; no status was inferred."
   },
   {
    "path": "knowledge/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.yaml",
@@ -325,12 +325,12 @@
   {
    "path": "topics/asrp-research.md",
    "commit": "HEAD",
-   "reason": "reading frame (pre-publication audit H2): one frame line under the heading says these are hypotheses and reviews by ASRP authors with no data, and links the shelf page with genre and notices; every other byte kept."
+   "reason": "reading frame (pre-publication audit H2): one frame line under the heading says these are hypotheses and reviews by ASRP authors with no data, and links the shelf page with genre and notices; every other byte kept. Topic text links (post-publication audit R3, 2026-12-19): each text's title and language links point at its reading card in guide/texts/ (English <slug>.md, Russian <slug>.ru.md), which carries the genre and reading notices, instead of the legacy documents/<slug>/README.md card with none; titles, order, counts and every other cell kept."
   },
   {
    "path": "topics/README.md",
    "commit": "HEAD",
-   "reason": "reading frame (pre-publication audit H2): the asrp-research row now carries the shelf's current name and scope (no data, not clinically validated) instead of 'ASRP Research & Biomedicine ... research articles'; link target and count unchanged."
+   "reason": "reading frame (pre-publication audit H2): the asrp-research row now carries the shelf's current name and scope (no data, not clinically validated) instead of 'ASRP Research & Biomedicine ... research articles'; link target and count unchanged. Intro sentence (2026-12-19): says topic pages link to the reading cards in guide/texts/ while the texts stay under documents/."
   },
   {
    "path": "documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/metadata.yaml",
@@ -671,6 +671,36 @@
    "path": "documents/you-have-the-right/metadata.yaml",
    "commit": "HEAD",
    "reason": "licence (owner chose CC BY 4.0, 2026-12-19): one line 'license: CC-BY-4.0' added before license_note; no other byte changed."
+  },
+  {
+   "path": "topics/ai-and-software.md",
+   "commit": "HEAD",
+   "reason": "Topic text links (post-publication audit R3, 2026-12-19): each text's title and language links point at its reading card in guide/texts/ (English <slug>.md, Russian <slug>.ru.md), which carries the genre and reading notices, instead of the legacy documents/<slug>/README.md card with none; titles, order, counts and every other cell kept."
+  },
+  {
+   "path": "topics/dreaming-and-consciousness.md",
+   "commit": "HEAD",
+   "reason": "Topic text links (post-publication audit R3, 2026-12-19): each text's title and language links point at its reading card in guide/texts/ (English <slug>.md, Russian <slug>.ru.md), which carries the genre and reading notices, instead of the legacy documents/<slug>/README.md card with none; titles, order, counts and every other cell kept."
+  },
+  {
+   "path": "topics/electronics-and-systems.md",
+   "commit": "HEAD",
+   "reason": "Topic text links (post-publication audit R3, 2026-12-19): each text's title and language links point at its reading card in guide/texts/ (English <slug>.md, Russian <slug>.ru.md), which carries the genre and reading notices, instead of the legacy documents/<slug>/README.md card with none; titles, order, counts and every other cell kept."
+  },
+  {
+   "path": "topics/magic-and-artifacts.md",
+   "commit": "HEAD",
+   "reason": "Topic text links (post-publication audit R3, 2026-12-19): each text's title and language links point at its reading card in guide/texts/ (English <slug>.md, Russian <slug>.ru.md), which carries the genre and reading notices, instead of the legacy documents/<slug>/README.md card with none; titles, order, counts and every other cell kept."
+  },
+  {
+   "path": "topics/memoir-and-reflections.md",
+   "commit": "HEAD",
+   "reason": "Topic text links (post-publication audit R3, 2026-12-19): each text's title and language links point at its reading card in guide/texts/ (English <slug>.md, Russian <slug>.ru.md), which carries the genre and reading notices, instead of the legacy documents/<slug>/README.md card with none; titles, order, counts and every other cell kept."
+  },
+  {
+   "path": "topics/reference-and-misc.md",
+   "commit": "HEAD",
+   "reason": "Topic text links (post-publication audit R3, 2026-12-19): each text's title and language links point at its reading card in guide/texts/ (English <slug>.md, Russian <slug>.ru.md), which carries the genre and reading notices, instead of the legacy documents/<slug>/README.md card with none; titles, order, counts and every other cell kept."
   }
  ],
  "added": [
@@ -992,11 +1022,19 @@
   },
   {
    "path": "LICENSE",
-   "reason": "CC BY 4.0 licence chosen by the owner (2026-12-19)"
+   "reason": "CC BY 4.0 licence chosen by the owner (2026-12-19); since 2026-12-19 the unmodified official legal code (creativecommons.org/licenses/by/4.0/legalcode.txt), so GitHub detects cc-by-4.0; scope and attribution notes are in NOTICE and README."
   },
   {
    "path": "NOTICE",
-   "reason": "rights notice: licence split, third-party material not covered, takedown contact"
+   "reason": "rights notice: licence split, third-party material not covered, takedown contact; scope and attribution notes moved here from LICENSE, plus a catch-all line for unlisted third-party material (logos, stock photos, quotations, Wikipedia excerpts under CC BY-SA) (2026-12-19)"
+  },
+  {
+   "path": "CHANGELOG.md",
+   "reason": "changelog of the repository, version as in CITATION.cff (1.0.0, 2026-12-19: public release)"
+  },
+  {
+   "path": "CHANGELOG.ru.md",
+   "reason": "Russian twin of CHANGELOG.md"
   }
  ],
  "renamed": [
@@ -1006,15 +1044,15 @@
    "reason": "file is a JPEG; extension fixed so it renders; bytes identical (R100)."
   }
  ],
- "moved": [
+ "removed": [
   {
    "from": "README.md",
-   "to": "archive/README_2026-12-13_pre-showcase.md",
-   "pages": [
-    "README.md",
-    "README.ru.md"
+   "blob": "3799f9dcdfb9d247332714848d4d6d81c41f81a7",
+   "anchors": [
+    "search-examples--примеры-поиска",
+    "structure--структура"
    ],
-   "reason": "the earlier bilingual hub page is no longer carried on the landing page (visual audit 2026-12-19: ~75% of the page, mixed EN/RU, stale hand-typed counts, duplicate navigation). Every old segment and link stays in the byte-identical archive copy (H5); both READMEs link to it and keep every old anchor as a heading or an <a id> stub (H15). The four wrong lines of the archive copy (patent wording, the organisation, a private repository listed as public, an empty investment line) are named on both READMEs under 'Earlier version of this page'."
+   "reason": "the earlier bilingual hub page is removed from main on purpose (2026-12-19, after the repository went public): its archive/ copy carried four wrong lines (patent applications called a portfolio, a Kazakh LLP named as the organisation, a private repository listed as public, an empty investment line) and stale hand-typed counts. The page stays in git history at the base commit. Old anchors that have a counterpart on the current page are kept as <a id> stubs next to that section; the two listed here (search examples, folder tree) have none and are dropped."
   }
  ]
 }

@@ -46,13 +46,16 @@ patents:
   kind_ru: патентные заявки изобретателей (физических лиц); их подала не компания ASRP; выдача патента не задокументирована
   status_note_en: Current statuses are not confirmed after mid-2026. A patent application is not evidence that the described effect is real.
   status_note_ru: Текущие статусы после середины 2026 г. не подтверждены. Патентная заявка не доказывает, что описанный эффект существует.
+  # review_status / last_checked_at: no application status has been checked against the Kazpatent registry since
+  # mid-2026, so every entry is overdue and last_checked_at is null. The owner must check each one in the Kazpatent
+  # registry, then set last_checked_at (YYYY-MM-DD) and the confirmed status. Do not infer a status.
   applications:
-    - { name: FBHFS,       application: "KZ 2025/1095.1", repo: denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent }
-    - { name: ASRP.art,    application: "KZ 2025/0592.1", pct: "PCT/KZ2026/000010, withdrawn 2026-05-12", repo: denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent }
-    - { name: ASRP.drift,  application: "KZ 2026/0347.1", incoming_no: "413554", status: "office reply deadline 2026-08-18; status after it unconfirmed", repo: denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent }
-    - { name: GFS,         application: "KZ 2025/1096.1", repo: denisbanchenko/Kazpatent_Global_Forecasting_System_Patent }
-    - { name: Biophotonic, application: "KZ 2025/1097.1", repo: denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent }
-    - { name: Inspira-X,   application: "KZ 2025/0914.1", repo: denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent }
+    - { name: FBHFS,       application: "KZ 2025/1095.1", review_status: overdue, last_checked_at: null, repo: denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent }
+    - { name: ASRP.art,    application: "KZ 2025/0592.1", pct: "PCT/KZ2026/000010, withdrawn 2026-05-12", review_status: overdue, last_checked_at: null, repo: denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent }
+    - { name: ASRP.drift,  application: "KZ 2026/0347.1", incoming_no: "413554", status: "office reply deadline 2026-08-18; status after it unconfirmed", review_status: overdue, last_checked_at: null, repo: denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent }
+    - { name: GFS,         application: "KZ 2025/1096.1", review_status: overdue, last_checked_at: null, repo: denisbanchenko/Kazpatent_Global_Forecasting_System_Patent }
+    - { name: Biophotonic, application: "KZ 2025/1097.1", review_status: overdue, last_checked_at: null, repo: denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent }
+    - { name: Inspira-X,   application: "KZ 2025/0914.1", review_status: overdue, last_checked_at: null, repo: denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent }
   not_an_application:
     - { name: Body Food System, note: "no patent application documented; US copyright TXu002116250 only", repo: denisbanchenko/Kazpatent_Body_Food_System_Patent }
 

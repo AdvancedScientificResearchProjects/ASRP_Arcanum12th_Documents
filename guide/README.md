@@ -19,8 +19,8 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 
 ## How this layer is kept
 
-- Texts, cards, metadata and the old catalog and topic pages are kept as they were; the showcase layer only adds
-  files under `guide/`, `archive/`, `tools/` and `tests/` and rewrites `README.md`.
+- Texts, cards, metadata and the old catalog are kept as they were; the topic pages link to the reading cards in
+  `guide/texts/`. The showcase layer only adds files under `guide/`, `tools/` and `tests/` and rewrites `README.md`.
 - Build: `python3 tools/showcase/build_pages.py` (`--check` to see whether anything is stale).
 - Proof that nothing was lost: `python3 tools/showcase/verify_no_loss.py`; tests: `python3 -m unittest discover -s tests/showcase -t .`.
 - The shelf of each text is set in [`data/shelves.yaml`](data/shelves.yaml); its genre and reading notices in

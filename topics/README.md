@@ -1,6 +1,6 @@
 # Topic Index
 
-These topic pages provide curated entry points across the active migrated archive. Articles are not moved; topic pages link back to their canonical folders under `documents/`.
+These topic pages provide curated entry points across the active migrated archive. Articles are not moved: each text stays in its folder under `documents/`. Topic pages link to each text's reading card in `guide/texts/` (English and Russian), which carries its genre and reading notices.
 
 | Topic | Articles | Scope |
 | --- | ---: | --- |

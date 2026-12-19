@@ -40,9 +40,8 @@ In each, the light and the dark theme.
 
 ## Known in advance
 
-- The texts in `documents/`, the old catalog and topic pages (`documents/README.md`, `topics/`), the knowledge
-  corner's own README and the archived earlier README (`archive/`) are kept as they were and are not adapted for
-  phones; the archived page has wide tables and a folder tree that scroll sideways.
+- The texts in `documents/`, the old catalog and topic pages (`documents/README.md`, `topics/`) and the knowledge
+  corner's own README are not adapted for phones; their wide tables scroll sideways.
 - On a desktop screen the pages show the wide figures; the portrait variants appear only below 600 px.
 
 ## For maintainers

@@ -65,11 +65,18 @@ def q(s):
     return json.dumps(s, ensure_ascii=False)
 
 
+# Release of the collection: bump both with a new top entry in CHANGELOG.md / CHANGELOG.ru.md (semantic versions).
+VERSION = "1.0.0"
+DATE_RELEASED = "2026-12-19"
+
+
 def cff(n):
     return f"""cff-version: 1.2.0
 message: "If you cite this collection, use the metadata below. Cite single texts by title, author (where named) and repository path."
 title: "Arcanum12th Documents Hub: free public texts of the Arcanum12th school (EN/RU)"
 type: dataset
+version: "{VERSION}"
+date-released: {DATE_RELEASED}
 authors:
   - name: {q(ORG)}
     website: {q(ORG_URL)}
