@@ -84,7 +84,7 @@ The height of the beings constituting the civilization that sent the message, en
 
 The most interesting thing in the received response is the image of a planetary system where an intelligent species resides. The number of objects in their stellar system turned out to be completely identical to our Solar System. At the same time, if in the message [***Arecibo***](https://vk.com/away.php?to=https%3A%2F%2Fru.wikipedia.org%2Fwiki%2F%CF%EE%F1%EB%E0%ED%E8%E5_%C0%F0%E5%F1%E8%E1%EE%23%3A%7E%3Atext%3D%CF%EE%F1%EB%E0%26%23769%3B%ED%E8%E5%2520%C0%F0%E5%F1%E8%26%23769%3B%E1%EE%2520%97%2520%FD%F2%EE%2520%F0%E0%E4%E8%EE%F1%E8%E3%ED%E0%EB%2C%2520%EA%EE%F2%EE%F0%FB%E9%2C%E4%EB%E8%ED%E0%2520%E2%EE%EB%ED%FB%252012%2C6%2520%F1%EC&cc_key=), one inhabited planet of the stellar system, the location of the human species, then in the response, exactly three planets of their stellar system are marked as inhabited in the same way. But this was only the beginning; a year later, a second message arrived.
 
-Horizontal Rule
+---
 
 - [***Continuation (Part Two)***](https://link.medium.com/kbFKJYwwVgb)
 - [***Continuation (Part Three)***](https://link.medium.com/tMiUPaiZWgb)

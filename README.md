@@ -40,10 +40,10 @@ counts that were typed by hand when it was written.
 | What | Count |
 |---|---:|
 | Texts | 68 |
-| In Russian and English / Russian only / English only | 47 / 20 / 1 |
+| In Russian and English / Russian only / English only | 46 / 21 / 1 |
 | Shelves of the guide | 7 |
 | Years of first publication | 2020–2026; no date: 14 |
-| Words in all texts (longer version of each) | 243,067 |
+| Words in all texts (longer version of each) | 243,056 |
 | Picture records / files kept / missing at the source | 874 / 220 / 654 |
 | Knowledge corner: findings / core / sources | 2,513 / 618 / 799 |
 | Claims about the whole corpus: stated / open | 20 / 28 |

@@ -51,6 +51,10 @@ class Doc:
         krec = ROOT / "knowledge" / "documents" / f"{self.slug}.yaml"
         self.kn = (read_yaml(krec) or {}).get("document", {}) if krec.exists() else {}
         self.langs = [lg for lg in LANGS if (folder / f"content.{lg}.md").exists()]
+        # lang_actual: languages the text is really in, when a content.<lg>.md is only a placeholder copy.
+        actual = self.meta.get("lang_actual")
+        if actual:
+            self.langs = [lg for lg in self.langs if lg in actual]
         titles = self.meta.get("titles") or {}
         self.title = {"en": titles.get("en") or self.kn.get("title_en") or self.slug,
                       "ru": titles.get("ru") or self.kn.get("title_ru") or titles.get("en") or self.slug}

@@ -65,7 +65,7 @@ Among other things, [***Robert Scott Lazar***](https://en.wikipedia.org/wiki/Bob
 
 *Podcast Lord Denis Banchenko , interview with psychologist Yulia Khimyak about higher and extraterrestrial civilizations —part two.*
 
-Horizontal Rule
+---
 
 - [***Beginning***](https://link.medium.com/MFPsYqmwVgb)
 - [***Background (Part Two)***](https://link.medium.com/kbFKJYwwVgb)
@@ -74,7 +74,7 @@ Horizontal Rule
 - [***Background (Part Five)***](https://link.medium.com/yJXF7I64chb)
 - [***Background (Part Six)***](https://link.medium.com/a1HGMI84ehb)
 
-Horizontal Rule
+---
 
 - [***Continuation (Part Eight)***](https://link.medium.com/NBQqrbaDihb)
 - [***Continuation (Part Nine)***](https://link.medium.com/ASxVzyDekhb)

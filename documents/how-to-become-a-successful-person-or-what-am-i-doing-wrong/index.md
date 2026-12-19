@@ -4,7 +4,7 @@
 
 # How to become a successful person or what am I doing wrong
 
-Horizontal Rule
+---
 
 ### How to become a successful person or what am I doing wrong
 
@@ -244,7 +244,7 @@ You can also try to master the ***Tarot System*** by reading my book, the link t
 
 > [\* If you have read the article and you really liked it. Support the Author in the form of a donation, about the philosophy and meaning of donation, you can read by following this link. This will allow them to have an incentive for further development and writing articles on topics that interest you.](https://www.facebook.com/2230009027245337/posts/2414314442148127?sfns=mo)
 
-![](images/photo-by-the-author-of-this-article-lord-banchenko-denis-yurievich/original.bin)
+![](images/photo-by-the-author-of-this-article-lord-banchenko-denis-yurievich/original.jpeg)
 
 *© Photo by the author of this article Lord Banchenko Denis Yurievich .*
 
@@ -496,7 +496,7 @@ You can also try to master the ***Tarot System*** by reading my book, the link t
 
 > [\* Если Вы прочитали статью и она Вам очень понравилась. Поддержите Автора в виде donation, о философии и смысле donation, Вы можете прочитать по этой ссылке. Это позволит иметь стимул к дальнейшему развитию и написанию статей, по интересным Вам темам.](https://www.facebook.com/2230009027245337/posts/2414314442148127?sfns=mo)
 
-![](images/photo-by-the-author-of-this-article-lord-banchenko-denis-yurievich/original.bin)
+![](images/photo-by-the-author-of-this-article-lord-banchenko-denis-yurievich/original.jpeg)
 
 *© Фото автора данной статьи Лорд Банченко Дениса Юрьевича .*
 
