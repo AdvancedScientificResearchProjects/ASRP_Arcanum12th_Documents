@@ -1,27 +1,34 @@
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Understanding the I²C Bus: Principles, Wiring, and Communication Basics",
-  "inLanguage": [
-    "ru"
-  ],
-  "isPartOf": [
+  "@graph": [
     {
-      "@type": "WebSite",
-      "name": "Arcanum12th Documents Hub",
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+      "@type": "Article",
+      "headline": "Understanding the I²C Bus: Principles, Wiring, and Communication Basics",
+      "inLanguage": [
+        "ru"
+      ],
+      "isPartOf": [
+        {
+          "@type": "WebSite",
+          "name": "Arcanum12th Documents Hub",
+          "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+        }
+      ],
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/README.md",
+      "alternativeHeadline": "Понимание шины I²C: принципы, подключение и основы обмена данными",
+      "description": "An introductory lesson on the I²C (Inter-Integrated Circuit) bus: explaining its two-wire protocol (SDA and SCL), master-slave architecture, role of pull-up resistors, and key performance parameters like speed, addressing, and bus limitations.",
+      "datePublished": "2025-08-10",
+      "genre": "course-fragment"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v7hjb52",
+      "name": "Advanced Scientific Research Projects LLC",
+      "alternateName": "ASRP",
+      "url": "https://asrp.tech"
     }
-  ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "identifier": "https://ror.org/03v7hjb52",
-    "sameAs": "https://ror.org/03v7hjb52"
-  },
-  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/README.md",
-  "alternativeHeadline": "Понимание шины I²C: принципы, подключение и основы обмена данными",
-  "description": "An introductory lesson on the I²C (Inter-Integrated Circuit) bus: explaining its two-wire protocol (SDA and SCL), master-slave architecture, role of pull-up resistors, and key performance parameters like speed, addressing, and bus limitations.",
-  "datePublished": "2025-08-10",
-  "genre": "course-fragment"
+  ]
 }
