@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How a Call Works in Programmable Telephony: Inbound, Outbound, Leg A, and Leg B",
+  "inLanguage": [
+    "en",
+    "ru"
+  ],
+  "isPartOf": [
+    {
+      "@type": "WebSite",
+      "name": "Arcanum12th Documents Hub",
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+    },
+    {
+      "@type": "CreativeWorkSeries",
+      "name": "Production Telephony Systems"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Advanced Scientific Research Projects LLC",
+    "url": "https://asrp.tech",
+    "identifier": "https://ror.org/03v7hjb52",
+    "sameAs": "https://ror.org/03v7hjb52"
+  },
+  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/anatomy-of-a-phone-call/README.md",
+  "alternativeHeadline": "Как устроен звонок в программируемой телефонии: inbound, outbound, Leg A и Leg B",
+  "description": "Part 2 of Production Telephony Systems: the foundation of a single call — inbound vs outbound legs, Leg A/Leg B, bridging, call-control actions, timestamps, provider identifiers, and the backend state a call record needs to hold.",
+  "author": {
+    "@type": "Person",
+    "name": "Mykhailo Kapustin"
+  },
+  "genre": "practice-guide"
+}

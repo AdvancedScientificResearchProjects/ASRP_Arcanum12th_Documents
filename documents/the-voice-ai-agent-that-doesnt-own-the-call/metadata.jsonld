@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "The Voice AI Agent That Doesn't Own the Phone Call: Four Channels, Honest Constraints, and an Agent That Calls Itself",
+  "inLanguage": [
+    "en",
+    "ru"
+  ],
+  "isPartOf": [
+    {
+      "@type": "WebSite",
+      "name": "Arcanum12th Documents Hub",
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+    },
+    {
+      "@type": "CreativeWorkSeries",
+      "name": "Production Telephony Systems"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Advanced Scientific Research Projects LLC",
+    "url": "https://asrp.tech",
+    "identifier": "https://ror.org/03v7hjb52",
+    "sameAs": "https://ror.org/03v7hjb52"
+  },
+  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-voice-ai-agent-that-doesnt-own-the-call/README.md",
+  "alternativeHeadline": "Voice AI агент, который не владеет телефонным звонком: четыре канала, честные ограничения и агент, который звонит сам себе",
+  "description": "Part 4 of Production Telephony Systems: a four-channel architecture for a voice AI agent embedded in a call center, why one large agent was decomposed into narrow ones, four real production failure modes, and a self-testing loop where the agent calls itself.",
+  "author": {
+    "@type": "Person",
+    "name": "Mykhailo Kapustin (metadata: 'Original work by Mykhailo Kapustin'; the text itself has no byline)"
+  },
+  "genre": "practice-guide"
+}
