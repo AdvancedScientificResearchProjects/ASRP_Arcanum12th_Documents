@@ -1,6 +1,6 @@
 <!-- Создано скриптом `tools/showcase/build_pages.py` из файлов этого репозитория. Не править руками: менять скрипт или его входные данные и запускать заново. -->
 
-> [Хаб](../../README.ru.md) › [Полки](../SHELVES.ru.md) › Магия, артефакты и эзотерические системы · [English](magic-and-artifacts.md) | Русский
+> [Хаб](../../README.ru.md) › [Путеводитель](../README.ru.md) › [Полки](../SHELVES.ru.md) › Магия, артефакты и эзотерические системы · [English](magic-and-artifacts.md) | Русский
 
 # Магия, артефакты и эзотерические системы
 
@@ -11,29 +11,29 @@
 
 ## Серия: Магические технологии · 2 текста
 
-- Часть —: [Как позвонить на “Тот свет”, или о феномене электронного голоса](../../guide/texts/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice.ru.md) — дата: 2020-11-03 · рус и англ · изображения в хабе / в записях: 0 / 62
-- Часть 1: [Магические технологии—часть первая](../../guide/texts/magical-technologies-part-one.ru.md) — дата: 2021-09-16 · только рус · изображения в хабе / в записях: 0 / 25
+- **Часть —: [Как позвонить на “Тот свет”, или о феномене электронного голоса](../../guide/texts/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice.ru.md)**<br>2020-11-03 · рус и англ
+- **Часть 1: [Магические технологии—часть первая](../../guide/texts/magical-technologies-part-one.ru.md)**<br>2021-09-16 · только рус
 
 ## Серия: Для избранных · 2 текста
 
-- Часть 1: [“Для избранных” или существует ли “Магия” на самом деле — часть первая](../../guide/texts/for-the-chosen-ones-or-does-magic-really-exist-part-one.ru.md) — дата: 2020-12-20 · только рус · изображения в хабе / в записях: 0 / 17
-- Часть 2: [“Для избранных” или существует ли “Магия” на самом деле — часть вторая](../../guide/texts/for-the-chosen-ones-or-does-magic-really-exist-part-two.ru.md) — дата: 2020-12-25 · только рус · изображения в хабе / в записях: 6 / 6
+- **Часть 1: [“Для избранных” или существует ли “Магия” на самом деле — часть первая](../../guide/texts/for-the-chosen-ones-or-does-magic-really-exist-part-one.ru.md)**<br>2020-12-20 · только рус
+- **Часть 2: [“Для избранных” или существует ли “Магия” на самом деле — часть вторая](../../guide/texts/for-the-chosen-ones-or-does-magic-really-exist-part-two.ru.md)**<br>2020-12-25 · только рус · изображений в хабе 6 из 6
 
 ## Остальные тексты полки · 13
 
-- [Сила притяжения или 6— й системный канал “Гения планеты земля” и расклад в “Системе Таро” отражающий его работу](../../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.ru.md) — дата: 2020-09-23 · рус и англ · фрагмент курса · изображения в хабе / в записях: 0 / 32
-- [Артефакты \| Амулеты—технологии изготовления и использования—фрагмент курса](../../guide/texts/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.ru.md) — дата: 2020-09-30 · только рус · фрагмент курса · изображения в хабе / в записях: 0 / 41
-- [Мумия совратительница, или не было бы счастья, да не счастье помогло](../../guide/texts/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped.ru.md) — дата: 2020-10-10 · рус и англ · воспоминания · изображения в хабе / в записях: 0 / 12
-- [Рынок Магических форм, предметов и технологий.](../../guide/texts/market-of-magical-forms-objects-and-technologies.ru.md) — дата: 2020-10-21 · рус и англ · фрагмент курса · изображения в хабе / в записях: 0 / 30
-- [Мотивация и шкала ценностей или продолжение истории с “Кастами”](../../guide/texts/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes.ru.md) — дата: 2020-10-26 · только рус · мнение · изображения в хабе / в записях: 0 / 21
-- [Для чего орлу бинокль, если на колибри он и не посмотрит, или как официальная наука приблизилась к…](../../guide/texts/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird.ru.md) — дата: 2020-11-02 · рус и англ · мнение · изображения в хабе / в записях: 17 / 17
-- [Знай свою “Касту”](../../guide/texts/know-your-caste.ru.md) — дата: 2020-11-03 · только рус · практическое руководство · изображения в хабе / в записях: 4 / 4
-- [Философия и тайный смысл - “Donation”](../../guide/texts/philosophy-and-the-secret-meaning-donation.ru.md) — дата: 2021-01-08 · только рус · мнение · изображения в хабе / в записях: 14 / 28
-- [Тотем или “Магическое животное Силы”](../../guide/texts/totem-or-magical-animal-of-power.ru.md) — дата: 2021-03-13 · рус и англ · эссе-гипотеза · изображения в хабе / в записях: 0 / 18
-- [Мало кто догадывается, что всем гражданам СССР хорошо известно настоящее заклинание, оно всегда звучало с голубых экранов телевизоров.](../../guide/texts/secret-spell-known-to-all-ussr-citizens-from-tv-screens.ru.md) — дата: 2021-04-30 · рус и англ · практическое руководство · изображения в хабе / в записях: 34 / 67
-- [«Психокинетика», «Псионика» это миф и выдумки шарлатанов?](../../guide/texts/psychokinesis-psionics-are-myths-and-charlatan-fabrications.ru.md) — дата: 2021-10-19 · рус и англ · мнение · изображения в хабе / в записях: 36 / 36
-- [Существует ли Магия](../../guide/texts/does-magic-exist.ru.md) — дата: 2023-02-20 · рус и англ · мнение · изображения в хабе / в записях: 0 / 19
-- [Социум “Магов”—фрагмент курса “Артефакты”](../../guide/texts/the-society-of-magi-a-fragment-of-the-artifacts-course.ru.md) — дата: 2024-03-03 · рус и англ · фрагмент курса · изображения в хабе / в записях: 0 / 11
+- **[Сила притяжения или 6— й системный канал “Гения планеты земля” и расклад в “Системе Таро” отражающий его работу](../../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.ru.md)**<br>2020-09-23 · рус и англ · фрагмент курса
+- **[Артефакты \| Амулеты—технологии изготовления и использования—фрагмент курса](../../guide/texts/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.ru.md)**<br>2020-09-30 · только рус · фрагмент курса
+- **[Мумия совратительница, или не было бы счастья, да не счастье помогло](../../guide/texts/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped.ru.md)**<br>2020-10-10 · рус и англ · воспоминания
+- **[Рынок Магических форм, предметов и технологий.](../../guide/texts/market-of-magical-forms-objects-and-technologies.ru.md)**<br>2020-10-21 · рус и англ · фрагмент курса
+- **[Мотивация и шкала ценностей или продолжение истории с “Кастами”](../../guide/texts/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes.ru.md)**<br>2020-10-26 · только рус · мнение
+- **[Для чего орлу бинокль, если на колибри он и не посмотрит, или как официальная наука приблизилась к…](../../guide/texts/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird.ru.md)**<br>2020-11-02 · рус и англ · мнение · изображений в хабе 17 из 17
+- **[Знай свою “Касту”](../../guide/texts/know-your-caste.ru.md)**<br>2020-11-03 · только рус · практическое руководство · изображений в хабе 4 из 4
+- **[Философия и тайный смысл - “Donation”](../../guide/texts/philosophy-and-the-secret-meaning-donation.ru.md)**<br>2021-01-08 · только рус · мнение · изображений в хабе 14 из 28
+- **[Тотем или “Магическое животное Силы”](../../guide/texts/totem-or-magical-animal-of-power.ru.md)**<br>2021-03-13 · рус и англ · эссе-гипотеза
+- **[Мало кто догадывается, что всем гражданам СССР хорошо известно настоящее заклинание, оно всегда звучало с голубых экранов телевизоров.](../../guide/texts/secret-spell-known-to-all-ussr-citizens-from-tv-screens.ru.md)**<br>2021-04-30 · рус и англ · практическое руководство · изображений в хабе 34 из 67
+- **[«Психокинетика», «Псионика» это миф и выдумки шарлатанов?](../../guide/texts/psychokinesis-psionics-are-myths-and-charlatan-fabrications.ru.md)**<br>2021-10-19 · рус и англ · мнение · изображений в хабе 36 из 36
+- **[Существует ли Магия](../../guide/texts/does-magic-exist.ru.md)**<br>2023-02-20 · рус и англ · мнение
+- **[Социум “Магов”—фрагмент курса “Артефакты”](../../guide/texts/the-society-of-magi-a-fragment-of-the-artifacts-course.ru.md)**<br>2024-03-03 · рус и англ · фрагмент курса
 
 ## Что говорят утверждения о корпусе про эту полку
 

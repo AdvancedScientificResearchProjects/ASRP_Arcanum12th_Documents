@@ -5,12 +5,9 @@
    390,
    844
   ],
-  "pages": 114,
-  "pages_with_issues": 2,
-  "issues_by_kind": {
-   "table_scroll": 6,
-   "code_scroll": 4
-  },
+  "pages": 126,
+  "pages_with_issues": 0,
+  "issues_by_kind": {},
   "thresholds": {
    "min_text_px": 9.0,
    "max_table_screens": 1.0,
@@ -21,90 +18,26 @@
  "pages": [
   {
    "page": "README.md",
-   "screens_tall": 18.6,
-   "screens_tall_open": 19.0,
-   "folded_blocks": 3,
-   "tables": 11,
-   "pictures": 8,
-   "issues": [
-    {
-     "kind": "table_scroll",
-     "table": 8,
-     "under": "SECURITY / БЕЗОПАСНОСТЬ",
-     "columns": 3,
-     "screens": 1.14
-    },
-    {
-     "kind": "table_scroll",
-     "table": 9,
-     "under": "Related public repositories / Сопутствующие публичные репозитории",
-     "columns": 2,
-     "screens": 1.2
-    },
-    {
-     "kind": "table_scroll",
-     "table": 10,
-     "under": "Patent portfolio / Патентное портфолио",
-     "columns": 2,
-     "screens": 2.16
-    },
-    {
-     "kind": "code_scroll",
-     "block": 3,
-     "screens": 1.83
-    },
-    {
-     "kind": "code_scroll",
-     "block": 4,
-     "screens": 2.7
-    }
-   ]
+   "screens_tall": 7.9,
+   "screens_tall_open": 8.9,
+   "folded_blocks": 4,
+   "tables": 2,
+   "pictures": 10,
+   "issues": []
   },
   {
    "page": "README.ru.md",
-   "screens_tall": 19.1,
-   "screens_tall_open": 19.6,
-   "folded_blocks": 3,
-   "tables": 11,
-   "pictures": 8,
-   "issues": [
-    {
-     "kind": "table_scroll",
-     "table": 8,
-     "under": "SECURITY / БЕЗОПАСНОСТЬ",
-     "columns": 3,
-     "screens": 1.14
-    },
-    {
-     "kind": "table_scroll",
-     "table": 9,
-     "under": "Related public repositories / Сопутствующие публичные репозитории",
-     "columns": 2,
-     "screens": 1.2
-    },
-    {
-     "kind": "table_scroll",
-     "table": 10,
-     "under": "Patent portfolio / Патентное портфолио",
-     "columns": 2,
-     "screens": 2.16
-    },
-    {
-     "kind": "code_scroll",
-     "block": 3,
-     "screens": 1.83
-    },
-    {
-     "kind": "code_scroll",
-     "block": 4,
-     "screens": 2.7
-    }
-   ]
+   "screens_tall": 8.6,
+   "screens_tall_open": 9.8,
+   "folded_blocks": 4,
+   "tables": 2,
+   "pictures": 10,
+   "issues": []
   },
   {
    "page": "guide/CATALOG.md",
-   "screens_tall": 10.8,
-   "screens_tall_open": 10.8,
+   "screens_tall": 10.1,
+   "screens_tall_open": 10.1,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -112,8 +45,8 @@
   },
   {
    "page": "guide/CATALOG.ru.md",
-   "screens_tall": 12.1,
-   "screens_tall_open": 12.1,
+   "screens_tall": 11.1,
+   "screens_tall_open": 11.1,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -121,8 +54,8 @@
   },
   {
    "page": "guide/FIGURES.md",
-   "screens_tall": 4.4,
-   "screens_tall_open": 4.8,
+   "screens_tall": 4.9,
+   "screens_tall_open": 5.3,
    "folded_blocks": 3,
    "tables": 0,
    "pictures": 3,
@@ -130,8 +63,8 @@
   },
   {
    "page": "guide/FIGURES.ru.md",
-   "screens_tall": 4.7,
-   "screens_tall_open": 5.2,
+   "screens_tall": 5.2,
+   "screens_tall_open": 5.8,
    "folded_blocks": 3,
    "tables": 0,
    "pictures": 3,
@@ -139,8 +72,8 @@
   },
   {
    "page": "guide/KNOWLEDGE.md",
-   "screens_tall": 2.3,
-   "screens_tall_open": 2.4,
+   "screens_tall": 2.4,
+   "screens_tall_open": 2.5,
    "folded_blocks": 1,
    "tables": 1,
    "pictures": 1,
@@ -148,7 +81,7 @@
   },
   {
    "page": "guide/KNOWLEDGE.ru.md",
-   "screens_tall": 2.4,
+   "screens_tall": 2.5,
    "screens_tall_open": 2.6,
    "folded_blocks": 1,
    "tables": 1,
@@ -156,16 +89,25 @@
    "issues": []
   },
   {
-   "page": "guide/README.md",
-   "screens_tall": 1.7,
-   "screens_tall_open": 1.7,
+   "page": "guide/PHONE_CHECK.md",
+   "screens_tall": 2.7,
+   "screens_tall_open": 2.7,
    "folded_blocks": 0,
-   "tables": 1,
+   "tables": 0,
    "pictures": 0,
    "issues": []
   },
   {
-   "page": "guide/README.ru.md",
+   "page": "guide/PHONE_CHECK.ru.md",
+   "screens_tall": 3.2,
+   "screens_tall_open": 3.2,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/README.md",
    "screens_tall": 1.8,
    "screens_tall_open": 1.8,
    "folded_blocks": 0,
@@ -174,9 +116,36 @@
    "issues": []
   },
   {
+   "page": "guide/README.ru.md",
+   "screens_tall": 2.0,
+   "screens_tall_open": 2.0,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/SERIES.md",
+   "screens_tall": 1.0,
+   "screens_tall_open": 1.0,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/SERIES.ru.md",
+   "screens_tall": 1.0,
+   "screens_tall_open": 1.0,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
    "page": "guide/SHELVES.md",
-   "screens_tall": 4.6,
-   "screens_tall_open": 4.8,
+   "screens_tall": 5.2,
+   "screens_tall_open": 5.5,
    "folded_blocks": 1,
    "tables": 0,
    "pictures": 1,
@@ -184,33 +153,69 @@
   },
   {
    "page": "guide/SHELVES.ru.md",
-   "screens_tall": 5.1,
-   "screens_tall_open": 5.3,
+   "screens_tall": 5.8,
+   "screens_tall_open": 6.1,
    "folded_blocks": 1,
    "tables": 0,
    "pictures": 1,
    "issues": []
   },
   {
+   "page": "guide/series/how-i-found-my-way-home.md",
+   "screens_tall": 3.0,
+   "screens_tall_open": 3.3,
+   "folded_blocks": 1,
+   "tables": 0,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "guide/series/how-i-found-my-way-home.ru.md",
+   "screens_tall": 3.4,
+   "screens_tall_open": 3.7,
+   "folded_blocks": 1,
+   "tables": 0,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "guide/series/ovsyannikova-banchenko-hypothesis.md",
+   "screens_tall": 1.0,
+   "screens_tall_open": 1.0,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/series/ovsyannikova-banchenko-hypothesis.ru.md",
+   "screens_tall": 1.1,
+   "screens_tall_open": 1.1,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/series/production-telephony-systems.md",
+   "screens_tall": 1.2,
+   "screens_tall_open": 1.2,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/series/production-telephony-systems.ru.md",
+   "screens_tall": 1.3,
+   "screens_tall_open": 1.3,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
    "page": "guide/shelves/ai-and-software.md",
-   "screens_tall": 4.3,
-   "screens_tall_open": 4.3,
-   "folded_blocks": 0,
-   "tables": 0,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/shelves/ai-and-software.ru.md",
-   "screens_tall": 5.0,
-   "screens_tall_open": 5.0,
-   "folded_blocks": 0,
-   "tables": 0,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/shelves/asrp-research.md",
    "screens_tall": 3.1,
    "screens_tall_open": 3.1,
    "folded_blocks": 0,
@@ -219,9 +224,27 @@
    "issues": []
   },
   {
+   "page": "guide/shelves/ai-and-software.ru.md",
+   "screens_tall": 3.6,
+   "screens_tall_open": 3.6,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/shelves/asrp-research.md",
+   "screens_tall": 2.5,
+   "screens_tall_open": 2.5,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
    "page": "guide/shelves/asrp-research.ru.md",
-   "screens_tall": 3.7,
-   "screens_tall_open": 3.7,
+   "screens_tall": 2.8,
+   "screens_tall_open": 2.8,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -238,8 +261,8 @@
   },
   {
    "page": "guide/shelves/dreaming-and-consciousness.ru.md",
-   "screens_tall": 6.8,
-   "screens_tall_open": 6.8,
+   "screens_tall": 6.7,
+   "screens_tall_open": 6.7,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -247,8 +270,8 @@
   },
   {
    "page": "guide/shelves/electronics-and-systems.md",
-   "screens_tall": 2.1,
-   "screens_tall_open": 2.1,
+   "screens_tall": 1.9,
+   "screens_tall_open": 1.9,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -256,8 +279,8 @@
   },
   {
    "page": "guide/shelves/electronics-and-systems.ru.md",
-   "screens_tall": 2.4,
-   "screens_tall_open": 2.4,
+   "screens_tall": 2.2,
+   "screens_tall_open": 2.2,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -265,8 +288,8 @@
   },
   {
    "page": "guide/shelves/magic-and-artifacts.md",
-   "screens_tall": 9.7,
-   "screens_tall_open": 9.7,
+   "screens_tall": 9.4,
+   "screens_tall_open": 9.4,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -274,8 +297,8 @@
   },
   {
    "page": "guide/shelves/magic-and-artifacts.ru.md",
-   "screens_tall": 10.9,
-   "screens_tall_open": 10.9,
+   "screens_tall": 10.7,
+   "screens_tall_open": 10.7,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -283,8 +306,8 @@
   },
   {
    "page": "guide/shelves/memoir-and-reflections.md",
-   "screens_tall": 8.6,
-   "screens_tall_open": 8.6,
+   "screens_tall": 8.3,
+   "screens_tall_open": 8.3,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -292,8 +315,8 @@
   },
   {
    "page": "guide/shelves/memoir-and-reflections.ru.md",
-   "screens_tall": 9.8,
-   "screens_tall_open": 9.8,
+   "screens_tall": 9.6,
+   "screens_tall_open": 9.6,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -301,8 +324,8 @@
   },
   {
    "page": "guide/shelves/reference-and-misc.md",
-   "screens_tall": 2.7,
-   "screens_tall_open": 2.7,
+   "screens_tall": 2.6,
+   "screens_tall_open": 2.6,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -310,6 +333,24 @@
   },
   {
    "page": "guide/shelves/reference-and-misc.ru.md",
+   "screens_tall": 2.9,
+   "screens_tall_open": 2.9,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/shelves/telephony.md",
+   "screens_tall": 2.5,
+   "screens_tall_open": 2.5,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/shelves/telephony.ru.md",
    "screens_tall": 3.0,
    "screens_tall_open": 3.0,
    "folded_blocks": 0,
@@ -328,8 +369,8 @@
   },
   {
    "page": "guide/texts/anatomy-of-a-phone-call.ru.md",
-   "screens_tall": 1.9,
-   "screens_tall_open": 1.9,
+   "screens_tall": 2.1,
+   "screens_tall_open": 2.1,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -400,8 +441,8 @@
   },
   {
    "page": "guide/texts/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif.ru.md",
-   "screens_tall": 2.4,
-   "screens_tall_open": 2.4,
+   "screens_tall": 2.3,
+   "screens_tall_open": 2.3,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -481,8 +522,8 @@
   },
   {
    "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
+   "screens_tall": 2.0,
+   "screens_tall_open": 2.0,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -490,24 +531,6 @@
   },
   {
    "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-five.ru.md",
-   "screens_tall": 1.7,
-   "screens_tall_open": 1.7,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-four.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine.ru.md",
    "screens_tall": 1.9,
    "screens_tall_open": 1.9,
    "folded_blocks": 0,
@@ -516,9 +539,27 @@
    "issues": []
   },
   {
+   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-four.ru.md",
+   "screens_tall": 2.0,
+   "screens_tall_open": 2.0,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine.ru.md",
+   "screens_tall": 2.1,
+   "screens_tall_open": 2.1,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
    "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-one.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
+   "screens_tall": 1.9,
+   "screens_tall_open": 1.9,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -526,8 +567,8 @@
   },
   {
    "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven.ru.md",
-   "screens_tall": 1.7,
-   "screens_tall_open": 1.7,
+   "screens_tall": 1.9,
+   "screens_tall_open": 1.9,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -535,8 +576,8 @@
   },
   {
    "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-six.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
+   "screens_tall": 2.0,
+   "screens_tall_open": 2.0,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -544,8 +585,8 @@
   },
   {
    "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
+   "screens_tall": 1.9,
+   "screens_tall_open": 1.9,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -553,8 +594,8 @@
   },
   {
    "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
+   "screens_tall": 1.9,
+   "screens_tall_open": 1.9,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -562,8 +603,8 @@
   },
   {
    "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-three.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
+   "screens_tall": 2.0,
+   "screens_tall_open": 2.0,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -571,8 +612,8 @@
   },
   {
    "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-two.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
+   "screens_tall": 1.9,
+   "screens_tall_open": 1.9,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -760,8 +801,8 @@
   },
   {
    "page": "guide/texts/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2.ru.md",
-   "screens_tall": 1.7,
-   "screens_tall_open": 1.7,
+   "screens_tall": 1.9,
+   "screens_tall_open": 1.9,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -769,8 +810,8 @@
   },
   {
    "page": "guide/texts/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p.ru.md",
-   "screens_tall": 2.2,
-   "screens_tall_open": 2.2,
+   "screens_tall": 2.4,
+   "screens_tall_open": 2.4,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -796,8 +837,8 @@
   },
   {
    "page": "guide/texts/the-voice-ai-agent-that-doesnt-own-the-call.ru.md",
-   "screens_tall": 2.2,
-   "screens_tall_open": 2.2,
+   "screens_tall": 2.3,
+   "screens_tall_open": 2.3,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -850,8 +891,8 @@
   },
   {
    "page": "guide/texts/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
+   "screens_tall": 1.9,
+   "screens_tall_open": 1.9,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -904,8 +945,8 @@
   },
   {
    "page": "guide/texts/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation.ru.md",
-   "screens_tall": 2.1,
-   "screens_tall_open": 2.1,
+   "screens_tall": 2.3,
+   "screens_tall_open": 2.3,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -949,8 +990,8 @@
   },
   {
    "page": "knowledge/views/changes.md",
-   "screens_tall": 1.0,
-   "screens_tall_open": 1.0,
+   "screens_tall": 1.1,
+   "screens_tall_open": 1.1,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -958,8 +999,8 @@
   },
   {
    "page": "knowledge/views/changes.ru.md",
-   "screens_tall": 1.0,
-   "screens_tall_open": 1.0,
+   "screens_tall": 1.1,
+   "screens_tall_open": 1.1,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -976,8 +1017,8 @@
   },
   {
    "page": "knowledge/views/circular.ru.md",
-   "screens_tall": 8.3,
-   "screens_tall_open": 8.3,
+   "screens_tall": 8.4,
+   "screens_tall_open": 8.4,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -985,8 +1026,8 @@
   },
   {
    "page": "knowledge/views/claims.md",
-   "screens_tall": 28.9,
-   "screens_tall_open": 28.9,
+   "screens_tall": 27.2,
+   "screens_tall_open": 27.2,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -994,8 +1035,8 @@
   },
   {
    "page": "knowledge/views/claims.ru.md",
-   "screens_tall": 16.7,
-   "screens_tall_open": 16.7,
+   "screens_tall": 15.6,
+   "screens_tall_open": 15.6,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -1039,8 +1080,8 @@
   },
   {
    "page": "knowledge/views/research-links.md",
-   "screens_tall": 15.1,
-   "screens_tall_open": 15.1,
+   "screens_tall": 8.5,
+   "screens_tall_open": 8.5,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -1048,8 +1089,8 @@
   },
   {
    "page": "knowledge/views/research-links.ru.md",
-   "screens_tall": 16.7,
-   "screens_tall_open": 16.7,
+   "screens_tall": 9.3,
+   "screens_tall_open": 9.3,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -1093,8 +1134,8 @@
   },
   {
    "page": "knowledge/views/weak-supports.md",
-   "screens_tall": 2.5,
-   "screens_tall_open": 2.5,
+   "screens_tall": 2.6,
+   "screens_tall_open": 2.6,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -1102,8 +1143,8 @@
   },
   {
    "page": "knowledge/views/weak-supports.ru.md",
-   "screens_tall": 2.5,
-   "screens_tall_open": 2.5,
+   "screens_tall": 2.6,
+   "screens_tall_open": 2.6,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,

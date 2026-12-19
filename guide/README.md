@@ -13,7 +13,7 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 | [Texts by year](CATALOG.md) | every text by the year of first publication, with languages and pictures |
 | [Knowledge corner in numbers](KNOWLEDGE.md) | counts of the corner in `knowledge/` and the generated views |
 | [Figures](FIGURES.md) | the three figures, their phone twins, their data and how they are checked |
-| [Phone check](qa/PHONE_CHECK.md) | what to open on a real phone and what to look at; [phone-width audit](qa/mobile_audit.md) |
+| [Phone check](PHONE_CHECK.md) | what to open on a real phone and what to look at; [phone-width audit](qa/mobile_audit.md) |
 | Russian cards ([`texts/`](texts/)) | a Russian card for each text; the English card is `documents/<folder>/README.md` |
 
 ## How this layer is kept

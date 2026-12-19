@@ -9,6 +9,8 @@
 
 topics:
   - id: ai-and-software
+    short_en: AI and software            # short name for the hero banner
+    short_ru: ИИ и софт
     title_en: AI and software engineering
     title_ru: ИИ и программная инженерия
     scope_en: AI agents, local language models, developer tools and NLP pipelines.
@@ -25,6 +27,8 @@ topics:
       - postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam
 
   - id: telephony
+    short_en: Telephony            # short name for the hero banner
+    short_ru: Телефония
     title_en: Telephony and voice AI
     title_ru: Телефония и голосовой ИИ
     scope_en: Production telephony and voice AI agents on telephone lines (the series "Production Telephony Systems").
@@ -36,6 +40,8 @@ topics:
       - why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation
 
   - id: electronics-and-systems
+    short_en: Electronics            # short name for the hero banner
+    short_ru: Электроника
     title_en: Electronics and operating systems
     title_ru: Электроника и операционные системы
     scope_en: Electronics basics, buses and protocols, memory elements, operating systems and embedded systems.
@@ -50,6 +56,8 @@ topics:
       - understanding-the-i-c-bus-principles-wiring-and-communication-basics
 
   - id: asrp-research
+    short_en: ASRP research            # short name for the hero banner
+    short_ru: Исследования ASRP
     title_en: ASRP research and biomedicine
     title_ru: Исследования ASRP и биомедицина
     scope_en: Essays and reviews in a research register on crystals, biological systems, neurointerfaces and time-based hypotheses.
@@ -62,6 +70,8 @@ topics:
       - time-as-medicine-prospective-asrp-research-in-biomedicine
 
   - id: dreaming-and-consciousness
+    short_en: Dreaming            # short name for the hero banner
+    short_ru: Сновидения
     title_en: Dreaming and consciousness
     title_ru: Сновидения и сознание
     scope_en: Fragments of the course "The Art of Dreaming" and related lectures on perception, the assembly point and the body.
@@ -75,6 +85,8 @@ topics:
       - what-is-cocoon-the-art-of-dreaming-first-gate
 
   - id: magic-and-artifacts
+    short_en: Magic and artifacts            # short name for the hero banner
+    short_ru: Магия и артефакты
     title_en: Magic, artifacts and esoteric systems
     title_ru: Магия, артефакты и эзотерические системы
     scope_en: Texts on Magic, artifacts and amulets, Tarot, the castes, magical technologies and the totem.
@@ -99,6 +111,8 @@ topics:
       - why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird
 
   - id: memoir-and-reflections
+    short_en: Memoir            # short name for the hero banner
+    short_ru: Воспоминания
     title_en: Memoir and reflections
     title_ru: Воспоминания и размышления
     scope_en: The series "How I found my way home", personal stories and essays on one's own path.
@@ -124,6 +138,8 @@ topics:
       - why-am-i-so-complicated
 
   - id: reference-and-misc
+    short_en: Reference            # short name for the hero banner
+    short_ru: Справка
     title_en: Reference and other
     title_ru: Справка и прочее
     scope_en: Texts that fit none of the other shelves.
