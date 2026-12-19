@@ -1,0 +1,30 @@
+<!-- Создано скриптом `tools/showcase/build_pages.py` из файлов этого репозитория. Не править руками: менять скрипт или его входные данные и запускать заново. Источник: metadata.yaml папки текста и запись уголка знаний. -->
+
+# Артефакты | Амулеты—технологии изготовления и использования—фрагмент курса
+
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Магия, артефакты и эзотерические системы](../shelves/magic-and-artifacts.ru.md) · [English](../../documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/README.md) | Русский
+>
+> **Запись уголка знаний:** [artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml](../../knowledge/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml) · [находок: 49](../../knowledge/findings/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml), основных: 11, ни одна не выше E1.
+> **Тезис, как он записан** (что говорит текст, а не верно ли это): Первая лекция курса «Артефакты» определяет Магический Артефакт как сверхвысокотехнологичное устройство и через ноосферу и пересказ работ Лентона и Латура о Гее учит, что у Земли есть структурированное сознание (Древо Сефирот), в котором медная «монета Харона», настроенная на 13-й системный канал, освобождает монаду умирающего в Лимб; аналогия для привязывания тонкой составляющей к предмету — дополненная реальность.
+
+Изучите технологии изготовления и использования артефактов и амулетов. Научитесь эффективно применять эти мощные объекты в рамках нашего курса.
+
+| Поле | Значение |
+|---|---|
+| Полка | [Магия, артефакты и эзотерические системы](../shelves/magic-and-artifacts.ru.md) |
+| Вид текста | фрагмент курса |
+| Тип в выгрузке сайта | `lesson` |
+| Опубликован | 2020-09-30 |
+| Языки | только русский |
+| Изображения | записей: 41, файлов в хабе: 0, утеряно в источнике: 41 |
+| Слов в тексте | 6 332 |
+
+## Читать
+
+- [Текст на русском](../../documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md)
+- [Обе версии на одной странице](../../documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/index.md)
+
+## Файлы
+
+- [Запись из выгрузки сайта](../../documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/metadata.yaml)
+- [Изображения](../../documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/images/)

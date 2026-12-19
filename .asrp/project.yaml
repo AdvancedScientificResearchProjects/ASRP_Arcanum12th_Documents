@@ -1,0 +1,53 @@
+schema: asrp.project_bootstrap.v1
+asrp_attribution: Advanced Scientific Research Projects (ASRP)
+# Machine-independent: no absolute paths, no generation time. Paths are relative to the repository root of a
+# checkout at <workspace>/arcanum12th-documents, with the control-plane repositories as siblings.
+project:
+  name: arcanum12th-documents
+  path: .
+  repository_id: arcanum12th-documents
+  github: https://github.com/AdvancedScientificResearchProjects/arcanum12th-documents
+  level: content-hub
+  role: library of the Arcanum12th school's public texts (EN/RU) with a knowledge corner on what each text says
+control_plane:
+  agent_hierarchy:
+    status: FOUND
+    path: ../ASRP_Agents_Hierarchy
+    github: https://github.com/AdvancedScientificResearchProjects/ASRP_Agents_Hierarchy
+    policy: used in place, never copied
+  model_vault:
+    status: FOUND
+    path: ../ASRP_Open_AI_Models_Vault
+    github: https://github.com/AdvancedScientificResearchProjects/ASRP_Open_AI_Models_Vault
+    policy: models are used in place from the Vault, never copied
+    configured_binding: NOT_CONFIGURED
+    verified_binding: NOT_VERIFIED
+    runtime_readiness: NOT_PROBED
+repository_standard:
+  adopted: true
+  version: 1.0.0
+  reference_standard_doc: ../ASRP_Agents_Hierarchy/docs/standards/ASRP_REPOSITORY_STANDARD.md
+  adopted_on: '2026-12-12'
+  enforcement:
+    generated_outputs: python3 tools/showcase/build_pages.py --check; python3 tools/build_knowledge_views.py --check
+    tests: python3 tools/showcase/verify_no_loss.py; python3 -m unittest discover -s tests/showcase -t .
+    knowledge_corner: python3 ../asrp.memory/tools/check_knowledge.py .
+  open_gaps:
+    - id: licence
+      note: no LICENSE file; texts are free public material with rights kept by their authors (license_note). Owner decision.
+    - id: visibility
+      note: metadata.yaml visibility_intended public vs passport classification INTERNAL; GitHub visibility PRIVATE. Owner decision.
+    - id: ci
+      note: checks run locally; no CI workflow in this repository yet.
+project_agent_profile:
+  status: NOT_BOUND
+  path: null
+  schema: null
+related:
+  memory: https://github.com/AdvancedScientificResearchProjects/asrp.memory  # mounted at sources/knowledge/arcanum12th-documents
+  registry_metadata: metadata.yaml
+  knowledge_views_config: .asrp/knowledge-views.yaml
+runtime_bootstrap_files:
+  AGENTS.md: true
+  CLAUDE.md: true
+  opencode_config: false

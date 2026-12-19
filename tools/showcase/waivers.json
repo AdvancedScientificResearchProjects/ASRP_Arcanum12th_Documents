@@ -1,0 +1,55 @@
+{
+ "links": [],
+ "segments": [],
+ "modified": [
+  {
+   "path": "documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md",
+   "commit": "5e36ec9",
+   "reason": "broken link fix only: the back-link to part 3 named a folder that never existed in the hub (final-production-telephony-state-machine); it now points at the existing part 3 folder. No other byte changed."
+  },
+  {
+   "path": "documents/the-voice-ai-agent-that-doesnt-own-the-call/content.ru.md",
+   "commit": "5e36ec9",
+   "reason": "the same broken back-link, Russian body; link target only."
+  },
+  {
+   "path": ".gitignore",
+   "commit": "HEAD",
+   "reason": "adds __pycache__/, *.pyc and .pytest_cache/ so the showcase tests leave no build output in commits; the two existing lines are kept."
+  }
+ ],
+ "added": [
+  {
+   "path": "AGENTS.md",
+   "reason": "repository standard file (rules for agents and people), kept as an addition"
+  },
+  {
+   "path": "CLAUDE.md",
+   "reason": "runtime pointer to AGENTS.md, kept as an addition"
+  },
+  {
+   "path": "CONTRIBUTING.md",
+   "reason": "repository standard file, kept as an addition"
+  },
+  {
+   "path": "CONTRIBUTING.ru.md",
+   "reason": "Russian twin of CONTRIBUTING.md"
+  },
+  {
+   "path": "SECURITY.md",
+   "reason": "repository standard file, kept as an addition"
+  },
+  {
+   "path": "SECURITY.ru.md",
+   "reason": "Russian twin of SECURITY.md"
+  },
+  {
+   "path": ".asrp/",
+   "reason": "machine-readable ecosystem links (project.yaml) and the knowledge-views visibility switch (ADR-0006 D13)"
+  },
+  {
+   "path": "knowledge/views/",
+   "reason": "knowledge views generated from knowledge/ by tools/build_knowledge_views.py (ADR-0006 D10); a new folder, no existing knowledge file changes"
+  }
+ ]
+}
