@@ -1,0 +1,70 @@
+standard: asrp-knowledge/1.2
+run_id: run-arcanum12th-documents-1203
+date: '2026-12-19'
+corner: arcanum12th-documents
+step: spot-check
+models:
+  reviewer: claude-opus-5-5
+prompt_version: knowledge-spot-check/independent-review-1.0
+inputs:
+- path: knowledge/findings/
+  sha256: null
+- path: knowledge/claims.yaml
+  sha256: 1ae8ecaecdd4587b95515e759d6a8640f014b65767c31d16b02b5f9822440863
+- path: knowledge/hub.md
+  sha256: 5fc755f56625b1c36fc6e53cde7c2fc48a36b020b4023091aa422dc0a7644f1a
+outputs:
+- path: knowledge/runs/run-arcanum12th-documents-1203.yaml
+  sha256: null
+counts:
+  core_total: 618
+  sampled: 30
+  ok: 27
+  minor: 3
+  error: 0
+  reverified: 17
+  reverified_ok: 17
+  spot_checked_set: 85
+spot_check:
+  reviewer: agent:opus:pr6-opus-recheck2
+  step: independent strong-model review (ADR-0007 D6 step 2, ADR-0008 D7), after the agent pass
+  agent_pass: run-arcanum12th-documents-1202
+  independent_of: writer runs 0101-0313, verifier runs 06xxv/06xxx, fixer commits 13bdd27, 4b5abb6, 3293783, ac22f1c, d0324a4,
+    6449192, agent pass 1202
+  sample:
+    method: python random.seed(20261223); random.sample(sorted(core ids at 6449192) minus the 97 ids of the three earlier
+      samples (seeds 20261219, 20261220, 20261221), 30)
+    population: 618
+    complement: 521
+    size: 30
+    commit: 6449192
+  reverify:
+    method: the 7 minor findings of the previous Opus pass (seed 20261221), and random.seed(20261224); random.sample of the
+      90 findings whose type changed between ac22f1c and d0324a4, 10
+    size: 17
+    result: 17 ok (2 overlap with the 7)
+  quotes: 50 of 50 quotes in the fresh sample stand verbatim at their locator
+  error_rate: 0.0
+  minor_rate: 0.1
+  errors: []
+  minor:
+  - f-warrior-path-places-not-equivalent
+  - f-adreno-self-generation-practice
+  - f-lucid-dim-chandelier-decalcifies-pineal
+  systemic:
+  - 'the 3 minor: a school teaching recorded as observation, method or causal with "The author reports" or "The article
+    says" and external no, not labelled as the school teaching and not caveat'
+  - all 292 findings of type teaching are E0 and external caveat; 275 carry the school label in both twins, the other 17
+    are labelled as Castaneda's, don Juan's, a legend or the Tradition (2 core)
+  - private-study scan of all knowledge/ files (EN and RU, notes, sources.yaml, runs, documents, hub.md, claims.yaml) found
+    no study content beyond id and relation; the 7 leaks and the hub.md:189 and run 0604v items of the previous pass are
+    gone
+  - borderline, owner decides: this corner's own claim id c-daat-crystal-sold-before-study implies a later study
+  - out of scope as briefed: conclusion-bearing slugs of other corners' ids
+  history: the independent Opus passes of 2026-12-19 on 0f67879 (2 errors, 7 minor) and on ac22f1c (minor 23.3 %, private-study
+    leaks) failed; this third pass on 6449192 passes
+  result: pass
+  spot_checked: set yes on the 27 ok findings of this sample, the 17 re-verified findings and the 43 ok findings of run 1202
+    (8 of them changed after 777d79f and were re-read ok at 6449192); not set on minor or error
+notes: Independent Opus review. 0 errors in 30 fresh core findings, minor rate 10 %. The 7 minor findings of the previous
+  pass are fixed. The 10 sampled retyped findings are correct. No private-study text remains beyond the fact of a link.
