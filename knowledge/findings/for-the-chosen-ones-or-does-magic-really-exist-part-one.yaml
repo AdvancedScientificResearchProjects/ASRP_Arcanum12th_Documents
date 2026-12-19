@@ -144,8 +144,8 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
 - id: f-chosen1-magic-just-a-word
-  claim_en: '"Magic" and "witchcraft" are only words and each person puts a different meaning into them.'
-  claim_ru: «Магия» и «колдовство» — всего лишь слова, каждый вкладывает в них свой смысл.
+  claim_en: The author says that "Magic" and "witchcraft" are only words and each person puts a different meaning into them.
+  claim_ru: Автор говорит, что «Магия» и «колдовство» — всего лишь слова, каждый вкладывает в них свой смысл.
   type: opinion
   polarity: positive
   scope_en: Stated in the article's own voice; no data, test or named case shown.
@@ -428,10 +428,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
 - id: f-chosen1-snail-legend
-  claim_en: By legend, the Buddha meditated so long under a tree that 108 snails settled on his head to cool it and died of
-    the heat; they are honoured as martyrs and shown on Buddha statues.
-  claim_ru: По легенде, Будда медитировал под деревом так долго, что 108 улиток села ему на голову, охлаждая её, и высохли
-    от жара; их чтят как мучеников и изображают на статуях Будды.
+  claim_en: The article retells the legend that the Buddha meditated so long under a tree that 108 snails settled on his head
+    to cool it and died of the heat; they are honoured as martyrs and shown on Buddha statues.
+  claim_ru: 'Статья пересказывает легенду: Будда медитировал под деревом так долго, что 108 улиток села ему на голову, охлаждая
+    её, и высохли от жара; их чтят как мучеников и изображают на статуях Будды.'
   type: teaching
   polarity: positive
   scope_en: A legend retold with no source; recorded as what the article says the tradition holds.
@@ -750,11 +750,13 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
 - id: f-chosen1-magic-definition-unexplained
-  claim_en: '"Magic" is everything that works but whose mechanisms and principles a person cannot yet explain; it cannot be
-    explained logically at a given stage of development, only at that stage, as a child cannot be explained a nuclear reactor.'
-  claim_ru: «Магия» — это всё, что работает, но механизмы и принципы чего человек пока объяснить не может; на данном этапе
-    развития это нельзя объяснить логически, но только на данном этапе, как ребёнку нельзя объяснить работу атомного реактора.
-  type: definition
+  claim_en: The school teaches that "Magic" is everything that works but whose mechanisms and principles a person cannot yet
+    explain; it cannot be explained logically at a given stage of development, only at that stage, as a child cannot be explained
+    a nuclear reactor.
+  claim_ru: Школа учит, что «Магия» — это всё, что работает, но механизмы и принципы чего человек пока объяснить не может; на
+    данном этапе развития это нельзя объяснить логически, но только на данном этапе, как ребёнку нельзя объяснить работу атомного
+    реактора.
+  type: teaching
   polarity: positive
   scope_en: The article's own working definition; it is the step on which the later redefinition rests.
   scope_ru: Рабочее определение самой статьи; на нём держится дальнейшая переформулировка.
@@ -800,7 +802,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
@@ -1282,8 +1284,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
 - id: f-chosen1-magic-forces-will-be-opened
-  claim_en: The forces spoken of in "Magic" will likewise be "discovered" for the wider public, but later.
-  claim_ru: Силы, о которых говорится в «Магии», точно так же будут «открыты» для широкой общественности, но позже.
+  claim_en: The article predicts that the forces spoken of in "Magic" will likewise be "discovered" for the wider public, but
+    later.
+  claim_ru: Статья предсказывает, что силы, о которых говорится в «Магии», точно так же будут «открыты» для широкой общественности,
+    но позже.
   type: prediction
   polarity: positive
   scope_en: A prediction without a date, a test or a named force.
@@ -1482,15 +1486,15 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
 - id: f-chosen1-final-definition
-  claim_en: 'The resulting definition: Magic is the art of manipulating and changing the surrounding space with super high-tech
-    devices, using voice and audio commands and set sequences of actions, based on closed information held only by people
-    with special clearance and on knowledge of real physical forces and laws not yet discovered or studied by official academic
-    science.'
-  claim_ru: 'Итоговое определение: Магия — искусство изменения окружающего пространства с помощью сверхвысокотехнологичных
-    устройств, голосовых и аудиокоманд и определённых последовательностей действий, основанных на закрытой информации лиц
-    со специальным допуском и на знании реальных физических сил и законов, которые официальной академической наукой пока не
-    открыты или не изучены.'
-  type: definition
+  claim_en: 'The school teaches this definition: Magic is the art of manipulating and changing the surrounding space with super
+    high-tech devices, using voice and audio commands and set sequences of actions, based on closed information held only by
+    people with special clearance and on knowledge of real physical forces and laws not yet discovered or studied by official
+    academic science.'
+  claim_ru: 'Школа учит такому определению: Магия — искусство изменения окружающего пространства с помощью сверхвысокотехнологичных
+    устройств, голосовых и аудиокоманд и определённых последовательностей действий, основанных на закрытой информации лиц со
+    специальным допуском и на знании реальных физических сил и законов, которые официальной академической наукой пока не открыты
+    или не изучены.'
+  type: teaching
   polarity: positive
   scope_en: The conclusion of the substitution argument; it is a definition, not a result.
   scope_ru: Вывод цепочки подстановок; это определение, а не результат.
@@ -1535,7 +1539,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
@@ -1975,7 +1979,7 @@ findings:
     "Artifacts" (closed market, amulets, society of Magi).
   claim_ru: Чтобы познакомиться с понятием «Артефакты», автор рекомендует прочитать три статьи из полного курса «Артефакты»
     (закрытый рынок, амулеты, социум магов).
-  type: teaching
+  type: observation
   polarity: positive
   scope_en: A pointer to the author's own course.
   scope_ru: Отсылка к собственному курсу автора.
@@ -2012,7 +2016,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
@@ -2022,7 +2026,7 @@ findings:
     as a science".
   claim_ru: Чтобы подробнее разобраться, как работает Магия и её направления («Система Таро», экстрасенсорное восприятие,
     «Артефакты»), автор рекомендует четырёхчастный видеокурс «Основы экстрасенсорики» и вводную лекцию «Таро как наука».
-  type: teaching
+  type: observation
   polarity: positive
   scope_en: A pointer; only captions are present, so what the videos teach is not recorded.
   scope_ru: Отсылка; есть только подписи, поэтому чему учат видео, не записано.
@@ -2059,7 +2063,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502

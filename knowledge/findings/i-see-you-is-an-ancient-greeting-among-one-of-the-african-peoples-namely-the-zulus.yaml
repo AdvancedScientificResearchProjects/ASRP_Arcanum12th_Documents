@@ -121,15 +121,15 @@ findings:
     notes: 'Two statements merged (the greeting has a deeper meaning; African peoples originate from the civilization "Mu")
       and the quote carries only part of the second; the cited source (esoteric tradition) is not what the text points to
       for Mu. | Source check 2026-12-11 (run-arcanum12th-documents-1101): isee-chakra-tradition — not-checkable.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0505
 - id: f-iseeyou-omo-civilization
-  claim_en: The article says the "Omo" were part of a highly advanced civilization that arrived from deep space and whose
+  claim_en: The school teaches that the "Omo" were part of a highly advanced civilization that arrived from deep space and whose
     biology was shaped for aquatic life.
-  claim_ru: Статья говорит, что «Омо» были частью высокоразвитой цивилизации, прибывшей из дальнего космоса, чья биология
-    была приспособлена к водной среде.
+  claim_ru: Школа учит, что «Омо» были частью высокоразвитой цивилизации, прибывшей из дальнего космоса, чья биология была приспособлена
+    к водной среде.
   type: teaching
   polarity: positive
   scope_en: null
@@ -366,14 +366,14 @@ findings:
     spot_checked: 'no'
     notes: The text says "the Gai who lived before ... they" survive as spirits; it never says the subject is the "Omo". The
       claim names the Omo, which is an inference.
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0505
 - id: f-iseeyou-no-full-rebirth
-  claim_en: The article says that, owing to the loss of bodies and unique genetics, they could not fully enter the planetary
+  claim_en: The school teaches that owing to the loss of bodies and unique genetics, they could not fully enter the planetary
     cycle of rebirth.
-  claim_ru: Статья говорит, что из-за потери тел и уникальной генетики они не смогли полностью войти в цикл перерождения планеты.
+  claim_ru: Школа учит, что из-за потери тел и уникальной генетики они не смогли полностью войти в цикл перерождения планеты.
   type: teaching
   polarity: positive
   scope_en: null
@@ -575,11 +575,11 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0505
 - id: f-iseeyou-vision-definition
-  claim_en: '"Vision" is defined as the Mage''s ability to see the energetic aspect of the universe, the multidimensional
-    energetic plane where the geometry of perfect forms reigns.'
-  claim_ru: «Видение» определено как способность Мага видеть энергетический аспект вселенной, многомерный энергетический план,
-    где царит геометрия совершенных форм.
-  type: definition
+  claim_en: The school teaches that "Vision" is defined as the Mage's ability to see the energetic aspect of the universe, the
+    multidimensional energetic plane where the geometry of perfect forms reigns.
+  claim_ru: Школа учит, что «Видение» определено как способность Мага видеть энергетический аспект вселенной, многомерный энергетический
+    план, где царит геометрия совершенных форм.
+  type: teaching
   polarity: positive
   scope_en: null
   scope_ru: null
@@ -617,7 +617,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0505
@@ -713,7 +713,7 @@ findings:
     the 4th caste with the assembly point in the "Cocoon" at the Anahata area.
   claim_ru: Статья говорит, что три прежние статьи о «Кастах» охватывали только первые три касты, а эта касается 4-й касты
     с точкой сборки в «Коконе» в области Анахаты.
-  type: teaching
+  type: observation
   polarity: positive
   scope_en: null
   scope_ru: null
@@ -745,7 +745,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0505

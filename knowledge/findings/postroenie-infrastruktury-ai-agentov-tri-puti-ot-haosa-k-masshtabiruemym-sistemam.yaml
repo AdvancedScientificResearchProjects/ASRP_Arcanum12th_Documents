@@ -284,7 +284,7 @@ findings:
     relation: supports
   - source: asrp-client-engagement
     locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:21
-    quote: — каждый жил изолированно.
+    quote: — каждый жил изолированно.
     relation: supports
   - source: asrp-client-engagement
     locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:25
@@ -491,7 +491,7 @@ findings:
     to a semantic-analysis agent and then to a visualisation agent, with no manual links between modules.'
   claim_ru: 'Статья приводит пример: агент анализа PDF через MCP вызывает инструмент извлечения текста, передаёт результат агенту
     семантического анализа, а затем агенту визуализации — без ручных связей между модулями.'
-  type: teaching
+  type: method
   polarity: positive
   scope_en: Illustrative scenario, not a reported implementation.
   scope_ru: Иллюстративный сценарий, не описание реализации.
@@ -530,7 +530,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): mcp-standard — not-checkable.'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
@@ -611,7 +611,7 @@ findings:
   evidence:
   - source: self
     locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:71
-    quote: Репозиторий можно разделить на независимые компоненты — агенты, инструменты, библиотеки
+    quote: Репозиторий можно разделить на независимые компоненты — агенты, инструменты, библиотеки
     relation: supports
   - source: self
     locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:73
@@ -751,14 +751,15 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-aiinfra-package-manager-path
-  claim_en: 'The article teaches: treat tools as versioned packages, group them into domain packages such as pdf-toolset, image-processing,
-    data-analysis, publish them via a corporate package manager like npm or PyPI, and let each agent list dependencies in package.json
-    or requirements.txt and pull them from an internal registry at start, keeping dependencies out of Git.'
-  claim_ru: 'Статья учит: относиться к инструментам как к версионируемым пакетам, группировать их в доменные пакеты (pdf-toolset,
+  claim_en: 'The article recommends: treat tools as versioned packages, group them into domain packages such as pdf-toolset,
+    image-processing, data-analysis, publish them via a corporate package manager like npm or PyPI, and let each agent list
+    dependencies in package.json or requirements.txt and pull them from an internal registry at start, keeping dependencies
+    out of Git.'
+  claim_ru: 'Статья рекомендует: относиться к инструментам как к версионируемым пакетам, группировать их в доменные пакеты (pdf-toolset,
     image-processing, data-analysis), распространять через корпоративный пакетный менеджер по образцу npm или PyPI, а агенту
     указывать зависимости в package.json или requirements.txt и подтягивать из внутреннего реестра при старте, не храня зависимости
     в Git.'
-  type: teaching
+  type: method
   polarity: positive
   scope_en: Stated in the article's own voice; text exists only in Russian (quotes are from content.ru.md).
   scope_ru: Сказано от лица статьи; текст существует только на русском.
@@ -771,11 +772,11 @@ findings:
   evidence:
   - source: npm-pypi-named
     locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:109
-    quote: по тому же принципу, как это делают разработчики с `npm` или `PyPI`
+    quote: по тому же принципу, как это делают разработчики с `npm` или `PyPI`
     relation: supports
   - source: npm-pypi-named
     locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:111
-    quote: '`package.json` или `requirements.txt`'
+    quote: '`package.json` или `requirements.txt`'
     relation: supports
   - source: npm-pypi-named
     locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:112
@@ -807,7 +808,7 @@ findings:
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): npm-pypi-named — supported, see f-chk-npm-pypi-named-1.
       | Source check 2026-12-11 (run-arcanum12th-documents-1101): npm-pypi-named — supported, see f-chk-npm-pypi-named-2.
       | Source check 2026-12-11 (run-arcanum12th-documents-1101): npm-pypi-named — partly, see f-chk-npm-pypi-named-3.'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
@@ -881,7 +882,7 @@ findings:
   evidence:
   - source: self
     locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:125
-    quote: инструменты получают контроль версий, а репозиторий — чистую, управляемую структуру
+    quote: инструменты получают контроль версий, а репозиторий — чистую, управляемую структуру
     relation: supports
   - source: self
     locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:127
@@ -915,13 +916,13 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-aiinfra-file-registry-method
-  claim_en: 'The article teaches: keep all tools in one folder (e.g. library/tools); at start the system scans it and builds
+  claim_en: 'The article recommends: keep all tools in one folder (e.g. library/tools); at start the system scans it and builds
     an index (e.g. tools_index.json) with paths, versions and types; agents read the index and lazily load only the tools they
     need.'
-  claim_ru: 'Статья учит: хранить все инструменты в одной папке (например, library/tools); при запуске система сканирует её
-    и строит индекс (например, tools_index.json) с путями, версиями и типами; агенты читают индекс и лениво подгружают только
+  claim_ru: 'Статья рекомендует: хранить все инструменты в одной папке (например, library/tools); при запуске система сканирует
+    её и строит индекс (например, tools_index.json) с путями, версиями и типами; агенты читают индекс и лениво подгружают только
     нужные инструменты.'
-  type: teaching
+  type: method
   polarity: positive
   scope_en: Stated in the article's own voice; text exists only in Russian (quotes are from content.ru.md).
   scope_ru: Сказано от лица статьи; текст существует только на русском.
@@ -963,7 +964,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
@@ -1487,7 +1488,7 @@ findings:
   evidence:
   - source: npm-pypi-named
     locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:109
-    quote: по тому же принципу, как это делают разработчики с `npm` или `PyPI`
+    quote: по тому же принципу, как это делают разработчики с `npm` или `PyPI`
     relation: supports
   independence:
     independent_sources: 1
@@ -1528,7 +1529,7 @@ findings:
   evidence:
   - source: npm-pypi-named
     locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:109
-    quote: по тому же принципу, как это делают разработчики с `npm` или `PyPI`
+    quote: по тому же принципу, как это делают разработчики с `npm` или `PyPI`
     relation: supports
   independence:
     independent_sources: 1
@@ -1569,7 +1570,7 @@ findings:
   evidence:
   - source: npm-pypi-named
     locator: documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:109
-    quote: по тому же принципу, как это делают разработчики с `npm` или `PyPI`
+    quote: по тому же принципу, как это делают разработчики с `npm` или `PyPI`
     relation: supports
   independence:
     independent_sources: 1

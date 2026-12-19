@@ -548,11 +548,13 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0307
 - id: f-eagle-brain-differs-by-caste
-  claim_en: The article states that brain structure is different and highly specialised in all people and depends directly
-    on 'Caste', so that entire cortical fields may be present or absent, up to 40 times, in people who look alike.
-  claim_ru: 'Статья утверждает, что строение мозга у всех людей различно и узко специализировано и напрямую зависит от «Касты»:
-    целые корковые поля могут присутствовать или отсутствовать, до 40 раз, у внешне похожих людей.'
-  type: hypothesis
+  claim_en: The school teaches that brain structure is different and highly specialised in all people and depends directly on
+    'Caste', so that entire cortical fields may be present or absent, up to 40 times, in people who look alike; the fortyfold
+    figure is retold from Saveliev, whom the article cites earlier (content.en.md:19).
+  claim_ru: 'Школа учит, что строение мозга у всех людей различно и узко специализировано и напрямую зависит от «Касты»: целые
+    корковые поля могут присутствовать или отсутствовать, до 40 раз, у внешне похожих людей; цифра «до 40 раз» пересказана по
+    Савельеву, на которого статья ссылается выше (content.en.md:19).'
+  type: teaching
   polarity: positive
   scope_en: null
   scope_ru: null
@@ -595,15 +597,15 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0307
 - id: f-eagle-worldview-by-caste
-  claim_en: The article says that, as known from the theory of Magic, the worldview and the values of people of different
+  claim_en: The school teaches that, as known from the theory of Magic, the worldview and the values of people of different
     Castes differ equally, and that this mental difference has a physical reflection in brain structure.
-  claim_ru: Статья говорит, что, как известно из теории Магии, мировоззрение и ценности представителей разных Каст столь же
-    различны, и что это психическое различие имеет физическое отражение в строении мозга.
+  claim_ru: Школа учит, что, как известно из теории Магии, мировоззрение и ценности представителей разных Каст столь же различны,
+    и что это психическое различие имеет физическое отражение в строении мозга.
   type: teaching
   polarity: positive
   scope_en: null
@@ -853,13 +855,13 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0307
 - id: f-eagle-mages-see-without-instruments
-  claim_en: The article says Mages possess 'Vision' that lets them see structures of very small material objects, so highly
-    skilled Healer Mages need no tomographs or X-ray machines and see or feel processes better than instruments; it calls
+  claim_en: The school teaches that Mages possess 'Vision' that lets them see structures of very small material objects, so
+    highly skilled Healer Mages need no tomographs or X-ray machines and see or feel processes better than instruments; it calls
     the one-voxel tomograph impractical in a magical environment.
-  claim_ru: 'Статья говорит, что Маги обладают «Зрением», позволяющим видеть структуры очень малых материальных объектов,
-    поэтому высококвалифицированным Магам-Целителям не нужны томографы и рентген: они видят или чувствуют процессы лучше приборов;
-    воксельный томограф назван непрактичным в магической среде.'
-  type: hypothesis
+  claim_ru: 'Школа учит, что Маги обладают «Зрением», позволяющим видеть структуры очень малых материальных объектов, поэтому
+    высококвалифицированным Магам-Целителям не нужны томографы и рентген: они видят или чувствуют процессы лучше приборов; воксельный
+    томограф назван непрактичным в магической среде.'
+  type: teaching
   polarity: positive
   scope_en: null
   scope_ru: null
@@ -903,7 +905,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magic-theory-asrp — not-checkable.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0307

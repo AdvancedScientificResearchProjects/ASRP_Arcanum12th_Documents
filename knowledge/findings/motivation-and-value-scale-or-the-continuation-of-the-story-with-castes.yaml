@@ -86,9 +86,9 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0312
 - id: f-caste-unequal-from-birth
-  claim_en: The article states as an axiom that people are unequal from birth and by the fact of birth.
-  claim_ru: Статья утверждает как аксиому, что люди не равны от рождения и по факту рождения.
-  type: opinion
+  claim_en: The school teaches that people are unequal from birth and by the fact of birth.
+  claim_ru: Школа учит, что люди не равны от рождения и по факту рождения.
+  type: teaching
   polarity: positive
   scope_en: Teaching of the author; no data or citation.
   scope_ru: Учение автора; данных и ссылок нет.
@@ -121,16 +121,16 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0312
 - id: f-caste-physical-nature-of-division
-  claim_en: The article states that the division into castes is purely physical and is reflected both in the structure of
-    the brain and in the energy structure of a person's subtle bodies.
-  claim_ru: Статья утверждает, что деление на касты имеет чисто физическую природу и отражено и в строении головного мозга,
-    и в энергетической структуре тонких тел человека.
-  type: hypothesis
+  claim_en: The school teaches that the division into castes is purely physical and is reflected both in the structure of the
+    brain and in the energy structure of a person's subtle bodies.
+  claim_ru: Школа учит, что деление на касты имеет чисто физическую природу и отражено и в строении головного мозга, и в энергетической
+    структуре тонких тел человека.
+  type: teaching
   polarity: positive
   scope_en: Asserted in the axiom; no measurement is cited.
   scope_ru: Утверждено в аксиоме; измерений не приведено.
@@ -170,7 +170,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0312
@@ -215,11 +215,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0312
 - id: f-caste-four-castes
-  claim_en: 'The article states there are exactly four castes: three castes of people and one caste of Magi or Sages, itself
+  claim_en: 'The school teaches that there are exactly four castes: three castes of people and one caste of Magi or Sages, itself
     divided into four sub-castes.'
-  claim_ru: 'Статья утверждает, что каст ровно четыре: три касты людей и одна каста Магов или Мудрецов, внутри которой четыре
-    подкасты.'
-  type: definition
+  claim_ru: 'Школа учит, что каст ровно четыре: три касты людей и одна каста Магов или Мудрецов, внутри которой четыре подкасты.'
+  type: teaching
   polarity: positive
   scope_en: The four sub-castes of the caste of Magi are not described in the article.
   scope_ru: Четыре подкасты касты Магов в статье не описаны.
@@ -252,7 +251,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0312
@@ -829,11 +828,11 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0312
 - id: f-caste-first-caste-values-survival
-  claim_en: 'The article says the first caste''s perception and value scale reduces to work and survival: a job is good, education
-    is needed to find a job, and the meaning of life is never or hardly ever considered.'
-  claim_ru: 'Статья говорит, что система восприятия и шкала ценностей первой касты сводятся к работе и выживанию: работа —
-    благо, образование нужно, чтобы найти работу, а о смысле жизни не думают или думают раз-два в жизни.'
-  type: opinion
+  claim_en: 'The school teaches that the first caste''s perception and value scale reduces to work and survival: a job is good,
+    education is needed to find a job, and the meaning of life is never or hardly ever considered.'
+  claim_ru: 'Школа учит, что система восприятия и шкала ценностей первой касты сводятся к работе и выживанию: работа — благо,
+    образование нужно, чтобы найти работу, а о смысле жизни не думают или думают раз-два в жизни.'
+  type: teaching
   polarity: positive
   scope_en: Teaching of the author; no data or citation.
   scope_ru: Учение автора; данных и ссылок нет.
@@ -866,7 +865,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0312
@@ -1002,11 +1001,11 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0312
 - id: f-caste-second-caste-money-main-value
-  claim_en: The article says the main value of the second caste is money, above people and conscience, and the whole world
-    is perceived as profitable or unprofitable.
-  claim_ru: Статья говорит, что главная ценность второй касты — деньги, выше людей и совести, а весь мир воспринимается через
-    «выгодно или не выгодно».
-  type: opinion
+  claim_en: The school teaches that the main value of the second caste is money, above people and conscience, and the whole
+    world is perceived as profitable or unprofitable.
+  claim_ru: Школа учит, что главная ценность второй касты — деньги, выше людей и совести, а весь мир воспринимается через «выгодно
+    или не выгодно».
+  type: teaching
   polarity: positive
   scope_en: Teaching of the author; no data or citation.
   scope_ru: Учение автора; данных и ссылок нет.
@@ -1039,7 +1038,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0312
@@ -1296,11 +1295,11 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0312
 - id: f-caste-third-caste-power-value
-  claim_en: The article says the main value of the third caste, the caste of Warriors, is not money but Power, defined as
-    the ability to impose one's will on others even against their resistance.
-  claim_ru: Статья говорит, что главная ценность третьей касты — касты Воинов — не деньги, а Власть, то есть возможность навязать
+  claim_en: The school teaches that the main value of the third caste, the caste of Warriors, is not money but Power, defined
+    as the ability to impose one's will on others even against their resistance.
+  claim_ru: Школа учит, что главная ценность третьей касты — касты Воинов — не деньги, а Власть, то есть возможность навязать
     свою волю другим даже вопреки их сопротивлению.
-  type: opinion
+  type: teaching
   polarity: positive
   scope_en: Teaching of the author; no data or citation.
   scope_ru: Учение автора; данных и ссылок нет.
@@ -1333,7 +1332,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0312
@@ -1603,12 +1602,12 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0312
 - id: f-caste-fourth-caste-species-leap
-  claim_en: The article says the fourth caste is a very large evolutionary leap and a species-level transition from human
+  claim_en: The school teaches that the fourth caste is a very large evolutionary leap and a species-level transition from human
     to Mage, from human consciousness to scientific and magical consciousness, with the distance between third- and fourth-caste
     assembly points very large.
-  claim_ru: Статья говорит, что четвёртая каста — очень большой эволюционный скачок и видовой переход от человека к Магу,
-    от человеческого сознания к научному и магическому, а расстояние между точками сборки третьей и четвёртой каст очень велико.
-  type: hypothesis
+  claim_ru: Школа учит, что четвёртая каста — очень большой эволюционный скачок и видовой переход от человека к Магу, от человеческого
+    сознания к научному и магическому, а расстояние между точками сборки третьей и четвёртой каст очень велико.
+  type: teaching
   polarity: positive
   scope_en: Stated in the article's own voice.
   scope_ru: Сказано в собственном голосе статьи.
@@ -1647,17 +1646,17 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0312
 - id: f-caste-initiation-required
-  claim_en: The article says that passing into the fourth caste is extremely hard and cannot be done without 'Initiation'
-    by a group of fourth-caste people, so that caste develops as a separate society, evolving like another species by its
-    own laws.
-  claim_ru: Статья говорит, что переход в четвёртую касту крайне труден и невозможен без «Посвящения» группой её представителей,
+  claim_en: The school teaches that passing into the fourth caste is extremely hard and cannot be done without 'Initiation'
+    by a group of fourth-caste people, so that caste develops as a separate society, evolving like another species by its own
+    laws.
+  claim_ru: Школа учит, что переход в четвёртую касту крайне труден и невозможен без «Посвящения» группой её представителей,
     поэтому она развивается как отдельный социум, как другой вид, по своим законам.
-  type: opinion
+  type: teaching
   polarity: positive
   scope_en: The initiators belong to the fourth caste by definition, so the claim cannot be checked from outside.
   scope_ru: Посвящающие по определению относятся к четвёртой касте, поэтому извне утверждение проверить нельзя.
@@ -1690,7 +1689,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0312

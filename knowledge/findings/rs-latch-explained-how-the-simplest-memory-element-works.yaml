@@ -8,7 +8,7 @@ findings:
     хранит один бит и является основой более сложных триггеров и защёлок в современных устройствах.'
   type: definition
   polarity: positive
-  scope_en: Teaching stated in the article's own voice; no source cited; text exists only in Russian.
+  scope_en: A lesson stated in the article's own voice; no source cited; text exists only in Russian.
   scope_ru: Обучающее утверждение от лица статьи; источник не указан; текст только на русском.
   tier: core
   basis: study-text
@@ -62,7 +62,7 @@ findings:
     выходов два — Q и инверсный.
   type: definition
   polarity: positive
-  scope_en: Teaching stated in the article's own voice; no source cited; text exists only in Russian.
+  scope_en: A lesson stated in the article's own voice; no source cited; text exists only in Russian.
   scope_ru: Обучающее утверждение от лица статьи; источник не указан; текст только на русском.
   tier: core
   basis: study-text
@@ -128,7 +128,7 @@ findings:
     выхода на вход и удерживают состояние после исчезновения управляющего сигнала.'
   type: mechanism
   polarity: positive
-  scope_en: Teaching stated in the article's own voice; no source cited; text exists only in Russian.
+  scope_en: A lesson stated in the article's own voice; no source cited; text exists only in Russian.
   scope_ru: Обучающее утверждение от лица статьи; источник не указан; текст только на русском.
   tier: core
   basis: study-text
@@ -183,7 +183,7 @@ findings:
     воспринимается как команда.
   type: definition
   polarity: positive
-  scope_en: Teaching stated in the article's own voice; no source cited; text exists only in Russian.
+  scope_en: A lesson stated in the article's own voice; no source cited; text exists only in Russian.
   scope_ru: Обучающее утверждение от лица статьи; источник не указан; текст только на русском.
   tier: core
   basis: study-text
@@ -340,9 +340,9 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-rslatch-nand-implementation
-  claim_en: 'The article teaches: implementation on NAND gates uses active-low inputs: a logic 0 on S or R changes the state.'
-  claim_ru: 'Статья учит: реализация на элементах NAND использует активный ноль: логический 0 на входе S или R меняет состояние.'
-  type: teaching
+  claim_en: 'The article explains: implementation on NAND gates uses active-low inputs: a logic 0 on S or R changes the state.'
+  claim_ru: 'Статья объясняет: реализация на элементах NAND использует активный ноль: логический 0 на входе S или R меняет состояние.'
+  type: definition
   polarity: positive
   scope_en: Teaching stated in the article's own voice; no source cited; text exists only in Russian.
   scope_ru: Обучающее утверждение от лица статьи; источник не указан; текст только на русском.
@@ -381,14 +381,15 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): rs-latch-textbook-implicit — not-checkable.'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-rslatch-nor-implementation
-  claim_en: 'The article teaches: implementation on NOR gates uses active-high inputs: a logic 1 on S or R changes the state.'
-  claim_ru: 'Статья учит: реализация на элементах NOR использует активную единицу: логическая 1 на входе S или R меняет состояние.'
-  type: teaching
+  claim_en: 'The article explains: implementation on NOR gates uses active-high inputs: a logic 1 on S or R changes the state.'
+  claim_ru: 'Статья объясняет: реализация на элементах NOR использует активную единицу: логическая 1 на входе S или R меняет
+    состояние.'
+  type: definition
   polarity: positive
   scope_en: Teaching stated in the article's own voice; no source cited; text exists only in Russian.
   scope_ru: Обучающее утверждение от лица статьи; источник не указан; текст только на русском.
@@ -427,7 +428,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): rs-latch-textbook-implicit — not-checkable.'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305

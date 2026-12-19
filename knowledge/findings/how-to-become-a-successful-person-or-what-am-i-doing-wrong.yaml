@@ -94,8 +94,8 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0504
 - id: f-succ-applies-second-caste-only
-  claim_en: The author says this reframing (success equals financial success) fits only people of the "Second Caste".
-  claim_ru: Автор говорит, что такая трактовка (успех = финансовый успех) подходит только людям «Второй касты».
+  claim_en: The school teaches that this reframing (success equals financial success) fits only people of the "Second Caste".
+  claim_ru: Школа учит, что такая трактовка (успех = финансовый успех) подходит только людям «Второй касты».
   type: teaching
   polarity: positive
   scope_en: null
@@ -131,7 +131,7 @@ findings:
     spot_checked: 'no'
     notes: '''The statement above'' (line 13) covers the whole quoted passage (success is relative, financial success, reframing);
       the claim narrows it to ''this reframing'' - an inference. Also the linked ASRP post is not what states it here.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0504
@@ -490,10 +490,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0504
 - id: f-succ-magic-theory-evolution
-  claim_en: From the "Magic" theory the author teaches that a person follows an evolutionary path through Castes and stages
+  claim_en: The school teaches, from the theory of "Magic", that a person follows an evolutionary path through Castes and stages
     within them, twelve stages in all, tied to zodiac signs and to the development of personality traits.
-  claim_ru: Из теории «Магии» автор преподаёт, что человек проходит эволюционный путь через Касты и ступени внутри них, всего
-    двенадцать ступеней, связанных со знаками зодиака и развитием черт личности.
+  claim_ru: Школа учит, по теории «Магии», что человек проходит эволюционный путь через Касты и ступени внутри них, всего двенадцать
+    ступеней, связанных со знаками зодиака и развитием черт личности.
   type: teaching
   polarity: positive
   scope_en: null
@@ -771,7 +771,7 @@ findings:
 - id: f-succ-gea-details-elsewhere
   claim_en: The article says details about "Gea" are in the author's articles on artifacts and the 6th systemic channel.
   claim_ru: Статья говорит, что подробности о «Гее» есть в статьях автора об артефактах и 6-м системном канале.
-  type: teaching
+  type: observation
   polarity: positive
   scope_en: null
   scope_ru: null
@@ -808,7 +808,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0504
@@ -1467,9 +1467,9 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0504
 - id: f-succ-worldview-from-caste
-  claim_en: The author says a person's whole worldview depends on the Caste; a First Caste person sees value only in heavy
-    physical labour and sees businessmen, politicians and artists as idlers and parasites.
-  claim_ru: Автор говорит, что всё мировоззрение человека зависит от Касты; человек Первой касты видит ценность лишь в тяжёлом
+  claim_en: The school teaches that a person's whole worldview depends on the Caste; a First Caste person sees value only in
+    heavy physical labour and sees businessmen, politicians and artists as idlers and parasites.
+  claim_ru: Школа учит, что всё мировоззрение человека зависит от Касты; человек Первой касты видит ценность лишь в тяжёлом
     физическом труде, а предпринимателей, политиков и артистов считает бездельниками и паразитами.
   type: teaching
   polarity: positive
@@ -1864,10 +1864,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0504
 - id: f-succ-success-relative-to-caste
-  claim_en: The author concludes that "how to become successful" is relative to Caste, and in each Caste success is a completely
+  claim_en: The school teaches that "how to become successful" is relative to Caste, and in each Caste success is a completely
     different mental and energetic structure.
-  claim_ru: Автор заключает, что «как стать успешным» относительно Касты, и в каждой Касте успех — совершенно иная ментальная
-    и энергетическая структура.
+  claim_ru: Школа учит, что «как стать успешным» относительно Касты, и в каждой Касте успех — совершенно иная ментальная и энергетическая
+    структура.
   type: teaching
   polarity: positive
   scope_en: null
@@ -2102,7 +2102,7 @@ findings:
   claim_ru: 'Автор говорит, что определять свою и чужую Касту учат два курса: курс по Таро на Udemy и «Основы экстрасенсорного
     восприятия», очно или онлайн, с семинарами в разных странах (показан московский семинар); он также рекомендует свою книгу
     по Таро.'
-  type: teaching
+  type: observation
   polarity: positive
   scope_en: null
   scope_ru: null
@@ -2144,7 +2144,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): udemy-tarot-course — not-checkable.'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0504

@@ -712,11 +712,11 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0505
 - id: f-liberate-tools-sword-of-fire
-  claim_en: The service is performed with "Magical Artifacts", notably the "Sword of Fire", which has a built-in system of
-    combat spells controlled by an artificial consciousness called the "Ifrit".
-  claim_ru: Услуга оказывается с помощью «Магических Артефактов», в частности «Меча Огня» со встроенной системой боевых заклинаний
-    и искусственным сознанием «Ифрит», управляющим ими.
-  type: method
+  claim_en: The school teaches that the service is performed with "Magical Artifacts", notably the "Sword of Fire", which has
+    a built-in system of combat spells controlled by an artificial consciousness called the "Ifrit".
+  claim_ru: Школа учит, что услуга оказывается с помощью «Магических Артефактов», в частности «Меча Огня» со встроенной системой
+    боевых заклинаний и искусственным сознанием «Ифрит», управляющим ими.
+  type: teaching
   polarity: positive
   scope_en: null
   scope_ru: null
@@ -754,7 +754,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0505

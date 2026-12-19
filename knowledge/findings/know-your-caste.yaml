@@ -415,11 +415,11 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
 - id: f-caste-two-duplicating-methods
-  claim_en: 'Core method: the caste is determined by two duplicating methods, extrasensory and a tarot layout, to reach a
-    more accurate result. No accuracy figure or comparison between the two methods is given.'
-  claim_ru: 'Основной метод: каста определяется двумя дублирующими методами, экстрасенсорным и раскладом Таро, ради более
-    точного результата. Ни показателей точности, ни сравнения методов не приведено.'
-  type: method
+  claim_en: The school teaches that the caste is determined by two duplicating methods, extrasensory and a tarot layout, to
+    reach a more accurate result. No accuracy figure or comparison between the two methods is given.
+  claim_ru: Школа учит, что каста определяется двумя дублирующими методами, экстрасенсорным и раскладом Таро, ради более точного
+    результата. Ни показателей точности, ни сравнения методов не приведено.
+  type: teaching
   polarity: positive
   scope_en: Stated in the article's own voice; no data shown.
   scope_ru: Сказано от лица статьи; данных нет.
@@ -456,18 +456,18 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
 - id: f-caste-method-a-assembly-point-tuning
-  claim_en: 'Core method (a), extrasensory: the caste is read through a short-term tuning together of the assembly points
-    of the person and of a Mage or Medium; the first extrasensory channel is used, processed by the lowest-frequency region
-    of the brain responsible for sensations.'
-  claim_ru: 'Метод (а), экстрасенсорный: каста считывается через кратковременную сонастройку точек сборки человека и Мага
-    или Медиума; используется первый экстрасенсорный канал, обрабатываемый самой низкочастотной областью мозга, отвечающей
+  claim_en: 'The school teaches the extrasensory method (a): the caste is read through a short-term tuning together of the assembly
+    points of the person and of a Mage or Medium; the first extrasensory channel is used, processed by the lowest-frequency
+    region of the brain responsible for sensations.'
+  claim_ru: 'Школа учит экстрасенсорному методу (а): каста считывается через кратковременную сонастройку точек сборки человека
+    и Мага или Медиума; используется первый экстрасенсорный канал, обрабатываемый самой низкочастотной областью мозга, отвечающей
     за ощущения.'
-  type: method
+  type: teaching
   polarity: positive
   scope_en: Stated in the article's own voice; no data shown.
   scope_ru: Сказано от лица статьи; данных нет.
@@ -509,7 +509,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-assembly-point — not-checkable.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
@@ -574,13 +574,13 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
 - id: f-caste-method-b-tarot-deck-artifact
-  claim_en: 'Core method (b): a system tarot layout with a "Tarot deck artifact", each card of which has a subtle-material
+  claim_en: The school teaches method (b), a system tarot layout with a "Tarot deck artifact", each card of which has a subtle-material
     structure tied in one part of its range to one of the systemic channels of Gaia and in another to the physical card; the
-    assembled deck is called the "Volt of the System" or "Volt of the Consciousness of Gaia".'
-  claim_ru: 'Метод (б): системный расклад Таро с «колодой Таро — артефактом»; у каждой карты есть тонкоматериальная структура,
-    одной частью диапазона связанная с одним из системных каналов Геи, другой — с самой физической картой; собранная колода
-    названа «Вольтом Системы» или «Вольтом Сознания Геи».'
-  type: method
+    assembled deck is called the "Volt of the System" or "Volt of the Consciousness of Gaia".
+  claim_ru: 'Школа учит методу (б): системный расклад Таро с «колодой Таро — артефактом»; у каждой карты есть тонкоматериальная
+    структура, одной частью диапазона связанная с одним из системных каналов Геи, другой — с самой физической картой; собранная
+    колода названа «Вольтом Системы» или «Вольтом Сознания Геи».'
+  type: teaching
   polarity: positive
   scope_en: Stated in the article's own voice; no data shown.
   scope_ru: Сказано от лица статьи; данных нет.
@@ -621,7 +621,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
@@ -923,7 +923,7 @@ findings:
     "Tarot as a science" (Udemy) and "Basics of extrasensory perception".'
   claim_ru: 'Статья говорит, что научиться определять свою касту и касты других можно, пройдя два курса: «Таро как наука» (Udemy)
     и «Основы экстрасенсорного восприятия».'
-  type: teaching
+  type: observation
   polarity: positive
   scope_en: Stated in the article's own voice; no data shown.
   scope_ru: Сказано от лица статьи; данных нет.
@@ -961,7 +961,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
@@ -970,7 +970,7 @@ findings:
     longer, and seminars are sometimes held in different countries (a part of a Moscow seminar is embedded).
   claim_ru: Курс «Основы экстрасенсорного восприятия» проходит очно или по живой видеосвязи; он дольше, а семинары иногда
     проходят в разных странах (встроен фрагмент московского семинара).
-  type: teaching
+  type: observation
   polarity: positive
   scope_en: Stated in the article's own voice; no data shown.
   scope_ru: Сказано от лица статьи; данных нет.
@@ -1008,7 +1008,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
@@ -1017,7 +1017,7 @@ findings:
     fortune-telling with Tarot cards for beginners".
   claim_ru: Статья говорит, что Систему Таро можно также попробовать освоить самостоятельно по книге автора «Краткий курс по
     гаданию на картах Таро для начинающих».
-  type: teaching
+  type: observation
   polarity: positive
   scope_en: Stated in the article's own voice; no data shown.
   scope_ru: Сказано от лица статьи; данных нет.
@@ -1055,7 +1055,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211

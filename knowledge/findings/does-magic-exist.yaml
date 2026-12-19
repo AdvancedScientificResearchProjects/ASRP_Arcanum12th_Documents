@@ -548,11 +548,11 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0501
 - id: f-magic-fear-of-new-lower-castes
-  claim_en: The article says the unknown is scary, new ideas are always rejected by insufficiently educated people, and fear
-    rules chiefly in the lower Castes; the author refers to his caste articles.
-  claim_ru: Статья говорит, что неизвестное пугает, новое всегда отвергается недостаточно образованными людьми, а страх правит
-    прежде всего в низших Кастах; автор отсылает к своим статьям о кастах.
-  type: hypothesis
+  claim_en: The school teaches that the unknown is scary, new ideas are always rejected by insufficiently educated people, and
+    fear rules chiefly in the lower Castes; the author refers to his caste articles.
+  claim_ru: Школа учит, что неизвестное пугает, новое всегда отвергается недостаточно образованными людьми, а страх правит прежде
+    всего в низших Кастах; автор отсылает к своим статьям о кастах.
+  type: teaching
   polarity: positive
   scope_en: null
   scope_ru: null
@@ -602,7 +602,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-facebook-series — not-checkable.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0501
@@ -1227,10 +1227,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0501
 - id: f-magic-castaneda-four-enemies
-  claim_en: 'The article reproduces Don Juan''s monologue from Castaneda: the learner meets four natural enemies in turn,
-    Fear, Clarity, Strength and Old Age.'
-  claim_ru: 'Статья приводит монолог дона Хуана из Кастанеды: ученик по очереди встречает четырёх естественных врагов — Страх,
-    Ясность, Силу и Старость.'
+  claim_en: 'The article retells don Juan''s teaching from Castaneda: the learner meets four natural enemies in turn, Fear,
+    Clarity, Strength and Old Age.'
+  claim_ru: 'Статья пересказывает учение дона Хуана из Кастанеды: ученик по очереди встречает четырёх естественных врагов —
+    Страх, Ясность, Силу и Старость.'
   type: teaching
   polarity: positive
   scope_en: null

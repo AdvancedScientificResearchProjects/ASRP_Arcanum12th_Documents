@@ -102,9 +102,9 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0510
 - id: f-fellin-translation-key-spell-active
-  claim_en: 'The author teaches that the translation is the key point: a particular, correct translation made privately by
-    a Magician of high caste, not for the masses, kept the "Spell" active.'
-  claim_ru: 'Автор учит, что ключевой момент — перевод: особый правильный перевод, сделанный в частном порядке Магом высокой
+  claim_en: 'The school teaches that the translation is the key point: a particular, correct translation made privately by a
+    Magician of high caste, not for the masses, kept the "Spell" active.'
+  claim_ru: 'Школа учит, что ключевой момент — перевод: особый правильный перевод, сделанный в частном порядке Магом высокой
     касты, не для масс, сохранил «Заклинание» активным.'
   type: teaching
   polarity: positive
@@ -168,7 +168,7 @@ findings:
     the knowledge in Castaneda's books becomes available to direct perception, understanding and awareness.
   claim_ru: Автор говорит, что Заклинание, переданное без искажений, сместило его Точку Сборки в область, где знания из книг
     Кастанеды становятся доступны прямому восприятию, пониманию и осознанию.
-  type: teaching
+  type: personal-account
   polarity: positive
   scope_en: null
   scope_ru: null
@@ -221,7 +221,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-medium-assemblage-point — not-checkable.'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0510
@@ -423,7 +423,7 @@ findings:
     of the Mages of Ancient Mexico".
   claim_ru: Автор говорит, что много позже узнал о Заклинаниях, Артефактах, Резонансах и положениях Точки Сборки и понял,
     что его сознание после сдвига Точки Заклинанием вошло во взаимодействие с «Эгрегором Магов Древней Мексики».
-  type: teaching
+  type: personal-account
   polarity: positive
   scope_en: null
   scope_ru: null
@@ -476,7 +476,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): castaneda-tradition — not-checkable.'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0510
@@ -1095,10 +1095,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0510
 - id: f-fellin-castaneda-left-eye
-  claim_en: A block quote from Castaneda's dialogue with don Juan teaches that a warrior must focus his will, that this cannot
-    be practised, and that the "secret is in the left eye", which acquires the ability to grasp everything.
-  claim_ru: Блок-цитата из диалога Кастанеды с доном Хуаном учит, что воин должен научиться фокусировать волю, что это нельзя
-    практиковать и что «секрет заключается в левом глазе», который обретает способность схватывать всё.
+  claim_en: 'The article quotes don Juan''s teaching (Castaneda): a warrior must focus his will, this cannot be practised, and
+    the "secret is in the left eye", which acquires the ability to grasp everything.'
+  claim_ru: 'Статья цитирует учение дона Хуана (Кастанеда): воин должен научиться фокусировать волю, это нельзя практиковать,
+    и «секрет заключается в левом глазе», который обретает способность схватывать всё.'
   type: teaching
   polarity: positive
   scope_en: null
@@ -1770,7 +1770,7 @@ findings:
 - id: f-fellin-group-merged-into-egregore
   claim_en: The author says that as the group merged ever more closely into an egregore, new properties appeared in each member.
   claim_ru: Автор говорит, что по мере всё более тесного слияния группы в эгрегор у каждого проявились новые свойства.
-  type: teaching
+  type: personal-account
   polarity: positive
   scope_en: null
   scope_ru: null
@@ -1804,7 +1804,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0510
@@ -2344,10 +2344,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0510
 - id: f-fellin-castaneda-quote-warrior-knowledge
-  claim_en: A quoted passage from Castaneda's first book says that a man goes to knowledge as to war, fully awake, afraid,
-    reverent and resolute, and that any retreat from this rule is a fatal mistake.
-  claim_ru: Приведённый отрывок из первой книги Кастанеды говорит, что человек идёт к знанию как на войну, полностью пробуждённый,
-    полный страха, благоговения и решимости, и любое отступление от этого правила — роковая ошибка.
+  claim_en: 'The article quotes don Juan''s teaching from Castaneda''s first book: a man goes to knowledge as to war, fully
+    awake, afraid, reverent and resolute, and that any retreat from this rule is a fatal mistake.'
+  claim_ru: 'Статья цитирует учение дона Хуана из первой книги Кастанеды: человек идёт к знанию как на войну, полностью пробуждённый,
+    полный страха, благоговения и решимости, и любое отступление от этого правила — роковая ошибка.'
   type: teaching
   polarity: positive
   scope_en: null
@@ -2446,7 +2446,7 @@ findings:
     meet what don Juan called a meeting with intent.
   claim_ru: Автор говорит, что спустя несколько лет после той ночи побывает в местах, где началась история Кастанеды, и столкнётся
     с тем, что дон Хуан называл встречей с намерением.
-  type: teaching
+  type: personal-account
   polarity: positive
   scope_en: null
   scope_ru: null

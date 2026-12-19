@@ -340,11 +340,11 @@ findings:
   assumptions_en: []
   assumptions_ru: []
 - id: f-docling-parse-pdf-method
-  claim_en: The article teaches how to parse an uploaded PDF into a graph of nodes with Docling's Python API (DocumentConverter,
+  claim_en: The article shows how to parse an uploaded PDF into a graph of nodes with Docling's Python API (DocumentConverter,
     convert, iterate_items) and read each node's label and text.
-  claim_ru: Статья учит разбирать загруженный PDF в граф узлов через Python-API Docling (DocumentConverter, convert, iterate_items)
-    и читать метку и текст каждого узла.
-  type: teaching
+  claim_ru: Статья показывает, как разбирать загруженный PDF в граф узлов через Python-API Docling (DocumentConverter, convert,
+    iterate_items) и читать метку и текст каждого узла.
+  type: method
   polarity: positive
   scope_en: Code snippet shown in the article; execution not shown.
   scope_ru: Фрагмент кода из статьи; запуск не показан.
@@ -378,7 +378,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0302
@@ -898,7 +898,7 @@ findings:
   evidence:
   - source: asrp-docling-pipeline
     locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:100
-    quote: Here the agent has identified key fields from the document — title, authors, affiliations, abstract, etc.
+    quote: Here the agent has identified key fields from the document — title, authors, affiliations, abstract, etc.
     relation: supports
   - source: asrp-docling-pipeline
     locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:79
@@ -971,11 +971,11 @@ findings:
   assumptions_en: []
   assumptions_ru: []
 - id: f-docling-everything-is-node
-  claim_en: The article teaches that Docling treats words, sentences, comments, lexical entries and even metadata as nodes in
-    one graph that can be linked.
-  claim_ru: Статья учит, что Docling трактует слова, предложения, комментарии, лексические статьи и даже метаданные как узлы
+  claim_en: The article says that Docling treats words, sentences, comments, lexical entries and even metadata as nodes in one
+    graph that can be linked.
+  claim_ru: Статья говорит, что Docling трактует слова, предложения, комментарии, лексические статьи и даже метаданные как узлы
     единого графа, которые можно связывать.
-  type: teaching
+  type: definition
   polarity: positive
   scope_en: null
   scope_ru: null
@@ -1002,7 +1002,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): docling — not-in-text-read, see f-chk-docling-9.'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0302
@@ -1013,11 +1013,11 @@ findings:
   assumptions_en: []
   assumptions_ru: []
 - id: f-docling-node-json-shape
-  claim_en: The article teaches that each node is a JSON object with fields such as id, type or label, text and a links array
-    of node ids, and shows a simplified sentence node.
-  claim_ru: Статья учит, что каждый узел — JSON-объект с полями id, type или label, text и массивом links с идентификаторами
+  claim_en: The article says that each node is a JSON object with fields such as id, type or label, text and a links array of
+    node ids, and shows a simplified sentence node.
+  claim_ru: Статья говорит, что каждый узел — JSON-объект с полями id, type или label, text и массивом links с идентификаторами
     узлов, и показывает упрощённый узел-предложение.
-  type: teaching
+  type: definition
   polarity: positive
   scope_en: The node is a 'simplified representation'; the article says real Docling JSON may have additional fields.
   scope_ru: Узел — «упрощённое представление»; статья оговаривает, что реальный JSON Docling может иметь больше полей.
@@ -1048,7 +1048,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): docling — not-in-text-read, see f-chk-docling-10.'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0302
@@ -1102,13 +1102,13 @@ findings:
   assumptions_en: []
   assumptions_ru: []
 - id: f-docling-relation-types
-  claim_en: 'The article teaches three kinds of links between nodes: parent-child, semantic (related-to, supports, contradicts)
+  claim_en: 'The article describes three kinds of links between nodes: parent-child, semantic (related-to, supports, contradicts)
     and alignment (parallel texts, translations); it admits the alignment links were not used much in the authors'' academic
     context.'
-  claim_ru: 'Статья учит трём видам связей между узлами: родитель-потомок, семантические (related-to, supports, contradicts)
-    и выравнивающие (параллельные тексты, переводы); признаёт, что выравнивающие связи в их академическом контексте почти
-    не использовались.'
-  type: teaching
+  claim_ru: 'Статья описывает три вида связей между узлами: родитель-потомок, семантические (related-to, supports, contradicts)
+    и выравнивающие (параллельные тексты, переводы); признаёт, что выравнивающие связи в их академическом контексте почти не
+    использовались.'
+  type: definition
   polarity: positive
   scope_en: null
   scope_ru: null
@@ -1350,7 +1350,7 @@ findings:
   evidence:
   - source: docling-paper
     locator: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:151
-    quote: '*Docling Pipeline from docling paper*'
+    quote: '*Docling Pipeline from docling paper*'
     relation: supports
   independence:
     independent_sources: 0

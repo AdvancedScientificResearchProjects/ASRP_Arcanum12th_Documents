@@ -2,10 +2,9 @@ standard: asrp-knowledge/1.2
 corner: arcanum12th-documents
 findings:
 - id: f-asmpt-camera-obscura-analogy
-  claim_en: The article proposes, as a first simplified approximation, that the Assembly Point can be imagined as a camera
-    obscura.
-  claim_ru: Статья предлагает в самом первом упрощённом приближении представлять Точку сборки как камеру-обскуру.
-  type: definition
+  claim_en: The school teaches that, as a first simplified approximation, the Assembly Point can be imagined as a camera obscura.
+  claim_ru: Школа учит в самом первом упрощённом приближении представлять Точку сборки как камеру-обскуру.
+  type: teaching
   polarity: positive
   scope_en: null
   scope_ru: null
@@ -46,7 +45,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0208
@@ -310,11 +309,11 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0208
 - id: f-asmpt-ap-is-multidimensional-hole
-  claim_en: 'The article''s core analogy: the Assembly Point works like the hole of a camera obscura, except that the hole
-    is multidimensional, unlike the three-dimensional hole of the camera obscura.'
-  claim_ru: 'Центральная аналогия статьи: Точка сборки работает как отверстие камеры-обскуры, но это отверстие многомерное,
-    в отличие от трёхмерного отверстия камеры-обскуры.'
-  type: hypothesis
+  claim_en: The school teaches that the Assembly Point works like the hole of a camera obscura, except that the hole is multidimensional,
+    unlike the three-dimensional hole of the camera obscura.
+  claim_ru: Школа учит, что Точка сборки работает как отверстие камеры-обскуры, но это отверстие многомерное, в отличие от трёхмерного
+    отверстия камеры-обскуры.
+  type: teaching
   polarity: positive
   scope_en: Analogy stated as identity; the multidimensional 'hole' is not defined or measured.
   scope_ru: Аналогия поданна как тождество; многомерное «отверстие» не определено и не измерено.
@@ -367,7 +366,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0208
@@ -905,13 +904,13 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0208
 - id: f-asmpt-madness-vs-magic
-  claim_en: The article defines madness as random, uncontrolled shifting of the Assembly Point, and magic as conscious controlled
-    movement of the point; the 'mage', unlike the madman, controls the shift and opens new worlds, and the key to magic is
-    understanding the point's mechanisms of control.
-  claim_ru: Статья определяет сумасшествие как случайное и неконтролируемое смещение точки сборки, а магию — как осознанное
-    и контролируемое перемещение точки; «маг», в отличие от сумасшедшего, сам управляет смещением и открывает новые миры,
-    а ключ к магии — понимание механизмов управления точкой.
-  type: definition
+  claim_en: The school teaches that madness is random, uncontrolled shifting of the Assembly Point, and magic is conscious controlled
+    movement of the point; the 'mage', unlike the madman, controls the shift and opens new worlds, and the key to magic is understanding
+    the point's mechanisms of control.
+  claim_ru: Школа учит, что сумасшествие — случайное и неконтролируемое смещение точки сборки, а магия — осознанное и контролируемое
+    перемещение точки; «маг», в отличие от сумасшедшего, сам управляет смещением и открывает новые миры, а ключ к магии — понимание
+    механизмов управления точкой.
+  type: teaching
   polarity: positive
   scope_en: Equates a psychiatric condition with a random shift of the point; no clinical source.
   scope_ru: Приравнивает психиатрическое состояние к случайному сдвигу точки; клинического источника нет.
@@ -953,7 +952,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): castaneda-works-asmpt — not-checkable.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0208
@@ -1232,11 +1231,11 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0208
 - id: f-asmpt-ap-gathers-world-threads
-  claim_en: The article says that, like a gravitational mass that warps space around itself, the Assembly Point gathers 'world
+  claim_en: The school teaches that like a gravitational mass that warps space around itself, the Assembly Point gathers 'world
     threads' onto itself.
-  claim_ru: Статья говорит, что, подобно гравитационной массе, искривляющей пространство вокруг себя, Точка сборки собирает
-    на себя «мировые нити».
-  type: hypothesis
+  claim_ru: Школа учит, что, подобно гравитационной массе, искривляющей пространство вокруг себя, Точка сборки собирает на себя
+    «мировые нити».
+  type: teaching
   polarity: positive
   scope_en: Analogy to gravity; 'world threads' are not defined here (see the Cocoon fragment).
   scope_ru: Аналогия с гравитацией; «мировые нити» здесь не определены (см. фрагмент «Кокон»).
@@ -1286,16 +1285,17 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0208
 - id: f-asmpt-partial-view-of-reality
-  claim_en: The article says the Assembly Point, like the camera obscura, lets a person see only part of the real world (a
-    portrait painter sees the girl but not the castle and sky), so each position of the point yields one 'picture of the world'.
-  claim_ru: Статья говорит, что Точка сборки, как и камера-обскура, позволяет увидеть лишь часть реального мира (художник
-    в камере видит девушку, но не замок и небо), поэтому каждое положение точки даёт одну «картину мира».
-  type: hypothesis
+  claim_en: The school teaches that the Assembly Point, like the camera obscura, lets a person see only part of the real world
+    (a portrait painter sees the girl but not the castle and sky), so each position of the point yields one 'picture of the
+    world'.
+  claim_ru: Школа учит, что точка сборки, как и камера-обскура, позволяет увидеть лишь часть реального мира (художник в камере
+    видит девушку, но не замок и небо), поэтому каждое положение точки даёт одну «картину мира».
+  type: teaching
   polarity: positive
   scope_en: null
   scope_ru: null
@@ -1344,7 +1344,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0208

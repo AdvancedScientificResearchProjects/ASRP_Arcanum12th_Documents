@@ -2,13 +2,13 @@ standard: asrp-knowledge/1.2
 corner: arcanum12th-documents
 findings:
 - id: f-amulets-definition-of-artifact
-  claim_en: In Magic an "Artifact" is defined as a super-high-tech device made by a Mage or a person using a Magical technology,
-    able to exert a registrable influence on human consciousness, physiology or the noosphere of Earth, causing actual changes
-    in social or macroscopic processes.
-  claim_ru: В Магии «Артефакт» определён как сверхвысокотехнологичное устройство, изготовленное Магом или человеком по Магической
-    технологии, способное оказывать регистрируемое влияние на сознание человека, его физиологию или ноосферу Земли и вызывать
-    фактические изменения в социальных или макроскопических процессах.
-  type: definition
+  claim_en: The school teaches that in Magic an "Artifact" is defined as a super-high-tech device made by a Mage or a person
+    using a Magical technology, able to exert a registrable influence on human consciousness, physiology or the noosphere of
+    Earth, causing actual changes in social or macroscopic processes.
+  claim_ru: Школа учит, что в Магии «Артефакт» определён как сверхвысокотехнологичное устройство, изготовленное Магом или человеком
+    по Магической технологии, способное оказывать регистрируемое влияние на сознание человека, его физиологию или ноосферу Земли
+    и вызывать фактические изменения в социальных или макроскопических процессах.
+  type: teaching
   polarity: positive
   scope_en: A definition taught in the course; "registrable" is not tied to any instrument or protocol.
   scope_ru: Определение из курса; «регистрируемое» не привязано к прибору или протоколу.
@@ -51,7 +51,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0310
@@ -358,8 +358,7 @@ findings:
   evidence:
   - source: self
     locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:37
-    quote: но в 2017 году её подтвердили результаты исследования нескольких университетов под руководством профессора Тима
-      Лентона
+    quote: Но в 2017 году её подтвердили результаты исследования нескольких университетов под руководством профессора Тима Лентона
     relation: supports
   - source: self
     locator: documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:45
@@ -655,12 +654,12 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0310
 - id: f-amulets-magic-advanced-science-2000-years
-  claim_en: The author states that Magic is an advanced higher-order science of the physics of multidimensional spaces and
-    interactions, and that modern academic science is only a special case of it, lagging behind Magic by about 2000 years
-    of continuous development.
-  claim_ru: Автор утверждает, что Магия — продвинутая наука высшего порядка о физике многомерных пространств и взаимодействий,
-    современная академическая наука — лишь её частный случай, отстающий от Магии примерно на 2000 лет непрерывного развития.
-  type: opinion
+  claim_en: The school teaches that Magic is an advanced higher-order science of the physics of multidimensional spaces and
+    interactions, and that modern academic science is only a special case of it, lagging behind Magic by about 2000 years of
+    continuous development.
+  claim_ru: Школа учит, что Магия — продвинутая наука высшего порядка о физике многомерных пространств и взаимодействий, современная
+    академическая наука — лишь её частный случай, отстающий от Магии примерно на 2000 лет непрерывного развития.
+  type: teaching
   polarity: positive
   scope_en: Stated as an established fact; the same author gives 8000 years in "For the chosen ones, part one".
   scope_ru: Подано как установленный факт; тот же автор называет 8000 лет в «Для избранных, часть первая».
@@ -707,7 +706,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0310
@@ -955,13 +954,13 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0310
 - id: f-amulets-charon-as-energy-info-flow
-  claim_en: The course teaches that, unlike the Greek myth of a ferryman across the Styx, in Magical, occult and esoteric
-    sciences Charon is an energy-information flow inside the "Gaia consciousness system" running from the present into the
-    Limb (from Sephirah Malkuth to Sephirah Hod, the "world of the dead"), which carries away soul-monads of the dead.
-  claim_ru: Курс учит, что в отличие от греческого мифа о перевозчике через Стикс, в магических, оккультных и эзотерических
+  claim_en: The school teaches that unlike the Greek myth of a ferryman across the Styx, in Magical, occult and esoteric sciences
+    Charon is an energy-information flow inside the "Gaia consciousness system" running from the present into the Limb (from
+    Sephirah Malkuth to Sephirah Hod, the "world of the dead"), which carries away soul-monads of the dead.
+  claim_ru: Школа учит, что, в отличие от греческого мифа о перевозчике через Стикс, в магических, оккультных и эзотерических
     науках Хароном называется энергоинформационный поток внутри «системы сознания Геи», идущий из настоящего в Лимб (из Сефиры
     Малкут в Сефиру Ход, «мир мёртвых»), который уносит души-монады умерших.
-  type: definition
+  type: teaching
   polarity: positive
   scope_en: Statement as made in the article; no data or reference behind it in the text.
   scope_ru: Утверждение в том виде, как оно сделано в статье; ни данных, ни ссылки в тексте за ним нет.
@@ -1005,7 +1004,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): western-magic-tradition — not-checkable.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0310

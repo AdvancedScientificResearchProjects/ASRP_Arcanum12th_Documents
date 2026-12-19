@@ -860,11 +860,11 @@ findings:
   assumptions_en: []
   assumptions_ru: []
 - id: f-evp-edison-senses-not-adapted-art-of-dreaming
-  claim_en: The article says Edison believed people cannot contact the spirit world because their sense organs are not adapted
-    for it; the author replies that humans have biological means of communication whose development is studied in the course
-    'The Art of Dreaming'.
-  claim_ru: Статья говорит, что Эдисон считал, что люди не могут общаться с миром духов, потому что органы чувств не приспособлены;
-    автор возражает, что у человека есть биологические средства связи, развитию которых посвящён курс «Искусство сновидения».
+  claim_en: The article retells Edison's belief that people cannot contact the spirit world because their sense organs are not
+    adapted for it; the school teaches in reply that humans have biological means of communication whose development is studied
+    in the course 'The Art of Dreaming'.
+  claim_ru: Статья пересказывает убеждение Эдисона, что люди не могут общаться с миром духов, потому что органы чувств не приспособлены;
+    школа учит в ответ, что у человека есть биологические средства связи, развитию которых посвящён курс «Искусство сновидения».
   type: teaching
   polarity: positive
   scope_en: 'Course promotion: the article states the abilities exist and are studied in an ASRP course; no data or course
@@ -908,7 +908,7 @@ findings:
     notes: 'Merges two statements with different voices (the retold belief of Edison and the author''s own reply about biological
       communication and the course); evidence mixes sources while basis is own-text. [assemble] evidence_level E1 → E0: type
       teaching makes no empirical claim (K21).'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0309
@@ -2781,10 +2781,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0309
 - id: f-evp-seven-bodies-teaching
-  claim_en: The article teaches that a person is a complex combination of seven bodies, the physical being one, and says graduates
+  claim_en: The school teaches that a person is a complex combination of seven bodies, the physical being one, and says graduates
     know and study this in courses.
-  claim_ru: Статья учит, что человек — сложная совокупность семи тел, физическое — одно из них, и говорит, что выпускники
-    знают и изучают это на курсах.
+  claim_ru: Школа учит, что человек — сложная совокупность семи тел, физическое — одно из них, и говорит, что выпускники знают
+    и изучают это на курсах.
   type: teaching
   polarity: positive
   scope_en: Teaching of the ASRP school; no data shown here, course not named.
