@@ -34,7 +34,7 @@ light and the dark theme.
 
 ## Known in advance
 
-- The old hub page at the bottom of the README is carried over verbatim, by rule. Three of its tables and two of its
+- The old hub page at the bottom of the README is carried over by rule (only its wrong lines are corrected). Three of its tables and two of its
   code blocks (the folder tree) are wider than a phone screen and scroll sideways; they are not changed.
 - The texts in `documents/`, the old catalog and topic pages (`documents/README.md`, `topics/`) and the knowledge
   corner's own README are kept as they were and are not adapted for phones.
