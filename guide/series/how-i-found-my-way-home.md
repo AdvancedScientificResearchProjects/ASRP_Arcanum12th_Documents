@@ -12,7 +12,7 @@ A memoir in ten parts; part ten is split in two texts (10 and 10b). Part 4 exist
 
 <details><summary>Figure description</summary>
 
-Word count and language of each memoir entry. Part 1 2021-06-07: RU 2951, EN 2266; Part 2 2021-06-08: RU 1779, EN 1402; Part 3 2021-06-09: RU 1572, EN 1569; Part 4 2021-06-10: RU 2897, EN 0; Part 5 2021-06-18: RU 2456, EN 2257; Part 6 2021-06-20: RU 3787, EN 2847; Part 7 2021-06-21: RU 4113, EN 2321; Part 8 2021-06-22: RU 3969, EN 3295; Part 9 2021-06-23: RU 3411, EN 2422; Part 10 2021-06-30: RU 2476, EN 1603; Part 10b 2021-06-30: RU 4685, EN 2858
+Word count and language of each memoir entry. Part 1 2021-06-07: RU 2951, EN 2264; Part 2 2021-06-08: RU 1779, EN 1396; Part 3 2021-06-09: RU 1572, EN 1562; Part 4 2021-06-10: RU 2897, EN 0; Part 5 2021-06-18: RU 2456, EN 2252; Part 6 2021-06-20: RU 3787, EN 2843; Part 7 2021-06-21: RU 4113, EN 2317; Part 8 2021-06-22: RU 3969, EN 3288; Part 9 2021-06-23: RU 3411, EN 2416; Part 10 2021-06-30: RU 2476, EN 1598; Part 10b 2021-06-30: RU 4685, EN 2858
 
 </details>
 
