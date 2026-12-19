@@ -5,7 +5,7 @@
    390,
    844
   ],
-  "pages": 126,
+  "pages": 128,
   "pages_with_issues": 0,
   "issues_by_kind": {},
   "thresholds": {
@@ -18,8 +18,8 @@
  "pages": [
   {
    "page": "README.md",
-   "screens_tall": 7.9,
-   "screens_tall_open": 8.9,
+   "screens_tall": 8.1,
+   "screens_tall_open": 9.1,
    "folded_blocks": 4,
    "tables": 2,
    "pictures": 10,
@@ -27,8 +27,8 @@
   },
   {
    "page": "README.ru.md",
-   "screens_tall": 8.6,
-   "screens_tall_open": 9.8,
+   "screens_tall": 8.8,
+   "screens_tall_open": 10.0,
    "folded_blocks": 4,
    "tables": 2,
    "pictures": 10,
@@ -36,8 +36,8 @@
   },
   {
    "page": "guide/CATALOG.md",
-   "screens_tall": 10.1,
-   "screens_tall_open": 10.1,
+   "screens_tall": 10.5,
+   "screens_tall_open": 10.5,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -45,8 +45,8 @@
   },
   {
    "page": "guide/CATALOG.ru.md",
-   "screens_tall": 11.1,
-   "screens_tall_open": 11.1,
+   "screens_tall": 12.1,
+   "screens_tall_open": 12.1,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -72,8 +72,8 @@
   },
   {
    "page": "guide/KNOWLEDGE.md",
-   "screens_tall": 2.4,
-   "screens_tall_open": 2.5,
+   "screens_tall": 2.5,
+   "screens_tall_open": 2.6,
    "folded_blocks": 1,
    "tables": 1,
    "pictures": 1,
@@ -81,11 +81,29 @@
   },
   {
    "page": "guide/KNOWLEDGE.ru.md",
-   "screens_tall": 2.5,
-   "screens_tall_open": 2.6,
+   "screens_tall": 2.6,
+   "screens_tall_open": 2.8,
    "folded_blocks": 1,
    "tables": 1,
    "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "guide/NOTICES.md",
+   "screens_tall": 14.3,
+   "screens_tall_open": 14.3,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/NOTICES.ru.md",
+   "screens_tall": 16.9,
+   "screens_tall_open": 16.9,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
    "issues": []
   },
   {
@@ -108,8 +126,8 @@
   },
   {
    "page": "guide/README.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
+   "screens_tall": 2.0,
+   "screens_tall_open": 2.0,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -117,8 +135,8 @@
   },
   {
    "page": "guide/README.ru.md",
-   "screens_tall": 2.0,
-   "screens_tall_open": 2.0,
+   "screens_tall": 2.3,
+   "screens_tall_open": 2.3,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -144,8 +162,8 @@
   },
   {
    "page": "guide/SHELVES.md",
-   "screens_tall": 5.2,
-   "screens_tall_open": 5.5,
+   "screens_tall": 5.3,
+   "screens_tall_open": 5.6,
    "folded_blocks": 1,
    "tables": 0,
    "pictures": 1,
@@ -153,8 +171,8 @@
   },
   {
    "page": "guide/SHELVES.ru.md",
-   "screens_tall": 5.8,
-   "screens_tall_open": 6.1,
+   "screens_tall": 5.9,
+   "screens_tall_open": 6.2,
    "folded_blocks": 1,
    "tables": 0,
    "pictures": 1,
@@ -180,24 +198,6 @@
   },
   {
    "page": "guide/series/ovsyannikova-banchenko-hypothesis.md",
-   "screens_tall": 1.0,
-   "screens_tall_open": 1.0,
-   "folded_blocks": 0,
-   "tables": 0,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/series/ovsyannikova-banchenko-hypothesis.ru.md",
-   "screens_tall": 1.1,
-   "screens_tall_open": 1.1,
-   "folded_blocks": 0,
-   "tables": 0,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/series/production-telephony-systems.md",
    "screens_tall": 1.2,
    "screens_tall_open": 1.2,
    "folded_blocks": 0,
@@ -206,9 +206,27 @@
    "issues": []
   },
   {
+   "page": "guide/series/ovsyannikova-banchenko-hypothesis.ru.md",
+   "screens_tall": 1.4,
+   "screens_tall_open": 1.4,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/series/production-telephony-systems.md",
+   "screens_tall": 1.4,
+   "screens_tall_open": 1.4,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
    "page": "guide/series/production-telephony-systems.ru.md",
-   "screens_tall": 1.3,
-   "screens_tall_open": 1.3,
+   "screens_tall": 1.6,
+   "screens_tall_open": 1.6,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -216,8 +234,8 @@
   },
   {
    "page": "guide/shelves/ai-and-software.md",
-   "screens_tall": 3.1,
-   "screens_tall_open": 3.1,
+   "screens_tall": 3.3,
+   "screens_tall_open": 3.3,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -225,8 +243,8 @@
   },
   {
    "page": "guide/shelves/ai-and-software.ru.md",
-   "screens_tall": 3.6,
-   "screens_tall_open": 3.6,
+   "screens_tall": 3.9,
+   "screens_tall_open": 3.9,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -234,105 +252,6 @@
   },
   {
    "page": "guide/shelves/asrp-research.md",
-   "screens_tall": 2.5,
-   "screens_tall_open": 2.5,
-   "folded_blocks": 0,
-   "tables": 0,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/shelves/asrp-research.ru.md",
-   "screens_tall": 2.8,
-   "screens_tall_open": 2.8,
-   "folded_blocks": 0,
-   "tables": 0,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/shelves/dreaming-and-consciousness.md",
-   "screens_tall": 5.9,
-   "screens_tall_open": 5.9,
-   "folded_blocks": 0,
-   "tables": 0,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/shelves/dreaming-and-consciousness.ru.md",
-   "screens_tall": 6.7,
-   "screens_tall_open": 6.7,
-   "folded_blocks": 0,
-   "tables": 0,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/shelves/electronics-and-systems.md",
-   "screens_tall": 1.9,
-   "screens_tall_open": 1.9,
-   "folded_blocks": 0,
-   "tables": 0,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/shelves/electronics-and-systems.ru.md",
-   "screens_tall": 2.2,
-   "screens_tall_open": 2.2,
-   "folded_blocks": 0,
-   "tables": 0,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/shelves/magic-and-artifacts.md",
-   "screens_tall": 9.4,
-   "screens_tall_open": 9.4,
-   "folded_blocks": 0,
-   "tables": 0,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/shelves/magic-and-artifacts.ru.md",
-   "screens_tall": 10.7,
-   "screens_tall_open": 10.7,
-   "folded_blocks": 0,
-   "tables": 0,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/shelves/memoir-and-reflections.md",
-   "screens_tall": 8.3,
-   "screens_tall_open": 8.3,
-   "folded_blocks": 0,
-   "tables": 0,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/shelves/memoir-and-reflections.ru.md",
-   "screens_tall": 9.6,
-   "screens_tall_open": 9.6,
-   "folded_blocks": 0,
-   "tables": 0,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/shelves/reference-and-misc.md",
-   "screens_tall": 2.6,
-   "screens_tall_open": 2.6,
-   "folded_blocks": 0,
-   "tables": 0,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/shelves/reference-and-misc.ru.md",
    "screens_tall": 2.9,
    "screens_tall_open": 2.9,
    "folded_blocks": 0,
@@ -341,7 +260,43 @@
    "issues": []
   },
   {
-   "page": "guide/shelves/telephony.md",
+   "page": "guide/shelves/asrp-research.ru.md",
+   "screens_tall": 3.2,
+   "screens_tall_open": 3.2,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/shelves/dreaming-and-consciousness.md",
+   "screens_tall": 6.1,
+   "screens_tall_open": 6.1,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/shelves/dreaming-and-consciousness.ru.md",
+   "screens_tall": 7.0,
+   "screens_tall_open": 7.0,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/shelves/electronics-and-systems.md",
+   "screens_tall": 2.1,
+   "screens_tall_open": 2.1,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/shelves/electronics-and-systems.ru.md",
    "screens_tall": 2.5,
    "screens_tall_open": 2.5,
    "folded_blocks": 0,
@@ -350,9 +305,72 @@
    "issues": []
   },
   {
+   "page": "guide/shelves/magic-and-artifacts.md",
+   "screens_tall": 9.7,
+   "screens_tall_open": 9.7,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/shelves/magic-and-artifacts.ru.md",
+   "screens_tall": 11.1,
+   "screens_tall_open": 11.1,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/shelves/memoir-and-reflections.md",
+   "screens_tall": 8.5,
+   "screens_tall_open": 8.5,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/shelves/memoir-and-reflections.ru.md",
+   "screens_tall": 9.9,
+   "screens_tall_open": 9.9,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/shelves/reference-and-misc.md",
+   "screens_tall": 2.8,
+   "screens_tall_open": 2.8,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/shelves/reference-and-misc.ru.md",
+   "screens_tall": 3.2,
+   "screens_tall_open": 3.2,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/shelves/telephony.md",
+   "screens_tall": 2.7,
+   "screens_tall_open": 2.7,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
    "page": "guide/shelves/telephony.ru.md",
-   "screens_tall": 3.0,
-   "screens_tall_open": 3.0,
+   "screens_tall": 3.2,
+   "screens_tall_open": 3.2,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -360,8 +378,8 @@
   },
   {
    "page": "guide/texts/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.ru.md",
-   "screens_tall": 1.9,
-   "screens_tall_open": 1.9,
+   "screens_tall": 2.6,
+   "screens_tall_open": 2.6,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -369,8 +387,8 @@
   },
   {
    "page": "guide/texts/anatomy-of-a-phone-call.ru.md",
-   "screens_tall": 2.1,
-   "screens_tall_open": 2.1,
+   "screens_tall": 2.3,
+   "screens_tall_open": 2.3,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -378,8 +396,8 @@
   },
   {
    "page": "guide/texts/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
+   "screens_tall": 2.3,
+   "screens_tall_open": 2.3,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -387,8 +405,8 @@
   },
   {
    "page": "guide/texts/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids.ru.md",
-   "screens_tall": 2.3,
-   "screens_tall_open": 2.3,
+   "screens_tall": 2.6,
+   "screens_tall_open": 2.6,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -396,8 +414,8 @@
   },
   {
    "page": "guide/texts/bits-and-bytes-demystified-understanding-how-digital-information-forms.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
+   "screens_tall": 2.0,
+   "screens_tall_open": 2.0,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -405,8 +423,8 @@
   },
   {
    "page": "guide/texts/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
+   "screens_tall": 2.0,
+   "screens_tall_open": 2.0,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -414,8 +432,8 @@
   },
   {
    "page": "guide/texts/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
+   "screens_tall": 2.0,
+   "screens_tall_open": 2.0,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -423,114 +441,6 @@
   },
   {
    "page": "guide/texts/communication-protocols-the-language-of-electronic-devices.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm.ru.md",
-   "screens_tall": 2.0,
-   "screens_tall_open": 2.0,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif.ru.md",
-   "screens_tall": 2.3,
-   "screens_tall_open": 2.3,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/docling-in-working-with-texts-languages-and-knowledge.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/does-magic-exist.ru.md",
-   "screens_tall": 1.5,
-   "screens_tall_open": 1.5,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/electronics-and-microelectronics.ru.md",
-   "screens_tall": 1.5,
-   "screens_tall_open": 1.5,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir.ru.md",
-   "screens_tall": 2.0,
-   "screens_tall_open": 2.0,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/for-the-chosen-ones-or-does-magic-really-exist-part-one.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/for-the-chosen-ones-or-does-magic-really-exist-part-two.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/google-adk-and-startup-technical-guide-ai-agents.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/hard-in-learning-easy-in-space.ru.md",
-   "screens_tall": 1.5,
-   "screens_tall_open": 1.5,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight.ru.md",
-   "screens_tall": 2.0,
-   "screens_tall_open": 2.0,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-five.ru.md",
    "screens_tall": 1.9,
    "screens_tall_open": 1.9,
    "folded_blocks": 0,
@@ -539,16 +449,70 @@
    "issues": []
   },
   {
-   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-four.ru.md",
-   "screens_tall": 2.0,
-   "screens_tall_open": 2.0,
+   "page": "guide/texts/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm.ru.md",
+   "screens_tall": 2.9,
+   "screens_tall_open": 2.9,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
-   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine.ru.md",
+   "page": "guide/texts/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif.ru.md",
+   "screens_tall": 3.3,
+   "screens_tall_open": 3.3,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/docling-in-working-with-texts-languages-and-knowledge.ru.md",
+   "screens_tall": 2.5,
+   "screens_tall_open": 2.5,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/does-magic-exist.ru.md",
+   "screens_tall": 1.8,
+   "screens_tall_open": 1.8,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/electronics-and-microelectronics.ru.md",
+   "screens_tall": 1.7,
+   "screens_tall_open": 1.7,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir.ru.md",
+   "screens_tall": 2.7,
+   "screens_tall_open": 2.7,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/for-the-chosen-ones-or-does-magic-really-exist-part-one.ru.md",
+   "screens_tall": 1.9,
+   "screens_tall_open": 1.9,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/for-the-chosen-ones-or-does-magic-really-exist-part-two.ru.md",
    "screens_tall": 2.1,
    "screens_tall_open": 2.1,
    "folded_blocks": 0,
@@ -557,25 +521,7 @@
    "issues": []
   },
   {
-   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-one.ru.md",
-   "screens_tall": 1.9,
-   "screens_tall_open": 1.9,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven.ru.md",
-   "screens_tall": 1.9,
-   "screens_tall_open": 1.9,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-six.ru.md",
+   "page": "guide/texts/google-adk-and-startup-technical-guide-ai-agents.ru.md",
    "screens_tall": 2.0,
    "screens_tall_open": 2.0,
    "folded_blocks": 0,
@@ -584,88 +530,7 @@
    "issues": []
   },
   {
-   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii.ru.md",
-   "screens_tall": 1.9,
-   "screens_tall_open": 1.9,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten.ru.md",
-   "screens_tall": 1.9,
-   "screens_tall_open": 1.9,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-three.ru.md",
-   "screens_tall": 2.0,
-   "screens_tall_open": 2.0,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-two.ru.md",
-   "screens_tall": 1.9,
-   "screens_tall_open": 1.9,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/how-to-become-a-successful-person-or-what-am-i-doing-wrong.ru.md",
-   "screens_tall": 1.6,
-   "screens_tall_open": 1.6,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples.ru.md",
-   "screens_tall": 1.9,
-   "screens_tall_open": 1.9,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/how-to-run-llms-locally-with-lm-studio-complete-guide-2026.ru.md",
-   "screens_tall": 1.6,
-   "screens_tall_open": 1.6,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026.ru.md",
+   "page": "guide/texts/hard-in-learning-easy-in-space.ru.md",
    "screens_tall": 1.7,
    "screens_tall_open": 1.7,
    "folded_blocks": 0,
@@ -674,79 +539,34 @@
    "issues": []
   },
   {
-   "page": "guide/texts/know-your-caste.ru.md",
-   "screens_tall": 1.5,
-   "screens_tall_open": 1.5,
+   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight.ru.md",
+   "screens_tall": 2.2,
+   "screens_tall_open": 2.2,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
-   "page": "guide/texts/liberate-yourself.ru.md",
-   "screens_tall": 1.4,
-   "screens_tall_open": 1.4,
+   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-five.ru.md",
+   "screens_tall": 2.1,
+   "screens_tall_open": 2.1,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
-   "page": "guide/texts/magical-technologies-part-one.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
+   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-four.ru.md",
+   "screens_tall": 2.1,
+   "screens_tall_open": 2.1,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
-   "page": "guide/texts/market-of-magical-forms-objects-and-technologies.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes.ru.md",
-   "screens_tall": 1.6,
-   "screens_tall_open": 1.6,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk.ru.md",
-   "screens_tall": 1.7,
-   "screens_tall_open": 1.7,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/philosophy-and-the-secret-meaning-donation.ru.md",
-   "screens_tall": 1.5,
-   "screens_tall_open": 1.5,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam.ru.md",
-   "screens_tall": 1.9,
-   "screens_tall_open": 1.9,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future.ru.md",
+   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine.ru.md",
    "screens_tall": 2.3,
    "screens_tall_open": 2.3,
    "folded_blocks": 0,
@@ -755,25 +575,7 @@
    "issues": []
   },
   {
-   "page": "guide/texts/psychokinesis-psionics-are-myths-and-charlatan-fabrications.ru.md",
-   "screens_tall": 1.7,
-   "screens_tall_open": 1.7,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/rs-latch-explained-how-the-simplest-memory-element-works.ru.md",
-   "screens_tall": 1.6,
-   "screens_tall_open": 1.6,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/secret-spell-known-to-all-ussr-citizens-from-tv-screens.ru.md",
+   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-one.ru.md",
    "screens_tall": 2.0,
    "screens_tall_open": 2.0,
    "folded_blocks": 0,
@@ -782,16 +584,61 @@
    "issues": []
   },
   {
-   "page": "guide/texts/the-path-to-the-spirit-or-the-warrior-s-way.ru.md",
-   "screens_tall": 1.5,
-   "screens_tall_open": 1.5,
+   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven.ru.md",
+   "screens_tall": 2.1,
+   "screens_tall_open": 2.1,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
-   "page": "guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.ru.md",
+   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-six.ru.md",
+   "screens_tall": 2.2,
+   "screens_tall_open": 2.2,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii.ru.md",
+   "screens_tall": 2.1,
+   "screens_tall_open": 2.1,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten.ru.md",
+   "screens_tall": 2.1,
+   "screens_tall_open": 2.1,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-three.ru.md",
+   "screens_tall": 2.1,
+   "screens_tall_open": 2.1,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/how-i-found-my-way-home-or-events-that-change-us-forever-part-two.ru.md",
+   "screens_tall": 2.1,
+   "screens_tall_open": 2.1,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/how-to-become-a-successful-person-or-what-am-i-doing-wrong.ru.md",
    "screens_tall": 1.9,
    "screens_tall_open": 1.9,
    "folded_blocks": 0,
@@ -800,7 +647,61 @@
    "issues": []
   },
   {
-   "page": "guide/texts/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2.ru.md",
+   "page": "guide/texts/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice.ru.md",
+   "screens_tall": 2.2,
+   "screens_tall_open": 2.2,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples.ru.md",
+   "screens_tall": 2.1,
+   "screens_tall_open": 2.1,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/how-to-run-llms-locally-with-lm-studio-complete-guide-2026.ru.md",
+   "screens_tall": 2.1,
+   "screens_tall_open": 2.1,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus.ru.md",
+   "screens_tall": 2.7,
+   "screens_tall_open": 2.7,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026.ru.md",
+   "screens_tall": 2.2,
+   "screens_tall_open": 2.2,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/know-your-caste.ru.md",
+   "screens_tall": 1.8,
+   "screens_tall_open": 1.8,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/liberate-yourself.ru.md",
    "screens_tall": 1.9,
    "screens_tall_open": 1.9,
    "folded_blocks": 0,
@@ -809,7 +710,88 @@
    "issues": []
   },
   {
-   "page": "guide/texts/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p.ru.md",
+   "page": "guide/texts/magical-technologies-part-one.ru.md",
+   "screens_tall": 2.0,
+   "screens_tall_open": 2.0,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/market-of-magical-forms-objects-and-technologies.ru.md",
+   "screens_tall": 2.7,
+   "screens_tall_open": 2.7,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes.ru.md",
+   "screens_tall": 1.8,
+   "screens_tall_open": 1.8,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk.ru.md",
+   "screens_tall": 1.9,
+   "screens_tall_open": 1.9,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/philosophy-and-the-secret-meaning-donation.ru.md",
+   "screens_tall": 1.9,
+   "screens_tall_open": 1.9,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam.ru.md",
+   "screens_tall": 2.1,
+   "screens_tall_open": 2.1,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future.ru.md",
+   "screens_tall": 2.9,
+   "screens_tall_open": 2.9,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/psychokinesis-psionics-are-myths-and-charlatan-fabrications.ru.md",
+   "screens_tall": 2.1,
+   "screens_tall_open": 2.1,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/rs-latch-explained-how-the-simplest-memory-element-works.ru.md",
+   "screens_tall": 1.8,
+   "screens_tall_open": 1.8,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/secret-spell-known-to-all-ussr-citizens-from-tv-screens.ru.md",
    "screens_tall": 2.4,
    "screens_tall_open": 2.4,
    "folded_blocks": 0,
@@ -818,25 +800,16 @@
    "issues": []
   },
   {
-   "page": "guide/texts/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
+   "page": "guide/texts/the-path-to-the-spirit-or-the-warrior-s-way.ru.md",
+   "screens_tall": 2.1,
+   "screens_tall_open": 2.1,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
-   "page": "guide/texts/the-society-of-magi-a-fragment-of-the-artifacts-course.ru.md",
-   "screens_tall": 1.6,
-   "screens_tall_open": 1.6,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/the-voice-ai-agent-that-doesnt-own-the-call.ru.md",
+   "page": "guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.ru.md",
    "screens_tall": 2.3,
    "screens_tall_open": 2.3,
    "folded_blocks": 0,
@@ -845,61 +818,25 @@
    "issues": []
   },
   {
-   "page": "guide/texts/time-as-medicine-prospective-asrp-research-in-biomedicine.ru.md",
-   "screens_tall": 2.1,
-   "screens_tall_open": 2.1,
+   "page": "guide/texts/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2.ru.md",
+   "screens_tall": 2.3,
+   "screens_tall_open": 2.3,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
-   "page": "guide/texts/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m.ru.md",
-   "screens_tall": 2.1,
-   "screens_tall_open": 2.1,
+   "page": "guide/texts/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p.ru.md",
+   "screens_tall": 2.8,
+   "screens_tall_open": 2.8,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
-   "page": "guide/texts/totem-or-magical-animal-of-power.ru.md",
-   "screens_tall": 1.6,
-   "screens_tall_open": 1.6,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.ru.md",
-   "screens_tall": 1.6,
-   "screens_tall_open": 1.6,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/understanding-the-i-c-bus-principles-wiring-and-communication-basics.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue.ru.md",
-   "screens_tall": 1.9,
-   "screens_tall_open": 1.9,
-   "folded_blocks": 0,
-   "tables": 1,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "guide/texts/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi.ru.md",
+   "page": "guide/texts/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped.ru.md",
    "screens_tall": 2.0,
    "screens_tall_open": 2.0,
    "folded_blocks": 0,
@@ -908,9 +845,90 @@
    "issues": []
   },
   {
-   "page": "guide/texts/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic.ru.md",
+   "page": "guide/texts/the-society-of-magi-a-fragment-of-the-artifacts-course.ru.md",
    "screens_tall": 1.8,
    "screens_tall_open": 1.8,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/the-voice-ai-agent-that-doesnt-own-the-call.ru.md",
+   "screens_tall": 2.5,
+   "screens_tall_open": 2.5,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/time-as-medicine-prospective-asrp-research-in-biomedicine.ru.md",
+   "screens_tall": 3.1,
+   "screens_tall_open": 3.1,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m.ru.md",
+   "screens_tall": 2.8,
+   "screens_tall_open": 2.8,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/totem-or-magical-animal-of-power.ru.md",
+   "screens_tall": 1.8,
+   "screens_tall_open": 1.8,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.ru.md",
+   "screens_tall": 1.7,
+   "screens_tall_open": 1.7,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/understanding-the-i-c-bus-principles-wiring-and-communication-basics.ru.md",
+   "screens_tall": 2.2,
+   "screens_tall_open": 2.2,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue.ru.md",
+   "screens_tall": 2.3,
+   "screens_tall_open": 2.3,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi.ru.md",
+   "screens_tall": 2.5,
+   "screens_tall_open": 2.5,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/texts/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic.ru.md",
+   "screens_tall": 2.9,
+   "screens_tall_open": 2.9,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -918,8 +936,8 @@
   },
   {
    "page": "guide/texts/what-is-cocoon-the-art-of-dreaming-first-gate.ru.md",
-   "screens_tall": 1.9,
-   "screens_tall_open": 1.9,
+   "screens_tall": 2.4,
+   "screens_tall_open": 2.4,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -927,8 +945,8 @@
   },
   {
    "page": "guide/texts/when-everything-fell-into-place.ru.md",
-   "screens_tall": 1.5,
-   "screens_tall_open": 1.5,
+   "screens_tall": 1.7,
+   "screens_tall_open": 1.7,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -936,8 +954,8 @@
   },
   {
    "page": "guide/texts/why-am-i-so-complicated.ru.md",
-   "screens_tall": 1.5,
-   "screens_tall_open": 1.5,
+   "screens_tall": 1.7,
+   "screens_tall_open": 1.7,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -945,8 +963,8 @@
   },
   {
    "page": "guide/texts/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation.ru.md",
-   "screens_tall": 2.3,
-   "screens_tall_open": 2.3,
+   "screens_tall": 2.5,
+   "screens_tall_open": 2.5,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -954,8 +972,8 @@
   },
   {
    "page": "guide/texts/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird.ru.md",
-   "screens_tall": 1.8,
-   "screens_tall_open": 1.8,
+   "screens_tall": 2.0,
+   "screens_tall_open": 2.0,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -963,8 +981,8 @@
   },
   {
    "page": "guide/texts/you-have-the-right.ru.md",
-   "screens_tall": 1.4,
-   "screens_tall_open": 1.4,
+   "screens_tall": 2.1,
+   "screens_tall_open": 2.1,
    "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
@@ -972,8 +990,8 @@
   },
   {
    "page": "knowledge/views/README.md",
-   "screens_tall": 2.3,
-   "screens_tall_open": 2.3,
+   "screens_tall": 2.4,
+   "screens_tall_open": 2.4,
    "folded_blocks": 0,
    "tables": 2,
    "pictures": 0,
@@ -990,8 +1008,8 @@
   },
   {
    "page": "knowledge/views/changes.md",
-   "screens_tall": 1.1,
-   "screens_tall_open": 1.1,
+   "screens_tall": 1.2,
+   "screens_tall_open": 1.2,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -999,8 +1017,8 @@
   },
   {
    "page": "knowledge/views/changes.ru.md",
-   "screens_tall": 1.1,
-   "screens_tall_open": 1.1,
+   "screens_tall": 1.2,
+   "screens_tall_open": 1.2,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
@@ -1143,8 +1161,8 @@
   },
   {
    "page": "knowledge/views/weak-supports.ru.md",
-   "screens_tall": 2.6,
-   "screens_tall_open": 2.6,
+   "screens_tall": 2.7,
+   "screens_tall_open": 2.7,
    "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,

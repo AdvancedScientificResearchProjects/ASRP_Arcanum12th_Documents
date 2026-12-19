@@ -8,6 +8,8 @@ The series "How I found my way home", personal stories and essays on one's own p
 
 18 texts: 15 in Russian and English, 3 Russian only, 0 English only. The knowledge corner keeps 146 core findings for them (E0 69, E1 77; [what the levels mean](../../knowledge/views/README.md)).
 
+⚠ marks a text with a reading notice (health, archived offer, named organisations, editor's note, no data); the notices are on the Russian card and on [reading notices](../NOTICES.md).
+
 
 ## Series: How I found my way home · 11 texts
 
@@ -28,11 +30,11 @@ Reading order, language of each part and links: [How I found my way home](../ser
 ## Other texts on this shelf · 7
 
 - **[Why am I so complicated](../../documents/why-am-i-so-complicated/README.md)**<br>2020-09-18 · RU and EN · opinion
-- **[What Covid-19 taught me or how Magic and creating courses helped me survive at the height of the pandemic](../../documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/README.md)**<br>2020-10-09 · RU and EN · memoir
-- **[How to become a successful person or what am I doing wrong](../../documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/README.md)**<br>2020-11-03 · RU and EN · practice guide · pictures kept 17 of 17
-- **[Liberate Yourself](../../documents/liberate-yourself/README.md)**<br>2021-01-22 · RU and EN · explainer · pictures kept 3 of 3
+- **[What Covid-19 taught me or how Magic and creating courses helped me survive at the height of the pandemic](../../documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/README.md)**<br>2020-10-09 · RU and EN · memoir · ⚠ [health · personal observation · archived offer](../NOTICES.md#what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic)
+- **[How to become a successful person or what am I doing wrong](../../documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/README.md)**<br>2020-11-03 · RU and EN · teaching article · pictures kept 17 of 17 · ⚠ [archived offer](../NOTICES.md#how-to-become-a-successful-person-or-what-am-i-doing-wrong)
+- **[Liberate Yourself](../../documents/liberate-yourself/README.md)**<br>2021-01-22 · RU and EN · notice or service offer · pictures kept 3 of 3 · ⚠ [archived offer](../NOTICES.md#liberate-yourself)
 - **[When everything fell into place](../../documents/when-everything-fell-into-place/README.md)**<br>2021-05-04 · Russian only · memoir · pictures kept 20 of 20
-- **[The Path to the Spirit or the Warrior's Way](../../documents/the-path-to-the-spirit-or-the-warrior-s-way/README.md)**<br>2022-08-07 · RU and EN · opinion
+- **[The Path to the Spirit or the Warrior's Way](../../documents/the-path-to-the-spirit-or-the-warrior-s-way/README.md)**<br>2022-08-07 · RU and EN · opinion · ⚠ [health](../NOTICES.md#the-path-to-the-spirit-or-the-warrior-s-way)
 - **[Hard in learning, easy in space](../../documents/hard-in-learning-easy-in-space/README.md)**<br>2023-06-30 · Russian only · memoir
 
 ## What the corpus-level claims say about this shelf

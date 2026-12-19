@@ -56,12 +56,18 @@ topics:
       - understanding-the-i-c-bus-principles-wiring-and-communication-basics
 
   - id: asrp-research
-    short_en: ASRP research            # short name for the hero banner
-    short_ru: Исследования ASRP
-    title_en: ASRP research and biomedicine
-    title_ru: Исследования ASRP и биомедицина
-    scope_en: Essays and reviews in a research register on crystals, biological systems, neurointerfaces and time-based hypotheses.
-    scope_ru: Эссе и обзоры в научном регистре о кристаллах, биологических системах, нейроинтерфейсах и гипотезах о времени.
+    short_en: ASRP hypotheses            # short name for the hero banner
+    short_ru: Гипотезы ASRP
+    # renamed 2026-12-19 (claims-review S-2): the old name framed hypothesis essays as research results. The id and
+    # the page file names stay; the old heading anchors are kept as <a id> stubs on the shelf pages.
+    title_en: Hypotheses and reviews by ASRP authors (no data)
+    title_ru: Гипотезы и обзоры авторов ASRP (без данных)
+    fig_en: ASRP hypotheses and reviews (no data)    # shorter name for the figure legends
+    fig_ru: Гипотезы и обзоры ASRP (без данных)
+    former_title_en: [ASRP research and biomedicine]
+    former_title_ru: [Исследования ASRP и биомедицина]
+    scope_en: Hypothesis essays and literature reviews by ASRP authors on crystals, biological systems, neurointerfaces and time; none of them reports data, trials or clinical validation.
+    scope_ru: Эссе-гипотезы и обзоры литературы авторов ASRP о кристаллах, биологических системах, нейроинтерфейсах и времени; ни в одном нет данных, испытаний или клинической валидации.
     texts:
       - biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids
       - crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif
@@ -151,8 +157,8 @@ topics:
 # Shelf differs from the knowledge record's topic. Reason in plain words; the knowledge record is not changed.
 moved:
   biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids:
-    en: A review of neurointerfaces; the research shelf names neurointerfaces in its scope.
-    ru: Обзор нейроинтерфейсов; в описании полки исследований нейроинтерфейсы названы прямо.
+    en: A review of neurointerfaces by ASRP authors; the shelf of ASRP authors' hypotheses and reviews names neurointerfaces in its scope.
+    ru: Обзор нейроинтерфейсов авторов ASRP; в описании полки гипотез и обзоров авторов ASRP нейроинтерфейсы названы прямо.
   communication-protocols-the-language-of-electronic-devices:
     en: Electronic protocols; the electronics shelf names protocols in its scope.
     ru: Электронные протоколы; в описании полки электроники протоколы названы прямо.

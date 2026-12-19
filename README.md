@@ -8,7 +8,7 @@ English | [Русский](README.ru.md)
 
 <details><summary>Figure description</summary>
 
-Arcanum12th school, Documents Hub. The school's lectures, essays, memoirs and articles as plain Markdown, in the languages they were published in. 68 texts; 8 shelves; 46 in RU and EN; 2020–2026 years published. AI and software engineering: 9 texts, 7 in Russian and English; Telephony and voice AI: 4 texts, 4 in Russian and English; Electronics and operating systems: 7 texts, 1 in Russian and English; ASRP research and biomedicine: 5 texts, 4 in Russian and English; Dreaming and consciousness: 6 texts, 4 in Russian and English; Magic, artifacts and esoteric systems: 17 texts, 10 in Russian and English; Memoir and reflections: 18 texts, 15 in Russian and English; Reference and other: 2 texts, 1 in Russian and English. One spine per text; height: words. Filled: Russian and English. Outline: one language.
+Arcanum12th school, Documents Hub. The school's lectures, essays, memoirs and articles as plain Markdown, in the languages they were published in. 68 texts; 8 shelves; 46 in RU and EN; 2020–2026 years published. AI and software engineering: 9 texts, 7 in Russian and English; Telephony and voice AI: 4 texts, 4 in Russian and English; Electronics and operating systems: 7 texts, 1 in Russian and English; Hypotheses and reviews by ASRP authors (no data): 5 texts, 4 in Russian and English; Dreaming and consciousness: 6 texts, 4 in Russian and English; Magic, artifacts and esoteric systems: 17 texts, 10 in Russian and English; Memoir and reflections: 18 texts, 15 in Russian and English; Reference and other: 2 texts, 1 in Russian and English. One spine per text; height: words. Filled: Russian and English. Outline: one language.
 
 </details>
 
@@ -21,6 +21,11 @@ here is a study, none is peer-reviewed, and **nothing here is medical advice**.
 **How to read it.** Pick a shelf or a series below; each text is kept in the language it was published in (Russian
 is the main one). The [knowledge corner](guide/KNOWLEDGE.md) records, claim by claim, whether a text really says it
 and how strong the claim is (levels `E0` to `E4`; no core finding here is above `E1`).
+
+**Reading notices.** Every text carries a genre label; 32 of the 68 texts also carry a ⚠ notice (health,
+archived offer, named organisations, personal observation, editor's corrections, or an ASRP hypothesis with no data).
+They stand at the top of each Russian card and on the [reading notices](guide/NOTICES.md) page; the authors' texts are
+not changed.
 
 <!-- asrp.memory:passport -->
 > **Passport:** `arcanum12th-documents` · status `active` · classification `PUBLIC` · machine-readable: [`metadata.yaml`](metadata.yaml)
@@ -90,7 +95,7 @@ One square per text in the year the school's site first published it (2020 to 20
 
 These are teachings, opinions, memoirs, course fragments and how-to guides, not studies. The knowledge corner in
 [`knowledge/`](knowledge/README.md) reads each text and keeps two separate answers: whether the record is right
-(`proven` means only that the text really says this) and how strong the claim is (levels `E0` to `E4`; a teaching
+(`proven` = the text really says this (checked against the text), not "true") and how strong the claim is (levels `E0` to `E4`; a teaching
 or an opinion stays `E0` however it is worded). Details: [guide/KNOWLEDGE.md](guide/KNOWLEDGE.md).
 
 <picture><source media="(max-width: 600px)" srcset="guide/figures/phone/evidence-mobile.en.svg"><img src="guide/figures/evidence.en.svg" alt="What the texts rest on: core findings by evidence level and shelf, and the claims about the whole corpus that are stated or open."></picture>

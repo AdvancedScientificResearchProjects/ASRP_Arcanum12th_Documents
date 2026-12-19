@@ -10,7 +10,7 @@ Counted from the files of [`knowledge/`](../knowledge/README.md) (the corner's o
 |---|---|
 | Document records (`knowledge/documents/`) | 68 |
 | Findings (`knowledge/findings/`) | 2,513: core 618, raw 1895 |
-| Record status | proven 919 · stated 1,399 · open 195 |
+| Record status | proven 919 · stated 1,399 · open 195 (`proven` = the text really says this (checked against the text), not "true") |
 | Basis | study-text 1,458 · own-text 1,040 · own-data 15 |
 | Sources (`knowledge/sources.yaml`) | 799: probable 330 · unresolved 257 · resolved 212 |
 | Claims about the whole corpus (`knowledge/claims.yaml`) | 48: stated 20 · open 28 |

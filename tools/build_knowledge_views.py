@@ -237,6 +237,12 @@ def v_claims(c: Corner, lang: str) -> list[str]:
     return out
 
 
+# The one wording of what `proven` means wherever a view shows the status (same as tools/showcase/build_pages.py
+# PROVEN_GLOSS). Only the label is glossed; the schema value `proven` is not renamed.
+PROVEN_GLOSS = ('`proven` = the text really says this (checked against the text), not "true"',
+                "`proven` = текст действительно это говорит (сверено с текстом), а не «истинно»")
+
+
 def v_weak(c: Corner, lang: str) -> list[str]:
     sup = collections.Counter()
     rows, rejected = [], []
@@ -254,7 +260,8 @@ def v_weak(c: Corner, lang: str) -> list[str]:
     out = []
     if lang == "en":
         out.append("A text record names the findings its thesis rests on (`rests_on`). Those supports, by record "
-                   "status and level: " + " · ".join(f"{k} {v}" for k, v in sup.most_common()) + ".\n")
+                   "status and level: " + " · ".join(f"{k} {v}" for k, v in sup.most_common()) +
+                   f" ({PROVEN_GLOSS[0]}).\n")
         out.append(f"- Theses resting on a rejected (`open`) or missing record: {len(rejected)}.")
         out.append(f"- Theses whose every support is `E0` (claimed only, no document shows data): {len(rows)} of "
                    f"{len(c.docs)}. For a teaching or an opinion this is expected; it means the thesis is the text's "
@@ -262,7 +269,8 @@ def v_weak(c: Corner, lang: str) -> list[str]:
         cols = ("supports", "all E0", "of them stated (retelling)")
     else:
         out.append("Запись о тексте называет находки, на которых держится его тезис (`rests_on`). Эти опоры по "
-                   "статусу записи и уровню: " + " · ".join(f"{k} {v}" for k, v in sup.most_common()) + ".\n")
+                   "статусу записи и уровню: " + " · ".join(f"{k} {v}" for k, v in sup.most_common()) +
+                   f" ({PROVEN_GLOSS[1]}).\n")
         out.append(f"- Тезисов, которые опираются на отклонённую (`open`) или отсутствующую запись: {len(rejected)}.")
         out.append(f"- Тезисов, у которых все опоры на уровне `E0` (только заявлено, данных нет ни в одном "
                    f"документе): {len(rows)} из {len(c.docs)}. Для учения или мнения это ожидаемо: тезис — "
@@ -395,7 +403,8 @@ def v_research(c: Corner, lang: str, cfg: dict) -> list[str]:
 
 
 def v_changes(feed: list[dict], lang: str) -> list[str]:
-    out = []
+    out = [("Each change reads `status/level/tier` before → after; " if lang == "en" else
+            "Каждое изменение читается как `статус/уровень/слой` до → после; ") + PROVEN_GLOSS[i(lang)] + ".\n"]
     if not feed:
         out.append("No build has recorded a change yet." if lang == "en" else
                    "Пока ни одна сборка не записала изменений.")
@@ -491,7 +500,7 @@ def v_index(c: Corner, lang: str, cfg: dict) -> str:
                    "| E2 | Shown on our or the source's data; analysis reproducible. |\n"
                    "| E3 | Shown with pre-registration made before the data. |\n"
                    "| E4 | Independent replication, or documented external peer review. |\n\n"
-                   "Record status is about the record: `proven` = a second reader confirmed the text says this; "
+                   "Record status is about the record: " + PROVEN_GLOSS[0] + " (a second reader confirmed it); "
                    "`stated` = checked, but rests on a retelling; `open` = the verifier rejected the wording. "
                    "Definitions: `rules/knowledge-standard.md` in asrp.memory.\n")
         out.append(f"Visibility (ADR-0006 D13): `.asrp/knowledge-views.yaml` has `hub_public: "
@@ -504,7 +513,7 @@ def v_index(c: Corner, lang: str, cfg: dict) -> str:
                    "| E2 | Показано на наших данных или данных источника; анализ воспроизводим. |\n"
                    "| E3 | Показано с предрегистрацией до получения данных. |\n"
                    "| E4 | Независимое повторение или задокументированное внешнее рецензирование. |\n\n"
-                   "Статус говорит о записи: `proven` — второй читатель подтвердил, что текст это говорит; "
+                   "Статус говорит о записи: " + PROVEN_GLOSS[1] + " (это подтвердил второй читатель); "
                    "`stated` — проверено, но опирается на пересказ; `open` — проверяющий отклонил формулировку. "
                    "Определения: `rules/knowledge-standard.md` в asrp.memory.\n")
         out.append(f"Видимость (ADR-0006 D13): в `.asrp/knowledge-views.yaml` стоит `hub_public: "

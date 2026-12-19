@@ -1,8 +1,12 @@
-<!-- Создано скриптом `tools/showcase/build_pages.py` из файлов этого репозитория. Не править руками: менять скрипт или его входные данные и запускать заново. Источник: metadata.yaml папки текста и запись уголка знаний. -->
+<!-- Создано скриптом `tools/showcase/build_pages.py` из файлов этого репозитория. Не править руками: менять скрипт или его входные данные и запускать заново. Источник: metadata.yaml папки текста, запись уголка знаний и guide/data/notices.yaml. -->
 
 # Связь кристаллических структур с биологическими системами: гипотеза Овсянниковой–Банченко. Часть I
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Исследования ASRP и биомедицина](../shelves/asrp-research.ru.md) · [English](../../documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/README.md) | Русский
+> **Эссе-гипотеза, 2026.** Предположение без данных; не проверялось, клинической валидации нет.
+>
+> ⚠ **Гипотеза ASRP, без данных.** Гипотеза или программа авторов ASRP. Данные, результаты пилотов и испытания не опубликованы; она не проверена, и ничто в тексте не является лечением.
+
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Гипотезы и обзоры авторов ASRP (без данных)](../shelves/asrp-research.ru.md) · [English](../../documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/README.md) | Русский
 >
 > **Запись уголка знаний:** [the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p.yaml](../../knowledge/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p.yaml) · [находок: 22](../../knowledge/findings/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p.yaml), основных: 7, ни одна не выше E0.
 >
@@ -13,8 +17,9 @@
 
 | Поле | Значение |
 |---|---|
-| Полка | [Исследования ASRP и биомедицина](../shelves/asrp-research.ru.md) |
-| Вид текста | эссе-гипотеза |
+| Полка | [Гипотезы и обзоры авторов ASRP (без данных)](../shelves/asrp-research.ru.md) |
+| Жанр | Эссе-гипотеза |
+| Пометки | авторы ASRP · без данных |
 | Тип в выгрузке сайта | `article` |
 | Опубликован | 2026-01-11 |
 | Языки | русский и английский |
