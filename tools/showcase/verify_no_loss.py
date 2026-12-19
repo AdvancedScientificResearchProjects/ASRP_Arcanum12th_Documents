@@ -138,7 +138,6 @@ def main():
     ns = [ln.split("\t") for ln in git("diff", "--name-status", "-M", base, ref).splitlines()]
     mod = sorted(x[1] for x in ns if x[0] == "M")
     other = [x for x in ns if x[0] not in ("M", "A") and not (x[0].startswith("R") and wren.get(x[1]) == x[2])]
-    ns = [x for x in ns if not x[0].startswith("R")] + [["A", x[2]] for x in ns if x[0].startswith("R") and wren.get(x[1]) == x[2]]
     check("H3 only README.md (and waived fixes) modified, nothing deleted or renamed", set(mod) <= allowed_mod and not other,
           f"modified={mod} other={other[:3]}")
     added = sorted(x[1] for x in ns if x[0] == "A")
