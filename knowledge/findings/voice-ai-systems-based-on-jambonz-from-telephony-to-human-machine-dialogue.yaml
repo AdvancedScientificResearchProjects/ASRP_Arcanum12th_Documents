@@ -63,7 +63,7 @@ findings:
   evidence:
   - source: self
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:3
-    quote: I graduated **from the Odesa National Academy of Telecommunications named after A. S. Popov**
+    quote: I graduated **from the Odesa National Academy of Telecommunications named after A. S. Popov**
     relation: supports
   independence:
     independent_sources: 0
@@ -100,7 +100,7 @@ findings:
   evidence:
   - source: self
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:3
-    quote: the same principles underlie **Voice AI systems**
+    quote: the same principles underlie **Voice AI systems**
     relation: supports
   independence:
     independent_sources: 0
@@ -148,7 +148,7 @@ findings:
   evidence:
   - source: self
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:9
-    quote: I am the Chief Technical Officer (**CTO**) and co-founder **of the transatlantic holding Advanced Scientific Research
+    quote: I am the Chief Technical Officer (**CTO**) and co-founder **of the transatlantic holding Advanced Scientific Research
       Projects**
     relation: supports
   - source: self
@@ -191,8 +191,8 @@ findings:
   evidence:
   - source: self
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:11
-    quote: Today we are approaching the era **neurointerfaces (BCI)**, where communication can occur directly — **from mind
-      to mind**.
+    quote: Today we are approaching the era **neurointerfaces (BCI)**, where communication can occur directly — **from mind to
+      mind**.
     relation: supports
   independence:
     independent_sources: 0
@@ -267,7 +267,7 @@ findings:
   evidence:
   - source: self
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:14
-    quote: it will still be based on **the transmission of meanings and routing of signals between minds**
+    quote: it will still be based on **the transmission of meanings and routing of signals between minds**
     relation: supports
   independence:
     independent_sources: 0
@@ -519,7 +519,7 @@ findings:
     relation: supports
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:91
-    quote: Jambonz is used to create  **Voice AI applications**
+    quote: Jambonz is used to create  **Voice AI applications**
     relation: supports
   independence:
     independent_sources: 0
@@ -603,11 +603,11 @@ findings:
   evidence:
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:94
-    quote: Interaction between Jambonz and the application occurs via **webhooks or WebSocket connections**.
+    quote: Interaction between Jambonz and the application occurs via **webhooks or WebSocket connections**.
     relation: supports
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:94
-    quote: the application responds **with JSON instructions.**
+    quote: the application responds **with JSON instructions.**
     relation: supports
   independence:
     independent_sources: 0
@@ -658,8 +658,8 @@ findings:
   evidence:
   - source: self
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:96
-    quote: In laboratories, we recorded signals using **millivoltmeters**, analyzed distorted waveforms, and drew switching
-      diagrams on large sheets.
+    quote: In laboratories, we recorded signals using **millivoltmeters**, analyzed distorted waveforms, and drew switching diagrams
+      on large sheets.
     relation: supports
   - source: self
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:96
@@ -739,7 +739,7 @@ findings:
   evidence:
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:106
-    quote: declarative commands called *verbs*
+    quote: declarative commands called *verbs*
     relation: supports
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:110
@@ -793,27 +793,27 @@ findings:
   evidence:
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:120
-    quote: '`answer`, `hangup`, `redirect`, `pause`'
+    quote: '`answer`, `hangup`, `redirect`, `pause`'
     relation: supports
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:126
-    quote: '`say`, `play`, `gather`, `listen`, `transcribe`, `synthesizer`'
+    quote: '`say`, `play`, `gather`, `listen`, `transcribe`, `synthesizer`'
     relation: supports
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:132
-    quote: '`LLM`, `Dialogflow`, `Rasa`'
+    quote: '`LLM`, `Dialogflow`, `Rasa`'
     relation: supports
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:138
-    quote: '`dial`, `conference`, `enqueue`, `dequeue`, `leave`'
+    quote: '`dial`, `conference`, `enqueue`, `dequeue`, `leave`'
     relation: supports
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:144
-    quote: '`sip-decline`, `sip-refer`, `sip-request`'
+    quote: '`sip-decline`, `sip-refer`, `sip-request`'
     relation: supports
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:150
-    quote: '`tag`, `config`, `alert`'
+    quote: '`tag`, `config`, `alert`'
     relation: supports
   independence:
     independent_sources: 0
@@ -888,7 +888,7 @@ findings:
   evidence:
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:162
-    quote: 'sending **webhook** with call information: number, time, session identifier (`call_sid`) and call direction'
+    quote: 'sending **webhook** with call information: number, time, session identifier (`call_sid`) and call direction'
     relation: supports
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:168
@@ -930,7 +930,7 @@ findings:
   evidence:
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:174
-    quote: '`say` — synthesizes speech via TTS;'
+    quote: '`say` — synthesizes speech via TTS;'
     relation: supports
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:175
@@ -972,7 +972,7 @@ findings:
   evidence:
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:179
-    quote: Jambonz sends the recognized text to your backend via  `actionHook`
+    quote: Jambonz sends the recognized text to your backend via  `actionHook`
     relation: supports
   - source: llm-providers
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:179
@@ -1069,15 +1069,15 @@ findings:
   evidence:
   - source: rfc-3261
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:206
-    quote: '**SIP / RTP** — transmit signal and audio;'
+    quote: '**SIP / RTP** — transmit signal and audio;'
     relation: supports
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:207
-    quote: '**HTTP / WebSocket** — provide communication between Jambonz and the application;'
+    quote: '**HTTP / WebSocket** — provide communication between Jambonz and the application;'
     relation: supports
   - source: llm-providers
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:209
-    quote: '**LLM API** — is responsible for the semantic part of the dialogue.'
+    quote: '**LLM API** — is responsible for the semantic part of the dialogue.'
     relation: supports
   independence:
     independent_sources: 0
@@ -1246,7 +1246,7 @@ findings:
   evidence:
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:174
-    quote: '`say` — synthesizes speech via TTS;'
+    quote: '`say` — synthesizes speech via TTS;'
     relation: supports
   independence:
     independent_sources: 1
@@ -1288,7 +1288,7 @@ findings:
   evidence:
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:179
-    quote: Jambonz sends the recognized text to your backend via  `actionHook`
+    quote: Jambonz sends the recognized text to your backend via  `actionHook`
     relation: supports
   independence:
     independent_sources: 1
@@ -1372,7 +1372,7 @@ findings:
   evidence:
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:207
-    quote: '**HTTP / WebSocket** — provide communication between Jambonz and the application;'
+    quote: '**HTTP / WebSocket** — provide communication between Jambonz and the application;'
     relation: supports
   independence:
     independent_sources: 1
@@ -1498,7 +1498,7 @@ findings:
   evidence:
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:94
-    quote: Interaction between Jambonz and the application occurs via **webhooks or WebSocket connections**.
+    quote: Interaction between Jambonz and the application occurs via **webhooks or WebSocket connections**.
     relation: supports
   independence:
     independent_sources: 1
@@ -1539,7 +1539,7 @@ findings:
   evidence:
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:106
-    quote: declarative commands called *verbs*
+    quote: declarative commands called *verbs*
     relation: supports
   independence:
     independent_sources: 1
@@ -1580,7 +1580,7 @@ findings:
   evidence:
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:120
-    quote: '`answer`, `hangup`, `redirect`, `pause`'
+    quote: '`answer`, `hangup`, `redirect`, `pause`'
     relation: supports
   independence:
     independent_sources: 1
@@ -1669,7 +1669,7 @@ findings:
   evidence:
   - source: jambonz-platform
     locator: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:162
-    quote: 'sending **webhook** with call information: number, time, session identifier (`call_sid`) and call direction'
+    quote: 'sending **webhook** with call information: number, time, session identifier (`call_sid`) and call direction'
     relation: supports
   independence:
     independent_sources: 1

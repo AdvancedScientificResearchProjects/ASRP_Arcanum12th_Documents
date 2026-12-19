@@ -288,10 +288,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
 - id: f-market-scarab-energy-castaneda
-  claim_en: 'The article ties the reverence for the scarab to its energetic structure and quotes Castaneda (Don Juan): those
-    who can see can see the light of the scarab''s emanations expand to grandiose sizes, disappearing into infinity.'
-  claim_ru: 'Статья связывает почитание скарабея с его энергетической структурой и цитирует Кастанеду (Дон Хуан): те, кто
-    умеет видеть, видят, как свет эманаций скарабея разрастается до грандиозных размеров и уходит в бесконечность.'
+  claim_en: 'The school teaches that the reverence for the scarab comes from its energetic structure, and quotes Castaneda (Don
+    Juan): those who can see can see the light of the scarab''s emanations expand to grandiose sizes, disappearing into infinity.'
+  claim_ru: 'Школа учит, что почитание скарабея связано с его энергетической структурой, и цитирует Кастанеду (Дон Хуан): те,
+    кто умеет видеть, видят, как свет эманаций скарабея разрастается до грандиозных размеров и уходит в бесконечность.'
   type: teaching
   polarity: positive
   scope_en: The article retells or names a source; the source was not opened.
@@ -661,10 +661,11 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
 - id: f-market-unregulated-service-market-unverifiable
-  claim_en: 'Core, self-limiting: a large number of witches, fortune tellers and wizards worldwide offer services on an unregulated
-    market, and the article says the quality and adequacy of these services is either impossible or very difficult to verify.'
-  claim_ru: 'Основное, самоограничивающее: огромное число ведьм, гадалок и магов по миру предлагает услуги на нерегулируемом
-    рынке, и статья говорит, что качество и адекватность этих услуг невозможно или очень трудно проверить.'
+  claim_en: The article says, limiting its own claim, that a large number of witches, fortune tellers and wizards worldwide
+    offer services on an unregulated market, and the article says the quality and adequacy of these services is either impossible
+    or very difficult to verify.
+  claim_ru: Статья говорит, ограничивая собственное утверждение, что огромное число ведьм, гадалок и магов по миру предлагает
+    услуги на нерегулируемом рынке, и статья говорит, что качество и адекватность этих услуг невозможно или очень трудно проверить.
   type: opinion
   polarity: negative
   scope_en: Stated in the article's own voice; no data shown.
@@ -1657,12 +1658,13 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
 - id: f-market-tarot-as-glyphs-of-systemic-channels
-  claim_en: 'Captions teach that Tarot is a system of cryptographic visual glyphs for tuning consciousness and brain to systemic
-    channels of Gaia, and map cards to channels and forms: card 15 (15th channel) to forms such as Boost Immunity and Complete
-    Regeneration; card 13 to Death Scythe and Killvirus; card 17 (17th channel) to Energize and Full Regeneration; card 20
-    (20th channel) to the Lure, whose image is read as the hum in the head heard when the two brain hemispheres fully synchronise.'
-  claim_ru: 'Подписи учат, что Таро — система шифрованных зрительных глифов для настройки сознания и мозга на системные каналы
-    Геи, и сопоставляют карты каналам и формам: карта 15 (15-й канал) — формам вроде Усиления иммунитета и Полной регенерации;
+  claim_en: 'The school teaches, in captions, that Tarot is a system of cryptographic visual glyphs for tuning consciousness
+    and brain to systemic channels of Gaia, and map cards to channels and forms: card 15 (15th channel) to forms such as Boost
+    Immunity and Complete Regeneration; card 13 to Death Scythe and Killvirus; card 17 (17th channel) to Energize and Full Regeneration;
+    card 20 (20th channel) to the Lure, whose image is read as the hum in the head heard when the two brain hemispheres fully
+    synchronise.'
+  claim_ru: 'Школа учит, в подписях, что Таро — система шифрованных зрительных глифов для настройки сознания и мозга на системные
+    каналы Геи, и сопоставляют карты каналам и формам: карта 15 (15-й канал) — формам вроде Усиления иммунитета и Полной регенерации;
     карта 13 — Косе Смерти и Убийце вирусов; карта 17 (17-й канал) — Заряду энергии и Полной регенерации; карта 20 (20-й канал)
     — Приманке, образ которой читается как гул в голове при полной синхронизации полушарий мозга.'
   type: teaching
@@ -1720,7 +1722,7 @@ findings:
       instrument in the Angel''s hands (the card) describes the hum in the head, not the image of the ''Lure'' form (the text
       there says ''Bait''). Card 15 caption mentions two forms, card 17 caption two forms; the claim''s mapping is not stated
       as one teaching.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
@@ -2047,7 +2049,7 @@ findings:
     notes: '''Third-level'' is inferred: the sentences on Complete Regeneration (line 246) and Complete Invulnerability do
       not say they are third-level goods; only the preceding paragraph (line 238) assigns supercomplex forms to the third
       level.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
@@ -2102,14 +2104,14 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
 - id: f-market-places-as-market-nodes
-  claim_en: 'Captions read places as nodes of the market and of other worlds: Mount Shasta as a gateway to the world of left
-    shift and the Lemurian civilization; Black Rock Desert as an area for creating an Artifact in a protected energy exchange
-    zone, second-level territory of the market; Death Valley''s active nodes as transitions between parallel worlds; Mount
-    Kailas as the active base of an earlier advanced civilization, third level of the market.'
-  claim_ru: 'Подписи читают места как узлы рынка и других миров: гора Шаста — врата в мир левого сдвига, мир лемурийской цивилизации;
-    пустыня Блэк-Рок — место создания Артефакта в защищённой зоне энергообмена, территория второго уровня рынка; активные
-    узлы Долины Смерти — переходы между параллельными мирами; гора Кайлас — действующая база прежней высокоразвитой цивилизации,
-    третий уровень рынка.'
+  claim_en: 'The school teaches, in captions, that places are nodes of the market and of other worlds: Mount Shasta as a gateway
+    to the world of left shift and the Lemurian civilization; Black Rock Desert as an area for creating an Artifact in a protected
+    energy exchange zone, second-level territory of the market; Death Valley''s active nodes as transitions between parallel
+    worlds; Mount Kailas as the active base of an earlier advanced civilization, third level of the market.'
+  claim_ru: 'Школа учит, в подписях, что места — узлы рынка и других миров: гора Шаста — врата в мир левого сдвига, мир лемурийской
+    цивилизации; пустыня Блэк-Рок — место создания Артефакта в защищённой зоне энергообмена, территория второго уровня рынка;
+    активные узлы Долины Смерти — переходы между параллельными мирами; гора Кайлас — действующая база прежней высокоразвитой
+    цивилизации, третий уровень рынка.'
   type: teaching
   polarity: positive
   scope_en: Stated in the article's own voice; no data shown.

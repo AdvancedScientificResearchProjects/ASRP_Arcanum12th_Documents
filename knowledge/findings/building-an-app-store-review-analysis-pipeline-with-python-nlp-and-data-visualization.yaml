@@ -168,7 +168,7 @@ findings:
   evidence:
   - source: self
     locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:9
-    quote: They function as **social signals** — snapshots of consumer sentiment and behavior that can echo broader trends
+    quote: They function as **social signals** — snapshots of consumer sentiment and behavior that can echo broader trends
     relation: supports
   independence:
     independent_sources: 0
@@ -413,7 +413,7 @@ findings:
     relation: supports
   - source: self
     locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:65
-    quote: Thresholds were simple — above 0.2 positive, below –0.2 negative, else neutral.
+    quote: Thresholds were simple — above 0.2 positive, below –0.2 negative, else neutral.
     relation: supports
   independence:
     independent_sources: 0
@@ -639,7 +639,7 @@ findings:
     relation: supports
   - source: apple-rss-lookup
     locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:55
-    quote: No API keys or paid access are needed — this is an official public endpoint.
+    quote: No API keys or paid access are needed — this is an official public endpoint.
     relation: supports
   independence:
     independent_sources: 1
@@ -922,7 +922,7 @@ findings:
   evidence:
   - source: app-x-reviews
     locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:93
-    quote: '**Functionality issues** (crashes, lag — 59% of negatives).'
+    quote: '**Functionality issues** (crashes, lag — 59% of negatives).'
     relation: supports
   - source: app-x-reviews
     locator: documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:95

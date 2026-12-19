@@ -783,11 +783,11 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-qnx-tracelogger-combination
-  claim_en: 'The article teaches: combine IntelSEAPI with QNX tracelogger, which collects kernel events (threads, interrupts,
+  claim_en: 'The article recommends: combine IntelSEAPI with QNX tracelogger, which collects kernel events (threads, interrupts,
     task switches) into a .kev trace file, so developers see the autopilot software and the OS together.'
-  claim_ru: 'Статья учит: сочетать IntelSEAPI с QNX tracelogger, который собирает события ядра (потоки, прерывания, переключения
+  claim_ru: 'Статья рекомендует: сочетать IntelSEAPI с QNX tracelogger, который собирает события ядра (потоки, прерывания, переключения
     задач) в файл трассы .kev, чтобы видеть программу автопилота и ОС вместе.'
-  type: teaching
+  type: method
   polarity: positive
   scope_en: Tracelogger facts come from QNX docs; the joint use with IntelSEAPI is the author's proposal, not demonstrated.
   scope_ru: Факты о tracelogger — из документации QNX; совместное использование с IntelSEAPI — предложение автора, не продемонстрировано.
@@ -843,16 +843,16 @@ findings:
       qnx-ide-docs — supported, see f-chk-qnx-ide-docs-3. | Source check 2026-12-11 (run-arcanum12th-documents-1101): qnx-ide-docs
       — not-in-text-read, see f-chk-qnx-ide-docs-4. | Source check 2026-12-11 (run-arcanum12th-documents-1101): qnx-ide-docs
       — not-in-text-read, see f-chk-qnx-ide-docs-5.'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-qnx-chrome-trace-format
-  claim_en: 'The article teaches: IntelSEAPI traces can be saved in Chrome Trace (JSON) format and opened in chrome://tracing,
+  claim_en: 'The article explains: IntelSEAPI traces can be saved in Chrome Trace (JSON) format and opened in chrome://tracing,
     or analysed offline in the viewer shipped with IntelSEAPI.'
-  claim_ru: 'Статья учит: трассы IntelSEAPI можно сохранять в формате Chrome Trace (JSON) и открывать в chrome://tracing или
-    анализировать офлайн во встроенном просмотрщике IntelSEAPI.'
-  type: teaching
+  claim_ru: 'Статья объясняет: трассы IntelSEAPI можно сохранять в формате Chrome Trace (JSON) и открывать в chrome://tracing
+    или анализировать офлайн во встроенном просмотрщике IntelSEAPI.'
+  type: method
   polarity: positive
   scope_en: Stated in the article's own voice.
   scope_ru: Сказано от лица статьи.
@@ -893,7 +893,7 @@ findings:
     notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21). | Source check 2026-12-11 (run-arcanum12th-documents-1101):
       intel-seapi-github — partly, see f-chk-intel-seapi-github-5. | Source check 2026-12-11 (run-arcanum12th-documents-1101):
       qnx-profiling-literature-implicit — not-checkable.'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
@@ -991,12 +991,12 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-qnx-early-instrumentation
-  claim_en: 'The article teaches: enable IntelSEAPI instrumentation early in autopilot module development to find bottlenecks
+  claim_en: 'The article recommends: enable IntelSEAPI instrumentation early in autopilot module development to find bottlenecks
     before integration, and for CPU/GPU workloads synchronise the CPU profile with GPU telemetry from NVIDIA tools such as Nsight.'
-  claim_ru: 'Статья учит: включать инструментирование IntelSEAPI на ранних этапах разработки модулей автопилота, чтобы найти
-    узкие места до интеграции, а для CPU/GPU-нагрузок синхронизировать профиль CPU с телеметрией GPU из инструментов NVIDIA,
+  claim_ru: 'Статья рекомендует: включать инструментирование IntelSEAPI на ранних этапах разработки модулей автопилота, чтобы
+    найти узкие места до интеграции, а для CPU/GPU-нагрузок синхронизировать профиль CPU с телеметрией GPU из инструментов NVIDIA,
     например Nsight.'
-  type: teaching
+  type: method
   polarity: positive
   scope_en: Recommendation without a demonstration or case.
   scope_ru: Рекомендация без демонстрации или примера.
@@ -1044,7 +1044,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): nvidia-nsight-named — partly, see f-chk-nvidia-nsight-named-1.'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
@@ -1073,7 +1073,7 @@ findings:
     relation: supports
   - source: self
     locator: documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/content.en.md:73
-    quote: QNX and NVIDIA partners should consider the possibility joint support and development of open profiling tools
+    quote: QNX and NVIDIA partners should consider the possibility joint support and development of open profiling tools
     relation: supports
   independence:
     independent_sources: 0

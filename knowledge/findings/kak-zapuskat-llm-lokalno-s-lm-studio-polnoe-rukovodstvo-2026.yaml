@@ -834,11 +834,11 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-lms-install-method
-  claim_en: 'The article teaches: install by downloading the app from lmstudio.ai, install the lms CLI with a shell installer
+  claim_en: 'The article recommends: install by downloading the app from lmstudio.ai, install the lms CLI with a shell installer
     on macOS/Linux, and fetch a model with `lms get qwen3-coder` or through the GUI.'
-  claim_ru: 'Статья учит: скачать приложение с lmstudio.ai, поставить CLI lms установочным скриптом на macOS/Linux и загрузить
-    модель командой `lms get qwen3-coder` или через GUI.'
-  type: teaching
+  claim_ru: 'Статья рекомендует: скачать приложение с lmstudio.ai, поставить CLI lms установочным скриптом на macOS/Linux и
+    загрузить модель командой `lms get qwen3-coder` или через GUI.'
+  type: method
   polarity: positive
   scope_en: Commands as printed; not executed or checked against the current CLI.
   scope_ru: Команды как напечатаны; не запускались и не сверялись с текущим CLI.
@@ -884,14 +884,14 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-lms-cli-commands
   claim_en: 'The author lists the CLI commands he uses most: lms chat, lms get, lms list, lms serve, lms status.'
   claim_ru: 'Автор перечисляет команды CLI, которыми пользуется чаще всего: lms chat, lms get, lms list, lms serve, lms status.'
-  type: teaching
+  type: method
   polarity: positive
   scope_en: Commands as printed; not executed.
   scope_ru: Команды как напечатаны; не запускались.
@@ -941,16 +941,16 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-lms-openai-compatible-api
-  claim_en: 'The article teaches: LM Studio can be used through the OpenAI Python client by pointing base_url to localhost port
-    1234 with a dummy API key that is not validated locally, and with streaming chat completions.'
-  claim_ru: 'Статья учит: LM Studio можно использовать через Python-клиент OpenAI, указав base_url на localhost:1234 и произвольный
-    API-ключ, который локально не проверяется, со streaming-режимом.'
-  type: teaching
+  claim_en: 'The article explains: LM Studio can be used through the OpenAI Python client by pointing base_url to localhost
+    port 1234 with a dummy API key that is not validated locally, and with streaming chat completions.'
+  claim_ru: 'Статья объясняет: LM Studio можно использовать через Python-клиент OpenAI, указав base_url на localhost:1234 и
+    произвольный API-ключ, который локально не проверяется, со streaming-режимом.'
+  type: method
   polarity: positive
   scope_en: Code as printed; not run.
   scope_ru: Код как напечатан; не запускался.
@@ -1002,16 +1002,16 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-lms-ts-sdk
-  claim_en: 'The article teaches: a TypeScript example loads a model through @lmstudio/sdk over a WebSocket on port 1234 and
+  claim_en: 'The article explains: a TypeScript example loads a model through @lmstudio/sdk over a WebSocket on port 1234 and
     calls complete with a prompt and maxTokens.'
-  claim_ru: 'Статья учит: пример на TypeScript загружает модель через @lmstudio/sdk по WebSocket на порту 1234 и вызывает complete
-    с prompt и maxTokens.'
-  type: teaching
+  claim_ru: 'Статья объясняет: пример на TypeScript загружает модель через @lmstudio/sdk по WebSocket на порту 1234 и вызывает
+    complete с prompt и maxTokens.'
+  type: method
   polarity: positive
   scope_en: Code as printed; the API shown may not match the SDK; not run.
   scope_ru: Код как напечатан; API может не совпадать с SDK; не запускался.
@@ -1053,7 +1053,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
@@ -1556,9 +1556,9 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-lms-recommend-offload
-  claim_en: 'The article teaches: always enable GPU offloading when a compatible NVIDIA GPU is present.'
-  claim_ru: 'Статья учит: всегда включать GPU offloading при наличии совместимой видеокарты NVIDIA.'
-  type: teaching
+  claim_en: 'The article recommends: always enable GPU offloading when a compatible NVIDIA GPU is present.'
+  claim_ru: 'Статья рекомендует: всегда включать GPU offloading при наличии совместимой видеокарты NVIDIA.'
+  type: method
   polarity: positive
   scope_en: Stated in the article's own voice.
   scope_ru: Сказано от лица статьи.
@@ -1595,7 +1595,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305

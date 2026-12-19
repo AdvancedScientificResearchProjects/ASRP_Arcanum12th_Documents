@@ -24,8 +24,8 @@ and what that rests on.
 | Topic (as recorded) | ai-and-software 21, memoir-and-reflections 17, magic-and-artifacts 15, dreaming-and-consciousness 5, electronics-and-systems 5, asrp-research 4, reference-and-misc 1 |
 | Author as printed (`author_en`) | Banchenko 24, Kapustin 8, not printed 36 |
 | Findings | 2513 (core 618); basis of core: study-text 309, own-text 306, own-data 3 |
-| Core types | observation 136, teaching 102, opinion 68, definition 68, hypothesis 63, personal-account 49, method 40, causal 24, mechanism 18, other 50 |
-| Core evidence level | E0 381, E1 237 (no core finding above E1) |
+| Core types | observation 135, teaching 134, opinion 60, definition 57, personal-account 51, hypothesis 49, method 42, causal 24, mechanism 18, other 48 |
+| Core evidence level | E0 383, E1 235 (no core finding above E1) |
 | Sources | 799 — resolved 212, probable 330, unresolved 257 |
 
 **Two corpora in one.** Dates (`published_at` in `metadata.yaml`, CMS timestamps) split the hub in two:
@@ -41,9 +41,9 @@ and what that rests on.
 
 The 2020-2021 layer is the Magic school (course fragments, caste essays, memoirs); the 2025-2026 and undated layer is
 technical writing plus four research-register essays. Core findings by topic (documents / core / own-text / E0 /
-teaching+opinion+hypothesis): magic-and-artifacts 15 / 147 / 82 / 118 / 84 · memoir-and-reflections 17 / 138 / 59 / 65 / 38 ·
-ai-and-software 21 / 186 / 94 / 94 / 53 · dreaming-and-consciousness 5 / 49 / 23 / 30 / 17 · electronics-and-systems
-5 / 47 / 20 / 24 / 10 · asrp-research 4 / 39 / 23 / 38 / 23 · reference-and-misc 1 / 12 / 5 / 12 / 8.
+teaching+opinion+hypothesis): magic-and-artifacts 15 / 147 / 82 / 119 / 96 · memoir-and-reflections 17 / 138 / 59 / 65 / 37 ·
+ai-and-software 21 / 186 / 94 / 94 / 46 · dreaming-and-consciousness 5 / 49 / 23 / 31 / 22 · electronics-and-systems
+5 / 47 / 20 / 24 / 10 · asrp-research 4 / 39 / 23 / 38 / 23 · reference-and-misc 1 / 12 / 5 / 12 / 9.
 
 ## 2. Themes and claims
 ## 2. Темы и утверждения
@@ -217,8 +217,8 @@ Ideas asserted often with no source at all, or with a source that does not carry
 Open (corpus-wide absence not carried by the findings; narrower wording in the verification notes):
 `c-tarot-precise-without-accuracy`, `c-artifacts-necessary-not-measured`, `c-evidence-offered-is-own-media`,
 `c-personal-accounts-without-witness`. In numbers: 16 sources have attribution none and
-97 implicit; 257 of 799 sources are unresolved; 306 of 618 core findings are own-text; 381 of 618 core findings are E0.
-Of the 102 core teachings, every one is E0 by rule (a teaching makes no empirical claim).
+97 implicit; 257 of 799 sources are unresolved; 306 of 618 core findings are own-text; 383 of 618 core findings are E0.
+Of the 134 core teachings, every one is E0 by rule (a teaching makes no empirical claim).
 
 ## 7. Not expressible
 ## 7. Не выражается в формате

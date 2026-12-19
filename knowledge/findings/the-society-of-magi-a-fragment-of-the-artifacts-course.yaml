@@ -97,18 +97,18 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0314
 - id: f-magi-society-tuning-channels-taking-arcana
-  claim_en: The work is done by tuning consciousness to specific 'Channels of the Genius of the Planet Earth' through settings
-    described by the corresponding Tarot arcana; this is called 'Taking the Arcana'.
-  claim_ru: Работа выполняется настройкой сознания на определённые «Каналы Гения планеты Земля» через настройки, описанные
-    соответствующими арканами Таро; это называется «взять аркан».
-  type: method
+  claim_en: The school teaches that the work is done by tuning consciousness to specific 'Channels of the Genius of the Planet
+    Earth' through settings described by the corresponding Tarot arcana; this is called 'Taking the Arcana'.
+  claim_ru: Школа учит, что работа выполняется настройкой сознания на определённые «Каналы Гения планеты Земля» через настройки,
+    описанные соответствующими арканами Таро; это называется «взять аркан».
+  type: teaching
   polarity: positive
   scope_en: The article names or leans on a source; the source was not opened.
   scope_ru: Статья называет источник или опирается на него; источник не открывался.
   tier: core
   basis: study-text
   record_status: stated
-  evidence_level: E1
+  evidence_level: E0
   design: n/a
   evidence:
   - source: banchenko-magic-teaching-implicit
@@ -144,15 +144,14 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-magic-teaching-implicit — not-checkable.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0314
 - id: f-magi-society-genius-describes-tree
-  claim_en: The text says the Genius of Planet Earth ('Gaia') describes the Tree of Life and its connection with magic, religions
-    and secret societies.
-  claim_ru: Текст говорит, что «Гений» планеты Земля («Гея») описывает Древо жизни и его связь с магией, религиями и тайными
-    обществами.
+  claim_en: The school teaches that the Genius of Planet Earth ('Gaia') describes the Tree of Life and its connection with magic,
+    religions and secret societies.
+  claim_ru: Школа учит, что «Гений» планеты Земля («Гея») описывает Древо жизни и его связь с магией, религиями и тайными обществами.
   type: teaching
   polarity: positive
   scope_en: The article names or leans on a source; the source was not opened.
@@ -439,10 +438,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0314
 - id: f-magi-society-lenin-mummy-illustration
-  claim_en: A caption asserts, as an illustration, that the mummified body of V.I. Lenin in the Mausoleum continues to work
-    with consciousness that remains attached to the body.
-  claim_ru: Подпись утверждает как иллюстрацию, что мумифицированное тело В. И. Ленина в Мавзолее продолжает работать сознанием,
-    оставшимся привязанным к телу.
+  claim_en: The school teaches, in a caption, that the mummified body of V.I. Lenin in the Mausoleum continues to work with
+    consciousness that remains attached to the body.
+  claim_ru: Школа учит, в подписи, что мумифицированное тело В. И. Ленина в Мавзолее продолжает работать сознанием, оставшимся
+    привязанным к телу.
   type: teaching
   polarity: positive
   scope_en: Illustration in the author's voice; no data; concerns a deceased public figure.
@@ -1109,7 +1108,7 @@ findings:
   claim_ru: 'Текст говорит, что случай ламы Итигелова хорошо известен и описан в научной литературе (тело найдено без признаков
     тления, таких тел найдено много), но такие находки опасны для самих Магов: нарушение целостности тела отправляет Мага
     в Лимб.'
-  type: teaching
+  type: observation
   polarity: positive
   scope_en: The article names or leans on a source; the source was not opened.
   scope_ru: Статья называет источник или опирается на него; источник не открывался.

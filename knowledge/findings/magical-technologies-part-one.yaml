@@ -506,7 +506,7 @@ findings:
     to the essence and not the special effects, and says it will turn the viewer's worldview upside down.
   claim_ru: Автор советует прочитать книгу или, после статьи, посмотреть фильм «Обитаемый остров», обращая внимание не на
     спецэффекты, а на суть, и говорит, что это перевернёт мировоззрение.
-  type: teaching
+  type: observation
   polarity: positive
   scope_en: The article retells or leans on the named source; the source was not opened.
   scope_ru: Статья пересказывает названный источник или опирается на него; источник не открывался.
@@ -536,7 +536,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0506
@@ -2115,10 +2115,10 @@ findings:
   assumptions_ru:
   - Неверие в тезис — симптом описываемого воздействия.
 - id: f-magtech-mind-control-idea-egypt
-  claim_en: 'The author says the idea of controlling the consciousness of the masses originates in Ancient Egypt: after the
-    death of a super-advanced civilization and the incarnation of its product within the planetary consciousness, the first
+  claim_en: 'The school teaches that the idea of controlling the consciousness of the masses originates in Ancient Egypt: after
+    the death of a super-advanced civilization and the incarnation of its product within the planetary consciousness, the first
     ancient Mages launched expeditions to find surviving technologies.'
-  claim_ru: 'Автор говорит, что идея управления сознанием масс берёт начало в Древнем Египте: после гибели сверхвысокоразвитой
+  claim_ru: 'Школа учит, что идея управления сознанием масс берёт начало в Древнем Египте: после гибели сверхвысокоразвитой
     цивилизации и воплощения её продукта внутри планетарного сознания первые древние маги начали экспедиции по поиску уцелевших
     технологий.'
   type: teaching
@@ -2163,9 +2163,9 @@ findings:
   assumptions_en: []
   assumptions_ru: []
 - id: f-magtech-reading-machine-helm-of-ra
-  claim_en: The author identifies one such technology as the 'Reading Machine of the Atlanteans', the so-called Helm of Ra,
+  claim_en: The school teaches that one such technology is the 'Reading Machine of the Atlanteans', the so-called Helm of Ra,
     called in Ancient Egypt the 'Crown of Upper Egypt'.
-  claim_ru: Автор называет одной из таких технологий «Читающую машину атлантов», или «шлем Ра», который в Древнем Египте именовался
+  claim_ru: Школа учит, что одна из таких технологий — «Читающая машина атлантов», или «шлем Ра», который в Древнем Египте именовался
     «короной Верхнего Египта».
   type: teaching
   polarity: positive
@@ -2307,10 +2307,9 @@ findings:
   assumptions_en: []
   assumptions_ru: []
 - id: f-magtech-helm-unscreening-purpose
-  claim_en: The author states that the Helm of Ra was originally used to un-shield the brain and give direct access to a person's
+  claim_en: The school teaches that the Helm of Ra was originally used to un-shield the brain and give direct access to a person's
     consciousness.
-  claim_ru: Автор утверждает, что шлем Ра изначально использовался для разэкранирования мозга и прямого доступа в сознание
-    человека.
+  claim_ru: Школа учит, что шлем Ра изначально использовался для разэкранирования мозга и прямого доступа в сознание человека.
   type: teaching
   polarity: positive
   scope_en: The article retells or leans on the named source; the source was not opened.
@@ -2438,8 +2437,8 @@ findings:
   assumptions_en: []
   assumptions_ru: []
 - id: f-magtech-helm-direct-recording-purpose
-  claim_en: The author says the Helm of Ra served for direct recording of knowledge into consciousness, its main purpose.
-  claim_ru: Автор говорит, что шлем Ра применялся для прямой записи знания в сознание, это было его основное назначение.
+  claim_en: The school teaches that the Helm of Ra served for direct recording of knowledge into consciousness, its main purpose.
+  claim_ru: Школа учит, что шлем Ра применялся для прямой записи знания в сознание, это было его основное назначение.
   type: teaching
   polarity: positive
   scope_en: The article retells or leans on the named source; the source was not opened.
@@ -2484,10 +2483,10 @@ findings:
   - Знание можно записать прямо в сознание.
   - Ориентация спина электрона может хранить данные объёма личности в металлических брусках.
 - id: f-magtech-spin-storage-bars
-  claim_en: The author says the information for direct recording was kept in grey metal bars of 15 x 10 x 2 cm, recorded by
-    changing the orientation of the electron spin on atomic orbits, and links a Tomsk Polytechnic page on electron spin.
-  claim_ru: Автор говорит, что информация для прямой записи хранилась в серых металлических брусках 15 × 10 × 2 см, запись
-    шла изменением ориентации спина электрона на орбитах атома, и даёт ссылку на страницу Томского политехнического университета
+  claim_en: The school teaches that the information for direct recording was kept in grey metal bars of 15 x 10 x 2 cm, recorded
+    by changing the orientation of the electron spin on atomic orbits, and links a Tomsk Polytechnic page on electron spin.
+  claim_ru: Школа учит, что информация для прямой записи хранилась в серых металлических брусках 15 × 10 × 2 см, запись шла
+    изменением ориентации спина электрона на орбитах атома, и даёт ссылку на страницу Томского политехнического университета
     о спине электрона.
   type: teaching
   polarity: positive
@@ -2537,12 +2536,12 @@ findings:
   assumptions_en: []
   assumptions_ru: []
 - id: f-magtech-ancient-density-and-transfer
-  claim_en: The author claims the ancient technology reached recording density comparable to the volume of a human mind and
-    consisted in directly loading into a blank consciousness the parameters of another person who had mastered a field, giving
-    a ready specialist almost instantly, up to loading new parameters of the current personality.
-  claim_ru: Автор утверждает, что древняя технология достигала плотности записи, сопоставимой с объёмом памяти человеческого
-    сознания, и сводилась к прямой загрузке в чистое сознание параметров другой личности, овладевшей областью знаний, что
-    давало готового специалиста почти мгновенно, вплоть до полной загрузки новых параметров текущей личности.
+  claim_en: The school teaches that the ancient technology reached recording density comparable to the volume of a human mind
+    and consisted in directly loading into a blank consciousness the parameters of another person who had mastered a field,
+    giving a ready specialist almost instantly, up to loading new parameters of the current personality.
+  claim_ru: Школа учит, что древняя технология достигала плотности записи, сопоставимой с объёмом памяти человеческого сознания,
+    и сводилась к прямой загрузке в чистое сознание параметров другой личности, овладевшей областью знаний, что давало готового
+    специалиста почти мгновенно, вплоть до полной загрузки новых параметров текущей личности.
   type: teaching
   polarity: positive
   scope_en: The article retells or leans on the named source; the source was not opened.
@@ -2731,12 +2730,12 @@ findings:
   assumptions_en: []
   assumptions_ru: []
 - id: f-magtech-helm-mass-control-danger
-  claim_en: The author says the Helm of Ra also let its wearer control the masses, having a mechanism to amplify outgoing
+  claim_en: The school teaches that the Helm of Ra also let its wearer control the masses, having a mechanism to amplify outgoing
     brain signals; it destroyed two rulers of Ancient Egypt because influence works both ways, and it required a trained consciousness
     that not all wearers had.
-  claim_ru: Автор говорит, что шлем Ра позволял и управлять сознанием масс, так как усиливал исходящие сигналы мозга; это
-    погубило двух властителей Древнего Египта, поскольку воздействие идёт в обе стороны, и требовалось тренированное сознание,
-    которым обладали не все носители.
+  claim_ru: Школа учит, что шлем Ра позволял и управлять сознанием масс, так как усиливал исходящие сигналы мозга; это погубило
+    двух властителей Древнего Египта, поскольку воздействие идёт в обе стороны, и требовалось тренированное сознание, которым
+    обладали не все носители.
   type: teaching
   polarity: positive
   scope_en: The article retells or leans on the named source; the source was not opened.

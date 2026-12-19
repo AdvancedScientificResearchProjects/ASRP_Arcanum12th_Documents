@@ -93,9 +93,9 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
 - id: f-chosen2-world-surrounded-by-magic
-  claim_en: 'Core claim: the world is surrounded on all sides by Magic, so doubt about its existence is surprising.'
-  claim_ru: 'Основное утверждение: мир окружён Магией со всех сторон, поэтому сомнения в её существовании удивительны.'
-  type: opinion
+  claim_en: The school teaches that the world is surrounded on all sides by Magic, so doubt about its existence is surprising.
+  claim_ru: Школа учит, что мир окружён Магией со всех сторон, поэтому сомнения в её существовании удивительны.
+  type: teaching
   polarity: positive
   scope_en: Stated in the article's own voice; no data shown.
   scope_ru: Сказано от лица статьи; данных нет.
@@ -139,17 +139,17 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
 - id: f-chosen2-electricity-analogy
-  claim_en: 'Core analogy: 99 percent of people, even those professionally connected with it, have no idea what electricity
-    is, yet no one doubts it exists; people see only its derivatives (light, lightning). The author says nobody has a real
-    understanding of the phenomenon. No data behind the figure.'
-  claim_ru: 'Основная аналогия: 99 процентов людей, даже профессионально связанных с электричеством, не знают, что это такое,
-    но никто не сомневается в его существовании; видны лишь его производные (свет, молния). Автор говорит, что реального понимания
-    нет ни у кого. Цифра ничем не подтверждена.'
+  claim_en: 'The author argues by analogy: 99 percent of people, even those professionally connected with it, have no idea what
+    electricity is, yet no one doubts it exists; people see only its derivatives (light, lightning). The author says nobody
+    has a real understanding of the phenomenon. No data behind the figure.'
+  claim_ru: 'Автор приводит аналогию: 99 процентов людей, даже профессионально связанных с электричеством, не знают, что это
+    такое, но никто не сомневается в его существовании; видны лишь его производные (свет, молния). Автор говорит, что реального
+    понимания нет ни у кого. Цифра ничем не подтверждена.'
   type: opinion
   polarity: positive
   scope_en: Stated in the article's own voice; no data shown.
@@ -240,12 +240,12 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
 - id: f-chosen2-magic-seen-only-through-derivatives
-  claim_en: 'Core claim: nobody has ever observed Magic directly, with rare exceptions; what is seen are its derivatives:
+  claim_en: 'The school teaches that nobody has ever observed Magic directly, with rare exceptions; what is seen are its derivatives:
     predictions, effects on situations, people, relations, weather and other biological objects, telepathy, clairvoyance and,
     rarely, telekinesis.'
-  claim_ru: 'Основное утверждение: напрямую Магию никто не наблюдал, за редким исключением; видны лишь производные: предсказания,
+  claim_ru: 'Школа учит, что напрямую Магию никто не наблюдал, за редким исключением; видны лишь производные: предсказания,
     воздействия на ситуации, людей, отношения, погоду и другие биологические объекты, телепатия, ясновидение, редко телекинез.'
-  type: opinion
+  type: teaching
   polarity: positive
   scope_en: Stated in the article's own voice; no data shown.
   scope_ru: Сказано от лица статьи; данных нет.
@@ -290,7 +290,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
@@ -445,10 +445,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
 - id: f-chosen2-radio-waves-analogy
-  claim_en: 'Core analogy: nobody doubts radio waves though no one has seen or touched them directly, so the objection "I
-    cannot touch Magic" is not valid.'
-  claim_ru: 'Основная аналогия: никто не сомневается в радиоволнах, хотя никто не видел и не трогал их напрямую, поэтому довод
-    «Магию нельзя потрогать» несостоятелен.'
+  claim_en: 'The author argues by analogy: nobody doubts radio waves though no one has seen or touched them directly, so the
+    objection "I cannot touch Magic" is not valid.'
+  claim_ru: 'Автор приводит аналогию: никто не сомневается в радиоволнах, хотя никто не видел и не трогал их напрямую, поэтому
+    довод «Магию нельзя потрогать» несостоятелен.'
   type: opinion
   polarity: positive
   scope_en: Stated in the article's own voice; no data shown.
@@ -550,13 +550,13 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
 - id: f-chosen2-magic-definition
-  claim_en: 'Core definition (the author''s own): Magic is a complex of natural sciences studying the abilities of individual
-    or collective consciousness, of biological, field and other forms of existence, to influence objective reality, including
-    other consciousnesses, and the mechanisms of their interaction, especially perception and awareness.'
-  claim_ru: 'Основное определение (авторское): Магия — комплекс естественных наук, изучающий возможности индивидуального или
-    коллективного сознания биологических, полевых и иных форм существования влиять на объективную реальность, включая другие
-    сознания, и механизмы их взаимодействия, особенно акты восприятия и осознания.'
-  type: definition
+  claim_en: The school teaches that Magic is a complex of natural sciences studying the abilities of individual or collective
+    consciousness, of biological, field and other forms of existence, to influence objective reality, including other consciousnesses,
+    and the mechanisms of their interaction, especially perception and awareness.
+  claim_ru: Школа учит, что Магия — комплекс естественных наук, изучающий возможности индивидуального или коллективного сознания
+    биологических, полевых и иных форм существования влиять на объективную реальность, включая другие сознания, и механизмы
+    их взаимодействия, особенно акты восприятия и осознания.
+  type: teaching
   polarity: positive
   scope_en: Stated in the article's own voice; no data shown.
   scope_ru: Сказано от лица статьи; данных нет.
@@ -600,7 +600,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
@@ -889,11 +889,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
 - id: f-chosen2-few-real-magi
-  claim_en: 'Core claim: people do not understand Magic and fear it because there are too few real Magi who know Magic as
-    a science and can create structured material and teach it as school teaches geometry, mathematics and physics.'
-  claim_ru: 'Основное утверждение: люди не понимают Магию и боятся её, потому что слишком мало настоящих Магов, знающих Магию
-    как науку и способных создать структурированный материал и преподавать его, как в школе преподают геометрию, математику
-    и физику.'
+  claim_en: The author holds that people do not understand Magic and fear it because there are too few real Magi who know Magic
+    as a science and can create structured material and teach it as school teaches geometry, mathematics and physics.
+  claim_ru: Автор считает, что люди не понимают Магию и боятся её, потому что слишком мало настоящих Магов, знающих Магию как
+    науку и способных создать структурированный материал и преподавать его, как в школе преподают геометрию, математику и физику.
   type: opinion
   polarity: positive
   scope_en: Stated in the article's own voice; no data shown.
@@ -942,12 +941,11 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
 - id: f-chosen2-magi-must-build-machines-and-artifacts
-  claim_en: 'Core claim: too few Magi who really have magical abilities can also build Magical Machines, create Artifacts
-    and Magical instruments, and without them nothing can be studied, as bacteria cannot be studied without a microscope.'
-  claim_ru: 'Основное утверждение: слишком мало Магов, которые действительно обладают магическими способностями и при этом
-    могут строить Магические Машины, создавать Артефакты и магические приборы; без них ничего не изучить, как бактерий без
-    микроскопа.'
-  type: opinion
+  claim_en: The school teaches that too few Magi who really have magical abilities can also build Magical Machines, create Artifacts
+    and Magical instruments, and without them nothing can be studied, as bacteria cannot be studied without a microscope.
+  claim_ru: Школа учит, что слишком мало Магов, которые действительно обладают магическими способностями и при этом могут строить
+    Магические Машины, создавать Артефакты и магические приборы; без них ничего не изучить, как бактерий без микроскопа.
+  type: teaching
   polarity: positive
   scope_en: Stated in the article's own voice; no data shown.
   scope_ru: Сказано от лица статьи; данных нет.
@@ -990,7 +988,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
@@ -1217,10 +1215,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
 - id: f-chosen2-monkey-world-same-as-middle-ages
-  claim_en: 'Core claim drawn from the story: the world is more a world of monkeys; despite impressive results in Magic the
-    attitude to it is the same as in the Middle Ages, and not seeing radiation or microbes does not mean they cannot kill
-    you.'
-  claim_ru: 'Основной вывод из истории: наш мир скорее мир обезьян; несмотря на внушительные результаты в Магии, отношение
+  claim_en: The author concludes from the story that the world is more a world of monkeys; despite impressive results in Magic
+    the attitude to it is the same as in the Middle Ages, and not seeing radiation or microbes does not mean they cannot kill
+    you.
+  claim_ru: 'Автор делает вывод из истории: наш мир скорее мир обезьян; несмотря на внушительные результаты в Магии, отношение
     к ней как в средние века, а то, что радиацию или микробов не видно, не значит, что они не могут убить.'
   type: opinion
   polarity: positive
@@ -1322,10 +1320,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
 - id: f-chosen2-castaneda-evolution-path
-  claim_en: 'The article closes with a quotation from Castaneda that it says reflects the evolutionary path of a person: fear,
-    then clarity, then power.'
-  claim_ru: 'Статья завершается цитатой из Кастанеды, которая, по её словам, отражает эволюционный путь человека: страх, затем
-    ясность, затем сила.'
+  claim_en: 'The article quotes Castaneda''s teaching, which it says reflects the evolutionary path of a person: fear, then
+    clarity, then power.'
+  claim_ru: 'Статья цитирует учение Кастанеды, которое, по её словам, отражает эволюционный путь человека: страх, затем ясность,
+    затем сила.'
   type: teaching
   polarity: positive
   scope_en: The article retells or names a source; the source was not opened.
@@ -1369,13 +1367,13 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
 - id: f-chosen2-castaneda-four-enemies
-  claim_en: 'Quoted teaching (Don Juan): a learner meets four natural enemies in turn: fear, clarity, power and old age. Fear
-    is beaten only by not running away; clarity by seeing it as an illusion and using it only to see and wait; power by understanding
-    that it never belongs to him and by self-control; old age cannot be beaten, only its victory delayed.'
-  claim_ru: 'Цитируемое учение (Дон Хуан): ученик по очереди встречает четырёх природных врагов: страх, ясность, силу и старость.
-    Страх побеждается лишь тем, что не убегаешь; ясность — пониманием, что она иллюзорна, и использованием её лишь чтобы видеть
-    и ждать; сила — пониманием, что она ему не принадлежит, и самообладанием; старость победить нельзя, можно лишь отсрочить
-    поражение.'
+  claim_en: 'The article quotes don Juan''s teaching: a learner meets four natural enemies in turn: fear, clarity, power and
+    old age. Fear is beaten only by not running away; clarity by seeing it as an illusion and using it only to see and wait;
+    power by understanding that it never belongs to him and by self-control; old age cannot be beaten, only its victory delayed.'
+  claim_ru: 'Статья цитирует учение дона Хуана: ученик по очереди встречает четырёх природных врагов: страх, ясность, силу и
+    старость. Страх побеждается лишь тем, что не убегаешь; ясность — пониманием, что она иллюзорна, и использованием её лишь
+    чтобы видеть и ждать; сила — пониманием, что она ему не принадлежит, и самообладанием; старость победить нельзя, можно лишь
+    отсрочить поражение.'
   type: teaching
   polarity: positive
   scope_en: The article retells or names a source; the source was not opened.

@@ -16,7 +16,7 @@ findings:
   evidence:
   - source: startup-guide
     locator: documents/google-adk-and-startup-technical-guide-ai-agents/content.en.md:3
-    quote: But this new guide is a different beast — **64 pages** covering the journey from idea to production.
+    quote: But this new guide is a different beast — **64 pages** covering the journey from idea to production.
     relation: supports
   independence:
     independent_sources: 1
@@ -155,7 +155,7 @@ findings:
   evidence:
   - source: startup-guide
     locator: documents/google-adk-and-startup-technical-guide-ai-agents/content.en.md:16
-    quote: AI agents represent the next step — we no longer give the model a question but a
+    quote: AI agents represent the next step — we no longer give the model a question but a
     relation: supports
   - source: startup-guide
     locator: documents/google-adk-and-startup-technical-guide-ai-agents/content.en.md:16
@@ -332,11 +332,11 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0304
 - id: f-adk-startup-one-llm-not-enough
-  claim_en: 'The article teaches: a serious agent cannot be built just by choosing a large language model: it needs scalable
-    infrastructure, data integration and a well-structured architecture.'
-  claim_ru: 'Статья учит: серьёзного агента нельзя построить, просто выбрав большую языковую модель: нужны масштабируемая инфраструктура,
-    интеграция данных и продуманная архитектура.'
-  type: teaching
+  claim_en: 'The article, retelling the startup guide, says: a serious agent cannot be built just by choosing a large language
+    model: it needs scalable infrastructure, data integration and a well-structured architecture.'
+  claim_ru: 'Статья, пересказывая руководство для стартапов, говорит: серьёзного агента нельзя построить, просто выбрав большую
+    языковую модель: нужны масштабируемая инфраструктура, интеграция данных и продуманная архитектура.'
+  type: opinion
   polarity: positive
   scope_en: Attributed to the guide ('Google makes it clear'); author agrees.
   scope_ru: Приписано руководству («Google makes it clear»); автор согласен.
@@ -376,7 +376,7 @@ findings:
     spot_checked: 'no'
     notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21). | Source check 2026-12-11 (run-arcanum12th-documents-1101):
       startup-guide — partly, see f-chk-startup-guide-4.'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0304
@@ -470,7 +470,7 @@ findings:
     becomes a competitive moat: competitors can copy prompts but not infrastructure or proprietary data.'
   claim_ru: 'Руководство в пересказе советует стартапу делать защищённый продукт, встроенный во внутренние системы: это становится
     конкурентным рвом — промпты копируются, а инфраструктура и собственные данные нет.'
-  type: teaching
+  type: opinion
   polarity: positive
   scope_en: Business advice; the sentence is the author's gloss on the guide.
   scope_ru: Бизнес-совет; фраза — пояснение автора к руководству.
@@ -902,7 +902,7 @@ findings:
   evidence:
   - source: startup-guide
     locator: documents/google-adk-and-startup-technical-guide-ai-agents/content.en.md:83
-    quote: Adopting a systematic evaluation framework is not just a best practice — it’s a competitive advantage.
+    quote: Adopting a systematic evaluation framework is not just a best practice — it’s a competitive advantage.
     relation: supports
   independence:
     independent_sources: 1
@@ -1038,7 +1038,7 @@ findings:
     and ethically aligned.'
   claim_ru: 'Цитата из руководства: разработчик агента несёт неотъемлемую ответственность за его безопасность, защищённость
     и этичность.'
-  type: teaching
+  type: opinion
   polarity: positive
   scope_en: Quoted normative statement.
   scope_ru: Цитируемое нормативное утверждение.
@@ -1077,7 +1077,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
-  external: caveat
+  external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0304
@@ -1463,7 +1463,7 @@ findings:
   evidence:
   - source: startup-guide
     locator: documents/google-adk-and-startup-technical-guide-ai-agents/content.en.md:3
-    quote: But this new guide is a different beast — **64 pages** covering the journey from idea to production.
+    quote: But this new guide is a different beast — **64 pages** covering the journey from idea to production.
     relation: supports
   independence:
     independent_sources: 1
@@ -1584,7 +1584,7 @@ findings:
   evidence:
   - source: startup-guide
     locator: documents/google-adk-and-startup-technical-guide-ai-agents/content.en.md:16
-    quote: AI agents represent the next step — we no longer give the model a question but a
+    quote: AI agents represent the next step — we no longer give the model a question but a
     relation: supports
   independence:
     independent_sources: 1
