@@ -1,6 +1,6 @@
 <!-- Создано скриптом `tools/showcase/build_pages.py` из файлов этого репозитория. Не править руками: менять скрипт или его входные данные и запускать заново. -->
 
-> [Хаб](../../README.ru.md) › [Полки](../SHELVES.ru.md) › Электроника и операционные системы · [English](electronics-and-systems.md) | Русский
+> [Хаб](../../README.ru.md) › [Путеводитель](../README.ru.md) › [Полки](../SHELVES.ru.md) › Электроника и операционные системы · [English](electronics-and-systems.md) | Русский
 
 # Электроника и операционные системы
 
@@ -11,13 +11,13 @@
 
 ## Тексты · 7
 
-- [Биты и байты: понимание формирования цифровой информации](../../guide/texts/bits-and-bytes-demystified-understanding-how-digital-information-forms.ru.md) — дата: 2025-08-10 · только рус · объяснение · изображения в хабе / в записях: 0 / 0
-- [Протоколы связи: язык электронных устройств](../../guide/texts/communication-protocols-the-language-of-electronic-devices.ru.md) — дата: 2025-08-10 · только рус · объяснение · изображения в хабе / в записях: 0 / 0
-- [RS-триггер: как работает простейший элемент памяти](../../guide/texts/rs-latch-explained-how-the-simplest-memory-element-works.ru.md) — дата: 2025-08-10 · только рус · объяснение · изображения в хабе / в записях: 0 / 0
-- [Понимание шины I²C: принципы, подключение и основы обмена данными](../../guide/texts/understanding-the-i-c-bus-principles-wiring-and-communication-basics.ru.md) — дата: 2025-08-10 · только рус · фрагмент курса · изображения в хабе / в записях: 0 / 0
-- [Профилирование систем автоматического пилотирования на QNX с помощью Intel SEAPI: QNX невероятное настоящее или блестящее будущее](../../guide/texts/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future.ru.md) — дата: 2025-09-24 · рус и англ · объяснение · изображения в хабе / в записях: 0 / 0
-- [TRON - Япония, 1980‑е: рождение ОС, опередившей своё время](../../guide/texts/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.ru.md) — дата: 2025-12-15 · только рус · объяснение · изображения в хабе / в записях: 0 / 0
-- [Электроника и Микроэлектроника](../../guide/texts/electronics-and-microelectronics.ru.md) — дата: — · только рус · справка · изображения в хабе / в записях: 0 / 0
+- **[Биты и байты: понимание формирования цифровой информации](../../guide/texts/bits-and-bytes-demystified-understanding-how-digital-information-forms.ru.md)**<br>2025-08-10 · только рус · объяснение
+- **[Протоколы связи: язык электронных устройств](../../guide/texts/communication-protocols-the-language-of-electronic-devices.ru.md)**<br>2025-08-10 · только рус · объяснение
+- **[RS-триггер: как работает простейший элемент памяти](../../guide/texts/rs-latch-explained-how-the-simplest-memory-element-works.ru.md)**<br>2025-08-10 · только рус · объяснение
+- **[Понимание шины I²C: принципы, подключение и основы обмена данными](../../guide/texts/understanding-the-i-c-bus-principles-wiring-and-communication-basics.ru.md)**<br>2025-08-10 · только рус · фрагмент курса
+- **[Профилирование систем автоматического пилотирования на QNX с помощью Intel SEAPI: QNX невероятное настоящее или блестящее будущее](../../guide/texts/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future.ru.md)**<br>2025-09-24 · рус и англ · объяснение
+- **[TRON - Япония, 1980‑е: рождение ОС, опередившей своё время](../../guide/texts/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.ru.md)**<br>2025-12-15 · только рус · объяснение
+- **[Электроника и Микроэлектроника](../../guide/texts/electronics-and-microelectronics.ru.md)**<br>— · только рус · справка
 
 ## Что говорят утверждения о корпусе про эту полку
 
