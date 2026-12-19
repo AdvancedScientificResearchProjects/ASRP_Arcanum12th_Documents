@@ -6,12 +6,13 @@
 
 Theses of texts that rest only on claimed-only (E0) findings or on a rejected record.
 
-A text record names the findings its thesis rests on (`rests_on`). Those supports, by record status and level: proven E0 262 · stated E1 206 · stated E0 132 · proven E1 40.
+A text record names the findings its thesis rests on (`rests_on`). Those supports, by record status and level: proven E0 261 · stated E1 203 · stated E0 136 · proven E1 40.
 
 - Theses resting on a rejected (`open`) or missing record: 0.
-- Theses whose every support is `E0` (claimed only, no document shows data): 15 of 68. For a teaching or an opinion this is expected; it means the thesis is the text's own word and nothing more. `stated` supports rest on a retelling, not on the text's own words.
+- Theses whose every support is `E0` (claimed only, no document shows data): 16 of 68. For a teaching or an opinion this is expected; it means the thesis is the text's own word and nothing more. `stated` supports rest on a retelling, not on the text's own words.
 
 - ["I See You" is an ancient greeting among one of the African peoples, namely the Zulus.](../../documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/README.md) — supports: 12 · all E0: yes · of them stated (retelling): 7
+- [The Society of 'Magi' — a fragment of the 'Artifacts' course](../../documents/the-society-of-magi-a-fragment-of-the-artifacts-course/README.md) — supports: 7 · all E0: yes · of them stated (retelling): 7
 - [RS Latch Explained: How the Simplest Memory Element Works](../../documents/rs-latch-explained-how-the-simplest-memory-element-works/README.md) — supports: 5 · all E0: yes · of them stated (retelling): 5
 - [The Path to the Spirit or the Warrior's Way](../../documents/the-path-to-the-spirit-or-the-warrior-s-way/README.md) — supports: 10 · all E0: yes · of them stated (retelling): 4
 - [The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis. Part II](../../documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/README.md) — supports: 10 · all E0: yes · of them stated (retelling): 4
@@ -27,6 +28,6 @@ A text record names the findings its thesis rests on (`rests_on`). Those support
 - [Market of Magical forms, objects, and technologies (Closed Market of Artifacts — fragment of the course "Artifacts")](../../documents/market-of-magical-forms-objects-and-technologies/README.md) — supports: 11 · all E0: yes · of them stated (retelling): 0
 - [The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis. Part I](../../documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/README.md) — supports: 7 · all E0: yes · of them stated (retelling): 0
 
-## Open claims about the corpus · 29
+## Open claims about the corpus · 28
 
 See [claims](claims.md).

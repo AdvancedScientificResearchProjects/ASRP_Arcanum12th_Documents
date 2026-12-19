@@ -6,4 +6,4 @@
 
 Findings not re-checked within a year of the corner's latest check.
 
-Reference date: the corner's latest check, 2026-12-11. Findings checked more than 365 days before it: 0. Findings with no check date: 0.
+Reference date: the corner's latest check, 2026-12-13. Findings checked more than 365 days before it: 0. Findings with no check date: 0.

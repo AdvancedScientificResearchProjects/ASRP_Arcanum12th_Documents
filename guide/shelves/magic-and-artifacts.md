@@ -6,7 +6,7 @@
 
 Texts on Magic, artifacts and amulets, Tarot, the castes, magical technologies and the totem.
 
-17 texts: 10 in Russian and English, 7 Russian only, 0 English only. The knowledge corner keeps 171 core findings for them (E0 143, E1 28; [what the levels mean](../../knowledge/views/README.md)).
+17 texts: 10 in Russian and English, 7 Russian only, 0 English only. The knowledge corner keeps 171 core findings for them (E0 144, E1 27; [what the levels mean](../../knowledge/views/README.md)).
 
 
 ## Series: Magical technologies · 2 texts
@@ -37,7 +37,7 @@ Texts on Magic, artifacts and amulets, Tarot, the castes, magical technologies a
 
 ## What the corpus-level claims say about this shelf
 
-30 of the hub's 51 claims about the whole corpus rest on texts of this shelf. `stated`: passed an independent check. `open`: failed it; a lead, not a finding. Full wording, members and the checker's notes: [`knowledge/claims.yaml`](../../knowledge/claims.yaml).
+30 of the hub's 48 claims about the whole corpus rest on texts of this shelf. `stated`: passed an independent check. `open`: failed it; a lead, not a finding. Full wording, members and the checker's notes: [`knowledge/claims.yaml`](../../knowledge/claims.yaml).
 
 - `stated` · `c-assembly-point-castaneda-plus-chakras`: The assembly point rests on Castaneda for the term (a luminous point on the cocoon seen by seers), while the chakra scale (Anahata, Ajna), the extrasensory channels and the link to castes are the author's own additions that the quoted Castaneda passages do not contain.
 - `stated` · `c-assembly-point-central`: Seven documents make the position of the assembly point the master variable of the teaching: it decides what a person perceives, which caste and abilities they have, and Magic is defined as its controlled movement by spells, artifacts and practice.
@@ -58,7 +58,7 @@ Texts on Magic, artifacts and amulets, Tarot, the castes, magical technologies a
 - `open` · `c-caste-doctrine-recurs`: Seven documents from 2020-2023 teach that people belong by birth to castes (three human castes plus a caste of Magi) that fix their field of activity, their values and their access to Magic; the doctrine is stated the same way in all of them and rests on no cited work.
 - `open` · `c-closed-citation-network`: The Magic texts cite each other more than any outside work: the Artifacts | Amulets fragment and the Power of Attraction fragment are each cited by 12 documents of the corpus, and the caste articles point to one another and to the paid caste service.
 - `open` · `c-closed-elite-markets`: Four documents describe advanced technologies (magical artifacts, contact with other planes, UAP technology) as held by initiated elites and traded on closed markets, up to trade with extraterrestrial civilisations; no market data or witness is given.
-- `open` · `c-daat-crystal-sold-before-study`: In 2020 texts the DAAT crystal is already a working artifact — grown in a 'Magic Machine', auctioned to students, and said by the author to have 'helped a lot' — while the ASRP DAAT crystal study still has no human data.
+- `open` · `c-daat-crystal-sold-before-study`: In 2020 texts the DAAT crystal is already a working artifact — grown in a 'Magic Machine', auctioned to students, and said by the author to have 'helped a lot'.
 - `open` · `c-evidence-offered-is-own-media`: Where a document offers evidence for a magical effect, it is the author's own media: a video of flame temperature changing, a video the reader is told to watch, a list of the author's tarot posts, and links to student reviews.
 - `open` · `c-irreproducibility-shield-persists`: The argument that failing to meet or reproduce a phenomenon is no evidence against it appears in the 2020 Magic essays and again in the 2026 research-register hypothesis of Ovsyannikova and Banchenko, so the change of register does not change this defence.
 - `open` · `c-magic-exist-repeats-chosen-two`: 'Does Magic Exist' (2023-02) repeats the argument of 'For the chosen ones, part two' (2020-12) almost point by point — electricity and radio waves seen only through derivatives, too few real Magi, fear in the lower castes, the Semmelweis story, Castaneda's four enemies — so the corpus restates one argument rather than developing it.

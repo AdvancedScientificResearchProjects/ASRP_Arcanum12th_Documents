@@ -46,6 +46,6 @@ One square per text in the year the school's site first published it (2020 to 20
 
 <details><summary>Figure description</summary>
 
-Evidence levels E0 to E4 of the 618 core findings, per shelf. Bars share one scale; empty levels are printed as 0. Below: the 51 claims about the whole corpus, stated or open.
+Evidence levels E0 to E4 of the 618 core findings, per shelf. Bars share one scale; empty levels are printed as 0. Below: the 48 claims about the whole corpus, stated or open.
 
 </details>

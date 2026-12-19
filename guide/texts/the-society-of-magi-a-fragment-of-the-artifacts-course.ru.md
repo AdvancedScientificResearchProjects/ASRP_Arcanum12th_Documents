@@ -4,7 +4,7 @@
 
 > [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Магия, артефакты и эзотерические системы](../shelves/magic-and-artifacts.ru.md) · [English](../../documents/the-society-of-magi-a-fragment-of-the-artifacts-course/README.md) | Русский
 >
-> **Запись уголка знаний:** [the-society-of-magi-a-fragment-of-the-artifacts-course.yaml](../../knowledge/documents/the-society-of-magi-a-fragment-of-the-artifacts-course.yaml) · [находок: 27](../../knowledge/findings/the-society-of-magi-a-fragment-of-the-artifacts-course.yaml), основных: 7, ни одна не выше E1.
+> **Запись уголка знаний:** [the-society-of-magi-a-fragment-of-the-artifacts-course.yaml](../../knowledge/documents/the-society-of-magi-a-fragment-of-the-artifacts-course.yaml) · [находок: 27](../../knowledge/findings/the-society-of-magi-a-fragment-of-the-artifacts-course.yaml), основных: 7, ни одна не выше E0.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Маг всё больше работает сознанием, настроенным на каналы Гения Земли, а не физическим телом, и в конце пути входит в самадхи — необратимую консервацию физического тела, ожидающую перехода в «Магонию»; это учение, данных нет.
 
 Социум “Магов” и “Социум” людей это социумы разных видов существ.

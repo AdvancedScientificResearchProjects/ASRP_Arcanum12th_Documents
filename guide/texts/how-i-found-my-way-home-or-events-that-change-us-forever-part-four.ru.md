@@ -4,7 +4,7 @@
 
 > [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Воспоминания и размышления](../shelves/memoir-and-reflections.ru.md) · [English](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/README.md) | Русский
 >
-> **Запись уголка знаний:** [how-i-found-my-way-home-or-events-that-change-us-forever-part-four.yaml](../../knowledge/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four.yaml) · [находок: 29](../../knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-four.yaml), основных: 9, ни одна не выше E1.
+> **Запись уголка знаний:** [how-i-found-my-way-home-or-events-that-change-us-forever-part-four.yaml](../../knowledge/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four.yaml) · [находок: 30](../../knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-four.yaml), основных: 9, ни одна не выше E1.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Правительства относятся к НЛО серьёзно: Британия обсуждала сообщения на уровне разведки с 1950-х и в 2010 году раскрыла документы, а в 2020 году Минобороны США создало целевую группу и опубликовало три видео ВМС, что автор трактует как официальное признание и смену терминологии.
 
 Британское правительство в 1950-е серьезно относилось к угрозе со стороны инопланетян, этот вопрос обсуждался официально.

@@ -45,8 +45,8 @@ counts that were typed by hand when it was written.
 | Years of first publication | 2020–2026; no date: 14 |
 | Words in all texts (longer version of each) | 243,067 |
 | Picture records / files kept / missing at the source | 874 / 220 / 654 |
-| Knowledge corner: findings / core / sources | 2,504 / 618 / 799 |
-| Claims about the whole corpus: stated / open | 22 / 29 |
+| Knowledge corner: findings / core / sources | 2,513 / 618 / 799 |
+| Claims about the whole corpus: stated / open | 20 / 28 |
 
 ## Two layers in time
 
@@ -73,7 +73,7 @@ or an opinion stays `E0` however it is worded). Details: [guide/KNOWLEDGE.md](gu
 
 <details><summary>Figure description</summary>
 
-Evidence levels E0 to E4 of the 618 core findings, per shelf. Bars share one scale; empty levels are printed as 0. Below: the 51 claims about the whole corpus, stated or open.
+Evidence levels E0 to E4 of the 618 core findings, per shelf. Bars share one scale; empty levels are printed as 0. Below: the 48 claims about the whole corpus, stated or open.
 
 </details>
 

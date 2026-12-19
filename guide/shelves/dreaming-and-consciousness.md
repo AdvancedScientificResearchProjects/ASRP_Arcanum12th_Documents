@@ -6,7 +6,7 @@
 
 Fragments of the course "The Art of Dreaming" and related lectures on perception, the assembly point and the body.
 
-6 texts: 4 in Russian and English, 2 Russian only, 0 English only. The knowledge corner keeps 61 core findings for them (E0 32, E1 29; [what the levels mean](../../knowledge/views/README.md)).
+6 texts: 4 in Russian and English, 2 Russian only, 0 English only. The knowledge corner keeps 61 core findings for them (E0 33, E1 28; [what the levels mean](../../knowledge/views/README.md)).
 
 
 ## Series: The Art of Dreaming: the first gates · 2 texts
@@ -23,7 +23,7 @@ Fragments of the course "The Art of Dreaming" and related lectures on perception
 
 ## What the corpus-level claims say about this shelf
 
-17 of the hub's 51 claims about the whole corpus rest on texts of this shelf. `stated`: passed an independent check. `open`: failed it; a lead, not a finding. Full wording, members and the checker's notes: [`knowledge/claims.yaml`](../../knowledge/claims.yaml).
+17 of the hub's 48 claims about the whole corpus rest on texts of this shelf. `stated`: passed an independent check. `open`: failed it; a lead, not a finding. Full wording, members and the checker's notes: [`knowledge/claims.yaml`](../../knowledge/claims.yaml).
 
 - `stated` · `c-assembly-point-castaneda-plus-chakras`: The assembly point rests on Castaneda for the term (a luminous point on the cocoon seen by seers), while the chakra scale (Anahata, Ajna), the extrasensory channels and the link to castes are the author's own additions that the quoted Castaneda passages do not contain.
 - `stated` · `c-assembly-point-central`: Seven documents make the position of the assembly point the master variable of the teaching: it decides what a person perceives, which caste and abilities they have, and Magic is defined as its controlled movement by spells, artifacts and practice.

@@ -21,7 +21,7 @@ Electronics basics, buses and protocols, memory elements, operating systems and 
 
 ## What the corpus-level claims say about this shelf
 
-2 of the hub's 51 claims about the whole corpus rest on texts of this shelf. `stated`: passed an independent check. `open`: failed it; a lead, not a finding. Full wording, members and the checker's notes: [`knowledge/claims.yaml`](../../knowledge/claims.yaml).
+2 of the hub's 48 claims about the whole corpus rest on texts of this shelf. `stated`: passed an independent check. `open`: failed it; a lead, not a finding. Full wording, members and the checker's notes: [`knowledge/claims.yaml`](../../knowledge/claims.yaml).
 
 - `stated` · `c-critics-explained-by-suppression`: Eight documents explain the lack of public evidence or the existence of critics by suppression, disinformation, classification or the critics' ignorance, and some pre-classify future critics as agents of the other side; this shields the claims from ordinary objection.
 - `stated` · `c-electronics-lessons-unsourced`: The five electronics lessons state standard textbook facts (bit and byte, protocols, I2C, flip-flops and the RS latch) against unidentified sources — numbered markers with no reference list, one video file, or nothing — and the RS-latch lesson repeats the flip-flop part of the electronics outline.

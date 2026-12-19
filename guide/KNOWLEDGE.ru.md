@@ -9,12 +9,12 @@
 | Что | Сколько |
 |---|---|
 | Записи о документах (`knowledge/documents/`) | 68 |
-| Находки (`knowledge/findings/`) | 2 504: основных 618, сырых 1886 |
-| Статус записи | proven 920 · stated 1 389 · open 195 |
-| Основание | study-text 1 449 · own-text 1 040 · own-data 15 |
-| Источники (`knowledge/sources.yaml`) | 799: unresolved 317 · probable 294 · resolved 188 |
-| Утверждения о корпусе в целом (`knowledge/claims.yaml`) | 51: stated 22 · open 29 |
-| Прогоны (`knowledge/runs/`) | 65 |
+| Находки (`knowledge/findings/`) | 2 513: основных 618, сырых 1895 |
+| Статус записи | proven 919 · stated 1 399 · open 195 |
+| Основание | study-text 1 458 · own-text 1 040 · own-data 15 |
+| Источники (`knowledge/sources.yaml`) | 799: probable 330 · unresolved 257 · resolved 212 |
+| Утверждения о корпусе в целом (`knowledge/claims.yaml`) | 48: stated 20 · open 28 |
+| Прогоны (`knowledge/runs/`) | 67 |
 
 ## Виды
 
@@ -24,6 +24,6 @@
 
 <details><summary>Описание рисунка</summary>
 
-Уровни доказательности E0–E4 у 618 основных находок по полкам. Шкала у всех полос одна; пустые уровни подписаны нулём. Ниже — 51 утверждение о корпусе в целом: stated или open.
+Уровни доказательности E0–E4 у 618 основных находок по полкам. Шкала у всех полос одна; пустые уровни подписаны нулём. Ниже — 48 утверждение о корпусе в целом: stated или open.
 
 </details>
