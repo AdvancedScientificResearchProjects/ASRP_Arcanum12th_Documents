@@ -1200,13 +1200,12 @@ findings:
   falsifiable_by_en: null
   falsifiable_by_ru: null
 - id: f-totem-earthquake-totem-explanation
-  claim_en: 'Teaching learned years later: a Totem integrated with the planet''s Genius receives a catastrophe signal, leads
-    the animals to a safe place and temporarily withdraws its consciousness from the animal so it does not suffer, leaving
-    it in a state akin to suspended animation.'
-  claim_ru: 'Учение, узнанное много лет спустя: тотем, тесно связанный с Гением планеты, получает сигнал о катастрофе, уводит
-    животных в безопасное место и временно отзывает сознание из животного, чтобы оно не страдало, оставляя его в состоянии,
-    подобном анабиозу.'
-  type: mechanism
+  claim_en: The school teaches that a Totem integrated with the planet's Genius receives a catastrophe signal, leads the animals
+    to a safe place and temporarily withdraws its consciousness from the animal so it does not suffer, leaving it in a state
+    akin to suspended animation.
+  claim_ru: Школа учит, что тотем, тесно связанный с Гением планеты, получает сигнал о катастрофе, уводит животных в безопасное
+    место и временно отзывает сознание из животного, чтобы оно не страдало, оставляя его в состоянии, подобном анабиозу.
+  type: teaching
   polarity: positive
   scope_en: Statement of the article; no data, protocol or reference shown.
   scope_ru: Утверждение статьи; данных, протокола и ссылки не приводится.
@@ -1247,7 +1246,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306

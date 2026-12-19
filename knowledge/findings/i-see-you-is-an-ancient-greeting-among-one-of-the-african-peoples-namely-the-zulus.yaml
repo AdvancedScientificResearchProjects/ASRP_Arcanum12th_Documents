@@ -1140,11 +1140,11 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0505
 - id: f-iseeyou-psychic-builds-database
-  claim_en: Through regular diagnostics an extrasensory person is said to accumulate a library of sensations and build a database
-    linking sensations to objects, processes and phenomena.
-  claim_ru: Благодаря регулярной диагностике экстрасенс, по статье, накапливает библиотеку ощущений и строит базу данных,
-    связывающую ощущения с объектами, процессами и явлениями.
-  type: mechanism
+  claim_en: According to the school's teaching, through regular diagnostics an extrasensory person is said to accumulate a library
+    of sensations and build a database linking sensations to objects, processes and phenomena.
+  claim_ru: Согласно учению школы, благодаря регулярной диагностике экстрасенс, по статье, накапливает библиотеку ощущений и
+    строит базу данных, связывающую ощущения с объектами, процессами и явлениями.
+  type: teaching
   polarity: positive
   scope_en: null
   scope_ru: null
@@ -1182,7 +1182,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0505
