@@ -6,6 +6,8 @@
 
 Что изменилось в статусах и уровнях записей между сборками этих видов.
 
+Каждое изменение читается как `статус/уровень/слой` до → после; `proven` = текст действительно это говорит (сверено с текстом), а не «истинно».
+
 ## 2026-12-19
 
 - `how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/f-hm9-epigenetic-activation`: stated/E1/core → stated/E0/core

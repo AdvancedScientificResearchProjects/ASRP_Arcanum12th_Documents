@@ -11,6 +11,7 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 | [Shelves](SHELVES.md) | the 68 texts on 8 subject shelves, one page per shelf ([`shelves/`](shelves/)) |
 | [Series](SERIES.md) | texts that are parts of one sequence, in reading order, with prev/next ([`series/`](series/)) |
 | [Texts by year](CATALOG.md) | every text by the year of first publication, with languages and pictures |
+| [Reading notices](NOTICES.md) | the genre of every text and its ⚠ notices: health, archived offers, named organisations, editor's corrections, no data |
 | [Knowledge corner in numbers](KNOWLEDGE.md) | counts of the corner in `knowledge/` and the generated views |
 | [Figures](FIGURES.md) | the three figures, their phone twins, their data and how they are checked |
 | [Phone check](PHONE_CHECK.md) | what to open on a real phone and what to look at; [phone-width audit](qa/mobile_audit.md) |
@@ -22,7 +23,8 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
   files under `guide/`, `archive/`, `tools/` and `tests/` and rewrites `README.md`.
 - Build: `python3 tools/showcase/build_pages.py` (`--check` to see whether anything is stale).
 - Proof that nothing was lost: `python3 tools/showcase/verify_no_loss.py`; tests: `python3 -m unittest discover -s tests/showcase -t .`.
-- The shelf of each text is set in [`data/shelves.yaml`](data/shelves.yaml).
+- The shelf of each text is set in [`data/shelves.yaml`](data/shelves.yaml); its genre and reading notices in
+  [`data/notices.yaml`](data/notices.yaml).
 - Knowledge views: `python3 tools/build_knowledge_views.py`, output in [`knowledge/views/`](../knowledge/views/README.md).
 - Phone layout: the build writes the figures' phone twins and the `<picture>` markup;
   `python3 tools/showcase/mobile_pictures.py --check` confirms the pages offer every twin;

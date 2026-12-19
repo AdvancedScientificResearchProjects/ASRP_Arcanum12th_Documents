@@ -10,7 +10,7 @@
 |---|---|
 | Записи о документах (`knowledge/documents/`) | 68 |
 | Находки (`knowledge/findings/`) | 2 513: основных 618, сырых 1895 |
-| Статус записи | proven 919 · stated 1 399 · open 195 |
+| Статус записи | proven 919 · stated 1 399 · open 195 (`proven` = текст действительно это говорит (сверено с текстом), а не «истинно») |
 | Основание | study-text 1 458 · own-text 1 040 · own-data 15 |
 | Источники (`knowledge/sources.yaml`) | 799: probable 330 · unresolved 257 · resolved 212 |
 | Утверждения о корпусе в целом (`knowledge/claims.yaml`) | 48: stated 20 · open 28 |

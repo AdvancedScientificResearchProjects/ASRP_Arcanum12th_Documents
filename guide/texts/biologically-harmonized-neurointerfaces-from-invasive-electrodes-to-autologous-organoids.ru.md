@@ -1,8 +1,10 @@
-<!-- Создано скриптом `tools/showcase/build_pages.py` из файлов этого репозитория. Не править руками: менять скрипт или его входные данные и запускать заново. Источник: metadata.yaml папки текста и запись уголка знаний. -->
+<!-- Создано скриптом `tools/showcase/build_pages.py` из файлов этого репозитория. Не править руками: менять скрипт или его входные данные и запускать заново. Источник: metadata.yaml папки текста, запись уголка знаний и guide/data/notices.yaml. -->
 
 # Биологически согласованные нейроинтерфейсы: от инвазивных электродов к аутологичным органоидам
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Исследования ASRP и биомедицина](../shelves/asrp-research.ru.md) · [English](../../documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/README.md) | Русский
+> **Техническая статья, без даты.** Инженерный текст; сверяйте версии и даты.
+
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Гипотезы и обзоры авторов ASRP (без данных)](../shelves/asrp-research.ru.md) · [English](../../documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/README.md) | Русский
 >
 > **Запись уголка знаний:** [biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids.yaml](../../knowledge/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids.yaml) · [находок: 30](../../knowledge/findings/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids.yaml), основных: 8, ни одна не выше E1.
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Жёсткие инвазивные электроды (Utah array, Neuropixels, Neuralink) ограничены глиальным рубцом, механическим несоответствием и подавлением пластичности, поэтому статья предполагает, что будущее нейротехнологий может лежать в биогибридных интерфейсах на аутологичных нейрональных органоидах, согласованных с ритмами мозга.
@@ -11,8 +13,9 @@
 
 | Поле | Значение |
 |---|---|
-| Полка | [Исследования ASRP и биомедицина](../shelves/asrp-research.ru.md) |
-| Вид текста | обзор |
+| Полка | [Гипотезы и обзоры авторов ASRP (без данных)](../shelves/asrp-research.ru.md) |
+| Жанр | Техническая статья (в записи уголка знаний: обзор) |
+| Пометки | авторы ASRP · без данных |
 | Тип в выгрузке сайта | `article` |
 | Опубликован | дата не указана |
 | Языки | русский и английский |

@@ -8,6 +8,8 @@
 
 18 текстов: на русском и английском — 15, только на русском — 3, только на английском — 0. Уголок знаний хранит по ним основных находок: 146 (E0 69, E1 77; [что значат уровни](../../knowledge/views/README.ru.md)).
 
+⚠ — у текста есть предупреждение для читателя (здоровье, архивное предложение, названные организации, примечание редактора, без данных); они на русской карточке и на странице [предупреждения для читателя](../NOTICES.ru.md).
+
 
 ## Серия: Как я нашёл дорогу домой · 11 текстов
 
@@ -28,11 +30,11 @@
 ## Остальные тексты полки · 7
 
 - **[Почему я такой сложный](../../guide/texts/why-am-i-so-complicated.ru.md)**<br>2020-09-18 · рус и англ · мнение
-- **[Чему меня научил Covid-19 или как Магия и создания курсов помогли мне выжить в разгар пандемии](../../guide/texts/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic.ru.md)**<br>2020-10-09 · рус и англ · воспоминания
-- **[Как стать успешным человеком или что я делаю не так](../../guide/texts/how-to-become-a-successful-person-or-what-am-i-doing-wrong.ru.md)**<br>2020-11-03 · рус и англ · практическое руководство · изображений в хабе 17 из 17
-- **[Освободи себя](../../guide/texts/liberate-yourself.ru.md)**<br>2021-01-22 · рус и англ · объяснение · изображений в хабе 3 из 3
+- **[Чему меня научил Covid-19 или как Магия и создания курсов помогли мне выжить в разгар пандемии](../../guide/texts/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic.ru.md)**<br>2020-10-09 · рус и англ · воспоминания · ⚠ [здоровье · личное наблюдение · архивное предложение](../NOTICES.ru.md#what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic)
+- **[Как стать успешным человеком или что я делаю не так](../../guide/texts/how-to-become-a-successful-person-or-what-am-i-doing-wrong.ru.md)**<br>2020-11-03 · рус и англ · учение · изображений в хабе 17 из 17 · ⚠ [архивное предложение](../NOTICES.ru.md#how-to-become-a-successful-person-or-what-am-i-doing-wrong)
+- **[Освободи себя](../../guide/texts/liberate-yourself.ru.md)**<br>2021-01-22 · рус и англ · объявление или предложение услуг · изображений в хабе 3 из 3 · ⚠ [архивное предложение](../NOTICES.ru.md#liberate-yourself)
 - **[Когда всё встало на свои места](../../guide/texts/when-everything-fell-into-place.ru.md)**<br>2021-05-04 · только рус · воспоминания · изображений в хабе 20 из 20
-- **[Путь к Духу или Путь Воина](../../guide/texts/the-path-to-the-spirit-or-the-warrior-s-way.ru.md)**<br>2022-08-07 · рус и англ · мнение
+- **[Путь к Духу или Путь Воина](../../guide/texts/the-path-to-the-spirit-or-the-warrior-s-way.ru.md)**<br>2022-08-07 · рус и англ · мнение · ⚠ [здоровье](../NOTICES.ru.md#the-path-to-the-spirit-or-the-warrior-s-way)
 - **[Тяжело в учении легко в космосе](../../guide/texts/hard-in-learning-easy-in-space.ru.md)**<br>2023-06-30 · только рус · воспоминания
 
 ## Что говорят утверждения о корпусе про эту полку

@@ -1,0 +1,401 @@
+# Reading frame of every text: its genre, its flags and the reading notices shown with it. Maintained by hand; the
+# one place these are set. tools/showcase/build_pages.py prints them at the top of each Russian card
+# (guide/texts/*.ru.md), on guide/NOTICES.md and guide/NOTICES.ru.md, and as a ⚠ marker on the catalog, shelf and
+# series rows; tools/geo/build_geo.py writes them into llms.txt and llms-full.txt. Every folder under documents/ must
+# have exactly one entry under `documents` (the build fails otherwise).
+#
+# The author's texts (documents/*/content.*.md, index.md) are never changed for this: the frame lives only in the
+# generated layer.
+#
+# Sources (reports of the pre-publication review, 2026-12-19): genre and flags from framing-skeptic (genre taxonomy,
+# 68-row table); health wording from medical-safety (banners) and claims-review B-4; named organisations from
+# red-team 1-3 and 9; archived offers from red-team 6 and data-protection-ethics DP-8; personal observation from
+# DP-7; editor's corrections from fact-checker (high-confidence lines only); ASRP hypotheses from claims-review B-4
+# and S-2.
+
+genres:   # 8 genres, one per text; a genre never raises a claim's evidence level
+  course-fragment:
+    en: Course fragment
+    ru: Фрагмент курса
+    frame_en: "A lecture text of the Arcanum12th school's courses: a school teaching in the author's voice. Not an ASRP research result, not peer-reviewed, not medical advice."
+    frame_ru: "Текст лекции из курсов школы Arcanum12th: учение школы голосом автора. Не результат исследования ASRP, не рецензировался, не медицинская рекомендация."
+  teaching:
+    en: Teaching article
+    ru: Учение
+    frame_en: "States the school's doctrine as doctrine; no data."
+    frame_ru: "Излагает учение школы как учение; данных нет."
+  memoir:
+    en: Memoir
+    ru: Воспоминания
+    frame_en: "A personal account; events and effects are the author's report."
+    frame_ru: "Личный рассказ; события и эффекты описаны со слов автора."
+  opinion:
+    en: Opinion
+    ru: Мнение
+    frame_en: "The author's position; sources are named, not tested."
+    frame_ru: "Позиция автора; источники названы, но не проверены."
+  hypothesis-essay:
+    en: Hypothesis essay
+    ru: Эссе-гипотеза
+    frame_en: "A proposal without data; not tested, not clinically validated."
+    frame_ru: "Предположение без данных; не проверялось, клинической валидации нет."
+  technical:
+    en: Technical article
+    ru: Техническая статья
+    frame_en: "Engineering content; check versions and dates."
+    frame_ru: "Инженерный текст; сверяйте версии и даты."
+  compilation:
+    en: Compilation
+    ru: Подборка
+    frame_en: "Excerpts from other sources; not the author's analysis."
+    frame_ru: "Выдержки из других источников; не анализ автора."
+  notice-offer:
+    en: Notice or service offer
+    ru: Объявление или предложение услуг
+    frame_en: "Promotional text; not evidence."
+    frame_ru: "Рекламный текст; не доказательство."
+
+flags:    # orthogonal to the genre, 0..n per text
+  health-claims: {en: health claims, ru: утверждения о здоровье}
+  paid-service: {en: paid service or course, ru: платная услуга или курс}
+  psi-claims: {en: psi claims, ru: утверждения о пси}
+  asrp-authored: {en: by ASRP authors, ru: авторы ASRP}
+  no-data: {en: no data, ru: без данных}
+
+notices:  # the only copy of each notice text, EN and RU; {orgs} is filled from the text's entry
+  health:
+    short_en: health
+    short_ru: здоровье
+    title_en: Health
+    title_ru: Здоровье
+    en: >-
+      Not medical advice. Do not replace or delay treatment, and do not stop prescribed medication, because of this
+      text. Breath-holding, hyperventilation and other ways of lowering oxygen (hypoxia), cold exposure, fasting and
+      psychoactive substances can cause fainting, drowning, seizures, hypothermia and other serious harm. People with
+      psychosis, bipolar disorder, trauma or a sleep disorder should not practise altered states of consciousness.
+      ASRP does not recommend these practices.
+    ru: >-
+      Не медицинская рекомендация. Не заменяйте и не откладывайте лечение и не отменяйте назначенные лекарства из-за
+      этого текста. Задержка дыхания, гипервентиляция и другие способы снизить кислород (гипоксия), холод, голодание
+      и психоактивные вещества могут вызвать обморок, утопление, судороги, переохлаждение и другой серьёзный вред.
+      Людям с психозом, биполярным расстройством, травмой или расстройством сна не следует практиковать изменённые
+      состояния сознания. ASRP эти практики не рекомендует.
+  claims-about-organisations:
+    short_en: named organisations
+    short_ru: названные организации
+    title_en: Named organisations
+    title_ru: Названные организации
+    en: >-
+      The text names real organisations ({orgs}) in its captions and statements. These are the author's claims, not
+      facts checked by ASRP. ASRP has no affiliation with these organisations, and none of them endorsed this text.
+    ru: >-
+      Текст называет реальные организации ({orgs}) в подписях и утверждениях. Это утверждения автора, ASRP их не
+      проверяла. ASRP не связана с этими организациями, и ни одна из них не одобряла этот текст.
+  archived-offer:
+    short_en: archived offer
+    short_ru: архивное предложение
+    title_en: Archived offer
+    title_ru: Архивное предложение
+    en: >-
+      Prices, paid services, course announcements and donation requests in this text are kept as published, as an
+      archive. Advanced Scientific Research Projects LLC does not offer them, and nothing here is an offer to buy.
+    ru: >-
+      Цены, платные услуги, объявления о курсах и просьбы о пожертвованиях в этом тексте сохранены в опубликованном
+      виде, как архив. Advanced Scientific Research Projects LLC их не предлагает; здесь ничего не продаётся.
+  personal-observation:
+    short_en: personal observation
+    short_ru: личное наблюдение
+    title_en: Personal observation
+    title_ru: Личное наблюдение
+    en: >-
+      What the author calls a study or a technique is a personal observation: there was no protocol, no ethics review
+      and no consent record. It is not a study in the scientific sense.
+    ru: >-
+      То, что автор называет исследованием или методикой, — личное наблюдение: не было ни протокола, ни этической
+      экспертизы, ни записей о согласии. Это не исследование в научном смысле.
+  editorial-corrections:
+    short_en: editor's note
+    short_ru: примечание редактора
+    title_en: Editor's note
+    title_ru: Примечание редактора
+    en: "The author's text is kept unchanged. A fact-check found these errors:"
+    ru: "Текст автора не изменён. Проверка фактов нашла такие ошибки:"
+  asrp-hypothesis:
+    short_en: no data
+    short_ru: без данных
+    title_en: ASRP hypothesis, no data
+    title_ru: Гипотеза ASRP, без данных
+    en: >-
+      A hypothesis or programme by ASRP authors. No data, pilot results or trials are published; it is not validated,
+      and nothing in it is a treatment.
+    ru: >-
+      Гипотеза или программа авторов ASRP. Данные, результаты пилотов и испытания не опубликованы; она не проверена, и
+      ничто в тексте не является лечением.
+
+# Per text: genre, flags, notices (ids above, in display order). Optional: orgs_en/orgs_ru (for
+# claims-about-organisations), extra (one more sentence for a notice, EN and RU), corrections (for
+# editorial-corrections; `lang: en` = the error is only in the English text).
+documents:
+  adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate:
+    genre: course-fragment
+    flags: [health-claims]
+    notices: [health]
+  anatomy-of-a-phone-call:
+    genre: technical
+  artifacts-amulets-manufacturing-and-usage-technologies-course-fragment:
+    genre: course-fragment
+    flags: [paid-service]
+    notices: [archived-offer]
+  biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids:
+    genre: technical
+    flags: [asrp-authored, no-data]
+  bits-and-bytes-demystified-understanding-how-digital-information-forms:
+    genre: technical
+  building-a-resume-matcher-with-trpc-nlp-and-vertex-ai:
+    genre: technical
+  building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization:
+    genre: technical
+  communication-protocols-the-language-of-electronic-devices:
+    genre: technical
+  consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm:
+    genre: course-fragment
+    flags: [health-claims, paid-service]
+    notices: [health, archived-offer]
+  crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif:
+    genre: hypothesis-essay
+    flags: [health-claims, asrp-authored, no-data]
+    notices: [asrp-hypothesis, health]
+  docling-in-working-with-texts-languages-and-knowledge:
+    genre: technical
+    notices: [editorial-corrections]
+    corrections:
+      - en: >-
+          Docling (IBM Research, open source) is a document converter: it turns PDF, DOCX and other files into
+          structured JSON or Markdown. The link graph, multi-user editing, peer-review mode and custom annotation
+          layers described here are not Docling features; read them as the authors' own proposals.
+        ru: >-
+          Docling (IBM Research, открытый код) — конвертер документов: он переводит PDF, DOCX и другие файлы в
+          структурированный JSON или Markdown. Описанные здесь граф связей, совместное редактирование, режим
+          рецензирования и собственные слои разметки — не функции Docling; читайте их как предложения авторов.
+      - en: ASRP Science (ASRP.science) has editorial review, not peer review.
+        ru: У ASRP Science (ASRP.science) редакционная проверка, а не рецензирование.
+  does-magic-exist:
+    genre: opinion
+    notices: [archived-offer]
+  electronics-and-microelectronics:
+    genre: technical
+  eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir:
+    genre: course-fragment
+    flags: [health-claims]
+    notices: [health]
+  for-the-chosen-ones-or-does-magic-really-exist-part-one:
+    genre: opinion
+  for-the-chosen-ones-or-does-magic-really-exist-part-two:
+    genre: opinion
+    notices: [archived-offer]
+  google-adk-and-startup-technical-guide-ai-agents:
+    genre: technical
+  hard-in-learning-easy-in-space:
+    genre: memoir
+  how-i-found-my-way-home-or-events-that-change-us-forever-part-eight:
+    genre: memoir
+  how-i-found-my-way-home-or-events-that-change-us-forever-part-five:
+    genre: memoir
+  how-i-found-my-way-home-or-events-that-change-us-forever-part-four:
+    genre: memoir
+  how-i-found-my-way-home-or-events-that-change-us-forever-part-nine:
+    genre: memoir
+  how-i-found-my-way-home-or-events-that-change-us-forever-part-one:
+    genre: memoir
+  how-i-found-my-way-home-or-events-that-change-us-forever-part-seven:
+    genre: memoir
+  how-i-found-my-way-home-or-events-that-change-us-forever-part-six:
+    genre: memoir
+  how-i-found-my-way-home-or-events-that-change-us-forever-part-ten:
+    genre: memoir
+  how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii:
+    genre: compilation
+  how-i-found-my-way-home-or-events-that-change-us-forever-part-three:
+    genre: memoir
+  how-i-found-my-way-home-or-events-that-change-us-forever-part-two:
+    genre: memoir
+  how-to-become-a-successful-person-or-what-am-i-doing-wrong:
+    genre: teaching
+    notices: [archived-offer]
+  how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice:
+    genre: opinion
+    flags: [psi-claims]
+    notices: [editorial-corrections]
+    corrections:
+      - lang: en
+        en: '"George U. Mick" is George W. Meek; the text spells the name correctly further on.'
+        ru: '«George U. Mick» — это George W. Meek; дальше в тексте имя написано верно.'
+  how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples:
+    genre: technical
+  how-to-run-llms-locally-with-lm-studio-complete-guide-2026:
+    genre: technical
+    notices: [editorial-corrections]
+    corrections:
+      - en: >-
+          "Gemini 2-27B" should read Gemma 2 27B: Gemini models cannot be downloaded to run locally, and the NVIDIA
+          post cited is about Gemma 2 27B.
+        ru: >-
+          Вместо «Gemini 2-27B» должно быть Gemma 2 27B: модели Gemini нельзя скачать и запустить локально, а
+          цитируемая запись NVIDIA — о Gemma 2 27B.
+  i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus:
+    genre: teaching
+    flags: [paid-service]
+    notices: [archived-offer, editorial-corrections]
+    corrections:
+      - en: >-
+          The legend that the Zulus came from another solar system is not in the Wikipedia article on the Zulu people
+          quoted here; it is the author's claim.
+        ru: >-
+          Легенды о том, что зулусы прибыли из другой солнечной системы, нет в цитируемой статье Википедии о зулусах;
+          это утверждение автора.
+      - en: >-
+          Voodoo (Vodun) is a West African and Haitian religion, not a Zulu one; the civilisations "Omo", "Mu" and
+          "Pacificida" are the author's esoteric view, not history.
+        ru: >-
+          Вуду (водун) — религия Западной Африки и Гаити, а не зулусов; цивилизации «Омо», «Му» и «Пацифида» —
+          эзотерический взгляд автора, а не история.
+      - en: The greeting of the title is "Sawubona" ("I see you"); the reply is "Sikhona". The text does not give the word.
+        ru: Приветствие из заголовка — «Савубона» (Sawubona, «я вижу тебя»); ответ — «Сикхона» (Sikhona). В тексте этого слова нет.
+  kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026:
+    genre: technical
+    notices: [editorial-corrections]
+    corrections:
+      - en: >-
+          "Gemini 2-27B" should read Gemma 2 27B: Gemini models cannot be downloaded to run locally, and the NVIDIA
+          post cited is about Gemma 2 27B.
+        ru: >-
+          Вместо «Gemini 2-27B» должно быть Gemma 2 27B: модели Gemini нельзя скачать и запустить локально, а
+          цитируемая запись NVIDIA — о Gemma 2 27B.
+  know-your-caste:
+    genre: teaching
+    flags: [paid-service]
+    notices: [archived-offer]
+  liberate-yourself:
+    genre: notice-offer
+    flags: [paid-service]
+    notices: [archived-offer]
+    extra:
+      archived-offer:
+        en: No client data is published here, and the services described are not medical.
+        ru: Данные клиентов здесь не публикуются, а описанные услуги не являются медицинскими.
+  magical-technologies-part-one:
+    genre: hypothesis-essay
+  market-of-magical-forms-objects-and-technologies:
+    genre: course-fragment
+    flags: [health-claims]
+    notices: [health, claims-about-organisations]
+    orgs_en: EG&G, IBM, Los Alamos National Laboratory, CERN
+    orgs_ru: EG&G, IBM, Лос-Аламосская национальная лаборатория, CERN
+  motivation-and-value-scale-or-the-continuation-of-the-story-with-castes:
+    genre: teaching
+  my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk:
+    genre: technical
+  philosophy-and-the-secret-meaning-donation:
+    genre: teaching
+    notices: [archived-offer]
+  postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam:
+    genre: technical
+  profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future:
+    genre: technical
+    notices: [editorial-corrections]
+    corrections:
+      - en: UAV means unmanned aerial vehicle; unidentified aerial phenomena are UAP.
+        ru: UAV — беспилотный летательный аппарат; неопознанные воздушные явления — UAP.
+      - en: ISO/SAE 21434 is a cybersecurity standard; the functional-safety standard is ISO 26262.
+        ru: ISO/SAE 21434 — стандарт кибербезопасности; стандарт функциональной безопасности — ISO 26262.
+      - en: The remarks on a possible acquisition of QNX by NVIDIA are speculation without a source.
+        ru: Замечания о возможной покупке QNX компанией NVIDIA — предположение без источника.
+  psychokinesis-psionics-are-myths-and-charlatan-fabrications:
+    genre: opinion
+    flags: [psi-claims]
+    notices: [claims-about-organisations]
+    orgs_en: DARPA, the Monroe Institute, IONS, the US Department of Justice
+    orgs_ru: DARPA, Институт Монро, IONS, Министерство юстиции США
+  rs-latch-explained-how-the-simplest-memory-element-works:
+    genre: technical
+  secret-spell-known-to-all-ussr-citizens-from-tv-screens:
+    genre: teaching
+    notices: [editorial-corrections]
+    corrections:
+      - lang: en
+        en: >-
+          Quintus Serenus Sammonicus (not "Seren") was physician to Emperor Septimius Severus (not "Septimia Severa").
+        ru: >-
+          Квинт Серен Саммоник (Quintus Serenus Sammonicus, не «Seren») был врачом императора Септимия Севера
+          (Septimius Severus, не «Septimia Severa»).
+  the-path-to-the-spirit-or-the-warrior-s-way:
+    genre: opinion
+    flags: [health-claims]
+    notices: [health]
+  the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-:
+    genre: course-fragment
+    flags: [paid-service]
+    notices: [archived-offer]
+  the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p:
+    genre: hypothesis-essay
+    flags: [asrp-authored, no-data]
+    notices: [asrp-hypothesis]
+  the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2:
+    genre: hypothesis-essay
+    flags: [asrp-authored, no-data]
+    notices: [asrp-hypothesis]
+  the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped:
+    genre: teaching
+  the-society-of-magi-a-fragment-of-the-artifacts-course:
+    genre: course-fragment
+  the-voice-ai-agent-that-doesnt-own-the-call:
+    genre: technical
+  time-as-medicine-prospective-asrp-research-in-biomedicine:
+    genre: hypothesis-essay
+    flags: [health-claims, asrp-authored, no-data]
+    notices: [asrp-hypothesis, health]
+  tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m:
+    genre: course-fragment
+    flags: [health-claims]
+    notices: [health]
+  totem-or-magical-animal-of-power:
+    genre: teaching
+  tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya:
+    genre: technical
+  understanding-the-i-c-bus-principles-wiring-and-communication-basics:
+    genre: technical
+    notices: [editorial-corrections]
+    corrections:
+      - en: The bus is written I²C or IIC, not "ITC".
+        ru: Шина обозначается I²C или IIC, а не «ITC».
+  voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue:
+    genre: technical
+    notices: [editorial-corrections]
+    corrections:
+      - en: SIP sets up the call (signalling); the audio itself travels over RTP, as the article says later.
+        ru: SIP устанавливает вызов (сигнализация); сам звук идёт по RTP, как статья говорит дальше.
+  what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi:
+    genre: course-fragment
+    flags: [psi-claims, paid-service]
+    notices: [archived-offer]
+  what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic:
+    genre: memoir
+    flags: [health-claims, paid-service]
+    notices: [health, personal-observation, archived-offer]
+  what-is-cocoon-the-art-of-dreaming-first-gate:
+    genre: course-fragment
+    flags: [paid-service]
+    notices: [archived-offer]
+  when-everything-fell-into-place:
+    genre: memoir
+  why-am-i-so-complicated:
+    genre: opinion
+  why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation:
+    genre: technical
+  why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird:
+    genre: teaching
+  you-have-the-right:
+    genre: notice-offer
+    notices: [archived-offer, claims-about-organisations]
+    orgs_en: the US Copyright Office
+    orgs_ru: Бюро авторского права США
