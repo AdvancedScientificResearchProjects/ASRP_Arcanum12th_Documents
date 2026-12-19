@@ -13,7 +13,7 @@
 
 Порядок чтения, язык каждой части и ссылки: [Production Telephony Systems](../series/production-telephony-systems.ru.md).
 
-- **Часть 1: [Voice AI-системы на базе Jambonz: от телефонии к диалогу человека и машины](../../guide/texts/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue.ru.md)**<br>2025-10-21 · рус и англ · изображений в хабе 0 из 5
+- **Часть 1: [Voice AI-системы на базе Jambonz: от телефонии к диалогу человека и машины](../../guide/texts/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue.ru.md)**<br>2025-10-21 · рус и англ
 - **Часть 2: [Как устроен звонок в программируемой телефонии: inbound, outbound, Leg A и Leg B](../../guide/texts/anatomy-of-a-phone-call.ru.md)**<br>— · рус и англ · изображений в хабе 1 из 1
 - **Часть 3: [Почему production-телефония ломается не на API, а на согласовании состояния](../../guide/texts/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation.ru.md)**<br>— · рус и англ · изображений в хабе 1 из 1
 - **Часть 4: [Voice AI агент, который не владеет телефонным звонком: четыре канала, честные ограничения и агент, который звонит сам себе](../../guide/texts/the-voice-ai-agent-that-doesnt-own-the-call.ru.md)**<br>— · рус и англ · изображений в хабе 1 из 1

@@ -11,8 +11,8 @@ Texts that fit none of the other shelves.
 
 ## Texts · 2
 
-- **[You Have the Right](../../documents/you-have-the-right/README.md)**<br>2020-11-03 · Russian only · notice · pictures kept 0 of 8
-- **[“I See You” is an ancient greeting among one of the African peoples, namely the Zulus.](../../documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/README.md)**<br>2020-12-03 · RU and EN · practice guide · pictures kept 0 of 25
+- **[You Have the Right](../../documents/you-have-the-right/README.md)**<br>2020-11-03 · Russian only · notice
+- **[“I See You” is an ancient greeting among one of the African peoples, namely the Zulus.](../../documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/README.md)**<br>2020-12-03 · RU and EN · practice guide
 
 ## What the corpus-level claims say about this shelf
 

@@ -31,12 +31,12 @@ and how strong the claim is (levels `E0` to `E4`; no core finding here is above 
 
 |   | Section |
 |:-:|---|
-| <img src="guide/icons/shelves.svg" width="44" height="44" alt=""> | **[Shelves](guide/SHELVES.md)**<br>Texts by subject, one page per shelf |
-| <img src="guide/icons/series.svg" width="44" height="44" alt=""> | **[Series](guide/SERIES.md)**<br>Texts that are parts of one sequence, in reading order |
-| <img src="guide/icons/catalog.svg" width="44" height="44" alt=""> | **[Texts by year](guide/CATALOG.md)**<br>Every text by the year it was first published |
-| <img src="guide/icons/knowledge.svg" width="44" height="44" alt=""> | **[Knowledge corner](guide/KNOWLEDGE.md)**<br>What the texts claim and what that rests on; then the [knowledge views](knowledge/views/README.md) |
-| <img src="guide/icons/read.svg" width="44" height="44" alt=""> | **[How to read](#how-to-read)**<br>What these texts are and are not, in five lines |
-| <img src="guide/icons/languages.svg" width="44" height="44" alt=""> | **[Русский](README.ru.md)**<br>This page in Russian; each text keeps the language it was published in |
+| <img src="guide/icons/shelves.svg" width="56" height="56" alt=""> | **[Shelves](guide/SHELVES.md)**<br>Texts by subject, one page per shelf |
+| <img src="guide/icons/series.svg" width="56" height="56" alt=""> | **[Series](guide/SERIES.md)**<br>Texts that are parts of one sequence, in reading order |
+| <img src="guide/icons/catalog.svg" width="56" height="56" alt=""> | **[Texts by year](guide/CATALOG.md)**<br>Every text by the year it was first published |
+| <img src="guide/icons/knowledge.svg" width="56" height="56" alt=""> | **[Knowledge corner](guide/KNOWLEDGE.md)**<br>What the texts claim and what that rests on; then the [knowledge views](knowledge/views/README.md) |
+| <img src="guide/icons/read.svg" width="56" height="56" alt=""> | **[How to read](#how-to-read)**<br>What these texts are and are not, in five lines |
+| <img src="guide/icons/languages.svg" width="56" height="56" alt=""> | **[Русский](README.ru.md)**<br>This page in Russian; each text keeps the language it was published in |
 
 **On this page:** [The shelf](#the-shelf) · [At a glance](#at-a-glance) · [Two layers in time](#two-layers-in-time) · [What the texts rest on](#what-the-texts-rest-on) · [About and contact](#about-and-contact) · [Earlier version of this page](#earlier-version-of-this-page)
 
@@ -48,11 +48,11 @@ To change something: [CONTRIBUTING.md](CONTRIBUTING.md); agents start at [AGENTS
 
 Every text drawn as a book spine on its subject shelf: how much there is on each subject, and in which language.
 
-<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/shelf-mobile.en.svg"><img src="guide/figures/shelf.en.svg" alt="The shelf: every text of the hub as a book spine on its subject shelf. Spine height is the number of words; the left half is the Russian text, the right half the English text, a dashed outline means that language is missing."></picture>
+<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/shelf-mobile.en.svg"><img src="guide/figures/shelf.en.svg" alt="The shelf: how many texts each subject shelf holds and in which languages (Russian and English, Russian only, English only). Wide screens: one spine per text, height = words; phones: one bar per shelf."></picture>
 
 <details><summary>Figure description</summary>
 
-Every text of the hub drawn as a book spine on its subject shelf. Spine height is the number of words in the longer language version. The left half of a spine is the Russian text, the right half the English text; a filled half means the text exists in that language, a dashed outline means it does not.
+Every text of the hub drawn as a book spine on its subject shelf. Spine height is the number of words in the longer language version. The left half of a spine is the Russian text, the right half the English text; a filled half means the text exists in that language, a dashed outline means it does not. On a phone the same data is one bar per shelf, longest first, split into texts in both languages, Russian only and English only.
 
 </details>
 

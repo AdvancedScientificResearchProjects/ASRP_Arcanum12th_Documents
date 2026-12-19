@@ -13,7 +13,7 @@ Production telephony and voice AI agents on telephone lines (the series "Product
 
 Reading order, language of each part and links: [Production Telephony Systems](../series/production-telephony-systems.md).
 
-- **Part 1: [Voice AI systems based on Jambonz: from telephony to human-machine dialogue](../../documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/README.md)**<br>2025-10-21 · RU and EN · pictures kept 0 of 5
+- **Part 1: [Voice AI systems based on Jambonz: from telephony to human-machine dialogue](../../documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/README.md)**<br>2025-10-21 · RU and EN
 - **Part 2: [How a Call Works in Programmable Telephony: Inbound, Outbound, Leg A, and Leg B](../../documents/anatomy-of-a-phone-call/README.md)**<br>— · RU and EN · pictures kept 1 of 1
 - **Part 3: [Why Production Telephony Breaks Not on the API, But on State Reconciliation](../../documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/README.md)**<br>— · RU and EN · pictures kept 1 of 1
 - **Part 4: [The Voice AI Agent That Doesn't Own the Phone Call: Four Channels, Honest Constraints, and an Agent That Calls Itself](../../documents/the-voice-ai-agent-that-doesnt-own-the-call/README.md)**<br>— · RU and EN · pictures kept 1 of 1

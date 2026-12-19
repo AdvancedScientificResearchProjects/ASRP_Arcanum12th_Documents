@@ -16,10 +16,10 @@
 
 ## Остальные тексты полки · 4
 
-- **[Адренохром, или как стать сверхчеловеком—фрагмент курса “Искусство сновиденья—первые врата”](../../guide/texts/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.ru.md)**<br>2020-09-25 · рус и англ · фрагмент курса · изображений в хабе 0 из 25
-- **[Одиннадцать или всё двенадцать измерений Вашего сознания—фрагмент курса “Искусство сновиденья—первые врата”](../../guide/texts/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir.ru.md)**<br>2020-09-28 · рус и англ · фрагмент курса · изображений в хабе 0 из 110
-- **[“Что такое сны”—фрагмент курса —“Искусство Сновидений”—“Первые врата” (первая лекция, первого цикла—часть первая)—“Биологические системы связи”](../../guide/texts/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi.ru.md)**<br>2020-11-14 · только рус · фрагмент курса · изображений в хабе 0 из 17
-- **[“Доступ сознания к подсознанию и непосредственному управлению телом”—“Автономной нервной системой”— фрагмент курса—“Искусство Сновиденья”—“Первые врата”](../../guide/texts/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm.ru.md)**<br>2020-12-06 · рус и англ · фрагмент курса · изображений в хабе 0 из 27
+- **[Адренохром, или как стать сверхчеловеком—фрагмент курса “Искусство сновиденья—первые врата”](../../guide/texts/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.ru.md)**<br>2020-09-25 · рус и англ · фрагмент курса
+- **[Одиннадцать или всё двенадцать измерений Вашего сознания—фрагмент курса “Искусство сновиденья—первые врата”](../../guide/texts/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir.ru.md)**<br>2020-09-28 · рус и англ · фрагмент курса
+- **[“Что такое сны”—фрагмент курса —“Искусство Сновидений”—“Первые врата” (первая лекция, первого цикла—часть первая)—“Биологические системы связи”](../../guide/texts/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi.ru.md)**<br>2020-11-14 · только рус · фрагмент курса
+- **[“Доступ сознания к подсознанию и непосредственному управлению телом”—“Автономной нервной системой”— фрагмент курса—“Искусство Сновиденья”—“Первые врата”](../../guide/texts/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm.ru.md)**<br>2020-12-06 · рус и англ · фрагмент курса
 
 ## Что говорят утверждения о корпусе про эту полку
 

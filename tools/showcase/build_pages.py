@@ -137,7 +137,7 @@ def card(first, bits):
 
 def pics(d, lang):
     """'pictures 3 of 18' for a text with picture records; '' when it has none."""
-    if not d.img_records:
+    if not d.img_local:   # nothing kept: the count only adds noise to a phone card (totals are in the catalog)
         return ""
     return (f"pictures kept {d.img_local} of {d.img_records}" if lang == "en"
             else f"изображений в хабе {d.img_local} из {d.img_records}")
@@ -161,7 +161,8 @@ def svg_shelf(h, lang):
         desc = ("Every text of the hub drawn as a book spine on its subject shelf. Spine height is the number of words "
                 "in the longer language version. The left half of a spine is the Russian text, the right half the "
                 "English text; a filled half means the text exists in that language, a dashed outline means it does "
-                "not.")
+                "not. On a phone the same data is one bar per shelf, longest first, split into texts in both "
+                "languages, Russian only and English only.")
         leg = ["Left half, cyan: Russian text. Right half, amber: English text.",
                "Filled: the text exists in that language. Dashed outline: it does not.",
                f"Height: words in the longer version (tallest: {num(maxw, lang)})."]
@@ -172,7 +173,9 @@ def svg_shelf(h, lang):
                f"{c['en_only']} · всего слов: {num(c['words'], lang)}"]
         desc = ("Каждый текст хаба нарисован как корешок книги на своей тематической полке. Высота корешка — число "
                 "слов в более длинной языковой версии. Левая половина корешка — русский текст, правая — английский; "
-                "закрашенная половина значит, что текст на этом языке есть, пунктирный контур — что его нет.")
+                "закрашенная половина значит, что текст на этом языке есть, пунктирный контур — что его нет. На "
+                "телефоне те же данные — одна полоса на полку, самые длинные сверху, с делением на тексты на двух "
+                "языках, только на русском и только на английском.")
         leg = ["Левая половина, голубая: русский текст. Правая, янтарная: английский.",
                "Закрашено: текст на этом языке есть. Пунктирный контур: его нет.",
                f"Высота — слова в более длинной версии (самый длинный: {num(maxw, lang)})."]
@@ -626,12 +629,12 @@ FIGS = (("shelf", svg_shelf), ("timeline", svg_timeline), ("evidence", svg_evide
 PHONE_FIGS = (("shelf", svg_shelf_mobile), ("timeline", svg_timeline_mobile), ("evidence", svg_evidence_mobile))
 PHONE_DIR = "guide/figures/phone"
 FIG_ALT = {
-    ("shelf", "en"): "The shelf: every text of the hub as a book spine on its subject shelf. Spine height is the number "
-                     "of words; the left half is the Russian text, the right half the English text, a dashed outline "
-                     "means that language is missing.",
-    ("shelf", "ru"): "Полка: каждый текст хаба как корешок книги на своей тематической полке. Высота корешка — число "
-                     "слов; левая половина — русский текст, правая — английский, пунктирный контур значит, что текста "
-                     "на этом языке нет.",
+    ("shelf", "en"): "The shelf: how many texts each subject shelf holds and in which languages (Russian and English, "
+                     "Russian only, English only). Wide screens: one spine per text, height = words; phones: one bar "
+                     "per shelf.",
+    ("shelf", "ru"): "Полка: сколько текстов на каждой тематической полке и на каких языках (русский и английский, "
+                     "только русский, только английский). На широком экране — корешок на каждый текст, высота — число "
+                     "слов; на телефоне — одна полоса на полку.",
     ("timeline", "en"): "When the texts were published: one square per text in its year of first publication, coloured "
                         "by shelf, with a column for texts without a date.",
     ("timeline", "ru"): "Когда тексты были опубликованы: один квадрат на текст в году первой публикации, цвет — полка, "
@@ -742,7 +745,7 @@ ICON_DIR = "guide/icons"
 
 
 def icon(name):
-    return f'<img src="{ICON_DIR}/{name}.svg" width="44" height="44" alt="">'
+    return f'<img src="{ICON_DIR}/{name}.svg" width="56" height="56" alt="">'
 
 
 def start_here(lang):
@@ -1154,13 +1157,18 @@ def build_shelf_page(tp, lang, h):
     rest = [d for d in ds if d.series[0] not in series]
     for sid, sd in series.items():
         sd.sort(key=lambda d: (d.series[1] or 0, d.slug))
+        # part labels as on the series page (data/series.yaml: e.g. "10b" for the second half of part ten)
+        plabel = ({x.slug: lab for lab, x in series_rows(h.series_by_id[sid], h)} if sid in h.series_by_id else {})
+        if plabel:
+            order = [x.slug for _, x in series_rows(h.series_by_id[sid], h)]
+            sd.sort(key=lambda d: order.index(d.slug) if d.slug in order else len(order))
         out.append(f"\n## {t['series']}: {h.series_names[sid][lang]} · {len(sd)} {plural(len(sd), lang)}\n")
         if sid in h.series_by_id:
             out.append(("Reading order, language of each part and links: " if lang == "en" else
                         "Порядок чтения, язык каждой части и ссылки: ") +
                        f"[{h.series_by_id[sid]['title_' + lang]}](../series/{sid}{s}.md).\n")
         for d in sd:
-            out.append(card(f"{t['part'].capitalize()} {d.series[1] or '—'}: {card_link(d, lang, '../../')}",
+            out.append(card(f"{t['part'].capitalize()} {plabel.get(d.slug, d.series[1] or '—')}: {card_link(d, lang, '../../')}",
                             [d.date or "—", lang_label(d, lang), pics(d, lang)]))
     if rest:
         title = t["other_texts"] if series else t["text"] + ("s" if lang == "en" else "ы")
@@ -1513,12 +1521,14 @@ def _series_fig_text(sr, rows, lang):
         return dict(title=f"Memoir in {parts} parts: published over {days} days", part="Part", words="words",
                     sub=f"{len(rows)} entries (part ten is split in two), published {first} to {last} on the school's site.",
                     leg="Left bar: Russian, right bar: English. Dashed: no text in that language. Height: words.",
+                    leg_phone="Upper bar: Russian, lower bar: English. Dashed: no text in that language. Length: words.",
                     desc="Word count and language of each memoir entry.", ru="RU", en="EN")
     return dict(title=f"Мемуары в {parts} частях: опубликованы за {days} {plural(days, 'ru', ('день', 'дня', 'дней'))}",
                 part="Ч.", words="слов",
                 sub=f"{len(rows)} записей (десятая часть разделена на две), опубликованы {ru_date(first)} – "
                     f"{ru_date(last)} на сайте школы.",
                 leg="Слева: русский, справа: английский. Пунктир: текста на этом языке нет. Высота: слова.",
+                leg_phone="Верхняя полоса: русский, нижняя: английский. Пунктир: текста на этом языке нет. Длина: слова.",
                 desc="Число слов и язык каждой записи мемуаров.", ru="RU", en="EN")
 
 
@@ -1552,7 +1562,7 @@ def svg_series_mobile(h, lang, sr):
     rows = series_rows(sr, h)
     t = _series_fig_text(sr, rows, lang)
     mx = max(v for _, d in rows for v in d.words_by.values())
-    p = S.PhoneFigure(t["title"], [t["sub"], t["leg"]], _series_desc(t, rows), lang)
+    p = S.PhoneFigure(t["title"], [t["sub"], t["leg_phone"]], _series_desc(t, rows), lang)
     y = p.top
     L0, W = 118, PW - 118 - PM
     for part, d in rows:
