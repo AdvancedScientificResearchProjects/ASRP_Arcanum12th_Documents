@@ -91,57 +91,31 @@ document:
   - target: hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c6-crystals-change-eeg-one-weak-source
     relation: qualifies
     strength: direct
-    note_en: 'The hub audit reads the claim ''crystals change EEG'' as resting on one uncontrolled study (Lai 2012) plus a
-      dowsing preprint (Vukovic 2023): exactly the two works this article offers.'
     finding: f-crystal-chakra-both-works-show-crystal-influence
-    note_ru: 'Аудит хаба читает утверждение «кристаллы меняют ЭЭГ» как опирающееся на одно неконтролируемое исследование (Lai
-      2012) и препринт на лозоходстве (Vukovic 2023): ровно две работы этой статьи.'
   - target: hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c7-gland-map-zero-empirical-sources
     relation: undermines
     strength: thematic
-    note_en: The hub names "the chakra article" among sources of the chakra-plexus-gland map and counts them as zero empirical
-      sources; that this is the present article is probable, not confirmed.
     finding: f-crystal-chakra-seven-centres-to-neuroendocrine-structures
-    note_ru: Хаб называет «статью о чакрах» среди источников соответствия «чакра — сплетение и железа» и считает их нулём
-      эмпирических источников; тождество «статьи о чакрах» с этой статьёй вероятно, но не подтверждено.
   - target: hyperbolic-daat-crystal:f-p3-model-catalog-literature-chakra-article-gdv-no-validated-endocrine-link
     relation: undermines
     strength: direct
-    note_en: The article's statement that electrophotonic imaging records radiation correlating with neural activity and endocrine
-      balance is audited by the hub as uncited and unverified.
     finding: f-crystal-chakra-electrophotonic-imaging-records-em
-    note_ru: Утверждение статьи, что электрофотонная съёмка фиксирует излучение, коррелирующее с нейронной активностью и эндокринным
-      балансом, хаб оценивает как не подкреплённое источниками и непроверенное.
   - target: hyperbolic-daat-crystal:f-p3-model-catalog-literature-serpent-power-no-glands-plexuses
     relation: qualifies
     strength: direct
-    note_en: The article cites the Satchakra-nirupana (Avalon 1919); the hub's reading finds the text gives no glands or plexuses,
-      so the article's gland-plexus map is a modern overlay.
     finding: f-crystal-chakra-satchakra-nirupana-symbolism
-    note_ru: Статья ссылается на «Шат-чакра-нирупана» (Avalon 1919); по чтению хаба текст не даёт ни желёз, ни сплетений,
-      значит соответствие «сплетение — железа» — современная надстройка.
   - target: hyperbolic-daat-crystal:p-2-crystal-acts-on-body
     relation: same_topic
     strength: thematic
-    note_en: The article's piezoelectric, resonant and coherence pathways and its neuroendocrine-centre map concern the same
-      question as the DAAT crystal premise; that the study builds on this article is not established.
     finding: f-crystal-chakra-four-testable-pathways
-    note_ru: Пьезоэлектрические, резонансные и когерентные пути статьи и карта нейроэндокринных центров касаются того же вопроса,
-      что и посылка DAAT-кристалла; что исследование опирается на эту статью, не установлено.
   - target: research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects
     relation: qualifies
     strength: thematic
-    note_en: Lai 2012 as retold has no control or sham, so expectancy is not excluded; the hub holds crystal and biofield
-      effects follow belief.
     finding: f-crystal-chakra-lai-2012-design
-    note_ru: У Lai 2012 в пересказе нет контроля или имитации, поэтому ожидание не исключено; хаб считает, что эффекты кристаллов
-      и биополя следуют за верой.
   - target: research-hub:c-hyperbolic-field-theory-supports-biological-effect
     relation: qualifies
     strength: thematic
-    note_en: The article itself says hyperbolic-field claims lack stable experimental support.
     finding: f-crystal-chakra-hyperbolic-fields-no-experimental-support
-    note_ru: Сама статья говорит, что утверждения о гиперболических полях не имеют устойчивой экспериментальной поддержки.
   links_other_hubs:
   - target: 'course: id c5273db3-e078-4485-8e0d-6795bf8dab1f (from metadata.yaml course_id; course title not stated in the
       article)'

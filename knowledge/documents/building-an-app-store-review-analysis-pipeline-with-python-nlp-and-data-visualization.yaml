@@ -65,10 +65,6 @@ document:
   - target: global-forecasting-system:t-main
     relation: same_topic
     strength: direct
-    note_en: The article names GFS as the research motivation and proposes app-review sentiment as a possible input signal;
-      the hub study documents GFS and its inputs but records no app-review stream.
-    note_ru: Статья называет GFS мотивацией исследования и предлагает тональность отзывов как возможный входной сигнал; исследование
-      в хабе описывает GFS и его входы, но потока отзывов приложений не фиксирует.
     finding: f-appstore-nlp-gfs-motivation
   links_other_hubs:
   - target: 'code: github.com/Kapustin2000/appstore-insights'
@@ -79,13 +75,13 @@ document:
   shielding_ru: null
   open_questions_en:
   - Which app is 'App X' (astrology/lifestyle) and is it an ASRP product?
-  - Is app-review sentiment used anywhere in GFS code or data (hub study records free-text dream inputs)?
+  - Is app-review sentiment used anywhere in GFS code or data?
   - Do the repository results match the charts (not opened)?
   - The percentages for the issue categories do not sum to 100; how are they computed (share of negative reviews mentioning
     each)?
   open_questions_ru:
   - Какое приложение скрывается за «App X» (астрология/лайфстайл) и является ли оно продуктом ASRP?
-  - Используется ли тональность отзывов где-либо в коде или данных GFS (исследование в хабе фиксирует свободные тексты снов)?
+  - Используется ли тональность отзывов где-либо в коде или данных GFS?
   - Совпадают ли результаты в репозитории с графиками (не открывался)?
   - Проценты категорий проблем в сумме не дают 100; как они считаются (доля негативных отзывов, упоминающих каждую)?
   verification:
