@@ -4,7 +4,7 @@
 
 # Shelves
 
-The 68 texts on 7 subject shelves. A text stands on one shelf; its folder stays in `documents/`. By year: [texts by year](CATALOG.md). The topic pages kept from before this guide: [topics/](../topics/README.md).
+The 68 texts on 8 subject shelves. A text stands on one shelf; its folder stays in `documents/`. By year: [texts by year](CATALOG.md). The topic pages kept from before this guide: [topics/](../topics/README.md).
 
 <picture><source media="(max-width: 600px)" srcset="../guide/figures/phone/shelf-mobile.en.svg"><img src="../guide/figures/shelf.en.svg" alt="The shelf: every text of the hub as a book spine on its subject shelf. Spine height is the number of words; the left half is the Russian text, the right half the English text, a dashed outline means that language is missing."></picture>
 
@@ -14,7 +14,8 @@ Every text of the hub drawn as a book spine on its subject shelf. Spine height i
 
 </details>
 
-- **[AI and software engineering](shelves/ai-and-software.md)** — texts: 13 · RU and EN: 11 · Russian only: 1 · English only: 1. AI agents, local language models, developer tools, NLP pipelines and voice systems in telephony.
+- **[AI and software engineering](shelves/ai-and-software.md)** — texts: 9 · RU and EN: 7 · Russian only: 1 · English only: 1. AI agents, local language models, developer tools and NLP pipelines.
+- **[Telephony and voice AI](shelves/telephony.md)** — texts: 4 · RU and EN: 4 · Russian only: 0 · English only: 0. Production telephony and voice AI agents on telephone lines (the series "Production Telephony Systems").
 - **[Electronics and operating systems](shelves/electronics-and-systems.md)** — texts: 7 · RU and EN: 1 · Russian only: 6 · English only: 0. Electronics basics, buses and protocols, memory elements, operating systems and embedded systems.
 - **[ASRP research and biomedicine](shelves/asrp-research.md)** — texts: 5 · RU and EN: 4 · Russian only: 1 · English only: 0. Essays and reviews in a research register on crystals, biological systems, neurointerfaces and time-based hypotheses.
 - **[Dreaming and consciousness](shelves/dreaming-and-consciousness.md)** — texts: 6 · RU and EN: 4 · Russian only: 2 · English only: 0. Fragments of the course "The Art of Dreaming" and related lectures on perception, the assembly point and the body.
@@ -24,7 +25,7 @@ Every text of the hub drawn as a book spine on its subject shelf. Spine height i
 
 ## Where a shelf differs from the knowledge record
 
-The shelf is set in [`data/shelves.yaml`](data/shelves.yaml). For 11 texts it differs from the topic written in the text's knowledge record (`knowledge/documents/<folder>.yaml`); the record is not changed.
+The shelf is set in [`data/shelves.yaml`](data/shelves.yaml). For 15 texts it differs from the topic written in the text's knowledge record (`knowledge/documents/<folder>.yaml`); the record is not changed.
 
 - [Biologically harmonized neurointerfaces: from invasive electrodes to autologous organoids](../documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/README.md) — knowledge record says: AI and software engineering · shelf here: ASRP research and biomedicine · why: A review of neurointerfaces; the research shelf names neurointerfaces in its scope.
 - [Communication Protocols: The Language of Electronic Devices](../documents/communication-protocols-the-language-of-electronic-devices/README.md) — knowledge record says: AI and software engineering · shelf here: Electronics and operating systems · why: Electronic protocols; the electronics shelf names protocols in its scope.
@@ -37,3 +38,7 @@ The shelf is set in [`data/shelves.yaml`](data/shelves.yaml). For 11 texts it di
 - [How I found my way home or events that change us forever—part six](../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/README.md) — knowledge record says: Magic, artifacts and esoteric systems · shelf here: Memoir and reflections · why: Part six of the memoir series; the other parts are on the memoir shelf.
 - [How to Call the “Other Side”, or About the Phenomenon of Electronic Voice](../documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/README.md) — knowledge record says: Electronics and operating systems · shelf here: Magic, artifacts and esoteric systems · why: Part of the series "Magical technologies"; its first part is on the Magic shelf.
 - [“What Are Dreams”—a fragment of the course—“The Art of Dreaming”—“First Gates” (first lecture, first cycle—part one)—“Biological Communication Systems”](../documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/README.md) — knowledge record says: Electronics and operating systems · shelf here: Dreaming and consciousness · why: A fragment of the course "The Art of Dreaming".
+- [How a Call Works in Programmable Telephony: Inbound, Outbound, Leg A, and Leg B](../documents/anatomy-of-a-phone-call/README.md) — knowledge record says: AI and software engineering · shelf here: Telephony and voice AI · why: Part 2 of the series "Production Telephony Systems"; it has its own shelf, split out of AI and software.
+- [Voice AI systems based on Jambonz: from telephony to human-machine dialogue](../documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/README.md) — knowledge record says: AI and software engineering · shelf here: Telephony and voice AI · why: Part 1 of the series "Production Telephony Systems"; it has its own shelf, split out of AI and software.
+- [Why Production Telephony Breaks Not on the API, But on State Reconciliation](../documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/README.md) — knowledge record says: AI and software engineering · shelf here: Telephony and voice AI · why: Part 3 of the series "Production Telephony Systems"; it has its own shelf, split out of AI and software.
+- [The Voice AI Agent That Doesn't Own the Phone Call: Four Channels, Honest Constraints, and an Agent That Calls Itself](../documents/the-voice-ai-agent-that-doesnt-own-the-call/README.md) — knowledge record says: AI and software engineering · shelf here: Telephony and voice AI · why: Part 4 of the series "Production Telephony Systems"; it has its own shelf, split out of AI and software.

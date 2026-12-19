@@ -5,6 +5,8 @@
 > [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Воспоминания и размышления](../shelves/memoir-and-reflections.ru.md) · [English](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/README.md) | Русский
 >
 > **Запись уголка знаний:** [how-i-found-my-way-home-or-events-that-change-us-forever-part-eight.yaml](../../knowledge/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight.yaml) · [находок: 30](../../knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight.yaml), основных: 8, ни одна не выше E1.
+>
+> **Серия:** [Как я нашёл дорогу домой](../series/how-i-found-my-way-home.ru.md), часть 8 из 11 · [← часть 7: Как я нашел дорогу домой или события, которые меняют нас навсегда—часть седьмая](how-i-found-my-way-home-or-events-that-change-us-forever-part-seven.ru.md) · [часть 9: Как я нашел дорогу домой или события, которые меняют нас навсегда—часть девятая →](how-i-found-my-way-home-or-events-that-change-us-forever-part-nine.ru.md)
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Автор рассказывает о собственном наблюдении странного летающего объекта в 1998 году, о рассказе знакомого о проникновении в аппарат, металл которого стал мягким, как глина, и о газетных и свидетельских материалах о советских дисковидных аппаратах, и подаёт их как единую линию доводов, что такие аппараты существовали в Казахской ССР.
 
 Шла весна 1998 года, СССР уже не существовало, и в бывших советских республиках творился полный хаос.

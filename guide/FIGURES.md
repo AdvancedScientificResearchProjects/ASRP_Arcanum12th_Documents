@@ -4,7 +4,7 @@
 
 # Figures
 
-The three figures are drawn by `tools/showcase/build_pages.py` with the showcase SVG helpers and palette
+The figures (three for the whole hub, one for the memoir series) are drawn by `tools/showcase/build_pages.py` with the showcase SVG helpers and palette
 (`tools/showcase/showcase_svg.py`, ported from the ASRP Agents Hierarchy), from the same data as the hub's earlier
 pictures. Each figure is checked with the hierarchy's SVG instrument (`audit_svg`: frame, overlap, minimum size at
 830 px, contrast, at least three colours); all must return PASS.
@@ -23,6 +23,10 @@ instrument at 390 px. What to look at on a real phone: [phone check](qa/PHONE_CH
 - **What the texts rest on.** Files: `guide/figures/evidence.en.svg · guide/figures/evidence.ru.svg`; phone:
   `guide/figures/phone/evidence-mobile.en.svg · guide/figures/phone/evidence-mobile.ru.svg`. Data:
   `knowledge/findings/*.yaml` (tier, evidence level, record status), `knowledge/claims.yaml`.
+- **The memoir series.** Files: `guide/figures/series-memoir.en.svg · guide/figures/series-memoir.ru.svg`; phone:
+  `guide/figures/phone/series-memoir-mobile.en.svg · guide/figures/phone/series-memoir-mobile.ru.svg`. Data: `published_at`
+  and `languages` in `documents/*/metadata.yaml`, word counts of `content.*.md`, the order in `guide/data/series.yaml`.
+  Shown on the [series page](series/how-i-found-my-way-home.md).
 - **Pictures of the articles (kept, unchanged).** Files: `documents/*/images/*`. Data: each picture's
   `metadata.yaml`; files that survived the export are `original.*`.
 
