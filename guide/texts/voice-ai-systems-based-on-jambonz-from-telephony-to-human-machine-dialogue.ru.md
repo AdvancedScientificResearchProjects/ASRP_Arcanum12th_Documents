@@ -1,0 +1,32 @@
+<!-- Создано скриптом `tools/showcase/build_pages.py` из файлов этого репозитория. Не править руками: менять скрипт или его входные данные и запускать заново. Источник: metadata.yaml папки текста и запись уголка знаний. -->
+
+# Voice AI-системы на базе Jambonz: от телефонии к диалогу человека и машины
+
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [ИИ и программная инженерия](../shelves/ai-and-software.ru.md) · [English](../../documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/README.md) | Русский
+>
+> **Запись уголка знаний:** [voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue.yaml](../../knowledge/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue.yaml) · [находок: 39](../../knowledge/findings/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue.yaml), основных: 8, ни одна не выше E1.
+> **Тезис, как он записан** (что говорит текст, а не верно ли это): Телефония теперь — программируемая инфраструктура: звонок идёт от абонента через PSTN/SIP и SIP-транк в Jambonz, который шлёт вебхук приложению и исполняет возвращённые JSON-глаголы, так что LLM может вести голосовой диалог; автор, инженер с телекоммуникационным образованием, видит в этом всё ту же инженерию сигналов в новой форме.
+
+От экспериментов Попова с радиосвязью до AI-звонков — как телефония стала основой умных коммуникаций
+
+| Поле | Значение |
+|---|---|
+| Полка | [ИИ и программная инженерия](../shelves/ai-and-software.ru.md) |
+| Серия | Production Telephony Systems, часть 1 |
+| Вид текста | объяснение |
+| Тип в выгрузке сайта | `article` |
+| Опубликован | 2025-10-21 |
+| Языки | русский и английский |
+| Изображения | записей: 5, файлов в хабе: 0, утеряно в источнике: 5 |
+| Слов в тексте | 1 562 |
+
+## Читать
+
+- [Текст на русском](../../documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.ru.md)
+- [Текст на английском](../../documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md)
+- [Обе версии на одной странице](../../documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/index.md)
+
+## Файлы
+
+- [Запись из выгрузки сайта](../../documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/metadata.yaml)
+- [Изображения](../../documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/images/)

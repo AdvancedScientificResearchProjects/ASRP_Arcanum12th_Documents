@@ -1,0 +1,32 @@
+<!-- Создано скриптом `tools/showcase/build_pages.py` из файлов этого репозитория. Не править руками: менять скрипт или его входные данные и запускать заново. Источник: metadata.yaml папки текста и запись уголка знаний. -->
+
+# Как я нашел дорогу домой или события, которые меняют нас навсегда—часть третья
+
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Воспоминания и размышления](../shelves/memoir-and-reflections.ru.md) · [English](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/README.md) | Русский
+>
+> **Запись уголка знаний:** [how-i-found-my-way-home-or-events-that-change-us-forever-part-three.yaml](../../knowledge/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three.yaml) · [находок: 25](../../knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-three.yaml), основных: 9, ни одна не выше E1.
+> **Тезис, как он записан** (что говорит текст, а не верно ли это): Говорится, что в 2002 году у Чилболтона появился «ответ» на послание Аресибо в виде кропсёркл, а в тот же год ещё одна пиктограмма (диск, похожий на CD), двоичный ASCII-текст которой первым расшифровал Пол Вигей; автор утверждает, что информацию об ответе подавляют.
+
+В рамках серьёзного научного исследования, выяснилось, что из общего доступа исчезли все материалы.
+
+| Поле | Значение |
+|---|---|
+| Полка | [Воспоминания и размышления](../shelves/memoir-and-reflections.ru.md) |
+| Серия | Как я нашёл дорогу домой, часть 3 |
+| Вид текста | воспоминания |
+| Тип в выгрузке сайта | `article` |
+| Опубликован | 2021-06-09 |
+| Языки | русский и английский |
+| Изображения | записей: 4, файлов в хабе: 4, утеряно в источнике: 0 |
+| Слов в тексте | 1 572 |
+
+## Читать
+
+- [Текст на русском](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.ru.md)
+- [Текст на английском](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md)
+- [Обе версии на одной странице](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/index.md)
+
+## Файлы
+
+- [Запись из выгрузки сайта](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/metadata.yaml)
+- [Изображения](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/images/)

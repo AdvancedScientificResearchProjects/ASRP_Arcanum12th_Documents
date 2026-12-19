@@ -1,0 +1,31 @@
+<!-- Создано скриптом `tools/showcase/build_pages.py` из файлов этого репозитория. Не править руками: менять скрипт или его входные данные и запускать заново. Источник: metadata.yaml папки текста и запись уголка знаний. -->
+
+# Социум “Магов”—фрагмент курса “Артефакты”
+
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Магия, артефакты и эзотерические системы](../shelves/magic-and-artifacts.ru.md) · [English](../../documents/the-society-of-magi-a-fragment-of-the-artifacts-course/README.md) | Русский
+>
+> **Запись уголка знаний:** [the-society-of-magi-a-fragment-of-the-artifacts-course.yaml](../../knowledge/documents/the-society-of-magi-a-fragment-of-the-artifacts-course.yaml) · [находок: 27](../../knowledge/findings/the-society-of-magi-a-fragment-of-the-artifacts-course.yaml), основных: 7, ни одна не выше E0.
+> **Тезис, как он записан** (что говорит текст, а не верно ли это): Маг всё больше работает сознанием, настроенным на каналы Гения Земли, а не физическим телом, и в конце пути входит в самадхи — необратимую консервацию физического тела, ожидающую перехода в «Магонию»; это учение, данных нет.
+
+Социум “Магов” и “Социум” людей это социумы разных видов существ.
+
+| Поле | Значение |
+|---|---|
+| Полка | [Магия, артефакты и эзотерические системы](../shelves/magic-and-artifacts.ru.md) |
+| Вид текста | фрагмент курса |
+| Тип в выгрузке сайта | `lesson` |
+| Опубликован | 2024-03-03 |
+| Языки | русский и английский |
+| Изображения | записей: 11, файлов в хабе: 0, утеряно в источнике: 11 |
+| Слов в тексте | 2 732 |
+
+## Читать
+
+- [Текст на русском](../../documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md)
+- [Текст на английском](../../documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md)
+- [Обе версии на одной странице](../../documents/the-society-of-magi-a-fragment-of-the-artifacts-course/index.md)
+
+## Файлы
+
+- [Запись из выгрузки сайта](../../documents/the-society-of-magi-a-fragment-of-the-artifacts-course/metadata.yaml)
+- [Изображения](../../documents/the-society-of-magi-a-fragment-of-the-artifacts-course/images/)
