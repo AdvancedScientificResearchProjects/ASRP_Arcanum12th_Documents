@@ -2083,11 +2083,9 @@ sources:
   - documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:89
   attribution: explicit
   resolution: resolved
-  resolution_note_en: Title, two authors and DOI 10.33425/2690-8077.1119 are printed in the example output; the research hub
-    records that DOI as the GFS forecasting paper (Japan Journal of Research, 2024). The article calls it a sample and does
+  resolution_note_en: Title, two authors and DOI 10.33425/2690-8077.1119 are printed in the example output. The article calls it a sample and does
     not discuss its content.
-  resolution_note_ru: Название, два автора и DOI 10.33425/2690-8077.1119 напечатаны в примере вывода; хаб исследований фиксирует
-    этот DOI как статью GFS о прогнозировании (Japan Journal of Research, 2024). Статья называет её примером и не обсуждает
+  resolution_note_ru: Название, два автора и DOI 10.33425/2690-8077.1119 напечатаны в примере вывода. Статья называет её примером и не обсуждает
     содержание.
   asrp_ref: global-forecasting-system
   as_of: '2026-12-09'
@@ -2161,14 +2159,13 @@ sources:
   - documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:12
   attribution: implicit
   resolution: probable
-  resolution_note_en: The article names hyperbolically modulated fields and blood plasma but no study or device; it plausibly
-    corresponds to the research-hub hyperbolic studies (platform, blood plasma). Not confirmed by the text.
+  resolution_note_en: The article names hyperbolically modulated fields and blood plasma but no study or device.
   asrp_ref: hyperbolic-platform
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0102
   resolution_note_ru: Статья называет гиперболически модулированные поля и плазму крови, но не называет ни исследование, ни
-    устройство; вероятно соответствует гиперболическим исследованиям хаба (платформа, плазма крови). Текстом не подтверждено.
+    устройство.
 - id: asrp-power-of-attraction-article
   kind: own-publication
   title: '''The power of attraction or the 6th systemic channel of the Genius of planet Earth and the layout in the Tarot
@@ -10239,11 +10236,9 @@ sources:
   attribution: named
   resolution: unresolved
   resolution_note_en: The text names the artifact "DAAT Ver. 2.0" and says its growth began from crystals bought at Mount
-    Shasta. The ASRP research corner hyperbolic-daat-crystal studies a DAAT crystal; the text does not say they are the same
-    object or cite the study.
+    Shasta. The text cites no study.
   resolution_note_ru: Текст называет артефакт «DAAT Ver. 2.0» и говорит, что его рост начался с кристаллов, купленных у горы
-    Шаста. Исследовательский уголок ASRP hyperbolic-daat-crystal изучает кристалл DAAT; текст не говорит, что это тот же объект,
-    и не цитирует исследование.
+    Шаста. Текст не цитирует никакого исследования.
   asrp_ref: hyperbolic-daat-crystal
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -13261,8 +13256,7 @@ sources:
   - documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/content.en.md:133
   attribution: named
   resolution: unresolved
-  resolution_note_en: The text names 'my broader Global Forecasting System (GFS) research' without a link; the research hub
-    has the study global-forecasting-system.
+  resolution_note_en: The text names 'my broader Global Forecasting System (GFS) research' without a link.
   asrp_ref: global-forecasting-system
   as_of: '2026-12-09'
   checked: '2026-12-09'
@@ -13270,12 +13264,10 @@ sources:
   identification:
     by: manual
     via: []
-    note: '«Исследования GFS» автора: собственная работа; см. DOI 10.33425/2690-8077.1119 и 10.17605/OSF.IO/P9KHU (хронология
-      asrp.tech) — связь с этой записью не подтверждена статьёй.'
+    note: '«Исследования GFS» автора: собственная работа; статья на неё не ссылается.'
     checked: '2026-12-09'
     record: run/resolved/b2-sources.yaml
-  resolution_note_ru: Текст называет «моё более широкое исследование Global Forecasting System (GFS)» без ссылки; в исследовательском
-    хабе есть исследование global-forecasting-system.
+  resolution_note_ru: Текст называет «моё более широкое исследование Global Forecasting System (GFS)» без ссылки.
 - id: gillespie-2025
   kind: article
   title: REST vs. GraphQL vs. tRPC
@@ -16481,7 +16473,7 @@ sources:
       по названию, но PDF не читал.
     checked: '2026-12-09'
     record: run/resolved/b2-sources.yaml
-  resolution_note_ru: Напечатаны название, первый автор, год и URL PDF; исследование DAAT хаба также проверяет эту работу.
+  resolution_note_ru: Напечатаны название, первый автор, год и URL PDF.
   appraisal:
     basis: full-text
     design: n/a
@@ -19997,8 +19989,7 @@ sources:
     note: ResearchGate blocks scripts; no DOI
     checked: '2026-12-14'
     record: run/resolved/fv-out-*.json
-  resolution_note_ru: В статье напечатаны название и URL ResearchGate; год не напечатан (заметки исследовательского хаба называют
-    её Miraglia 2025, здесь не проверено).
+  resolution_note_ru: В статье напечатаны название и URL ResearchGate; год не напечатан.
 - id: monier-williams-1899
   kind: book
   title: Monier-Williams, Sanskrit-English Dictionary, entry cakra
@@ -21734,8 +21725,7 @@ sources:
     note: page returned 200 but DOI not found in Crossref and article text not matched; DOI dropped
     checked: '2026-12-14'
     record: run/resolved/fv-out-*.json
-  resolution_note_ru: Напечатан только URL; работа не открывалась, поэтому название и авторы неизвестны. Аудит исследовательского
-    хаба говорит, что ни один из источников карты чакр не измеряет железу или сплетение.
+  resolution_note_ru: Напечатан только URL; работа не открывалась, поэтому название и авторы неизвестны.
   appraisal:
     basis: full-text
     design: n/a

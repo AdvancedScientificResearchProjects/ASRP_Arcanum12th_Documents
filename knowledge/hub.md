@@ -178,7 +178,7 @@ school text retells an ASRP study by name. No claim has an `explains` member tha
 | d-crystals-chakras-… | hyperbolic-daat-crystal:f-p3-…-c7-gland-map-zero-empirical-sources · …-serpent-power-no-glands-plexuses · …-chakra-article-gdv-no-validated-endocrine-link | undermines · qualifies · undermines |
 | d-crystals-chakras-… | research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects · research-hub:c-hyperbolic-field-theory-supports-biological-effect | qualifies · qualifies |
 | d-building-an-app-store-… | global-forecasting-system:t-main | same_topic/direct |
-| d-market-of-magical-forms-… · d-covid-19-taught-me-… | hyperbolic-daat-crystal:t-main | same_topic (DAAT by name only) · qualifies (claim) |
+| d-market-of-magical-forms-… · d-covid-19-taught-me-… | hyperbolic-daat-crystal:t-main | same_topic · qualifies (claim) |
 | d-tochka-sborki-… · d-i-see-you-… · d-market-of-magical-forms-… | hyperbolic-daat-crystal:p-5-centre-to-assembly-point | same_topic |
 | d-what-is-cocoon-… · d-ovsyannikova-banchenko-hypothesis-p2 | hyperbolic-daat-crystal:t-main | same_topic |
 | d-how-i-found-my-way-home parts 4-9 and ten-II (7 documents) | uap-reverse-engineering:p-archives-record-not-validate / t-main | same_topic |
@@ -186,9 +186,9 @@ school text retells an ASRP study by name. No claim has an `explains` member tha
 | d-what-are-dreams-… · d-psychokinesis-… · d-does-magic-exist | research-hub:c-em-schumann-mechanism-is-hypothesis | same_topic (record) · qualifies (claim) |
 | d-what-are-dreams-… · d-psychokinesis-… | research-hub:c-percipient-and-psi-style-reports-unestablished | same_topic (record) |
 | d-adrenochrome-… · d-artifacts-amulets-… | research-hub:c-dream-forecasting-mechanism-hypotheses-untested | same_topic (record) · qualifies (claim, Gaia) |
-| d-adrenochrome-… · d-consciousness-access-… | research-hub:c-banchenko-papers-misstate-duane-kline-kox | same_topic (direct for consciousness-access: Kox 2014) |
+| d-adrenochrome-… · d-consciousness-access-… | research-hub:c-banchenko-papers-misstate-duane-kline-kox | same_topic |
 | d-artifacts-amulets-… · d-ovsyannikova-banchenko-hypothesis-p2 | research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects | same_topic (record) · qualifies (claim) |
-| d-docling-… | global-forecasting-system:t-main | same_topic (the demo prints the GFS paper) |
+| d-docling-… | global-forecasting-system:t-main | same_topic |
 | d-adrenochrome-… | global-forecasting-system:f-p2-literature-notes-and-bem-precognition-lovelock1989-gaia-not-intelligent | same_topic |
 
 **Where an article is stronger than its outside source:** `c-ans-control-stronger-than-sources`, `c-ufo-series-reads-sources-stronger`,
