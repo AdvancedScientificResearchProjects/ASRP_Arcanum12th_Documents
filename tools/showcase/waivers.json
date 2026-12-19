@@ -16,6 +16,246 @@
    "path": ".gitignore",
    "commit": "HEAD",
    "reason": "adds __pycache__/, *.pyc and .pytest_cache/ so the showcase tests leave no build output in commits; the two existing lines are kept."
+  },
+  {
+   "path": "documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md",
+   "commit": "HEAD",
+   "reason": "adds a note that the English translation is pending and the text is the Russian original; no author wording changed."
+  },
+  {
+   "path": "documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/index.md",
+   "commit": "HEAD",
+   "reason": "adds a note that the English translation is pending and the text is the Russian original; no author wording changed."
+  },
+  {
+   "path": "documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "adds lang_actual: [ru]: content.en.md is the Russian original, so the generator counts the text as RU-only."
+  },
+  {
+   "path": "documents/does-magic-exist/content.en.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/does-magic-exist/index.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/index.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/index.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/index.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/index.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/index.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/index.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/index.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/index.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/index.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/index.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.en.md",
+   "commit": "HEAD",
+   "reason": "image reference updated for the portrait rename .bin -> .jpeg; no other change (EN also drops a machine-translation \"Horizontal Rule\" line)."
+  },
+  {
+   "path": "documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.ru.md",
+   "commit": "HEAD",
+   "reason": "image reference updated for the portrait rename .bin -> .jpeg; no other change."
+  },
+  {
+   "path": "documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/images/photo-by-the-author-of-this-article-lord-banchenko-denis-yurievich/metadata.yaml",
+   "commit": "HEAD",
+   "reason": "portrait local_file renamed original.bin -> original.jpeg (the file is a JPEG); content_type set to image/jpeg."
+  },
+  {
+   "path": "documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/index.md",
+   "commit": "HEAD",
+   "reason": "image reference updated for the portrait rename .bin -> .jpeg; no other change (EN also drops a machine-translation \"Horizontal Rule\" line)."
+  },
+  {
+   "path": "documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/index.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md",
+   "commit": "HEAD",
+   "reason": "three real Vertex AI session ids replaced with the placeholder <session-id>; no other byte changed."
+  },
+  {
+   "path": "documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.ru.md",
+   "commit": "HEAD",
+   "reason": "three real Vertex AI session ids replaced with the placeholder <session-id>; no other byte changed."
+  },
+  {
+   "path": "documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/index.md",
+   "commit": "HEAD",
+   "reason": "three real Vertex AI session ids replaced with the placeholder <session-id>; no other byte changed."
+  },
+  {
+   "path": "documents/market-of-magical-forms-objects-and-technologies/content.en.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/market-of-magical-forms-objects-and-technologies/index.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md",
+   "commit": "HEAD",
+   "reason": "EN list numbering 2,4,...,20 (import artefact) renumbered 1..10; wording untouched."
+  },
+  {
+   "path": "documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/index.md",
+   "commit": "HEAD",
+   "reason": "EN list numbering 2,4,...,20 (import artefact) renumbered 1..10; wording untouched."
+  },
+  {
+   "path": "documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/index.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts: model error line \"The content provided does not match the required format.\" replaced by a visible truncation note (and an RU note on the index); stray \"Horizontal Rule\" line removed."
+  },
+  {
+   "path": "documents/the-society-of-magi-a-fragment-of-the-artifacts-course/index.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts: model error line \"The content provided does not match the required format.\" replaced by a visible truncation note (and an RU note on the index); stray \"Horizontal Rule\" line removed."
+  },
+  {
+   "path": "documents/totem-or-magical-animal-of-power/content.en.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/totem-or-magical-animal-of-power/index.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/index.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
+  },
+  {
+   "path": "documents/what-is-cocoon-the-art-of-dreaming-first-gate/index.md",
+   "commit": "HEAD",
+   "reason": "machine-translation artefacts removed: prompt-leak \"Translate to English\" and literal \"Horizontal Rule\" lines (replaced by --- where a rule was meant); author wording untouched."
   }
  ],
  "added": [
@@ -334,6 +574,13 @@
   {
    "path": "documents/you-have-the-right/metadata.jsonld",
    "reason": "schema.org JSON-LD generated by tools/geo/build_geo.py; new file, no existing byte changed"
+  }
+ ],
+ "renamed": [
+  {
+   "from": "documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/images/photo-by-the-author-of-this-article-lord-banchenko-denis-yurievich/original.bin",
+   "to": "documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/images/photo-by-the-author-of-this-article-lord-banchenko-denis-yurievich/original.jpeg",
+   "reason": "file is a JPEG; extension fixed so it renders; bytes identical (R100)."
   }
  ]
 }
