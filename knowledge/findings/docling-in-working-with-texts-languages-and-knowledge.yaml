@@ -378,7 +378,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0302
@@ -971,10 +971,10 @@ findings:
   assumptions_en: []
   assumptions_ru: []
 - id: f-docling-everything-is-node
-  claim_en: Docling is taught to treat words, sentences, comments, lexical entries and even metadata as nodes in one graph
-    that can be linked.
-  claim_ru: Учится, что Docling трактует слова, предложения, комментарии, лексические статьи и даже метаданные как узлы единого
-    графа, которые можно связывать.
+  claim_en: The article teaches that Docling treats words, sentences, comments, lexical entries and even metadata as nodes in
+    one graph that can be linked.
+  claim_ru: Статья учит, что Docling трактует слова, предложения, комментарии, лексические статьи и даже метаданные как узлы
+    единого графа, которые можно связывать.
   type: teaching
   polarity: positive
   scope_en: null
@@ -1002,7 +1002,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): docling — not-in-text-read, see f-chk-docling-9.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0302
@@ -1048,7 +1048,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): docling — not-in-text-read, see f-chk-docling-10.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0302
