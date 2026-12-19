@@ -5,9 +5,13 @@ Never fetches Git LFS (compares git blob ids).
 Ported from ASRP_Agents_Hierarchy tools/showcase/verify_no_loss.py. Differences, each forced by this hub:
   * the old page is one bilingual README.md (no README.ru.md at the base), so its segments and links must be present
     in BOTH new READMEs; README.ru.md is an added file;
-  * the base is tag pre-showcase-2026-12, created on the pinned commit TAG_COMMIT (showcase_facts.py); a clone
-    without the tag is checked against the pinned commit;
-  * additions are allowed under archive/, guide/, tools/, tests/ (the hub had no tools/ or tests/ before), plus the
+  * the base is the pinned commit BASE_COMMIT (showcase_facts.py), an ancestor of main on the rewritten public
+    history (the old tag pre-showcase-2026-12 and its pre-rewrite commit are gone; same tree);
+  * the old README's text is removed from main on purpose (2026-12-19): the archive/ copy is deleted and the old page
+    lives only in git history at the base commit. A "removed" entry in waivers.json (with the base README blob id and
+    a reason) lets H6/H7 count old segments and links that are not on the new pages as removed, and lists the old
+    anchors that are dropped (H15). The entry applies only while the base README blob equals the recorded id;
+  * additions are allowed under guide/, tools/, tests/ (the hub had no tools/ or tests/ before), plus the
     paths listed with a reason under "added" in waivers.json;
   * code-block lines of the old README are whitespace-normalised like the page they are searched in (the
     hierarchy compares a stripped line with a normalised page, which can never match a line with inner runs of
@@ -18,21 +22,21 @@ Ported from ASRP_Agents_Hierarchy tools/showcase/verify_no_loss.py. Differences,
   * optional H14 runs the hierarchy's SVG instrument on guide/figures/*.svg (--audit-svg <hierarchy checkout>).
 
 Hard checks (exit 1 on any failure):
-  H1 base tag (or pinned commit) exists; the tag, if present, points at the pinned commit
+  H1 the pinned base commit exists and is an ancestor of the ref
   H2 every path of the base exists at the ref with the same blob id, except README.md and waived files
   H3 the only modified files are README.md and waived files; nothing deleted or renamed
-  H4 every added path is README.ru.md, lies under archive/, guide/, tools/, tests/, or is a waived addition
-  H5 archive/ README is byte-identical to the base blob
-  H6 every link / image target of the old README is present in README.md and in README.ru.md, waived, or moved
+  H4 every added path is README.ru.md, lies under guide/, tools/, tests/, or is a waived addition
+  H5 retired 2026-12-19 (it checked the byte-identical archive/ copy, which is deleted; see "removed")
+  H6 every link / image target of the old README is present in README.md and in README.ru.md, waived, or removed
   H7 every segment (sentence, table cell, list item, heading) of the old README is present in README.md and in
-     README.ru.md, waived with a reason in waivers.json, or moved: listed under "moved" in waivers.json (with a
-     reason), present in the byte-identical archive copy (H5), and the page links to that archive copy
+     README.ru.md, waived with a reason in waivers.json, or removed (the "removed" entry, see above)
   H8 computed numbers on the pages equal the files (tools/showcase/showcase_facts.py)
   H9 forbidden wording absent from new pages and from waivers.json
   H10 EN and RU READMEs have the same heading structure; no unbalanced bold markers
   H11 no .pyc added
   H13 every SVG/raster of the base is covered by a FIGURES row
-  H15 every anchor of the old README (GitHub heading slug) is on README.md and README.ru.md, as a heading or <a id>
+  H15 every anchor of the old README (GitHub heading slug) is on README.md and README.ru.md, as a heading or <a id>,
+      unless the "removed" entry drops it (anchors of old sections with no counterpart on the current page)
   H14 (optional) every guide/figures/*.svg returns PASS on audit_svg (display width 830, minimum 9 px)
 """
 import argparse
@@ -49,8 +53,7 @@ import showcase_facts as F  # noqa: E402
 ROOT = F.ROOT
 OLD = "README.md"
 NEW = ("README.md", "README.ru.md")
-ADDED_OK = ("archive/", "guide/", "tools/", "tests/")
-ARCHIVE = {"README.md": "archive/README_2026-12-13_pre-showcase.md"}
+ADDED_OK = ("guide/", "tools/", "tests/")
 FORBIDDEN = ["ASRP memory", "memory records", "owner ruling", "решение владельца", "memory-policy"]
 failures = []
 
@@ -120,10 +123,10 @@ def main():
     base = F.base_ref()
     try:
         sha = git("rev-parse", "--verify", base + "^{commit}").strip()
-        ok = sha == F.TAG_COMMIT
-        check("H1 base tag exists", ok, f"{base} -> {sha[:12]}" + ("" if base == F.TAG else " (tag absent in this clone; pinned commit used)"))
+        anc = subprocess.run(["git", "-C", str(ROOT), "merge-base", "--is-ancestor", sha, ref]).returncode == 0
+        check("H1 base commit exists and is an ancestor of the ref", sha == F.BASE_COMMIT and anc, f"{sha[:12]} ancestor={anc}")
     except subprocess.CalledProcessError:
-        check("H1 base tag exists", False, f"{F.TAG} / {F.TAG_COMMIT[:12]}")
+        check("H1 base commit exists and is an ancestor of the ref", False, F.BASE_COMMIT[:12])
         print("RESULT FAIL")
         return 1
 
@@ -144,32 +147,23 @@ def main():
           f"modified={mod} other={other[:3]}")
     added = sorted(x[1] for x in ns if x[0] == "A")
     stray = [p for p in added if p not in NEW and not p.startswith(ADDED_OK) and not any(p == w or (w.endswith("/") and p.startswith(w)) for w in wadd)]
-    check("H4 added files only under archive/ guide/ tools/ tests/ or waived", not stray, f"{len(added)} added; stray: {stray[:5]}")
+    check("H4 added files only under guide/ tools/ tests/ or waived", not stray, f"{len(added)} added; stray: {stray[:5]}")
 
-    ok5 = True
-    for name, arch in ARCHIVE.items():
-        a = git("cat-file", "blob", f"{ref}:{arch}", raw=True) if arch in t1 else None
-        b = git("cat-file", "blob", f"{base}:{name}", raw=True)
-        ok5 &= a == b
-    check("H5 archive README byte-identical to base", ok5)
-
+    print("----  H5 retired: the archive/ copy of the old README was deleted on purpose (see \"removed\" in waivers.json)")
     new = {n: git("cat-file", "blob", f"{ref}:{n}", raw=True).decode("utf-8") if n in t1 else "" for n in NEW}
     o = git("cat-file", "blob", f"{base}:{OLD}", raw=True).decode("utf-8")
-    moved = {}
-    for w in waivers.get("moved", []):
-        if w["from"] == OLD and w.get("reason") and w["to"] in t1 and ARCHIVE.get(OLD) == w["to"] and ok5:
-            arch_text = git("cat-file", "blob", f"{ref}:{w['to']}", raw=True).decode("utf-8")
-            for n in w.get("pages", NEW):
-                if f"]({w['to']})" in new.get(n, ""):
-                    moved[n] = arch_text
-    lost_links, lost_segs, waived, nmoved = [], [], 0, 0
+    o_blob = git("rev-parse", f"{base}:{OLD}").strip()
+    rem = [w for w in waivers.get("removed", []) if w.get("from") == OLD and w.get("reason") and w.get("blob") == o_blob]
+    removed_ok = bool(rem)
+    dropped_anchors = {a for w in rem for a in w.get("anchors", [])}
+    lost_links, lost_segs, waived, nrem, nrem_links = [], [], 0, 0, 0
     for n in NEW:
         nn = norm(new[n])
-        arch_n = moved.get(n)
         lw = {w["text"] for w in waivers["links"] if w["file"] == n}
         for ln in sorted(links(o)):
             if ln not in links(new[n]) and ln not in lw:
-                if arch_n is not None and ln in links(arch_n):
+                if removed_ok:
+                    nrem_links += 1
                     continue
                 lost_links.append((n, ln))
         sw = [w for w in waivers["segments"] if w["file"] == n]
@@ -179,20 +173,21 @@ def main():
             if any(s.startswith(w["text"]) or w["text"] in s for w in sw):
                 waived += 1
                 continue
-            if arch_n is not None and s in norm(arch_n):
-                nmoved += 1
+            if removed_ok:
+                nrem += 1
                 continue
             lost_segs.append((n, s[:110]))
     nl, nseg = len(links(o)), len(segments(o))
     check("H6 every old link/image target present in README.md and README.ru.md", not lost_links,
-          f"{nl} targets x 2 pages; missing: {lost_links[:5]}")
-    check("H7 every old segment present or waived", not lost_segs, f"{nseg} segments x 2 pages; {waived} waived; {nmoved} moved to {ARCHIVE[OLD]}; missing {len(lost_segs)}: {lost_segs[:6]}")
+          f"{nl} targets x 2 pages; {nrem_links} removed on purpose; missing: {lost_links[:5]}")
+    check("H7 every old segment present or waived", not lost_segs, f"{nseg} segments x 2 pages; {waived} waived; {nrem} removed on purpose (base README blob {o_blob[:12]}); missing {len(lost_segs)}: {lost_segs[:6]}")
 
     sys.path.insert(0, str(HERE))
     from build_pages import gh_slugs  # noqa: E402
     want_a = gh_slugs(o)
-    miss_a = [(n, a) for n in NEW for a in want_a if a not in set(gh_slugs(new[n]))]
-    check("H15 every old README anchor kept on both READMEs", not miss_a, f"{len(want_a)} anchors x 2 pages; missing {miss_a[:4]}")
+    miss_a = [(n, a) for n in NEW for a in want_a if a not in set(gh_slugs(new[n])) and a not in dropped_anchors]
+    check("H15 every old README anchor kept on both READMEs or dropped by the removed entry", not miss_a,
+          f"{len(want_a)} anchors x 2 pages; {len(dropped_anchors & set(want_a))} dropped; missing {miss_a[:4]}")
 
     f = F.facts()
     common = [f"| {f['texts']} |", f"| {f['both']} / {f['ru_only']} / {f['en_only']} |", f"| {f['shelves']} |",

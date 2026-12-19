@@ -20,10 +20,10 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
-# Base of the showcase layer: the hub's README as on the default branch (main), at the tip of the
-# knowledge-corner branch this layer is stacked on (README.md there is byte-identical to main's).
-TAG = "pre-showcase-2026-12"
-TAG_COMMIT = "e9b53298d0a345ab08685ee1a24d9e725bc2179c"
+# Base of the showcase layer: the hub as on main right after PR #6 (knowledge corner), before the showcase layer.
+# Pinned by commit id on the rewritten public history (2026-12-19). It has the same tree as the pre-rewrite commit
+# e9b5329 that the old tag pre-showcase-2026-12 named; that tag and commit no longer exist on the remote.
+BASE_COMMIT = "0e7df17dfe0024bfe914417389bbd58c01d475fe"
 LANGS = ("en", "ru")
 SHELVES = ROOT / "guide" / "data" / "shelves.yaml"
 SERIES = ROOT / "guide" / "data" / "series.yaml"
@@ -34,10 +34,8 @@ def git(*args):
 
 
 def base_ref():
-    """The tag when this clone has it, else the pinned commit (the tag is created on that commit)."""
-    r = subprocess.run(["git", "-C", str(ROOT), "rev-parse", "--verify", "-q", TAG + "^{commit}"],
-                       capture_output=True, text=True)
-    return TAG if r.returncode == 0 else TAG_COMMIT
+    """The pinned base commit (an ancestor of main, so every full clone has it)."""
+    return BASE_COMMIT
 
 
 def read_yaml(p: Path):

@@ -24,7 +24,7 @@ def _has_base():
                           capture_output=True).returncode == 0
 
 
-@unittest.skipUnless(_has_base(), "base pre-showcase-2026-12 / pinned commit not present in this clone (git fetch --tags)")
+@unittest.skipUnless(_has_base(), "pinned base commit (showcase_facts.BASE_COMMIT) not present in this clone (shallow clone?)")
 class ShowcaseTests(unittest.TestCase):
     def test_verify_no_loss_passes(self):
         r = subprocess.run([sys.executable, "-B", str(ROOT / "tools/showcase/verify_no_loss.py")], capture_output=True, text=True)
@@ -65,10 +65,13 @@ class ShowcaseTests(unittest.TestCase):
                         "provisional/pending", "asrp-portfolio-public", "Investment inquiries"):
                 self.assertNotIn(bad, t, f"{name}: {bad}")
 
-    def test_archive_is_byte_identical(self):
-        for name, arch in B.ARCHIVE.items():
-            old = subprocess.run(["git", "-C", str(ROOT), "show", f"{F.base_ref()}:{name}"], capture_output=True, check=True).stdout
-            self.assertEqual((ROOT / arch).read_bytes(), old)
+    def test_archive_removed_and_unlinked(self):
+        # the old README's archive copy was removed on purpose (waivers.json "removed"); nothing may point at it
+        self.assertFalse((ROOT / "archive").exists())
+        tracked = [p for p in F.git("ls-files").splitlines() if p.endswith((".md", ".txt", ".py", ".json", ".jsonld"))]
+        hits = [p for p in tracked if "README_2026-12-13_pre-showcase" in (ROOT / p).read_text(encoding="utf-8", errors="replace")
+                and p not in ("tests/showcase/test_showcase.py",)]
+        self.assertEqual(hits, [])
 
     def test_new_relative_links_resolve(self):
         tracked = set(F.git("ls-files", "-z").split("\0")) - {""}

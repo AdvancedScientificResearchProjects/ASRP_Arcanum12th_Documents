@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Build the showcase layer: README.md, README.ru.md, guide/*.md, guide/shelves/, guide/texts/, guide/figures/*.svg,
-archive/, and the hub_snapshot block of metadata.yaml.
+"""Build the showcase layer: README.md, README.ru.md, guide/*.md, guide/shelves/, guide/texts/, guide/figures/*.svg
+and the hub_snapshot block of metadata.yaml.
 
     python3 tools/showcase/build_pages.py           # write every output
     python3 tools/showcase/build_pages.py --check   # exit 1 if any output is stale (nothing is written)
 
-Ported from ASRP_Agents_Hierarchy tools/showcase/build_pages.py. The old README is kept byte for byte in archive/
-(copied from the base tag's git blob, never retyped); both new READMEs link to it and keep every old anchor as an
-<a id> stub (OLD_ANCHORS). The landing page follows the public ASRP_Research_Hub: language switch, title, hero banner
+Ported from ASRP_Agents_Hierarchy tools/showcase/build_pages.py. The old README's text was removed from main on purpose
+(2026-12-19; it stays in git history at the base commit); both new READMEs keep every old anchor that has a
+counterpart on the current page as an <a id> stub next to that section (OLD_ANCHORS). The landing page follows the public ASRP_Research_Hub: language switch, title, hero banner
 (showcase_hero.py), what this is / how to read, passport, counts line, icon "Start here" table, "On this page". Numbers come from tools/showcase/showcase_facts.py. Nothing outside
-README.md, README.ru.md, archive/, guide/ and the hub_snapshot block of metadata.yaml is written.
+README.md, README.ru.md, guide/ and the hub_snapshot block of metadata.yaml is written.
 """
 from __future__ import annotations
 
@@ -32,18 +32,12 @@ import showcase_notices as N  # noqa: E402
 
 ROOT = F.ROOT
 GEN = "tools/showcase/build_pages.py"
-ARCHIVE = {"README.md": "archive/README_2026-12-13_pre-showcase.md"}
 SHELF_FILL = ["navy", "green", "amber", "teal", "rose", "violet", "grey", "sand"]
 
 
 def old(name):
     return subprocess.run(["git", "-C", str(ROOT), "show", f"{F.base_ref()}:{name}"], capture_output=True,
                           check=True).stdout.decode("utf-8")
-
-
-def old_bytes(name):
-    return subprocess.run(["git", "-C", str(ROOT), "show", f"{F.base_ref()}:{name}"], capture_output=True,
-                          check=True).stdout
 
 
 # ------------------------------------------------------------------ words
@@ -714,20 +708,28 @@ def glance(c, lang):
     return "\n".join([head, "|---|---:|"] + [f"| {a} | {b} |" for a, b in rows])
 
 
-# Anchors of the earlier README pages (the base page and the showcase page that carried it in full). Every one is
-# kept on both new READMEs, as a heading of the same name or as an <a id> stub in "Earlier version of this page", so
-# old links into the page still land on it. verify_no_loss.py H15 checks the base page's anchors.
-OLD_ANCHORS = [
-    "arcanum12th-documents-hub", "arcanum12th-documents-hub-1", "хаб-документов-arcanum12th",
-    "хаб-документов-arcanum12th-1", "start-here", "at-a-glance", "two-layers-in-time", "what-the-texts-rest-on",
-    "the-hub-page-as-it-was", "с-чего-начать", "коротко-в-цифрах", "два-слоя-во-времени", "на-что-опираются-тексты",
-    "страница-хаба-в-прежнем-виде", "quick-navigation--быстрая-навигация", "overview--обзор", "english", "русский",
-    "documents-index--индекс-документов", "topic-entry-points--тематические-точки-входа",
-    "search-examples--примеры-поиска", "hub-snapshot--срез-хаба", "structure--структура", "security--безопасность",
-    "asrp-ecosystem--экосистема-asrp", "related-public-repositories--сопутствующие-публичные-репозитории",
-    "patent-portfolio--патентное-портфолио", "patent-applications-of-the-inventors--патентные-заявки-изобретателей",
-    "contact--контакты", "navigation-index--навигационный-индекс",
-]
+# Anchors of the earlier README pages (the base page and the showcase page that carried it in full), grouped by the
+# section of the current page that covers the same ground. Each group is written as <a id> stubs at its @@A:<key>@@
+# marker (a stub is skipped where the page has that anchor as a heading), so old links into the page land on the
+# matching section. Anchors of old sections with no counterpart (the folder tree, search examples, the page as it
+# was) are dropped; verify_no_loss.py H15 accepts them only through the "removed" entry in waivers.json.
+OLD_ANCHORS = {
+    "top": ["arcanum12th-documents-hub", "arcanum12th-documents-hub-1", "хаб-документов-arcanum12th",
+            "хаб-документов-arcanum12th-1"],
+    "how": ["overview--обзор", "english", "русский"],
+    "start": ["start-here", "с-чего-начать", "quick-navigation--быстрая-навигация",
+              "navigation-index--навигационный-индекс", "documents-index--индекс-документов",
+              "topic-entry-points--тематические-точки-входа"],
+    "glance": ["at-a-glance", "коротко-в-цифрах", "hub-snapshot--срез-хаба"],
+    "layers": ["two-layers-in-time", "два-слоя-во-времени"],
+    "rest": ["what-the-texts-rest-on", "на-что-опираются-тексты"],
+    "about": ["security--безопасность", "asrp-ecosystem--экосистема-asrp",
+              "related-public-repositories--сопутствующие-публичные-репозитории",
+              "patent-portfolio--патентное-портфолио",
+              "patent-applications-of-the-inventors--патентные-заявки-изобретателей", "contact--контакты"],
+}
+DROPPED_ANCHORS = ["the-hub-page-as-it-was", "страница-хаба-в-прежнем-виде", "search-examples--примеры-поиска",
+                   "structure--структура"]
 
 
 def gh_slugs(md):
@@ -811,8 +813,6 @@ def start_here(lang):
 def build_readme(lang, h):
     c = h.counts()
     m = meta()
-    arch = ARCHIVE["README.md"]
-    tag = F.TAG
     hero = f"![{hero_alt(c, lang)}](guide/figures/hero-banner.{lang}.svg)"
     ns = len(h.series_list)
     nn = sum(bool(N.notice_ids(d.slug)) for d in h.docs)
@@ -821,11 +821,13 @@ def build_readme(lang, h):
 
 # Arcanum12th Documents Hub
 
+@@A:top@@
+
 <!-- {L['en']['gen']} -->
 
 {hero}
 
-<a id="how-to-read"></a>
+<a id="how-to-read"></a>@@A:how@@
 **What this is.** The free public texts of the **Arcanum12th (12thArcanum) school**, as the school published them:
 lectures and course fragments, essays on Magic and the castes, memoirs and how-to guides, plus later engineering
 articles by ASRP authors. They are the school's teachings and its authors' opinions, **not ASRP research**: no text
@@ -846,9 +848,11 @@ the authors' texts are not changed.
 
 ## Start here
 
+@@A:start@@
+
 {start_here('en')}
 
-**On this page:** [The shelf](#the-shelf) · [At a glance](#at-a-glance) · [Two layers in time](#two-layers-in-time) · [What the texts rest on](#what-the-texts-rest-on) · [About and contact](#about-and-contact) · [Earlier version of this page](#earlier-version-of-this-page)
+**On this page:** [The shelf](#the-shelf) · [At a glance](#at-a-glance) · [Two layers in time](#two-layers-in-time) · [What the texts rest on](#what-the-texts-rest-on) · [About and contact](#about-and-contact)
 
 Also kept as they were: the [documents index](documents/README.md) and the [topic index](topics/README.md). How the
 pages and figures are made: [guide](guide/README.md), [figures](guide/FIGURES.md), [phone check](guide/PHONE_CHECK.md).
@@ -862,12 +866,16 @@ Every text drawn as a book spine on its subject shelf: how much there is on each
 
 ## At a glance
 
+@@A:glance@@
+
 Every number here is counted from the files by
 [`tools/showcase/showcase_facts.py`](tools/showcase/showcase_facts.py).
 
 {glance(c, 'en')}
 
 ## Two layers in time
+
+@@A:layers@@
 
 The dates in the site export split the shelf in two: the school's teaching texts and memoirs come first, the
 engineering and research articles come later, and a group of texts has no date at all. The captions under the
@@ -876,6 +884,8 @@ picture are computed from the same dates.
 {fig('timeline', 'en')}
 
 ## What the texts rest on
+
+@@A:rest@@
 
 These are teachings, opinions, memoirs, course fragments and how-to guides, not studies. The knowledge corner in
 [`knowledge/`](knowledge/README.md) reads each text and keeps two separate answers: whether the record is right
@@ -886,6 +896,8 @@ or an opinion stays `E0` however it is worded). Details: [guide/KNOWLEDGE.md](gu
 
 ## About and contact
 
+@@A:about@@
+
 - **Texts:** by their authors at the Arcanum12th school; the school's site: [arcanum12th.education](https://arcanum12th.education/).
 - **Repository kept by:** {m['contact']['organization_en']} ({m['contact']['jurisdiction_en']}; {m['contact']['registry']}; [ROR 03v7hjb52]({m['contact']['ror']})) · [asrp.tech]({m['contact']['website']}) · {m['contact']['email']}
 - **Patent applications** named in some texts were filed by the inventors as individuals, not by an ASRP company; none is granted. List and status: [`metadata.yaml`](metadata.yaml) (`patents`).
@@ -893,29 +905,19 @@ or an opinion stays `E0` however it is worded). Details: [guide/KNOWLEDGE.md](gu
 - **Security and privacy:** [SECURITY.md](SECURITY.md). No student personal data is published.
 - **Licence:** Texts: CC BY 4.0, © their authors (attribution: author, title, link). Code and generated pages: CC BY 4.0, Advanced Scientific Research Projects LLC. Third-party material (listed in [NOTICE](NOTICE)) is not covered and belongs to its owners. Takedown requests: info@asrp.tech. Licence file: [LICENSE](LICENSE).
 
-## Earlier version of this page
-
-@@ANCHORS@@
-
-Until 2026-12-13 (base tag `{tag}`) this page was one bilingual README with quick navigation, an overview, a documents
-index, a hub snapshot, the folder structure, a security note, the ASRP ecosystem, a patent list, contact details and a
-navigation index. It is kept byte for byte in [`{arch}`]({arch}); old links to those sections land here. The archived
-copy is not edited, so it still has four lines that are wrong: it uses the word "portfolio" for the patent applications
-(they are applications filed by the inventors as individuals, none granted), names a Kazakh LLP as the organisation (the
-rights holder is Advanced Scientific Research Projects LLC, Florida; the LLP is only the address for patent
-correspondence), lists a private repository as public, and has an empty investment line. Its counts were typed by
-hand; the computed counts are above.
 """
         return _with_stubs(top)
     return _with_stubs(f"""[English](README.md) | Русский
 
 # Хаб документов Arcanum12th
 
+@@A:top@@
+
 <!-- {L['ru']['gen']} -->
 
 {hero}
 
-<a id="how-to-read"></a>
+<a id="how-to-read"></a>@@A:how@@
 **Что это.** Бесплатные публичные тексты **школы Arcanum12th (12thArcanum)** в том виде, в каком их опубликовала
 школа: лекции и фрагменты курсов, эссе о Магии и кастах, воспоминания и практические руководства, а также более поздние
 инженерные статьи авторов ASRP. Это учения школы и мнения её авторов, **а не исследования ASRP**: ни один текст здесь
@@ -936,9 +938,11 @@ hand; the computed counts are above.
 
 ## С чего начать
 
+@@A:start@@
+
 {start_here('ru')}
 
-**На этой странице:** [Полка](#полка) · [Коротко в цифрах](#коротко-в-цифрах) · [Два слоя во времени](#два-слоя-во-времени) · [На что опираются тексты](#на-что-опираются-тексты) · [О хабе и контакты](#о-хабе-и-контакты) · [Прежняя версия страницы](#прежняя-версия-страницы)
+**На этой странице:** [Полка](#полка) · [Коротко в цифрах](#коротко-в-цифрах) · [Два слоя во времени](#два-слоя-во-времени) · [На что опираются тексты](#на-что-опираются-тексты) · [О хабе и контакты](#о-хабе-и-контакты)
 
 В прежнем виде сохранены [индекс документов](documents/README.md) и [индекс тем](topics/README.md). Как сделаны
 страницы и рисунки: [путеводитель](guide/README.ru.md), [рисунки](guide/FIGURES.ru.md),
@@ -953,6 +957,8 @@ hand; the computed counts are above.
 
 ## Коротко в цифрах
 
+@@A:glance@@
+
 Каждое число здесь посчитано по файлам скриптом
 [`tools/showcase/showcase_facts.py`](tools/showcase/showcase_facts.py).
 
@@ -960,12 +966,16 @@ hand; the computed counts are above.
 
 ## Два слоя во времени
 
+@@A:layers@@
+
 Даты в выгрузке сайта делят полку надвое: сначала идут учебные тексты школы и воспоминания, позже — инженерные и
 исследовательские статьи, а у части текстов даты нет вовсе. Подписи под рисунком посчитаны по тем же датам.
 
 {fig('timeline', 'ru')}
 
 ## На что опираются тексты
+
+@@A:rest@@
 
 Это учения, мнения, воспоминания, фрагменты курсов и практические руководства, а не исследования. Уголок знаний в
 [`knowledge/`](knowledge/README.md) читает каждый текст и даёт два отдельных ответа: верна ли запись
@@ -976,6 +986,8 @@ hand; the computed counts are above.
 
 ## О хабе и контакты
 
+@@A:about@@
+
 - **Тексты:** их авторы из школы Arcanum12th; сайт школы: [arcanum12th.education](https://arcanum12th.education/).
 - **Репозиторий ведёт:** {m['contact']['organization_ru']} ({m['contact']['jurisdiction_ru']}; {m['contact']['registry']}; [ROR 03v7hjb52]({m['contact']['ror']})) · [asrp.tech]({m['contact']['website']}) · {m['contact']['email']}
 - **Патентные заявки**, упомянутые в некоторых текстах, подали изобретатели как физические лица, а не компания ASRP; ни один патент не выдан. Список и статус: [`metadata.yaml`](metadata.yaml) (`patents`).
@@ -983,25 +995,19 @@ hand; the computed counts are above.
 - **Безопасность и приватность:** [SECURITY.ru.md](SECURITY.ru.md). Персональные данные учеников не публикуются.
 - **Лицензия:** Тексты: CC BY 4.0, © их авторы (указание авторства: автор, название, ссылка). Код и сгенерированные страницы: CC BY 4.0, Advanced Scientific Research Projects LLC. Материалы третьих лиц (перечислены в [NOTICE](NOTICE)) лицензией не покрываются и принадлежат их владельцам. Запросы на удаление: info@asrp.tech. Файл лицензии: [LICENSE](LICENSE).
 
-## Прежняя версия страницы
-
-@@ANCHORS@@
-
-До 2026-12-13 (базовый тег `{tag}`) эта страница была одним двуязычным README с быстрой навигацией, обзором, индексом
-документов, срезом хаба, структурой папок, заметкой о безопасности, экосистемой ASRP, списком патентов, контактами и
-навигационным индексом. Она сохранена байт в байт в [`{arch}`]({arch}); старые ссылки на эти разделы ведут сюда.
-Архивная копия не правится, поэтому в ней остаются четыре неверные строки: патентные заявки названы «патентным
-портфолио» (это заявки, поданные изобретателями как физическими лицами, ни один патент не выдан), организацией названо
-казахстанское ТОО (правообладатель — Advanced Scientific Research Projects LLC, Флорида; ТОО — только адрес для
-переписки по патентным заявкам), приватный репозиторий указан как публичный, и есть пустая строка об инвестициях.
-Числа в ней набраны вручную; посчитанные числа — выше.
 """)
 
 
 def _with_stubs(page):
-    """Put an <a id> stub for every old anchor the page does not carry as a heading (one line, invisible on GitHub)."""
-    own = set(gh_slugs(page))
-    return page.replace("@@ANCHORS@@", "".join(f'<a id="{a}"></a>' for a in OLD_ANCHORS if a not in own))
+    """At each @@A:<key>@@ marker put an <a id> stub for every old anchor of that group the page does not carry as a
+    heading (invisible on GitHub). A marker whose group needs no stub is removed with its line."""
+    own = set(gh_slugs(re.sub(r"@@A:\w+@@", "", page)))
+    for key, anchors in OLD_ANCHORS.items():
+        stubs = "".join(f'<a id="{a}"></a>' for a in anchors if a not in own)
+        if not stubs:
+            page = page.replace(f"\n\n@@A:{key}@@\n\n", "\n\n")
+        page = page.replace(f"@@A:{key}@@", stubs)
+    return page
 
 
 # ------------------------------------------------------------------ guide pages
@@ -1029,8 +1035,8 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 
 ## How this layer is kept
 
-- Texts, cards, metadata and the old catalog and topic pages are kept as they were; the showcase layer only adds
-  files under `guide/`, `archive/`, `tools/` and `tests/` and rewrites `README.md`.
+- Texts, cards, metadata and the old catalog are kept as they were; the topic pages link to the reading cards in
+  `guide/texts/`. The showcase layer only adds files under `guide/`, `tools/` and `tests/` and rewrites `README.md`.
 - Build: `python3 tools/showcase/build_pages.py` (`--check` to see whether anything is stale).
 - Proof that nothing was lost: `python3 tools/showcase/verify_no_loss.py`; tests: `python3 -m unittest discover -s tests/showcase -t .`.
 - The shelf of each text is set in [`data/shelves.yaml`](data/shelves.yaml); its genre and reading notices in
@@ -1059,8 +1065,8 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 
 ## Как устроен этот слой
 
-- Тексты, карточки, метаданные, прежний каталог и страницы тем сохранены как были; витринный слой только добавляет
-  файлы в `guide/`, `archive/`, `tools/` и `tests/` и переписывает `README.md`.
+- Тексты, карточки, метаданные и прежний каталог сохранены как были; страницы тем ведут на карточки чтения в
+  `guide/texts/`. Витринный слой только добавляет файлы в `guide/`, `tools/` и `tests/` и переписывает `README.md`.
 - Сборка: `python3 tools/showcase/build_pages.py` (`--check` — проверить, не устарело ли что-то).
 - Доказательство, что ничего не потеряно: `python3 tools/showcase/verify_no_loss.py`; тесты: `python3 -m unittest discover -s tests/showcase -t .`.
 - Полка каждого текста задаётся в [`data/shelves.yaml`](data/shelves.yaml), жанр и предупреждения — в
@@ -1517,9 +1523,8 @@ In each, the light and the dark theme.
 
 ## Known in advance
 
-- The texts in `documents/`, the old catalog and topic pages (`documents/README.md`, `topics/`), the knowledge
-  corner's own README and the archived earlier README (`archive/`) are kept as they were and are not adapted for
-  phones; the archived page has wide tables and a folder tree that scroll sideways.
+- The texts in `documents/`, the old catalog and topic pages (`documents/README.md`, `topics/`) and the knowledge
+  corner's own README are not adapted for phones; their wide tables scroll sideways.
 - On a desktop screen the pages show the wide figures; the portrait variants appear only below 600 px.
 
 ## For maintainers
@@ -1571,9 +1576,8 @@ In each, the light and the dark theme.
 
 ## Известно заранее
 
-- Тексты в `documents/`, прежние каталог и страницы тем (`documents/README.md`, `topics/`), собственный README уголка
-  знаний и архивный прежний README (`archive/`) сохранены как были и не адаптированы для телефона; у архивной страницы
-  широкие таблицы и дерево папок прокручиваются вбок.
+- Тексты в `documents/`, прежние каталог и страницы тем (`documents/README.md`, `topics/`) и собственный README уголка
+  знаний не адаптированы для телефона; их широкие таблицы прокручиваются вбок.
 - На экране компьютера страницы показывают широкие рисунки; портретные варианты появляются только при ширине до 600 px.
 
 ## Для сопровождающих
@@ -1914,8 +1918,6 @@ def outputs():
     for rel in [r for r in out if r.endswith(".md")]:
         # phone layout: <picture> with the portrait twin and a folded figure description (tools/showcase/mobile_pictures.py)
         out[rel] = M.for_phone(out[rel], ROOT / rel, out)
-    for name, arch in ARCHIVE.items():
-        out[arch] = old_bytes(name)
     out["metadata.yaml"] = metadata_with_snapshot(h)
     return out
 
