@@ -6,9 +6,9 @@
 
 The figures (three for the whole hub, one for the memoir series) are drawn by `tools/showcase/build_pages.py` with the showcase SVG helpers and palette
 (`tools/showcase/showcase_svg.py`, ported from the ASRP Agents Hierarchy), from the same data as the hub's earlier
-pictures. They use the school's own theme inside the ASRP family (`tools/showcase/theme/arcanum12th-night.json`: the keys,
-fonts and type scale of the public ASRP Research Hub's `asrp-dark.json`, in the school's colours: plum-black night,
-parchment text, gold leaf, moonlight blue). Russian is moonlight blue and English gold in every figure that shows languages. The figures
+pictures. They use the ASRP family palette (`tools/showcase/theme/arcanum12th-night.json`: every colour, font and type size of
+the public ASRP Research Hub's `asrp-dark.json` unchanged, plus four shelf hues; the build fails on drift). Russian is
+sky blue and English gold in every figure that shows languages. The figures
 are self-contained dark cards, so they read the same on GitHub's light and dark page themes. Each figure is checked with the hierarchy's SVG instrument (`audit_svg`: frame, overlap, minimum size at
 830 px, contrast, at least three colours); all must return PASS.
 
@@ -43,7 +43,7 @@ instrument at 390 px. What to look at on a real phone: [phone check](PHONE_CHECK
 
 <details><summary>Figure description</summary>
 
-Every text of the hub drawn as a book spine on its subject shelf. Spine height is the number of words in the longer language version. The left half of a spine is the Russian text, the right half the English text; a filled half means the text exists in that language, a dashed outline means it does not. On a phone the same data is one bar per shelf, longest first, split into texts in both languages, Russian only and English only.
+Every text of the hub drawn as a book spine on its subject shelf. Spine height is the number of words in the longer language version (texts under 2,600 words are drawn at a minimum height). The left half of a spine is the Russian text, the right half the English text; a filled half means the text exists in that language, a dashed outline means it does not. On a phone the same data is one bar per shelf, longest first, split into texts in both languages, Russian only and English only.
 
 </details>
 

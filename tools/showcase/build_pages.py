@@ -32,7 +32,7 @@ import showcase_notices as N  # noqa: E402
 
 ROOT = F.ROOT
 GEN = "tools/showcase/build_pages.py"
-SHELF_FILL = ["sea", "green", "lime", "teal", "rose", "violet", "grey", "sand"]
+SHELF_FILL = ["orange", "green", "lime", "teal", "rose", "violet", "grey", "sand"]
 
 
 def old(name):
@@ -150,8 +150,8 @@ def lower_first(s):
 
 # The one wording of what `proven` means wherever the status is shown (README, guide/KNOWLEDGE*, knowledge views).
 # Only the label is glossed; the schema value `proven` is not renamed.
-PROVEN_GLOSS = {"en": '`proven` = the text really says this (checked against the text), not "true"',
-                "ru": '`proven` = текст действительно это говорит (сверено с текстом), а не «истинно»'}
+PROVEN_GLOSS = {"en": '`proven` = checked against the text: the text says this, not that it is true',
+                "ru": '`proven` = сверено с текстом: текст это говорит, а не «это истинно»'}
 
 
 def notices_legend(lang, up, ds):
@@ -183,31 +183,35 @@ def svg_shelf(h, lang):
     docs = h.docs
     maxw = max(d.words for d in docs)
     label_w, x_sp, spine_h, row_h, pitch, half = 360, 450, 64, 104, 34, 13
+    min_h = 12          # 12 units = 8.3 px at the 830 px column: a short text stays visible, its dashed half readable
+    floor_w = math.ceil(min_h * maxw / spine_h / 100) * 100
     if lang == "en":
         title = f"The shelf: {c['texts']} texts on {c['shelves']} shelves"
         sub = [f"{c['both']} in Russian and English · {c['ru_only']} Russian only · {c['en_only']} English only · "
                f"{num(c['words'], lang)} words in all"]
         desc = ("Every text of the hub drawn as a book spine on its subject shelf. Spine height is the number of words "
-                "in the longer language version. The left half of a spine is the Russian text, the right half the "
+                f"in the longer language version (texts under {num(floor_w, lang)} words are drawn at a minimum height). The left half of a spine is the Russian text, the right half the "
                 "English text; a filled half means the text exists in that language, a dashed outline means it does "
                 "not. On a phone the same data is one bar per shelf, longest first, split into texts in both "
                 "languages, Russian only and English only.")
-        leg = ["Left half, blue: Russian text. Right half, gold: English text.",
+        leg = ["Left half, sky blue: Russian text. Right half, gold: English text.",
                "Filled: the text exists in that language. Dashed outline: it does not.",
-               f"Height: words in the longer version (tallest: {num(maxw, lang)})."]
+               f"Height: words in the longer version (tallest: {num(maxw, lang)}; under {num(floor_w, lang)}: "
+               "minimum height)."]
         scale_lbl = f"{num(5000, lang)} words"
     else:
         title = f"Полка: {c['texts']} {plural(c['texts'], lang)} на {c['shelves']} полках"
         sub = [f"на русском и английском: {c['both']} · только на русском: {c['ru_only']} · только на английском: "
                f"{c['en_only']} · всего слов: {num(c['words'], lang)}"]
         desc = ("Каждый текст хаба нарисован как корешок книги на своей тематической полке. Высота корешка — число "
-                "слов в более длинной языковой версии. Левая половина корешка — русский текст, правая — английский; "
+                f"слов в более длинной языковой версии (тексты короче {num(floor_w, lang)} слов нарисованы минимальной высоты). Левая половина корешка — русский текст, правая — английский; "
                 "закрашенная половина значит, что текст на этом языке есть, пунктирный контур — что его нет. На "
                 "телефоне те же данные — одна полоса на полку, самые длинные сверху, с делением на тексты на двух "
                 "языках, только на русском и только на английском.")
-        leg = ["Левая половина, синяя: русский текст. Правая, золотая: английский.",
+        leg = ["Левая половина, голубая: русский текст. Правая, золотая: английский.",
                "Закрашено: текст на этом языке есть. Пунктирный контур: его нет.",
-               f"Высота — слова в более длинной версии (самый длинный: {num(maxw, lang)})."]
+               f"Высота — слова в более длинной версии (максимум {num(maxw, lang)}; меньше {num(floor_w, lang)}\u00a0— "
+               "минимальная)."]
         scale_lbl = f"{num(5000, lang)} слов"
     top = 230
     H = top + row_h * len(h.topics) + 30
@@ -227,7 +231,7 @@ def svg_shelf(h, lang):
         y0 = top + i * row_h
         ds = sorted((d for d in docs if d.shelf == tp["id"]), key=lambda d: d.sort_key())
         base = y0 + 78
-        for ln, line in enumerate(wrap(fig_name(tp, lang), 17, label_w, True)[:2]):
+        for ln, line in enumerate(wrap(S.keep_tail(fig_name(tp, lang)), 17, label_w, True)[:2]):
             fg.text(MARGIN, y0 + 22 + ln * 22, line, 17, True, maxw=label_w)
         both, ru, en = (sum(len(d.langs) == 2 for d in ds), sum(d.langs == ["ru"] for d in ds),
                         sum(d.langs == ["en"] for d in ds))
@@ -244,7 +248,7 @@ def svg_shelf(h, lang):
         if x_sp + pitch * len(ds) > WIDTH - MARGIN:
             raise SystemExit("shelf too long for the canvas")
         for j, d in enumerate(ds):
-            hh = max(4.0, spine_h * d.words / maxw)
+            hh = max(min_h, spine_h * d.words / maxw)
             x = x_sp + j * pitch
             tip = f"{d.title[lang]} — {num(d.words, lang)} {'words' if lang == 'en' else 'слов'}"
             for k, lg in enumerate(("ru", "en")):
@@ -278,11 +282,14 @@ def svg_timeline(h, lang):
     captions = []
     for r in runs:
         ds = [d for y in r for d in col[y]]
-        top2 = collections.Counter(d.shelf for d in ds).most_common(2)
+        ranked = collections.Counter(d.shelf for d in ds).most_common(3)
+        top2 = ranked[:1] + [r2 for r2 in ranked[1:2]
+                             if r2[1] > 1 and (len(ranked) < 3 or r2[1] > ranked[2][1])]
         span = f"{r[0]}–{r[-1]}" if len(r) > 1 else str(r[0])
         shelves = ", ".join(f"{lower_first(shelf_name(h, k, lang))} {v}" for k, v in top2)
         captions.append(f"{span}: {len(ds)} {plural(len(ds), lang)}; " +
-                        (f"largest shelves: {shelves}." if lang == "en" else f"больше всего: {shelves}."))
+                        ((f"largest shelves: {shelves}." if len(top2) > 1 else f"largest shelf: {shelves}.")
+                         if lang == "en" else f"больше всего: {shelves}."))
     und = col[None]
     nd = sum(d.direct for d in und)
     if lang == "en":
@@ -354,8 +361,8 @@ def svg_evidence(h, lang):
         desc = (f"Evidence levels E0 to E4 of the {c['core']} core findings, per shelf. Bars share one scale; empty "
                 f"levels are printed as 0. Below: the {c['claims']} claims about the whole corpus, stated or open.")
         clabel = f"{c['claims']} claims about the whole corpus (knowledge/claims.yaml)"
-        seg = [(c["claims_stated"], "stated", f"{c['claims_stated']} stated", "passed an independent check"),
-               (c["claims_open"], "open", f"{c['claims_open']} open", "failed it: leads, not findings")]
+        seg = [(c["claims_stated"], "stated", f"{c['claims_stated']} stated", "record passed a check; not proof"),
+               (c["claims_open"], "open", f"{c['claims_open']} open", "failed the check: leads, not findings")]
         foot = (f"All {num(c['findings'], lang)} findings: proven {num(fs.get('proven', 0), lang)} (the text really "
                 f"says it), stated {num(fs.get('stated', 0), lang)}, open {num(fs.get('open', 0), lang)}. "
                 f"Proven is about the record, not about whether the claim is true.")
@@ -367,10 +374,10 @@ def svg_evidence(h, lang):
                "E0 только заявлено · E1 есть документ, данных нет · E2 показано на данных · E3 предрегистрация · "
                "E4 повторено"]
         desc = (f"Уровни доказательности E0–E4 у {c['core']} основных находок по полкам. Шкала у всех полос одна; "
-                f"пустые уровни подписаны нулём. Ниже — {c['claims']} утверждение о корпусе в целом: заявлено или открыто.")
+                f"пустые уровни подписаны нулём. Ниже — {c['claims']} {plural(c['claims'], 'ru', ('утверждение', 'утверждения', 'утверждений'))} о корпусе в целом: заявлено или открыто.")
         clabel = f"Утверждения о корпусе в целом: {c['claims']} (knowledge/claims.yaml)"
-        seg = [(c["claims_stated"], "stated", f"{c['claims_stated']} заявлено", "прошли независимую проверку"),
-               (c["claims_open"], "open", f"{c['claims_open']} открыто", "не прошли: зацепки, не выводы")]
+        seg = [(c["claims_stated"], "stated", f"{c['claims_stated']} заявлено", "запись прошла проверку; не доказательство"),
+               (c["claims_open"], "open", f"{c['claims_open']} открыто", "не прошли проверку: зацепки, не выводы")]
         foot = (f"Все находки ({num(c['findings'], lang)}): подтверждено текстом {num(fs.get('proven', 0), lang)} (текст "
                 f"действительно это говорит), заявлено {num(fs.get('stated', 0), lang)}, открыто "
                 f"{num(fs.get('open', 0), lang)}. «Подтверждено» говорит о записи, а не об истинности утверждения.")
@@ -394,7 +401,7 @@ def svg_evidence(h, lang):
             cx = x0 + k * cellw + 4
             if v:
                 bw = max(3.0, barmax * v / vmax)
-                fg.rect(cx, y + 6, bw, 18, "navy", stroke="line", rx=2)
+                fg.rect(cx, y + 6, bw, 18, "violet", stroke="line", rx=2)
                 fg.text(cx + bw + 6, y + 21, num(v, lang), 15, maxw=cellw - bw - 12)
             else:
                 fg.text(cx, y + 21, "0", 15, fill="muted")
@@ -429,13 +436,13 @@ def svg_shelf_mobile(h, lang):
         title = f"The shelf: {c['texts']} texts on {c['shelves']} shelves"
         sub = [f"{c['both']} in Russian and English · {c['ru_only']} Russian only · {c['en_only']} English only · "
                f"{num(c['words'], lang)} words in all"]
-        leg = [("navy", "Russian and English"), ("violet", "Russian only"), ("amber", "English only")]
+        leg = [("violet", "Russian and English"), ("navy", "Russian only"), ("amber", "English only")]
         foot = "Numbers after a bar: both languages · Russian only · English only."
     else:
         title = f"Полка: {c['texts']} {plural(c['texts'], lang)} на {c['shelves']} полках"
         sub = [f"на русском и английском: {c['both']} · только на русском: {c['ru_only']} · только на английском: "
                f"{c['en_only']} · всего слов: {num(c['words'], lang)}"]
-        leg = [("navy", "на русском и английском"), ("violet", "только на русском"), ("amber", "только на английском")]
+        leg = [("violet", "на русском и английском"), ("navy", "только на русском"), ("amber", "только на английском")]
         foot = "Числа после полосы: оба языка · только русский · только английский."
     desc = svg_shelf(h, lang).split("<desc id=\"d\">", 1)[1].split("</desc>", 1)[0]
     import html as _h
@@ -464,7 +471,7 @@ def svg_shelf_mobile(h, lang):
         y += 2
         x = PM
         unit = barmax / mx
-        for v, col in ((both, "navy"), (ru, "violet"), (en, "amber")):
+        for v, col in ((both, "violet"), (ru, "navy"), (en, "amber")):
             if v:
                 fg.rect(x, y, v * unit - 1, 16, col, rx=2)
                 x += v * unit
@@ -495,11 +502,14 @@ def svg_timeline_mobile(h, lang):
     captions = []
     for r in runs:
         ds = [d for y in r for d in col[y]]
-        top2 = collections.Counter(d.shelf for d in ds).most_common(2)
+        ranked = collections.Counter(d.shelf for d in ds).most_common(3)
+        top2 = ranked[:1] + [r2 for r2 in ranked[1:2]
+                             if r2[1] > 1 and (len(ranked) < 3 or r2[1] > ranked[2][1])]
         span = f"{r[0]}–{r[-1]}" if len(r) > 1 else str(r[0])
         shelves = ", ".join(f"{lower_first(shelf_name(h, k, lang))} {v}" for k, v in top2)
         captions.append(f"{span}: {len(ds)} {plural(len(ds), lang)}; " +
-                        (f"largest shelves: {shelves}." if lang == "en" else f"больше всего: {shelves}."))
+                        ((f"largest shelves: {shelves}." if len(top2) > 1 else f"largest shelf: {shelves}.")
+                         if lang == "en" else f"больше всего: {shelves}."))
     und = col[None]
     nd = sum(d.direct for d in und)
     if lang == "en":
@@ -577,8 +587,8 @@ def svg_evidence_mobile(h, lang):
         desc = (f"Evidence levels E0 to E4 of the {c['core']} core findings, per shelf. Bars share one scale; empty "
                 f"levels are printed as 0. Below: the {c['claims']} claims about the whole corpus, stated or open.")
         clabel = f"{c['claims']} claims about the whole corpus (knowledge/claims.yaml)"
-        seg = [(c["claims_stated"], "stated", f"{c['claims_stated']} stated", "passed an independent check"),
-               (c["claims_open"], "open", f"{c['claims_open']} open", "failed it: leads, not findings")]
+        seg = [(c["claims_stated"], "stated", f"{c['claims_stated']} stated", "record passed a check; not proof"),
+               (c["claims_open"], "open", f"{c['claims_open']} open", "failed the check: leads, not findings")]
         foot = (f"All {num(c['findings'], lang)} findings: proven {num(fs.get('proven', 0), lang)} (the text really "
                 f"says it), stated {num(fs.get('stated', 0), lang)}, open {num(fs.get('open', 0), lang)}. "
                 f"Proven is about the record, not about whether the claim is true.")
@@ -590,10 +600,10 @@ def svg_evidence_mobile(h, lang):
                "E0 только заявлено · E1 есть документ, данных нет · E2 показано на данных · E3 предрегистрация · "
                "E4 повторено"]
         desc = (f"Уровни доказательности E0–E4 у {c['core']} основных находок по полкам. Шкала у всех полос одна; "
-                f"пустые уровни подписаны нулём. Ниже — {c['claims']} утверждение о корпусе в целом: заявлено или открыто.")
+                f"пустые уровни подписаны нулём. Ниже — {c['claims']} {plural(c['claims'], 'ru', ('утверждение', 'утверждения', 'утверждений'))} о корпусе в целом: заявлено или открыто.")
         clabel = f"Утверждения о корпусе в целом: {c['claims']} (knowledge/claims.yaml)"
-        seg = [(c["claims_stated"], "stated", f"{c['claims_stated']} заявлено", "прошли независимую проверку"),
-               (c["claims_open"], "open", f"{c['claims_open']} открыто", "не прошли: зацепки, не выводы")]
+        seg = [(c["claims_stated"], "stated", f"{c['claims_stated']} заявлено", "запись прошла проверку; не доказательство"),
+               (c["claims_open"], "open", f"{c['claims_open']} открыто", "не прошли проверку: зацепки, не выводы")]
         foot = (f"Все находки ({num(c['findings'], lang)}): подтверждено текстом {num(fs.get('proven', 0), lang)} (текст "
                 f"действительно это говорит), заявлено {num(fs.get('stated', 0), lang)}, открыто "
                 f"{num(fs.get('open', 0), lang)}. «Подтверждено» говорит о записи, а не об истинности утверждения.")
@@ -616,7 +626,7 @@ def svg_evidence_mobile(h, lang):
             cx = PM + k * cellw
             if v:
                 bw = max(3.0, barmax * v / vmax)
-                fg.rect(cx, y + 4, bw, 16, "navy", stroke="line", rx=2)
+                fg.rect(cx, y + 4, bw, 16, "violet", stroke="line", rx=2)
                 fg.text(cx + bw + 4, y + 17, num(v, lang), 15, maxw=cellw - bw - 6)
             else:
                 fg.text(cx, y + 17, "0", 15, fill="muted")
@@ -703,7 +713,7 @@ def glance(c, lang):
                 ("Записи об изображениях / файлы в хабе / утеряно в источнике",
                  f"{c['img_records']} / {c['img_local']} / {c['img_missing']}"),
                 ("Уголок знаний: находки / основные / источники", f"{num(c['findings'], lang)} / {c['core']} / {c['sources']}"),
-                ("Утверждения о корпусе в целом: stated / open", f"{c['claims_stated']} / {c['claims_open']}")]
+                ("Утверждения о корпусе в целом: заявлены / открыты", f"{c['claims_stated']} / {c['claims_open']}")]
         head = "| Что | Сколько |"
     return "\n".join([head, "|---|---:|"] + [f"| {a} | {b} |" for a, b in rows])
 
@@ -723,10 +733,11 @@ OLD_ANCHORS = {
     "glance": ["at-a-glance", "коротко-в-цифрах", "hub-snapshot--срез-хаба"],
     "layers": ["two-layers-in-time", "два-слоя-во-времени"],
     "rest": ["what-the-texts-rest-on", "на-что-опираются-тексты"],
-    "about": ["security--безопасность", "asrp-ecosystem--экосистема-asrp",
-              "related-public-repositories--сопутствующие-публичные-репозитории",
-              "patent-portfolio--патентное-портфолио",
-              "patent-applications-of-the-inventors--патентные-заявки-изобретателей", "contact--контакты"],
+    "security": ["security--безопасность"],
+    "eco": ["asrp-ecosystem--экосистема-asrp", "related-public-repositories--сопутствующие-публичные-репозитории"],
+    "patents": ["patent-portfolio--патентное-портфолио",
+                "patent-applications-of-the-inventors--патентные-заявки-изобретателей"],
+    "about": ["contact--контакты", "about-and-contact", "о-хабе-и-контакты"],
 }
 DROPPED_ANCHORS = ["the-hub-page-as-it-was", "страница-хаба-в-прежнем-виде", "search-examples--примеры-поиска",
                    "structure--структура"]
@@ -760,13 +771,13 @@ def meta():
 def passport(lang):
     """The asrp.memory passport line, one language per page, from metadata.yaml (no mount path on a public page)."""
     m = meta()
-    st, cls = m["status"]["badge"].lower(), m["data_classification"]
+    st, vis = m["status"]["badge"].lower(), m["data_classification"].lower()
     if lang == "en":
-        line = (f"> **Passport:** `{m['id']}` · status `{st}` · classification `{cls}` · machine-readable: "
-                f"[`metadata.yaml`](metadata.yaml)")
+        line = (f"> **Passport:** `{m['id']}` · status `{st}` · repository visibility `{vis}` · machine-readable: "
+                f"[`metadata.yaml`](metadata.yaml) · [`CITATION.cff`](CITATION.cff)")
     else:
-        line = (f"> **Паспорт:** `{m['id']}` · статус `{st}` · класс данных `{cls}` · машиночитаемые данные: "
-                f"[`metadata.yaml`](metadata.yaml)")
+        line = (f"> **Паспорт:** `{m['id']}` · статус `{st}` · видимость репозитория `{vis}` · машиночитаемые данные: "
+                f"[`metadata.yaml`](metadata.yaml) · [`CITATION.cff`](CITATION.cff)")
     return "<!-- asrp.memory:passport -->\n" + line
 
 
@@ -782,7 +793,7 @@ ICON_DIR = "guide/icons"
 
 
 def icon(name):
-    return f'<img src="{ICON_DIR}/{name}.svg" width="56" height="56" alt="">'
+    return f'<img src="{ICON_DIR}/{name}.svg" width="44" height="44" alt="">'
 
 
 def start_here(lang):
@@ -792,9 +803,11 @@ def start_here(lang):
                 ("catalog", "[Texts by year](guide/CATALOG.md)", "Every text by the year it was first published"),
                 ("knowledge", "[Knowledge corner](guide/KNOWLEDGE.md)",
                  "What the texts claim and what that rests on; then the [knowledge views](knowledge/views/README.md)"),
-                ("read", "[How to read](#how-to-read)", "What these texts are and are not, in five lines"),
-                ("languages", "[Русский](README.ru.md)",
-                 "This page in Russian; each text keeps the language it was published in")]
+                ("read", "[How to read](#how-to-read)", "What these texts are and are not, in three short paragraphs"),
+                ("sitemap", "[Site map](guide/README.md)",
+                 "Every generated page: guide, figures, reading notices, phone check"),
+                ("agents", "[For agents and maintainers](AGENTS.md)",
+                 "How the pages are built and what never changes; people: [CONTRIBUTING.md](CONTRIBUTING.md)")]
         head = "|   | Section |"
     else:
         rows = [("shelves", "[Полки](guide/SHELVES.ru.md)", "Тексты по темам, страница на каждую полку"),
@@ -803,35 +816,77 @@ def start_here(lang):
                 ("catalog", "[Тексты по годам](guide/CATALOG.ru.md)", "Все тексты по году первой публикации"),
                 ("knowledge", "[Уголок знаний](guide/KNOWLEDGE.ru.md)",
                  "Что утверждают тексты и на что это опирается; затем [виды уголка знаний](knowledge/views/README.ru.md)"),
-                ("read", "[Как читать](#how-to-read)", "Что это за тексты и чем они не являются, в пяти строках"),
-                ("languages", "[English](README.md)",
-                 "Эта страница на английском; каждый текст хранится на языке, на котором вышел")]
+                ("read", "[Как читать](#how-to-read)", "Что это за тексты и чем они не являются, в трёх коротких абзацах"),
+                ("sitemap", "[Карта сайта](guide/README.ru.md)",
+                 "Все сгенерированные страницы: путеводитель, рисунки, предупреждения, проверка на телефоне"),
+                ("agents", "[Агентам и сопровождающим](AGENTS.md)",
+                 "Как собираются страницы и что не меняется никогда; людям: [CONTRIBUTING.ru.md](CONTRIBUTING.ru.md)")]
         head = "|   | Раздел |"
     return "\n".join([head, "|:-:|---|"] + [f"| {icon(i)} | **{t}**<br>{d} |" for i, t, d in rows])
+
+
+ECOSYSTEM = [  # other public ASRP repositories, as listed by the hub's README
+    ("ASRP_Research_Hub", "the registry of ASRP research: studies, publications and their status",
+     "реестр исследований ASRP: исследования, публикации и их статус"),
+    ("ASRP_Ecosystem_Marketing", "the ASRP ecosystem hub, covering what the group has built, what backs it, and how to "
+     "partner or support", "хаб экосистемы ASRP — что построено, чем это подкреплено, как стать партнёром или поддержать"),
+    ("ASRP_ASRP.media_Documents", "media catalogue, interviews, articles and research pieces about ASRP",
+     "медиакаталог: интервью, статьи и материалы об ASRP"),
+    ("ASRP_ASRP.press_Documents", "press and publication documents", "документы прессы и публикаций"),
+]
+
+
+def ecosystem(lang):
+    gh = "https://github.com/AdvancedScientificResearchProjects/"
+    return "\n".join(f"- [{n}]({gh}{n}): {en if lang == 'en' else ru}" for n, en, ru in ECOSYSTEM)
+
+
+def contact_table(lang, m):
+    """The family's contact table (as in the hub's README), plus the school's own rows."""
+    k = m["contact"]
+    if lang == "en":
+        rows = [("Field", "Value"), ("**Texts**", "by their authors at the Arcanum12th school; the school's site: "
+                                                   "[arcanum12th.education](https://arcanum12th.education/)"),
+                ("**Organization**", f"{k['organization_en']} (ASRP LLC), {k['jurisdiction_en']}; {k['registry']}; "
+                                     f"[ROR 03v7hjb52]({k['ror']})"),
+                ("**In Kazakhstan**", "ТОО «Перспективные Научно-Исследовательские Разработки» (ТОО ПНИР)"),
+                ("**Website**", f"[asrp.tech]({k['website']})"),
+                ("**E-mail**", f"{k['email']} — security issues: see [`SECURITY.md`](SECURITY.md)"),
+                ("**Cite**", "[`CITATION.cff`](CITATION.cff)")]
+    else:
+        rows = [("Поле", "Значение"), ("**Тексты**", "их авторы из школы Arcanum12th; сайт школы: "
+                                                     "[arcanum12th.education](https://arcanum12th.education/)"),
+                ("**Организация**", f"{k['organization_ru']} (ASRP LLC), {k['jurisdiction_ru']}; {k['registry']}; "
+                                    f"[ROR 03v7hjb52]({k['ror']})"),
+                ("**В Казахстане**", "ТОО «Перспективные Научно-Исследовательские Разработки» (ТОО ПНИР)"),
+                ("**Веб-сайт**", f"[asrp.tech]({k['website']})"),
+                ("**Эл. почта**", f"{k['email']} — вопросы безопасности: см. [`SECURITY.ru.md`](SECURITY.ru.md)"),
+                ("**Как цитировать**", "[`CITATION.cff`](CITATION.cff)")]
+    out = [f"| {a} | {v} |" for a, v in rows]
+    return "\n".join(out[:1] + ["|---|---|"] + out[1:])
 
 
 def build_readme(lang, h):
     c = h.counts()
     m = meta()
-    hero = f"![{hero_alt(c, lang)}](guide/figures/hero-banner.{lang}.svg)"
+    hero = (f'<div align="center">\n\n<img src="guide/figures/hero-banner.{lang}.svg" width="100%" '
+            f'alt="{hero_alt(c, lang)}">\n\n</div>')
     ns = len(h.series_list)
     nn = sum(bool(N.notice_ids(d.slug)) for d in h.docs)
     if lang == "en":
-        top = f"""English | [Русский](README.ru.md)
+        top = f"""**English | [Русский](README.ru.md)**
 
 # Arcanum12th Documents Hub
 
-@@A:top@@
-
 <!-- {L['en']['gen']} -->
 
-{hero}
-
-<a id="how-to-read"></a>@@A:how@@
+@@A:top@@<a id="how-to-read"></a>@@A:how@@
 **What this is.** The free public texts of the **Arcanum12th (12thArcanum) school**, as the school published them:
 lectures and course fragments, essays on Magic and the castes, memoirs and how-to guides, plus later engineering
 articles by ASRP authors. They are the school's teachings and its authors' opinions, **not ASRP research**: no text
 here is a study, none is peer-reviewed, and **nothing here is medical advice**.
+
+{hero}
 
 **How to read it.** Pick a shelf or a series below; each text is kept in the language it was published in (Russian
 is the main one). The [knowledge corner](guide/KNOWLEDGE.md) records, claim by claim, whether a text really says it
@@ -852,7 +907,7 @@ the authors' texts are not changed.
 
 {start_here('en')}
 
-**On this page:** [The shelf](#the-shelf) · [At a glance](#at-a-glance) · [Two layers in time](#two-layers-in-time) · [What the texts rest on](#what-the-texts-rest-on) · [About and contact](#about-and-contact)
+**On this page:** [The shelf](#the-shelf) · [At a glance](#at-a-glance) · [Two layers in time](#two-layers-in-time) · [What the texts rest on](#what-the-texts-rest-on) · [Security](#security) · [ASRP ecosystem](#asrp-ecosystem) · [Patent applications](#patent-applications) · [Contact](#contact-information) · [Disclaimer](#disclaimer)
 
 Also kept as they were: the [documents index](documents/README.md) and the [topic index](topics/README.md). How the
 pages and figures are made: [guide](guide/README.md), [figures](guide/FIGURES.md), [phone check](guide/PHONE_CHECK.md).
@@ -894,34 +949,65 @@ or an opinion stays `E0` however it is worded). Details: [guide/KNOWLEDGE.md](gu
 
 {fig('evidence', 'en')}
 
-## About and contact
+## Security
+
+@@A:security@@
+
+How to report a problem and what never enters this repository: [`SECURITY.md`](SECURITY.md). No student personal
+data is published.
+
+**License:** texts: CC BY 4.0, © their authors (attribution: author, title, link) · code and generated pages: CC BY
+4.0, Advanced Scientific Research Projects LLC ([`LICENSE`](LICENSE)) · third-party material: [`NOTICE`](NOTICE), not
+covered, belongs to its owners · takedown requests: {m['contact']['email']}.
+
+## ASRP ecosystem
+
+@@A:eco@@
+
+Machine-readable links to the ASRP ecosystem: [`.asrp/project.yaml`](.asrp/project.yaml).
+
+Other public ASRP repositories:
+
+{ecosystem('en')}
+
+## Patent applications
+
+@@A:patents@@
+
+Patent applications named in some texts were filed by the inventors as individuals, not by an ASRP company; none is
+granted: they are applications, not patents. List and status: [`metadata.yaml`](metadata.yaml) (`patents`).
+
+## Contact information
 
 @@A:about@@
 
-- **Texts:** by their authors at the Arcanum12th school; the school's site: [arcanum12th.education](https://arcanum12th.education/).
-- **Repository kept by:** {m['contact']['organization_en']} ({m['contact']['jurisdiction_en']}; {m['contact']['registry']}; [ROR 03v7hjb52]({m['contact']['ror']})) · [asrp.tech]({m['contact']['website']}) · {m['contact']['email']}
-- **Patent applications** named in some texts were filed by the inventors as individuals, not by an ASRP company; none is granted. List and status: [`metadata.yaml`](metadata.yaml) (`patents`).
-- **Related:** the public [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), where ASRP's studies and their status are registered.
-- **Security and privacy:** [SECURITY.md](SECURITY.md). No student personal data is published.
-- **Licence:** Texts: CC BY 4.0, © their authors (attribution: author, title, link). Code and generated pages: CC BY 4.0, Advanced Scientific Research Projects LLC. Third-party material (listed in [NOTICE](NOTICE)) is not covered and belongs to its owners. Takedown requests: info@asrp.tech. Licence file: [LICENSE](LICENSE).
+{contact_table('en', m)}
 
+## Disclaimer
+
+This repository is a **library of the school's texts**, not a publication of research: it keeps the texts as the
+school published them and does not review or validate them. Teachings and opinions stay teachings and opinions
+(`E0`), **nothing here is medical advice**, and a claim marked ⚠ is shown as the text states it and is **not
+independently verified**.
+
+---
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 """
         return _with_stubs(top)
-    return _with_stubs(f"""[English](README.md) | Русский
+    return _with_stubs(f"""**[English](README.md) | Русский**
 
 # Хаб документов Arcanum12th
 
-@@A:top@@
-
 <!-- {L['ru']['gen']} -->
 
-{hero}
-
-<a id="how-to-read"></a>@@A:how@@
+@@A:top@@<a id="how-to-read"></a>@@A:how@@
 **Что это.** Бесплатные публичные тексты **школы Arcanum12th (12thArcanum)** в том виде, в каком их опубликовала
 школа: лекции и фрагменты курсов, эссе о Магии и кастах, воспоминания и практические руководства, а также более поздние
 инженерные статьи авторов ASRP. Это учения школы и мнения её авторов, **а не исследования ASRP**: ни один текст здесь
 не является исследованием, ни один не прошёл рецензирование, и **ничто здесь не является медицинским советом**.
+
+{hero}
 
 **Как читать.** Выберите полку или серию ниже; каждый текст хранится на том языке, на котором вышел (основной —
 русский). [Уголок знаний](guide/KNOWLEDGE.ru.md) по каждому утверждению записывает, действительно ли текст это говорит,
@@ -934,7 +1020,7 @@ or an opinion stays `E0` however it is worded). Details: [guide/KNOWLEDGE.md](gu
 
 {passport('ru')}
 
-{c['texts']} текстов · {c['both']} на русском и английском · {c['shelves']} полок · серий: {ns} · опубликованы в {c['first_year']}–{c['last_year']} гг. · EN/RU
+{c['texts']} текстов · {c['both']} на русском и английском · {c['shelves']} полок · {ns} {plural(ns, 'ru', ('серия', 'серии', 'серий'))} · опубликованы в {c['first_year']}–{c['last_year']} гг. · EN/RU
 
 ## С чего начать
 
@@ -942,7 +1028,7 @@ or an opinion stays `E0` however it is worded). Details: [guide/KNOWLEDGE.md](gu
 
 {start_here('ru')}
 
-**На этой странице:** [Полка](#полка) · [Коротко в цифрах](#коротко-в-цифрах) · [Два слоя во времени](#два-слоя-во-времени) · [На что опираются тексты](#на-что-опираются-тексты) · [О хабе и контакты](#о-хабе-и-контакты)
+**На этой странице:** [Полка](#полка) · [Коротко в цифрах](#коротко-в-цифрах) · [Два слоя во времени](#два-слоя-во-времени) · [На что опираются тексты](#на-что-опираются-тексты) · [Безопасность](#безопасность) · [Экосистема ASRP](#экосистема-asrp) · [Патентные заявки](#патентные-заявки) · [Контакты](#контактная-информация) · [Отказ от ответственности](#отказ-от-ответственности)
 
 В прежнем виде сохранены [индекс документов](documents/README.md) и [индекс тем](topics/README.md). Как сделаны
 страницы и рисунки: [путеводитель](guide/README.ru.md), [рисунки](guide/FIGURES.ru.md),
@@ -984,17 +1070,50 @@ or an opinion stays `E0` however it is worded). Details: [guide/KNOWLEDGE.md](gu
 
 {fig('evidence', 'ru')}
 
-## О хабе и контакты
+## Безопасность
+
+@@A:security@@
+
+Как сообщить о проблеме и что никогда не попадает в репозиторий: [`SECURITY.ru.md`](SECURITY.ru.md). Персональные
+данные учеников не публикуются.
+
+**Лицензия:** тексты: CC BY 4.0, © их авторы (указание авторства: автор, название, ссылка) · код и сгенерированные
+страницы: CC BY 4.0, Advanced Scientific Research Projects LLC ([`LICENSE`](LICENSE)) · материалы третьих лиц:
+[`NOTICE`](NOTICE), лицензией не покрываются и принадлежат владельцам · запросы на удаление: {m['contact']['email']}.
+
+## Экосистема ASRP
+
+@@A:eco@@
+
+Машиночитаемые ссылки на экосистему ASRP: [`.asrp/project.yaml`](.asrp/project.yaml).
+
+Другие публичные репозитории ASRP:
+
+{ecosystem('ru')}
+
+## Патентные заявки
+
+@@A:patents@@
+
+Патентные заявки, упомянутые в некоторых текстах, подали изобретатели как физические лица, а не компания ASRP; ни один
+патент не выдан: это заявки, а не патенты. Список и статус: [`metadata.yaml`](metadata.yaml) (`patents`).
+
+## Контактная информация
 
 @@A:about@@
 
-- **Тексты:** их авторы из школы Arcanum12th; сайт школы: [arcanum12th.education](https://arcanum12th.education/).
-- **Репозиторий ведёт:** {m['contact']['organization_ru']} ({m['contact']['jurisdiction_ru']}; {m['contact']['registry']}; [ROR 03v7hjb52]({m['contact']['ror']})) · [asrp.tech]({m['contact']['website']}) · {m['contact']['email']}
-- **Патентные заявки**, упомянутые в некоторых текстах, подали изобретатели как физические лица, а не компания ASRP; ни один патент не выдан. Список и статус: [`metadata.yaml`](metadata.yaml) (`patents`).
-- **Смежное:** публичный [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), где зарегистрированы исследования ASRP и их статус.
-- **Безопасность и приватность:** [SECURITY.ru.md](SECURITY.ru.md). Персональные данные учеников не публикуются.
-- **Лицензия:** Тексты: CC BY 4.0, © их авторы (указание авторства: автор, название, ссылка). Код и сгенерированные страницы: CC BY 4.0, Advanced Scientific Research Projects LLC. Материалы третьих лиц (перечислены в [NOTICE](NOTICE)) лицензией не покрываются и принадлежат их владельцам. Запросы на удаление: info@asrp.tech. Файл лицензии: [LICENSE](LICENSE).
+{contact_table('ru', m)}
 
+## Отказ от ответственности
+
+Этот репозиторий — **библиотека текстов школы**, а не публикация исследований: он хранит тексты в том виде, в каком
+их опубликовала школа, и не рецензирует и не подтверждает их. Учения и мнения остаются учениями и мнениями (`E0`),
+**ничто здесь не является медицинским советом**, а утверждение с пометкой ⚠ приведено так, как его излагает текст, и
+**не прошло независимую проверку**.
+
+---
+
+**Поддержка:** если эта работа ценна для вас — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 """)
 
 
@@ -1408,9 +1527,9 @@ def build_figures(lang, h):
 
 The figures (three for the whole hub, one for the memoir series) are drawn by `tools/showcase/build_pages.py` with the showcase SVG helpers and palette
 (`tools/showcase/showcase_svg.py`, ported from the ASRP Agents Hierarchy), from the same data as the hub's earlier
-pictures. They use the school's own theme inside the ASRP family (`tools/showcase/theme/arcanum12th-night.json`: the keys,
-fonts and type scale of the public ASRP Research Hub's `asrp-dark.json`, in the school's colours: plum-black night,
-parchment text, gold leaf, moonlight blue). Russian is moonlight blue and English gold in every figure that shows languages. The figures
+pictures. They use the ASRP family palette (`tools/showcase/theme/arcanum12th-night.json`: every colour, font and type size of
+the public ASRP Research Hub's `asrp-dark.json` unchanged, plus four shelf hues; the build fails on drift). Russian is
+sky blue and English gold in every figure that shows languages. The figures
 are self-contained dark cards, so they read the same on GitHub's light and dark page themes. Each figure is checked with the hierarchy's SVG instrument (`audit_svg`: frame, overlap, minimum size at
 830 px, contrast, at least three colours); all must return PASS.
 
@@ -1446,9 +1565,9 @@ instrument at 390 px. What to look at on a real phone: [phone check](PHONE_CHECK
 
 Рисунки (три для всего хаба и один для серии воспоминаний) рисует `tools/showcase/build_pages.py` витринными SVG-помощниками и палитрой
 (`tools/showcase/showcase_svg.py`, перенесены из ASRP Agents Hierarchy) по тем же данным, что и прежние рисунки хаба.
-Они в собственной теме школы внутри семейства ASRP (`tools/showcase/theme/arcanum12th-night.json`: ключи, шрифты и
-шкала кеглей темы `asrp-dark.json` публичного ASRP Research Hub, в цветах школы: сливово-чёрная ночь, пергаментный
-текст, золото, лунно-синий). Где рисунок показывает языки, русский — лунно-синий, английский — золотой. Рисунки — тёмные
+Они в палитре семейства ASRP (`tools/showcase/theme/arcanum12th-night.json`: все цвета, шрифты и кегли темы
+`asrp-dark.json` публичного ASRP Research Hub без изменений плюс четыре цвета полок; при расхождении сборка падает).
+Где рисунок показывает языки, русский — небесно-голубой, английский — золотой. Рисунки — тёмные
 карточки со своим фоном, поэтому одинаково читаются в светлой и тёмной теме GitHub.
 Каждый рисунок проверяется SVG-инструментом иерархии (`audit_svg`: рамка, наложения, минимальный размер при 830 px,
 контраст, не меньше трёх цветов); все должны давать PASS.
@@ -1637,21 +1756,24 @@ def _series_fig_text(sr, rows, lang):
     if lang == "en":
         return dict(title=f"Memoir in {parts} parts: published over {days} days", part="Part", words="words",
                     sub=f"{len(rows)} entries (part ten is split in two), published {first} to {last} on the school's site.",
-                    leg="Left bar: Russian, right bar: English. Dashed: no text in that language. Height: words.",
+                    leg="Left bar: Russian, right bar: English. Dashed: no text in that language. Height: words (scale on the left).",
                     leg_phone="Upper bar: Russian, lower bar: English. Dashed: no text in that language. Length: words.",
-                    desc="Word count and language of each memoir entry.", ru="RU", en="EN")
+                    desc="Word count and language of each memoir entry.", ru="RU", en="EN",
+                    no_ru="no Russian text", no_en="no English text")
     return dict(title=f"Мемуары в {parts} частях: опубликованы за {days} {plural(days, 'ru', ('день', 'дня', 'дней'))}",
                 part="Ч.", words="слов",
                 sub=f"{len(rows)} записей (десятая часть разделена на две), опубликованы {ru_date(first)} – "
                     f"{ru_date(last)} на сайте школы.",
-                leg="Слева: русский, справа: английский. Пунктир: текста на этом языке нет. Высота: слова.",
+                leg="Слева: русский, справа: английский. Пунктир: текста на этом языке нет. Высота: слова (шкала слева).",
                 leg_phone="Верхняя полоса: русский, нижняя: английский. Пунктир: текста на этом языке нет. Длина: слова.",
-                desc="Число слов и язык каждой записи мемуаров.", ru="RU", en="EN")
+                desc="Число слов и язык каждой записи мемуаров.", ru="RU", en="EN",
+                no_ru="нет текста на русском", no_en="нет текста на английском")
 
 
 def _series_desc(t, rows):
     return t["desc"] + " " + "; ".join(
-        f'{t["part"]} {p} {d.date}: RU {d.words_by.get("ru", 0)}, EN {d.words_by.get("en", 0)}' for p, d in rows)
+        f'{t["part"]} {p} {d.date}: ' + ", ".join(f"{lg.upper()} {d.words_by[lg]}" if d.words_by.get(lg) else t["no_" + lg]
+                                                    for lg in ("ru", "en")) for p, d in rows)
 
 
 def svg_series(h, lang, sr):
@@ -1659,16 +1781,22 @@ def svg_series(h, lang, sr):
     t = _series_fig_text(sr, rows, lang)
     mx = max(v for _, d in rows for v in d.words_by.values())
     f = Figure(t["title"], [t["sub"], t["leg"]], _series_desc(t, rows), lang, 420)
-    base, H, bw, x0 = 330, 190, 30, 70
+    base, H, bw, x0, pitch = 330, 190, 30, 124, 92
+    step = 1000 if mx < 5000 else 2000
+    for v in range(step, mx + 1, step):      # word scale: dashed guide lines, labelled on the left
+        gy = base - H * v / mx
+        f.parts.append(f'<line x1="{x0 - 8}" y1="{gy:.1f}" x2="{WIDTH - MARGIN}" y2="{gy:.1f}" '
+                       f'stroke="{S.PALETTE["border"]}" stroke-width="1" stroke-dasharray="3 5"/>')
+        f.text(x0 - 14, gy + 5, num(v, lang), 14, fill="muted", anchor="end")
     for i, (p, d) in enumerate(rows):
-        x = x0 + i * 98
+        x = x0 + i * pitch
         for k, lg in enumerate(("ru", "en")):
             v, bx = d.words_by.get(lg), x + k * (bw + 2)
             if v:
                 f.rect(bx, base - H * v / mx, bw, H * v / mx, "navy" if lg == "ru" else "amber", "line", 2,
                        title=f"{lg.upper()} {v}")
             else:
-                f.rect(bx, base - 30, bw, 30, "bg", "line", 2, dash="4 3", title=f"{lg.upper()}: none")
+                f.rect(bx, base - 10, bw, 10, "bg", "line", 2, dash="4 3", title=f"{lg.upper()}: none")
         f.text(x + bw + 1, base + 26, f'{t["part"]} {p}', 15, True, anchor="middle", maxw=92)
         f.text(x + bw + 1, base + 48, (d.date or "")[5:], 14, fill="muted", anchor="middle", maxw=92)
     f.line(55, base, 1145, base)

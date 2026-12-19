@@ -5,10 +5,10 @@ kept from the public ASRP_Research_Hub's banner (tools/build_visuals.py, hero(),
 commit ead5091; MIT License, Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC: "Permission is hereby
 granted, free of charge, ... The above copyright notice and this permission notice shall be included in all copies or
 substantial portions of the Software."): a self-contained dark card, a figure drawn from the registry's own data, a
-title column with four numbers, a phone twin with the same content. What is the school's own: the colours
-(theme/arcanum12th-night.json: plum-black night, parchment text, gold leaf, moonlight blue), and the picture. The hub
+title column with four numbers, a phone twin with the same content. The colours are the family's
+(theme/arcanum12th-night.json = asrp-dark.json plus four shelf hues); what is the school's own is the picture. The hub
 draws its studies as a network; the school's library is drawn as a dial of twelve divisions (the school's name holds a
-twelve) with one pair of rays per text, grouped in sectors by shelf: the moonlight ray is the Russian text, the gold ray
+twelve) with one pair of rays per text, grouped in sectors by shelf: the sky-blue ray is the Russian text, the gold ray
 the English one, and a ray's length is the number of words in that language; a missing ray means the text does not
 exist in that language. The XII at the centre is a numeral, not a symbol of any teaching; the wheel shows what is in
 the library, not that anything in it is true.
@@ -27,7 +27,7 @@ import showcase_svg as S
 from showcase_svg import PALETTE, Figure, wrap
 
 W = 1000          # as the hub's banner: at GitHub's ~830 px column, 14-unit text is drawn at 11.6 px
-RU_C, EN_C = "navy", "amber"     # moonlight blue and gold, as in every other figure of this hub
+RU_C, EN_C = "navy", "amber"     # sky blue and gold, as in every other figure of this hub
 GAP = 2.4         # empty slots between two shelves on the wheel, in units of one text
 
 T = {
@@ -37,9 +37,9 @@ T = {
            "chips": lambda c: [(str(c["texts"]), "texts"), (str(c["shelves"]), "shelves"),
                                (str(c["both"]), "in RU and EN"),
                                (f"{c['first_year']}–{c['last_year']}", "years published")],
-           "legend": lambda mw: f"One pair of rays per text, grouped by shelf (lilac arcs); no ray: no text in that language; longest ray: {mw:,} words.",
-           "desc_key": "The texts are drawn as a wheel, one pair of rays per text, grouped by shelf (lilac arcs); "
-                       "the twelve rim marks and beads are ornament, not a time scale: the blue ray is the Russian text, the gold ray the English one, a missing ray means no "
+           "legend": lambda mw: f"One pair of rays per text, grouped by shelf (violet arcs); no ray: no text in that language; longest ray: {mw:,} words.",
+           "desc_key": "The texts are drawn as a wheel, one pair of rays per text, grouped by shelf (violet arcs); "
+                       "the twelve rim marks and beads are ornament, not a time scale: the sky-blue ray is the Russian text, the gold ray the English one, a missing ray means no "
                        "text in that language; ray length: words.",
            "key_ru": "Russian", "key_en": "English",
            "lead": "Arcanum12th school, Documents Hub",
@@ -50,9 +50,9 @@ T = {
            "chips": lambda c: [(str(c["texts"]), "текстов"), (str(c["shelves"]), "полок"),
                                (str(c["both"]), "на двух языках"),
                                (f"{c['first_year']}–{c['last_year']}", "годы публикации")],
-           "legend": lambda mw: f"Пара лучей\u00a0— один текст; лучи сгруппированы по полкам (сиреневые дуги); луча нет\u00a0— нет текста на этом языке; самый длинный луч\u00a0— {mw:,} слов.".replace(",", "\u00a0"),
-           "desc_key": "Тексты нарисованы колесом, одна пара лучей на текст, по полкам (сиреневые дуги); двенадцать "
-                       "меток обода и бусин — украшение, а не шкала времени: синий луч — текст на русском, золотой — на английском, луча нет — нет текста на этом языке; длина "
+           "legend": lambda mw: f"Пара лучей\u00a0— один текст; лучи сгруппированы по полкам (фиолетовые дуги); луча нет\u00a0— нет текста на этом языке; самый длинный луч\u00a0— {mw:,} слов.".replace(",", "\u00a0"),
+           "desc_key": "Тексты нарисованы колесом, одна пара лучей на текст, по полкам (фиолетовые дуги); двенадцать "
+                       "меток обода и бусин — украшение, а не шкала времени: голубой луч — текст на русском, золотой — на английском, луча нет — нет текста на этом языке; длина "
                        "луча — число слов.",
            "key_ru": "Русский", "key_en": "Английский",
            "lead": "Школа Arcanum12th, хаб документов",
@@ -68,7 +68,7 @@ def _card(w, h, r=18):
 
 
 class Canvas(Figure):
-    """showcase_svg.Figure without the heading row, on the school's night canvas with a soft glow behind the wheel."""
+    """showcase_svg.Figure without the heading row, on the family's navy canvas with a soft glow behind the wheel."""
 
     def __init__(self, title, desc, lang, width, height, min_font, glow=(0.5, 0.5)):
         self.min_font, self.font = min_font, S.FONT
@@ -143,7 +143,7 @@ def _sectors(sh):
     """Angle (radians, clockwise from 12 o'clock) of every text and the span of every shelf."""
     n = sum(len(ds) for _, ds in sh)
     unit = 2 * math.pi / (n + GAP * len(sh))
-    a = -math.pi / 2 + unit * GAP / 2
+    a = -math.pi / 2 - unit * len(sh[0][1]) / 2      # the first shelf is centred at 12 o'clock, the list follows clockwise
     out = []
     for tp, ds in sh:
         a0 = a
@@ -189,11 +189,11 @@ def _wheel(f, cx, cy, sh, maxw, r0, length, rim, ray_w, lang):
                 f.poly([(b[0] + nx, b[1] + ny), (e[0] + nx, e[1] + ny), (e[0] - nx, e[1] - ny), (b[0] - nx, b[1] - ny)],
                        col, title=lab)
     # medallion with the numeral XII and twelve beads
-    f.circle(cx, cy, r0 - 14, fill="panel_hi", stroke="accent", sw=1.6)
+    f.circle(cx, cy, r0 - 14, fill="panel_hi", stroke="amber", sw=1.6)
     f.circle(cx, cy, r0 - 20, stroke="border", sw=1)
     for k in range(12):
         a = -math.pi / 2 + k * math.pi / 6
-        f.circle(cx + (r0 - 14) * math.cos(a), cy + (r0 - 14) * math.sin(a), 2.2, fill="accent")
+        f.circle(cx + (r0 - 14) * math.cos(a), cy + (r0 - 14) * math.sin(a), 2.2, fill="amber")
     return secs
 
 
@@ -212,12 +212,12 @@ def hero(h, lang, generator):
     sh = _shelves(h)
     maxw = max(max(d.words_by.get(lg, 0) for lg in d.langs) for d in h.docs)
     H = 486
-    cx, cy = 716, H / 2
+    cx, cy = 702, H / 2
     f = Canvas(f"Arcanum12th — {t['title']}", desc(h, lang), lang, W, H, 14, glow=(cx / W, cy / H))
     # right: the reading wheel with its shelf labels
     r0, length, rim = 64, 84, 156
     secs = _wheel(f, cx, cy, sh, maxw, r0, length, rim, 2.3, lang)
-    f.text(cx, cy + 10, "XII", 28, True, fill="accent", anchor="middle")
+    f.text(cx, cy + 10, "XII", 28, True, fill="amber", anchor="middle")
     rl = rim + 20
     for tp, ds, a0, a1, _ in secs:
         m = (a0 + a1) / 2
@@ -229,11 +229,11 @@ def hero(h, lang, generator):
             wc, wn = S.text_width(str(len(ds)), 17, True), S.text_width(nm, 14)
             xs = x - (wc + 8 + wn) / 2
             yy = y - 8 if uy < 0 else y + 20
-            f.text(xs, yy, str(len(ds)), 17, True, fill="accent")
+            f.text(xs, yy, str(len(ds)), 17, True, fill="amber")
             f.text(xs + wc + 8, yy, nm, 14, fill="muted", maxw=200)
             continue
         name = wrap(_nb(tp["short_" + lang], last=False), 14, 126)
-        lines = [(str(len(ds)), 17, True, "accent")] + [(ln, 14, False, "muted") for ln in name]
+        lines = [(str(len(ds)), 17, True, "amber")] + [(ln, 14, False, "muted") for ln in name]
         block = sum(sz + 4 for _, sz, _, _ in lines)
         yy = y - block / 2 + 14
         for s_, sz, bold, col in lines:
@@ -250,7 +250,7 @@ def hero(h, lang, generator):
         f.text(x0, y, ln, 40, True, maxw=rw)
         y += 50
     y -= 30
-    f.rect(x0, y, 56, 3, "accent", rx=1.5)
+    f.rect(x0, y, 56, 3, "amber", rx=1.5)
     y += 30
     for ln in wrap(_nb(t["sub"]), 16, rw):
         f.text(x0, y, ln, 16, fill="muted", maxw=rw)
@@ -260,8 +260,8 @@ def hero(h, lang, generator):
     for i, (big, label) in enumerate(t["chips"](c)):
         r, k = divmod(i, 2)
         bx, by = x0 + k * cw, y + r * 64
-        f.rect(bx, by, 2, 50, "accent" if i == 0 else "border")
-        f.text(bx + 14, by + 24, big, 24, True, fill="accent" if i == 0 else "ink", maxw=cw - 20)
+        f.rect(bx, by, 2, 50, "amber" if i == 0 else "border")
+        f.text(bx + 14, by + 24, big, 24, True, fill="amber" if i == 0 else "ink", maxw=cw - 20)
         if len(wrap(label, 14, cw - 20)) > 1:
             raise SystemExit(f"hero number label too long: {label!r}")
         f.text(bx + 14, by + 45, label, 14, fill="muted", maxw=cw - 20)
@@ -292,7 +292,7 @@ def hero_mobile(h, lang, generator):
         f.text(M, y, ln, 34, True, maxw=inner)
         y += 46
     y -= 26
-    f.rect(M, y, 48, 3, "accent", rx=1.5)
+    f.rect(M, y, 48, 3, "amber", rx=1.5)
     y += 28
     for ln in wrap(_nb(t["sub"]), 15, inner):
         f.text(M, y, ln, 15, fill="muted", maxw=inner)
@@ -301,11 +301,11 @@ def hero_mobile(h, lang, generator):
     r0, length, rim = 56, 78, 146
     cx, cy = MW / 2, y + 14 + rim + 26
     secs = _wheel(f, cx, cy, sh, maxw, r0, length, rim, 2.0, lang)
-    f.text(cx, cy + 9, "XII", 24, True, fill="accent", anchor="middle")
+    f.text(cx, cy + 9, "XII", 24, True, fill="amber", anchor="middle")
     for tp, ds, a0, a1, _ in secs:
         m = (a0 + a1) / 2
         x, yy = cx + (rim + 17) * math.cos(m), cy + (rim + 17) * math.sin(m) + 6
-        f.text(x, yy, str(len(ds)), 16, True, fill="accent", anchor="middle")
+        f.text(x, yy, str(len(ds)), 16, True, fill="amber", anchor="middle")
     y = cy + rim + 26 + 30
     # shelf list in wheel order (clockwise from the top), two columns
     cw = (inner - 12) / 2
@@ -317,7 +317,7 @@ def hero_mobile(h, lang, generator):
         lines = wrap(tp["short_" + lang], 15, cw - 34)
         if len(lines) > 1:
             raise SystemExit(f"hero phone: shelf name does not fit: {tp['short_' + lang]!r}")
-        f.text(bx, y + r * 26, str(len(ds)), 15, True, fill="accent", maxw=30)
+        f.text(bx, y + r * 26, str(len(ds)), 15, True, fill="amber", maxw=30)
         f.text(bx + 32, y + r * 26, lines[0], 15, fill="ink", maxw=cw - 34)
         rows = max(rows, r + 1)
     y += rows * 26 + 8
@@ -331,8 +331,8 @@ def hero_mobile(h, lang, generator):
     for i, (big, label) in enumerate(t["chips"](c)):
         r, k = divmod(i, 2)
         bx, by = M + k * (chw + 12), y + r * 64
-        f.rect(bx, by, 2, 50, "accent" if i == 0 else "border")
-        f.text(bx + 14, by + 24, big, 22, True, fill="accent" if i == 0 else "ink", maxw=chw - 20)
+        f.rect(bx, by, 2, 50, "amber" if i == 0 else "border")
+        f.text(bx + 14, by + 24, big, 22, True, fill="amber" if i == 0 else "ink", maxw=chw - 20)
         if len(wrap(label, 15, chw - 20)) > 1:
             raise SystemExit(f"hero number label too long (phone): {label!r}")
         f.text(bx + 14, by + 45, label, 15, fill="muted", maxw=chw - 20)
@@ -383,10 +383,13 @@ def icons():
                       f'<path d="M32 20 V50" stroke="{v}" {sw}/>'
                       f'<path d="M17 26 Q22 24 27 27 M17 33 Q22 31 27 34 M37 27 Q42 24 47 26 M37 34 Q42 31 47 33" '
                       f'stroke="{mu}" stroke-width="2" fill="none" stroke-linecap="round"/>', v),
-        "languages": _icon(f'<rect x="11" y="14" width="26" height="20" rx="4" stroke="{a}" {sw}/>'
-                           f'<path d="M17 34 L15 40 L23 34" stroke="{a}" {sw}/>'
-                           f'<rect x="27" y="28" width="26" height="20" rx="4" fill="{p["panel_hi"]}" stroke="{im}" stroke-width="2.6"/>'
-                           f'<path d="M47 48 L49 54 L41 48" stroke="{im}" {sw}/>'
-                           f'<path d="M16 22 H32 M16 27 H27 M32 36 H48 M32 41 H43" stroke="{mu}" stroke-width="2" '
-                           f'stroke-linecap="round"/>', a),
+        "sitemap": _icon(f'<rect x="26" y="12" width="12" height="10" rx="2" fill="{a}"/>'
+                         f'<path d="M32 22 V30 M16 30 H48 M16 30 V38 M32 30 V38 M48 30 V38" stroke="{mu}" {sw}/>'
+                         f'<rect x="10" y="38" width="12" height="10" rx="2" fill="{im}"/>'
+                         f'<rect x="26" y="38" width="12" height="10" rx="2" fill="{a2}"/>'
+                         f'<rect x="42" y="38" width="12" height="10" rx="2" fill="none" stroke="{v}" stroke-width="2.4"/>', a),
+        "agents": _icon(f'<path d="M14 18 L26 32 L14 46" stroke="{a}" {sw}/>'
+                        f'<path d="M30 46 H50" stroke="{im}" {sw}/>'
+                        f'<rect x="34" y="16" width="16" height="6" rx="2" fill="{a2}"/>'
+                        f'<rect x="34" y="27" width="12" height="6" rx="2" fill="{mu}"/>', im),
     }

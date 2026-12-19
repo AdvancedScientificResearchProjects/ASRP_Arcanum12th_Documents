@@ -32,9 +32,9 @@ must return PASS on the ASRP Agents Hierarchy instrument `audit_svg` (display wi
 
 - Hand-type a number in a README, a catalog or `metadata.yaml`. Every count comes from a script in `tools/`.
 - Mix English and Russian in one new page. Pages come in twins (`X.md` English, `X.ru.md` Russian) with a language
-  switch line; only the passport line may use `Passport / Паспорт`. Exception: the bilingual hub page from before
-  the showcase layer is carried over at the end of both READMEs (no-loss rule); its wrong lines are corrected only
-  through `OLD_PAGE_FIXES` in `tools/showcase/build_pages.py`, each with a segment waiver in `waivers.json`.
+  switch line; only the passport line may use `Passport / Паспорт`. The bilingual hub page from before the showcase
+  layer was removed on 2026-12-19 (the `removed` entry in `tools/showcase/waivers.json`); its anchors live on as
+  `<a id>` stubs (`OLD_ANCHORS` in `tools/showcase/build_pages.py`), so old links still land on the right section.
 - Upgrade a status: a teaching or opinion stays `E0`; `proven` means the text says it, not that it is true; an open
   hub claim is a lead, not a finding.
 - Call a patent application a patent, or any filing "the company's patent".

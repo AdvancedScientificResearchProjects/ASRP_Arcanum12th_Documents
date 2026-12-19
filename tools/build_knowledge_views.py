@@ -239,8 +239,8 @@ def v_claims(c: Corner, lang: str) -> list[str]:
 
 # The one wording of what `proven` means wherever a view shows the status (same as tools/showcase/build_pages.py
 # PROVEN_GLOSS). Only the label is glossed; the schema value `proven` is not renamed.
-PROVEN_GLOSS = ('`proven` = the text really says this (checked against the text), not "true"',
-                "`proven` = текст действительно это говорит (сверено с текстом), а не «истинно»")
+PROVEN_GLOSS = ('`proven` = checked against the text: the text says this, not that it is true',
+                "`proven` = сверено с текстом: текст это говорит, а не «это истинно»")
 
 
 def v_weak(c: Corner, lang: str) -> list[str]:
