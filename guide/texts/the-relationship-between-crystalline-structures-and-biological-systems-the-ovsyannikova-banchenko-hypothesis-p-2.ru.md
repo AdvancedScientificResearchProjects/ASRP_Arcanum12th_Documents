@@ -5,6 +5,8 @@
 > [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Исследования ASRP и биомедицина](../shelves/asrp-research.ru.md) · [English](../../documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/README.md) | Русский
 >
 > **Запись уголка знаний:** [the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2.yaml](../../knowledge/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2.yaml) · [находок: 25](../../knowledge/findings/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2.yaml), основных: 10, ни одна не выше E0.
+>
+> **Серия:** [Гипотеза Овсянниковой–Банченко](../series/ovsyannikova-banchenko-hypothesis.ru.md), часть II из 2 · [← часть I: Связь кристаллических структур с биологическими системами: гипотеза Овсянниковой–Банченко. Часть I](the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p.ru.md)
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Кристаллы, особенно выращенные до сложной морфологии, могут быть геометрически и фрактально активными структурными посредниками, согласующими состояния живого организма через резонанс, морфогенетические и когерентные полевые процессы. Статья признаёт, что это требует экспериментальной проверки.
 
 | Поле | Значение |

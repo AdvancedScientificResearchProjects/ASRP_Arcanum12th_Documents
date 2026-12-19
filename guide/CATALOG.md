@@ -9,8 +9,8 @@ All 68 texts of the hub, grouped by the year the school's site first published t
 | | |
 |---|---:|
 | Texts | 68 |
-| In Russian and English | 46 |
-| Russian only | 21 |
+| In Russian and English | 47 |
+| Russian only | 20 |
 | English only | 1 |
 | Picture records | 874 |
 | Picture files kept in the hub | 220 |
@@ -81,8 +81,8 @@ All 68 texts of the hub, grouped by the year the school's site first published t
 - [RS Latch Explained: How the Simplest Memory Element Works](../documents/rs-latch-explained-how-the-simplest-memory-element-works/README.md) — shelf: [Electronics and operating systems](shelves/electronics-and-systems.md) · Russian only · explainer · pictures kept / recorded: 0 / 0
 - [Understanding the I²C Bus: Principles, Wiring, and Communication Basics](../documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/README.md) — shelf: [Electronics and operating systems](shelves/electronics-and-systems.md) · Russian only · course fragment · pictures kept / recorded: 0 / 0
 - [Profiling Autopilot Systems on QNX with Intel SEAPI: QNX – Remarkable Present or Brilliant Future?](../documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/README.md) — shelf: [Electronics and operating systems](shelves/electronics-and-systems.md) · RU and EN · explainer · pictures kept / recorded: 0 / 0
-- [Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives](../documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/README.md) — shelf: [ASRP research and biomedicine](shelves/asrp-research.md) · Russian only · review · pictures kept / recorded: 0 / 0
-- [Voice AI systems based on Jambonz: from telephony to human-machine dialogue](../documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/README.md) — shelf: [AI and software engineering](shelves/ai-and-software.md) · RU and EN · explainer · pictures kept / recorded: 0 / 5
+- [Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives](../documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/README.md) — shelf: [ASRP research and biomedicine](shelves/asrp-research.md) · RU and EN · review · pictures kept / recorded: 0 / 0
+- [Voice AI systems based on Jambonz: from telephony to human-machine dialogue](../documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/README.md) — shelf: [Telephony and voice AI](shelves/telephony.md) · RU and EN · explainer · pictures kept / recorded: 0 / 5
 - [Building AI Agent Infrastructure: Three Paths from Chaos to Scalable Systems](../documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/README.md) — shelf: [AI and software engineering](shelves/ai-and-software.md) · Russian only · explainer · pictures kept / recorded: 0 / 6
 - [TRON - Japan, the 1980s: the birth of an OS that was ahead of its time](../documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/README.md) — shelf: [Electronics and operating systems](shelves/electronics-and-systems.md) · Russian only · explainer · pictures kept / recorded: 0 / 0
 
@@ -104,9 +104,9 @@ All 68 texts of the hub, grouped by the year the school's site first published t
 - [Time as Medicine: Prospective ASRP Research in Biomedicine](../documents/time-as-medicine-prospective-asrp-research-in-biomedicine/README.md) — shelf: [ASRP research and biomedicine](shelves/asrp-research.md) · RU and EN · hypothesis essay · pictures kept / recorded: 0 / 8
 - [How to Run LLMs Locally with LM Studio: Complete Guide 2026](../documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/README.md) — shelf: [AI and software engineering](shelves/ai-and-software.md) · RU and EN · practice guide · pictures kept / recorded: 1 / 5
 - [How to Run LLMs Locally with LM Studio: Complete Guide 2026](../documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/README.md) — shelf: [AI and software engineering](shelves/ai-and-software.md) · English only · practice guide · pictures kept / recorded: 1 / 5
-- [How a Call Works in Programmable Telephony: Inbound, Outbound, Leg A, and Leg B](../documents/anatomy-of-a-phone-call/README.md) — shelf: [AI and software engineering](shelves/ai-and-software.md) · RU and EN · practice guide · pictures kept / recorded: 1 / 1
-- [Why Production Telephony Breaks Not on the API, But on State Reconciliation](../documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/README.md) — shelf: [AI and software engineering](shelves/ai-and-software.md) · RU and EN · practice guide · pictures kept / recorded: 1 / 1
-- [The Voice AI Agent That Doesn't Own the Phone Call: Four Channels, Honest Constraints, and an Agent That Calls Itself](../documents/the-voice-ai-agent-that-doesnt-own-the-call/README.md) — shelf: [AI and software engineering](shelves/ai-and-software.md) · RU and EN · practice guide · pictures kept / recorded: 1 / 1
+- [How a Call Works in Programmable Telephony: Inbound, Outbound, Leg A, and Leg B](../documents/anatomy-of-a-phone-call/README.md) — shelf: [Telephony and voice AI](shelves/telephony.md) · RU and EN · practice guide · pictures kept / recorded: 1 / 1
+- [Why Production Telephony Breaks Not on the API, But on State Reconciliation](../documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/README.md) — shelf: [Telephony and voice AI](shelves/telephony.md) · RU and EN · practice guide · pictures kept / recorded: 1 / 1
+- [The Voice AI Agent That Doesn't Own the Phone Call: Four Channels, Honest Constraints, and an Agent That Calls Itself](../documents/the-voice-ai-agent-that-doesnt-own-the-call/README.md) — shelf: [Telephony and voice AI](shelves/telephony.md) · RU and EN · practice guide · pictures kept / recorded: 1 / 1
 
 ## What is in a text's folder
 

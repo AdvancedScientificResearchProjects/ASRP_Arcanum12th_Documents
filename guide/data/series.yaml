@@ -1,0 +1,97 @@
+# Series of the hub: the order of parts, certain cases only. tools/showcase/build_pages.py reads it and writes
+# guide/series/<id>.md (+ .ru.md), the series figure and the prev/next lines on the Russian cards.
+#
+# Only series whose order is certain are in `series`. The others are listed under `unconfirmed` with the open
+# question for the owner; no page is published for them. A text belongs to at most one series. `part` is the label
+# printed for the part ("10b" is part ten, second half).
+# Source of the orders: reports/course-structure.md (title numbering, in-text references, published_at).
+
+series:
+  - id: how-i-found-my-way-home
+    title_en: How I found my way home
+    title_ru: Как я нашёл дорогу домой
+    note_en: A memoir in ten parts; part ten is split in two texts (10 and 10b). Part 4 exists in Russian only.
+    note_ru: Мемуары в десяти частях; десятая часть разделена на два текста (10 и 10b). Часть 4 есть только на русском.
+    members:
+      - {part: "1", slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-one}
+      - {part: "2", slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-two}
+      - {part: "3", slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-three}
+      - {part: "4", slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-four}
+      - {part: "5", slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-five}
+      - {part: "6", slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-six}
+      - {part: "7", slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-seven}
+      - {part: "8", slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-eight}
+      - {part: "9", slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-nine}
+      - {part: "10", slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-ten}
+      - {part: "10b", slug: how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii}
+
+  - id: production-telephony-systems
+    title_en: Production Telephony Systems
+    title_ru: Production Telephony Systems
+    note_en: Four articles on voice AI over telephone lines; parts 3 and 4 name their predecessors in the text.
+    note_ru: Четыре статьи о голосовом ИИ в телефонии; части 3 и 4 называют предыдущие части в тексте.
+    members:
+      - {part: "1", slug: voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue}
+      - {part: "2", slug: anatomy-of-a-phone-call}
+      - {part: "3", slug: why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation}
+      - {part: "4", slug: the-voice-ai-agent-that-doesnt-own-the-call}
+
+  - id: ovsyannikova-banchenko-hypothesis
+    title_en: The Ovsyannikova–Banchenko hypothesis
+    title_ru: Гипотеза Овсянниковой–Банченко
+    note_en: Two parts, "Part I" and "Part II" in the titles.
+    note_ru: Две части, «Part I» и «Part II» в заголовках.
+    members:
+      - {part: "I", slug: the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p}
+      - {part: "II", slug: the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2}
+
+# Not published: the order or the membership is not certain. Questions for the owner (reports/course-structure.md,
+# "Uncertain orderings"). Slugs are in the order the report proposes.
+unconfirmed:
+  - id: art-of-dreaming-first-gates
+    title_en: "The Art of Dreaming: the first gates"
+    note: >-
+      Confirm that published_at is a migration date only (tochka-sborki, part two, is dated before what-are-dreams);
+      confirm that the series starts at what-are-dreams (L1 C1 P1); say which lecture, cycle and part adrenochrome,
+      eleven-or-all-twelve-dimensions and consciousness-access are (no number in their titles).
+    members:
+      - what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi
+      - what-is-cocoon-the-art-of-dreaming-first-gate
+      - tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m
+  - id: for-the-chosen-ones
+    title_en: For the chosen ones
+    note: Low risk (order from the titles "part one/part two" and the dates 2020-12-20 and 2020-12-25); no in-text cross-reference. Confirm.
+    members:
+      - for-the-chosen-ones-or-does-magic-really-exist-part-one
+      - for-the-chosen-ones-or-does-magic-really-exist-part-two
+  - id: magical-technologies
+    title_en: Magical technologies
+    note: >-
+      Confirm that the hub date of part one (2021-09-16) is a migration date; confirm that the mummy article belongs to
+      the series (its knowledge record has series null); confirm mummy before how-to-call.
+    members:
+      - magical-technologies-part-one
+      - the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped
+      - how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice
+  - id: castes
+    title_en: Castes
+    note: No numbering at all; the order and the membership (know-your-caste is a service page) need the owner's word.
+    members:
+      - motivation-and-value-scale-or-the-continuation-of-the-story-with-castes
+      - why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird
+      - how-to-become-a-successful-person-or-what-am-i-doing-wrong
+      - know-your-caste
+  - id: artifacts-course
+    title_en: Artifacts course
+    note: Confirm the order of market (2020) and society (2024); lectures 2 and later are not in the hub.
+    members:
+      - artifacts-amulets-manufacturing-and-usage-technologies-course-fragment
+      - market-of-magical-forms-objects-and-technologies
+      - the-society-of-magi-a-fragment-of-the-artifacts-course
+  - id: local-llm-path-to-independence
+    title_en: "Local LLM: path to independence from corporations"
+    note: >-
+      One article exists in two folders (an English-only copy and the English plus Russian one; the Russian one is
+      marked Draft). Say which folder is canonical. With one member there is no series page.
+    members:
+      - kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026

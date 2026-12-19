@@ -8,7 +8,8 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 
 | Page | What is on it |
 |---|---|
-| [Shelves](SHELVES.md) | the 68 texts on 7 subject shelves, one page per shelf ([`shelves/`](shelves/)) |
+| [Shelves](SHELVES.md) | the 68 texts on 8 subject shelves, one page per shelf ([`shelves/`](shelves/)) |
+| [Series](SERIES.md) | texts that are parts of one sequence, in reading order, with prev/next ([`series/`](series/)) |
 | [Texts by year](CATALOG.md) | every text by the year of first publication, with languages and pictures |
 | [Knowledge corner in numbers](KNOWLEDGE.md) | counts of the corner in `knowledge/` and the generated views |
 | [Figures](FIGURES.md) | the three figures, their phone twins, their data and how they are checked |
