@@ -557,8 +557,11 @@ findings:
     в интерактивную скорость (около 12-15 токенов/с).'
   type: observation
   polarity: positive
-  scope_en: Retold from a vendor blog; the model name is printed as 'Gemini 2-27B'; the blog was not opened.
-  scope_ru: Пересказ блога вендора; модель названа «Gemini 2-27B»; блог не открывался.
+  scope_en: 'Retold from a vendor blog; the model name is printed as ''Gemini 2-27B''. Source check 2026-12-11: contradicted
+    (f-chk-nvidia-blog-2) — the blog shows 2.1 tokens/s rising with GPU share (8.2 at 90 %, 39 at 100 %); the 12-15 tokens/s
+    figure is not in the blog.'
+  scope_ru: 'Пересказ блога вендора; модель названа «Gemini 2-27B». Проверка источника 2026-12-11: опровергнуто (f-chk-nvidia-blog-2)
+    — в блоге 2.1 токенов/с растут с долей GPU (8.2 при 90 %, 39 при 100 %); цифры 12-15 токенов/с в блоге нет.'
   tier: core
   basis: study-text
   record_status: stated

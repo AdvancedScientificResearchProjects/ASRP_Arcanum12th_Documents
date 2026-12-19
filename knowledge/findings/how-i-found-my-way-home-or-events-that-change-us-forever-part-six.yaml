@@ -687,26 +687,30 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
 - id: f-home6-black-projects-attract-researchers
-  claim_en: 'Core: by the early 1980s the base attracted researchers interested in so-called black or grey projects, developments
-    of advanced technology whose existence the authorities deny; the base gave enthusiasts abundant food for thought.'
-  claim_ru: 'Основное: к началу 1980-х база привлекала исследователей так называемых чёрных или серых проектов — разработок
-    передовых технологий, существование которых власти отрицают; Зона 51 давала энтузиастам богатую пищу для размышлений.'
+  claim_en: 'The article, retelling the Area 51 history it links to Wikipedia, says that by the early 1980s the base attracted
+    researchers interested in so-called black or grey projects, developments of advanced technology whose existence the authorities
+    deny, and gave enthusiasts abundant food for thought.'
+  claim_ru: 'Статья, пересказывая историю Зоны 51 по ссылкам на Wikipedia, говорит, что к началу 1980-х база привлекала
+    исследователей так называемых чёрных или серых проектов — разработок передовых технологий, существование которых власти
+    отрицают, и давала энтузиастам богатую пищу для размышлений.'
   type: review-statement
   polarity: positive
-  scope_en: Stated in the article's own voice; no data shown.
-  scope_ru: Сказано от лица статьи; данных нет.
+  scope_en: The article retells the Area 51 history from the Wikipedia page linked on the same line; that source was not
+    checked for this statement.
+  scope_ru: Статья пересказывает историю Зоны 51 по странице Wikipedia, на которую ссылается та же строка; источник для этого
+    утверждения не сверялся.
   tier: core
-  basis: own-text
-  record_status: proven
+  basis: study-text
+  record_status: stated
   evidence_level: E0
   design: n/a
   evidence:
-  - source: self
+  - source: wp-area-51
     locator: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:57
     quote: the base began to attract the attention of researchers interested in the so-called
     relation: supports
   independence:
-    independent_sources: 0
+    independent_sources: 1
     shared_authors: 'no'
     asrp_affiliated: 'yes'
     circular: 'no'
@@ -715,17 +719,18 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: The record is wrong if the text does not say this; the statement is the article's own opinion with no
-    evidence.
-  falsifiable_by_ru: Запись неверна, если текста нет; утверждение — собственное мнение статьи без доказательств.
+  falsifiable_by_en: The record is wrong if the text does not say this; the retold statement is wrong if the linked source
+    and the history of the base show no such interest by the early 1980s.
+  falsifiable_by_ru: Запись неверна, если текста нет; пересказанное утверждение неверно, если ссылка и история базы не показывают
+    такого интереса к началу 1980-х.
   alternatives_en:
   - Public interest in the base was driven by other events than those named.
   alternatives_ru:
   - Интерес к базе вызван иными событиями.
   assumptions_en:
-  - The article reports its source faithfully; the source was not opened.
+  - The article reports its source faithfully; the source was not checked for this statement.
   assumptions_ru:
-  - Статья верно передаёт источник; источник не открывался.
+  - Статья верно передаёт источник; источник для этого утверждения не сверялся.
   verification:
     mechanical: pass
     semantic: pass
@@ -733,6 +738,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Fixed 2026-12-19 after the independent spot check (pr6-opus-review): own-text proven → study-text stated, source
+      self → wp-area-51; quote and claim unchanged in substance; the semantic pass above predates the fix and needs re-verification.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
