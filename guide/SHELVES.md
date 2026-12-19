@@ -10,7 +10,7 @@ The 68 texts on 8 subject shelves. A text stands on one shelf; its folder stays 
 
 <details><summary>Figure description</summary>
 
-Every text of the hub drawn as a book spine on its subject shelf. Spine height is the number of words in the longer language version. The left half of a spine is the Russian text, the right half the English text; a filled half means the text exists in that language, a dashed outline means it does not. On a phone the same data is one bar per shelf, longest first, split into texts in both languages, Russian only and English only.
+Every text of the hub drawn as a book spine on its subject shelf. Spine height is the number of words in the longer language version (texts under 2,600 words are drawn at a minimum height). The left half of a spine is the Russian text, the right half the English text; a filled half means the text exists in that language, a dashed outline means it does not. On a phone the same data is one bar per shelf, longest first, split into texts in both languages, Russian only and English only.
 
 </details>
 

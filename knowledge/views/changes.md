@@ -6,7 +6,7 @@
 
 What changed in record statuses and levels between builds of these views.
 
-Each change reads `status/level/tier` before → after; `proven` = the text really says this (checked against the text), not "true".
+Each change reads `status/level/tier` before → after; `proven` = checked against the text: the text says this, not that it is true.
 
 ## 2026-12-19
 

@@ -2,7 +2,7 @@
 
 Ported from ASRP_Agents_Hierarchy tools/showcase/showcase_svg.py (title 30 px bold, subtitle 16 px muted, 55 px side
 margin). Reskinned to the visual system of the public ASRP_Research_Hub (theme structure, rounded dark card, font stack with
-DejaVu Sans first), in the school's own colours (theme/arcanum12th-night.json). The width estimate below is conservative for DejaVu Sans, the widest face of the stack.
+DejaVu Sans first) and its palette (theme/arcanum12th-night.json = asrp-dark.json plus four shelf hues). The width estimate below is conservative for DejaVu Sans, the widest face of the stack.
 
 Figure adds what the data figures of this hub need on that canvas: measured text that must fit its box, a check
 that no two text boxes overlap and that nothing leaves the frame (the build aborts otherwise), and explicit fill
@@ -13,18 +13,19 @@ from html import escape
 import json
 from pathlib import Path
 
-# The school's own theme inside the ASRP family (theme/arcanum12th-night.json): the same keys, fonts, type scale, grid
-# and radius as the canonical ASRP dark theme of the public ASRP_Research_Hub (theme/asrp-dark.json, kept unchanged next
-# to it as the family reference), with the school's colours: plum-black night, parchment text, gold leaf, moonlight
-# blue, lilac. Self-contained dark canvas: the figures read the same on GitHub's light and dark page themes.
+# The school's theme (theme/arcanum12th-night.json) is the ASRP family palette of the public ASRP_Research_Hub
+# (theme/asrp-dark.json, the reference, kept next to it): every family colour, font and type size unchanged (checked
+# below: the build fails on drift), plus four shelf hues. Self-contained dark canvas: the figures read the same on
+# GitHub's light and dark page themes.
 FAMILY_THEME = json.loads((Path(__file__).resolve().parent / "theme" / "asrp-dark.json").read_text(encoding="utf-8"))
 THEME = json.loads((Path(__file__).resolve().parent / "theme" / "arcanum12th-night.json").read_text(encoding="utf-8"))
 _C = THEME["colors"]
-if not (set(FAMILY_THEME["colors"]) <= set(_C) and THEME["fonts"] == FAMILY_THEME["fonts"]
-        and THEME["type_scale"] == FAMILY_THEME["type_scale"]):
-    raise SystemExit("theme/arcanum12th-night.json left the ASRP family: keys, fonts and type scale must match asrp-dark.json")
-# Semantic names used by the figures. Russian is moonlight blue ("navy") and English is gold ("amber") wherever a
-# figure shows languages, and those two never mark a shelf (shelves use sea, lime and the other hues);
+_DRIFT = {k: (v, _C.get(k)) for k, v in FAMILY_THEME["colors"].items() if _C.get(k, "").upper() != v.upper()}
+if _DRIFT or THEME["fonts"] != FAMILY_THEME["fonts"] or THEME["type_scale"] != FAMILY_THEME["type_scale"]:
+    raise SystemExit(f"theme/arcanum12th-night.json left the ASRP family palette (asrp-dark.json): colours {_DRIFT}, "
+                     "fonts and type scale must be the family's")
+# Semantic names used by the figures. Russian is sky blue ("navy") and English is gold ("amber") wherever a
+# figure shows languages, and those two never mark a shelf (shelves use orange, lime and the other hues);
 # the other hues are of similar lightness and at least 11 CIEDE2000 apart; colour is never the only signal (every
 # shelf and language is also named in a legend and in the figure description).
 PALETTE = {
@@ -32,7 +33,7 @@ PALETTE = {
     "ink": _C["text"], "muted": _C["muted"], "line": _C["line"], "accent": _C["accent"], "accent2": _C["accent2"],
     "navy": _C["moon"], "green": _C["verified"], "amber": _C["implemented"], "teal": _C["quartz"],
     "rose": _C["blocked"], "grey": _C["planned"], "violet": _C["accent2"], "sand": _C["sand"],
-    "sea": _C["sea"], "lime": _C["lime"],
+    "orange": _C["orange"], "lime": _C["lime"],
 }
 OUTLINE = _C["border"]
 FONT = THEME["fonts"]["sans"]    # DejaVu Sans first, then Liberation Sans / Arial / Helvetica: never a serif fallback
@@ -75,6 +76,12 @@ def wrap(s, size, maxw, bold=False):
             lines.append(cur)
             cur = w
     return lines + ([cur] if cur else [])
+
+
+def keep_tail(s, longest=12):
+    """Typesetting for a wrapped label: the last two words stay together (no short word alone on the last line)."""
+    head, sep, tail = s.rpartition(" ")
+    return head + "\u00a0" + tail if sep and len(tail) < longest else s
 
 
 class Figure:

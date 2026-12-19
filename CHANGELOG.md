@@ -6,11 +6,16 @@ All notable changes to this repository. Versions follow `version` in [CITATION.c
 
 ## Unreleased
 
-- **Visual identity.** The figures and icons use the school's own theme inside the ASRP family
-  (`tools/showcase/theme/arcanum12th-night.json`: plum-black night, parchment text, gold leaf, moonlight blue; Russian
-  is blue and English gold in every figure). The README banner is a reading wheel: one pair of rays per text, grouped
-  by shelf, ray length = words, on a dial of twelve divisions. All drawn by `tools/showcase/showcase_hero.py`; no text
-  of the authors changed.
+- **Visual identity.** The figures and icons use the ASRP family palette (`tools/showcase/theme/arcanum12th-night.json`
+  = the hub's `asrp-dark.json` unchanged plus four shelf hues; the build fails on drift). Russian is sky blue and
+  English gold wherever a figure shows languages. The README banner is a reading wheel: one pair of rays per text,
+  grouped by shelf, ray length = words. All drawn by `tools/showcase/showcase_hero.py`; no text of the authors changed.
+- **README as the family's.** Same opening as the hub (language switch, title, lede, centred banner, passport,
+  Start here with 44 px icons, a site map and an agents row); footer split into Security, ASRP ecosystem (the other
+  public ASRP repositories), Patent applications, Contact information (with the Kazakhstan line and CITATION.cff),
+  Disclaimer and the Support line, which the removal of the old page had dropped without saying so.
+- **Figure fixes.** Shelf figure: short texts drawn at a minimum height (said in the legend). Timeline: a runner-up shelf
+  is named only when it is a real second. Memoir series: a word scale. Phone banner: the shelf list follows the dial.
 
 ## 1.0.0 (2026-12-19)
 

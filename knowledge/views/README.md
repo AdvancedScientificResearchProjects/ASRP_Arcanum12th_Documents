@@ -28,6 +28,6 @@ Views of the knowledge corner in [`knowledge/`](../README.md), built by `tools/b
 | E3 | Shown with pre-registration made before the data. |
 | E4 | Independent replication, or documented external peer review. |
 
-Record status is about the record: `proven` = the text really says this (checked against the text), not "true" (a second reader confirmed it); `stated` = checked, but rests on a retelling; `open` = the verifier rejected the wording. Definitions: `rules/knowledge-standard.md` in asrp.memory.
+Record status is about the record: `proven` = checked against the text: the text says this, not that it is true (a second reader confirmed it); `stated` = checked, but rests on a retelling; `open` = the verifier rejected the wording. Definitions: `rules/knowledge-standard.md` in asrp.memory.
 
 Visibility (ADR-0006 D13): `.asrp/knowledge-views.yaml` has `hub_public: true`. When true, links to research corners not listed in `public_corners` show only the corner and the id.
