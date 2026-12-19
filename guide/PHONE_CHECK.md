@@ -27,7 +27,7 @@ In each, the light and the dark theme.
 ## What to look at
 
 - **Banner.** The README opens with the language switch, the title and the banner; on a phone the banner is its
-  portrait variant (title, four numbers, then the bookshelf in two columns), not a shrunken desktop picture.
+  portrait variant (title, the reading wheel, its shelf list, then four numbers), not a shrunken desktop picture.
 - **Figures.** Every figure opens in its portrait variant: one column, text never smaller than about 12 px, nothing
   cut off at the edges. The shelf figure on a phone is one bar per shelf, longest first.
 - **Figure description.** The folded "Figure description" line under each figure opens on a tap and reads as a

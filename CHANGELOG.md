@@ -4,6 +4,14 @@ English | [Русский](CHANGELOG.ru.md)
 
 All notable changes to this repository. Versions follow `version` in [CITATION.cff](CITATION.cff).
 
+## Unreleased
+
+- **Visual identity.** The figures and icons use the school's own theme inside the ASRP family
+  (`tools/showcase/theme/arcanum12th-night.json`: plum-black night, parchment text, gold leaf, moonlight blue; Russian
+  is blue and English gold in every figure). The README banner is a reading wheel: one pair of rays per text, grouped
+  by shelf, ray length = words, on a dial of twelve divisions. All drawn by `tools/showcase/showcase_hero.py`; no text
+  of the authors changed.
+
 ## 1.0.0 (2026-12-19)
 
 First public release.
