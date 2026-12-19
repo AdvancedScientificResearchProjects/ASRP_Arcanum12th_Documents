@@ -867,14 +867,14 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0505
 - id: f-iseeyou-ap-position-brain-activity
-  claim_en: Depending on the assembly point position, the activity of brain areas, their oxygen supply and nutrients such
-    as glucose are said to vary, so overall computational capability differs.
-  claim_ru: В зависимости от положения точки сборки, по статье, меняются активность областей мозга, их снабжение кислородом
+  claim_en: The school teaches that, depending on the assembly point position, the activity of brain areas, their oxygen
+    supply and nutrients such as glucose vary, so overall computational capability differs.
+  claim_ru: Школа учит, что в зависимости от положения точки сборки меняются активность областей мозга, их снабжение кислородом
     и питательными веществами, например глюкозой, а значит и общие вычислительные возможности.
-  type: mechanism
+  type: teaching
   polarity: positive
-  scope_en: null
-  scope_ru: null
+  scope_en: The school's assembly-point teaching (the "TC" link goes to the school founder's post); no measurement is cited.
+  scope_ru: Учение школы о точке сборки (ссылка «TC» ведёт на пост основателя школы); измерений не приводится.
   tier: core
   basis: study-text
   record_status: stated
@@ -893,13 +893,13 @@ findings:
   assumptions_ru:
   - У точки сборки есть положение, которое можно менять и которое определяет активность мозга.
   evidence:
-  - source: isee-literature-implicit
+  - source: isee-assembly-point-article
     locator: documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:101
     quote: varies, as well as the level of their oxygen supply, nutrients such as for example
     relation: supports
   independence:
-    independent_sources: 1
-    shared_authors: unknown
+    independent_sources: 0
+    shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
   verification:
@@ -909,7 +909,8 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): isee-literature-implicit — not-checkable.'
+    notes: 'Fixed 2026-12-19 after the independent spot check (pr6-opus-review): source isee-literature-implicit → isee-assembly-point-article
+      (school teaching), type mechanism → teaching, independent_sources 1 → 0; quote unchanged; the semantic pass above predates the fix and needs re-verification.'
   external: 'no'
   as_of: '2026-12-09'
   checked: '2026-12-09'
