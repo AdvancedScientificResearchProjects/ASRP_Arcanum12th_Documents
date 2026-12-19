@@ -2,7 +2,6 @@
 
 ## EN
 
-Horizontal Rule
 ### Attraction force or the 6th systemic channel 'Genius of the planet Earth' and the layout in the 'Tarot System' reflecting his work
 
 [Gravity,](images/1-t-qtm1lzumtctq-kilvewg/metadata.yaml)
@@ -293,8 +292,6 @@ When using materials from the article, a reference to the [***Author***](https:/
 [© Фото автора данной статьи— Лорд Банченко ДенисЮрьевич .](images/1-qob9hkf3hq688plfjrfz1w/metadata.yaml)
 
 *© Photo by the author of this article - Lord Banchenko DenisYuryevich .*
-
-Translate to English
 
 ## RU
 

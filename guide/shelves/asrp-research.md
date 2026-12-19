@@ -6,12 +6,12 @@
 
 Essays and reviews in a research register on crystals, biological systems, neurointerfaces and time-based hypotheses.
 
-5 texts: 5 in Russian and English, 0 Russian only, 0 English only. The knowledge corner keeps 47 core findings for them (E0 43, E1 4; [what the levels mean](../../knowledge/views/README.md)).
+5 texts: 4 in Russian and English, 1 Russian only, 0 English only. The knowledge corner keeps 47 core findings for them (E0 43, E1 4; [what the levels mean](../../knowledge/views/README.md)).
 
 
 ## Texts · 5
 
-- [Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives](../../documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/README.md) — date: 2025-09-29 · RU and EN · review · pictures kept / recorded: 0 / 0
+- [Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives](../../documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/README.md) — date: 2025-09-29 · Russian only · review · pictures kept / recorded: 0 / 0
 - [The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis. Part I](../../documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/README.md) — date: 2026-01-11 · RU and EN · hypothesis essay · pictures kept / recorded: 0 / 0
 - [The Relationship Between Crystalline Structures and Biological Systems: The Ovsyannikova–Banchenko Hypothesis. Part II](../../documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/README.md) — date: 2026-01-11 · RU and EN · hypothesis essay · pictures kept / recorded: 0 / 0
 - [Biologically harmonized neurointerfaces: from invasive electrodes to autologous organoids](../../documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/README.md) — date: — · RU and EN · review · pictures kept / recorded: 0 / 1

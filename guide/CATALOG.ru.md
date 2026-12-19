@@ -9,8 +9,8 @@
 | | |
 |---|---:|
 | Тексты | 68 |
-| На русском и английском | 47 |
-| Только на русском | 20 |
+| На русском и английском | 46 |
+| Только на русском | 21 |
 | Только на английском | 1 |
 | Записи об изображениях | 874 |
 | Файлы изображений в хабе | 220 |
@@ -81,7 +81,7 @@
 - [RS-триггер: как работает простейший элемент памяти](../guide/texts/rs-latch-explained-how-the-simplest-memory-element-works.ru.md) — полка: [Электроника и операционные системы](shelves/electronics-and-systems.ru.md) · только рус · объяснение · изображения в хабе / в записях: 0 / 0
 - [Понимание шины I²C: принципы, подключение и основы обмена данными](../guide/texts/understanding-the-i-c-bus-principles-wiring-and-communication-basics.ru.md) — полка: [Электроника и операционные системы](shelves/electronics-and-systems.ru.md) · только рус · фрагмент курса · изображения в хабе / в записях: 0 / 0
 - [Профилирование систем автоматического пилотирования на QNX с помощью Intel SEAPI: QNX невероятное настоящее или блестящее будущее](../guide/texts/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future.ru.md) — полка: [Электроника и операционные системы](shelves/electronics-and-systems.ru.md) · рус и англ · объяснение · изображения в хабе / в записях: 0 / 0
-- [Кристаллы и их возможное взаимодействие с так называемыми энергетическими центрами (чакрами) человека: попытка научного обоснования и перспективы](../guide/texts/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif.ru.md) — полка: [Исследования ASRP и биомедицина](shelves/asrp-research.ru.md) · рус и англ · обзор · изображения в хабе / в записях: 0 / 0
+- [Кристаллы и их возможное взаимодействие с так называемыми энергетическими центрами (чакрами) человека: попытка научного обоснования и перспективы](../guide/texts/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif.ru.md) — полка: [Исследования ASRP и биомедицина](shelves/asrp-research.ru.md) · только рус · обзор · изображения в хабе / в записях: 0 / 0
 - [Voice AI-системы на базе Jambonz: от телефонии к диалогу человека и машины](../guide/texts/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue.ru.md) — полка: [ИИ и программная инженерия](shelves/ai-and-software.ru.md) · рус и англ · объяснение · изображения в хабе / в записях: 0 / 5
 - [Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам](../guide/texts/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam.ru.md) — полка: [ИИ и программная инженерия](shelves/ai-and-software.ru.md) · только рус · объяснение · изображения в хабе / в записях: 0 / 6
 - [TRON - Япония, 1980‑е: рождение ОС, опередившей своё время](../guide/texts/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.ru.md) — полка: [Электроника и операционные системы](shelves/electronics-and-systems.ru.md) · только рус · объяснение · изображения в хабе / в записях: 0 / 0

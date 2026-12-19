@@ -2,7 +2,6 @@
 
 ## EN
 
-Horizontal Rule
 ### Society of Magicians—excerpt from the course **Artifacts**
 
 [The](images/1-csj5l9pft3w-gvr0o6jong/metadata.yaml)
@@ -51,7 +50,9 @@ At this level ***4.3***, ***“Mages”***, spend more and more time outside the
 
 That is, the state of ***irreversible anabiosis*** or ***conservation*** of the ***“Physical Body”***. These states belong to the ***“9th System Channel”*** and are described by the ***“9th Great Arcanum of Tarot”***, and by the Arcana located higher within the description of the structure of the ***“Tree of Sephiroth”***. ***Such states are irreversible***, a ***Mage*** after entering into ***“Samadhi”***, or more correctly said, entering this state of “Samadhi”, cannot return to the ***“Physical Body”*** and resume any actions with this ***“Physical Body”***.
 
-The content provided does not match the required format.
+*English machine translation is incomplete; see the Russian original (content.ru.md).*
+
+*Английский машинный перевод неполный; см. русский оригинал (content.ru.md).*
 
 ## RU
 

@@ -16,7 +16,7 @@ Every text of the hub drawn as a book spine on its subject shelf. Spine height i
 
 - **[AI and software engineering](shelves/ai-and-software.md)** — texts: 13 · RU and EN: 11 · Russian only: 1 · English only: 1. AI agents, local language models, developer tools, NLP pipelines and voice systems in telephony.
 - **[Electronics and operating systems](shelves/electronics-and-systems.md)** — texts: 7 · RU and EN: 1 · Russian only: 6 · English only: 0. Electronics basics, buses and protocols, memory elements, operating systems and embedded systems.
-- **[ASRP research and biomedicine](shelves/asrp-research.md)** — texts: 5 · RU and EN: 5 · Russian only: 0 · English only: 0. Essays and reviews in a research register on crystals, biological systems, neurointerfaces and time-based hypotheses.
+- **[ASRP research and biomedicine](shelves/asrp-research.md)** — texts: 5 · RU and EN: 4 · Russian only: 1 · English only: 0. Essays and reviews in a research register on crystals, biological systems, neurointerfaces and time-based hypotheses.
 - **[Dreaming and consciousness](shelves/dreaming-and-consciousness.md)** — texts: 6 · RU and EN: 4 · Russian only: 2 · English only: 0. Fragments of the course "The Art of Dreaming" and related lectures on perception, the assembly point and the body.
 - **[Magic, artifacts and esoteric systems](shelves/magic-and-artifacts.md)** — texts: 17 · RU and EN: 10 · Russian only: 7 · English only: 0. Texts on Magic, artifacts and amulets, Tarot, the castes, magical technologies and the totem.
 - **[Memoir and reflections](shelves/memoir-and-reflections.md)** — texts: 18 · RU and EN: 15 · Russian only: 3 · English only: 0. The series "How I found my way home", personal stories and essays on one's own path.

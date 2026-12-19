@@ -58,8 +58,6 @@ According to the available data today, in the [***USSR***](https://en.wikipedia.
 
 *Artistic reconstruction Omega Disk - Joseph Andreas Epp painter Luke Oleastri .*
 
-Translate to English
-
 - [***Beginning***](https://link.medium.com/MFPsYqmwVgb)
 - [***Background (Part Two)***](https://link.medium.com/kbFKJYwwVgb)
 - [***Background (Part Three)***](https://link.medium.com/tMiUPaiZWgb)
@@ -68,12 +66,14 @@ Translate to English
 - [***Background (Part Six)***](https://link.medium.com/a1HGMI84ehb)
 - [***Background (Part Seven)***](https://link.medium.com/8Yq7mUKNghb)
 
-Horizontal Rule
+---
 
 - [***Continuation (Part Nine)***](https://link.medium.com/ASxVzyDekhb)
 - [***Continuation (Part Ten)***](https://link.medium.com/kmAxssoAvhb)
 
-Horizontal Rule ![© Photo by the author of this article - Lord Banchenko Denis Yurievich.](images/фото-автора-данной-статьи-лорд-банченко-денисюрьевич/original.jpeg)
+---
+
+![© Photo by the author of this article - Lord Banchenko Denis Yurievich.](images/фото-автора-данной-статьи-лорд-банченко-денисюрьевич/original.jpeg)
 
 *© Photo by the author of this article - Lord Banchenko Denis Yurievich .*
 

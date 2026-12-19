@@ -1,4 +1,3 @@
-Translate to English
 ### What Covid-19 Taught Me or How Magic and Course Creation Helped Me Survive the Pandemic
 
 [Чеснок, Имбирь, Прополис, Цветочная пыльца и Мёд являются природными целительными средствами внутриСистемы.](images/1-vduucqvn8cymh5w1cypj0w/metadata.yaml)

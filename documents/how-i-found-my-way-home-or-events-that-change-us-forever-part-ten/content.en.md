@@ -50,8 +50,6 @@ In order to understand the full humor of this statement, you need to see this fr
 
 *Video clip from the 1956 Soviet comedy musical film directed by Eldar Ryazanov, 'Carnival Night' . It features the famous humorous quote 'Is there life on Mars, is there no life on Mars, science doesn't know this, science is not yet aware of this fact' , spoken by Sergei Nikolaevich Filippov , a Soviet comedic actor of theater and cinema.*
 
-Translate to English
-
 - [***Beginning***](https://link.medium.com/MFPsYqmwVgb)
 - [***Background (Part Two)***](https://link.medium.com/kbFKJYwwVgb)
 - [***Background (Part Three)***](https://link.medium.com/tMiUPaiZWgb)
@@ -62,6 +60,6 @@ Translate to English
 - [***Background (Part Eight)***](https://link.medium.com/NBQqrbaDihb)
 - [***Background (Part Nine)***](https://link.medium.com/ASxVzyDekhb)
 
-Horizontal Rule
+---
 
 - *To be continued...*
