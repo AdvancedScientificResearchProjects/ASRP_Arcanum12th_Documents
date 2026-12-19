@@ -1,32 +1,39 @@
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Totem or “Magical Animal of Power”",
-  "inLanguage": [
-    "en",
-    "ru"
-  ],
-  "isPartOf": [
+  "@graph": [
     {
-      "@type": "WebSite",
-      "name": "Arcanum12th Documents Hub",
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+      "@type": "Article",
+      "headline": "Totem or “Magical Animal of Power”",
+      "inLanguage": [
+        "en",
+        "ru"
+      ],
+      "isPartOf": [
+        {
+          "@type": "WebSite",
+          "name": "Arcanum12th Documents Hub",
+          "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+        }
+      ],
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/totem-or-magical-animal-of-power/README.md",
+      "alternativeHeadline": "Тотем или “Магическое животное Силы”",
+      "description": "“Totem” is the collective consciousness of a certain species of animals with which a person has a connection.",
+      "datePublished": "2021-03-13",
+      "author": {
+        "@type": "Person",
+        "name": "Lord Denis Banchenko (first-person text; named as the author of the linked 'my articles' and of the archive video)"
+      },
+      "genre": "hypothesis-essay"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v7hjb52",
+      "name": "Advanced Scientific Research Projects LLC",
+      "alternateName": "ASRP",
+      "url": "https://asrp.tech"
     }
-  ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "identifier": "https://ror.org/03v7hjb52",
-    "sameAs": "https://ror.org/03v7hjb52"
-  },
-  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/totem-or-magical-animal-of-power/README.md",
-  "alternativeHeadline": "Тотем или “Магическое животное Силы”",
-  "description": "“Totem” is the collective consciousness of a certain species of animals with which a person has a connection.",
-  "datePublished": "2021-03-13",
-  "author": {
-    "@type": "Person",
-    "name": "Lord Denis Banchenko (first-person text; named as the author of the linked 'my articles' and of the archive video)"
-  },
-  "genre": "hypothesis-essay"
+  ]
 }

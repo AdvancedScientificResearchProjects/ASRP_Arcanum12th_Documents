@@ -1,27 +1,34 @@
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Time as Medicine: Prospective ASRP Research in Biomedicine",
-  "inLanguage": [
-    "en",
-    "ru"
-  ],
-  "isPartOf": [
+  "@graph": [
     {
-      "@type": "WebSite",
-      "name": "Arcanum12th Documents Hub",
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+      "@type": "Article",
+      "headline": "Time as Medicine: Prospective ASRP Research in Biomedicine",
+      "inLanguage": [
+        "en",
+        "ru"
+      ],
+      "isPartOf": [
+        {
+          "@type": "WebSite",
+          "name": "Arcanum12th Documents Hub",
+          "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+        }
+      ],
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/README.md",
+      "alternativeHeadline": "Время как лекарство: перспективные исследования ASRP в биомедицине",
+      "description": "Time as Medicine — an article about a promising direction in biomedical research by ASRP, within which a fundamentally new class of therapy is being developed: instead of molecules, the active factor becomes a locally modulated rhythm of time. Relying on biophysics, systems medicine, and hypotheses about the heterogeneity of time in living tissues, the ASRP team investigates how temporal desynchronization is related to diseases and how its correction can accelerate regeneration, slow down degeneration, and open new formats of physiotherapy. These are early, experimental studies at the frontier of science and theory, laying the groundwork for a possible \"temporal medicine\" of the future.",
+      "genre": "hypothesis-essay"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v7hjb52",
+      "name": "Advanced Scientific Research Projects LLC",
+      "alternateName": "ASRP",
+      "url": "https://asrp.tech"
     }
-  ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "identifier": "https://ror.org/03v7hjb52",
-    "sameAs": "https://ror.org/03v7hjb52"
-  },
-  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/README.md",
-  "alternativeHeadline": "Время как лекарство: перспективные исследования ASRP в биомедицине",
-  "description": "Time as Medicine — an article about a promising direction in biomedical research by ASRP, within which a fundamentally new class of therapy is being developed: instead of molecules, the active factor becomes a locally modulated rhythm of time. Relying on biophysics, systems medicine, and hypotheses about the heterogeneity of time in living tissues, the ASRP team investigates how temporal desynchronization is related to diseases and how its correction can accelerate regeneration, slow down degeneration, and open new formats of physiotherapy. These are early, experimental studies at the frontier of science and theory, laying the groundwork for a possible \"temporal medicine\" of the future.",
-  "genre": "hypothesis-essay"
+  ]
 }

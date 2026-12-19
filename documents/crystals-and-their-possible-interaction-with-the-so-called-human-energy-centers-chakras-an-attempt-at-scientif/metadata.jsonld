@@ -1,28 +1,35 @@
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives",
-  "inLanguage": [
-    "en",
-    "ru"
-  ],
-  "isPartOf": [
+  "@graph": [
     {
-      "@type": "WebSite",
-      "name": "Arcanum12th Documents Hub",
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+      "@type": "Article",
+      "headline": "Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives",
+      "inLanguage": [
+        "en",
+        "ru"
+      ],
+      "isPartOf": [
+        {
+          "@type": "WebSite",
+          "name": "Arcanum12th Documents Hub",
+          "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+        }
+      ],
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/README.md",
+      "alternativeHeadline": "Кристаллы и их возможное взаимодействие с так называемыми энергетическими центрами (чакрами) человека: попытка научного обоснования и перспективы",
+      "description": "The article attempts a scientific justification of the reality of the so-called 'energy centers' or 'chakras' as neuroendocrine nodes corresponding to nerve plexuses and endocrine structures, rather than mythological or invented concepts. It examines their interaction with crystalline structures through optical and quantum effects, electromagnetic resonance, and electrostatic mechanisms. An interdisciplinary approach is proposed for further study and application in bioenergetic technologies.",
+      "datePublished": "2025-09-29",
+      "genre": "review"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v7hjb52",
+      "name": "Advanced Scientific Research Projects LLC",
+      "alternateName": "ASRP",
+      "url": "https://asrp.tech"
     }
-  ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "identifier": "https://ror.org/03v7hjb52",
-    "sameAs": "https://ror.org/03v7hjb52"
-  },
-  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/README.md",
-  "alternativeHeadline": "Кристаллы и их возможное взаимодействие с так называемыми энергетическими центрами (чакрами) человека: попытка научного обоснования и перспективы",
-  "description": "The article attempts a scientific justification of the reality of the so-called 'energy centers' or 'chakras' as neuroendocrine nodes corresponding to nerve plexuses and endocrine structures, rather than mythological or invented concepts. It examines their interaction with crystalline structures through optical and quantum effects, electromagnetic resonance, and electrostatic mechanisms. An interdisciplinary approach is proposed for further study and application in bioenergetic technologies.",
-  "datePublished": "2025-09-29",
-  "genre": "review"
+  ]
 }

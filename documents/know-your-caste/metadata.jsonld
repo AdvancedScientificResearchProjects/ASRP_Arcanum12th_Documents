@@ -1,31 +1,38 @@
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Know Your “Caste”",
-  "inLanguage": [
-    "ru"
-  ],
-  "isPartOf": [
+  "@graph": [
     {
-      "@type": "WebSite",
-      "name": "Arcanum12th Documents Hub",
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+      "@type": "Article",
+      "headline": "Know Your “Caste”",
+      "inLanguage": [
+        "ru"
+      ],
+      "isPartOf": [
+        {
+          "@type": "WebSite",
+          "name": "Arcanum12th Documents Hub",
+          "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+        }
+      ],
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/know-your-caste/README.md",
+      "alternativeHeadline": "Знай свою “Касту”",
+      "description": "Know Your “Caste”",
+      "datePublished": "2020-11-03",
+      "author": {
+        "@type": "Person",
+        "name": "Lord Denis Banchenko"
+      },
+      "genre": "practice-guide"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v7hjb52",
+      "name": "Advanced Scientific Research Projects LLC",
+      "alternateName": "ASRP",
+      "url": "https://asrp.tech"
     }
-  ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "identifier": "https://ror.org/03v7hjb52",
-    "sameAs": "https://ror.org/03v7hjb52"
-  },
-  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/know-your-caste/README.md",
-  "alternativeHeadline": "Знай свою “Касту”",
-  "description": "Know Your “Caste”",
-  "datePublished": "2020-11-03",
-  "author": {
-    "@type": "Person",
-    "name": "Lord Denis Banchenko"
-  },
-  "genre": "practice-guide"
+  ]
 }

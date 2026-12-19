@@ -1,27 +1,34 @@
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Building a Resume Matcher with tRPC, NLP, and Vertex AI",
-  "inLanguage": [
-    "en",
-    "ru"
-  ],
-  "isPartOf": [
+  "@graph": [
     {
-      "@type": "WebSite",
-      "name": "Arcanum12th Documents Hub",
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+      "@type": "Article",
+      "headline": "Building a Resume Matcher with tRPC, NLP, and Vertex AI",
+      "inLanguage": [
+        "en",
+        "ru"
+      ],
+      "isPartOf": [
+        {
+          "@type": "WebSite",
+          "name": "Arcanum12th Documents Hub",
+          "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+        }
+      ],
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/README.md",
+      "alternativeHeadline": "Создание сопоставителя резюме с использованием tRPC, NLP и Vertex AI",
+      "description": "I built a resume matcher app with tRPC, TypeScript, NLP, and Google Vertex AI. Learn how it compares to REST and GraphQL and why it’s great for fast MVPs.",
+      "genre": "practice-guide"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v7hjb52",
+      "name": "Advanced Scientific Research Projects LLC",
+      "alternateName": "ASRP",
+      "url": "https://asrp.tech"
     }
-  ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "identifier": "https://ror.org/03v7hjb52",
-    "sameAs": "https://ror.org/03v7hjb52"
-  },
-  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/README.md",
-  "alternativeHeadline": "Создание сопоставителя резюме с использованием tRPC, NLP и Vertex AI",
-  "description": "I built a resume matcher app with tRPC, TypeScript, NLP, and Google Vertex AI. Learn how it compares to REST and GraphQL and why it’s great for fast MVPs.",
-  "genre": "practice-guide"
+  ]
 }
