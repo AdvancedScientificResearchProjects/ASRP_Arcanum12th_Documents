@@ -5,7 +5,7 @@ guide/ and guide/figures/ comes from facts() or from the Hub model below. Requir
 files are YAML).
 
 Inputs: documents/*/metadata.yaml, documents/*/content.{en,ru}.md, documents/*/images/*/metadata.yaml,
-guide/data/shelves.yaml, knowledge/documents/*.yaml, knowledge/findings/*.yaml, knowledge/claims.yaml,
+guide/data/shelves.yaml, guide/data/series.yaml, knowledge/documents/*.yaml, knowledge/findings/*.yaml, knowledge/claims.yaml,
 knowledge/sources.yaml, knowledge/runs/*.yaml.
 """
 from __future__ import annotations
@@ -26,6 +26,7 @@ TAG = "pre-showcase-2026-12"
 TAG_COMMIT = "e9b53298d0a345ab08685ee1a24d9e725bc2179c"
 LANGS = ("en", "ru")
 SHELVES = ROOT / "guide" / "data" / "shelves.yaml"
+SERIES = ROOT / "guide" / "data" / "series.yaml"
 
 
 def git(*args):
@@ -68,8 +69,10 @@ class Doc:
         self.genre = self.kn.get("genre")
         s = self.kn.get("series") or {}
         self.series = (s.get("id"), s.get("part")) if s else (None, None)
-        self.words = max((len(re.findall(r"\w+", (folder / f"content.{lg}.md").read_text(encoding="utf-8")))
-                          for lg in self.langs), default=0)
+        self.words_by = {lg: len(re.findall(r"\w+", (folder / f"content.{lg}.md").read_text(encoding="utf-8")))
+                         for lg in self.langs}
+        self.words = max(self.words_by.values(), default=0)
+        self.part = None          # (series id, part label, position) from guide/data/series.yaml, set by Hub
         self.img_records = self.img_local = self.img_missing = 0
         for im in sorted((folder / "images").glob("*/metadata.yaml")):
             rec = read_yaml(im) or {}
@@ -112,6 +115,18 @@ class Hub:
             if kt and kt != d.shelf and d.slug not in self.moved:
                 raise SystemExit(f"shelves.yaml: {d.slug} differs from its knowledge record ({kt}) without a reason "
                                  "under `moved`")
+        scfg = read_yaml(SERIES) or {}
+        self.series_list = scfg.get("series") or []
+        self.series_unconfirmed = scfg.get("unconfirmed") or []
+        for sr in self.series_list:
+            for i, m in enumerate(sr["members"]):
+                d = self.by_slug.get(m["slug"])
+                if d is None:
+                    raise SystemExit(f"series.yaml: {sr['id']}: no folder {m['slug']}")
+                if d.part:
+                    raise SystemExit(f"series.yaml: {m['slug']} is in two series")
+                d.part = (sr["id"], str(m["part"]), i)
+        self.series_by_id = {sr["id"]: sr for sr in self.series_list}
         k = ROOT / "knowledge"
         self.findings = []
         for fp in sorted((k / "findings").glob("*.yaml")):

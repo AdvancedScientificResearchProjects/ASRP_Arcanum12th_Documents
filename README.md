@@ -41,7 +41,7 @@ counts that were typed by hand when it was written.
 |---|---:|
 | Texts | 68 |
 | In Russian and English / Russian only / English only | 46 / 21 / 1 |
-| Shelves of the guide | 7 |
+| Shelves of the guide | 8 |
 | Years of first publication | 2020–2026; no date: 14 |
 | Words in all texts (longer version of each) | 243,056 |
 | Picture records / files kept / missing at the source | 874 / 220 / 654 |

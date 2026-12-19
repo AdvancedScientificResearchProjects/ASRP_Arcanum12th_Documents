@@ -5,6 +5,8 @@
 > [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Воспоминания и размышления](../shelves/memoir-and-reflections.ru.md) · [English](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/README.md) | Русский
 >
 > **Запись уголка знаний:** [how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii.yaml](../../knowledge/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii.yaml) · [находок: 37](../../knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii.yaml), основных: 6, ни одна не выше E1.
+>
+> **Серия:** [Как я нашёл дорогу домой](../series/how-i-found-my-way-home.ru.md), часть 10b из 11 · [← часть 10: Как я нашел дорогу домой или события, которые меняют нас навсегда—часть десятая](how-i-found-my-way-home-or-events-that-change-us-forever-part-ten.ru.md)
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Материал собирает энциклопедические и газетные выдержки о группах, добивающихся раскрытия данных о НЛО, и исследователях аномалий (репортаж 1979 года о делах ЦРУ, CAUS и его иски, «Космопоиск») и об издательстве «Знание», с короткой детской памятью; явного собственного утверждения автор не делает.
 
 Узнайте больше о завершающих событиях этой трогательной истории и о том, как они навсегда изменили судьбу персонажей.

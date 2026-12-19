@@ -2,16 +2,18 @@
 
 # Voice AI агент, который не владеет телефонным звонком: четыре канала, честные ограничения и агент, который звонит сам себе
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [ИИ и программная инженерия](../shelves/ai-and-software.ru.md) · [English](../../documents/the-voice-ai-agent-that-doesnt-own-the-call/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Телефония и голосовой ИИ](../shelves/telephony.ru.md) · [English](../../documents/the-voice-ai-agent-that-doesnt-own-the-call/README.md) | Русский
 >
 > **Запись уголка знаний:** [the-voice-ai-agent-that-doesnt-own-the-call.yaml](../../knowledge/documents/the-voice-ai-agent-that-doesnt-own-the-call.yaml) · [находок: 46](../../knowledge/findings/the-voice-ai-agent-that-doesnt-own-the-call.yaml), основных: 12, ни одна не выше E1.
+>
+> **Серия:** [Production Telephony Systems](../series/production-telephony-systems.ru.md), часть 4 из 4 · [← часть 3: Почему production-телефония ломается не на API, а на согласовании состояния](why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation.ru.md)
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Voice AI агент в реальном колл-центре работает благодаря архитектуре вокруг него, а не хорошей модели: шлюз владеет звонком, модель — диалогом, бэкенд — состоянием и политикой, по четырём каналам, разделённым по назначению; когда зона одного агента растёт и качество падает, помогает декомпозиция, а единственный надёжный тест — строгое самотестирование на сбоях реальных звонков.
 
 Часть 4 серии Production Telephony Systems: четырёхканальная архитектура voice AI агента внутри call-центра, почему один большой агент был декомпозирован на узкие, четыре реальные production-проблемы и цикл самотестирования, где агент звонит сам себе.
 
 | Поле | Значение |
 |---|---|
-| Полка | [ИИ и программная инженерия](../shelves/ai-and-software.ru.md) |
+| Полка | [Телефония и голосовой ИИ](../shelves/telephony.ru.md) |
 | Серия | Production Telephony Systems, часть 4 |
 | Вид текста | практическое руководство |
 | Тип в выгрузке сайта | `article` |

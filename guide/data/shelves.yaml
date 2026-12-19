@@ -11,10 +11,9 @@ topics:
   - id: ai-and-software
     title_en: AI and software engineering
     title_ru: ИИ и программная инженерия
-    scope_en: AI agents, local language models, developer tools, NLP pipelines and voice systems in telephony.
-    scope_ru: ИИ-агенты, локальные языковые модели, инструменты разработчика, NLP-конвейеры и голосовые системы в телефонии.
+    scope_en: AI agents, local language models, developer tools and NLP pipelines.
+    scope_ru: ИИ-агенты, локальные языковые модели, инструменты разработчика и NLP-конвейеры.
     texts:
-      - anatomy-of-a-phone-call
       - building-a-resume-matcher-with-trpc-nlp-and-vertex-ai
       - building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization
       - docling-in-working-with-texts-languages-and-knowledge
@@ -24,6 +23,14 @@ topics:
       - kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026
       - my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk
       - postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam
+
+  - id: telephony
+    title_en: Telephony and voice AI
+    title_ru: Телефония и голосовой ИИ
+    scope_en: Production telephony and voice AI agents on telephone lines (the series "Production Telephony Systems").
+    scope_ru: Телефония в продакшене и голосовые ИИ-агенты на телефонных линиях (серия «Production Telephony Systems»).
+    texts:
+      - anatomy-of-a-phone-call
       - the-voice-ai-agent-that-doesnt-own-the-call
       - voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue
       - why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation
@@ -160,6 +167,18 @@ moved:
   what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi:
     en: A fragment of the course "The Art of Dreaming".
     ru: Фрагмент курса «Искусство сновидений».
+  anatomy-of-a-phone-call:
+    en: Part 2 of the series "Production Telephony Systems"; it has its own shelf, split out of AI and software.
+    ru: Часть 2 серии «Production Telephony Systems»; у серии своя полка, выделенная из полки ИИ и программной инженерии.
+  voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue:
+    en: Part 1 of the series "Production Telephony Systems"; it has its own shelf, split out of AI and software.
+    ru: Часть 1 серии «Production Telephony Systems»; у серии своя полка, выделенная из полки ИИ и программной инженерии.
+  why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation:
+    en: Part 3 of the series "Production Telephony Systems"; it has its own shelf, split out of AI and software.
+    ru: Часть 3 серии «Production Telephony Systems»; у серии своя полка, выделенная из полки ИИ и программной инженерии.
+  the-voice-ai-agent-that-doesnt-own-the-call:
+    en: Part 4 of the series "Production Telephony Systems"; it has its own shelf, split out of AI and software.
+    ru: Часть 4 серии «Production Telephony Systems»; у серии своя полка, выделенная из полки ИИ и программной инженерии.
 
 # Display names of series (series ids come from the knowledge records, field series; a series is shown when
 # at least two texts share it).

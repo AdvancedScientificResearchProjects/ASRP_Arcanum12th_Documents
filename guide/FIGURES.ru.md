@@ -4,7 +4,7 @@
 
 # Рисунки
 
-Три рисунка рисует `tools/showcase/build_pages.py` витринными SVG-помощниками и палитрой
+Рисунки (три для всего хаба и один для серии воспоминаний) рисует `tools/showcase/build_pages.py` витринными SVG-помощниками и палитрой
 (`tools/showcase/showcase_svg.py`, перенесены из ASRP Agents Hierarchy) по тем же данным, что и прежние рисунки хаба.
 Каждый рисунок проверяется SVG-инструментом иерархии (`audit_svg`: рамка, наложения, минимальный размер при 830 px,
 контраст, не меньше трёх цветов); все должны давать PASS.
@@ -24,6 +24,10 @@
 - **На что опираются тексты.** Файлы: `guide/figures/evidence.en.svg · guide/figures/evidence.ru.svg`; для телефона:
   `guide/figures/phone/evidence-mobile.en.svg · guide/figures/phone/evidence-mobile.ru.svg`. Данные:
   `knowledge/findings/*.yaml` (tier, уровень доказательности, статус записи), `knowledge/claims.yaml`.
+- **Серия воспоминаний.** Файлы: `guide/figures/series-memoir.en.svg · guide/figures/series-memoir.ru.svg`; для телефона:
+  `guide/figures/phone/series-memoir-mobile.en.svg · guide/figures/phone/series-memoir-mobile.ru.svg`. Данные:
+  `published_at` и `languages` в `documents/*/metadata.yaml`, число слов в `content.*.md`, порядок в
+  `guide/data/series.yaml`. Показан на [странице серии](series/how-i-found-my-way-home.ru.md).
 - **Изображения статей (сохранены без изменений).** Файлы: `documents/*/images/*`. Данные: `metadata.yaml` каждого
   изображения; уцелевшие при выгрузке файлы — `original.*`.
 
@@ -43,10 +47,10 @@
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="../guide/figures/phone/evidence-mobile.ru.svg"><img src="../guide/figures/evidence.ru.svg" alt="На что опираются тексты: основные находки по уровню доказательности и полкам, и утверждения о корпусе в целом — stated или open."></picture>
+<picture><source media="(max-width: 600px)" srcset="../guide/figures/phone/evidence-mobile.ru.svg"><img src="../guide/figures/evidence.ru.svg" alt="На что опираются тексты: основные находки по уровню доказательности и полкам, и утверждения о корпусе в целом — заявлены или открыты."></picture>
 
 <details><summary>Описание рисунка</summary>
 
-Уровни доказательности E0–E4 у 618 основных находок по полкам. Шкала у всех полос одна; пустые уровни подписаны нулём. Ниже — 48 утверждение о корпусе в целом: stated или open.
+Уровни доказательности E0–E4 у 618 основных находок по полкам. Шкала у всех полос одна; пустые уровни подписаны нулём. Ниже — 48 утверждение о корпусе в целом: заявлено или открыто.
 
 </details>

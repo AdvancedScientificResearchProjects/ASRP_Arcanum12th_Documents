@@ -11,6 +11,8 @@ The series "How I found my way home", personal stories and essays on one's own p
 
 ## Series: How I found my way home · 11 texts
 
+Reading order, language of each part and links: [How I found my way home](../series/how-i-found-my-way-home.md).
+
 - Part 1: [How I found my way home or events that change us forever—part one](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/README.md) — date: 2021-06-07 · RU and EN · pictures kept / recorded: 0 / 12
 - Part 2: [How I found my way home or events that change us forever—part two](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/README.md) — date: 2021-06-08 · RU and EN · pictures kept / recorded: 0 / 6
 - Part 3: [How I found my way home or events that change us forever—part three](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/README.md) — date: 2021-06-09 · RU and EN · pictures kept / recorded: 4 / 4

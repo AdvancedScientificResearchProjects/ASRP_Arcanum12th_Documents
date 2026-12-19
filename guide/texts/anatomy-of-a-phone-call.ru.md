@@ -2,16 +2,18 @@
 
 # Как устроен звонок в программируемой телефонии: inbound, outbound, Leg A и Leg B
 
-> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [ИИ и программная инженерия](../shelves/ai-and-software.ru.md) · [English](../../documents/anatomy-of-a-phone-call/README.md) | Русский
+> [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Телефония и голосовой ИИ](../shelves/telephony.ru.md) · [English](../../documents/anatomy-of-a-phone-call/README.md) | Русский
 >
 > **Запись уголка знаний:** [anatomy-of-a-phone-call.yaml](../../knowledge/documents/anatomy-of-a-phone-call.yaml) · [находок: 27](../../knowledge/findings/anatomy-of-a-phone-call.yaml), основных: 10, ни одна не выше E1.
+>
+> **Серия:** [Production Telephony Systems](../series/production-telephony-systems.ru.md), часть 2 из 4 · [← часть 1: Voice AI-системы на базе Jambonz: от телефонии к диалогу человека и машины](voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue.ru.md) · [часть 3: Почему production-телефония ломается не на API, а на согласовании состояния →](why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation.ru.md)
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Звонок, который пользователь воспринимает как один разговор, в бэкенде нужно моделировать как минимум как два звонка — Leg A (входящий) и Leg B (исходящий), соединённые бриджем, каждый со своими метками времени, provider id и жизненным циклом.
 
 Часть 2 серии Production Telephony Systems: основа одного звонка — inbound и outbound ноги (legs), Leg A/Leg B, бридж, действия управления звонком, метки времени, идентификаторы провайдера и состояние backend, которое должна хранить запись звонка.
 
 | Поле | Значение |
 |---|---|
-| Полка | [ИИ и программная инженерия](../shelves/ai-and-software.ru.md) |
+| Полка | [Телефония и голосовой ИИ](../shelves/telephony.ru.md) |
 | Серия | Production Telephony Systems, часть 2 |
 | Вид текста | практическое руководство |
 | Тип в выгрузке сайта | `article` |

@@ -30,7 +30,7 @@ import mobile_pictures as M  # noqa: E402
 ROOT = F.ROOT
 GEN = "tools/showcase/build_pages.py"
 ARCHIVE = {"README.md": "archive/README_2026-12-13_pre-showcase.md"}
-SHELF_FILL = ["navy", "green", "amber", "teal", "rose", "violet", "grey"]
+SHELF_FILL = ["navy", "green", "amber", "teal", "rose", "violet", "grey", "sand"]
 
 
 def old(name):
@@ -320,13 +320,13 @@ def svg_evidence(h, lang):
                "E0 только заявлено · E1 есть документ, данных нет · E2 показано на данных · E3 предрегистрация · "
                "E4 повторено"]
         desc = (f"Уровни доказательности E0–E4 у {c['core']} основных находок по полкам. Шкала у всех полос одна; "
-                f"пустые уровни подписаны нулём. Ниже — {c['claims']} утверждение о корпусе в целом: stated или open.")
+                f"пустые уровни подписаны нулём. Ниже — {c['claims']} утверждение о корпусе в целом: заявлено или открыто.")
         clabel = f"Утверждения о корпусе в целом: {c['claims']} (knowledge/claims.yaml)"
-        seg = [(c["claims_stated"], "stated", f"{c['claims_stated']} stated", "прошли независимую проверку"),
-               (c["claims_open"], "open", f"{c['claims_open']} open", "не прошли: зацепки, не выводы")]
-        foot = (f"Все находки ({num(c['findings'], lang)}): proven {num(fs.get('proven', 0), lang)} (текст "
-                f"действительно это говорит), stated {num(fs.get('stated', 0), lang)}, open "
-                f"{num(fs.get('open', 0), lang)}. Proven говорит о записи, а не об истинности утверждения.")
+        seg = [(c["claims_stated"], "stated", f"{c['claims_stated']} заявлено", "прошли независимую проверку"),
+               (c["claims_open"], "open", f"{c['claims_open']} открыто", "не прошли: зацепки, не выводы")]
+        foot = (f"Все находки ({num(c['findings'], lang)}): подтверждено текстом {num(fs.get('proven', 0), lang)} (текст "
+                f"действительно это говорит), заявлено {num(fs.get('stated', 0), lang)}, открыто "
+                f"{num(fs.get('open', 0), lang)}. «Подтверждено» говорит о записи, а не об истинности утверждения.")
     sub_lines = [ln for s in sub for ln in wrap(s, 16, WIDTH - 2 * MARGIN)]
     top = 82 + len(sub_lines) * 22 + 48
     table_bottom = top + rowh * len(rows) + 10
@@ -580,13 +580,13 @@ def svg_evidence_mobile(h, lang):
                "E0 только заявлено · E1 есть документ, данных нет · E2 показано на данных · E3 предрегистрация · "
                "E4 повторено"]
         desc = (f"Уровни доказательности E0–E4 у {c['core']} основных находок по полкам. Шкала у всех полос одна; "
-                f"пустые уровни подписаны нулём. Ниже — {c['claims']} утверждение о корпусе в целом: stated или open.")
+                f"пустые уровни подписаны нулём. Ниже — {c['claims']} утверждение о корпусе в целом: заявлено или открыто.")
         clabel = f"Утверждения о корпусе в целом: {c['claims']} (knowledge/claims.yaml)"
-        seg = [(c["claims_stated"], "stated", f"{c['claims_stated']} stated", "прошли независимую проверку"),
-               (c["claims_open"], "open", f"{c['claims_open']} open", "не прошли: зацепки, не выводы")]
-        foot = (f"Все находки ({num(c['findings'], lang)}): proven {num(fs.get('proven', 0), lang)} (текст "
-                f"действительно это говорит), stated {num(fs.get('stated', 0), lang)}, open "
-                f"{num(fs.get('open', 0), lang)}. Proven говорит о записи, а не об истинности утверждения.")
+        seg = [(c["claims_stated"], "stated", f"{c['claims_stated']} заявлено", "прошли независимую проверку"),
+               (c["claims_open"], "open", f"{c['claims_open']} открыто", "не прошли: зацепки, не выводы")]
+        foot = (f"Все находки ({num(c['findings'], lang)}): подтверждено текстом {num(fs.get('proven', 0), lang)} (текст "
+                f"действительно это говорит), заявлено {num(fs.get('stated', 0), lang)}, открыто "
+                f"{num(fs.get('open', 0), lang)}. «Подтверждено» говорит о записи, а не об истинности утверждения.")
     fg = S.PhoneFigure(head, sub, desc, lang)
     y = fg.top + 6
     for k, lv in enumerate(levels):
@@ -661,7 +661,7 @@ FIG_ALT = {
     ("evidence", "en"): "What the texts rest on: core findings by evidence level and shelf, and the claims about the "
                         "whole corpus that are stated or open.",
     ("evidence", "ru"): "На что опираются тексты: основные находки по уровню доказательности и полкам, и утверждения о "
-                        "корпусе в целом — stated или open.",
+                        "корпусе в целом — заявлены или открыты.",
 }
 
 
@@ -857,6 +857,7 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 | Page | What is on it |
 |---|---|
 | [Shelves](SHELVES.md) | the {c['texts']} texts on {c['shelves']} subject shelves, one page per shelf ([`shelves/`](shelves/)) |
+| [Series](SERIES.md) | texts that are parts of one sequence, in reading order, with prev/next ([`series/`](series/)) |
 | [Texts by year](CATALOG.md) | every text by the year of first publication, with languages and pictures |
 | [Knowledge corner in numbers](KNOWLEDGE.md) | counts of the corner in `knowledge/` and the generated views |
 | [Figures](FIGURES.md) | the three figures, their phone twins, their data and how they are checked |
@@ -884,6 +885,7 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 | Страница | Что на ней |
 |---|---|
 | [Полки](SHELVES.ru.md) | {c['texts']} {plural(c['texts'], lang)} на {c['shelves']} тематических полках, страница на каждую полку ([`shelves/`](shelves/)) |
+| [Серии](SERIES.ru.md) | тексты, которые являются частями одной последовательности, в порядке чтения, со ссылками назад и вперёд ([`series/`](series/)) |
 | [Тексты по годам](CATALOG.ru.md) | все тексты по году первой публикации, с языками и изображениями |
 | [Уголок знаний в цифрах](KNOWLEDGE.ru.md) | числа уголка в `knowledge/` и сгенерированные виды |
 | [Рисунки](FIGURES.ru.md) | три рисунка, их варианты для телефона, их данные и как они проверяются |
@@ -1042,6 +1044,10 @@ def build_shelf_page(tp, lang, h):
     for sid, sd in series.items():
         sd.sort(key=lambda d: (d.series[1] or 0, d.slug))
         out.append(f"\n## {t['series']}: {h.series_names[sid][lang]} · {len(sd)} {plural(len(sd), lang)}\n")
+        if sid in h.series_by_id:
+            out.append(("Reading order, language of each part and links: " if lang == "en" else
+                        "Порядок чтения, язык каждой части и ссылки: ") +
+                       f"[{h.series_by_id[sid]['title_' + lang]}](../series/{sid}{s}.md).\n")
         for d in sd:
             out.append(entry(f"{t['part'].capitalize()} {d.series[1] or '—'}: {card_link(d, lang, '../../')}",
                              [(t["date"].lower(), d.date or "—"), ("", lang_label(d, lang)),
@@ -1082,6 +1088,9 @@ def build_card_ru(d, h):
            f"> **Запись уголка знаний:** [{d.slug}.yaml](../../knowledge/documents/{d.slug}.yaml) · "
            f"[находок: {len(d.findings)}](../../knowledge/findings/{d.slug}.yaml), основных: {len(core)}"
            + (f", ни одна не выше {top}" if top else "") + "."]
+    sn = series_nav_ru(d, h)
+    if sn:
+        nav += [">", sn]
     thesis = (d.kn.get("thesis_ru") or "").strip()
     if thesis:
         nav.append(f"> **Тезис, как он записан** (что говорит текст, а не верно ли это): {thesis}")
@@ -1169,7 +1178,7 @@ def build_figures(lang, h):
     if lang == "en":
         out.append("""# Figures
 
-The three figures are drawn by `tools/showcase/build_pages.py` with the showcase SVG helpers and palette
+The figures (three for the whole hub, one for the memoir series) are drawn by `tools/showcase/build_pages.py` with the showcase SVG helpers and palette
 (`tools/showcase/showcase_svg.py`, ported from the ASRP Agents Hierarchy), from the same data as the hub's earlier
 pictures. Each figure is checked with the hierarchy's SVG instrument (`audit_svg`: frame, overlap, minimum size at
 830 px, contrast, at least three colours); all must return PASS.
@@ -1188,13 +1197,17 @@ instrument at 390 px. What to look at on a real phone: [phone check](qa/PHONE_CH
 - **What the texts rest on.** Files: `guide/figures/evidence.en.svg · guide/figures/evidence.ru.svg`; phone:
   `guide/figures/phone/evidence-mobile.en.svg · guide/figures/phone/evidence-mobile.ru.svg`. Data:
   `knowledge/findings/*.yaml` (tier, evidence level, record status), `knowledge/claims.yaml`.
+- **The memoir series.** Files: `guide/figures/series-memoir.en.svg · guide/figures/series-memoir.ru.svg`; phone:
+  `guide/figures/phone/series-memoir-mobile.en.svg · guide/figures/phone/series-memoir-mobile.ru.svg`. Data: `published_at`
+  and `languages` in `documents/*/metadata.yaml`, word counts of `content.*.md`, the order in `guide/data/series.yaml`.
+  Shown on the [series page](series/how-i-found-my-way-home.md).
 - **Pictures of the articles (kept, unchanged).** Files: `documents/*/images/*`. Data: each picture's
   `metadata.yaml`; files that survived the export are `original.*`.
 """)
     else:
         out.append("""# Рисунки
 
-Три рисунка рисует `tools/showcase/build_pages.py` витринными SVG-помощниками и палитрой
+Рисунки (три для всего хаба и один для серии воспоминаний) рисует `tools/showcase/build_pages.py` витринными SVG-помощниками и палитрой
 (`tools/showcase/showcase_svg.py`, перенесены из ASRP Agents Hierarchy) по тем же данным, что и прежние рисунки хаба.
 Каждый рисунок проверяется SVG-инструментом иерархии (`audit_svg`: рамка, наложения, минимальный размер при 830 px,
 контраст, не меньше трёх цветов); все должны давать PASS.
@@ -1214,6 +1227,10 @@ instrument at 390 px. What to look at on a real phone: [phone check](qa/PHONE_CH
 - **На что опираются тексты.** Файлы: `guide/figures/evidence.en.svg · guide/figures/evidence.ru.svg`; для телефона:
   `guide/figures/phone/evidence-mobile.en.svg · guide/figures/phone/evidence-mobile.ru.svg`. Данные:
   `knowledge/findings/*.yaml` (tier, уровень доказательности, статус записи), `knowledge/claims.yaml`.
+- **Серия воспоминаний.** Файлы: `guide/figures/series-memoir.en.svg · guide/figures/series-memoir.ru.svg`; для телефона:
+  `guide/figures/phone/series-memoir-mobile.en.svg · guide/figures/phone/series-memoir-mobile.ru.svg`. Данные:
+  `published_at` и `languages` в `documents/*/metadata.yaml`, число слов в `content.*.md`, порядок в
+  `guide/data/series.yaml`. Показан на [странице серии](series/how-i-found-my-way-home.ru.md).
 - **Изображения статей (сохранены без изменений).** Файлы: `documents/*/images/*`. Данные: `metadata.yaml` каждого
   изображения; уцелевшие при выгрузке файлы — `original.*`.
 """)
@@ -1324,6 +1341,213 @@ Automated report: [mobile_audit.md](mobile_audit.md).
     return "\n".join(out)
 
 
+# ------------------------------------------------------------------ series (guide/data/series.yaml)
+
+SERIES_FIG = {"how-i-found-my-way-home": "series-memoir"}   # series id -> figure name (only the memoir has one)
+
+
+def series_rows(sr, h):
+    """[(part label, Doc)] in reading order."""
+    return [(str(m["part"]), h.by_slug[m["slug"]]) for m in sr["members"]]
+
+
+def series_dates(rows):
+    ds = sorted(d.date for _, d in rows if d.date)
+    return (ds[0], ds[-1]) if ds else (None, None)
+
+
+def ru_date(iso):
+    return f"{iso[8:10]}.{iso[5:7]}.{iso[:4]}"
+
+
+def _series_fig_text(sr, rows, lang):
+    import datetime
+    first, last = series_dates(rows)
+    days = (datetime.date.fromisoformat(last) - datetime.date.fromisoformat(first)).days + 1
+    parts = len({re.sub(r"\D.*", "", p) for p, _ in rows})
+    if lang == "en":
+        return dict(title=f"Memoir in {parts} parts: published over {days} days", part="Part", words="words",
+                    sub=f"{len(rows)} entries (part ten is split in two), published {first} to {last} on the school's site.",
+                    leg="Left bar: Russian, right bar: English. Dashed: no text in that language. Height: words.",
+                    desc="Word count and language of each memoir entry.", ru="RU", en="EN")
+    return dict(title=f"Мемуары в {parts} частях: опубликованы за {days} {plural(days, 'ru', ('день', 'дня', 'дней'))}",
+                part="Ч.", words="слов",
+                sub=f"{len(rows)} записей (десятая часть разделена на две), опубликованы {ru_date(first)} – "
+                    f"{ru_date(last)} на сайте школы.",
+                leg="Слева: русский, справа: английский. Пунктир: текста на этом языке нет. Высота: слова.",
+                desc="Число слов и язык каждой записи мемуаров.", ru="RU", en="EN")
+
+
+def _series_desc(t, rows):
+    return t["desc"] + " " + "; ".join(
+        f'{t["part"]} {p} {d.date}: RU {d.words_by.get("ru", 0)}, EN {d.words_by.get("en", 0)}' for p, d in rows)
+
+
+def svg_series(h, lang, sr):
+    rows = series_rows(sr, h)
+    t = _series_fig_text(sr, rows, lang)
+    mx = max(v for _, d in rows for v in d.words_by.values())
+    f = Figure(t["title"], [t["sub"], t["leg"]], _series_desc(t, rows), lang, 420)
+    base, H, bw, x0 = 330, 190, 30, 70
+    for i, (p, d) in enumerate(rows):
+        x = x0 + i * 98
+        for k, lg in enumerate(("ru", "en")):
+            v, bx = d.words_by.get(lg), x + k * (bw + 2)
+            if v:
+                f.rect(bx, base - H * v / mx, bw, H * v / mx, "navy" if lg == "ru" else "amber", "line", 2,
+                       title=f"{lg.upper()} {v}")
+            else:
+                f.rect(bx, base - 30, bw, 30, "bg", "line", 2, dash="4 3", title=f"{lg.upper()}: none")
+        f.text(x + bw + 1, base + 26, f'{t["part"]} {p}', 15, True, anchor="middle", maxw=92)
+        f.text(x + bw + 1, base + 48, (d.date or "")[5:], 14, fill="muted", anchor="middle", maxw=92)
+    f.line(55, base, 1145, base)
+    return f.render(GEN)
+
+
+def svg_series_mobile(h, lang, sr):
+    rows = series_rows(sr, h)
+    t = _series_fig_text(sr, rows, lang)
+    mx = max(v for _, d in rows for v in d.words_by.values())
+    p = S.PhoneFigure(t["title"], [t["sub"], t["leg"]], _series_desc(t, rows), lang)
+    y = p.top
+    L0, W = 118, PW - 118 - PM
+    for part, d in rows:
+        p.text(PM, y + 14, f'{t["part"]} {part} · {(d.date or "")[5:]}', 15, True)
+        y += 24
+        for lg in ("ru", "en"):
+            v = d.words_by.get(lg)
+            p.text(PM, y + 14, t[lg], 15, fill="muted")
+            if v:
+                bw = max(W * v / mx, 3)
+                p.rect(L0, y, bw, 18, "navy" if lg == "ru" else "amber", "line", 2)
+                p.text(L0 + bw + 6 if bw < W - 70 else L0 + 4, y + 14, f"{v}", 15)
+            else:
+                p.rect(L0, y, 90, 18, "bg", "line", 2, dash="4 3")
+            y += 24
+        y += 8
+    return p.fit(y).render(GEN)
+
+
+def series_figures(h):
+    """{path: svg} of the series figures and their phone twins."""
+    out = {}
+    for sid, name in SERIES_FIG.items():
+        sr = h.series_by_id[sid]
+        for lang in ("en", "ru"):
+            out[f"guide/figures/{name}.{lang}.svg"] = svg_series(h, lang, sr)
+            out[f"{PHONE_DIR}/{name}-mobile.{lang}.svg"] = svg_series_mobile(h, lang, sr)
+    return out
+
+
+FIG_ALT[("series-memoir", "en")] = ("The memoir series: one pair of bars per entry, left the Russian text and right the "
+                                    "English one, height is the number of words; a dashed outline means that language "
+                                    "is missing.")
+FIG_ALT[("series-memoir", "ru")] = ("Серия воспоминаний: пара столбцов на каждую запись, слева русский текст, справа "
+                                    "английский, высота — число слов; пунктирный контур значит, что текста на этом "
+                                    "языке нет.")
+
+
+def series_nav_ru(d, h):
+    """Prev/next line for the Russian card of a series member ('' when the text is in no published series)."""
+    if not d.part:
+        return ""
+    sid, label, i = d.part
+    sr = h.series_by_id[sid]
+    rows = series_rows(sr, h)
+    bits = [f"**Серия:** [{sr['title_ru']}](../series/{sid}.ru.md), часть {label} из {len(rows)}"]
+    if i > 0:
+        pl, pd = rows[i - 1]
+        bits.append(f"[← часть {pl}: {md_escape(pd.title['ru'])}]({pd.slug}.ru.md)")
+    if i < len(rows) - 1:
+        nl, nd = rows[i + 1]
+        bits.append(f"[часть {nl}: {md_escape(nd.title['ru'])} →]({nd.slug}.ru.md)")
+    return "> " + " · ".join(bits)
+
+
+def build_series_page(sr, lang, h):
+    t = L[lang]
+    s = sfx(lang)
+    sid = sr["id"]
+    other = f"{sid}.ru.md" if lang == "en" else f"{sid}.md"
+    rows = series_rows(sr, h)
+    ttl = sr["title_" + lang]
+    out = [header(lang, [(t["hub"], f"../../README{s}.md"), (t["guide"], f"../README{s}.md"),
+                         ("Series" if lang == "en" else "Серии", f"../SERIES{s}.md"), (ttl, None)], other)]
+    out.append(f"# {ttl}\n\n{sr['note_' + lang]}\n")
+    n = len(rows)
+    both, ru, en = (sum(len(d.langs) == 2 for _, d in rows), sum(d.langs == ["ru"] for _, d in rows),
+                    sum(d.langs == ["en"] for _, d in rows))
+    first, last = series_dates(rows)
+    words = sum(d.words for _, d in rows)
+    shelves = sorted({d.shelf for _, d in rows})
+    shelf_links = ", ".join(f"[{shelf_name(h, x, lang)}](../shelves/{x}{s}.md)" for x in shelves)
+    nd = sum(bool(d.date) for _, d in rows)
+    if lang == "en":
+        span = (f"Published {first} to {last} (dates of the school's site)" if first != last or nd == n else
+                f"Date known for {nd} of {n} parts ({first})")
+        out.append(f"{n} {plural(n, lang)}: {both} in Russian and English, {ru} Russian only, {en} English only. "
+                   f"{span}. About {num(words, lang)} words in the "
+                   f"longer language of each text. Shelf: {shelf_links}.\n")
+    else:
+        span = (f"Опубликованы {ru_date(first)} – {ru_date(last)} (даты сайта школы)" if first != last or nd == n else
+                f"Дата известна у {nd} из {n} частей ({ru_date(first)})")
+        out.append(f"{n} {plural(n, lang)}: на русском и английском — {both}, только на русском — {ru}, только на "
+                   f"английском — {en}. {span}. Около "
+                   f"{num(words, lang)} слов в более длинной версии каждого текста. Полка: {shelf_links}.\n")
+    if sid in SERIES_FIG:
+        out.append(fig(SERIES_FIG[sid], lang, "../../") + "\n")
+    first_d = rows[0][1]
+    if lang == "en":
+        out.append(f"## Reading order\n\nStart with part {rows[0][0]}: {card_link(first_d, lang, '../../')}. "
+                   f"Each Russian card also has links to the previous and next part.\n")
+    else:
+        out.append(f"## Порядок чтения\n\nНачало: часть {rows[0][0]}: {card_link(first_d, lang, '../../')}. "
+                   f"На каждой русской карточке есть ссылки на предыдущую и следующую части.\n")
+    for i, (label, d) in enumerate(rows):
+        card = (f"[Russian card](../texts/{d.slug}.ru.md)" if lang == "en"
+                else f"[английская карточка](../../documents/{d.slug}/README.md)")
+        out.append(entry(f"{t['part'].capitalize()} {label}: {card_link(d, lang, '../../')}",
+                         [(t["date"].lower(), d.date or "—"), ("", lang_label(d, lang)),
+                          ("words" if lang == "en" else "слов", num(d.words, lang)),
+                          ("", card)]))
+    return "\n".join(out) + "\n"
+
+
+def build_series_index(lang, h):
+    t = L[lang]
+    s = sfx(lang)
+    other = "SERIES.ru.md" if lang == "en" else "SERIES.md"
+    out = [header(lang, [(t["hub"], f"../README{s}.md"), (t["guide"], f"README{s}.md"),
+                         ("Series" if lang == "en" else "Серии", None)], other)]
+    if lang == "en":
+        out.append("# Series\n\nTexts that are parts of one sequence, in reading order. A text stands on one shelf "
+                   "([shelves](SHELVES.md)) and may belong to one series. The order is set in "
+                   "[`data/series.yaml`](data/series.yaml).\n")
+    else:
+        out.append("# Серии\n\nТексты, которые являются частями одной последовательности, в порядке чтения. Текст "
+                   "стоит на одной полке ([полки](SHELVES.ru.md)) и может входить в одну серию. Порядок задан в "
+                   "[`data/series.yaml`](data/series.yaml).\n")
+    for sr in h.series_list:
+        rows = series_rows(sr, h)
+        first, last = series_dates(rows)
+        yrs = first[:4] if first[:4] == last[:4] else f"{first[:4]}–{last[:4]}"
+        both = sum(len(d.langs) == 2 for _, d in rows)
+        if lang == "en":
+            pairs = [("parts", len(rows)), ("years", yrs), ("in both languages", f"{both} of {len(rows)}")]
+        else:
+            pairs = [("частей", len(rows)), ("годы", yrs), ("на двух языках", f"{both} из {len(rows)}")]
+        out.append(entry(f"**[{sr['title_' + lang]}](series/{sr['id']}{s}.md)**", pairs))
+    if lang == "en":
+        out.append(f"\n{len(h.series_unconfirmed)} more candidate series have no page yet: their order or membership "
+                   f"waits for the owner's confirmation (listed under `unconfirmed` in "
+                   f"[`data/series.yaml`](data/series.yaml)).\n")
+    else:
+        out.append(f"\nЕщё {len(h.series_unconfirmed)} возможных серий пока без страницы: их порядок или состав ждут "
+                   f"подтверждения владельца (список в разделе `unconfirmed` файла "
+                   f"[`data/series.yaml`](data/series.yaml)).\n")
+    return "\n".join(out) + "\n"
+
+
 # ------------------------------------------------------------------ outputs
 
 def outputs():
@@ -1337,6 +1561,9 @@ def outputs():
         out[f"guide/SHELVES{s}.md"] = build_shelves(lang, h)
         out[f"guide/KNOWLEDGE{s}.md"] = build_knowledge(lang, h)
         out[f"guide/FIGURES{s}.md"] = build_figures(lang, h)
+        out[f"guide/SERIES{s}.md"] = build_series_index(lang, h)
+        for sr in h.series_list:
+            out[f"guide/series/{sr['id']}{s}.md"] = build_series_page(sr, lang, h)
         out[f"guide/qa/PHONE_CHECK{s}.md"] = build_phone_check(lang, h)
         for tp in h.topics:
             out[f"guide/shelves/{tp['id']}{s}.md"] = build_shelf_page(tp, lang, h)
@@ -1344,6 +1571,7 @@ def outputs():
             out[f"guide/figures/{name}.{lang}.svg"] = fn(h, lang)
         for name, fn in PHONE_FIGS:
             out[f"{PHONE_DIR}/{name}-mobile.{lang}.svg"] = fn(h, lang)
+    out.update(series_figures(h))
     for d in h.docs:
         out[f"guide/texts/{d.slug}.ru.md"] = build_card_ru(d, h)
     for rel in [r for r in out if r.endswith(".md")]:
