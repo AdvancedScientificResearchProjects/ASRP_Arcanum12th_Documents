@@ -65,10 +65,6 @@ document:
   - target: global-forecasting-system:t-main
     relation: same_topic
     strength: thematic
-    note_en: The demo prints the title and DOI of an ASRP forecasting paper as its sample document (the DOI is the one the
-      hub registers for the GFS forecasting paper); the article does not discuss the paper's content.
-    note_ru: В демонстрации как образец напечатаны название и DOI статьи ASRP о прогнозировании (этот DOI хаб связывает со
-      статьёй GFS); содержание статьи не обсуждается.
   links_other_hubs:
   - target: 'product: ASRP.science (academic journal, https://asrp.science/en)'
     relation: mentions

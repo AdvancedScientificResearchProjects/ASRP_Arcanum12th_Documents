@@ -2,10 +2,12 @@
 # Карта хаба — arcanum12th-documents
 
 What this body of 68 school documents says as a whole, what it rests on, and how it meets ASRP research. The claims
-live in `claims.yaml` (51 claims, 309 members); every number below is computed from the files of this corner
+live in `claims.yaml` (48 claims, 295 members); every number below is computed from the files of this corner
 (`documents/`, `findings/`, `sources.yaml`, `documents/*/metadata.yaml`) on 2026-12-09. Claims were written by one agent run (`agent:opus:run-arcanum12th-documents-0701`) and checked by a second one
-(`agent:sonnet:run-arcanum12th-documents-0702`, 2026-12-09): 22 claims passed and stay `stated`; 29 failed the semantic
-check and are `open`, marked **[open]** below. For each, `verification.notes` in `claims.yaml` says what failed and what
+(`agent:sonnet:run-arcanum12th-documents-0702`, 2026-12-09): 20 claims passed and stay `stated`; 28 failed the semantic
+check and are `open`, marked **[open]** below. On 2026-12-19 three claims were taken out of this registry because they
+were carried by the text of private studies (ADR-0007 D9, ADR-0008 D8: a link to a private study is shown only as a fact),
+and two were narrowed to the school side. For each, `verification.notes` in `claims.yaml` says what failed and what
 narrower wording would hold. An open claim is a lead, not a finding about the corpus.
 
 How to read a claim: open `claims.yaml`, take the `members` (global ids `arcanum12th-documents:f-…`), find each finding in
@@ -21,10 +23,10 @@ and what that rests on.
 | Documents | 68 — memoir 14, practice-guide 13, course-fragment 11, explainer 9, opinion 9, hypothesis-essay 6, review 3, reference 2, news 1 |
 | Topic (as recorded) | ai-and-software 21, memoir-and-reflections 17, magic-and-artifacts 15, dreaming-and-consciousness 5, electronics-and-systems 5, asrp-research 4, reference-and-misc 1 |
 | Author as printed (`author_en`) | Banchenko 24, Kapustin 8, not printed 36 |
-| Findings | 2235 (core 618); basis of core: study-text 308, own-text 307, own-data 3 |
-| Core types | observation 136, teaching 73, opinion 69, definition 68, hypothesis 63, personal-account 49, method 40, mechanism 39, causal 31, other 50 |
+| Findings | 2513 (core 618); basis of core: study-text 309, own-text 306, own-data 3 |
+| Core types | observation 136, teaching 75, opinion 68, definition 68, hypothesis 63, personal-account 49, method 40, mechanism 38, causal 31, other 50 |
 | Core evidence level | E0 380, E1 238 (no core finding above E1) |
-| Sources | 799 — resolved 188, probable 294, unresolved 317 |
+| Sources | 799 — resolved 212, probable 330, unresolved 257 |
 
 **Two corpora in one.** Dates (`published_at` in `metadata.yaml`, CMS timestamps) split the hub in two:
 
@@ -39,15 +41,15 @@ and what that rests on.
 
 The 2020-2021 layer is the Magic school (course fragments, caste essays, memoirs); the 2025-2026 and undated layer is
 technical writing plus four research-register essays. Core findings by topic (documents / core / own-text / E0 /
-teaching+opinion+hypothesis): magic-and-artifacts 15 / 147 / 83 / 118 / 73 · memoir-and-reflections 17 / 138 / 59 / 64 / 33 ·
+teaching+opinion+hypothesis): magic-and-artifacts 15 / 147 / 82 / 118 / 73 · memoir-and-reflections 17 / 138 / 59 / 64 / 33 ·
 ai-and-software 21 / 186 / 94 / 94 / 47 · dreaming-and-consciousness 5 / 49 / 23 / 30 / 13 · electronics-and-systems
-5 / 47 / 20 / 24 / 9 · asrp-research 4 / 39 / 23 / 38 / 23 · reference-and-misc 1 / 12 / 5 / 12 / 7.
+5 / 47 / 20 / 24 / 9 · asrp-research 4 / 39 / 23 / 38 / 23 · reference-and-misc 1 / 12 / 5 / 12 / 8.
 
 ## 2. Themes and claims
 ## 2. Темы и утверждения
 
-Claims by kind: recurring-idea 15 · gap 7 · presentation 6 · basis 4 · drift 4 · shared-source 4 · chain 3 ·
-stronger-than-source 3 · stronger-than-study 3 · tension 1 · contradiction 1.
+Claims by kind: recurring-idea 16 · gap 7 · presentation 6 · basis 4 · drift 4 · shared-source 4 · chain 2 ·
+stronger-than-source 3 · tension 1 · contradiction 1.
 
 ### 2.1 The Magic system: what the teaching says
 ### 2.1 Система Магии: что говорит учение
@@ -95,11 +97,8 @@ The 2020-2021 texts teach one coherent system, and they state it consistently.
 ### 2.4 Эссе в научном регистре и исследования ASRP
 
 - `c-research-register-hedges` **[open]** — the 2025-2026 essays call their main claims hypothetical; the 2020 teachings were axioms. Counter-members record the strong sentences that remain.
-- `c-time-as-medicine-stronger-than-studies` — the hyperbolic-field programme retold as a working therapy class, while research holds all results preliminary.
-- `c-crystal-eeg-two-works-overstated` — "both works demonstrate crystal influence" vs the DAAT audit's "one uncontrolled study plus a dowsing preprint".
-- `c-chakra-gland-map` — the chakra-plexus-gland map, stated in the article's own voice; the DAAT audit counts zero empirical sources.
-- `c-daat-crystal-sold-before-study` **[open]** — in 2020 the DAAT crystal is already auctioned and "helped a lot"; the DAAT study has no human data.
-- `c-gfs-motivates-app-review-signal` **[open]** — GFS named as the frame of an app-review sentiment pipeline.
+- `c-chakra-gland-map` — the chakra-plexus-gland map, stated in the crystals article's own voice; the pineal gland tied to Ajna in the 2020 teaching.
+- `c-daat-crystal-sold-before-study` **[open]** — in 2020 the DAAT crystal is already auctioned and "helped a lot".
 
 ### 2.5 How ASRP is presented, and how that changes
 ### 2.5 Как подаётся ASRP и как это меняется
@@ -169,35 +168,32 @@ asrp-study, and 13 carry `asrp_ref` (9 of them point to other documents of this 
 The document records hold 47 `links_research` from 23 documents: same_topic 40, qualifies 5, undermines 2; strength
 thematic 42, direct 5. Target corners: research-hub 19, hyperbolic-daat-crystal 12, uap-reverse-engineering 12,
 global-forecasting-system 3, hyperbolic-blood-plasma 1. **No document record has a link of relation `explains`**: no
-school text retells an ASRP study by name. The claims add two `explains` chains (Time as Medicine → hyperbolic programme;
-App Store pipeline → GFS) where a finding rests on a source with `asrp_ref`.
+school text retells an ASRP study by name. No claim has an `explains` member that points to research.
 
 | Document | Research id | Relation |
 |---|---|---|
-| d-time-as-medicine-… | research-hub:c-all-asrp-results-preliminary-not-confirmatory · research-hub:c-no-direct-primary-endpoint-measured | explains (claim) · stronger than study |
-| d-time-as-medicine-… | hyperbolic-platform:p-1 · research-hub:c-channel19-accelerates-channel21-decelerates · hyperbolic-blood-plasma:t-main | qualifies · same_topic · same_topic |
-| d-crystals-chakras-… | hyperbolic-daat-crystal:f-p3-…-c6-crystals-change-eeg-one-weak-source | qualifies/direct (record) · undermines (claim) |
+| d-time-as-medicine-… | research-hub:c-all-asrp-results-preliminary-not-confirmatory · research-hub:c-no-direct-primary-endpoint-measured | same_topic · same_topic |
+| d-time-as-medicine-… | research-hub:c-channel19-accelerates-channel21-decelerates · hyperbolic-blood-plasma:t-main | same_topic · same_topic |
+| d-crystals-chakras-… | hyperbolic-daat-crystal:f-p3-…-c6-crystals-change-eeg-one-weak-source | qualifies/direct |
 | d-crystals-chakras-… | hyperbolic-daat-crystal:f-p3-…-c7-gland-map-zero-empirical-sources · …-serpent-power-no-glands-plexuses · …-chakra-article-gdv-no-validated-endocrine-link | undermines · qualifies · undermines |
 | d-crystals-chakras-… | research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects · research-hub:c-hyperbolic-field-theory-supports-biological-effect | qualifies · qualifies |
-| d-building-an-app-store-… | global-forecasting-system:t-main · global-forecasting-system:p-no-accuracy (claim) | same_topic/direct · explains → qualifies |
+| d-building-an-app-store-… | global-forecasting-system:t-main | same_topic/direct |
 | d-market-of-magical-forms-… · d-covid-19-taught-me-… | hyperbolic-daat-crystal:t-main | same_topic (DAAT by name only) · qualifies (claim) |
 | d-tochka-sborki-… · d-i-see-you-… · d-market-of-magical-forms-… | hyperbolic-daat-crystal:p-5-centre-to-assembly-point | same_topic |
 | d-what-is-cocoon-… · d-ovsyannikova-banchenko-hypothesis-p2 | hyperbolic-daat-crystal:t-main | same_topic |
 | d-how-i-found-my-way-home parts 4-9 and ten-II (7 documents) | uap-reverse-engineering:p-archives-record-not-validate / t-main | same_topic |
 | d-how-i-found-my-way-home-part-seven | uap-reverse-engineering:f-dubna-element115-refs-no-antigravity-observed · f-lazar-chernobrov-core-lazar-unfalsifiable-with-public-evidence | same_topic (record) · qualifies (claim) |
 | d-what-are-dreams-… · d-psychokinesis-… · d-does-magic-exist | research-hub:c-em-schumann-mechanism-is-hypothesis | same_topic (record) · qualifies (claim) |
-| d-what-are-dreams-… · d-psychokinesis-… | research-hub:c-percipient-and-psi-style-reports-unestablished | same_topic (record); the claim link was removed by the verifier (the research claim is about percipient sessions, not rabbit experiments) |
+| d-what-are-dreams-… · d-psychokinesis-… | research-hub:c-percipient-and-psi-style-reports-unestablished | same_topic (record) |
 | d-adrenochrome-… · d-artifacts-amulets-… | research-hub:c-dream-forecasting-mechanism-hypotheses-untested | same_topic (record) · qualifies (claim, Gaia) |
 | d-adrenochrome-… · d-consciousness-access-… | research-hub:c-banchenko-papers-misstate-duane-kline-kox | same_topic (direct for consciousness-access: Kox 2014) |
 | d-artifacts-amulets-… · d-ovsyannikova-banchenko-hypothesis-p2 | research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects | same_topic (record) · qualifies (claim) |
 | d-docling-… | global-forecasting-system:t-main | same_topic (the demo prints the GFS paper) |
 | d-adrenochrome-… | global-forecasting-system:f-p2-literature-notes-and-bem-precognition-lovelock1989-gaia-not-intelligent | same_topic |
 
-**Where the article is stronger than the study:** `c-time-as-medicine-stronger-than-studies`,
-`c-crystal-eeg-two-works-overstated` (both passed), `c-daat-crystal-sold-before-study` (open: only the name DAAT is shared). Where it is
-stronger than its outside source: `c-ans-control-stronger-than-sources`, `c-ufo-series-reads-sources-stronger`,
+**Where an article is stronger than its outside source:** `c-ans-control-stronger-than-sources`, `c-ufo-series-reads-sources-stronger`,
 `c-real-papers-used-by-analogy` (all three open; see their verification notes).
-All 15 research members resolve with `--corners` (research-hub and its studies, branch feat/knowledge-graph).
+All 9 research members resolve with `--corners` (research-hub and its studies, branch feat/knowledge-graph).
 
 ## 5. Tensions
 ## 5. Напряжения
@@ -221,8 +217,8 @@ Ideas asserted often with no source at all, or with a source that does not carry
 Open (corpus-wide absence not carried by the findings; narrower wording in the verification notes):
 `c-tarot-precise-without-accuracy`, `c-artifacts-necessary-not-measured`, `c-evidence-offered-is-own-media`,
 `c-personal-accounts-without-witness`. In numbers: 16 sources have attribution none and
-97 implicit; 317 of 799 sources are unresolved; 307 of 618 core findings are own-text; 380 of 618 core findings are E0.
-Of the 73 core teachings, every one is E0 by rule (a teaching makes no empirical claim).
+97 implicit; 257 of 799 sources are unresolved; 306 of 618 core findings are own-text; 380 of 618 core findings are E0.
+Of the 75 core teachings, every one is E0 by rule (a teaching makes no empirical claim).
 
 ## 7. Not expressible
 ## 7. Не выражается в формате

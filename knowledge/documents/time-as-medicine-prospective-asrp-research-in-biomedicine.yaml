@@ -72,73 +72,44 @@ document:
   - target: research-hub:c-hfield-shifts-kinetics-across-substrates
     relation: same_topic
     strength: thematic
-    note_en: The article's idea that hyperbolic fields change the rate of processes in plasma and cells is the same topic
-      as the hub claim tested across substrates; the article names the field class and plasma but no study. Date order is
-      not shown, so hypothesis_source is not established.
     finding: f-time-med-hyperbolic-fields-processing
-    note_ru: Идея статьи, что гиперболические поля меняют скорость процессов в плазме и клетках, совпадает по теме с утверждением
-      хаба, проверяемым на разных субстратах; статья называет класс полей и плазму, но не исследование. Порядок дат не показан,
-      поэтому hypothesis_source не подтверждён.
   - target: research-hub:c-channel19-accelerates-channel21-decelerates
     relation: same_topic
     strength: thematic
-    note_en: '''Accelerated or slowed down'' rhythm of processes concerns the same topic as the programme''s CH19-faster /
-      CH21-slower claim; channels are not named and date order is not shown.'
     finding: f-time-med-hyperbolic-fields-processing
-    note_ru: «Ускоренный или замедленный» ритм процессов соответствует по теме утверждению программы CH19-быстрее / CH21-медленнее;
-      каналы в статье не названы; порядок дат не показан.
   - target: hyperbolic-blood-plasma:t-main
     relation: same_topic
     strength: thematic
-    note_en: Blood plasma is named as a carrier; the plasma pilot is the nearest ASRP study, but the article does not cite
-      it and date order is not shown.
     finding: f-time-med-carrier-types
-    note_ru: Плазма крови названа как носитель; плазменный пилот - ближайшее исследование ASRP, но статья его не цитирует
-      и порядок дат не показан.
   - target: research-hub:c-all-asrp-results-preliminary-not-confirmatory
     relation: same_topic
     strength: thematic
-    note_en: The article claims 'striking' pilots without naming a study; the hub records all hyperbolic-field results as
-      preliminary. The article does not name the hub's pilots.
     finding: f-time-med-pilot-tests-striking
-    note_ru: Статья говорит о «поразительных» пилотах без названия исследования; хаб считает все результаты гиперболических
-      полей предварительными. Связь с конкретными пилотами хаба статьёй не названа.
   - target: research-hub:c-no-direct-primary-endpoint-measured
     relation: same_topic
     strength: thematic
-    note_en: The article reports local effects as 'observed'; the hub finds no direct primary endpoint measured under the
-      emitter. The article does not name the hub study.
     finding: f-time-med-local-effect-observed
-    note_ru: Статья сообщает о локальных эффектах как «наблюдаемых»; хаб не находит прямой первичной конечной точки под излучателем.
-      Статья не называет исследование хаба.
   - target: research-hub:c-hyperbolic-field-theory-supports-biological-effect
     relation: same_topic
     strength: thematic
-    note_en: The article leans on gravitational-relativistic effects enhanced by hyperbolic fields without naming the Pavlov-Kokarev
-      theory.
     finding: f-time-med-extrapolation-from-gravitational-relativistic
-    note_ru: Статья опирается на гравитационно-релятивистские эффекты, усиленные гиперболическими полями, не называя теорию
-      Павлова-Кокарева.
   - target: research-hub:c-asrp-self-published-work-is-not-independent-validation
     relation: qualifies
     strength: thematic
-    note_en: The article is ASRP's own text with no outside validation.
     finding: f-time-med-claims-real-experiments
-    note_ru: Статья - собственный текст ASRP без внешней валидации.
   links_other_hubs:
   - target: 'person: the Director of the Department of Biomedical Research (named in the text)'
     relation: mentions
     note_en: Public ASRP role named in the text; the name's spelling differs between paragraphs.
     note_ru: Публичная роль в ASRP, названная в тексте; написание имени различается между абзацами.
   open_questions_en:
-  - Which ASRP study or protocol are the 'real experiments' and 'pilot tests' (is it the research-hub hyperbolic plasma pilot)?
+  - Which ASRP study or protocol are the 'real experiments' and 'pilot tests'?
   - Which published work by Kozyrev and which Chernobrov hypothesis are meant (no reference)?
   - Is the 'autologous concentrates' set documented anywhere (composition, classification by tissue rhythm)?
   - Do the 'radioactive agents' of paragraph 1 appear anywhere else in ASRP material? (legal/safety, for owner)
   origin: agent:2026-12-09:run-arcanum12th-documents-0102
   open_questions_ru:
-  - Какое исследование или протокол ASRP - «реальные эксперименты» и «пилотные тесты» (это гиперболический плазменный пилот
-    хаба?)
+  - Какое исследование или протокол ASRP - «реальные эксперименты» и «пилотные тесты»?
   - Какая опубликованная работа Козырева и какая гипотеза Черноброва имеются в виду (ссылок нет)?
   - Задокументирован ли где-либо набор аутологичных концентратов (состав, классификация по ритмам тканей)?
   - Встречаются ли «радиоактивные агенты» первого абзаца где-либо ещё в материалах ASRP? (юридическое/безопасность, для владельца)

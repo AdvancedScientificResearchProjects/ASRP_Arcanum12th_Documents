@@ -72,19 +72,11 @@ document:
   - target: uap-reverse-engineering:t-main
     relation: same_topic
     strength: thematic
-    note_en: The hub's UAP study includes an archive track (PURSUE and official releases) and notes released documents give
-      no sensor data or hardware; part four only retells official releases.
     finding: f-hm4-still-unidentified
-    note_ru: Исследование хаба по НЛО включает архивный трек (PURSUE и официальные публикации) и отмечает, что раскрытые документы
-      не дают данных датчиков или аппаратуры; четвёртая часть лишь пересказывает официальные публикации.
   - target: uap-reverse-engineering:p-archives-record-not-validate
     relation: same_topic
     strength: thematic
-    note_en: 'The study says the archives record claims without validating them; the article''s own quoted statement says
-      the videos remain unidentified. Thematic only: the article does not mention the study.'
     finding: f-hm4-still-unidentified
-    note_ru: 'Исследование говорит, что архивы фиксируют заявления, не подтверждая их; цитируемое в статье заявление говорит,
-      что видео остаются неопознанными. Только тематическая связь: статья исследование не упоминает.'
   links_other_hubs:
   - target: 'person: Nick Pope; David Clarke (public experts quoted)'
     relation: mentions

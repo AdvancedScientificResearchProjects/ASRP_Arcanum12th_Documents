@@ -73,34 +73,18 @@ document:
     relation: same_topic
     strength: thematic
     finding: f-hm7-two-claims-confirmed
-    note_en: The hub study has archive tracks on Lazar and on Dubna/Element 115; the article retells the same story but does
-      not name the study.
-    note_ru: В исследовании есть архивные треки по Лазару и по Дубне/элементу 115; статья пересказывает ту же историю, но
-      исследование не называет.
   - target: uap-reverse-engineering:p-archives-record-not-validate
     relation: same_topic
     strength: thematic
     finding: f-hm7-two-claims-confirmed
-    note_en: The study says its archive tracks record claims without validating them; the article reports Lazar's claims and
-      calls two of them confirmed. Same subject; no direct contradiction (downgraded from disputed_by).
-    note_ru: Исследование говорит, что архивные треки фиксируют заявления без проверки; статья излагает заявления Лазара и
-      считает два из них подтверждёнными. Та же тема, прямого противоречия нет (понижено с disputed_by).
   - target: uap-reverse-engineering:f-dubna-element115-refs-no-antigravity-observed
     relation: same_topic
     strength: thematic
     finding: f-hm7-element-115-synthesised
-    note_en: The study finds only standard superheavy-decay signatures for element 115 and no anti-gravity entry; the article
-      does not name the study (downgraded from qualifies/direct).
-    note_ru: Исследование находит для элемента 115 только обычные признаки распада сверхтяжёлых ядер и никаких антигравитационных
-      записей; статья исследование не называет (понижено с qualifies/direct).
   - target: uap-reverse-engineering:f-lazar-chernobrov-core-lazar-unfalsifiable-with-public-evidence
     relation: same_topic
     strength: thematic
     finding: f-hm7-element-115-engine
-    note_en: The study classes the craft, stable isotope and gravity-wave propulsion as unfalsifiable with public evidence;
-      the article reports them as Lazar's claims and does not name the study (downgraded from disputed_by).
-    note_ru: Исследование относит аппарат, стабильный изотоп и гравитационно-волновую тягу к непроверяемому публичными данными;
-      статья излагает их как заявления Лазара и исследование не называет (понижено с disputed_by).
   links_other_hubs:
   - target: 'person: Bob (Robert Scott) Lazar; director Jeremy Corbell'
     relation: mentions
@@ -114,8 +98,7 @@ document:
   shielding_ru: null
   open_questions_en:
   - Which interview carries each claim (Knapp, Rogan, 'Lazar Tape', King)?
-  - Which paper is the 'Dubna 2004' publication, and does it say anything about the claims attributed to Lazar? (the hub study
-    reads it from the abstract only)
+  - Which paper is the 'Dubna 2004' publication, and does it say anything about the claims attributed to Lazar? 
   - The article calls 'the existence of Area 51' confirmed; Lazar's claims were about S-4 and the craft. Which claim does
     the 2018 scanner photo support?
   - Part five calls the craft 'identical' to the author's sighting; this part only reports Lazar's claims.
@@ -124,8 +107,7 @@ document:
   origin: agent:2026-12-09:run-arcanum12th-documents-0216
   open_questions_ru:
   - Какое интервью (Кнапп, Роган, «Lazar Tape», Кинг) содержит какое утверждение?
-  - Какая статья — публикация «Дубна 2004» и говорит ли она что-нибудь об утверждениях Лазара? (исследование хаба читало только
-    аннотацию)
+  - Какая статья — публикация «Дубна 2004» и говорит ли она что-нибудь об утверждениях Лазара? 
   - Статья называет подтверждённым «существование зоны 51», тогда как утверждения Лазара касались S-4 и аппарата. Какое утверждение
     подтверждает фото сканера 2018 года?
   - Часть пять называет аппарат «идентичным» увиденному автором; эта часть лишь излагает заявления Лазара.
