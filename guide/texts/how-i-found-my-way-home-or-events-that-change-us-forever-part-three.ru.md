@@ -5,6 +5,8 @@
 > [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Воспоминания и размышления](../shelves/memoir-and-reflections.ru.md) · [English](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/README.md) | Русский
 >
 > **Запись уголка знаний:** [how-i-found-my-way-home-or-events-that-change-us-forever-part-three.yaml](../../knowledge/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three.yaml) · [находок: 25](../../knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-three.yaml), основных: 9, ни одна не выше E1.
+>
+> **Серия:** [Как я нашёл дорогу домой](../series/how-i-found-my-way-home.ru.md), часть 3 из 11 · [← часть 2: Как я нашел дорогу домой или события, которые меняют нас навсегда—часть вторая](how-i-found-my-way-home-or-events-that-change-us-forever-part-two.ru.md) · [часть 4: Как я нашел дорогу домой или события, которые меняют нас навсегда—часть четвёртая →](how-i-found-my-way-home-or-events-that-change-us-forever-part-four.ru.md)
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): Говорится, что в 2002 году у Чилболтона появился «ответ» на послание Аресибо в виде кропсёркл, а в тот же год ещё одна пиктограмма (диск, похожий на CD), двоичный ASCII-текст которой первым расшифровал Пол Вигей; автор утверждает, что информацию об ответе подавляют.
 
 В рамках серьёзного научного исследования, выяснилось, что из общего доступа исчезли все материалы.

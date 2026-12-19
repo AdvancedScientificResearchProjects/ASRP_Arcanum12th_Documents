@@ -4,19 +4,12 @@
 
 # AI and software engineering
 
-AI agents, local language models, developer tools, NLP pipelines and voice systems in telephony.
+AI agents, local language models, developer tools and NLP pipelines.
 
-13 texts: 11 in Russian and English, 1 Russian only, 1 English only. The knowledge corner keeps 126 core findings for them (E0 56, E1 70; [what the levels mean](../../knowledge/views/README.md)).
+9 texts: 7 in Russian and English, 1 Russian only, 1 English only. The knowledge corner keeps 84 core findings for them (E0 40, E1 44; [what the levels mean](../../knowledge/views/README.md)).
 
 
-## Series: Production Telephony Systems · 4 texts
-
-- Part 1: [Voice AI systems based on Jambonz: from telephony to human-machine dialogue](../../documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/README.md) — date: 2025-10-21 · RU and EN · pictures kept / recorded: 0 / 5
-- Part 2: [How a Call Works in Programmable Telephony: Inbound, Outbound, Leg A, and Leg B](../../documents/anatomy-of-a-phone-call/README.md) — date: — · RU and EN · pictures kept / recorded: 1 / 1
-- Part 3: [Why Production Telephony Breaks Not on the API, But on State Reconciliation](../../documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/README.md) — date: — · RU and EN · pictures kept / recorded: 1 / 1
-- Part 4: [The Voice AI Agent That Doesn't Own the Phone Call: Four Channels, Honest Constraints, and an Agent That Calls Itself](../../documents/the-voice-ai-agent-that-doesnt-own-the-call/README.md) — date: — · RU and EN · pictures kept / recorded: 1 / 1
-
-## Other texts on this shelf · 9
+## Texts · 9
 
 - [Building AI Agent Infrastructure: Three Paths from Chaos to Scalable Systems](../../documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/README.md) — date: 2025-10-25 · Russian only · explainer · pictures kept / recorded: 0 / 6
 - [Building a Resume Matcher with tRPC, NLP, and Vertex AI](../../documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/README.md) — date: — · RU and EN · practice guide · pictures kept / recorded: 0 / 0
@@ -30,7 +23,7 @@ AI agents, local language models, developer tools, NLP pipelines and voice syste
 
 ## What the corpus-level claims say about this shelf
 
-8 of the hub's 48 claims about the whole corpus rest on texts of this shelf. `stated`: passed an independent check. `open`: failed it; a lead, not a finding. Full wording, members and the checker's notes: [`knowledge/claims.yaml`](../../knowledge/claims.yaml).
+7 of the hub's 48 claims about the whole corpus rest on texts of this shelf. `stated`: passed an independent check. `open`: failed it; a lead, not a finding. Full wording, members and the checker's notes: [`knowledge/claims.yaml`](../../knowledge/claims.yaml).
 
 - `stated` · `c-asrp-self-description-varies`: When ASRP is named, it is described differently from text to text: a transatlantic research infrastructure for AI, blockchain and consciousness research, a transatlantic holding of companies, a company developing educational projects, the builder of the journal ASRP.science, and a house with a biomedical department developing time-based therapies.
 - `stated` · `c-decomposition-without-metric`: Two articles report that splitting one overloaded agent into several narrow agents improved quality, and neither gives a metric for the decline or the improvement.
@@ -39,4 +32,3 @@ AI agents, local language models, developer tools, NLP pipelines and voice syste
 - `open` · `c-asrp-named-only-from-2025`: ASRP is named in the text of 8 documents, all dated 2025 or later or undated technical articles; none of the 43 documents dated 2020-2024 names ASRP, which there appears only as the author's Magic school, courses and social-media series.
 - `open` · `c-asrp-products-running-vs-planned`: ASRP products are presented both as running and as plans: Arcanum12th is said to already use LLM agents with students and to rest on the ADK prototype, while the Docling article states its journal pilot and teaching modules are plans and its main use case is imagined.
 - `open` · `c-production-experience-unnamed`: The production lessons in four technical articles rest on one unnamed integration or client each: no vendor, date, call count, error rate or log is given, and one article states its record shape is simplified.
-- `open` · `c-telephony-series-one-model`: The four-part Production Telephony series keeps one model throughout: the telephony gateway owns the call legs, the backend owns state and decisions, each leg is stored separately, and the local state converges to the PBX rather than querying it.

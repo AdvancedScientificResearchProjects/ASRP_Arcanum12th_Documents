@@ -5,6 +5,8 @@
 > [Хаб](../../README.ru.md) › [Тексты по годам](../CATALOG.ru.md) › [Воспоминания и размышления](../shelves/memoir-and-reflections.ru.md) · [English](../../documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/README.md) | Русский
 >
 > **Запись уголка знаний:** [how-i-found-my-way-home-or-events-that-change-us-forever-part-one.yaml](../../knowledge/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one.yaml) · [находок: 22](../../knowledge/findings/how-i-found-my-way-home-or-events-that-change-us-forever-part-one.yaml), основных: 9, ни одна не выше E1.
+>
+> **Серия:** [Как я нашёл дорогу домой](../series/how-i-found-my-way-home.ru.md), часть 1 из 11 · [часть 2: Как я нашел дорогу домой или события, которые меняют нас навсегда—часть вторая →](how-i-found-my-way-home-or-events-that-change-us-forever-part-two.ru.md)
 > **Тезис, как он записан** (что говорит текст, а не верно ли это): На послание Аресибо 1974 года в августе 2001 года ответила пиктограмма на пшеничном поле с той же раскладкой 73 x 23, которая, по мысли статьи, была изменённым ответом иной цивилизации: добавлен кремний, существа ниже ростом, население больше, а в планетной системе обитаемы три планеты.
 
 16 ноября 1974 обсерватория Аресибо в Пуэрто-Рико отправило сообщение в направлении звёздного скопления М13.

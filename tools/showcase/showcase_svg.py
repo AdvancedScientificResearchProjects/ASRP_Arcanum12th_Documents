@@ -2,7 +2,7 @@
 
 Ported from ASRP_Agents_Hierarchy tools/showcase/showcase_svg.py: same PALETTE, same canvas (light background,
 title 30 px bold, subtitle 16 px muted, 55 px side margin, 14 px rounded boxes with a #a3b0c4 outline, #4f6482 lines
-and arrows). One change: the font family is "Noto Sans", the family the hierarchy's measuring instrument
+and arrows). One change: the font family is "Noto Sans" (fallback: sans-serif), the family the hierarchy's measuring instrument
 (asrp_hierarchy.actions.design_media.audit_svg) measures with; the original "Helvetica,Arial,sans-serif" stack is
 rejected by that instrument as a default system font.
 
@@ -15,10 +15,10 @@ from html import escape
 PALETTE = {
     "bg": "#f7f9fc", "ink": "#1b2638", "muted": "#4a5a73", "line": "#4f6482",
     "navy": "#dce9fb", "green": "#dff3e7", "amber": "#fff0d6", "teal": "#e1f1f6",
-    "rose": "#f8e3e4", "grey": "#e9edf2", "violet": "#e7e2f8",
+    "rose": "#f8e3e4", "grey": "#e9edf2", "violet": "#e7e2f8", "sand": "#e8dfcf",
 }
 OUTLINE = "#a3b0c4"
-FONT = "Noto Sans"
+FONT = "Noto Sans, sans-serif"   # fall back to a sans face on machines without Noto, never to a serif one
 MIN_FONT = 14          # 14 px at 1200 px wide is 9.7 px in the 830 px README column (instrument minimum: 9)
 WIDTH = 1200
 MARGIN = 55
