@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """Build the showcase layer: README.md, README.ru.md, guide/*.md, guide/shelves/, guide/texts/, guide/figures/*.svg,
-archive/.
+archive/, and the hub_snapshot block of metadata.yaml.
 
     python3 tools/showcase/build_pages.py           # write every output
     python3 tools/showcase/build_pages.py --check   # exit 1 if any output is stale (nothing is written)
 
-Ported from ASRP_Agents_Hierarchy tools/showcase/build_pages.py. The old README text is carried over verbatim from
-the base tag (git blob), never retyped: both new READMEs put the new navigation on top and keep the whole old page
-(bilingual, as it was) below it, headings one level down. Numbers come from tools/showcase/showcase_facts.py.
-Nothing outside README.md, README.ru.md, archive/ and guide/ is written.
+Ported from ASRP_Agents_Hierarchy tools/showcase/build_pages.py. The old README text is carried over from the base
+tag (git blob), never retyped: both new READMEs put the new navigation on top and keep the whole old page (bilingual,
+as it was) below it, headings one level down. The only lines changed in it are the ones in OLD_PAGE_FIXES (each
+waived with a reason in waivers.json). Numbers come from tools/showcase/showcase_facts.py. Nothing outside
+README.md, README.ru.md, archive/, guide/ and the hub_snapshot block of metadata.yaml is written.
 """
 from __future__ import annotations
 
@@ -671,13 +672,92 @@ def fig(name, lang, up=""):
 
 # ------------------------------------------------------------------ README
 
+# Lines of the old page that were wrong and are corrected on the new pages (the archive copy keeps them). Each old
+# line must occur exactly once in the base README; it is replaced by the listed lines (none = dropped). Every old
+# segment that disappears is waived with its reason in waivers.json ("segments", "links").
+_KZ_LLP = "ТОО «Перспективные Научно-Исследовательские Разработки»"
+OLD_PAGE_FIXES = [
+    ("> **Investment inquiries / Инвестиционные запросы:** _pending — provide URL when available / в ожидании — "
+     "добавляется при предоставлении_", []),
+    ("| [ASRP Ecosystem / Экосистема ASRP](#asrp-ecosystem--экосистема-asrp) | Related repos + patent portfolio / "
+     "Сопутствующие репозитории + патентное портфолио | Active / Активен |",
+     ["| [ASRP Ecosystem / Экосистема ASRP](#asrp-ecosystem--экосистема-asrp) | Related repos + patent applications "
+      "of the inventors / Сопутствующие репозитории + патентные заявки изобретателей | Active / Активен |"]),
+    ("| [`asrp-portfolio-public`](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public) | "
+     "Public engineering portfolio / Публичный инженерный портфель |",
+     ["| [`ASRP_Research_Hub`](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) | Public hub "
+      "of ASRP study protocols and their status / Публичный хаб протоколов исследований ASRP и их статуса |"]),
+    ("### Patent portfolio / Патентное портфолио",
+     ["### Patent applications of the inventors / Патентные заявки изобретателей"]),
+    ("> **EN:** This documents hub is **not directly grounded by a specific patent filing** — it is a knowledge/catalog "
+     "repository for the school's published materials. It sits within the broader ASRP patent portfolio listed below "
+     "for context only. No patent number is invented for this hub.",
+     ["> **EN:** This documents hub is **not directly grounded by a specific patent filing** — it is a knowledge/catalog "
+      "repository for the school's published materials. The patent applications below are listed for context only: "
+      "they were filed by the inventors as individuals, not by an ASRP company. No patent number is invented for "
+      "this hub."]),
+    ("> **RU:** Этот хаб документов **не опирается напрямую на конкретную патентную заявку** — это репозиторий "
+     "знаний/каталог опубликованных материалов школы. Он входит в более широкое патентное портфолио ASRP, приведённое "
+     "ниже, только для контекста. Никакой номер патента для этого хаба не выдумывается.",
+     ["> **RU:** Этот хаб документов **не опирается напрямую на конкретную патентную заявку** — это репозиторий "
+      "знаний/каталог опубликованных материалов школы. Патентные заявки ниже приведены только для контекста: их подали "
+      "изобретатели как физические лица, а не компания ASRP. Никакой номер патента для этого хаба не выдумывается."]),
+    ("| Patent / Патент | Repository / Репозиторий |", ["| Application / Заявка | Repository / Репозиторий |"]),
+    ("| FBHFS KZ 2025/1095.1 |", ["| FBHFS KZ 2025/1095.1 (application / заявка) |"]),
+    ("| ASRP.art KZ 2025/0592.1 + PCT |",
+     ["| ASRP.art KZ 2025/0592.1 (application / заявка); PCT/KZ2026/000010 withdrawn 2026-05-12 / PCT-заявка "
+      "отозвана 2026-05-12 |"]),
+    ("| ASRP.drift KZ 413554 |",
+     ["| ASRP.drift KZ 2026/0347.1 (application / заявка); status after the 2026-08-18 deadline not confirmed / "
+      "статус после срока 2026-08-18 не подтверждён |"]),
+    ("| GFS KZ 2025/1096.1 |", ["| GFS KZ 2025/1096.1 (application / заявка) |"]),
+    ("| Biophotonic KZ 2025/1097.1 |", ["| Biophotonic KZ 2025/1097.1 (application / заявка) |"]),
+    ("| Inspira-X KZ 2025/0914.1 |", ["| Inspira-X KZ 2025/0914.1 (application / заявка) |"]),
+    ("| Body Food System |",
+     ["| Body Food System: no patent application documented (US copyright TXu002116250) / патентная заявка не "
+      "задокументирована (авторское право США TXu002116250) |"]),
+    ("> **EN:** Patent status should be read as provisional/pending unless marked granted in the linked repository.",
+     ["> **EN:** All numbered items are patent applications, not granted patents; no grant is documented. Their status is not "
+      "confirmed after mid-2026. A patent application is not evidence that the described effect is real."]),
+    ("> **RU:** Статус патентов следует трактовать как предварительный/на рассмотрении, если в связанном репозитории не "
+     "указано иное.",
+     ["> **RU:** Все позиции с номерами — патентные заявки, а не выданные патенты; выдача не задокументирована. Их статус после "
+      "середины 2026 г. не подтверждён. Патентная заявка не доказывает, что описанный эффект существует."]),
+    (f"| **Organization / Организация** | {_KZ_LLP} / Advanced Scientific Research Projects LLP |",
+     ["| **Organization / Организация** | Advanced Scientific Research Projects LLC (Florida, USA / Флорида, США; "
+      "Sunbiz L17000209665; [ROR 03v7hjb52](https://ror.org/03v7hjb52)) |"]),
+    ("| **Country / Страна** | Republic of Kazakhstan / Республика Казахстан |",
+     ["| **Country / Страна** | United States (Florida) / США (Флорида) |",
+      f"| **Patent correspondence only / Только переписка по патентным заявкам** | {_KZ_LLP}, Republic of Kazakhstan / "
+      "Республика Казахстан: the address for the patent applications, not the rights holder / адрес для патентных "
+      "заявок, а не правообладатель |"]),
+]
+
+
+def fixed_old_lines(lines):
+    """Apply OLD_PAGE_FIXES; a prefix (old line ending in ' |') replaces only the first cell of a table row."""
+    out = list(lines)
+    for old_ln, new in OLD_PAGE_FIXES:
+        hits = [i for i, ln in enumerate(out) if ln == old_ln or (old_ln.endswith(" |") and old_ln.count("|") == 2
+                                                                   and ln.startswith(old_ln))]
+        if len(hits) != 1:
+            raise SystemExit(f"old README: fix target found {len(hits)} times: {old_ln[:70]}")
+        i = hits[0]
+        if out[i] == old_ln:
+            out[i:i + 1] = new
+        else:
+            out[i] = new[0] + out[i][len(old_ln):]
+    return out
+
+
 def old_body():
-    """The old README, verbatim, minus the passport (it stays at the top of the new page), headings one level down."""
+    """The old README minus the passport (it stays at the top of the new page), headings one level down, with the
+    corrections of OLD_PAGE_FIXES."""
     lines = old("README.md").split("\n")
     if lines[2] != "<!-- asrp.memory:passport -->" or not lines[3].startswith("> **Passport"):
         raise SystemExit("old README: passport lines not where expected")
     out, in_code = [], False
-    for ln in lines[:2] + lines[4:]:
+    for ln in fixed_old_lines(lines[:2] + lines[4:]):
         if ln.startswith("```"):
             in_code = not in_code
         if not in_code:
@@ -778,9 +858,13 @@ or an opinion stays `E0` however it is worded). Details: [guide/KNOWLEDGE.md](gu
 
 ## The hub page as it was
 
-Below is the hub page as it stood before this layer (base tag `{tag}`), carried over in full and unchanged except
-that its headings sit one level lower; the same file is archived byte for byte in [`{arch}`]({arch}). It is
-bilingual, as it was written. Its counts are the hand-typed ones of that time; the computed counts are above.
+Below is the hub page as it stood before this layer (base tag `{tag}`), carried over in full; its headings sit one
+level lower, and the lines that were wrong are corrected: the patent wording (these are patent applications filed by
+the inventors as individuals), the contact block (the rights holder is Advanced Scientific Research Projects LLC,
+Florida), a private repository that was listed as public, and an empty investment line. Each correction and its
+reason is in [`tools/showcase/waivers.json`](tools/showcase/waivers.json); the original is archived byte for byte in
+[`{arch}`]({arch}). It is bilingual, as it was written. Its counts are the hand-typed ones of that time; the computed
+counts are above.
 
 {old_body()}"""
     return f"""<!-- {L['ru']['gen']} -->
@@ -835,9 +919,13 @@ bilingual, as it was written. Its counts are the hand-typed ones of that time; t
 
 ## Страница хаба в прежнем виде
 
-Ниже — страница хаба в том виде, в каком она была до этого слоя (базовый тег `{tag}`), перенесённая целиком и без
-изменений, только заголовки на уровень ниже; тот же файл байт в байт лежит в архиве [`{arch}`]({arch}). Она
-двуязычная, как и была написана. Числа в ней набраны вручную в то время; посчитанные числа — выше.
+Ниже — страница хаба в том виде, в каком она была до этого слоя (базовый тег `{tag}`), перенесённая целиком;
+заголовки стоят на уровень ниже, а неверные строки исправлены: формулировки о патентах (это патентные заявки, поданные
+изобретателями как физическими лицами), контактный блок (правообладатель — Advanced Scientific Research Projects LLC,
+Флорида), приватный репозиторий, указанный как публичный, и пустая строка об инвестициях. Каждое исправление и его
+причина — в [`tools/showcase/waivers.json`](tools/showcase/waivers.json); оригинал байт в байт лежит в архиве
+[`{arch}`]({arch}). Она двуязычная, как и была написана. Числа в ней набраны вручную в то время; посчитанные числа —
+выше.
 
 {old_body()}"""
 
@@ -1278,7 +1366,7 @@ light and the dark theme.
 
 ## Known in advance
 
-- The old hub page at the bottom of the README is carried over verbatim, by rule. Three of its tables and two of its
+- The old hub page at the bottom of the README is carried over by rule (only its wrong lines are corrected). Three of its tables and two of its
   code blocks (the folder tree) are wider than a phone screen and scroll sideways; they are not changed.
 - The texts in `documents/`, the old catalog and topic pages (`documents/README.md`, `topics/`) and the knowledge
   corner's own README are kept as they were and are not adapted for phones.
@@ -1325,7 +1413,7 @@ Automated report: [mobile_audit.md](mobile_audit.md).
 
 ## Известно заранее
 
-- Прежняя страница хаба внизу README перенесена дословно, по правилу. Три её таблицы и два блока кода (дерево папок)
+- Прежняя страница хаба внизу README перенесена по правилу (исправлены только неверные строки). Три её таблицы и два блока кода (дерево папок)
   шире экрана телефона и прокручиваются вбок; они не меняются.
 - Тексты в `documents/`, прежние каталог и страницы тем (`documents/README.md`, `topics/`) и собственный README уголка
   знаний сохранены как были и для телефона не адаптированы.
@@ -1579,7 +1667,29 @@ def outputs():
         out[rel] = M.for_phone(out[rel], ROOT / rel, out)
     for name, arch in ARCHIVE.items():
         out[arch] = old_bytes(name)
+    out["metadata.yaml"] = metadata_with_snapshot(h)
     return out
+
+
+def metadata_with_snapshot(h):
+    """metadata.yaml with its hub_snapshot block rewritten from the computed facts; every other line is kept."""
+    c = h.counts()
+    topics = len([p for p in (ROOT / "topics").glob("*.md") if p.name != "README.md"])
+    block = ("hub_snapshot:   # written by tools/showcase/build_pages.py from showcase_facts.py; do not edit by hand\n"
+             f"  active_articles: {c['texts']}\n"
+             f"  articles_en_and_ru: {c['both']}\n"
+             f"  articles_ru_only: {c['ru_only']}\n"
+             f"  articles_en_only: {c['en_only']}\n"
+             f"  image_metadata_records: {c['img_records']}\n"
+             f"  local_image_binaries: {c['img_local']}\n"
+             f"  missing_source_image_placeholders: {c['img_missing']}\n"
+             f"  topics: {topics}\n"
+             f"  shelves: {c['shelves']}\n")
+    text = (ROOT / "metadata.yaml").read_text(encoding="utf-8")
+    new, n = re.subn(r"^hub_snapshot:.*\n(?:  .*\n)+", block, text, flags=re.M)
+    if n != 1:
+        raise SystemExit("metadata.yaml: hub_snapshot block not found exactly once")
+    return new
 
 
 def main():

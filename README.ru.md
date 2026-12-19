@@ -78,9 +78,13 @@
 
 ## Страница хаба в прежнем виде
 
-Ниже — страница хаба в том виде, в каком она была до этого слоя (базовый тег `pre-showcase-2026-12`), перенесённая целиком и без
-изменений, только заголовки на уровень ниже; тот же файл байт в байт лежит в архиве [`archive/README_2026-12-13_pre-showcase.md`](archive/README_2026-12-13_pre-showcase.md). Она
-двуязычная, как и была написана. Числа в ней набраны вручную в то время; посчитанные числа — выше.
+Ниже — страница хаба в том виде, в каком она была до этого слоя (базовый тег `pre-showcase-2026-12`), перенесённая целиком;
+заголовки стоят на уровень ниже, а неверные строки исправлены: формулировки о патентах (это патентные заявки, поданные
+изобретателями как физическими лицами), контактный блок (правообладатель — Advanced Scientific Research Projects LLC,
+Флорида), приватный репозиторий, указанный как публичный, и пустая строка об инвестициях. Каждое исправление и его
+причина — в [`tools/showcase/waivers.json`](tools/showcase/waivers.json); оригинал байт в байт лежит в архиве
+[`archive/README_2026-12-13_pre-showcase.md`](archive/README_2026-12-13_pre-showcase.md). Она двуязычная, как и была написана. Числа в ней набраны вручную в то время; посчитанные числа —
+выше.
 
 ### ARCANUM12TH DOCUMENTS HUB
 
@@ -119,7 +123,6 @@
 > **RU:** **Если эта работа вам полезна — поддержите нас.** 7 уровней меценатства — от Главного Филантропа до Индивидуального Вкладчика.
 >
 > **Support / Поддержать:** <https://asrp.tech/en/patrons>
-> **Investment inquiries / Инвестиционные запросы:** _pending — provide URL when available / в ожидании — добавляется при предоставлении_
 
 </div>
 
@@ -135,7 +138,7 @@
 | [Hub Snapshot / Срез хаба](#hub-snapshot--срез-хаба) | Article, language and image counts / Счётчики статей, языков и изображений | Active / Активен |
 | [Structure / Структура](#structure--структура) | Repository layout / Структура репозитория | Active / Активен |
 | [Security / Безопасность](#security--безопасность) | Data classification tiers / Уровни классификации данных | Active / Активен |
-| [ASRP Ecosystem / Экосистема ASRP](#asrp-ecosystem--экосистема-asrp) | Related repos + patent portfolio / Сопутствующие репозитории + патентное портфолио | Active / Активен |
+| [ASRP Ecosystem / Экосистема ASRP](#asrp-ecosystem--экосистема-asrp) | Related repos + patent applications of the inventors / Сопутствующие репозитории + патентные заявки изобретателей | Active / Активен |
 | [Contact / Контакты](#contact--контакты) | Organization contact block / Контактный блок организации | Active / Активен |
 
 ---
@@ -256,7 +259,7 @@ rg "source_document_id|published_at|languages" documents/ -g "metadata.yaml"
 | Repository / Репозиторий | Role / Роль |
 |---|---|
 | [`AdvancedScientificResearchProjects`](https://github.com/AdvancedScientificResearchProjects) | ASRP organization root / Корневая организация ASRP |
-| [`asrp-portfolio-public`](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public) | Public engineering portfolio / Публичный инженерный портфель |
+| [`ASRP_Research_Hub`](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) | Public hub of ASRP study protocols and their status / Публичный хаб протоколов исследований ASRP и их статуса |
 | [`Hyperbolic_Field_Agricultural_Study`](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) | Public research study (precedent) / Публичное исследование (прецедент) |
 | [`OmniVoice-Studio`](https://github.com/AdvancedScientificResearchProjects/OmniVoice-Studio) | Public open-source voice tooling / Публичный open-source голосовой инструментарий |
 
@@ -264,24 +267,24 @@ rg "source_document_id|published_at|languages" documents/ -g "metadata.yaml"
 >
 > **RU:** Более широкая экосистема ASRP дополнительно включает множество **приватных** внутренних репозиториев (платформа школы, курсы, исследовательские хабы, верификационная лаборатория `asrp.memory`). Они здесь не указаны, так как не входят в публичную поверхность.
 
-#### Patent portfolio / Патентное портфолио
+#### Patent applications of the inventors / Патентные заявки изобретателей
 
-> **EN:** This documents hub is **not directly grounded by a specific patent filing** — it is a knowledge/catalog repository for the school's published materials. It sits within the broader ASRP patent portfolio listed below for context only. No patent number is invented for this hub.
+> **EN:** This documents hub is **not directly grounded by a specific patent filing** — it is a knowledge/catalog repository for the school's published materials. The patent applications below are listed for context only: they were filed by the inventors as individuals, not by an ASRP company. No patent number is invented for this hub.
 >
-> **RU:** Этот хаб документов **не опирается напрямую на конкретную патентную заявку** — это репозиторий знаний/каталог опубликованных материалов школы. Он входит в более широкое патентное портфолио ASRP, приведённое ниже, только для контекста. Никакой номер патента для этого хаба не выдумывается.
+> **RU:** Этот хаб документов **не опирается напрямую на конкретную патентную заявку** — это репозиторий знаний/каталог опубликованных материалов школы. Патентные заявки ниже приведены только для контекста: их подали изобретатели как физические лица, а не компания ASRP. Никакой номер патента для этого хаба не выдумывается.
 
-| Patent / Патент | Repository / Репозиторий |
+| Application / Заявка | Repository / Репозиторий |
 |---|---|
-| FBHFS KZ 2025/1095.1 | [`denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent`](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
-| ASRP.art KZ 2025/0592.1 + PCT | [`denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent`](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
-| ASRP.drift KZ 413554 | [`denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent`](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
-| GFS KZ 2025/1096.1 | [`denisbanchenko/Kazpatent_Global_Forecasting_System_Patent`](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
-| Biophotonic KZ 2025/1097.1 | [`denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent`](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
-| Inspira-X KZ 2025/0914.1 | [`denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent`](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
-| Body Food System | [`denisbanchenko/Kazpatent_Body_Food_System_Patent`](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent) |
+| FBHFS KZ 2025/1095.1 (application / заявка) | [`denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent`](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
+| ASRP.art KZ 2025/0592.1 (application / заявка); PCT/KZ2026/000010 withdrawn 2026-05-12 / PCT-заявка отозвана 2026-05-12 | [`denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent`](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
+| ASRP.drift KZ 2026/0347.1 (application / заявка); status after the 2026-08-18 deadline not confirmed / статус после срока 2026-08-18 не подтверждён | [`denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent`](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
+| GFS KZ 2025/1096.1 (application / заявка) | [`denisbanchenko/Kazpatent_Global_Forecasting_System_Patent`](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
+| Biophotonic KZ 2025/1097.1 (application / заявка) | [`denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent`](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
+| Inspira-X KZ 2025/0914.1 (application / заявка) | [`denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent`](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
+| Body Food System: no patent application documented (US copyright TXu002116250) / патентная заявка не задокументирована (авторское право США TXu002116250) | [`denisbanchenko/Kazpatent_Body_Food_System_Patent`](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent) |
 
-> **EN:** Patent status should be read as provisional/pending unless marked granted in the linked repository.
-> **RU:** Статус патентов следует трактовать как предварительный/на рассмотрении, если в связанном репозитории не указано иное.
+> **EN:** All numbered items are patent applications, not granted patents; no grant is documented. Their status is not confirmed after mid-2026. A patent application is not evidence that the described effect is real.
+> **RU:** Все позиции с номерами — патентные заявки, а не выданные патенты; выдача не задокументирована. Их статус после середины 2026 г. не подтверждён. Патентная заявка не доказывает, что описанный эффект существует.
 
 ---
 
@@ -289,8 +292,9 @@ rg "source_document_id|published_at|languages" documents/ -g "metadata.yaml"
 
 | Field / Поле | Value / Значение |
 |---|---|
-| **Organization / Организация** | ТОО «Перспективные Научно-Исследовательские Разработки» / Advanced Scientific Research Projects LLP |
-| **Country / Страна** | Republic of Kazakhstan / Республика Казахстан |
+| **Organization / Организация** | Advanced Scientific Research Projects LLC (Florida, USA / Флорида, США; Sunbiz L17000209665; [ROR 03v7hjb52](https://ror.org/03v7hjb52)) |
+| **Country / Страна** | United States (Florida) / США (Флорида) |
+| **Patent correspondence only / Только переписка по патентным заявкам** | ТОО «Перспективные Научно-Исследовательские Разработки», Republic of Kazakhstan / Республика Казахстан: the address for the patent applications, not the rights holder / адрес для патентных заявок, а не правообладатель |
 | **Website / Сайт** | [`asrp.tech`](https://asrp.tech) |
 | **Email / Почта** | [`info@asrp.tech`](mailto:info@asrp.tech) |
 
