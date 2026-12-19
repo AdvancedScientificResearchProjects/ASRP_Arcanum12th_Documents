@@ -26,7 +26,8 @@ HIERARCHY = Path(os.environ.get("ASRP_HIERARCHY", ROOT.parent / "ASRP_Agents_Hie
 def shown_figures():
     out = set()
     for page in M.pages():
-        out.update(Path(x).name for x in re.findall(r'(?:!\[[^\]]*\]\(|src=")([\w./-]+\.svg)', page.read_text(encoding="utf-8")))
+        out.update(Path(x).name for x in re.findall(r'(?:!\[[^\]]*\]\(|src=")([\w./-]+\.svg)', page.read_text(encoding="utf-8"))
+                   if "figures/" in x)   # guide/icons/*.svg are decorative navigation icons (alt=""), not figures
     return out
 
 
@@ -54,7 +55,7 @@ class MobileTest(unittest.TestCase):
             sizes = [float(x) for x in re.findall(r'font-size="([\d.]+)"', raw)]
             # 15 units at 480 wide is 12.2 px when the picture is shown 390 px wide
             self.assertGreaterEqual(min(sizes), S.PHONE_MIN_FONT, p.name)
-            fills = {x.lower() for x in re.findall(r'fill="([^"]+)"', raw)}
+            fills = {x.lower() for x in re.findall(r'fill="([^"]+)"', raw) if not x.startswith("url(")}
             self.assertTrue(fills <= allowed, f"{p.name}: colours off the palette {fills - allowed}")
             self.assertNotIn("class=", raw, p.name)
             desktop = (FIGS / p.name.replace("-mobile", "")).read_text(encoding="utf-8")

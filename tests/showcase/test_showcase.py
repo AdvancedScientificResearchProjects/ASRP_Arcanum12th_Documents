@@ -85,7 +85,7 @@ class ShowcaseTests(unittest.TestCase):
 
     def test_svgs_are_wellformed_and_on_palette(self):
         svgs = sorted((ROOT / "guide/figures").glob("*.svg"))
-        self.assertEqual(len(svgs), 8)
+        self.assertEqual(len(svgs), 10)  # 4 figures + the hero banner, EN and RU
         allowed = {v.lower() for v in S.PALETTE.values()} | {"none"}
         for p in svgs:
             text = p.read_text(encoding="utf-8")
