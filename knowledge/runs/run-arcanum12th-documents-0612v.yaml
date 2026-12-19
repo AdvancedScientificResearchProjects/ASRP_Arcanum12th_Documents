@@ -38,8 +38,7 @@ documents:
   sources_added: 0
   links_removed: 0
   notes_en: 'Strict pass: 9 of 72 findings failed (inferred glosses, merged statements, misattributed voice). Own-text findings
-    with a recorded source were converted to study-text (7). Core: 11 statements of the thesis that passed. No research-hub
-    link holds (EVP is not addressed by hub studies). Sensitive prologue material (voices heard in childhood, mother) was
+    with a recorded source were converted to study-text (7). Core: 11 statements of the thesis that passed. No research-hub link holds. Sensitive prologue material (voices heard in childhood, mother) was
     never recorded as a finding. Five Wikipedia/biography URLs removed from source ids because they point to a person or organisation,
     not the cited work; Russian resolution notes added to all sources; two series links turned to thematic/line evidence.'
-notes: Strict default-reject semantic verifier; not the writer of the records.
+notes: Strict default-reject semantic verifier; not the writer of the records. Study text removed 2026-12-19 (ADR-0007 D9).
