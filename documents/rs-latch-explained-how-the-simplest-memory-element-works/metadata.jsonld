@@ -1,27 +1,34 @@
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "RS Latch Explained: How the Simplest Memory Element Works",
-  "inLanguage": [
-    "ru"
-  ],
-  "isPartOf": [
+  "@graph": [
     {
-      "@type": "WebSite",
-      "name": "Arcanum12th Documents Hub",
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+      "@type": "Article",
+      "headline": "RS Latch Explained: How the Simplest Memory Element Works",
+      "inLanguage": [
+        "ru"
+      ],
+      "isPartOf": [
+        {
+          "@type": "WebSite",
+          "name": "Arcanum12th Documents Hub",
+          "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+        }
+      ],
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/rs-latch-explained-how-the-simplest-memory-element-works/README.md",
+      "alternativeHeadline": "RS-триггер: как работает простейший элемент памяти",
+      "description": "Discover how an RS latch stores a single bit using feedback loops, its inputs, outputs, logic gate implementation, and its role in modern digital memory.",
+      "datePublished": "2025-08-10",
+      "genre": "explainer"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v7hjb52",
+      "name": "Advanced Scientific Research Projects LLC",
+      "alternateName": "ASRP",
+      "url": "https://asrp.tech"
     }
-  ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "identifier": "https://ror.org/03v7hjb52",
-    "sameAs": "https://ror.org/03v7hjb52"
-  },
-  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/rs-latch-explained-how-the-simplest-memory-element-works/README.md",
-  "alternativeHeadline": "RS-триггер: как работает простейший элемент памяти",
-  "description": "Discover how an RS latch stores a single bit using feedback loops, its inputs, outputs, logic gate implementation, and its role in modern digital memory.",
-  "datePublished": "2025-08-10",
-  "genre": "explainer"
+  ]
 }

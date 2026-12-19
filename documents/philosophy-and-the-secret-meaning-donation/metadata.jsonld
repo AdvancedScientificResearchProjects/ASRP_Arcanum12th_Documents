@@ -1,31 +1,38 @@
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Philosophy and the secret meaning - 'Donation'",
-  "inLanguage": [
-    "ru"
-  ],
-  "isPartOf": [
+  "@graph": [
     {
-      "@type": "WebSite",
-      "name": "Arcanum12th Documents Hub",
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+      "@type": "Article",
+      "headline": "Philosophy and the secret meaning - 'Donation'",
+      "inLanguage": [
+        "ru"
+      ],
+      "isPartOf": [
+        {
+          "@type": "WebSite",
+          "name": "Arcanum12th Documents Hub",
+          "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+        }
+      ],
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/philosophy-and-the-secret-meaning-donation/README.md",
+      "alternativeHeadline": "Философия и тайный смысл - “Donation”",
+      "description": "In this article, I would like to reveal the very deep and secret meaning of the concept—'Donation'.",
+      "datePublished": "2021-01-08",
+      "author": {
+        "@type": "Person",
+        "name": "Lord Denis Banchenko"
+      },
+      "genre": "opinion"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v7hjb52",
+      "name": "Advanced Scientific Research Projects LLC",
+      "alternateName": "ASRP",
+      "url": "https://asrp.tech"
     }
-  ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "identifier": "https://ror.org/03v7hjb52",
-    "sameAs": "https://ror.org/03v7hjb52"
-  },
-  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/philosophy-and-the-secret-meaning-donation/README.md",
-  "alternativeHeadline": "Философия и тайный смысл - “Donation”",
-  "description": "In this article, I would like to reveal the very deep and secret meaning of the concept—'Donation'.",
-  "datePublished": "2021-01-08",
-  "author": {
-    "@type": "Person",
-    "name": "Lord Denis Banchenko"
-  },
-  "genre": "opinion"
+  ]
 }

@@ -1,32 +1,39 @@
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Eleven or all twelve dimensions of your consciousness—fragment of the course 'The Art of Lucid Dreaming—The First Gate'",
-  "inLanguage": [
-    "en",
-    "ru"
-  ],
-  "isPartOf": [
+  "@graph": [
     {
-      "@type": "WebSite",
-      "name": "Arcanum12th Documents Hub",
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+      "@type": "Article",
+      "headline": "Eleven or all twelve dimensions of your consciousness—fragment of the course 'The Art of Lucid Dreaming—The First Gate'",
+      "inLanguage": [
+        "en",
+        "ru"
+      ],
+      "isPartOf": [
+        {
+          "@type": "WebSite",
+          "name": "Arcanum12th Documents Hub",
+          "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+        }
+      ],
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/README.md",
+      "alternativeHeadline": "Одиннадцать или всё двенадцать измерений Вашего сознания—фрагмент курса “Искусство сновиденья—первые врата”",
+      "description": "Dive into the depths of your consciousness through 'The Art of Lucid Dreaming'. Discover how to gain control over your dreams and explore their dimensions.",
+      "datePublished": "2020-09-28",
+      "author": {
+        "@type": "Person",
+        "name": "Lord Denis Banchenko (as printed in the closing credit)"
+      },
+      "genre": "course-fragment"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v7hjb52",
+      "name": "Advanced Scientific Research Projects LLC",
+      "alternateName": "ASRP",
+      "url": "https://asrp.tech"
     }
-  ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "identifier": "https://ror.org/03v7hjb52",
-    "sameAs": "https://ror.org/03v7hjb52"
-  },
-  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/README.md",
-  "alternativeHeadline": "Одиннадцать или всё двенадцать измерений Вашего сознания—фрагмент курса “Искусство сновиденья—первые врата”",
-  "description": "Dive into the depths of your consciousness through 'The Art of Lucid Dreaming'. Discover how to gain control over your dreams and explore their dimensions.",
-  "datePublished": "2020-09-28",
-  "author": {
-    "@type": "Person",
-    "name": "Lord Denis Banchenko (as printed in the closing credit)"
-  },
-  "genre": "course-fragment"
+  ]
 }

@@ -1,32 +1,39 @@
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "The Path to the Spirit or the Warrior's Way",
-  "inLanguage": [
-    "en",
-    "ru"
-  ],
-  "isPartOf": [
+  "@graph": [
     {
-      "@type": "WebSite",
-      "name": "Arcanum12th Documents Hub",
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+      "@type": "Article",
+      "headline": "The Path to the Spirit or the Warrior's Way",
+      "inLanguage": [
+        "en",
+        "ru"
+      ],
+      "isPartOf": [
+        {
+          "@type": "WebSite",
+          "name": "Arcanum12th Documents Hub",
+          "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+        }
+      ],
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-path-to-the-spirit-or-the-warrior-s-way/README.md",
+      "alternativeHeadline": "Путь к Духу или Путь Воина",
+      "description": "“The devil's most cunning trick is to convince you that he does not exist.”",
+      "datePublished": "2022-08-07",
+      "author": {
+        "@type": "Person",
+        "name": "Lord Denis Banchenko"
+      },
+      "genre": "opinion"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v7hjb52",
+      "name": "Advanced Scientific Research Projects LLC",
+      "alternateName": "ASRP",
+      "url": "https://asrp.tech"
     }
-  ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "identifier": "https://ror.org/03v7hjb52",
-    "sameAs": "https://ror.org/03v7hjb52"
-  },
-  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-path-to-the-spirit-or-the-warrior-s-way/README.md",
-  "alternativeHeadline": "Путь к Духу или Путь Воина",
-  "description": "“The devil's most cunning trick is to convince you that he does not exist.”",
-  "datePublished": "2022-08-07",
-  "author": {
-    "@type": "Person",
-    "name": "Lord Denis Banchenko"
-  },
-  "genre": "opinion"
+  ]
 }

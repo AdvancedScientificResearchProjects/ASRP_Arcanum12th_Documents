@@ -1,32 +1,39 @@
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "How to become a successful person or what am I doing wrong",
-  "inLanguage": [
-    "en",
-    "ru"
-  ],
-  "isPartOf": [
+  "@graph": [
     {
-      "@type": "WebSite",
-      "name": "Arcanum12th Documents Hub",
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+      "@type": "Article",
+      "headline": "How to become a successful person or what am I doing wrong",
+      "inLanguage": [
+        "en",
+        "ru"
+      ],
+      "isPartOf": [
+        {
+          "@type": "WebSite",
+          "name": "Arcanum12th Documents Hub",
+          "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+        }
+      ],
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/README.md",
+      "alternativeHeadline": "Как стать успешным человеком или что я делаю не так",
+      "description": "The success of a person is a relative concept, when people ask how to become successful, most often, they talk about money.",
+      "datePublished": "2020-11-03",
+      "author": {
+        "@type": "Person",
+        "name": "Lord Denis Banchenko (printed as author in credit lines 15, 169, 217, 245)"
+      },
+      "genre": "practice-guide"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v7hjb52",
+      "name": "Advanced Scientific Research Projects LLC",
+      "alternateName": "ASRP",
+      "url": "https://asrp.tech"
     }
-  ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "identifier": "https://ror.org/03v7hjb52",
-    "sameAs": "https://ror.org/03v7hjb52"
-  },
-  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/README.md",
-  "alternativeHeadline": "Как стать успешным человеком или что я делаю не так",
-  "description": "The success of a person is a relative concept, when people ask how to become successful, most often, they talk about money.",
-  "datePublished": "2020-11-03",
-  "author": {
-    "@type": "Person",
-    "name": "Lord Denis Banchenko (printed as author in credit lines 15, 169, 217, 245)"
-  },
-  "genre": "practice-guide"
+  ]
 }

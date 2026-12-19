@@ -1,32 +1,39 @@
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Liberate Yourself",
-  "inLanguage": [
-    "en",
-    "ru"
-  ],
-  "isPartOf": [
+  "@graph": [
     {
-      "@type": "WebSite",
-      "name": "Arcanum12th Documents Hub",
-      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+      "@type": "Article",
+      "headline": "Liberate Yourself",
+      "inLanguage": [
+        "en",
+        "ru"
+      ],
+      "isPartOf": [
+        {
+          "@type": "WebSite",
+          "name": "Arcanum12th Documents Hub",
+          "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+        }
+      ],
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/liberate-yourself/README.md",
+      "alternativeHeadline": "Освободи себя",
+      "description": "“There is no slavery more hopeless than the slavery of those who falsely believe themselves to be free.”",
+      "datePublished": "2021-01-22",
+      "author": {
+        "@type": "Person",
+        "name": "Lord Denis Banchenko"
+      },
+      "genre": "explainer"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v7hjb52",
+      "name": "Advanced Scientific Research Projects LLC",
+      "alternateName": "ASRP",
+      "url": "https://asrp.tech"
     }
-  ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "identifier": "https://ror.org/03v7hjb52",
-    "sameAs": "https://ror.org/03v7hjb52"
-  },
-  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/liberate-yourself/README.md",
-  "alternativeHeadline": "Освободи себя",
-  "description": "“There is no slavery more hopeless than the slavery of those who falsely believe themselves to be free.”",
-  "datePublished": "2021-01-22",
-  "author": {
-    "@type": "Person",
-    "name": "Lord Denis Banchenko"
-  },
-  "genre": "explainer"
+  ]
 }
