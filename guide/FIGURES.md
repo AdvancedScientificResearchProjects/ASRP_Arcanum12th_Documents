@@ -6,14 +6,19 @@
 
 The figures (three for the whole hub, one for the memoir series) are drawn by `tools/showcase/build_pages.py` with the showcase SVG helpers and palette
 (`tools/showcase/showcase_svg.py`, ported from the ASRP Agents Hierarchy), from the same data as the hub's earlier
-pictures. Each figure is checked with the hierarchy's SVG instrument (`audit_svg`: frame, overlap, minimum size at
+pictures. They use the dark theme of the public ASRP Research Hub (`tools/showcase/theme/asrp-dark.json`), so they read
+the same on GitHub's light and dark page themes. Each figure is checked with the hierarchy's SVG instrument (`audit_svg`: frame, overlap, minimum size at
 830 px, contrast, at least three colours); all must return PASS.
 
 Each figure also has a phone twin, drawn by the same script from the same data for a narrow screen: 480 units wide,
 one column, text never below 15 units (12 px when the picture is shown 390 px wide). Pages show it on screens up to
 600 px wide through `<picture>`, and fold a text description of the figure under it. The twins pass the same
-instrument at 390 px. What to look at on a real phone: [phone check](qa/PHONE_CHECK.md).
+instrument at 390 px. What to look at on a real phone: [phone check](PHONE_CHECK.md).
 
+- **Banner.** Files: `guide/figures/hero-banner.en.svg · guide/figures/hero-banner.ru.svg`; phone:
+  `guide/figures/phone/hero-banner-mobile.en.svg · guide/figures/phone/hero-banner-mobile.ru.svg`; drawn by
+  `tools/showcase/showcase_hero.py` (adapted from the hub's banner, MIT). Data: the same as the shelf, plus the short
+  shelf names in `guide/data/shelves.yaml`. Icons of the README's "Start here": `guide/icons/*.svg`.
 - **The shelf.** Files: `guide/figures/shelf.en.svg · guide/figures/shelf.ru.svg`; phone:
   `guide/figures/phone/shelf-mobile.en.svg · guide/figures/phone/shelf-mobile.ru.svg`. Data: words and languages of
   each text (`documents/*/content.*.md`), shelves (`guide/data/shelves.yaml`).

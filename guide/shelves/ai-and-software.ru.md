@@ -1,6 +1,6 @@
 <!-- Создано скриптом `tools/showcase/build_pages.py` из файлов этого репозитория. Не править руками: менять скрипт или его входные данные и запускать заново. -->
 
-> [Хаб](../../README.ru.md) › [Полки](../SHELVES.ru.md) › ИИ и программная инженерия · [English](ai-and-software.md) | Русский
+> [Хаб](../../README.ru.md) › [Путеводитель](../README.ru.md) › [Полки](../SHELVES.ru.md) › ИИ и программная инженерия · [English](ai-and-software.md) | Русский
 
 # ИИ и программная инженерия
 
@@ -11,15 +11,15 @@
 
 ## Тексты · 9
 
-- [Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам](../../guide/texts/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam.ru.md) — дата: 2025-10-25 · только рус · объяснение · изображения в хабе / в записях: 0 / 6
-- [Создание сопоставителя резюме с использованием tRPC, NLP и Vertex AI](../../guide/texts/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai.ru.md) — дата: — · рус и англ · практическое руководство · изображения в хабе / в записях: 0 / 0
-- [Создание конвейера анализа отзывов App Store с помощью Python NLP и визуализации данных](../../guide/texts/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization.ru.md) — дата: — · рус и англ · практическое руководство · изображения в хабе / в записях: 0 / 7
-- [Docling в работе с текстами, языками и знаниями](../../guide/texts/docling-in-working-with-texts-languages-and-knowledge.ru.md) — дата: — · рус и англ · практическое руководство · изображения в хабе / в записях: 0 / 1
-- [Google ADK и «Startup Technical Guide: AI Agents»: как Google переопределяет способ создания AI-агентов](../../guide/texts/google-adk-and-startup-technical-guide-ai-agents.ru.md) — дата: — · рус и англ · обзор · изображения в хабе / в записях: 6 / 6
-- [Как интегрировать Google ADK с пользовательским интерфейсом: пошаговое руководство с примерами](../../guide/texts/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples.ru.md) — дата: — · рус и англ · практическое руководство · изображения в хабе / в записях: 0 / 5
-- [Мой личный экзамен: как я создал MVP LLM-агента на Google ADK](../../guide/texts/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk.ru.md) — дата: — · рус и англ · воспоминания · изображения в хабе / в записях: 0 / 4
-- [Как запускать LLM локально с LM Studio: Полное руководство 2026](../../guide/texts/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026.ru.md) — дата: — · рус и англ · практическое руководство · изображения в хабе / в записях: 1 / 5
-- [Как запускать LLM локально с LM Studio: полное руководство 2026](../../guide/texts/how-to-run-llms-locally-with-lm-studio-complete-guide-2026.ru.md) — дата: — · только англ · практическое руководство · изображения в хабе / в записях: 1 / 5
+- **[Построение инфраструктуры AI-агентов: три пути от хаоса к масштабируемым системам](../../guide/texts/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam.ru.md)**<br>2025-10-25 · только рус · объяснение · изображений в хабе 0 из 6
+- **[Создание сопоставителя резюме с использованием tRPC, NLP и Vertex AI](../../guide/texts/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai.ru.md)**<br>— · рус и англ · практическое руководство
+- **[Создание конвейера анализа отзывов App Store с помощью Python NLP и визуализации данных](../../guide/texts/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization.ru.md)**<br>— · рус и англ · практическое руководство · изображений в хабе 0 из 7
+- **[Docling в работе с текстами, языками и знаниями](../../guide/texts/docling-in-working-with-texts-languages-and-knowledge.ru.md)**<br>— · рус и англ · практическое руководство · изображений в хабе 0 из 1
+- **[Google ADK и «Startup Technical Guide: AI Agents»: как Google переопределяет способ создания AI-агентов](../../guide/texts/google-adk-and-startup-technical-guide-ai-agents.ru.md)**<br>— · рус и англ · обзор · изображений в хабе 6 из 6
+- **[Как интегрировать Google ADK с пользовательским интерфейсом: пошаговое руководство с примерами](../../guide/texts/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples.ru.md)**<br>— · рус и англ · практическое руководство · изображений в хабе 0 из 5
+- **[Мой личный экзамен: как я создал MVP LLM-агента на Google ADK](../../guide/texts/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk.ru.md)**<br>— · рус и англ · воспоминания · изображений в хабе 0 из 4
+- **[Как запускать LLM локально с LM Studio: Полное руководство 2026](../../guide/texts/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026.ru.md)**<br>— · рус и англ · практическое руководство · изображений в хабе 1 из 5
+- **[Как запускать LLM локально с LM Studio: полное руководство 2026](../../guide/texts/how-to-run-llms-locally-with-lm-studio-complete-guide-2026.ru.md)**<br>— · только англ · практическое руководство · изображений в хабе 1 из 5
 
 ## Что говорят утверждения о корпусе про эту полку
 

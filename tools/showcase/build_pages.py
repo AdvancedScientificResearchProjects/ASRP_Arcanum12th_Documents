@@ -5,10 +5,10 @@ archive/, and the hub_snapshot block of metadata.yaml.
     python3 tools/showcase/build_pages.py           # write every output
     python3 tools/showcase/build_pages.py --check   # exit 1 if any output is stale (nothing is written)
 
-Ported from ASRP_Agents_Hierarchy tools/showcase/build_pages.py. The old README text is carried over from the base
-tag (git blob), never retyped: both new READMEs put the new navigation on top and keep the whole old page (bilingual,
-as it was) below it, headings one level down. The only lines changed in it are the ones in OLD_PAGE_FIXES (each
-waived with a reason in waivers.json). Numbers come from tools/showcase/showcase_facts.py. Nothing outside
+Ported from ASRP_Agents_Hierarchy tools/showcase/build_pages.py. The old README is kept byte for byte in archive/
+(copied from the base tag's git blob, never retyped); both new READMEs link to it and keep every old anchor as an
+<a id> stub (OLD_ANCHORS). The landing page follows the public ASRP_Research_Hub: language switch, title, hero banner
+(showcase_hero.py), what this is / how to read, passport, counts line, icon "Start here" table, "On this page". Numbers come from tools/showcase/showcase_facts.py. Nothing outside
 README.md, README.ru.md, archive/, guide/ and the hub_snapshot block of metadata.yaml is written.
 """
 from __future__ import annotations
@@ -27,6 +27,7 @@ import showcase_facts as F  # noqa: E402
 from showcase_svg import MARGIN, PALETTE, WIDTH, Figure, text_width, wrap  # noqa: E402
 import showcase_svg as S  # noqa: E402
 import mobile_pictures as M  # noqa: E402
+import showcase_hero as HERO  # noqa: E402
 
 ROOT = F.ROOT
 GEN = "tools/showcase/build_pages.py"
@@ -129,6 +130,19 @@ def entry(first, pairs):
     return f"- {first} — " + " · ".join(f"{k}: {v}" if k else f"{v}" for k, v in pairs)
 
 
+def card(first, bits):
+    """One text as a card on a phone: the title on its own line, the facts on the next (a list entry with a <br>)."""
+    return f"- **{first}**<br>" + " · ".join(b for b in bits if b)
+
+
+def pics(d, lang):
+    """'pictures 3 of 18' for a text with picture records; '' when it has none."""
+    if not d.img_records:
+        return ""
+    return (f"pictures kept {d.img_local} of {d.img_records}" if lang == "en"
+            else f"изображений в хабе {d.img_local} из {d.img_records}")
+
+
 def lower_first(s):
     return s if len(s) > 1 and s[1].isupper() else s[:1].lower() + s[1:]
 
@@ -141,25 +155,25 @@ def svg_shelf(h, lang):
     maxw = max(d.words for d in docs)
     label_w, x_sp, spine_h, row_h, pitch, half = 360, 450, 64, 104, 34, 13
     if lang == "en":
-        title = f"The shelf: {c['texts']} texts, one spine each"
+        title = f"The shelf: {c['texts']} texts on {c['shelves']} shelves"
         sub = [f"{c['both']} in Russian and English · {c['ru_only']} Russian only · {c['en_only']} English only · "
                f"{num(c['words'], lang)} words in all"]
         desc = ("Every text of the hub drawn as a book spine on its subject shelf. Spine height is the number of words "
                 "in the longer language version. The left half of a spine is the Russian text, the right half the "
                 "English text; a filled half means the text exists in that language, a dashed outline means it does "
                 "not.")
-        leg = ["Left half, dark: Russian text. Right half, light orange: English text.",
+        leg = ["Left half, cyan: Russian text. Right half, amber: English text.",
                "Filled: the text exists in that language. Dashed outline: it does not.",
                f"Height: words in the longer version (tallest: {num(maxw, lang)})."]
         scale_lbl = f"{num(5000, lang)} words"
     else:
-        title = f"Полка: {c['texts']} {plural(c['texts'], lang)}, у каждого свой корешок"
+        title = f"Полка: {c['texts']} {plural(c['texts'], lang)} на {c['shelves']} полках"
         sub = [f"на русском и английском: {c['both']} · только на русском: {c['ru_only']} · только на английском: "
                f"{c['en_only']} · всего слов: {num(c['words'], lang)}"]
         desc = ("Каждый текст хаба нарисован как корешок книги на своей тематической полке. Высота корешка — число "
                 "слов в более длинной языковой версии. Левая половина корешка — русский текст, правая — английский; "
                 "закрашенная половина значит, что текст на этом языке есть, пунктирный контур — что его нет.")
-        leg = ["Левая половина, тёмная: русский текст. Правая, светло-оранжевая: английский.",
+        leg = ["Левая половина, голубая: русский текст. Правая, янтарная: английский.",
                "Закрашено: текст на этом языке есть. Пунктирный контур: его нет.",
                f"Высота — слова в более длинной версии (самый длинный: {num(maxw, lang)})."]
         scale_lbl = f"{num(5000, lang)} слов"
@@ -167,9 +181,9 @@ def svg_shelf(h, lang):
     H = top + row_h * len(h.topics) + 30
     fg = Figure(title, sub, desc, lang, H)
     ly = 118
-    fg.rect(MARGIN, ly, half, 56, "line")
+    fg.rect(MARGIN, ly, half, 56, "navy")
     fg.rect(MARGIN + half + 1, ly, half, 56, "amber", stroke="line")
-    fg.rect(MARGIN + 40, ly, half, 56, "line")
+    fg.rect(MARGIN + 40, ly, half, 56, "navy")
     fg.rect(MARGIN + 40 + half + 1, ly, half, 56, "none", stroke="line", dash="4 3")
     for i, line in enumerate(leg):
         fg.text(MARGIN + 90, ly + 16 + i * 22, line, 16, maxw=WIDTH - 2 * MARGIN - 260)
@@ -204,7 +218,7 @@ def svg_shelf(h, lang):
             for k, lg in enumerate(("ru", "en")):
                 xx = x + k * (half + 1)
                 if lg in d.langs:
-                    fg.rect(xx, base - hh, half, hh, "line" if lg == "ru" else "amber",
+                    fg.rect(xx, base - hh, half, hh, "navy" if lg == "ru" else "amber",
                             stroke=None if lg == "ru" else "line", title=tip)
                 else:
                     fg.rect(xx + 0.75, base - hh + 0.75, half - 1.5, hh - 1.5, "none", stroke="line", dash="4 3",
@@ -376,95 +390,58 @@ PIN = PW - 2 * PM
 
 
 def svg_shelf_mobile(h, lang):
-    """The shelf for a narrow screen: each shelf is a heading, its counts, then its spines on a full-width board."""
+    """The shelf for a narrow screen: one bar per shelf, longest first, split by language (no thin spines: a 480-unit
+    canvas cannot show 68 spines legibly). Same data as the desktop shelf; word counts are in the desktop figure."""
     c = h.counts()
-    docs = h.docs
-    maxw = max(d.words for d in docs)
-    spine_h, half, pitch = 58, 9, 24
     if lang == "en":
-        title = f"The shelf: {c['texts']} texts, one spine each"
+        title = f"The shelf: {c['texts']} texts on {c['shelves']} shelves"
         sub = [f"{c['both']} in Russian and English · {c['ru_only']} Russian only · {c['en_only']} English only · "
                f"{num(c['words'], lang)} words in all"]
-        desc = ("Every text of the hub drawn as a book spine on its subject shelf. Spine height is the number of words "
-                "in the longer language version. The left half of a spine is the Russian text, the right half the "
-                "English text; a filled half means the text exists in that language, a dashed outline means it does "
-                "not.")
-        leg = ["Left half, dark: Russian text. Right half, light orange: English text.",
-               "Filled: the text exists in that language. Dashed outline: it does not.",
-               f"Height: words in the longer version (tallest: {num(maxw, lang)})."]
-        scale_lbl = f"bar on the left: {num(5000, lang)} words"
+        leg = [("navy", "Russian and English"), ("violet", "Russian only"), ("amber", "English only")]
+        foot = "Numbers after a bar: both languages · Russian only · English only."
     else:
-        title = f"Полка: {c['texts']} {plural(c['texts'], lang)}, у каждого свой корешок"
+        title = f"Полка: {c['texts']} {plural(c['texts'], lang)} на {c['shelves']} полках"
         sub = [f"на русском и английском: {c['both']} · только на русском: {c['ru_only']} · только на английском: "
                f"{c['en_only']} · всего слов: {num(c['words'], lang)}"]
-        desc = ("Каждый текст хаба нарисован как корешок книги на своей тематической полке. Высота корешка — число "
-                "слов в более длинной языковой версии. Левая половина корешка — русский текст, правая — английский; "
-                "закрашенная половина значит, что текст на этом языке есть, пунктирный контур — что его нет.")
-        leg = ["Левая половина, тёмная: русский текст. Правая, светло-оранжевая: английский.",
-               "Закрашено: текст на этом языке есть. Пунктирный контур: его нет.",
-               f"Высота — слова в более длинной версии (самый длинный: {num(maxw, lang)})."]
-        scale_lbl = f"столбик слева: {num(5000, lang)} слов"
-    fg = S.PhoneFigure(title, sub, desc, lang)
+        leg = [("navy", "на русском и английском"), ("violet", "только на русском"), ("amber", "только на английском")]
+        foot = "Числа после полосы: оба языка · только русский · только английский."
+    desc = svg_shelf(h, lang).split("<desc id=\"d\">", 1)[1].split("</desc>", 1)[0]
+    import html as _h
+    fg = S.PhoneFigure(title, sub, _h.unescape(desc), lang)
     y = fg.top
-    sw = 2 * 13 + 1
-    fg.rect(PM, y, 13, 48, "line")
-    fg.rect(PM + 14, y, 13, 48, "amber", stroke="line")
-    fg.rect(PM + 36, y, 13, 48, "line")
-    fg.rect(PM + 50, y, 13, 48, "none", stroke="line", dash="4 3")
-    tx, tw = PM + 36 + sw + 14, PIN - (36 + sw + 14)
-    ly = y + 14
-    for line in leg:
-        for ln in wrap(line, 15, tw):
-            fg.text(tx, ly, ln, 15, maxw=tw)
-            ly += 20
-    y = max(y + 48, ly - 14) + 14
-    sh = spine_h * 5000 / maxw
-    fg.rect(PM, y, 10, sh, "muted")
-    fg.text(PM + 20, y + sh / 2 + 5, scale_lbl, 15, fill="muted", maxw=PIN - 20)
-    y += max(sh, 20) + 26
-    per_row = int((PIN + pitch - 2 * half - 1) // pitch)
+    for col, lab in leg:
+        fg.rect(PM, y, 22, 14, col, rx=3)
+        fg.text(PM + 32, y + 12, lab, 15, maxw=PIN - 32)
+        y += 22
+    y += 14
+    rows = []
     for tp in h.topics:
-        ds = sorted((d for d in docs if d.shelf == tp["id"]), key=lambda d: d.sort_key())
-        y += 8
-        for line in wrap(tp["title_" + lang], 17, PIN, True):
-            fg.text(PM, y + 13, line, 17, True, maxw=PIN)
-            y += 23
-        both, ru, en = (sum(len(d.langs) == 2 for d in ds), sum(d.langs == ["ru"] for d in ds),
-                        sum(d.langs == ["en"] for d in ds))
-        if lang == "en":
-            parts = [f"{len(ds)} {plural(len(ds), lang)}", f"{both} both"] + \
-                    ([f"{ru} RU only"] if ru else []) + ([f"{en} EN only"] if en else [])
-        else:
-            parts = [f"{len(ds)} {plural(len(ds), lang)}", f"оба языка: {both}"] + \
-                    ([f"только рус: {ru}"] if ru else []) + ([f"только англ: {en}"] if en else [])
-        lines = [""]
-        for part in parts:  # wrap between the counts, never inside one
-            cand = f"{lines[-1]} · {part}" if lines[-1] else part
-            if text_width(cand, 15) <= PIN or not lines[-1]:
-                lines[-1] = cand
-            else:
-                lines.append(part)
-        for line in lines:
-            fg.text(PM, y + 12, line, 15, fill="muted", maxw=PIN)
-            y += 20
-        for r0 in range(0, len(ds), per_row):
-            base = y + 10 + max(max(4.0, spine_h * d.words / maxw) for d in ds[r0:r0 + per_row])
-            for j, d in enumerate(ds[r0:r0 + per_row]):
-                hh = max(4.0, spine_h * d.words / maxw)
-                x = PM + 2 + j * pitch
-                tip = f"{d.title[lang]} — {num(d.words, lang)} {'words' if lang == 'en' else 'слов'}"
-                for k, lg in enumerate(("ru", "en")):
-                    xx = x + k * (half + 1)
-                    if lg in d.langs:
-                        fg.rect(xx, base - hh, half, hh, "line" if lg == "ru" else "amber",
-                                stroke=None if lg == "ru" else "line", title=tip)
-                    else:
-                        fg.rect(xx + 0.75, base - hh + 0.75, half - 1.5, hh - 1.5, "none", stroke="line", dash="4 3",
-                                title=tip)
-            fg.rect(PM - 2, base + 2, PIN + 4, 4, "muted", rx=1)
-            y = base + 6
-        y += 14
-    return fg.fit(y, 6).render(GEN)
+        ds = [d for d in h.docs if d.shelf == tp["id"]]
+        rows.append((tp, len(ds), sum(len(d.langs) == 2 for d in ds), sum(d.langs == ["ru"] for d in ds),
+                     sum(d.langs == ["en"] for d in ds)))
+    rows.sort(key=lambda r: -r[1])
+    mx = max(r[1] for r in rows)
+    barmax = PIN - 110
+    for tp, n, both, ru, en in rows:
+        cnt = str(n)
+        cw = text_width(cnt, 16, True)
+        for ln in wrap(tp["title_" + lang], 16, PIN - cw - 16, True):
+            fg.text(PM, y + 14, ln, 16, True, maxw=PIN - cw - 16)
+            y += 21
+        fg.text(PM + PIN, y - 7, cnt, 16, True, anchor="end")
+        y += 2
+        x = PM
+        unit = barmax / mx
+        for v, col in ((both, "navy"), (ru, "violet"), (en, "amber")):
+            if v:
+                fg.rect(x, y, v * unit - 1, 16, col, rx=2)
+                x += v * unit
+        fg.text(x + 8, y + 13, " · ".join(str(v) for v in (both, ru, en)), 15, fill="muted", maxw=PM + PIN - x - 8)
+        y += 16 + 18
+    for line in wrap(foot, 15, PIN):
+        fg.text(PM, y + 8, line, 15, fill="muted", maxw=PIN)
+        y += 20
+    return fg.fit(y, 10).render(GEN)
 
 
 def svg_timeline_mobile(h, lang):
@@ -672,107 +649,6 @@ def fig(name, lang, up=""):
 
 # ------------------------------------------------------------------ README
 
-# Lines of the old page that were wrong and are corrected on the new pages (the archive copy keeps them). Each old
-# line must occur exactly once in the base README; it is replaced by the listed lines (none = dropped). Every old
-# segment that disappears is waived with its reason in waivers.json ("segments", "links").
-_KZ_LLP = "ТОО «Перспективные Научно-Исследовательские Разработки»"
-OLD_PAGE_FIXES = [
-    ("> **Investment inquiries / Инвестиционные запросы:** _pending — provide URL when available / в ожидании — "
-     "добавляется при предоставлении_", []),
-    ("| [ASRP Ecosystem / Экосистема ASRP](#asrp-ecosystem--экосистема-asrp) | Related repos + patent portfolio / "
-     "Сопутствующие репозитории + патентное портфолио | Active / Активен |",
-     ["| [ASRP Ecosystem / Экосистема ASRP](#asrp-ecosystem--экосистема-asrp) | Related repos + patent applications "
-      "of the inventors / Сопутствующие репозитории + патентные заявки изобретателей | Active / Активен |"]),
-    ("| [`asrp-portfolio-public`](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public) | "
-     "Public engineering portfolio / Публичный инженерный портфель |",
-     ["| [`ASRP_Research_Hub`](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) | Public hub "
-      "of ASRP study protocols and their status / Публичный хаб протоколов исследований ASRP и их статуса |"]),
-    ("### Patent portfolio / Патентное портфолио",
-     ["### Patent applications of the inventors / Патентные заявки изобретателей"]),
-    ("> **EN:** This documents hub is **not directly grounded by a specific patent filing** — it is a knowledge/catalog "
-     "repository for the school's published materials. It sits within the broader ASRP patent portfolio listed below "
-     "for context only. No patent number is invented for this hub.",
-     ["> **EN:** This documents hub is **not directly grounded by a specific patent filing** — it is a knowledge/catalog "
-      "repository for the school's published materials. The patent applications below are listed for context only: "
-      "they were filed by the inventors as individuals, not by an ASRP company. No patent number is invented for "
-      "this hub."]),
-    ("> **RU:** Этот хаб документов **не опирается напрямую на конкретную патентную заявку** — это репозиторий "
-     "знаний/каталог опубликованных материалов школы. Он входит в более широкое патентное портфолио ASRP, приведённое "
-     "ниже, только для контекста. Никакой номер патента для этого хаба не выдумывается.",
-     ["> **RU:** Этот хаб документов **не опирается напрямую на конкретную патентную заявку** — это репозиторий "
-      "знаний/каталог опубликованных материалов школы. Патентные заявки ниже приведены только для контекста: их подали "
-      "изобретатели как физические лица, а не компания ASRP. Никакой номер патента для этого хаба не выдумывается."]),
-    ("| Patent / Патент | Repository / Репозиторий |", ["| Application / Заявка | Repository / Репозиторий |"]),
-    ("| FBHFS KZ 2025/1095.1 |", ["| FBHFS KZ 2025/1095.1 (application / заявка) |"]),
-    ("| ASRP.art KZ 2025/0592.1 + PCT |",
-     ["| ASRP.art KZ 2025/0592.1 (application / заявка); PCT/KZ2026/000010 withdrawn 2026-05-12 / PCT-заявка "
-      "отозвана 2026-05-12 |"]),
-    ("| ASRP.drift KZ 413554 |",
-     ["| ASRP.drift KZ 2026/0347.1 (application / заявка); status after the 2026-08-18 deadline not confirmed / "
-      "статус после срока 2026-08-18 не подтверждён |"]),
-    ("| GFS KZ 2025/1096.1 |", ["| GFS KZ 2025/1096.1 (application / заявка) |"]),
-    ("| Biophotonic KZ 2025/1097.1 |", ["| Biophotonic KZ 2025/1097.1 (application / заявка) |"]),
-    ("| Inspira-X KZ 2025/0914.1 |", ["| Inspira-X KZ 2025/0914.1 (application / заявка) |"]),
-    ("| Body Food System |",
-     ["| Body Food System: no patent application documented (US copyright TXu002116250) / патентная заявка не "
-      "задокументирована (авторское право США TXu002116250) |"]),
-    ("> **EN:** Patent status should be read as provisional/pending unless marked granted in the linked repository.",
-     ["> **EN:** All numbered items are patent applications, not granted patents; no grant is documented. Their status is not "
-      "confirmed after mid-2026. A patent application is not evidence that the described effect is real."]),
-    ("> **RU:** Статус патентов следует трактовать как предварительный/на рассмотрении, если в связанном репозитории не "
-     "указано иное.",
-     ["> **RU:** Все позиции с номерами — патентные заявки, а не выданные патенты; выдача не задокументирована. Их статус после "
-      "середины 2026 г. не подтверждён. Патентная заявка не доказывает, что описанный эффект существует."]),
-    (f"| **Organization / Организация** | {_KZ_LLP} / Advanced Scientific Research Projects LLP |",
-     ["| **Organization / Организация** | Advanced Scientific Research Projects LLC (Florida, USA / Флорида, США; "
-      "Sunbiz L17000209665; [ROR 03v7hjb52](https://ror.org/03v7hjb52)) |"]),
-    ("| **Country / Страна** | Republic of Kazakhstan / Республика Казахстан |",
-     ["| **Country / Страна** | United States (Florida) / США (Флорида) |",
-      f"| **Patent correspondence only / Только переписка по патентным заявкам** | {_KZ_LLP}, Republic of Kazakhstan / "
-      "Республика Казахстан: the address for the patent applications, not the rights holder / адрес для патентных "
-      "заявок, а не правообладатель |"]),
-]
-
-
-def fixed_old_lines(lines):
-    """Apply OLD_PAGE_FIXES; a prefix (old line ending in ' |') replaces only the first cell of a table row."""
-    out = list(lines)
-    for old_ln, new in OLD_PAGE_FIXES:
-        hits = [i for i, ln in enumerate(out) if ln == old_ln or (old_ln.endswith(" |") and old_ln.count("|") == 2
-                                                                   and ln.startswith(old_ln))]
-        if len(hits) != 1:
-            raise SystemExit(f"old README: fix target found {len(hits)} times: {old_ln[:70]}")
-        i = hits[0]
-        if out[i] == old_ln:
-            out[i:i + 1] = new
-        else:
-            out[i] = new[0] + out[i][len(old_ln):]
-    return out
-
-
-def old_body():
-    """The old README minus the passport (it stays at the top of the new page), headings one level down, with the
-    corrections of OLD_PAGE_FIXES."""
-    lines = old("README.md").split("\n")
-    if lines[2] != "<!-- asrp.memory:passport -->" or not lines[3].startswith("> **Passport"):
-        raise SystemExit("old README: passport lines not where expected")
-    out, in_code = [], False
-    for ln in fixed_old_lines(lines[:2] + lines[4:]):
-        if ln.startswith("```"):
-            in_code = not in_code
-        if not in_code:
-            m = re.match(r"^(#{1,3}) ", ln)
-            if m:
-                ln = ("###" if len(m.group(1)) <= 2 else "####") + ln[len(m.group(1)):]
-        out.append(ln)
-    return "\n".join(out).rstrip("\n") + "\n"
-
-
-def passport():
-    lines = old("README.md").split("\n")
-    return lines[2] + "\n" + lines[3]
-
-
 def glance(c, lang):
     if lang == "en":
         rows = [("Texts", f"{c['texts']}"),
@@ -800,42 +676,150 @@ def glance(c, lang):
     return "\n".join([head, "|---|---:|"] + [f"| {a} | {b} |" for a, b in rows])
 
 
+# Anchors of the earlier README pages (the base page and the showcase page that carried it in full). Every one is
+# kept on both new READMEs, as a heading of the same name or as an <a id> stub in "Earlier version of this page", so
+# old links into the page still land on it. verify_no_loss.py H15 checks the base page's anchors.
+OLD_ANCHORS = [
+    "arcanum12th-documents-hub", "arcanum12th-documents-hub-1", "хаб-документов-arcanum12th",
+    "хаб-документов-arcanum12th-1", "start-here", "at-a-glance", "two-layers-in-time", "what-the-texts-rest-on",
+    "the-hub-page-as-it-was", "с-чего-начать", "коротко-в-цифрах", "два-слоя-во-времени", "на-что-опираются-тексты",
+    "страница-хаба-в-прежнем-виде", "quick-navigation--быстрая-навигация", "overview--обзор", "english", "русский",
+    "documents-index--индекс-документов", "topic-entry-points--тематические-точки-входа",
+    "search-examples--примеры-поиска", "hub-snapshot--срез-хаба", "structure--структура", "security--безопасность",
+    "asrp-ecosystem--экосистема-asrp", "related-public-repositories--сопутствующие-публичные-репозитории",
+    "patent-portfolio--патентное-портфолио", "patent-applications-of-the-inventors--патентные-заявки-изобретателей",
+    "contact--контакты", "navigation-index--навигационный-индекс",
+]
+
+
+def gh_slugs(md):
+    """GitHub heading anchors of a Markdown page (duplicates get -1, -2, ...), plus explicit <a id> / name anchors."""
+    out, seen, code = [], {}, False
+    for ln in md.split("\n"):
+        if ln.startswith("```"):
+            code = not code
+        if code:
+            continue
+        m = re.match(r"^(#{1,6})\s+(.*?)\s*#*$", ln)
+        if not m:
+            continue
+        t = re.sub(r"<[^>]+>", "", m.group(2))
+        t = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", t).replace("`", "").replace("*", "")
+        s = re.sub(r"[^\w\- ]", "", t.lower()).replace(" ", "-")
+        n = seen.get(s, 0)
+        seen[s] = n + 1
+        out.append(s if n == 0 else f"{s}-{n}")
+    return out + re.findall(r'<a (?:id|name)="([^"]+)"', md)
+
+
+def meta():
+    import yaml
+    return yaml.safe_load((ROOT / "metadata.yaml").read_text(encoding="utf-8"))
+
+
+def passport(lang):
+    """The asrp.memory passport line, one language per page, from metadata.yaml (no mount path on a public page)."""
+    m = meta()
+    st, cls = m["status"]["badge"].lower(), m["data_classification"]
+    if lang == "en":
+        line = (f"> **Passport:** `{m['id']}` · status `{st}` · classification `{cls}` · machine-readable: "
+                f"[`metadata.yaml`](metadata.yaml)")
+    else:
+        line = (f"> **Паспорт:** `{m['id']}` · статус `{st}` · класс данных `{cls}` · машиночитаемые данные: "
+                f"[`metadata.yaml`](metadata.yaml)")
+    return "<!-- asrp.memory:passport -->\n" + line
+
+
+def hero_alt(c, lang):
+    if lang == "en":
+        return (f"Arcanum12th Documents Hub: {c['texts']} texts on {c['shelves']} shelves, {c['both']} in Russian and "
+                f"English, published {c['first_year']}–{c['last_year']}; one book spine per text")
+    return (f"Хаб документов Arcanum12th: {c['texts']} текстов на {c['shelves']} полках, {c['both']} на русском и "
+            f"английском, опубликованы в {c['first_year']}–{c['last_year']} гг.; один корешок — один текст")
+
+
+ICON_DIR = "guide/icons"
+
+
+def icon(name):
+    return f'<img src="{ICON_DIR}/{name}.svg" width="44" height="44" alt="">'
+
+
+def start_here(lang):
+    if lang == "en":
+        rows = [("shelves", "[Shelves](guide/SHELVES.md)", "Texts by subject, one page per shelf"),
+                ("series", "[Series](guide/SERIES.md)", "Texts that are parts of one sequence, in reading order"),
+                ("catalog", "[Texts by year](guide/CATALOG.md)", "Every text by the year it was first published"),
+                ("knowledge", "[Knowledge corner](guide/KNOWLEDGE.md)",
+                 "What the texts claim and what that rests on; then the [knowledge views](knowledge/views/README.md)"),
+                ("read", "[How to read](#how-to-read)", "What these texts are and are not, in five lines"),
+                ("languages", "[Русский](README.ru.md)",
+                 "This page in Russian; each text keeps the language it was published in")]
+        head = "|   | Section |"
+    else:
+        rows = [("shelves", "[Полки](guide/SHELVES.ru.md)", "Тексты по темам, страница на каждую полку"),
+                ("series", "[Серии](guide/SERIES.ru.md)", "Тексты, которые являются частями одной последовательности, "
+                                                         "в порядке чтения"),
+                ("catalog", "[Тексты по годам](guide/CATALOG.ru.md)", "Все тексты по году первой публикации"),
+                ("knowledge", "[Уголок знаний](guide/KNOWLEDGE.ru.md)",
+                 "Что утверждают тексты и на что это опирается; затем [виды уголка знаний](knowledge/views/README.ru.md)"),
+                ("read", "[Как читать](#how-to-read)", "Что это за тексты и чем они не являются, в пяти строках"),
+                ("languages", "[English](README.md)",
+                 "Эта страница на английском; каждый текст хранится на языке, на котором вышел")]
+        head = "|   | Раздел |"
+    return "\n".join([head, "|:-:|---|"] + [f"| {icon(i)} | **{t}**<br>{d} |" for i, t, d in rows])
+
+
 def build_readme(lang, h):
     c = h.counts()
+    m = meta()
     arch = ARCHIVE["README.md"]
     tag = F.TAG
+    hero = f"![{hero_alt(c, lang)}](guide/figures/hero-banner.{lang}.svg)"
+    ns = len(h.series_list)
     if lang == "en":
-        return f"""<!-- {L['en']['gen']} -->
+        top = f"""English | [Русский](README.ru.md)
+
 # Arcanum12th Documents Hub
 
-{passport()}
+<!-- {L['en']['gen']} -->
 
-English | [Русский](README.ru.md)
+{hero}
 
-The free public texts of the **Arcanum12th (12thArcanum) school**, kept as plain Markdown: lectures and course
-fragments, essays on Magic and the castes, the memoir series "How I found my way home", and the later engineering
-and research articles of ASRP authors. Every text has its own folder and is kept in the language or languages it
-was published in. Next to the texts, a **knowledge corner** records what each text says, quoted line by line, and
-what it rests on.
+<a id="how-to-read"></a>
+**What this is.** The free public texts of the **Arcanum12th (12thArcanum) school**, as the school published them:
+lectures and course fragments, essays on Magic and the castes, memoirs and how-to guides, plus later engineering
+articles by ASRP authors. They are the school's teachings and its authors' opinions, **not ASRP research**: no text
+here is a study, none is peer-reviewed, and **nothing here is medical advice**.
 
-{fig('shelf', 'en')}
+**How to read it.** Pick a shelf or a series below; each text is kept in the language it was published in (Russian
+is the main one). The [knowledge corner](guide/KNOWLEDGE.md) records, claim by claim, whether a text really says it
+and how strong the claim is (levels `E0` to `E4`; no core finding here is above `{c['max_core_level']}`).
+
+{passport('en')}
+
+{c['texts']} texts · {c['both']} in Russian and English · {c['shelves']} shelves · {ns} series · published {c['first_year']}–{c['last_year']} · EN/RU
 
 ## Start here
 
-| You want to | Open |
-|---|---|
-| read a text on a subject, in your language | [Shelves](guide/SHELVES.md): one page per subject, series in part order |
-| see every text and when it was published | [Texts by year](guide/CATALOG.md) |
-| know what the texts claim and what that rests on | [Knowledge corner in numbers](guide/KNOWLEDGE.md), then [knowledge views](knowledge/views/README.md) |
-| use the original catalog and topic pages | [Documents index](documents/README.md) and [topic index](topics/README.md), kept as they were |
-| see how the figures are made | [Figures](guide/FIGURES.md); the whole guide: [guide/](guide/README.md) |
-| change something in this repository | [CONTRIBUTING.md](CONTRIBUTING.md) and, for agents, [AGENTS.md](AGENTS.md) |
+{start_here('en')}
+
+**On this page:** [The shelf](#the-shelf) · [At a glance](#at-a-glance) · [Two layers in time](#two-layers-in-time) · [What the texts rest on](#what-the-texts-rest-on) · [About and contact](#about-and-contact) · [Earlier version of this page](#earlier-version-of-this-page)
+
+Also kept as they were: the [documents index](documents/README.md) and the [topic index](topics/README.md). How the
+pages and figures are made: [guide](guide/README.md), [figures](guide/FIGURES.md), [phone check](guide/PHONE_CHECK.md).
+To change something: [CONTRIBUTING.md](CONTRIBUTING.md); agents start at [AGENTS.md](AGENTS.md).
+
+## The shelf
+
+Every text drawn as a book spine on its subject shelf: how much there is on each subject, and in which language.
+
+{fig('shelf', 'en')}
 
 ## At a glance
 
-Russian is the main language of these texts: many have no English version. Every number here is counted from the
-files by [`tools/showcase/showcase_facts.py`](tools/showcase/showcase_facts.py); the page further down keeps the
-counts that were typed by hand when it was written.
+Every number here is counted from the files by
+[`tools/showcase/showcase_facts.py`](tools/showcase/showcase_facts.py).
 
 {glance(c, 'en')}
 
@@ -856,48 +840,72 @@ or an opinion stays `E0` however it is worded). Details: [guide/KNOWLEDGE.md](gu
 
 {fig('evidence', 'en')}
 
-## The hub page as it was
+## About and contact
 
-Below is the hub page as it stood before this layer (base tag `{tag}`), carried over in full; its headings sit one
-level lower, and the lines that were wrong are corrected: the patent wording (these are patent applications filed by
-the inventors as individuals), the contact block (the rights holder is Advanced Scientific Research Projects LLC,
-Florida), a private repository that was listed as public, and an empty investment line. Each correction and its
-reason is in [`tools/showcase/waivers.json`](tools/showcase/waivers.json); the original is archived byte for byte in
-[`{arch}`]({arch}). It is bilingual, as it was written. Its counts are the hand-typed ones of that time; the computed
-counts are above.
+- **Texts:** by their authors at the Arcanum12th school; the school's site: [arcanum12th.education](https://arcanum12th.education/).
+- **Repository kept by:** {m['contact']['organization_en']} ({m['contact']['jurisdiction_en']}; {m['contact']['registry']}; [ROR 03v7hjb52]({m['contact']['ror']})) · [asrp.tech]({m['contact']['website']}) · {m['contact']['email']}
+- **Patent applications** named in some texts were filed by the inventors as individuals, not by an ASRP company; none is granted. List and status: [`metadata.yaml`](metadata.yaml) (`patents`).
+- **Related:** the public [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), where ASRP's studies and their status are registered.
+- **Security and privacy:** [SECURITY.md](SECURITY.md). No student personal data is published.
+- **Licence:** not chosen yet. TODO (owner): add a licence file.
 
-{old_body()}"""
-    return f"""<!-- {L['ru']['gen']} -->
+## Earlier version of this page
+
+@@ANCHORS@@
+
+Until 2026-12-13 (base tag `{tag}`) this page was one bilingual README with quick navigation, an overview, a documents
+index, a hub snapshot, the folder structure, a security note, the ASRP ecosystem, a patent list, contact details and a
+navigation index. It is kept byte for byte in [`{arch}`]({arch}); old links to those sections land here. The archived
+copy is not edited, so it still has four lines that are wrong: it uses the word "portfolio" for the patent applications
+(they are applications filed by the inventors as individuals, none granted), names a Kazakh LLP as the organisation (the
+rights holder is Advanced Scientific Research Projects LLC, Florida; the LLP is only the address for patent
+correspondence), lists a private repository as public, and has an empty investment line. Its counts were typed by
+hand; the computed counts are above.
+"""
+        return _with_stubs(top)
+    return _with_stubs(f"""[English](README.md) | Русский
+
 # Хаб документов Arcanum12th
 
-{passport()}
+<!-- {L['ru']['gen']} -->
 
-[English](README.md) | Русский
+{hero}
 
-Бесплатные публичные тексты **школы Arcanum12th (12thArcanum)** в виде обычного Markdown: лекции и фрагменты
-курсов, эссе о Магии и кастах, серия воспоминаний «Как я нашёл дорогу домой», а также более поздние инженерные и
-исследовательские статьи авторов ASRP. У каждого текста своя папка; текст хранится на том языке или языках, на
-которых он был опубликован. Рядом с текстами **уголок знаний** записывает, что говорит каждый текст (с цитатами по
-строкам), и на что это опирается.
+<a id="how-to-read"></a>
+**Что это.** Бесплатные публичные тексты **школы Arcanum12th (12thArcanum)** в том виде, в каком их опубликовала
+школа: лекции и фрагменты курсов, эссе о Магии и кастах, воспоминания и практические руководства, а также более поздние
+инженерные статьи авторов ASRP. Это учения школы и мнения её авторов, **а не исследования ASRP**: ни один текст здесь
+не является исследованием, ни один не прошёл рецензирование, и **ничто здесь не является медицинским советом**.
 
-{fig('shelf', 'ru')}
+**Как читать.** Выберите полку или серию ниже; каждый текст хранится на том языке, на котором вышел (основной —
+русский). [Уголок знаний](guide/KNOWLEDGE.ru.md) по каждому утверждению записывает, действительно ли текст это говорит,
+и насколько сильно утверждение (уровни `E0`–`E4`; ни одна основная находка здесь не выше `{c['max_core_level']}`).
+
+{passport('ru')}
+
+{c['texts']} текстов · {c['both']} на русском и английском · {c['shelves']} полок · серий: {ns} · опубликованы в {c['first_year']}–{c['last_year']} гг. · EN/RU
 
 ## С чего начать
 
-| Вам нужно | Откройте |
-|---|---|
-| прочитать текст на нужную тему на своём языке | [Полки](guide/SHELVES.ru.md): страница на каждую тему, серии по порядку частей |
-| увидеть все тексты и когда они вышли | [Тексты по годам](guide/CATALOG.ru.md) |
-| понять, что утверждают тексты и на что это опирается | [Уголок знаний в цифрах](guide/KNOWLEDGE.ru.md), затем [виды уголка знаний](knowledge/views/README.ru.md) |
-| открыть исходный каталог и страницы тем | [Индекс документов](documents/README.md) и [индекс тем](topics/README.md), в прежнем виде |
-| узнать, как сделаны рисунки | [Рисунки](guide/FIGURES.ru.md); весь путеводитель: [guide/](guide/README.ru.md) |
-| что-то изменить в репозитории | [CONTRIBUTING.ru.md](CONTRIBUTING.ru.md), а агентам — [AGENTS.md](AGENTS.md) |
+{start_here('ru')}
+
+**На этой странице:** [Полка](#полка) · [Коротко в цифрах](#коротко-в-цифрах) · [Два слоя во времени](#два-слоя-во-времени) · [На что опираются тексты](#на-что-опираются-тексты) · [О хабе и контакты](#о-хабе-и-контакты) · [Прежняя версия страницы](#прежняя-версия-страницы)
+
+В прежнем виде сохранены [индекс документов](documents/README.md) и [индекс тем](topics/README.md). Как сделаны
+страницы и рисунки: [путеводитель](guide/README.ru.md), [рисунки](guide/FIGURES.ru.md),
+[проверка на телефоне](guide/PHONE_CHECK.ru.md). Чтобы что-то изменить: [CONTRIBUTING.ru.md](CONTRIBUTING.ru.md);
+агентам — [AGENTS.md](AGENTS.md).
+
+## Полка
+
+Каждый текст нарисован как корешок книги на своей тематической полке: сколько текстов на каждую тему и на каком языке.
+
+{fig('shelf', 'ru')}
 
 ## Коротко в цифрах
 
-Основной язык этих текстов — русский: у многих нет английской версии. Каждое число здесь посчитано по файлам
-скриптом [`tools/showcase/showcase_facts.py`](tools/showcase/showcase_facts.py); страница ниже сохраняет числа,
-набранные вручную, когда она писалась.
+Каждое число здесь посчитано по файлам скриптом
+[`tools/showcase/showcase_facts.py`](tools/showcase/showcase_facts.py).
 
 {glance(c, 'ru')}
 
@@ -917,17 +925,34 @@ counts are above.
 
 {fig('evidence', 'ru')}
 
-## Страница хаба в прежнем виде
+## О хабе и контакты
 
-Ниже — страница хаба в том виде, в каком она была до этого слоя (базовый тег `{tag}`), перенесённая целиком;
-заголовки стоят на уровень ниже, а неверные строки исправлены: формулировки о патентах (это патентные заявки, поданные
-изобретателями как физическими лицами), контактный блок (правообладатель — Advanced Scientific Research Projects LLC,
-Флорида), приватный репозиторий, указанный как публичный, и пустая строка об инвестициях. Каждое исправление и его
-причина — в [`tools/showcase/waivers.json`](tools/showcase/waivers.json); оригинал байт в байт лежит в архиве
-[`{arch}`]({arch}). Она двуязычная, как и была написана. Числа в ней набраны вручную в то время; посчитанные числа —
-выше.
+- **Тексты:** их авторы из школы Arcanum12th; сайт школы: [arcanum12th.education](https://arcanum12th.education/).
+- **Репозиторий ведёт:** {m['contact']['organization_ru']} ({m['contact']['jurisdiction_ru']}; {m['contact']['registry']}; [ROR 03v7hjb52]({m['contact']['ror']})) · [asrp.tech]({m['contact']['website']}) · {m['contact']['email']}
+- **Патентные заявки**, упомянутые в некоторых текстах, подали изобретатели как физические лица, а не компания ASRP; ни один патент не выдан. Список и статус: [`metadata.yaml`](metadata.yaml) (`patents`).
+- **Смежное:** публичный [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), где зарегистрированы исследования ASRP и их статус.
+- **Безопасность и приватность:** [SECURITY.ru.md](SECURITY.ru.md). Персональные данные учеников не публикуются.
+- **Лицензия:** пока не выбрана. TODO (владелец): добавить файл лицензии.
 
-{old_body()}"""
+## Прежняя версия страницы
+
+@@ANCHORS@@
+
+До 2026-12-13 (базовый тег `{tag}`) эта страница была одним двуязычным README с быстрой навигацией, обзором, индексом
+документов, срезом хаба, структурой папок, заметкой о безопасности, экосистемой ASRP, списком патентов, контактами и
+навигационным индексом. Она сохранена байт в байт в [`{arch}`]({arch}); старые ссылки на эти разделы ведут сюда.
+Архивная копия не правится, поэтому в ней остаются четыре неверные строки: патентные заявки названы «патентным
+портфолио» (это заявки, поданные изобретателями как физическими лицами, ни один патент не выдан), организацией названо
+казахстанское ТОО (правообладатель — Advanced Scientific Research Projects LLC, Флорида; ТОО — только адрес для
+переписки по патентным заявкам), приватный репозиторий указан как публичный, и есть пустая строка об инвестициях.
+Числа в ней набраны вручную; посчитанные числа — выше.
+""")
+
+
+def _with_stubs(page):
+    """Put an <a id> stub for every old anchor the page does not carry as a heading (one line, invisible on GitHub)."""
+    own = set(gh_slugs(page))
+    return page.replace("@@ANCHORS@@", "".join(f'<a id="{a}"></a>' for a in OLD_ANCHORS if a not in own))
 
 
 # ------------------------------------------------------------------ guide pages
@@ -949,7 +974,7 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 | [Texts by year](CATALOG.md) | every text by the year of first publication, with languages and pictures |
 | [Knowledge corner in numbers](KNOWLEDGE.md) | counts of the corner in `knowledge/` and the generated views |
 | [Figures](FIGURES.md) | the three figures, their phone twins, their data and how they are checked |
-| [Phone check](qa/PHONE_CHECK.md) | what to open on a real phone and what to look at; [phone-width audit](qa/mobile_audit.md) |
+| [Phone check](PHONE_CHECK.md) | what to open on a real phone and what to look at; [phone-width audit](qa/mobile_audit.md) |
 | Russian cards ([`texts/`](texts/)) | a Russian card for each text; the English card is `documents/<folder>/README.md` |
 
 ## How this layer is kept
@@ -977,7 +1002,7 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 | [Тексты по годам](CATALOG.ru.md) | все тексты по году первой публикации, с языками и изображениями |
 | [Уголок знаний в цифрах](KNOWLEDGE.ru.md) | числа уголка в `knowledge/` и сгенерированные виды |
 | [Рисунки](FIGURES.ru.md) | три рисунка, их варианты для телефона, их данные и как они проверяются |
-| [Проверка на телефоне](qa/PHONE_CHECK.ru.md) | что открыть на настоящем телефоне и на что смотреть; [отчёт о ширине телефона](qa/mobile_audit.md) |
+| [Проверка на телефоне](PHONE_CHECK.ru.md) | что открыть на настоящем телефоне и на что смотреть; [отчёт о ширине телефона](qa/mobile_audit.md) |
 | Русские карточки ([`texts/`](texts/)) | русская карточка каждого текста; английская — `documents/<папка>/README.md` |
 
 ## Как устроен этот слой
@@ -1019,7 +1044,7 @@ def build_catalog(lang, h):
                 ("Только на английском", c["en_only"]), ("Записи об изображениях", c["img_records"]),
                 ("Файлы изображений в хабе", c["img_local"]),
                 ("Изображения, утерянные в источнике (есть только запись)", c["img_missing"])]
-    out.append("| | |\n|---|---:|")
+    out.append("| What | Count |\n|---|---:|" if lang == "en" else "| Что | Сколько |\n|---|---:|")
     out += [f"| {a} | {num(b, lang)} |" for a, b in rows]
     years = sorted({d.year for d in h.docs if d.year})
     groups = [(y, [d for d in h.docs if d.year == y]) for y in years] + [(None, [d for d in h.docs if d.year is None])]
@@ -1030,9 +1055,7 @@ def build_catalog(lang, h):
         out.append(f"\n## {y if y else t['no_date']} · {len(ds)} {plural(len(ds), lang)}\n")
         for d in ds:
             sh = f"[{shelf_name(h, d.shelf, lang)}](shelves/{d.shelf}{s}.md)"
-            out.append(entry(card_link(d, lang, '../'), [(t["shelf"].lower(), sh), ("", lang_label(d, lang)),
-                                                         ("", genre_name(d.genre, lang)),
-                                                         (t["pictures_li"], f"{d.img_local} / {d.img_records}")]))
+            out.append(card(card_link(d, lang, '../'), [sh, lang_label(d, lang), genre_name(d.genre, lang)]))
     if lang == "en":
         out.append("\n## What is in a text's folder\n\n"
                    "- `README.md`: the card (English); the Russian card is in `guide/texts/<folder>.ru.md`.\n"
@@ -1105,8 +1128,8 @@ def build_shelf_page(tp, lang, h):
     s = sfx(lang)
     other = f"{tp['id']}.ru.md" if lang == "en" else f"{tp['id']}.md"
     ds = sorted((d for d in h.docs if d.shelf == tp["id"]), key=lambda d: d.sort_key())
-    out = [header(lang, [(t["hub"], f"../../README{s}.md"), (t["shelves"], f"../SHELVES{s}.md"),
-                         (tp["title_" + lang], None)], other)]
+    out = [header(lang, [(t["hub"], f"../../README{s}.md"), (t["guide"], f"../README{s}.md"),
+                         (t["shelves"], f"../SHELVES{s}.md"), (tp["title_" + lang], None)], other)]
     out.append(f"# {tp['title_' + lang]}\n\n{tp['scope_' + lang]}\n")
     n = len(ds)
     both, ru, en = (sum(len(d.langs) == 2 for d in ds), sum(d.langs == ["ru"] for d in ds),
@@ -1137,16 +1160,14 @@ def build_shelf_page(tp, lang, h):
                         "Порядок чтения, язык каждой части и ссылки: ") +
                        f"[{h.series_by_id[sid]['title_' + lang]}](../series/{sid}{s}.md).\n")
         for d in sd:
-            out.append(entry(f"{t['part'].capitalize()} {d.series[1] or '—'}: {card_link(d, lang, '../../')}",
-                             [(t["date"].lower(), d.date or "—"), ("", lang_label(d, lang)),
-                              (t["pictures_li"], f"{d.img_local} / {d.img_records}")]))
+            out.append(card(f"{t['part'].capitalize()} {d.series[1] or '—'}: {card_link(d, lang, '../../')}",
+                            [d.date or "—", lang_label(d, lang), pics(d, lang)]))
     if rest:
         title = t["other_texts"] if series else t["text"] + ("s" if lang == "en" else "ы")
         out.append(f"\n## {title} · {len(rest)}\n")
         for d in rest:
-            out.append(entry(card_link(d, lang, '../../'),
-                             [(t["date"].lower(), d.date or "—"), ("", lang_label(d, lang)),
-                              ("", genre_name(d.genre, lang)), (t["pictures_li"], f"{d.img_local} / {d.img_records}")]))
+            out.append(card(card_link(d, lang, '../../'),
+                            [d.date or "—", lang_label(d, lang), genre_name(d.genre, lang), pics(d, lang)]))
     if claims:
         st = lambda cl: cl["verification"]["record_status"]  # noqa: E731
         if lang == "en":
@@ -1268,14 +1289,19 @@ def build_figures(lang, h):
 
 The figures (three for the whole hub, one for the memoir series) are drawn by `tools/showcase/build_pages.py` with the showcase SVG helpers and palette
 (`tools/showcase/showcase_svg.py`, ported from the ASRP Agents Hierarchy), from the same data as the hub's earlier
-pictures. Each figure is checked with the hierarchy's SVG instrument (`audit_svg`: frame, overlap, minimum size at
+pictures. They use the dark theme of the public ASRP Research Hub (`tools/showcase/theme/asrp-dark.json`), so they read
+the same on GitHub's light and dark page themes. Each figure is checked with the hierarchy's SVG instrument (`audit_svg`: frame, overlap, minimum size at
 830 px, contrast, at least three colours); all must return PASS.
 
 Each figure also has a phone twin, drawn by the same script from the same data for a narrow screen: 480 units wide,
 one column, text never below 15 units (12 px when the picture is shown 390 px wide). Pages show it on screens up to
 600 px wide through `<picture>`, and fold a text description of the figure under it. The twins pass the same
-instrument at 390 px. What to look at on a real phone: [phone check](qa/PHONE_CHECK.md).
+instrument at 390 px. What to look at on a real phone: [phone check](PHONE_CHECK.md).
 
+- **Banner.** Files: `guide/figures/hero-banner.en.svg · guide/figures/hero-banner.ru.svg`; phone:
+  `guide/figures/phone/hero-banner-mobile.en.svg · guide/figures/phone/hero-banner-mobile.ru.svg`; drawn by
+  `tools/showcase/showcase_hero.py` (adapted from the hub's banner, MIT). Data: the same as the shelf, plus the short
+  shelf names in `guide/data/shelves.yaml`. Icons of the README's "Start here": `guide/icons/*.svg`.
 - **The shelf.** Files: `guide/figures/shelf.en.svg · guide/figures/shelf.ru.svg`; phone:
   `guide/figures/phone/shelf-mobile.en.svg · guide/figures/phone/shelf-mobile.ru.svg`. Data: words and languages of
   each text (`documents/*/content.*.md`), shelves (`guide/data/shelves.yaml`).
@@ -1297,6 +1323,8 @@ instrument at 390 px. What to look at on a real phone: [phone check](qa/PHONE_CH
 
 Рисунки (три для всего хаба и один для серии воспоминаний) рисует `tools/showcase/build_pages.py` витринными SVG-помощниками и палитрой
 (`tools/showcase/showcase_svg.py`, перенесены из ASRP Agents Hierarchy) по тем же данным, что и прежние рисунки хаба.
+Они в тёмной теме публичного ASRP Research Hub (`tools/showcase/theme/asrp-dark.json`), поэтому одинаково читаются в
+светлой и тёмной теме GitHub.
 Каждый рисунок проверяется SVG-инструментом иерархии (`audit_svg`: рамка, наложения, минимальный размер при 830 px,
 контраст, не меньше трёх цветов); все должны давать PASS.
 
@@ -1304,8 +1332,12 @@ instrument at 390 px. What to look at on a real phone: [phone check](qa/PHONE_CH
 480 единиц, одна колонка, текст не мельче 15 единиц (12 px, когда рисунок показан шириной 390 px). На экранах до
 600 px страницы показывают его через `<picture>`, а под рисунком в свёрнутом блоке дают его текстовое описание.
 Варианты для телефона проходят тот же инструмент при 390 px. Что посмотреть на настоящем телефоне:
-[проверка на телефоне](qa/PHONE_CHECK.ru.md).
+[проверка на телефоне](PHONE_CHECK.ru.md).
 
+- **Баннер.** Файлы: `guide/figures/hero-banner.en.svg · guide/figures/hero-banner.ru.svg`; для телефона:
+  `guide/figures/phone/hero-banner-mobile.en.svg · guide/figures/phone/hero-banner-mobile.ru.svg`; рисует
+  `tools/showcase/showcase_hero.py` (на основе баннера хаба, MIT). Данные: те же, что у полки, плюс короткие названия
+  полок в `guide/data/shelves.yaml`. Иконки раздела «С чего начать» в README: `guide/icons/*.svg`.
 - **Полка.** Файлы: `guide/figures/shelf.en.svg · guide/figures/shelf.ru.svg`; для телефона:
   `guide/figures/phone/shelf-mobile.en.svg · guide/figures/phone/shelf-mobile.ru.svg`. Данные: слова и языки каждого
   текста (`documents/*/content.*.md`), полки (`guide/data/shelves.yaml`).
@@ -1331,102 +1363,126 @@ def build_phone_check(lang, h):
     s = sfx(lang)
     t = L[lang]
     other = "PHONE_CHECK.ru.md" if lang == "en" else "PHONE_CHECK.md"
-    out = [header(lang, [(t["hub"], f"../../README{s}.md"), (t["guide"], f"../README{s}.md"),
+    out = [header(lang, [(t["hub"], f"../README{s}.md"), (t["guide"], f"README{s}.md"),
                          ("Phone check" if lang == "en" else "Проверка на телефоне", None)], other)]
     if lang == "en":
         out.append("""# Checking on a phone: what to open and what to look at
 
-The automated check (`tools/showcase/mobile_audit.py`) lays the pages out in a browser at 390 px width. It does not
-replace a real phone or the GitHub app. This page is a short list for a person with a phone in hand; it takes about
-ten minutes.
+The automated checks (`tools/showcase/mobile_audit.py` lays the pages out in a browser at 390 px; the tests look at
+the files) do not replace a real phone or the GitHub app. This page is a short list for a person with a phone in hand.
+It takes about 10 minutes.
 
 ## Where to look
 
-Check both ways, they show pages differently: the phone's browser on github.com, and the GitHub app. In each, the
-light and the dark theme.
+1. The phone's browser, github.com.
+2. The GitHub app.
+
+In each, the light and the dark theme.
 
 ## What to open
 
-1. The root [README](../../README.md): the three figures and the old hub page below them.
-2. [Shelves](../SHELVES.md) and one shelf page, for example [memoir and reflections](../shelves/memoir-and-reflections.md):
-   former wide tables, now lists.
-3. [Texts by year](../CATALOG.md): the longest list.
-4. [Figures](../FIGURES.md): all three figures in a row.
-5. A knowledge view with former tables: [research links](../../knowledge/views/research-links.md).
-6. Any of them in Russian, for comparison.
+1. [`README.md`](../README.md): the landing page with the banner.
+2. [Shelves](SHELVES.md) and one shelf page, for example [memoir and reflections](shelves/memoir-and-reflections.md).
+3. One series page: [How I found my way home](series/how-i-found-my-way-home.md).
+4. [Texts by year](CATALOG.md): the longest list.
+5. A knowledge view: [research links](../knowledge/views/research-links.md).
+6. The same pages in Russian (`*.ru.md`).
 
 ## What to look at
 
-- **Figures.** The portrait twin opens, not a shrunken desktop one. Small text reads without zooming. Nothing is cut
-  off at the edges.
-- **Tables and lists.** No table runs off the right edge of the screen; each former table row is one list entry.
-- **Folded blocks.** "Figure description" opens on a tap and the text inside reads as a normal paragraph.
-- **Links.** The breadcrumb at the top, the language switch and the links inside list entries lead where they should.
-- **Themes.** The figures have a light background; on the dark theme they show as light cards and stay legible.
+- **Banner.** The README opens with the language switch, the title and the banner; on a phone the banner is its
+  portrait variant (title, four numbers, then the bookshelf in two columns), not a shrunken desktop picture.
+- **Figures.** Every figure opens in its portrait variant: one column, text never smaller than about 12 px, nothing
+  cut off at the edges. The shelf figure on a phone is one bar per shelf, longest first.
+- **Figure description.** The folded "Figure description" line under each figure opens on a tap and reads as a
+  normal paragraph.
+- **Page width.** The page itself never scrolls sideways. Lists of texts are cards: the title on its own line, then
+  shelf, languages and kind on the next.
+- **Start here.** The icon table of the README has two columns (icon, section) and fits the screen.
+- **Links.** Every generated page opens with breadcrumbs and the language switch; they lead where they should.
+- **Themes.** The figures are dark cards with their own background; they read the same on the light and the dark theme.
 
 ## Known in advance
 
-- The old hub page at the bottom of the README is carried over by rule (only its wrong lines are corrected). Three of its tables and two of its
-  code blocks (the folder tree) are wider than a phone screen and scroll sideways; they are not changed.
-- The texts in `documents/`, the old catalog and topic pages (`documents/README.md`, `topics/`) and the knowledge
-  corner's own README are kept as they were and are not adapted for phones.
-- The smallest text on the phone twins is about 12 px at 390 px width; the automated threshold is 9 px.
+- The texts in `documents/`, the old catalog and topic pages (`documents/README.md`, `topics/`), the knowledge
+  corner's own README and the archived earlier README (`archive/`) are kept as they were and are not adapted for
+  phones; the archived page has wide tables and a folder tree that scroll sideways.
+- On a desktop screen the pages show the wide figures; the portrait variants appear only below 600 px.
 
-## How to report a problem
+## For maintainers
 
-A screenshot and three facts: the page, the way of viewing (browser or app), the theme. That is enough to reproduce
-it.
-
-Automated report: [mobile_audit.md](mobile_audit.md).
+- Pages and figures are generated: `python3 tools/showcase/build_pages.py` writes the pages, every figure
+  `guide/figures/NAME.<lang>.svg` and its portrait twin `guide/figures/phone/NAME-mobile.<lang>.svg`, the banner
+  (`tools/showcase/showcase_hero.py`) and the icons in `guide/icons/`. Never edit them by hand; `--check` reports
+  stale outputs.
+- `python3 tools/showcase/mobile_pictures.py --check` confirms every page offers the portrait twin through
+  `<picture>` and carries the folded description; `python3 tools/showcase/mobile_audit.py` writes the 390 px audit
+  [`qa/mobile_audit.md`](qa/mobile_audit.md).
 """)
     else:
         out.append("""# Проверка на телефоне: что открыть и на что смотреть
 
-Автоматическая проверка (`tools/showcase/mobile_audit.py`) раскладывает страницы в браузере на ширину 390 px. Она не
-заменяет настоящий телефон и приложение GitHub. Эта страница — короткий список для человека с телефоном в руке;
-это займёт около десяти минут.
+Автоматические проверки (`tools/showcase/mobile_audit.py` раскладывает страницы в браузере на ширину 390 px; тесты
+смотрят на файлы) не заменяют настоящий телефон и приложение GitHub. Эта страница — короткий список для человека с
+телефоном в руках. Займёт около 10 минут.
 
 ## Где смотреть
 
-Проверьте двумя способами, они показывают страницы по-разному: браузер телефона на github.com и приложение GitHub. В
-каждом — светлая и тёмная тема.
+1. Браузер телефона, github.com.
+2. Приложение GitHub.
+
+В каждом — светлая и тёмная тема.
 
 ## Что открыть
 
-1. Корневой [README](../../README.ru.md): три рисунка и прежняя страница хаба под ними.
-2. [Полки](../SHELVES.ru.md) и страницу одной полки, например [воспоминания и размышления](../shelves/memoir-and-reflections.ru.md):
-   бывшие широкие таблицы, теперь списки.
-3. [Тексты по годам](../CATALOG.ru.md): самый длинный список.
-4. [Рисунки](../FIGURES.ru.md): все три рисунка подряд.
-5. Вид уголка знаний с бывшими таблицами: [связи с исследованиями](../../knowledge/views/research-links.ru.md).
-6. Любую из них на английском, для сравнения.
+1. [`README.ru.md`](../README.ru.md): главная страница с баннером.
+2. [Полки](SHELVES.ru.md) и одну страницу полки, например [воспоминания и размышления](shelves/memoir-and-reflections.ru.md).
+3. Одну страницу серии: [Как я нашёл дорогу домой](series/how-i-found-my-way-home.ru.md).
+4. [Тексты по годам](CATALOG.ru.md): самый длинный список.
+5. Вид уголка знаний: [связи с исследованиями](../knowledge/views/research-links.ru.md).
+6. Те же страницы на английском (`*.md`).
 
 ## На что смотреть
 
-- **Рисунки.** Открывается вертикальный вариант, а не уменьшенный настольный. Мелкий текст читается без увеличения.
-  Ничего не обрезано по краям.
-- **Таблицы и списки.** Ни одна таблица не уходит за правый край экрана; каждая строка бывшей таблицы — один пункт
-  списка.
-- **Свёрнутые блоки.** «Описание рисунка» раскрывается по нажатию, текст внутри читается как обычный абзац.
-- **Ссылки.** Навигационная строка вверху, переключатель языка и ссылки внутри пунктов ведут куда нужно.
-- **Темы.** У рисунков светлый фон; в тёмной теме они видны как светлые карточки и остаются разборчивыми.
+- **Баннер.** README начинается с переключателя языка, заголовка и баннера; на телефоне баннер — его портретный
+  вариант (заголовок, четыре числа, затем книжная полка в две колонки), а не уменьшенная картинка для компьютера.
+- **Рисунки.** Каждый рисунок открывается в портретном варианте: одна колонка, текст не мельче примерно 12 px,
+  ничего не обрезано по краям. Рисунок полки на телефоне — одна полоса на полку, самые длинные сверху.
+- **Описание рисунка.** Свёрнутая строка «Описание рисунка» под каждым рисунком открывается касанием и читается как
+  обычный абзац.
+- **Ширина страницы.** Сама страница никогда не прокручивается вбок. Списки текстов — карточки: название на своей
+  строке, на следующей — полка, языки и вид текста.
+- **С чего начать.** Таблица с иконками в README имеет две колонки (иконка, раздел) и помещается на экран.
+- **Ссылки.** Каждая сгенерированная страница начинается с «хлебных крошек» и переключателя языка; они ведут куда нужно.
+- **Темы.** Рисунки — тёмные карточки со своим фоном; они одинаково читаются в светлой и тёмной теме.
 
 ## Известно заранее
 
-- Прежняя страница хаба внизу README перенесена по правилу (исправлены только неверные строки). Три её таблицы и два блока кода (дерево папок)
-  шире экрана телефона и прокручиваются вбок; они не меняются.
-- Тексты в `documents/`, прежние каталог и страницы тем (`documents/README.md`, `topics/`) и собственный README уголка
-  знаний сохранены как были и для телефона не адаптированы.
-- Самый мелкий текст на вариантах для телефона — около 12 px при ширине 390 px; порог автоматической проверки — 9 px.
+- Тексты в `documents/`, прежние каталог и страницы тем (`documents/README.md`, `topics/`), собственный README уголка
+  знаний и архивный прежний README (`archive/`) сохранены как были и не адаптированы для телефона; у архивной страницы
+  широкие таблицы и дерево папок прокручиваются вбок.
+- На экране компьютера страницы показывают широкие рисунки; портретные варианты появляются только при ширине до 600 px.
 
-## Как сообщить о проблеме
+## Для сопровождающих
 
-Снимок экрана и три факта: страница, способ просмотра (браузер или приложение), тема. Этого достаточно, чтобы
-повторить.
-
-Автоматический отчёт: [mobile_audit.md](mobile_audit.md).
+- Страницы и рисунки генерируются: `python3 tools/showcase/build_pages.py` пишет страницы, каждый рисунок
+  `guide/figures/NAME.<lang>.svg` и его портретный вариант `guide/figures/phone/NAME-mobile.<lang>.svg`, баннер
+  (`tools/showcase/showcase_hero.py`) и иконки в `guide/icons/`. Руками их не правят; `--check` сообщает об
+  устаревших файлах.
+- `python3 tools/showcase/mobile_pictures.py --check` подтверждает, что каждая страница предлагает портретный вариант
+  через `<picture>` и содержит свёрнутое описание; `python3 tools/showcase/mobile_audit.py` пишет отчёт о ширине 390 px
+  [`qa/mobile_audit.md`](qa/mobile_audit.md).
 """)
     return "\n".join(out)
+
+
+def phone_check_redirect(lang):
+    """The phone check moved to guide/PHONE_CHECK.md (as docs/PHONE_CHECK.md in the hub); the old path keeps a pointer."""
+    if lang == "en":
+        return (f"<!-- {L['en']['gen']} -->\n\n# Phone check: moved\n\nThis page moved to "
+                f"[`guide/PHONE_CHECK.md`](../PHONE_CHECK.md).\n")
+    return (f"<!-- {L['ru']['gen']} -->\n\n# Проверка на телефоне: перенесена\n\nСтраница перенесена в "
+            f"[`guide/PHONE_CHECK.ru.md`](../PHONE_CHECK.ru.md).\n")
 
 
 # ------------------------------------------------------------------ series (guide/data/series.yaml)
@@ -1508,7 +1564,8 @@ def svg_series_mobile(h, lang, sr):
             if v:
                 bw = max(W * v / mx, 3)
                 p.rect(L0, y, bw, 18, "navy" if lg == "ru" else "amber", "line", 2)
-                p.text(L0 + bw + 6 if bw < W - 70 else L0 + 4, y + 14, f"{v}", 15)
+                inside = bw >= W - 70   # a long bar carries its number inside, in dark text on the bright bar
+                p.text(L0 + 4 if inside else L0 + bw + 6, y + 14, f"{v}", 15, fill="bg" if inside else "ink")
             else:
                 p.rect(L0, y, 90, 18, "bg", "line", 2, dash="4 3")
             y += 24
@@ -1594,10 +1651,10 @@ def build_series_page(sr, lang, h):
     for i, (label, d) in enumerate(rows):
         card = (f"[Russian card](../texts/{d.slug}.ru.md)" if lang == "en"
                 else f"[английская карточка](../../documents/{d.slug}/README.md)")
-        out.append(entry(f"{t['part'].capitalize()} {label}: {card_link(d, lang, '../../')}",
-                         [(t["date"].lower(), d.date or "—"), ("", lang_label(d, lang)),
-                          ("words" if lang == "en" else "слов", num(d.words, lang)),
-                          ("", card)]))
+        out.append(globals()["card"](f"{t['part'].capitalize()} {label}: {card_link(d, lang, '../../')}",
+                                     [d.date or "—", lang_label(d, lang),
+                                      (f"{num(d.words, lang)} words" if lang == "en" else f"слов: {num(d.words, lang)}"),
+                                      card]))
     return "\n".join(out) + "\n"
 
 
@@ -1652,7 +1709,10 @@ def outputs():
         out[f"guide/SERIES{s}.md"] = build_series_index(lang, h)
         for sr in h.series_list:
             out[f"guide/series/{sr['id']}{s}.md"] = build_series_page(sr, lang, h)
-        out[f"guide/qa/PHONE_CHECK{s}.md"] = build_phone_check(lang, h)
+        out[f"guide/PHONE_CHECK{s}.md"] = build_phone_check(lang, h)
+        out[f"guide/qa/PHONE_CHECK{s}.md"] = phone_check_redirect(lang)
+        out[f"guide/figures/hero-banner.{lang}.svg"] = HERO.hero(h, lang, GEN)
+        out[f"{PHONE_DIR}/hero-banner-mobile.{lang}.svg"] = HERO.hero_mobile(h, lang, GEN)
         for tp in h.topics:
             out[f"guide/shelves/{tp['id']}{s}.md"] = build_shelf_page(tp, lang, h)
         for name, fn in FIGS:
@@ -1660,6 +1720,8 @@ def outputs():
         for name, fn in PHONE_FIGS:
             out[f"{PHONE_DIR}/{name}-mobile.{lang}.svg"] = fn(h, lang)
     out.update(series_figures(h))
+    for name, svg in HERO.icons().items():
+        out[f"{ICON_DIR}/{name}.svg"] = svg
     for d in h.docs:
         out[f"guide/texts/{d.slug}.ru.md"] = build_card_ru(d, h)
     for rel in [r for r in out if r.endswith(".md")]:

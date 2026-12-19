@@ -6,6 +6,8 @@
 
 Рисунки (три для всего хаба и один для серии воспоминаний) рисует `tools/showcase/build_pages.py` витринными SVG-помощниками и палитрой
 (`tools/showcase/showcase_svg.py`, перенесены из ASRP Agents Hierarchy) по тем же данным, что и прежние рисунки хаба.
+Они в тёмной теме публичного ASRP Research Hub (`tools/showcase/theme/asrp-dark.json`), поэтому одинаково читаются в
+светлой и тёмной теме GitHub.
 Каждый рисунок проверяется SVG-инструментом иерархии (`audit_svg`: рамка, наложения, минимальный размер при 830 px,
 контраст, не меньше трёх цветов); все должны давать PASS.
 
@@ -13,8 +15,12 @@
 480 единиц, одна колонка, текст не мельче 15 единиц (12 px, когда рисунок показан шириной 390 px). На экранах до
 600 px страницы показывают его через `<picture>`, а под рисунком в свёрнутом блоке дают его текстовое описание.
 Варианты для телефона проходят тот же инструмент при 390 px. Что посмотреть на настоящем телефоне:
-[проверка на телефоне](qa/PHONE_CHECK.ru.md).
+[проверка на телефоне](PHONE_CHECK.ru.md).
 
+- **Баннер.** Файлы: `guide/figures/hero-banner.en.svg · guide/figures/hero-banner.ru.svg`; для телефона:
+  `guide/figures/phone/hero-banner-mobile.en.svg · guide/figures/phone/hero-banner-mobile.ru.svg`; рисует
+  `tools/showcase/showcase_hero.py` (на основе баннера хаба, MIT). Данные: те же, что у полки, плюс короткие названия
+  полок в `guide/data/shelves.yaml`. Иконки раздела «С чего начать» в README: `guide/icons/*.svg`.
 - **Полка.** Файлы: `guide/figures/shelf.en.svg · guide/figures/shelf.ru.svg`; для телефона:
   `guide/figures/phone/shelf-mobile.en.svg · guide/figures/phone/shelf-mobile.ru.svg`. Данные: слова и языки каждого
   текста (`documents/*/content.*.md`), полки (`guide/data/shelves.yaml`).

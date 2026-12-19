@@ -23,14 +23,16 @@ Hard checks (exit 1 on any failure):
   H3 the only modified files are README.md and waived files; nothing deleted or renamed
   H4 every added path is README.ru.md, lies under archive/, guide/, tools/, tests/, or is a waived addition
   H5 archive/ README is byte-identical to the base blob
-  H6 every link / image target of the old README is present in README.md and in README.ru.md
+  H6 every link / image target of the old README is present in README.md and in README.ru.md, waived, or moved
   H7 every segment (sentence, table cell, list item, heading) of the old README is present in README.md and in
-     README.ru.md, or is waived with a reason in waivers.json
+     README.ru.md, waived with a reason in waivers.json, or moved: listed under "moved" in waivers.json (with a
+     reason), present in the byte-identical archive copy (H5), and the page links to that archive copy
   H8 computed numbers on the pages equal the files (tools/showcase/showcase_facts.py)
   H9 forbidden wording absent from new pages and from waivers.json
   H10 EN and RU READMEs have the same heading structure; no unbalanced bold markers
   H11 no .pyc added
   H13 every SVG/raster of the base is covered by a FIGURES row
+  H15 every anchor of the old README (GitHub heading slug) is on README.md and README.ru.md, as a heading or <a id>
   H14 (optional) every guide/figures/*.svg returns PASS on audit_svg (display width 830, minimum 9 px)
 """
 import argparse
@@ -153,12 +155,22 @@ def main():
 
     new = {n: git("cat-file", "blob", f"{ref}:{n}", raw=True).decode("utf-8") if n in t1 else "" for n in NEW}
     o = git("cat-file", "blob", f"{base}:{OLD}", raw=True).decode("utf-8")
-    lost_links, lost_segs, waived = [], [], 0
+    moved = {}
+    for w in waivers.get("moved", []):
+        if w["from"] == OLD and w.get("reason") and w["to"] in t1 and ARCHIVE.get(OLD) == w["to"] and ok5:
+            arch_text = git("cat-file", "blob", f"{ref}:{w['to']}", raw=True).decode("utf-8")
+            for n in w.get("pages", NEW):
+                if f"]({w['to']})" in new.get(n, ""):
+                    moved[n] = arch_text
+    lost_links, lost_segs, waived, nmoved = [], [], 0, 0
     for n in NEW:
         nn = norm(new[n])
+        arch_n = moved.get(n)
         lw = {w["text"] for w in waivers["links"] if w["file"] == n}
         for ln in sorted(links(o)):
             if ln not in links(new[n]) and ln not in lw:
+                if arch_n is not None and ln in links(arch_n):
+                    continue
                 lost_links.append((n, ln))
         sw = [w for w in waivers["segments"] if w["file"] == n]
         for s in segments(o):
@@ -167,11 +179,20 @@ def main():
             if any(s.startswith(w["text"]) or w["text"] in s for w in sw):
                 waived += 1
                 continue
+            if arch_n is not None and s in norm(arch_n):
+                nmoved += 1
+                continue
             lost_segs.append((n, s[:110]))
     nl, nseg = len(links(o)), len(segments(o))
     check("H6 every old link/image target present in README.md and README.ru.md", not lost_links,
           f"{nl} targets x 2 pages; missing: {lost_links[:5]}")
-    check("H7 every old segment present or waived", not lost_segs, f"{nseg} segments x 2 pages; {waived} waived; missing {len(lost_segs)}: {lost_segs[:6]}")
+    check("H7 every old segment present or waived", not lost_segs, f"{nseg} segments x 2 pages; {waived} waived; {nmoved} moved to {ARCHIVE[OLD]}; missing {len(lost_segs)}: {lost_segs[:6]}")
+
+    sys.path.insert(0, str(HERE))
+    from build_pages import gh_slugs  # noqa: E402
+    want_a = gh_slugs(o)
+    miss_a = [(n, a) for n in NEW for a in want_a if a not in set(gh_slugs(new[n]))]
+    check("H15 every old README anchor kept on both READMEs", not miss_a, f"{len(want_a)} anchors x 2 pages; missing {miss_a[:4]}")
 
     f = F.facts()
     common = [f"| {f['texts']} |", f"| {f['both']} / {f['ru_only']} / {f['en_only']} |", f"| {f['shelves']} |",
