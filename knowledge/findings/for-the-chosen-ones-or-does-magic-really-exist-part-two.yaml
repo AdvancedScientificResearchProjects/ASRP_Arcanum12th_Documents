@@ -393,10 +393,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
 - id: f-chosen2-tarot-is-precise-technology
-  claim_en: 'Core teaching: the Tarot system has a definite technology and is a very precise science; the accuracy of tarologists''
-    forecasts only looks incomprehensible or like a game of probabilities. No accuracy figure is given.'
-  claim_ru: 'Основное учение: у системы Таро есть определённая технология, и это очень точная наука; точность прогнозов Тарологов
-    лишь кажется непостижимой или игрой в вероятности. Показателей точности нет.'
+  claim_en: The school teaches that the Tarot system has a definite technology and is a very precise science; the accuracy of
+    tarologists' forecasts only looks incomprehensible or like a game of probabilities. No accuracy figure is given.
+  claim_ru: Школа учит, что у системы Таро есть определённая технология, и это очень точная наука; точность прогнозов Тарологов
+    лишь кажется непостижимой или игрой в вероятности. Показателей точности нет.
   type: teaching
   polarity: positive
   scope_en: Stated in the article's own voice; no data shown.
@@ -440,7 +440,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
@@ -1364,7 +1364,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211
@@ -1430,7 +1430,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0211

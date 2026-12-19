@@ -332,9 +332,9 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0304
 - id: f-adk-startup-one-llm-not-enough
-  claim_en: 'A serious agent cannot be built just by choosing a large language model: it needs scalable infrastructure, data
-    integration and a well-structured architecture.'
-  claim_ru: 'Серьёзного агента нельзя построить, просто выбрав большую языковую модель: нужны масштабируемая инфраструктура,
+  claim_en: 'The article teaches: a serious agent cannot be built just by choosing a large language model: it needs scalable
+    infrastructure, data integration and a well-structured architecture.'
+  claim_ru: 'Статья учит: серьёзного агента нельзя построить, просто выбрав большую языковую модель: нужны масштабируемая инфраструктура,
     интеграция данных и продуманная архитектура.'
   type: teaching
   polarity: positive
@@ -376,7 +376,7 @@ findings:
     spot_checked: 'no'
     notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21). | Source check 2026-12-11 (run-arcanum12th-documents-1101):
       startup-guide — partly, see f-chk-startup-guide-4.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0304
@@ -1077,7 +1077,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0304

@@ -783,9 +783,9 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-qnx-tracelogger-combination
-  claim_en: 'Teaching: combine IntelSEAPI with QNX tracelogger, which collects kernel events (threads, interrupts, task switches)
-    into a .kev trace file, so developers see the autopilot software and the OS together.'
-  claim_ru: 'Обучение: сочетать IntelSEAPI с QNX tracelogger, который собирает события ядра (потоки, прерывания, переключения
+  claim_en: 'The article teaches: combine IntelSEAPI with QNX tracelogger, which collects kernel events (threads, interrupts,
+    task switches) into a .kev trace file, so developers see the autopilot software and the OS together.'
+  claim_ru: 'Статья учит: сочетать IntelSEAPI с QNX tracelogger, который собирает события ядра (потоки, прерывания, переключения
     задач) в файл трассы .kev, чтобы видеть программу автопилота и ОС вместе.'
   type: teaching
   polarity: positive
@@ -843,14 +843,14 @@ findings:
       qnx-ide-docs — supported, see f-chk-qnx-ide-docs-3. | Source check 2026-12-11 (run-arcanum12th-documents-1101): qnx-ide-docs
       — not-in-text-read, see f-chk-qnx-ide-docs-4. | Source check 2026-12-11 (run-arcanum12th-documents-1101): qnx-ide-docs
       — not-in-text-read, see f-chk-qnx-ide-docs-5.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-qnx-chrome-trace-format
-  claim_en: 'Teaching: IntelSEAPI traces can be saved in Chrome Trace (JSON) format and opened in chrome://tracing, or analysed
-    offline in the viewer shipped with IntelSEAPI.'
-  claim_ru: 'Обучение: трассы IntelSEAPI можно сохранять в формате Chrome Trace (JSON) и открывать в chrome://tracing или
+  claim_en: 'The article teaches: IntelSEAPI traces can be saved in Chrome Trace (JSON) format and opened in chrome://tracing,
+    or analysed offline in the viewer shipped with IntelSEAPI.'
+  claim_ru: 'Статья учит: трассы IntelSEAPI можно сохранять в формате Chrome Trace (JSON) и открывать в chrome://tracing или
     анализировать офлайн во встроенном просмотрщике IntelSEAPI.'
   type: teaching
   polarity: positive
@@ -893,7 +893,7 @@ findings:
     notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21). | Source check 2026-12-11 (run-arcanum12th-documents-1101):
       intel-seapi-github — partly, see f-chk-intel-seapi-github-5. | Source check 2026-12-11 (run-arcanum12th-documents-1101):
       qnx-profiling-literature-implicit — not-checkable.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
@@ -991,9 +991,9 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-qnx-early-instrumentation
-  claim_en: 'Recommendation: enable IntelSEAPI instrumentation early in autopilot module development to find bottlenecks before
-    integration, and for CPU/GPU workloads synchronise the CPU profile with GPU telemetry from NVIDIA tools such as Nsight.'
-  claim_ru: 'Рекомендация: включать инструментирование IntelSEAPI на ранних этапах разработки модулей автопилота, чтобы найти
+  claim_en: 'The article teaches: enable IntelSEAPI instrumentation early in autopilot module development to find bottlenecks
+    before integration, and for CPU/GPU workloads synchronise the CPU profile with GPU telemetry from NVIDIA tools such as Nsight.'
+  claim_ru: 'Статья учит: включать инструментирование IntelSEAPI на ранних этапах разработки модулей автопилота, чтобы найти
     узкие места до интеграции, а для CPU/GPU-нагрузок синхронизировать профиль CPU с телеметрией GPU из инструментов NVIDIA,
     например Nsight.'
   type: teaching
@@ -1044,7 +1044,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): nvidia-nsight-named — partly, see f-chk-nvidia-nsight-named-1.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305

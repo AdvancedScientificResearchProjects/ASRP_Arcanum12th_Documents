@@ -97,10 +97,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
 - id: f-chosen1-divination-misnamed
-  claim_en: The word "divination" (гадание) is common but does not reflect the nature, processes and mechanisms of the activity;
-    the correct phrase for working with the unconscious is "working with Tarot".
-  claim_ru: Слово «гадание» общеупотребительно, но не отражает природы, процессов и механизмов этой деятельности; правильное
-    название работы с бессознательным — «работа с Таро».
+  claim_en: The school teaches that the word "divination" (гадание) is common but does not reflect the nature, processes and
+    mechanisms of the activity; the correct phrase for working with the unconscious is "working with Tarot".
+  claim_ru: Школа учит, что слово «гадание» общеупотребительно, но не отражает природы, процессов и механизмов этой деятельности;
+    правильное название работы с бессознательным — «работа с Таро».
   type: teaching
   polarity: positive
   scope_en: Stated in the article's own voice; no data, test or named case shown. No mechanism of Tarot work is described
@@ -139,7 +139,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
@@ -469,7 +469,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
@@ -805,10 +805,11 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
 - id: f-chosen1-voice-commands-are-spells
-  claim_en: Giving voice commands to assistants such as Siri or Alisa is offered as an analogue of "spells"; the mechanism
-    of creating spells and processes close to "rituals" is said to be described in the author's article on spells.
-  claim_ru: Голосовые команды помощникам Siri или Алиса предложены как аналог «заклинаний»; механизм создания заклинаний и
-    процессы, близкие к «ритуалам», по словам автора, описаны в его статье о заклинаниях.
+  claim_en: According to the school's teaching, giving voice commands to assistants such as Siri or Alisa is offered as an analogue
+    of "spells"; the mechanism of creating spells and processes close to "rituals" is said to be described in the author's article
+    on spells.
+  claim_ru: Согласно учению школы, голосовые команды помощникам Siri или Алиса предложены как аналог «заклинаний»; механизм
+    создания заклинаний и процессы, близкие к «ритуалам», по словам автора, описаны в его статье о заклинаниях.
   type: teaching
   polarity: positive
   scope_en: The mechanism itself is not given here; the article points to another one.
@@ -846,7 +847,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
@@ -941,10 +942,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
 - id: f-chosen1-ritual-bio-technology
-  claim_en: A "ritual" works the same way as such sensors but with a much higher-level technology that is based on biological
-    systems, not on silicon crystals.
-  claim_ru: «Ритуал» работает таким же образом, но технология в нём намного более высокого уровня и основана на биологических
-    системах, а не на кристаллах кремния.
+  claim_en: The school teaches that a "ritual" works the same way as such sensors but with a much higher-level technology that
+    is based on biological systems, not on silicon crystals.
+  claim_ru: Школа учит, что «Ритуал» работает таким же образом, но технология в нём намного более высокого уровня и основана
+    на биологических системах, а не на кристаллах кремния.
   type: teaching
   polarity: positive
   scope_en: Stated without a mechanism or test; the article points to Gaia articles for detail.
@@ -983,7 +984,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-gaia-articles — not-checkable.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
@@ -1781,10 +1782,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
 - id: f-chosen1-magic-depends-on-caste
-  claim_en: Ability to do "Magic" is pronounced in far from everyone, and the possibility of using it depends on a "Caste",
-    i.e. the level of access inside "Gaia".
-  claim_ru: Способности к «Магии» ярко выражены далеко не у каждого, и возможность её применения обусловлена «Кастой», то
-    есть уровнем доступа внутри «Геи».
+  claim_en: The school teaches that ability to do "Magic" is pronounced in far from everyone, and the possibility of using it
+    depends on a "Caste", i.e. the level of access inside "Gaia".
+  claim_ru: Школа учит, что способности к «Магии» ярко выражены далеко не у каждого, и возможность её применения обусловлена
+    «Кастой», то есть уровнем доступа внутри «Геи».
   type: teaching
   polarity: positive
   scope_en: Taught in the author's caste series; no data or test of caste is shown here.
@@ -1829,7 +1830,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): banchenko-caste-articles — partly, see f-chk-banchenko-caste-articles-2.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
@@ -2011,7 +2012,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502
@@ -2058,7 +2059,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0502

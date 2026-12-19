@@ -604,9 +604,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-adk-generation-params
-  claim_en: 'Technique: use streaming where appropriate, tune temperature and max_output_tokens, set temperature=0 on critical
-    steps for deterministic output, and keep results in the session via output_key to pass between agents without duplication.'
-  claim_ru: 'Приём: использовать streaming, настраивать temperature и max_output_tokens, ставить temperature=0 на критичных
+  claim_en: 'The article teaches: use streaming where appropriate, tune temperature and max_output_tokens, set temperature=0
+    on critical steps for deterministic output, and keep results in the session via output_key to pass between agents without
+    duplication.'
+  claim_ru: 'Статья учит: использовать streaming, настраивать temperature и max_output_tokens, ставить temperature=0 на критичных
     шагах для детерминированного вывода и хранить результаты в сессии через output_key, чтобы передавать между агентами без
     дублирования.'
   type: teaching
@@ -647,7 +648,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
@@ -1079,9 +1080,9 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-adk-lesson-delegate
-  claim_en: 'Lesson: do not pack all logic into one ''super-agent''; a team of specialised agents gives better accuracy and
-    scalability, so split the project into stages and wrap each function in its own agent.'
-  claim_ru: 'Урок: не упаковывать всю логику в одного «суперагента»; команда специализированных агентов даёт лучшую точность
+  claim_en: 'The article teaches: do not pack all logic into one ''super-agent''; a team of specialised agents gives better
+    accuracy and scalability, so split the project into stages and wrap each function in its own agent.'
+  claim_ru: 'Статья учит: не упаковывать всю логику в одного «суперагента»; команда специализированных агентов даёт лучшую точность
     и масштабируемость — делить проект на этапы и оборачивать функции в отдельных агентов.'
   type: teaching
   polarity: positive
@@ -1121,14 +1122,14 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-adk-lesson-tokens
-  claim_en: 'Lesson: design with tokens in mind: limit request and response size (max_output_tokens) and use session state
-    and memory services to avoid sending redundant context, which cuts cost and speeds up the system.'
-  claim_ru: 'Урок: проектировать с учётом токенов: ограничивать размер запросов и ответов (max_output_tokens) и использовать
+  claim_en: 'The article teaches: design with tokens in mind: limit request and response size (max_output_tokens) and use session
+    state and memory services to avoid sending redundant context, which cuts cost and speeds up the system.'
+  claim_ru: 'Статья учит: проектировать с учётом токенов: ограничивать размер запросов и ответов (max_output_tokens) и использовать
     состояние сессии и сервисы памяти, чтобы не слать лишний контекст — это снижает затраты и ускоряет систему.'
   type: teaching
   polarity: positive
@@ -1168,15 +1169,15 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-adk-lesson-adk-tools
-  claim_en: 'Lesson: beyond LlmAgent learn SequentialAgent and other workflow agents for reliability and predictability, and
-    turn agents into AgentTools so the main agent can call the right specialist.'
-  claim_ru: 'Урок: помимо LlmAgent освоить SequentialAgent и другие workflow-агенты для надёжности и предсказуемости и превращать
-    агентов в AgentTool, чтобы главный агент вызывал нужного специалиста.'
+  claim_en: 'The article teaches: beyond LlmAgent learn SequentialAgent and other workflow agents for reliability and predictability,
+    and turn agents into AgentTools so the main agent can call the right specialist.'
+  claim_ru: 'Статья учит: помимо LlmAgent освоить SequentialAgent и другие workflow-агенты для надёжности и предсказуемости
+    и превращать агентов в AgentTool, чтобы главный агент вызывал нужного специалиста.'
   type: teaching
   polarity: positive
   scope_en: Stated in the article's own voice.
@@ -1215,14 +1216,14 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-adk-lesson-parallel
-  claim_en: 'Lesson: run independent steps in parallel with ParallelAgent, for example searching for information and checking
-    answers simultaneously, saving time without compromising quality.'
-  claim_ru: 'Урок: независимые шаги запускать параллельно через ParallelAgent, например поиск информации и проверку ответов
+  claim_en: 'The article teaches: run independent steps in parallel with ParallelAgent, for example searching for information
+    and checking answers simultaneously, saving time without compromising quality.'
+  claim_ru: 'Статья учит: независимые шаги запускать параллельно через ParallelAgent, например поиск информации и проверку ответов
     одновременно, экономя время без потери качества.'
   type: teaching
   polarity: positive
@@ -1262,15 +1263,15 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-adk-lesson-session-state
-  claim_en: 'Lesson: keep essential data in ctx.session.state and define output_key explicitly to pass data between agents
-    without duplication.'
-  claim_ru: 'Урок: хранить важные данные в ctx.session.state и явно задавать output_key, чтобы передавать данные между агентами
-    без дублирования.'
+  claim_en: 'The article teaches: keep essential data in ctx.session.state and define output_key explicitly to pass data between
+    agents without duplication.'
+  claim_ru: 'Статья учит: хранить важные данные в ctx.session.state и явно задавать output_key, чтобы передавать данные между
+    агентами без дублирования.'
   type: teaching
   polarity: positive
   scope_en: Stated in the article's own voice.
@@ -1309,14 +1310,14 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-adk-lesson-feedback
-  claim_en: 'Lesson: add feedback and validation: a separate reviewer agent ensures quality before the final result and allows
-    iterative refinement (e.g. returning ''failure'' and requesting a retry).'
-  claim_ru: 'Урок: добавлять обратную связь и валидацию: отдельный агент-ревьюер проверяет качество до финального результата
+  claim_en: 'The article teaches: add feedback and validation: a separate reviewer agent ensures quality before the final result
+    and allows iterative refinement (e.g. returning ''failure'' and requesting a retry).'
+  claim_ru: 'Статья учит: добавлять обратную связь и валидацию: отдельный агент-ревьюер проверяет качество до финального результата
     и позволяет итеративно улучшать (например, вернуть «failure» и запросить доработку).'
   type: teaching
   polarity: positive
@@ -1356,14 +1357,14 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-adk-lesson-logging
-  claim_en: 'Lesson: implement callbacks and logging (AgentOps, Phoenix or custom) to understand agent interaction and resource
-    use for optimisation and stability.'
-  claim_ru: 'Урок: внедрять колбэки и логирование (AgentOps, Phoenix или собственные решения), чтобы понимать взаимодействие
+  claim_en: 'The article teaches: implement callbacks and logging (AgentOps, Phoenix or custom) to understand agent interaction
+    and resource use for optimisation and stability.'
+  claim_ru: 'Статья учит: внедрять колбэки и логирование (AgentOps, Phoenix или собственные решения), чтобы понимать взаимодействие
     агентов и расход ресурсов — для оптимизации и стабильности.'
   type: teaching
   polarity: positive
@@ -1404,15 +1405,15 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21).'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-adk-lesson-experiment
-  claim_en: 'Lesson: working with AI is continuous experiment; models can surprise, so patience and adaptability are needed,
-    and even failed attempts teach something.'
-  claim_ru: 'Урок: работа с ИИ — непрерывный эксперимент; модели могут удивлять, поэтому нужны терпение и гибкость, а даже
-    неудачные попытки чему-то учат.'
+  claim_en: 'The article teaches: working with AI is continuous experiment; models can surprise, so patience and adaptability
+    are needed, and even failed attempts teach something.'
+  claim_ru: 'Статья учит: работа с ИИ — непрерывный эксперимент; модели могут удивлять, поэтому нужны терпение и гибкость, а
+    даже неудачные попытки чему-то учат.'
   type: teaching
   polarity: positive
   scope_en: Stated in the article's own voice.
@@ -1451,14 +1452,14 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-adk-lesson-collaboration
-  claim_en: 'Lesson: treat LLMs as colleagues (clear tasks, verified results, combined ideas); development culture shifts
-    from purely human-driven to a hybrid ''human + AI'' approach.'
-  claim_ru: 'Урок: относиться к LLM как к коллегам (ясные задачи, проверка результатов, объединение идей); культура разработки
+  claim_en: 'The article teaches: treat LLMs as colleagues (clear tasks, verified results, combined ideas); development culture
+    shifts from purely human-driven to a hybrid ''human + AI'' approach.'
+  claim_ru: 'Статья учит: относиться к LLM как к коллегам (ясные задачи, проверка результатов, объединение идей); культура разработки
     смещается от чисто человеческой к гибридной «человек + ИИ».'
   type: teaching
   polarity: positive
@@ -1498,14 +1499,14 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-adk-lesson-learning
-  claim_en: 'Lesson: invest in knowledge and knowledge-sharing; the exam as a project teaches developers as well as students,
-    and continuous learning and the ability to teach others keep one in step with technology.'
-  claim_ru: 'Урок: инвестировать в знания и обмен знаниями; экзамен как проект учит не только студентов, но и разработчиков,
+  claim_en: 'The article teaches: invest in knowledge and knowledge-sharing; the exam as a project teaches developers as well
+    as students, and continuous learning and the ability to teach others keep one in step with technology.'
+  claim_ru: 'Статья учит: инвестировать в знания и обмен знаниями; экзамен как проект учит не только студентов, но и разработчиков,
     а непрерывное обучение и умение учить других помогают держаться в ногу с технологиями.'
   type: teaching
   polarity: positive
@@ -1545,7 +1546,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305

@@ -50,10 +50,10 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306
 - id: f-totem-civilizations-contrast
-  claim_en: Unlike the 'Technogenic civilization' that humanity is building, the 'Magical civilization' and its predecessor
-    the 'Biogenic civilization' operate with completely different tools and abstract concepts.
-  claim_ru: В отличие от «техногенной цивилизации», которую строит человечество, «магическая цивилизация» и её предшественница
-    «биогенная цивилизация» оперируют совершенно иными инструментами и абстрактными понятиями.
+  claim_en: The school teaches that unlike the 'Technogenic civilization' that humanity is building, the 'Magical civilization'
+    and its predecessor the 'Biogenic civilization' operate with completely different tools and abstract concepts.
+  claim_ru: Школа учит, что в отличие от «техногенной цивилизации», которую строит человечество, «магическая цивилизация» и
+    её предшественница «биогенная цивилизация» оперируют совершенно иными инструментами и абстрактными понятиями.
   type: teaching
   polarity: positive
   scope_en: Statement of the article; no data, protocol or reference shown.
@@ -81,17 +81,17 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magic-tradition-totem — not-checkable.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306
   falsifiable_by_en: null
   falsifiable_by_ru: null
 - id: f-totem-informational-mental-reality
-  claim_en: 'Teaching: everything that exists has an informational nature, and the only ''real world'' is the mental plane;
-    everything we see, feel and experience unfolds in someone''s or something''s supraconsciousness.'
-  claim_ru: 'Учение: всё существующее имеет информационную природу, единственный «реальный мир» — ментальный план; всё, что
-    мы видим, чувствуем и переживаем, разворачивается в чьём-то или чего-то сверхсознании.'
+  claim_en: The school teaches that everything that exists has an informational nature, and the only 'real world' is the mental
+    plane; everything we see, feel and experience unfolds in someone's or something's supraconsciousness.
+  claim_ru: Школа учит, что всё существующее имеет информационную природу, единственный «реальный мир» — ментальный план; всё,
+    что мы видим, чувствуем и переживаем, разворачивается в чьём-то или чего-то сверхсознании.
   type: teaching
   polarity: positive
   scope_en: Statement of the article; no data, protocol or reference shown.
@@ -137,15 +137,15 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magic-tradition-totem — not-checkable.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306
 - id: f-totem-macro-consciousness-control
-  claim_en: 'Teaching: magical civilizations, of which there are many in the universe, can control the trajectories of meteorites
-    and other bodies by involving the corresponding ''Geniuses'' (macro consciousness) of planets or star systems.'
-  claim_ru: 'Учение: магические цивилизации, которых во Вселенной много, умеют управлять траекториями метеоритов и других
-    тел, привлекая соответствующих «Гениев» (макросознание) планет или звёздных систем.'
+  claim_en: The school teaches that magical civilizations, of which there are many in the universe, can control the trajectories
+    of meteorites and other bodies by involving the corresponding 'Geniuses' (macro consciousness) of planets or star systems.
+  claim_ru: Школа учит, что магические цивилизации, которых во Вселенной много, умеют управлять траекториями метеоритов и других
+    тел, привлекая соответствующих «Гениев» (макросознание) планет или звёздных систем.
   type: teaching
   polarity: positive
   scope_en: Statement of the article; no data, protocol or reference shown.
@@ -173,17 +173,17 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306
   falsifiable_by_en: null
   falsifiable_by_ru: null
 - id: f-totem-solar-system-managing
-  claim_en: 'Teaching: the Solar System skilfully manages the positions of its bodies and adjusts the trajectories of incoming
-    comets and meteorites while safeguarding life.'
-  claim_ru: 'Учение: Солнечная система умело управляет положением своих тел и корректирует траектории приходящих комет и метеоритов,
-    оберегая жизнь.'
+  claim_en: The school teaches that the Solar System skilfully manages the positions of its bodies and adjusts the trajectories
+    of incoming comets and meteorites while safeguarding life.
+  claim_ru: Школа учит, что Солнечная система умело управляет положением своих тел и корректирует траектории приходящих комет
+    и метеоритов, оберегая жизнь.
   type: teaching
   polarity: positive
   scope_en: Statement of the article; no data, protocol or reference shown.
@@ -210,7 +210,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306
@@ -505,12 +505,12 @@ findings:
   falsifiable_by_en: null
   falsifiable_by_ru: null
 - id: f-totem-egregores-ancient-discovery
-  claim_en: 'Teaching: ancient civilizations discovered that the planet is inhabited not so much by biological beings as by
-    ''Egregores'' (called ''Swingers'' by Vadim Zeland), formed by large accumulations of beings with consciousness through
-    biological communication systems.'
-  claim_ru: 'Учение: древние цивилизации открыли, что планета населена не столько биологическими существами, сколько «эгрегорами»
-    (Вадим Зеланд называет их «качелями»), которые образуются большими скоплениями существ с сознанием через биологические
-    системы связи.'
+  claim_en: The school teaches that ancient civilizations discovered that the planet is inhabited not so much by biological
+    beings as by 'Egregores' (called 'Swingers' by Vadim Zeland), formed by large accumulations of beings with consciousness
+    through biological communication systems.
+  claim_ru: Школа учит, что древние цивилизации открыли, что планета населена не столько биологическими существами, сколько
+    «эгрегорами» (Вадим Зеланд называет их «качелями»), которые образуются большими скоплениями существ с сознанием через биологические
+    системы связи.
   type: teaching
   polarity: positive
   scope_en: Statement of the article; no data, protocol or reference shown.
@@ -546,17 +546,17 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magic-tradition-totem — not-checkable.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306
   falsifiable_by_en: null
   falsifiable_by_ru: null
 - id: f-totem-totem-animals-no-individual-consciousness
-  claim_en: 'Teaching: animals do not have individual consciousness like a human but are united in a super-consciousness called
-    a ''Totem'' (''Magami'').'
-  claim_ru: 'Учение: у животных нет индивидуального сознания, как у человека, они объединены в сверхсознание, называемое «тотем»
-    («Магами»).'
+  claim_en: The school teaches that animals do not have individual consciousness like a human but are united in a super-consciousness
+    called a 'Totem' ('Magami').
+  claim_ru: Школа учит, что у животных нет индивидуального сознания, как у человека, они объединены в сверхсознание, называемое
+    «тотем» («Магами»).
   type: teaching
   polarity: positive
   scope_en: Statement of the article; no data, protocol or reference shown.
@@ -596,15 +596,16 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306
 - id: f-totem-totem-controls-species
-  claim_en: 'Teaching: a Totem controls all animals of the same species at once; the author supports this with his own observation
-    of small birds flying in unbelievably synchronised flocks that react instantly to threats as if they were one organism.'
-  claim_ru: 'Учение: тотем управляет сразу всеми животными одного вида; в подтверждение автор приводит собственное наблюдение
-    за стаями мелких птиц, летящих невероятно синхронно и мгновенно реагирующих на угрозу, как один организм.'
+  claim_en: The school teaches that a Totem controls all animals of the same species at once; the author supports this with
+    his own observation of small birds flying in unbelievably synchronised flocks that react instantly to threats as if they
+    were one organism.
+  claim_ru: Школа учит, что тотем управляет сразу всеми животными одного вида; в подтверждение автор приводит собственное наблюдение
+    за стаями мелких птиц, летящих невероятно синхронно и мгновенно реагирующих на угрозу, как один организм.
   type: teaching
   polarity: positive
   scope_en: Statement of the article; no data, protocol or reference shown.
@@ -654,15 +655,15 @@ findings:
     notes: '[assemble] evidence_level E1 → E0: type teaching makes no empirical claim (K21). | Source check 2026-12-11 (run-arcanum12th-documents-1101):
       author-observations — not-checkable. | Source check 2026-12-11 (run-arcanum12th-documents-1101): magic-tradition-totem
       — not-checkable.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306
 - id: f-totem-totem-complexity-evolution
-  claim_en: 'Teaching: the more complex the animal, the more complex its Totem''s consciousness; a Totem can also evolve,
-    which the author illustrates with ''fish with legs''.'
-  claim_ru: 'Учение: чем сложнее животное, тем сложнее сознание его тотема; тотем тоже способен эволюционировать, что автор
-    иллюстрирует «рыбами с ногами».'
+  claim_en: The school teaches that the more complex the animal, the more complex its Totem's consciousness; a Totem can also
+    evolve, which the author illustrates with 'fish with legs'.
+  claim_ru: Школа учит, что чем сложнее животное, тем сложнее сознание его тотема; тотем тоже способен эволюционировать, что
+    автор иллюстрирует «рыбами с ногами».
   type: teaching
   polarity: positive
   scope_en: Statement of the article; no data, protocol or reference shown.
@@ -693,18 +694,18 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306
   falsifiable_by_en: null
   falsifiable_by_ru: null
 - id: f-totem-human-egregore-mobility
-  claim_en: 'Teaching: unlike an animal, a human can leave any Egregore and join another much faster, even several at once;
-    the author''s example is a person from Russia who gains US citizenship by work visa, military service and an oath.'
-  claim_ru: 'Учение: в отличие от животного, человек может покинуть любой эгрегор и перейти в другой гораздо быстрее, даже
-    состоять в нескольких одновременно; пример автора — человек из России, получающий гражданство США через рабочую визу,
-    службу в армии и присягу.'
+  claim_en: The school teaches that unlike an animal, a human can leave any Egregore and join another much faster, even several
+    at once; the author's example is a person from Russia who gains US citizenship by work visa, military service and an oath.
+  claim_ru: Школа учит, что в отличие от животного, человек может покинуть любой эгрегор и перейти в другой гораздо быстрее,
+    даже состоять в нескольких одновременно; пример автора — человек из России, получающий гражданство США через рабочую визу,
+    службу в армии и присягу.
   type: teaching
   polarity: positive
   scope_en: Statement of the article; no data, protocol or reference shown.
@@ -736,17 +737,17 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306
   falsifiable_by_en: null
   falsifiable_by_ru: null
 - id: f-totem-animal-cannot-change-totem
-  claim_en: 'Teaching: an animal cannot change its Totem (a cat cannot choose to become a dog); it can only form a close bond
-    with another species, for example by being nursed by a dog.'
-  claim_ru: 'Учение: животное не может сменить свой тотем (кошка не может решить стать собакой); оно может лишь сблизиться
-    с другим видом, например будучи вскормленной собакой.'
+  claim_en: The school teaches that an animal cannot change its Totem (a cat cannot choose to become a dog); it can only form
+    a close bond with another species, for example by being nursed by a dog.
+  claim_ru: Школа учит, что животное не может сменить свой тотем (кошка не может решить стать собакой); оно может лишь сблизиться
+    с другим видом, например будучи вскормленной собакой.
   type: teaching
   polarity: positive
   scope_en: Statement of the article; no data, protocol or reference shown.
@@ -773,18 +774,19 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306
   falsifiable_by_en: null
   falsifiable_by_ru: null
 - id: f-totem-monad-formation
-  claim_en: 'Teaching: an animal can evolve to an individual consciousness called a ''Monad''; animals that watch humans closely
-    and interact continuously, such as cats, go through this fastest, and are then embodied in the ''First Caste'' of humans.'
-  claim_ru: 'Учение: животное может эволюционировать до индивидуального сознания — «монады»; быстрее всего это проходят животные,
-    пристально наблюдающие людей и постоянно с ними взаимодействующие, например кошки, и затем воплощаются в «Первую касту»
-    людей.'
+  claim_en: The school teaches that an animal can evolve to an individual consciousness called a 'Monad'; animals that watch
+    humans closely and interact continuously, such as cats, go through this fastest, and are then embodied in the 'First Caste'
+    of humans.
+  claim_ru: Школа учит, что животное может эволюционировать до индивидуального сознания — «монады»; быстрее всего это проходят
+    животные, пристально наблюдающие людей и постоянно с ними взаимодействующие, например кошки, и затем воплощаются в «Первую
+    касту» людей.
   type: teaching
   polarity: positive
   scope_en: Statement of the article; no data, protocol or reference shown.
@@ -827,7 +829,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306
@@ -1008,12 +1010,12 @@ findings:
   falsifiable_by_en: null
   falsifiable_by_ru: null
 - id: f-totem-devices-fewer-mages
-  claim_en: 'Teaching: magical civilizations built artificial devices, biological and non-biological, to connect directly
-    to the planet''s Genius and control Totems and Egregores with fewer than ten Mages or a single Mage; the article compares
-    the film device ''Cerebro'' as a depiction.'
-  claim_ru: 'Учение: магические цивилизации создали искусственные устройства, биологические и небиологические, чтобы напрямую
-    подключаться к Гению планеты и управлять тотемами и эгрегорами при числе магов меньше десяти или одном; статья приводит
-    как иллюстрацию устройство «Церебро» из фильма.'
+  claim_en: The school teaches that magical civilizations built artificial devices, biological and non-biological, to connect
+    directly to the planet's Genius and control Totems and Egregores with fewer than ten Mages or a single Mage; the article
+    compares the film device 'Cerebro' as a depiction.
+  claim_ru: Школа учит, что магические цивилизации создали искусственные устройства, биологические и небиологические, чтобы
+    напрямую подключаться к Гению планеты и управлять тотемами и эгрегорами при числе магов меньше десяти или одном; статья
+    приводит как иллюстрацию устройство «Церебро» из фильма.
   type: teaching
   polarity: positive
   scope_en: Statement of the article; no data, protocol or reference shown.
@@ -1046,7 +1048,7 @@ findings:
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): films-illustrations — not-checkable. | Source check
       2026-12-11 (run-arcanum12th-documents-1101): magic-tradition-totem — not-checkable.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306
@@ -1063,12 +1065,12 @@ findings:
   assumptions_ru:
   - Рамкой принята традиция, которую статья называет «Магия»; внешний текст или исследование для неё не приводятся.
 - id: f-totem-idols-as-terminals
-  claim_en: 'Teaching: non-biological devices included idols or animal figurines of a specific material, with which the Totem
-    was associated through rituals; the idol served as an access terminal through which Mages could control animal groups,
-    whole populations and individual animals, whence stylised stone and wooden bird monuments.'
-  claim_ru: 'Учение: небиологические устройства включали идолов или фигурки животных из определённого материала, с которыми
+  claim_en: The school teaches that non-biological devices included idols or animal figurines of a specific material, with which
+    the Totem was associated through rituals; the idol served as an access terminal through which Mages could control animal
+    groups, whole populations and individual animals, whence stylised stone and wooden bird monuments.
+  claim_ru: Школа учит, что небиологические устройства включали идолов или фигурки животных из определённого материала, с которыми
     ритуалами связывали тотем; идол служил терминалом доступа, через который маги управляли группами животных, целыми популяциями
-    и отдельными животными, откуда произошли стилизованные каменные и деревянные памятники птицам.'
+    и отдельными животными, откуда произошли стилизованные каменные и деревянные памятники птицам.
   type: teaching
   polarity: positive
   scope_en: Statement of the article; no data, protocol or reference shown.
@@ -1115,7 +1117,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306
@@ -1291,12 +1293,12 @@ findings:
   falsifiable_by_en: null
   falsifiable_by_ru: null
 - id: f-totem-animal-mental-body-anahata
-  claim_en: 'Teaching: in ''Magic'' the human physical body belongs to the animal kingdom and has its own consciousness operating
-    at the frequency of the Anahata Chakra, the ''Animal Mental'', which is the consciousness of the ''Magical Animal Power''
-    and is connected to a specific Totem, sometimes more than one.'
-  claim_ru: 'Учение: в «Магии» физическое тело человека относится к животному царству и имеет собственное сознание, работающее
+  claim_en: The school teaches that in 'Magic' the human physical body belongs to the animal kingdom and has its own consciousness
+    operating at the frequency of the Anahata Chakra, the 'Animal Mental', which is the consciousness of the 'Magical Animal
+    Power' and is connected to a specific Totem, sometimes more than one.
+  claim_ru: Школа учит, что в «Магии» физическое тело человека относится к животному царству и имеет собственное сознание, работающее
     на частоте чакры Анахата, — «животный ментал»; это сознание «магической животной силы», связанное с определённым тотемом,
-    иногда не одним.'
+    иногда не одним.
   type: teaching
   polarity: positive
   scope_en: Statement of the article; no data, protocol or reference shown.
@@ -1344,16 +1346,17 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magic-tradition-totem — not-checkable.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306
 - id: f-totem-thought-forms-eagle-eyes
-  claim_en: 'Teaching: ancient Mages created thought forms that allow connecting to the eyes of animals such as an eagle,
-    which is why technological civilizations ''endlessly lose'' to magical ones; the author refers to a course fragment on
-    ''Artifacts'' for forms, spells and thought forms.'
-  claim_ru: 'Учение: древние маги создали мыслеформы, позволяющие подключаться к глазам животных, например орла, поэтому технологические
-    цивилизации «бесконечно проигрывают» магическим; для форм, заклинаний и мыслеформ автор отсылает к фрагменту курса «Артефакты».'
+  claim_en: The school teaches that ancient Mages created thought forms that allow connecting to the eyes of animals such as
+    an eagle, which is why technological civilizations 'endlessly lose' to magical ones; the author refers to a course fragment
+    on 'Artifacts' for forms, spells and thought forms.
+  claim_ru: Школа учит, что древние маги создали мыслеформы, позволяющие подключаться к глазам животных, например орла, поэтому
+    технологические цивилизации «бесконечно проигрывают» магическим; для форм, заклинаний и мыслеформ автор отсылает к фрагменту
+    курса «Артефакты».
   type: teaching
   polarity: positive
   scope_en: Statement of the article; no data, protocol or reference shown.
@@ -1389,7 +1392,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): magic-tradition-totem — not-checkable.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306
@@ -1516,10 +1519,10 @@ findings:
   falsifiable_by_en: null
   falsifiable_by_ru: null
 - id: f-totem-totem-looks-through-eyes
-  claim_en: 'Closing teaching: when an animal or bird looks at you, its Totem looks through its eyes, and sometimes an ''Ancient
-    Mage'' looks at you through the Totem; the author urges appreciation of biological diversity.'
-  claim_ru: 'Заключительное учение: когда на вас смотрит животное или птица, через его глаза смотрит тотем, а иногда через
-    тотем на вас может смотреть «древний маг»; автор призывает ценить биологическое разнообразие.'
+  claim_en: The school teaches that when an animal or bird looks at you, its Totem looks through its eyes, and sometimes an
+    'Ancient Mage' looks at you through the Totem; the author urges appreciation of biological diversity.
+  claim_ru: Школа учит, что когда на вас смотрит животное или птица, через его глаза смотрит тотем, а иногда через тотем на
+    вас может смотреть «древний маг»; автор призывает ценить биологическое разнообразие.
   type: teaching
   polarity: positive
   scope_en: Statement of the article; no data, protocol or reference shown.
@@ -1558,7 +1561,7 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0306

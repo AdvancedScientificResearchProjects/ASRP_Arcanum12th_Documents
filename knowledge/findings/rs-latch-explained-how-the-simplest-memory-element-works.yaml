@@ -340,8 +340,8 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-rslatch-nand-implementation
-  claim_en: 'Implementation on NAND gates uses active-low inputs: a logic 0 on S or R changes the state.'
-  claim_ru: 'Реализация на элементах NAND использует активный ноль: логический 0 на входе S или R меняет состояние.'
+  claim_en: 'The article teaches: implementation on NAND gates uses active-low inputs: a logic 0 on S or R changes the state.'
+  claim_ru: 'Статья учит: реализация на элементах NAND использует активный ноль: логический 0 на входе S или R меняет состояние.'
   type: teaching
   polarity: positive
   scope_en: Teaching stated in the article's own voice; no source cited; text exists only in Russian.
@@ -381,13 +381,13 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): rs-latch-textbook-implicit — not-checkable.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
 - id: f-rslatch-nor-implementation
-  claim_en: 'Implementation on NOR gates uses active-high inputs: a logic 1 on S or R changes the state.'
-  claim_ru: 'Реализация на элементах NOR использует активную единицу: логическая 1 на входе S или R меняет состояние.'
+  claim_en: 'The article teaches: implementation on NOR gates uses active-high inputs: a logic 1 on S or R changes the state.'
+  claim_ru: 'Статья учит: реализация на элементах NOR использует активную единицу: логическая 1 на входе S или R меняет состояние.'
   type: teaching
   polarity: positive
   scope_en: Teaching stated in the article's own voice; no source cited; text exists only in Russian.
@@ -427,7 +427,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Source check 2026-12-11 (run-arcanum12th-documents-1101): rs-latch-textbook-implicit — not-checkable.'
-  external: 'no'
+  external: caveat
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-arcanum12th-documents-0305
