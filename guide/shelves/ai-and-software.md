@@ -11,13 +11,13 @@ AI agents, local language models, developer tools and NLP pipelines.
 
 ## Texts · 9
 
-- **[Building AI Agent Infrastructure: Three Paths from Chaos to Scalable Systems](../../documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/README.md)**<br>2025-10-25 · Russian only · explainer · pictures kept 0 of 6
+- **[Building AI Agent Infrastructure: Three Paths from Chaos to Scalable Systems](../../documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/README.md)**<br>2025-10-25 · Russian only · explainer
 - **[Building a Resume Matcher with tRPC, NLP, and Vertex AI](../../documents/building-a-resume-matcher-with-trpc-nlp-and-vertex-ai/README.md)**<br>— · RU and EN · practice guide
-- **[Building an App Store Review Analysis Pipeline with Python NLP & Data Visualization](../../documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/README.md)**<br>— · RU and EN · practice guide · pictures kept 0 of 7
-- **[Docling in Working with Texts, Languages, and Knowledge](../../documents/docling-in-working-with-texts-languages-and-knowledge/README.md)**<br>— · RU and EN · practice guide · pictures kept 0 of 1
+- **[Building an App Store Review Analysis Pipeline with Python NLP & Data Visualization](../../documents/building-an-app-store-review-analysis-pipeline-with-python-nlp-and-data-visualization/README.md)**<br>— · RU and EN · practice guide
+- **[Docling in Working with Texts, Languages, and Knowledge](../../documents/docling-in-working-with-texts-languages-and-knowledge/README.md)**<br>— · RU and EN · practice guide
 - **[Google ADK and “Startup Technical Guide: AI Agents”: how Google is redefining the way AI agents are built](../../documents/google-adk-and-startup-technical-guide-ai-agents/README.md)**<br>— · RU and EN · review · pictures kept 6 of 6
-- **[How to Integrate Google ADK with a Custom Interface: A Step-by-Step Guide with Examples](../../documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/README.md)**<br>— · RU and EN · practice guide · pictures kept 0 of 5
-- **[My Personal Exam: How I Built an MVP LLM Agent on Google ADK](../../documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/README.md)**<br>— · RU and EN · memoir · pictures kept 0 of 4
+- **[How to Integrate Google ADK with a Custom Interface: A Step-by-Step Guide with Examples](../../documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/README.md)**<br>— · RU and EN · practice guide
+- **[My Personal Exam: How I Built an MVP LLM Agent on Google ADK](../../documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/README.md)**<br>— · RU and EN · memoir
 - **[How to Run LLMs Locally with LM Studio: Complete Guide 2026](../../documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/README.md)**<br>— · RU and EN · practice guide · pictures kept 1 of 5
 - **[How to Run LLMs Locally with LM Studio: Complete Guide 2026](../../documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/README.md)**<br>— · English only · practice guide · pictures kept 1 of 5
 

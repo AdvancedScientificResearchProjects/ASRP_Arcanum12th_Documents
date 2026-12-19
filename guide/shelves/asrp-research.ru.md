@@ -14,8 +14,8 @@
 - **[Кристаллы и их возможное взаимодействие с так называемыми энергетическими центрами (чакрами) человека: попытка научного обоснования и перспективы](../../guide/texts/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif.ru.md)**<br>2025-09-29 · только рус · обзор
 - **[Связь кристаллических структур с биологическими системами: гипотеза Овсянниковой–Банченко. Часть I](../../guide/texts/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p.ru.md)**<br>2026-01-11 · рус и англ · эссе-гипотеза
 - **[Связь кристаллических структур с биологическими системами: гипотеза Овсянниковой–Банченко. Часть II](../../guide/texts/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2.ru.md)**<br>2026-01-11 · рус и англ · эссе-гипотеза
-- **[Биологически согласованные нейроинтерфейсы: от инвазивных электродов к аутологичным органоидам](../../guide/texts/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids.ru.md)**<br>— · рус и англ · обзор · изображений в хабе 0 из 1
-- **[Время как лекарство: перспективные исследования ASRP в биомедицине](../../guide/texts/time-as-medicine-prospective-asrp-research-in-biomedicine.ru.md)**<br>— · рус и англ · эссе-гипотеза · изображений в хабе 0 из 8
+- **[Биологически согласованные нейроинтерфейсы: от инвазивных электродов к аутологичным органоидам](../../guide/texts/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids.ru.md)**<br>— · рус и англ · обзор
+- **[Время как лекарство: перспективные исследования ASRP в биомедицине](../../guide/texts/time-as-medicine-prospective-asrp-research-in-biomedicine.ru.md)**<br>— · рус и англ · эссе-гипотеза
 
 ## Что говорят утверждения о корпусе про эту полку
 

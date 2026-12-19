@@ -35,11 +35,11 @@ instrument at 390 px. What to look at on a real phone: [phone check](PHONE_CHECK
 - **Pictures of the articles (kept, unchanged).** Files: `documents/*/images/*`. Data: each picture's
   `metadata.yaml`; files that survived the export are `original.*`.
 
-<picture><source media="(max-width: 600px)" srcset="../guide/figures/phone/shelf-mobile.en.svg"><img src="../guide/figures/shelf.en.svg" alt="The shelf: every text of the hub as a book spine on its subject shelf. Spine height is the number of words; the left half is the Russian text, the right half the English text, a dashed outline means that language is missing."></picture>
+<picture><source media="(max-width: 600px)" srcset="../guide/figures/phone/shelf-mobile.en.svg"><img src="../guide/figures/shelf.en.svg" alt="The shelf: how many texts each subject shelf holds and in which languages (Russian and English, Russian only, English only). Wide screens: one spine per text, height = words; phones: one bar per shelf."></picture>
 
 <details><summary>Figure description</summary>
 
-Every text of the hub drawn as a book spine on its subject shelf. Spine height is the number of words in the longer language version. The left half of a spine is the Russian text, the right half the English text; a filled half means the text exists in that language, a dashed outline means it does not.
+Every text of the hub drawn as a book spine on its subject shelf. Spine height is the number of words in the longer language version. The left half of a spine is the Russian text, the right half the English text; a filled half means the text exists in that language, a dashed outline means it does not. On a phone the same data is one bar per shelf, longest first, split into texts in both languages, Russian only and English only.
 
 </details>
 
