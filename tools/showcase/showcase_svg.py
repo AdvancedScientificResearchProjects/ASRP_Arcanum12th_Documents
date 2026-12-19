@@ -1,9 +1,8 @@
 """SVG helpers for the showcase figures (stdlib only).
 
 Ported from ASRP_Agents_Hierarchy tools/showcase/showcase_svg.py (title 30 px bold, subtitle 16 px muted, 55 px side
-margin). Reskinned to the visual system of the public ASRP_Research_Hub: the canonical dark theme
-(theme/asrp-dark.json: navy canvas with rounded corners, light text, cyan/indigo accents) and its font stack (DejaVu
-Sans first). The width estimate below is conservative for DejaVu Sans, the widest face of the stack.
+margin). Reskinned to the visual system of the public ASRP_Research_Hub (theme structure, rounded dark card, font stack with
+DejaVu Sans first), in the school's own colours (theme/arcanum12th-night.json). The width estimate below is conservative for DejaVu Sans, the widest face of the stack.
 
 Figure adds what the data figures of this hub need on that canvas: measured text that must fit its box, a check
 that no two text boxes overlap and that nothing leaves the frame (the build aborts otherwise), and explicit fill
@@ -14,19 +13,26 @@ from html import escape
 import json
 from pathlib import Path
 
-# The canonical ASRP dark theme, copied unchanged from the public ASRP_Research_Hub (tools/theme/asrp-dark.json,
-# itself a copy of ASRP_Agents_Hierarchy/visuals/themes/asrp-dark.json). Self-contained dark canvas: the figures read
-# the same on GitHub's light and dark page themes.
-THEME = json.loads((Path(__file__).resolve().parent / "theme" / "asrp-dark.json").read_text(encoding="utf-8"))
+# The school's own theme inside the ASRP family (theme/arcanum12th-night.json): the same keys, fonts, type scale, grid
+# and radius as the canonical ASRP dark theme of the public ASRP_Research_Hub (theme/asrp-dark.json, kept unchanged next
+# to it as the family reference), with the school's colours: plum-black night, parchment text, gold leaf, moonlight
+# blue, lilac. Self-contained dark canvas: the figures read the same on GitHub's light and dark page themes.
+FAMILY_THEME = json.loads((Path(__file__).resolve().parent / "theme" / "asrp-dark.json").read_text(encoding="utf-8"))
+THEME = json.loads((Path(__file__).resolve().parent / "theme" / "arcanum12th-night.json").read_text(encoding="utf-8"))
 _C = THEME["colors"]
-# Semantic names used by the figures. The eight shelf colours are the theme's status colours plus two hues of the
-# same lightness ("teal" is drawn pink, sand) so eight shelves stay apart; colour is never the only signal (every shelf is also
-# named in the legend and in the figure description).
+if not (set(FAMILY_THEME["colors"]) <= set(_C) and THEME["fonts"] == FAMILY_THEME["fonts"]
+        and THEME["type_scale"] == FAMILY_THEME["type_scale"]):
+    raise SystemExit("theme/arcanum12th-night.json left the ASRP family: keys, fonts and type scale must match asrp-dark.json")
+# Semantic names used by the figures. Russian is moonlight blue ("navy") and English is gold ("amber") wherever a
+# figure shows languages, and those two never mark a shelf (shelves use sea, lime and the other hues);
+# the other hues are of similar lightness and at least 11 CIEDE2000 apart; colour is never the only signal (every
+# shelf and language is also named in a legend and in the figure description).
 PALETTE = {
     "bg": _C["bg"], "bg2": _C["bg2"], "panel": _C["panel"], "panel_hi": _C["panel_hi"], "border": _C["border"],
-    "ink": _C["text"], "muted": _C["muted"], "line": "#7F93B8", "accent": _C["accent"], "accent2": _C["accent2"],
-    "navy": _C["accent"], "green": _C["verified"], "amber": _C["implemented"], "teal": "#F472B6",
-    "rose": _C["blocked"], "grey": _C["planned"], "violet": _C["accent2"], "sand": "#D6B98C",
+    "ink": _C["text"], "muted": _C["muted"], "line": _C["line"], "accent": _C["accent"], "accent2": _C["accent2"],
+    "navy": _C["moon"], "green": _C["verified"], "amber": _C["implemented"], "teal": _C["quartz"],
+    "rose": _C["blocked"], "grey": _C["planned"], "violet": _C["accent2"], "sand": _C["sand"],
+    "sea": _C["sea"], "lime": _C["lime"],
 }
 OUTLINE = _C["border"]
 FONT = THEME["fonts"]["sans"]    # DejaVu Sans first, then Liberation Sans / Arial / Helvetica: never a serif fallback

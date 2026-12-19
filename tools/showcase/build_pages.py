@@ -32,7 +32,7 @@ import showcase_notices as N  # noqa: E402
 
 ROOT = F.ROOT
 GEN = "tools/showcase/build_pages.py"
-SHELF_FILL = ["navy", "green", "amber", "teal", "rose", "violet", "grey", "sand"]
+SHELF_FILL = ["sea", "green", "lime", "teal", "rose", "violet", "grey", "sand"]
 
 
 def old(name):
@@ -192,7 +192,7 @@ def svg_shelf(h, lang):
                 "English text; a filled half means the text exists in that language, a dashed outline means it does "
                 "not. On a phone the same data is one bar per shelf, longest first, split into texts in both "
                 "languages, Russian only and English only.")
-        leg = ["Left half, cyan: Russian text. Right half, amber: English text.",
+        leg = ["Left half, blue: Russian text. Right half, gold: English text.",
                "Filled: the text exists in that language. Dashed outline: it does not.",
                f"Height: words in the longer version (tallest: {num(maxw, lang)})."]
         scale_lbl = f"{num(5000, lang)} words"
@@ -205,7 +205,7 @@ def svg_shelf(h, lang):
                 "закрашенная половина значит, что текст на этом языке есть, пунктирный контур — что его нет. На "
                 "телефоне те же данные — одна полоса на полку, самые длинные сверху, с делением на тексты на двух "
                 "языках, только на русском и только на английском.")
-        leg = ["Левая половина, голубая: русский текст. Правая, янтарная: английский.",
+        leg = ["Левая половина, синяя: русский текст. Правая, золотая: английский.",
                "Закрашено: текст на этом языке есть. Пунктирный контур: его нет.",
                f"Высота — слова в более длинной версии (самый длинный: {num(maxw, lang)})."]
         scale_lbl = f"{num(5000, lang)} слов"
@@ -773,9 +773,9 @@ def passport(lang):
 def hero_alt(c, lang):
     if lang == "en":
         return (f"Arcanum12th Documents Hub: {c['texts']} texts on {c['shelves']} shelves, {c['both']} in Russian and "
-                f"English, published {c['first_year']}–{c['last_year']}; one book spine per text")
+                f"English, published {c['first_year']}–{c['last_year']}; a reading wheel, one pair of rays per text")
     return (f"Хаб документов Arcanum12th: {c['texts']} текстов на {c['shelves']} полках, {c['both']} на русском и "
-            f"английском, опубликованы в {c['first_year']}–{c['last_year']} гг.; один корешок — один текст")
+            f"английском, опубликованы в {c['first_year']}–{c['last_year']} гг.; колесо чтения, пара лучей — один текст")
 
 
 ICON_DIR = "guide/icons"
@@ -1408,8 +1408,10 @@ def build_figures(lang, h):
 
 The figures (three for the whole hub, one for the memoir series) are drawn by `tools/showcase/build_pages.py` with the showcase SVG helpers and palette
 (`tools/showcase/showcase_svg.py`, ported from the ASRP Agents Hierarchy), from the same data as the hub's earlier
-pictures. They use the dark theme of the public ASRP Research Hub (`tools/showcase/theme/asrp-dark.json`), so they read
-the same on GitHub's light and dark page themes. Each figure is checked with the hierarchy's SVG instrument (`audit_svg`: frame, overlap, minimum size at
+pictures. They use the school's own theme inside the ASRP family (`tools/showcase/theme/arcanum12th-night.json`: the keys,
+fonts and type scale of the public ASRP Research Hub's `asrp-dark.json`, in the school's colours: plum-black night,
+parchment text, gold leaf, moonlight blue). Russian is moonlight blue and English gold in every figure that shows languages. The figures
+are self-contained dark cards, so they read the same on GitHub's light and dark page themes. Each figure is checked with the hierarchy's SVG instrument (`audit_svg`: frame, overlap, minimum size at
 830 px, contrast, at least three colours); all must return PASS.
 
 Each figure also has a phone twin, drawn by the same script from the same data for a narrow screen: 480 units wide,
@@ -1419,7 +1421,9 @@ instrument at 390 px. What to look at on a real phone: [phone check](PHONE_CHECK
 
 - **Banner.** Files: `guide/figures/hero-banner.en.svg · guide/figures/hero-banner.ru.svg`; phone:
   `guide/figures/phone/hero-banner-mobile.en.svg · guide/figures/phone/hero-banner-mobile.ru.svg`; drawn by
-  `tools/showcase/showcase_hero.py` (adapted from the hub's banner, MIT). Data: the same as the shelf, plus the short
+  `tools/showcase/showcase_hero.py` (the hub's banner layout, MIT, with the school's own picture: a reading wheel of
+  twelve divisions, one pair of rays per text, blue Russian and gold English, length = words; the XII is a numeral,
+  not a symbol of any teaching). Data: the same as the shelf, plus the short
   shelf names in `guide/data/shelves.yaml`. Icons of the README's "Start here": `guide/icons/*.svg`.
 - **The shelf.** Files: `guide/figures/shelf.en.svg · guide/figures/shelf.ru.svg`; phone:
   `guide/figures/phone/shelf-mobile.en.svg · guide/figures/phone/shelf-mobile.ru.svg`. Data: words and languages of
@@ -1442,8 +1446,10 @@ instrument at 390 px. What to look at on a real phone: [phone check](PHONE_CHECK
 
 Рисунки (три для всего хаба и один для серии воспоминаний) рисует `tools/showcase/build_pages.py` витринными SVG-помощниками и палитрой
 (`tools/showcase/showcase_svg.py`, перенесены из ASRP Agents Hierarchy) по тем же данным, что и прежние рисунки хаба.
-Они в тёмной теме публичного ASRP Research Hub (`tools/showcase/theme/asrp-dark.json`), поэтому одинаково читаются в
-светлой и тёмной теме GitHub.
+Они в собственной теме школы внутри семейства ASRP (`tools/showcase/theme/arcanum12th-night.json`: ключи, шрифты и
+шкала кеглей темы `asrp-dark.json` публичного ASRP Research Hub, в цветах школы: сливово-чёрная ночь, пергаментный
+текст, золото, лунно-синий). Где рисунок показывает языки, русский — лунно-синий, английский — золотой. Рисунки — тёмные
+карточки со своим фоном, поэтому одинаково читаются в светлой и тёмной теме GitHub.
 Каждый рисунок проверяется SVG-инструментом иерархии (`audit_svg`: рамка, наложения, минимальный размер при 830 px,
 контраст, не меньше трёх цветов); все должны давать PASS.
 
@@ -1455,7 +1461,9 @@ instrument at 390 px. What to look at on a real phone: [phone check](PHONE_CHECK
 
 - **Баннер.** Файлы: `guide/figures/hero-banner.en.svg · guide/figures/hero-banner.ru.svg`; для телефона:
   `guide/figures/phone/hero-banner-mobile.en.svg · guide/figures/phone/hero-banner-mobile.ru.svg`; рисует
-  `tools/showcase/showcase_hero.py` (на основе баннера хаба, MIT). Данные: те же, что у полки, плюс короткие названия
+  `tools/showcase/showcase_hero.py` (раскладка баннера хаба, MIT, с собственной картинкой школы: колесо чтения из
+  двенадцати делений, пара лучей на текст, синий — русский, золотой — английский, длина — число слов; XII — это
+  число, а не символ какого-либо учения). Данные: те же, что у полки, плюс короткие названия
   полок в `guide/data/shelves.yaml`. Иконки раздела «С чего начать» в README: `guide/icons/*.svg`.
 - **Полка.** Файлы: `guide/figures/shelf.en.svg · guide/figures/shelf.ru.svg`; для телефона:
   `guide/figures/phone/shelf-mobile.en.svg · guide/figures/phone/shelf-mobile.ru.svg`. Данные: слова и языки каждого
@@ -1510,7 +1518,7 @@ In each, the light and the dark theme.
 ## What to look at
 
 - **Banner.** The README opens with the language switch, the title and the banner; on a phone the banner is its
-  portrait variant (title, four numbers, then the bookshelf in two columns), not a shrunken desktop picture.
+  portrait variant (title, the reading wheel, its shelf list, then four numbers), not a shrunken desktop picture.
 - **Figures.** Every figure opens in its portrait variant: one column, text never smaller than about 12 px, nothing
   cut off at the edges. The shelf figure on a phone is one bar per shelf, longest first.
 - **Figure description.** The folded "Figure description" line under each figure opens on a tap and reads as a
@@ -1563,7 +1571,7 @@ In each, the light and the dark theme.
 ## На что смотреть
 
 - **Баннер.** README начинается с переключателя языка, заголовка и баннера; на телефоне баннер — его портретный
-  вариант (заголовок, четыре числа, затем книжная полка в две колонки), а не уменьшенная картинка для компьютера.
+  вариант (заголовок, колесо чтения, список его полок, затем четыре числа), а не уменьшенная картинка для компьютера.
 - **Рисунки.** Каждый рисунок открывается в портретном варианте: одна колонка, текст не мельче примерно 12 px,
   ничего не обрезано по краям. Рисунок полки на телефоне — одна полоса на полку, самые длинные сверху.
 - **Описание рисунка.** Свёрнутая строка «Описание рисунка» под каждым рисунком открывается касанием и читается как

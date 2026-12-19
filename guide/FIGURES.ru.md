@@ -6,8 +6,10 @@
 
 Рисунки (три для всего хаба и один для серии воспоминаний) рисует `tools/showcase/build_pages.py` витринными SVG-помощниками и палитрой
 (`tools/showcase/showcase_svg.py`, перенесены из ASRP Agents Hierarchy) по тем же данным, что и прежние рисунки хаба.
-Они в тёмной теме публичного ASRP Research Hub (`tools/showcase/theme/asrp-dark.json`), поэтому одинаково читаются в
-светлой и тёмной теме GitHub.
+Они в собственной теме школы внутри семейства ASRP (`tools/showcase/theme/arcanum12th-night.json`: ключи, шрифты и
+шкала кеглей темы `asrp-dark.json` публичного ASRP Research Hub, в цветах школы: сливово-чёрная ночь, пергаментный
+текст, золото, лунно-синий). Где рисунок показывает языки, русский — лунно-синий, английский — золотой. Рисунки — тёмные
+карточки со своим фоном, поэтому одинаково читаются в светлой и тёмной теме GitHub.
 Каждый рисунок проверяется SVG-инструментом иерархии (`audit_svg`: рамка, наложения, минимальный размер при 830 px,
 контраст, не меньше трёх цветов); все должны давать PASS.
 
@@ -19,7 +21,9 @@
 
 - **Баннер.** Файлы: `guide/figures/hero-banner.en.svg · guide/figures/hero-banner.ru.svg`; для телефона:
   `guide/figures/phone/hero-banner-mobile.en.svg · guide/figures/phone/hero-banner-mobile.ru.svg`; рисует
-  `tools/showcase/showcase_hero.py` (на основе баннера хаба, MIT). Данные: те же, что у полки, плюс короткие названия
+  `tools/showcase/showcase_hero.py` (раскладка баннера хаба, MIT, с собственной картинкой школы: колесо чтения из
+  двенадцати делений, пара лучей на текст, синий — русский, золотой — английский, длина — число слов; XII — это
+  число, а не символ какого-либо учения). Данные: те же, что у полки, плюс короткие названия
   полок в `guide/data/shelves.yaml`. Иконки раздела «С чего начать» в README: `guide/icons/*.svg`.
 - **Полка.** Файлы: `guide/figures/shelf.en.svg · guide/figures/shelf.ru.svg`; для телефона:
   `guide/figures/phone/shelf-mobile.en.svg · guide/figures/phone/shelf-mobile.ru.svg`. Данные: слова и языки каждого

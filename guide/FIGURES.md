@@ -6,8 +6,10 @@
 
 The figures (three for the whole hub, one for the memoir series) are drawn by `tools/showcase/build_pages.py` with the showcase SVG helpers and palette
 (`tools/showcase/showcase_svg.py`, ported from the ASRP Agents Hierarchy), from the same data as the hub's earlier
-pictures. They use the dark theme of the public ASRP Research Hub (`tools/showcase/theme/asrp-dark.json`), so they read
-the same on GitHub's light and dark page themes. Each figure is checked with the hierarchy's SVG instrument (`audit_svg`: frame, overlap, minimum size at
+pictures. They use the school's own theme inside the ASRP family (`tools/showcase/theme/arcanum12th-night.json`: the keys,
+fonts and type scale of the public ASRP Research Hub's `asrp-dark.json`, in the school's colours: plum-black night,
+parchment text, gold leaf, moonlight blue). Russian is moonlight blue and English gold in every figure that shows languages. The figures
+are self-contained dark cards, so they read the same on GitHub's light and dark page themes. Each figure is checked with the hierarchy's SVG instrument (`audit_svg`: frame, overlap, minimum size at
 830 px, contrast, at least three colours); all must return PASS.
 
 Each figure also has a phone twin, drawn by the same script from the same data for a narrow screen: 480 units wide,
@@ -17,7 +19,9 @@ instrument at 390 px. What to look at on a real phone: [phone check](PHONE_CHECK
 
 - **Banner.** Files: `guide/figures/hero-banner.en.svg · guide/figures/hero-banner.ru.svg`; phone:
   `guide/figures/phone/hero-banner-mobile.en.svg · guide/figures/phone/hero-banner-mobile.ru.svg`; drawn by
-  `tools/showcase/showcase_hero.py` (adapted from the hub's banner, MIT). Data: the same as the shelf, plus the short
+  `tools/showcase/showcase_hero.py` (the hub's banner layout, MIT, with the school's own picture: a reading wheel of
+  twelve divisions, one pair of rays per text, blue Russian and gold English, length = words; the XII is a numeral,
+  not a symbol of any teaching). Data: the same as the shelf, plus the short
   shelf names in `guide/data/shelves.yaml`. Icons of the README's "Start here": `guide/icons/*.svg`.
 - **The shelf.** Files: `guide/figures/shelf.en.svg · guide/figures/shelf.ru.svg`; phone:
   `guide/figures/phone/shelf-mobile.en.svg · guide/figures/phone/shelf-mobile.ru.svg`. Data: words and languages of

@@ -1,0 +1,41 @@
+{
+  "name": "arcanum12th-night",
+  "version": 1,
+  "family": "asrp-dark",
+  "note": "The Arcanum12th school's own theme inside the ASRP family: the family's structure (self-contained dark card, same keys, fonts, type scale, grid and radius as asrp-dark) with the school's colours, a lamplit reading room: plum-black night, parchment text, gold leaf, moonlight blue and lilac. Russian is moonlight blue and English gold in every figure that shows languages; those two never mark a shelf. Colour is never the only signal.",
+  "colors": {
+    "bg": "#120F1D",
+    "bg2": "#1C1631",
+    "panel": "#1A1529",
+    "panel_hi": "#251E3D",
+    "border": "#3D3460",
+    "text": "#F4EDDF",
+    "muted": "#C3B9D6",
+    "line": "#8F86B0",
+    "accent": "#E8B84E",
+    "accent2": "#C9A0F2",
+    "moon": "#86B6F2",
+    "verified": "#62D2A6",
+    "implemented": "#E8B84E",
+    "planned": "#8F96A3",
+    "blocked": "#F2896E",
+    "quartz": "#EE92BE",
+    "sand": "#D8BE90",
+    "sea": "#5CC6D6",
+    "lime": "#B7D46A"
+  },
+  "fonts": {
+    "sans": "'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif",
+    "mono": "'DejaVu Sans Mono', 'Liberation Mono', Consolas, 'JetBrains Mono', monospace"
+  },
+  "type_scale": {
+    "title": 30,
+    "subtitle": 16,
+    "section": 16,
+    "body": 15,
+    "small": 14,
+    "id": 14
+  },
+  "grid": 8,
+  "radius": 12
+}
