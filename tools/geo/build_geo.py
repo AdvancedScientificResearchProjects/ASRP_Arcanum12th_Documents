@@ -97,7 +97,7 @@ keywords:
   - bilingual corpus
 license: CC-BY-4.0
 # Texts: (c) their authors. Code and generated pages: Advanced Scientific Research Projects LLC.
-# Third-party material listed in NOTICE is not covered by the licence.
+# Third-party material is not covered; see the non-exhaustive exclusions in NOTICE.
 # No DOI: none has been minted.
 """
 
@@ -108,7 +108,7 @@ HOWTO = """## How to read this repository
 - Nothing here is medical advice, and nothing is clinically validated.
 - Authors of single texts are named where the source names them; otherwise the text is unattributed.
 - Licence: CC BY 4.0. Texts: (c) their authors (attribution: author, title, link). Code and generated pages:
-  Advanced Scientific Research Projects LLC. Third-party material listed in NOTICE is not covered.
+  Advanced Scientific Research Projects LLC. Third-party material is not covered; see the non-exhaustive exclusions in NOTICE.
 - Every article below has a genre and, where needed, reading notices; quote a text as "the text says", with its genre
   and year. The notices are listed once under "Reading notices"; the authors' texts are not changed."""
 
