@@ -211,10 +211,10 @@ def hero(h, lang, generator):
     t, c = T[lang], h.counts()
     sh = _shelves(h)
     maxw = max(max(d.words_by.get(lg, 0) for lg in d.langs) for d in h.docs)
-    H = 486
-    cx, cy = 702, H / 2
+    H = 556 if lang == "ru" else 486   # the Russian legend wraps to more lines
+    cx, cy = 318, H / 2   # family layout: picture left, text right
     f = Canvas(f"Arcanum12th — {t['title']}", desc(h, lang), lang, W, H, 14, glow=(cx / W, cy / H))
-    # right: the reading wheel with its shelf labels
+    # left: the reading wheel with its shelf labels
     r0, length, rim = 64, 84, 156
     secs = _wheel(f, cx, cy, sh, maxw, r0, length, rim, 2.3, lang)
     f.text(cx, cy + 10, "XII", 28, True, fill="amber", anchor="middle")
@@ -239,8 +239,9 @@ def hero(h, lang, generator):
         for s_, sz, bold, col in lines:
             f.text(x, yy, s_, sz, bold, fill=col, anchor=anchor, maxw=130)
             yy += sz + 4
-    # left: kicker, title, gold rule, subtitle, four numbers, key and legend
-    x0, rw = 44, 372
+    # right: kicker, title, gold rule, subtitle, four numbers, key and legend
+    x0 = 612
+    rw = W - 40 - x0
     y = 58
     for ln in wrap(t["kicker"], 14, rw, True):
         f.text(x0, y, ln, 14, True, fill="accent2", maxw=rw)
@@ -272,7 +273,7 @@ def hero(h, lang, generator):
         f.text(x0, y, ln, 14, fill="muted", maxw=rw)
         y += 19
     if y - 19 + 10 > H:
-        raise SystemExit("hero: left column below the frame")
+        raise SystemExit("hero: text column below the frame")
     return f.render(generator)
 
 
