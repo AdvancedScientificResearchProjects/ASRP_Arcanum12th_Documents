@@ -1,0 +1,513 @@
+# Glossary of 30 terms of the Arcanum12th school. Maintained by hand; tools/showcase/build_pages.py prints it as
+# guide/GLOSSARY.md and guide/GLOSSARY.ru.md (loader and checks: tools/showcase/showcase_glossary.py).
+#
+# quotes: the school's words, verbatim, typos included. `ru` stands on line `line` of documents/<text>/content.ru.md;
+#   `en` stands on line `en_line` of content.en.md, the school's published English. Where there is no published English,
+#   or it says something else than the Russian, `en_ours` holds a translation made for this page. Every quote is searched
+#   in its line at build time; "…" marks a cut. `by`: whose words they are (school / castaneda / reference / retelling).
+# differ: how the texts of the hub differ on the term. world: what the teaching says about the world, and whether
+#   anything supports it. A quote proves that the school says so, never that it is so.
+# first: a regular expression; the page computes the earliest dated Russian text that uses the term.
+# claims: records of knowledge/claims.yaml on the same subject; their status is read from that file.
+checked: '2026-12-24'
+
+support:   # the only values `world[].support` may have
+  no-data: {en: no data in the texts, ru: данных в текстах нет}
+  supported: {en: supported by the publication named, ru: подтверждено названной публикацией}
+  partly: {en: partly supported, ru: подтверждено частично}
+  not-supported: {en: not supported by the publication named, ru: названная публикация этого не подтверждает}
+  unsettled: {en: unsettled, ru: не решено}
+
+speakers:
+  school: {en: '', ru: ''}
+  castaneda: {en: 'Castaneda, quoted by the school', ru: 'Кастанеда, цитата в тексте школы'}
+  reference: {en: 'an encyclopaedia definition given by the school', ru: 'справочное определение в тексте школы'}
+  retelling: {en: 'the school retells another author', ru: 'школа пересказывает другого автора'}
+
+refs:   # outside publications; the abstract of each was read on the `checked` date, the full texts were not
+  lenton2018: {text: 'Lenton et al., Trends in Ecology & Evolution, 2018', url: 'https://doi.org/10.1016/j.tree.2018.05.006'}
+  nichols2018: {text: 'Nichols, Journal of Psychopharmacology, 2018', url: 'https://doi.org/10.1177/0269881117736919'}
+  dean2019: {text: 'Dean et al., Scientific Reports, 2019', url: 'https://doi.org/10.1038/s41598-019-45812-w'}
+  timmermann2019: {text: 'Timmermann et al., Scientific Reports, 2019', url: 'https://doi.org/10.1038/s41598-019-51974-4'}
+  kox2014: {text: 'Kox et al., PNAS, 2014', url: 'https://doi.org/10.1073/pnas.1322174111'}
+  muzik2018: {text: 'Muzik et al., NeuroImage, 2018', url: 'https://doi.org/10.1016/j.neuroimage.2018.01.067'}
+  luke2001: {text: 'Luke, Caries Research, 2001', url: 'https://doi.org/10.1159/000047443'}
+  smythies2002: {text: 'Smythies, Neurotoxicity Research, 2002', url: 'https://doi.org/10.1080/10298420290015827'}
+  woith2018: {text: 'Woith et al., Bulletin of the Seismological Society of America, 2018', url: 'https://doi.org/10.1785/0120170313'}
+  konkoly2021: {text: 'Konkoly et al., Current Biology, 2021', url: 'https://doi.org/10.1016/j.cub.2021.01.026'}
+  volodyaev2015: {text: 'Volodyaev, Beloussov, Frontiers in Physiology, 2015', url: 'https://doi.org/10.3389/fphys.2015.00241'}
+  baruss2001: {text: 'Barušs, Failure to Replicate Electronic Voice Phenomenon, 2001', url: 'https://hdl.handle.net/20.500.14721/17062'}
+  nees2014: {text: 'Nees, Phillips, Applied Cognitive Psychology, 2014', url: 'https://doi.org/10.1002/acp.3068'}
+
+texts:   # short names of the text folders used below
+  attraction: the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-
+  adrenochrome: adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate
+  dimensions: eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir
+  artifacts: artifacts-amulets-manufacturing-and-usage-technologies-course-fragment
+  covid: what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic
+  market: market-of-magical-forms-objects-and-technologies
+  motivation: motivation-and-value-scale-or-the-continuation-of-the-story-with-castes
+  eagle: why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird
+  success: how-to-become-a-successful-person-or-what-am-i-doing-wrong
+  caste: know-your-caste
+  voice: how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice
+  assembly: tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m
+  dreams: what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi
+  access: consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm
+  chosen1: for-the-chosen-ones-or-does-magic-really-exist-part-one
+  chosen2: for-the-chosen-ones-or-does-magic-really-exist-part-two
+  donation: philosophy-and-the-secret-meaning-donation
+  totem: totem-or-magical-animal-of-power
+  cocoon: what-is-cocoon-the-art-of-dreaming-first-gate
+  spell: secret-spell-known-to-all-ussr-citizens-from-tv-screens
+  psychokinesis: psychokinesis-psionics-are-myths-and-charlatan-fabrications
+  exist: does-magic-exist
+  society: the-society-of-magi-a-fragment-of-the-artifacts-course
+  crystals: crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif
+
+terms:
+- id: magic
+  en: Magic
+  ru: Магия
+  first: 'маги[яиюей]\b'
+  quotes:
+  - {text: attraction, line: 77, ru: 'Магия является очень продвинутой наукой многомерных пространств или многомерной реальности', en_line: 75, en: 'Magic is a very advanced science of multidimensional spaces or multidimensional reality'}
+  - {text: artifacts, line: 91, ru: 'Магия является продвинутой наукой высшего порядка изучающей физику многомерных пространств и взаимодействий, современная академическая наука является лишь её частным случаям, отстающем в развитии от Магии примерно на 2000 лет непрерывного развития', en_ours: 'Magic is an advanced science of a higher order that studies the physics of multidimensional spaces and interactions; modern academic science is only a special case of it, about 2000 years of continuous development behind Magic'}
+  - {text: chosen1, line: 11, ru: '“Магия” или “Колдовство” это всего лишь слова, люди в них вкладывают каждый свой разный смысл.', en_ours: '“Magic” or “Sorcery” are only words; everyone puts a different meaning into them.'}
+  - {text: chosen2, line: 111, ru: 'Магия—это комплекс наук естествознания изучающий возможности и способности индивидуального или коллективного сознания', en_ours: 'Magic is a complex of natural sciences that studies the possibilities and abilities of individual or collective consciousness'}
+  - {text: exist, line: 26, ru: 'Магия не имеет никакого отношения к вопросам веры в принципе', en_line: 26, en: 'Magic has nothing to do with matters of faith in principle'}
+  differ_en: 'In 2020 alone the texts give three definitions: a science of multidimensional spaces, a higher-order physics, and a group of natural sciences about consciousness. The lead over academic science is “2000 years” in one text and “8000 years” in another ([part one](chosen1:145)).'
+  differ_ru: 'Только за 2020 год тексты дают три определения: наука о многомерных пространствах, физика высшего порядка и комплекс естественных наук о сознании. Опережение академической науки в одном тексте «2000 лет», в другом «8000 лет» ([часть первая](chosen1:145)).'
+  world:
+  - {support: no-data, en: 'Magic is a science, and academic science is a special case of it.', ru: 'Магия — наука, а академическая наука — её частный случай.', note_en: 'The texts name no measurement or experiment that would show this; the word “science” is the school''s own.', note_ru: 'Тексты не называют ни измерения, ни опыта, который бы это показал; слово «наука» — самоназвание школы.'}
+  - {support: no-data, en: 'Magic is thousands of years ahead of science.', ru: 'Магия опережает науку на тысячи лет.', note_en: 'The two figures contradict each other, and neither text says how it was obtained.', note_ru: 'Две цифры противоречат друг другу, и ни один текст не говорит, как цифра получена.'}
+  claims: [c-magic-is-science-definitions-drift, c-magic-lead-2000-vs-8000-years]
+
+- id: assembly-point
+  en: Assembly Point
+  ru: Точка сборки
+  first: 'точк\w* сборк'
+  quotes:
+  - {text: assembly, line: 5, ru: 'В самом первом упрощённом приближении “Точку Сборки” для понимания адепту можно представить в качестве “Камеры-Обскура”', en_ours: 'As a very first simplified approximation, an adept can picture the “Assembly Point” as a “camera obscura”'}
+  - {text: assembly, line: 89, by: retelling, ru: 'Согласно Кастанеде, “Точка сборки”—это чисто условный термин. Так называемые “Видящие”, способны к восприятию и осознанию тонких планов, видят “Точку сборки” именно как светящуюся точку на коконе существа, наделенного “Осознанием”.', en_ours: 'According to Castaneda, the “Assembly Point” is a purely conventional term. The so-called “Seers”, able to perceive and be aware of the subtle planes, see the “Assembly Point” as a luminous point on the cocoon of a being endowed with “Awareness”.'}
+  - {text: assembly, line: 93, ru: 'Положением “Точки сборки” полностью определяется взаимодействие человека с миром', en_ours: 'The position of the “Assembly Point” fully determines a person''s interaction with the world'}
+  differ_en: 'The term is Castaneda''s; the camera comparison, the link to chakras and the link to castes ([Know your caste](caste:49)) are added by the school. The same lecture calls the term “purely conventional” (retelling Castaneda) and gives it full control over how a person meets the world.'
+  differ_ru: 'Термин принадлежит Кастанеде; сравнение с камерой, связь с чакрами и связь с кастами ([«Узнай свою касту»](caste:49)) добавила школа. Одна и та же лекция называет термин «чисто условным» (пересказ Кастанеды) и отдаёт ему полную власть над тем, как человек взаимодействует с миром.'
+  world:
+  - {support: no-data, en: 'The Assembly Point exists and its position decides what a person perceives.', ru: 'Точка сборки существует, и её положение определяет, что человек воспринимает.', note_en: 'The text offers an analogy with an optical device and quotations from Castaneda''s books, no observation.', note_ru: 'Текст даёт аналогию с оптическим прибором и цитаты из книг Кастанеды, наблюдений нет.'}
+  claims: [c-assembly-point-central, c-assembly-point-castaneda-plus-chakras, c-assembly-point-gradual-vs-sudden]
+
+- id: cocoon
+  en: Cocoon (energy cocoon)
+  ru: Кокон (энергетический кокон)
+  first: '\bкокон'
+  quotes:
+  - {text: cocoon, line: 57, by: castaneda, ru: 'Это яйцо называют коконом человека.', en_line: 57, en: 'This egg is called the human cocoon.'}
+  - {text: cocoon, line: 23, ru: 'В действительности энергетический кокон—это яйцеобразная энергетическая структура, окружающая все объекты, сплетенная из светящихся энергетических линий, пронизывающих всю Вселенную', en_line: 23, en: 'In reality, an energy cocoon is an egg-shaped energy structure that surrounds all objects, woven from glowing energy lines permeating the entire Universe.'}
+  - {text: cocoon, line: 31, ru: '“Кокон” вплетён в эту всю общую систему и является интегралом всех 6 тонких тел и + 1 одно физическое тело.', en_ours: 'The “Cocoon” is woven into this whole common system and is the integral of all 6 subtle bodies + 1 physical body.'}
+  differ_en: 'In the Castaneda quotation the cocoon belongs to a human being. The same lecture gives one to every object, living or not, and then describes it as the sum of seven bodies, which a stone does not have.'
+  differ_ru: 'В цитате Кастанеды кокон есть у человека. Та же лекция даёт его каждому предмету, живому и неживому, а затем описывает как сумму семи тел, которых у камня нет.'
+  world:
+  - {support: no-data, en: 'Every object is surrounded by an egg-shaped energy structure.', ru: 'Каждый предмет окружён яйцеобразной энергетической структурой.', note_en: 'The lecture names no instrument or observation; it says that seers perceive it.', note_ru: 'Лекция не называет ни прибора, ни наблюдения; по её словам, кокон видят «видящие».'}
+  claims: [c-assembly-point-castaneda-plus-chakras]
+
+- id: intent
+  en: Intent
+  ru: Намерение
+  first: 'именуемая намерением|декларация намерений|общим намерением'
+  quotes:
+  - {text: assembly, line: 229, by: castaneda, ru: 'Во всей вселенной существует таинственная сила, именуемая намерением. Эта сила обеспечивает восприятие', en_ours: 'Throughout the universe there is a mysterious force called intent. This force makes perception possible'}
+  - {text: donation, line: 9, ru: 'Декларация намерений очень важный элемент жизнедеятельности каждого индивидуума.', en_ours: 'The declaration of intent is a very important element in the life of every individual.'}
+  - {text: totem, line: 43, ru: 'Сознание большой группы людей объединённое общим намерением и мотивом может очень сильно внести изменения в окружающую среду.', en_ours: 'The consciousness of a large group of people united by a common intent and motive can change the environment very strongly.'}
+  differ_en: 'Three meanings under one word: a force of the universe (Castaneda), a declaration a person makes by an action, and the shared motive of a crowd. No text connects them.'
+  differ_ru: 'Под одним словом три смысла: сила вселенной (Кастанеда), заявление, которое человек делает поступком, и общий мотив толпы. Ни один текст их не связывает.'
+  world:
+  - {support: no-data, en: 'Intent is a force that makes perception possible.', ru: 'Намерение — сила, которая обеспечивает восприятие.', note_en: 'A quotation from “The Power of Silence”; the lecture adds no evidence.', note_ru: 'Цитата из «Силы безмолвия»; своих доказательств лекция не добавляет.'}
+  - {support: no-data, en: 'A shared intent of many people changes the environment.', ru: 'Общее намерение многих людей меняет окружающую среду.', note_en: 'The example given is stress and lifespan in Nordic countries, without a named study; it is about people''s lives, not about intent acting on the environment.', note_ru: 'Пример в тексте — стресс и продолжительность жизни в скандинавских странах, исследование не названо; он о жизни людей, а не о действии намерения на среду.'}
+
+- id: attention
+  en: Attention (first, second, third)
+  ru: Внимание (первое, второе, третье)
+  first: '(первое|второе|третье) внимание'
+  quotes:
+  - {text: assembly, line: 129, ru: 'Степень подвижности и положение точки сборки определяют разные типы внимания', en_ours: 'How mobile the assembly point is and where it stands define different types of attention'}
+  - {text: assembly, line: 131, ru: 'Первое внимание соответствует повседневному стабильному описанию мира; жёстко фиксированная точка сборки.', en_ours: 'The first attention corresponds to the everyday stable description of the world; the assembly point is rigidly fixed.'}
+  - {text: assembly, line: 132, ru: 'Второе внимание соответствует вниманию, натренированному на восприятие нескольких различных описаний мира; точка сборки способна принимать несколько до 600 положений.', en_ours: 'The second attention corresponds to attention trained to perceive several different descriptions of the world; the assembly point can take several, up to 600, positions.'}
+  - {text: assembly, line: 133, ru: 'Третье внимание соответствует высшему состоянию развития внимания, при котором происходит полное осознание энергетических полей', en_ours: 'The third attention corresponds to the highest state of development of attention, in which full awareness of the energy fields occurs'}
+  differ_en: 'Only one text of the hub uses “attention” as a term, so there is nothing to compare. For the first and second attention it links to an outside wiki.'
+  differ_ru: 'Как термин «внимание» есть только в одном тексте хаба, сравнивать не с чем. Для первого и второго внимания он ссылается на внешнюю вики.'
+  world:
+  - {support: no-data, en: 'There are three types of attention set by the assembly point, the second with up to 600 positions.', ru: 'Есть три типа внимания, заданные точкой сборки; у второго до 600 положений.', note_en: 'The lecture does not say where the number 600 comes from.', note_ru: 'Лекция не говорит, откуда взято число 600.'}
+
+- id: awareness
+  en: Awareness
+  ru: Осознание
+  first: 'осозна(ни|нност)'
+  health: true
+  quotes:
+  - {text: adrenochrome, line: 29, ru: 'формирование ОСОЗНАНИЯ, равно как и повышение его уровня развития, невозможно без понимания факта конечности своего существования', en_line: 29, en: 'the formation of consciousness, as well as the increase in its level of development, is impossible without understanding the fact of the finiteness of one''s existence'}
+  - {text: adrenochrome, line: 29, ru: 'Отсюда прямая зависимость продолжительности жизни человека, на том или ином уровне, в зависимости от его осознанности', en_ours: 'Hence the direct dependence of a person''s lifespan, at one level or another, on their awareness'}
+  - {text: assembly, line: 231, by: castaneda, ru: 'Цель воинов заключается в переживании всех возможных восприятий, доступных человеку. Это называется Полным Осознанием', en_ours: 'The goal of warriors is to experience all the perceptions available to a human being. This is called Total Awareness'}
+  differ_en: 'In the adrenochrome lecture awareness comes from facing one''s own mortality; in the Castaneda quotation it is the sum of all possible perceptions.'
+  differ_ru: 'В лекции об адренохроме осознание рождается из понимания собственной смертности; в цитате Кастанеды это сумма всех возможных восприятий.'
+  world:
+  - {support: no-data, en: 'A person''s lifespan depends directly on their awareness.', ru: 'Продолжительность жизни человека прямо зависит от его осознанности.', note_en: 'The lecture gives no figures and names no study.', note_ru: 'Лекция не приводит цифр и не называет исследования.'}
+
+- id: artifact
+  en: Artifact (magical artifact)
+  ru: Артефакт (магический артефакт)
+  first: 'артефакт'
+  quotes:
+  - {text: artifacts, line: 91, by: reference, ru: 'В обычном понимании АРТЕФАКТ—это любой искусственно созданный объект, являющийся продуктом человеческой деятельности.', en_ours: 'In the ordinary sense an ARTIFACT is any artificially made object that is a product of human activity.'}
+  - {text: artifacts, line: 11, ru: '“Сверх высокотехнологичное устройство изготовленное Магом, или человеком по Магической технологии, способное оказывать регистрируемое влияние на сознание человека, его физиологию, или “Ноосферу планеты Земля”', en_ours: '“A super-high-tech device made by a Mage, or by a person using Magical technology, able to exert a registrable influence on a person''s consciousness, their physiology, or the “Noosphere of the planet Earth”'}
+  - {text: market, line: 87, ru: 'Необходимым условием развития Магов являются Артефакты или предметы Силы, а так же Магические машины, позволяющие фиксировать Точку Сборки в более высоком положении.', en_line: 85, en: 'The necessary condition for the development of Wizards are Artifacts or Items of Power, as well as Magical Machines, allowing to fix the Assembly Point at a higher position.'}
+  differ_en: 'The course itself separates the ordinary meaning from the magical one. It defines the magical artifact by a “registrable” effect; the later market article defines it by its use, holding the Assembly Point higher.'
+  differ_ru: 'Курс сам разделяет обычное и магическое значения. Магический артефакт он определяет по «регистрируемому» влиянию, а более поздняя статья о рынке — по назначению: удерживать Точку сборки выше.'
+  world:
+  - {support: no-data, en: 'Such a device has a registrable influence on consciousness and physiology.', ru: 'Такое устройство оказывает регистрируемое влияние на сознание и физиологию.', note_en: '“Registrable” means it could be measured; no text of the hub reports a measurement.', note_ru: '«Регистрируемое» значит, что его можно измерить; ни один текст хаба не приводит измерения.'}
+  claims: [c-artifacts-necessary-not-measured]
+
+- id: amulet
+  en: Amulet (and talisman)
+  ru: Амулет (и талисман)
+  first: 'амулет'
+  quotes:
+  - {text: artifacts, line: 13, ru: '“Амулет” — продукт высоких технологий и глубокого понимания процессов происходящих в биосфере и ноосфере планеты Земля', en_ours: 'An “Amulet” is a product of high technology and of a deep understanding of the processes in the biosphere and noosphere of the planet Earth'}
+  - {text: market, line: 101, ru: 'Обычный человек не в состоянии отличить Талисман от Амулета понять в чём разница и отличить заряд одного Талисмана от заряда другого Талисмана или определить отсутствие заряда', en_line: 99, en: 'An ordinary person is unable to distinguish a Talisman from an Amulet , understand the difference , discern the charge of one Talisman from the charge of another Talisman , or determine the lack of charge'}
+  - {text: chosen1, line: 67, ru: 'Этот глаз, исцелённый богом Тотом, стал могущественным амулетом, который носили фараоны.', en_ours: 'This eye, healed by the god Thoth, became a powerful amulet worn by the pharaohs.'}
+  differ_en: 'The market article says there is a difference between a talisman and an amulet but does not say what it is, and in another paragraph lists amulets among talismans ([market](market:87)).'
+  differ_ru: 'Статья о рынке говорит, что талисман и амулет различаются, но не говорит чем, а в другом абзаце приводит амулеты как пример талисманов ([рынок](market:87)).'
+  world:
+  - {support: no-data, en: 'A talisman carries a charge that a Mage can tell and an ordinary person cannot.', ru: 'Талисман несёт заряд, который маг различает, а обычный человек нет.', note_en: 'This could be tested blind; the texts describe no such test.', note_ru: 'Это можно проверить вслепую; тексты такой проверки не описывают.'}
+  claims: [c-artifacts-necessary-not-measured]
+
+- id: daat
+  en: DAAT (artificial Sephira)
+  ru: ДААТ (искусственная Сефира)
+  first: '\bдаат'
+  health: true
+  quotes:
+  - {text: covid, line: 137, ru: 'искусственная “Сефира Даат” создаваемая мо месту содержит частоты двух каналов “Гения Земли”. Эти каналы семнадцатый и пятнадцатый', en_ours: 'the artificial “Sephira Daat”, created on the spot, contains the frequencies of two channels of the “Genius of the Earth”. These channels are the seventeenth and the fifteenth'}
+  - {text: market, line: 143, ru: 'Кристалл ДААТ Ver. 2.0 выращенный по специальной Магической технологии', en_line: 141, en: 'Crystal DAAT Ver. 2.0 grown by special Magical technology'}
+  differ_en: 'In the memoir Daat is an artificial Sephira that is “created on the spot” and carries two channels; twelve days later the market article shows a grown crystal of that name. Neither text explains the word, which comes from Kabbalah.'
+  differ_ru: 'В воспоминаниях Даат — искусственная Сефира, которую создают на месте и которая несёт два канала; через двенадцать дней статья о рынке показывает под этим именем выращенный кристалл. Само слово пришло из каббалы, ни один из двух текстов его не объясняет.'
+  world:
+  - {support: no-data, en: 'The object contains the frequencies of two channels and sustains life in the body.', ru: 'Предмет содержит частоты двух каналов и поддерживает жизнь в теле.', note_en: 'The support offered is the author''s own account that it helped him: one person, no comparison.', note_ru: 'Опора — рассказ самого автора о том, что предмет ему помог: один человек, без сравнения.'}
+  claims: [c-daat-crystal-sold-before-study, c-artifacts-necessary-not-measured]
+
+- id: mage
+  en: Mage
+  ru: Маг
+  first: '\bмаг(и|ов|а|ам|ами)?\b'
+  quotes:
+  - {text: success, line: 63, ru: '“Каста Магов” содержит в себе четыре подкасты и эволюционирует отдельно от “Каст” людей по своим специфическим законам.', en_line: 63, en: 'The "Mage Cast" contains four subcasts and evolves separately from the "Casts" of people according to its specific laws.'}
+  - {text: society, line: 9, ru: '“Маги” пытаются в совершенстве использовать тот доступный им инструмент, который имеется в их распоряжении, а именно способность совершать работу “Сознанием”.', en_ours: '“Mages” try to use to perfection the instrument available to them, namely the ability to do work with “Consciousness”.'}
+  - {text: exist, line: 127, ru: 'Всё дело в слишком маленьком количестве настоящих Магов, знающих и изучающих Магию, как науку.', en_ours: 'It all comes down to the too small number of real Mages who know and study Magic as a science.'}
+  differ_en: 'A Mage is a member of a separate caste (2020), a person who studies Magic as a science (2023), and one who works with consciousness instead of the body (2024). The first is given by birth or evolution, the second can be learned.'
+  differ_ru: 'Маг — это член отдельной касты (2020), человек, изучающий магию как науку (2023), и тот, кто работает сознанием вместо тела (2024). Первое дано рождением или эволюцией, второму можно научиться.'
+  world:
+  - {support: no-data, en: 'Mages are a separate caste that evolves by its own laws.', ru: 'Маги — отдельная каста, которая развивается по своим законам.', note_en: 'The texts give no sign by which this could be checked from outside the school.', note_ru: 'Тексты не дают признака, по которому это можно проверить вне школы.'}
+  - {support: no-data, en: 'A Mage has a “Body of light” and no longer needs an active physical body.', ru: 'У мага есть «Тело света», и активное физическое тело ему больше не нужно.', note_en: 'Said in [The society of Magi](society:55); no observation is given.', note_ru: 'Сказано в тексте [«Социум магов»](society:55); наблюдений нет.'}
+  claims: [c-caste-doctrine-recurs]
+
+- id: caste
+  en: Caste
+  ru: Каста
+  first: '\bкаст(а|ы|е|у|ой|ам|ах|)\b'
+  quotes:
+  - {text: caste, line: 9, by: reference, ru: 'общее название социальных групп. Касты характеризуются эндогамией , наследственным закреплением и ограничениями по выбору профессии.', en_ours: 'a general name for social groups. Castes are marked by endogamy, hereditary membership and limits on the choice of occupation.'}
+  - {text: motivation, line: 9, ru: 'Все Мы не равны уже от рождения и по факту рождения', en_ours: 'We are all unequal from birth and by the fact of birth'}
+  - {text: success, line: 67, ru: 'Три “Касты” людей это “Работники”, “Купцы” и “Воины”.', en_line: 67, en: 'The three "Castes" of people are "Workers", "Merchants", and "Warriors".'}
+  - {text: eagle, line: 47, ru: 'структура головного мозга у всех людей различна, и очень специализированна, что кстати напрямую зависит от “Касты”', en_line: 47, en: 'the structure of the brain is different in all people, and highly specialized, which by the way directly depends on the "Caste"'}
+  - {text: caste, line: 49, ru: 'эта область соответствуют, как диапазону конкретной “Чакры” так и “Касты”', en_ours: 'this area corresponds both to the range of a particular “Chakra” and to a “Caste”'}
+  differ_en: 'The school separates its castes from the social ones. What makes a caste differs from text to text: birth, stages of evolution tied to the zodiac, brain anatomy, or the chakra where energy gathers.'
+  differ_ru: 'Школа отделяет свои касты от социальных. Что делает касту кастой, в текстах различается: рождение, ступени эволюции по знакам зодиака, анатомия мозга или чакра, где собирается энергия.'
+  world:
+  - {support: no-data, en: 'People are divided by birth into three castes, and a caste sets the work and values that suit them.', ru: 'Люди от рождения делятся на три касты, и каста задаёт подходящие им дело и ценности.', note_en: 'This is the school''s teaching about people''s worth and place, not a finding; ASRP does not present it as one.', note_ru: 'Это учение школы о месте людей, а не результат исследования; как результат ASRP его не подаёт.'}
+  - {support: no-data, en: 'The structure of the brain depends on the caste.', ru: 'Строение мозга зависит от касты.', note_en: 'The text retells a neuroscientist on differences between brains; nothing in it ties those differences to castes.', note_ru: 'Текст пересказывает нейробиолога о различиях между мозгами; с кастами эти различия в нём ничем не связаны.'}
+  claims: [c-caste-doctrine-recurs, c-caste-basis-axiom-vs-anatomy]
+
+- id: gaia
+  en: Gaia (the System)
+  ru: Гея (Система)
+  first: '\bге[яиюе]\b'
+  quotes:
+  - {text: attraction, line: 37, ru: 'планета Земля является живым супер организмом, имеющим собственное сверхсознание, не является собственно исключительно только гипотезой, а является аксиомой и непреложным фактом', en_line: 35, en: 'the planet Earth is a living superorganism with its own higher consciousness, is not merely a hypothesis but an axiom and an immutable fact'}
+  - {text: artifacts, line: 37, ru: 'Около пятидесяти лет “Гипотеза Геи” многими корифеями от официальной академической науки считалась псевдонаучной. Но в 2017 году её подтвердили результаты исследования нескольких университетов под руководством профессора Тима Лентона', en_ours: 'For about fifty years the “Gaia hypothesis” was considered pseudoscientific by many leading figures of official academic science. But in 2017 it was confirmed by the results of a study by several universities led by Professor Tim Lenton'}
+  - {text: donation, line: 9, ru: 'декларация намерений для “Геи” (системы)', en_ours: 'a declaration of intent for “Gaia” (the system)'}
+  differ_en: 'Within one week of 2020 the same idea is an axiom that needs no proof and a hypothesis confirmed by science. In 2021 Gaia is a “System” to which a person declares intent.'
+  differ_ru: 'В пределах одной недели 2020 года одна и та же мысль — аксиома, не требующая доказательства, и гипотеза, подтверждённая наукой. В 2021 году Гея — «Система», которой человек заявляет о намерениях.'
+  world:
+  - {support: not-supported, en: 'The Gaia hypothesis was confirmed by Lenton''s team.', ru: 'Гипотезу Геи подтвердила команда Лентона.', refs: [lenton2018], note_en: 'The article proposes mechanisms that “can help explain” how life regulates the environment. That is a model, not a confirmation, and its summary does not mention consciousness.', note_ru: 'Статья предлагает механизмы, которые «могут помочь объяснить», как жизнь регулирует среду. Это модель, а не подтверждение, и о сознании в её аннотации речи нет.'}
+  - {support: no-data, en: 'The planet has a consciousness of its own.', ru: 'У планеты есть собственное сознание.', note_en: 'The texts call it an axiom, that is, something they do not set out to prove.', note_ru: 'Тексты называют это аксиомой, то есть доказывать не берутся.'}
+  claims: [c-gaia-conscious-planet, c-gaia-peer-review-deferred]
+
+- id: system-channels
+  en: System channels (and the Genius of the planet)
+  ru: Системные каналы (и Гений планеты)
+  first: 'системн\w* канал'
+  quotes:
+  - {text: attraction, line: 13, ru: 'термин Гений—описывает не талантливого человека, а сознание или душу, в других интерпретациях “Дух планеты” или “Солнечной системы”', en_line: 11, en: 'the term Genius— describes not a talented person, but consciousness or soul, in other interpretations “Spirit of the planet” or “Solar system”'}
+  - {text: artifacts, line: 163, ru: 'так называемые “Системные Каналы” которые описывают “Великие Арканы” представляют собой магистрали передачи данных', en_ours: 'the so-called “System Channels”, which the “Major Arcana” describe, are data transmission lines'}
+  - {text: spell, line: 49, ru: 'еврейский алфавит состоящий из 22 двух букв—по числу измерений нашего “Гения” планеты “Земля” или “Геи”', en_line: 47, en: 'the Hebrew alphabet consisting of 22 letters—the number of dimensions of our “Genius” planet “Earth” or “Gaia”'}
+  differ_en: 'The 22 are channels in one text and dimensions in another. The course calls the comparison with a radio channel “the very first primitive approximation”.'
+  differ_ru: 'В одном тексте двадцать два — это каналы, в другом — измерения. Сравнение с радиоканалом сам курс называет «самым первым примитивным приближением».'
+  world:
+  - {support: no-data, en: 'The consciousness of the planet sends data through 22 channels.', ru: 'Сознание планеты передаёт данные по 22 каналам.', note_en: 'The number is matched to the Tarot and the alphabet; no signal or measurement is described.', note_ru: 'Число согласовано с Таро и алфавитом; ни сигнал, ни измерение не описаны.'}
+  claims: [c-system-channels-fifteenth-drift, c-gaia-conscious-planet]
+
+- id: tarot
+  en: Tarot
+  ru: Таро
+  first: '\bтаро\b'
+  quotes:
+  - {text: attraction, line: 231, ru: '6-й Великий Аркан Таро описывающий работу “6-го Системного канала Гения планеты земля”', en_line: 229, en: 'the 6th Major Arcanum of Tarot describing the operation of the "6th System Channel of the Genius of the Earth planet"'}
+  - {text: caste, line: 53, ru: 'каждая карта которой имеет тонкоматериальную структуру, связанную одной частью диапазона с одним из “Системных каналов Геи”, а другим с самим физическим объектом—картой', en_ours: 'each card of which has a subtle-material structure, linked by one part of its range to one of the “System channels of Gaia” and by the other to the physical object itself, the card'}
+  - {text: chosen1, line: 5, ru: '“Гадание”—этот термин, используемый в народном фольклоре, и являющийся в современном мире общеупотребительным, увы он совершенно не отражает природы, процессов и механизмов, которые реально используются', en_ours: '“Fortune-telling”, a term used in folklore and common in the modern world, alas does not at all reflect the nature, processes and mechanisms that are really used'}
+  differ_en: 'The cards describe channels in one text and are themselves connected to them in another. The school rejects the word “fortune-telling” and prefers “work with Tarot”.'
+  differ_ru: 'В одном тексте карты описывают каналы, в другом сами к ним подключены. Слово «гадание» школа отвергает и предлагает «работу с Таро».'
+  world:
+  - {support: no-data, en: 'A card is linked to a channel of the planet, so a layout gives reliable answers.', ru: 'Карта связана с каналом планеты, поэтому расклад даёт надёжный ответ.', note_en: 'No text gives an accuracy figure or a checked outcome of a layout.', note_ru: 'Ни один текст не приводит точности или проверенного исхода расклада.'}
+  claims: [c-tarot-precise-without-accuracy]
+
+- id: tree-of-sephiroth
+  en: Tree of Sephiroth
+  ru: Древо Сефирот
+  first: 'сефир'
+  quotes:
+  - {text: attraction, line: 223, ru: 'Древо Сефирот изображение которого расположено выше, описывает структуру “Гения планеты Земля” или “Сознание Геи”', en_line: 221, en: 'The Tree of Sephiroth whose image is located above, describes the structure of the Genius of the planet Earth or the Consciousness of Gaia'}
+  - {text: artifacts, line: 163, ru: 'Сефира Ход описывает Центр Хранения Данный, с ячейками-стойками, в этих ячейках расположены сервера на которых записаны параметры всех когда-либо воплощаемых личностей Монады человека', en_ours: 'the Sephira Hod describes a Data Storage Centre with rack cells; in these cells stand servers on which the parameters of all personalities ever incarnated by a person''s Monad are recorded'}
+  differ_en: 'The diagram comes from Kabbalah, to which the school links. The first text reads it as three columns of time (past, present, future); the course reads it as a data centre and calls that an analogy.'
+  differ_ru: 'Схема взята из каббалы, на которую школа ссылается. Первый текст читает её как три столпа времени (прошлое, настоящее, будущее), курс — как центр хранения данных и сам называет это аналогией.'
+  world:
+  - {support: no-data, en: 'The Tree shows how the consciousness of the planet is built and where past personalities are kept.', ru: 'Древо показывает, как устроено сознание планеты и где хранятся прошлые личности.', note_en: 'The course says that Magic knows this structure well; it does not say how it was found out.', note_ru: 'Курс говорит, что магии эта структура хорошо известна, но не говорит, как её узнали.'}
+  claims: [c-gaia-conscious-planet]
+
+- id: monad
+  en: Monad
+  ru: Монада
+  first: 'монад'
+  quotes:
+  - {text: attraction, line: 63, by: reference, ru: 'единое, как неделимое', en_line: 63, en: 'the one, as indivisible'}
+  - {text: attraction, line: 61, ru: 'Монада человека включена в Гений планеты Земля', en_line: 59, en: 'the Monad of a person is included in the Genius of planet Earth'}
+  - {text: success, line: 85, ru: 'в “Первой касте” человек рождается с целью в совершенстве овладеть своим телом, сформировать монаду', en_line: 85, en: 'in the “First Caste”, a person is born with the purpose of perfecting mastery of their body, forming a monad'}
+  - {text: cocoon, line: 31, ru: '“Тело животного ментала”, “Тело человеческого ментала”, “Тело сверх человеческого ментала” и “Тело божественного ментала” формируют “Монаду”', en_line: 31, en: '“Animal Mental Body”, “Human Mental Body”, “Superhuman Mental Body”, and “Divine Mental Body” form the “Monad”'}
+  differ_en: 'The dictionary meaning the school quotes is “indivisible”; in the cocoon lecture the monad is made of four bodies. Every person has one in the first text; in a later one it still has to be formed.'
+  differ_ru: 'В справке, которую цитирует школа, монада «неделима»; в лекции о коконе она состоит из четырёх тел. В первом тексте монада есть у каждого человека, в более позднем её ещё нужно сформировать.'
+  world:
+  - {support: no-data, en: 'Every person has a monad that outlives the body and returns in another one.', ru: 'У каждого человека есть монада, которая переживает тело и возвращается в другом.', note_en: 'The course says that scientific publications on reincarnation are in another post of the author ([course](artifacts:147)); they are not named in the hub''s text.', note_ru: 'Курс говорит, что научные публикации о перерождении приведены в другом посте автора ([курс](artifacts:147)); в тексте хаба они не названы.'}
+  claims: [c-mechanisms-deferred-to-own-articles]
+
+- id: subtle-bodies
+  en: Subtle bodies (the seven bodies)
+  ru: Тонкие тела (семь тел)
+  first: 'тонки\w*(-многомерн\w*)? тел|семи тел'
+  quotes:
+  - {text: attraction, line: 93, ru: 'физическое тело человека рассматривается всего лишь, как один из элементов довольно сложного комплекса сопряжений состоящего из семи тел', en_line: 91, en: 'the physical body of a person is seen only as one element of a rather complex complex of conjunctions consisting of seven bodies'}
+  - {text: attraction, line: 99, ru: 'Магия рассматривает каждое из этих семи тел, как полноценные тела, имеющие свои органы восприятия, массу, структуру', en_line: 97, en: 'Magic considers each of these seven bodies as complete bodies with their perception organs, mass, structure'}
+  - {text: cocoon, line: 85, ru: '“Эфирное тело”, “Астральное тело” и “Ментальные тела” представляют собой отдельные области “Энергетического тела”', en_line: 85, en: 'The “Etheric Body”, “Astral Body”, and “Mental Bodies” represent separate areas of the “Energy Body”'}
+  - {text: psychokinesis, line: 19, ru: 'существование в “Магии” “Тела света Мага” или “Ментального тела Мага” , равно как и других тонких тел могут иметь вполне научное основание', en_ours: 'the existence in “Magic” of the “Mage''s Body of light” or the “Mage''s Mental body”, as well as of other subtle bodies, may well have a scientific basis'}
+  differ_en: 'In 2020 these are seven complete bodies with their own mass and organs; in March 2021 the subtle ones are areas of a single energy body. The October 2021 essay says only that they “may” have a scientific basis.'
+  differ_ru: 'В 2020 году это семь полноценных тел со своей массой и органами; в марте 2021 года тонкие тела — области одного энергетического тела. Эссе октября 2021 года говорит лишь, что научное основание у них «может» быть.'
+  world:
+  - {support: no-data, en: 'Subtle bodies have mass and organs of perception.', ru: 'У тонких тел есть масса и органы восприятия.', note_en: 'Mass can be measured; the texts report no measurement and refer to the author''s book.', note_ru: 'Массу можно измерить; тексты измерений не приводят и отсылают к книге автора.'}
+  - {support: not-supported, en: 'Mitogenetic radiation gives subtle bodies a scientific basis.', ru: 'Митогенетическое излучение даёт тонким телам научное основание.', refs: [volodyaev2015], note_en: 'The review accepts that living systems emit very weak ultraviolet light and says that its biological effects are hard to reproduce. Its summary says nothing about subtle bodies.', note_ru: 'Обзор признаёт, что живые системы испускают очень слабый ультрафиолет, и говорит, что его биологическое действие трудно воспроизвести. О тонких телах в аннотации речи нет.'}
+  claims: [c-seven-bodies]
+
+- id: chakras
+  en: Chakras
+  ru: Чакры
+  first: 'чакр'
+  quotes:
+  - {text: attraction, line: 119, ru: 'Чакры подобны разъёмам компьютера, от разъёмов питания о различных разъёмов данных и виде вывода', en_line: 117, en: 'Chakras are similar to computer ports, from power ports to various data and video output ports'}
+  - {text: crystals, line: 7, by: retelling, ru: 'Что касается чакр, автор отвергает их мистическое представление, как неких энергетических вихрей, предлагая модель нейро-эндокринных центров.', en_ours: 'As for chakras, the author rejects their mystical picture as some kind of energy vortices and proposes a model of neuro-endocrine centres.'}
+  - {text: crystals, line: 43, ru: 'Такое сопоставление рассматривается как гипотеза, основанная на пространственной колокации и на параллелях в функциональных ролях', en_ours: 'This mapping is regarded as a hypothesis based on spatial co-location and on parallels in functional roles'}
+  differ_en: 'In 2020 chakras are connectors between a person''s seven bodies. The 2025 article sets them beside nerve plexuses and glands and calls that a hypothesis. The author who “rejects” the mystical picture there is Federico Emmanuel Miraglia, whose paper it retells; the school itself has not withdrawn its 2020 teaching.'
+  differ_ru: 'В 2020 году чакры — разъёмы между семью телами человека. Статья 2025 года сопоставляет их с нервными сплетениями и железами и называет это гипотезой. Автор, который там «отвергает» мистическое представление, — Federico Emmanuel Miraglia, его работу статья пересказывает; сама школа от учения 2020 года не отказывалась.'
+  world:
+  - {support: no-data, en: 'Chakras connect the subtle bodies to the physical one.', ru: 'Чакры соединяют тонкие тела с физическим.', note_en: 'A comparison with a computer, no observation.', note_ru: 'Сравнение с компьютером, наблюдений нет.'}
+  - {support: unsettled, en: 'Chakras correspond to nerve plexuses and endocrine glands.', ru: 'Чакры соответствуют нервным сплетениям и эндокринным железам.', note_en: 'The article itself calls it a hypothesis. The plexuses and glands are real; that a tradition placed its points near them does not show that chakras exist.', note_ru: 'Статья сама называет это гипотезой. Сплетения и железы существуют; то, что традиция поместила свои точки рядом с ними, существования чакр не показывает.'}
+  claims: [c-chakra-gland-map, c-research-register-hedges]
+
+- id: totem
+  en: Totem (magical animal of power)
+  ru: Тотем (магическое животное силы)
+  first: 'тотем'
+  quotes:
+  - {text: covid, line: 85, ru: 'у каждого вида есть “Эгрегор Вида” этот эгрегор или супер организм, или организм третьего порядка называется “Тотем”', en_line: 83, en: 'each species has "Species Egregore", this egregore, or super organism, or organism of the third order is called "Totem"'}
+  - {text: totem, line: 59, ru: 'животные не имеют своего индивидуального сознания, как скажем “Человек” а объединены в некоторое сверх сознание именуемое “Магами” “Тотем”', en_ours: 'animals have no individual consciousness of their own, as, say, a “Human” has, but are united in a certain super-consciousness that “Mages” call the “Totem”'}
+  - {text: totem, line: 91, ru: '“Тотемом” такого человека будет “Животное” из которого эта “Монада” свормировалась', en_ours: 'the “Totem” of such a person will be the “Animal” from which this “Monad” was formed'}
+  differ_en: 'The totem of a species is told the same way in both texts. The 2021 article adds a second meaning: a person''s own animal, from whose species their monad came.'
+  differ_ru: 'Тотем вида оба текста описывают одинаково. Статья 2021 года добавляет второе значение: собственное животное человека, из вида которого вышла его монада.'
+  world:
+  - {support: no-data, en: 'Animals have no consciousness of their own; the species has one.', ru: 'У животных нет собственного сознания, оно одно на вид.', note_en: 'The article calls it a discovery of ancient civilisations and names no source.', note_ru: 'Статья называет это открытием древних цивилизаций и не называет источника.'}
+  - {support: unsettled, en: 'Animals sense earthquakes in advance because the Totem withdraws them.', ru: 'Животные заранее чувствуют землетрясение, потому что их уводит Тотем.', refs: [woith2018], note_en: 'The review covers 180 publications and over 700 reports of unusual animal behaviour, but only 14 published time series; it suggests that part of the reports relate to foreshocks. Its summary does not mention a totem.', note_ru: 'Обзор охватывает 180 публикаций и более 700 сообщений о необычном поведении животных, но рядов наблюдений опубликовано только 14; часть сообщений он связывает с форшоками. О тотеме в аннотации речи нет.'}
+  claims: [c-totem-earthquake-consistent]
+
+- id: egregore
+  en: Egregore
+  ru: Эгрегор
+  first: 'эгрегор'
+  quotes:
+  - {text: totem, line: 51, ru: 'они образуются большим скоплением существ имеющих или способных иметь сознание по средствам систем биологической связи', en_line: 49, en: 'they are formed by a large accumulation of beings having or capable of having consciousness through biological communication systems'}
+  - {text: totem, line: 71, ru: 'сознания людей собраны в единый “Эгрегор” вида, расы, народности, религии, страны, профессии и тому подобное', en_line: 69, en: 'human consciousness is gathered into a unified "Egregore" of species, races, nationalities, religions, countries, professions, and the like'}
+  - {text: totem, line: 105, ru: '10-ть и более мужчин с Ян—энергетикой , объединённых единым намерением, скажем в процессе молитвы, способны сформировать собственный сверхорганизм— “Эгрегор”', en_line: 99, en: '10 or more men with Yan energy , united by a common intention, let''s say in the process of prayer, are able to form their own superorganism - ''Egregore'''}
+  differ_en: 'One article uses three sizes: a “large accumulation” of beings, a whole country or profession, and ten men at prayer. The school notes that the writer Vadim Zeland calls the same thing “pendulums”.'
+  differ_ru: 'В одной статье три масштаба: «большое скопление» существ, целая страна или профессия и десять молящихся мужчин. Школа замечает, что писатель Вадим Зеланд называет то же самое «маятниками».'
+  world:
+  - {support: no-data, en: 'A group of minds forms a superorganism that can act on the planet.', ru: 'Группа сознаний образует сверхорганизм, способный действовать на планету.', note_en: 'Neither the threshold of ten men nor any effect is backed by an observation.', note_ru: 'Ни порог в десять мужчин, ни какое-либо действие наблюдениями не подкреплены.'}
+
+- id: pineal-gland
+  en: Pineal gland (epiphysis)
+  ru: Эпифиз (шишковидная железа)
+  first: 'эпифиз|шишковидн'
+  health: true
+  quotes:
+  - {text: dimensions, line: 77, ru: 'Эпифиз—это небольшая непарная эндокринная железа, которая находится в геометрическом центре мозга между двумя его полушариями.', en_line: 77, en: 'The pineal gland is a small unpaired endocrine gland located at the geometric center of the brain between its two hemispheres.'}
+  - {text: dimensions, line: 65, ru: 'Эпифиз или орган многомерного восприятия', en_line: 65, en: 'Pineal Gland or the Organ of Multidimensional Perception'}
+  - {text: covid, line: 149, ru: 'Мне удалось выяснить, что к двадцати пяти годам у большинства людей она погибает', en_ours: 'I managed to find out that by the age of twenty-five it dies in most people'}
+  differ_en: 'The same lecture gives the textbook gland and, in its heading, an “organ of multidimensional perception”. The memoir adds that the gland dies by the age of 25; the adrenochrome lecture says the same and names prolonged stress as what keeps it alive ([adrenochrome](adrenochrome:194)).'
+  differ_ru: 'Одна и та же лекция даёт железу из учебника и, в заголовке, «орган многомерного восприятия». Воспоминания добавляют, что железа погибает к 25 годам; лекция об адренохроме говорит то же и называет длительный стресс тем, что сохраняет её живой ([адренохром](adrenochrome:194)).'
+  world:
+  - {support: supported, en: 'The pineal gland is a small gland of the brain that produces melatonin.', ru: 'Эпифиз — небольшая железа в мозге, она вырабатывает мелатонин.', refs: [nichols2018], note_en: 'The review names making melatonin as its principal function.', note_ru: 'Обзор называет выработку мелатонина её главной функцией.'}
+  - {support: partly, en: 'Fluoride builds up in the pineal gland and is a heavy poison for it.', ru: 'Фтор накапливается в эпифизе и является для него тяжёлым ядом.', refs: [luke2001], note_en: 'The study found fluoride in the glands of 11 aged people after death, more where there was more calcium. Its summary does not report that fluoride harmed the gland.', note_ru: 'Исследование нашло фтор в железах 11 пожилых людей после смерти, и тем больше, чем больше было кальция. О вреде фтора для железы в аннотации не сказано.'}
+  - {support: no-data, en: 'The gland perceives other dimensions; it dies by 25 and can be “resuscitated”.', ru: 'Железа воспринимает иные измерения; она погибает к 25 годам, и её можно «реанимировать».', note_en: 'The memoir speaks of a “full-scale scientific study” by the author; the hub has no data or publication of it.', note_ru: 'Воспоминания говорят о «полномасштабном научном исследовании» автора; его данных или публикации в хабе нет.'}
+  claims: [c-pineal-organ-of-magic, c-chakra-gland-map]
+
+- id: dmt
+  en: DMT (dimethyltryptamine)
+  ru: ДМТ (диметилтриптамин)
+  first: 'диметилтриптамин|\bDMT\b'
+  health: true
+  quotes:
+  - {text: dimensions, line: 472, ru: 'эндогенный психоделик, вырабатывающийся именно пинеальной железой или эпифизом, во время фазы быстрого сна', en_ours: 'an endogenous psychedelic produced precisely by the pineal gland, or epiphysis, during the REM sleep phase'}
+  - {text: dimensions, line: 536, ru: 'поэтому сразу было высказано предположение, что DMT может играть главную роль в возникновении сновидений', en_line: 532, en: 'thus an assumption was immediately made that DMT may play a key role in the occurrence of dreams'}
+  - {text: assembly, line: 101, ru: 'именно он вырабатывается в процессе “Сновиденья” на ряду с другими гормонами', en_ours: 'it is precisely this that is produced in the course of “Dreaming”, along with other hormones'}
+  differ_en: 'The September 2020 lecture states the source as a fact and the role in dreams as an assumption. The November lecture states production during dreaming as a fact and says that DMT shifts the Assembly Point.'
+  differ_ru: 'Лекция сентября 2020 года подаёт источник как факт, а роль в снах — как предположение. Лекция ноября подаёт выработку во время сновидений как факт и говорит, что ДМТ сдвигает точку сборки.'
+  world:
+  - {support: not-supported, en: 'The pineal gland produces DMT during REM sleep, and DMT causes dreams.', ru: 'Эпифиз вырабатывает ДМТ в фазе быстрого сна, и ДМТ вызывает сны.', refs: [nichols2018, dean2019], note_en: 'The review concludes that the evidence is not consistent with these ideas and that the traces found in the brain are too small to be psychoactive. In rats, DMT levels in the cortex were similar with and without the pineal gland.', note_ru: 'Обзор заключает, что данные с этими идеями не согласуются, а найденные в мозге следы слишком малы для психоактивного действия. У крыс уровень ДМТ в коре был сходным и с эпифизом, и без него.'}
+  - {support: supported, en: 'DMT given by injection markedly changes the brain''s electrical activity.', ru: 'ДМТ, введённый в вену, заметно меняет электрическую активность мозга.', refs: [timmermann2019], note_en: 'Placebo comparison, 13 volunteers: weaker alpha and beta rhythms, more varied signals. The lecture says the journal was Nature; it was Scientific Reports. The article is about a drug, not about sleep.', note_ru: 'Сравнение с плацебо, 13 добровольцев: слабее альфа- и бета-ритмы, разнообразнее сигнал. Лекция называет журналом Nature; на самом деле это Scientific Reports. Статья о веществе, а не о сне.'}
+  claims: [c-real-papers-used-by-analogy]
+
+- id: adrenochrome
+  en: Adrenochrome
+  ru: Адренохром
+  first: 'адренохром'
+  health: true
+  quotes:
+  - {text: adrenochrome, line: 170, ru: 'является одним из продуктов окисления адреналина свободными радикалами', en_line: 165, en: 'is one of the oxidation products of adrenaline free radicals'}
+  - {text: adrenochrome, line: 112, ru: 'Адренохром образующийся в процессе окисления адреналина выполняет функцию преодоления гематоэнцефалического барьера и активации работы мозга.', en_line: 107, en: 'Adrenochrome formed during the oxidation of adrenaline performs the function of overcoming hematoencephalic barrier and activating brain function.'}
+  - {text: adrenochrome, line: 194, ru: 'Именно адренохром проникая за ГЕМАТОЭНЦЕФАЛИЧЕСКИЙ БАРЬЕР, увеличивает скорость вычислительных процессов ГОЛОВНОГО МОЗГА', en_line: 189, en: 'It is adrenochrome penetrating through the BLOOD-BRAIN BARRIER, increases the speed of computational processes of the BRAIN'}
+  differ_en: 'The word means one thing throughout, a product of adrenaline. What changes inside the lecture is its role: a chemical in one paragraph, the key to the “Magical state” in another.'
+  differ_ru: 'Слово везде значит одно: продукт адреналина. Внутри лекции меняется его роль: в одном абзаце это вещество, в другом — ключ к «Магическому состоянию».'
+  world:
+  - {support: supported, en: 'Adrenochrome forms from adrenaline.', ru: 'Адренохром образуется из адреналина.', refs: [smythies2002], note_en: 'The review also gives evidence that it may occur in the brain.', note_ru: 'Обзор приводит и данные о том, что он может встречаться в мозге.'}
+  - {support: no-data, en: 'Adrenochrome speeds up the brain and opens the “Magical state”.', ru: 'Адренохром ускоряет мозг и открывает «Магическое состояние».', note_en: 'The review speaks of early experiments in which volunteers reported psychosis-like effects, and discusses them in connection with schizophrenia. The lecture gives no data of its own.', note_ru: 'Обзор говорит о ранних опытах, где у добровольцев отмечали психозоподобные эффекты, и рассматривает их в связи с шизофренией. Своих данных лекция не приводит.', refs: [smythies2002]}
+  - {support: no-data, en: 'After controlled breathing, lack of oxygen does no harm.', ru: 'После управляемого дыхания нехватка кислорода не вредит.', note_en: 'The lecture gives no data for this ([adrenochrome](adrenochrome:154)). Lack of oxygen is dangerous; do not try to reproduce it.', note_ru: 'Данных для этого лекция не приводит ([адренохром](adrenochrome:154)). Нехватка кислорода опасна; не пытайтесь это повторить.'}
+  claims: [c-adrenochrome-article-reused, c-breath-ph-opens-access, c-pineal-organ-of-magic]
+
+- id: magical-state
+  en: Magical state (the fourth mode)
+  ru: Магическое состояние (четвёртый режим)
+  first: 'магическ\w* состояни'
+  health: true
+  quotes:
+  - {text: adrenochrome, line: 112, ru: 'четвёртый базовый рабочий режим называемый “Магическим состоянием”', en_line: 107, en: 'the fourth basic working mode called "Magical State"'}
+  - {text: adrenochrome, line: 194, ru: 'всем четырём состояниям СОЗНАНИЯ которые подробно изучаются на курсе — БОДРСТВОВАНИЕ, СОН, ОСОЗНАННЫЕ СНОВИДЕНИЯ, МАГИЧЕСКИЕ СОСТОЯНИЯ', en_line: 189, en: 'all four states of CONSCIOUSNESS that are extensively studied in the course - AROUSAL, SLEEP, LUCID DREAMS, MAGICAL STATES'}
+  - {text: dimensions, line: 528, ru: 'авторы исследования характеризуют такое состояние как “сон во время бодрствования”. что согласно нашему курсу относиться к ЧЕТВЕРТОМУ РЕЖИМУ РОБОТЫ ГОЛОВНОГО МОЗГА и СОЗНАНИЯ, а именно к МАГИЧЕСКИМ СОСТОЯНИЯМ', en_line: 524, en: 'the study authors characterize this state as “dreaming while awake”, which according to our course relates to the FOURTH MODE OF BRAIN OPERATION and CONSCIOUSNESS, specifically to MAGICAL STATES'}
+  differ_en: 'The first three states are waking, sleep and lucid dreams. The fourth is reached through adrenochrome in one lecture and equated with the effect of DMT in the next, three days later.'
+  differ_ru: 'Первые три состояния — бодрствование, сон и осознанные сновидения. Четвёртого в одной лекции достигают через адренохром, а в следующей, через три дня, его приравнивают к действию ДМТ.'
+  world:
+  - {support: no-data, en: 'The brain has a fourth mode in which consciousness changes objective reality.', ru: 'У мозга есть четвёртый режим, в котором сознание меняет объективную реальность.', refs: [timmermann2019], note_en: 'The study the lecture leans on records brain rhythms under a drug; the link to the “fourth mode” is made “according to our course”.', note_ru: 'Исследование, на которое опирается лекция, записывает ритмы мозга под действием вещества; связь с «четвёртым режимом» сделана «согласно нашему курсу».'}
+  - {support: partly, en: 'Consciousness can control the autonomic nervous system.', ru: 'Сознание может управлять вегетативной нервной системой.', refs: [kox2014, muzik2018], note_en: 'The lecture on [access to the subconscious](access:65) calls this a “direct indication”. In the first study 12 trained volunteers deliberately raised their adrenaline and had a weaker immune reaction than 12 untrained ones; the second is a case study of one man. That is influence on some responses, not general control.', note_ru: 'Лекция о [доступе к подсознанию](access:65) называет это «прямым указанием». В первом исследовании 12 обученных добровольцев намеренно подняли себе адреналин, и иммунная реакция у них была слабее, чем у 12 необученных; второе — случай одного человека. Это влияние на отдельные реакции, а не управление вообще.'}
+  claims: [c-ans-control-stronger-than-sources, c-real-papers-used-by-analogy]
+
+- id: dreaming
+  en: Dreaming (the Art of Dreaming, the Double)
+  ru: Сновиденье (Искусство сновиденья, Дубль)
+  first: 'искус+\w* снов|осознанн\w* сно'
+  quotes:
+  - {text: society, line: 59, ru: 'Формирование “Тела света” так же возможно и через так называемое “Сновиденье” при овладении “Искусством сновиденья”, не только через практики медитации, и тут речь идёт об “Осознанных сновидениях”', en_ours: 'The “Body of light” can also be formed through so-called “Dreaming”, by mastering the “Art of Dreaming”, not only through meditation; and here we are speaking of “Lucid dreams”'}
+  - {text: society, line: 67, by: castaneda, ru: 'Дубль—это сам маг, развившийся через свои сновидения', en_ours: 'The double is the sorcerer himself, developed through his dreaming'}
+  - {text: assembly, line: 235, ru: 'при определённый сильных изменённых состояниях сознания, как сон, осознанное сновидение … человек может потерять возможность полноценной самоидентификации', en_ours: 'in certain strong altered states of consciousness, such as sleep or lucid dreaming … a person may lose the ability to fully identify themselves'}
+  differ_en: 'The name of the course and the “double” come from Castaneda. The 2024 text calls lucid dreams the way to a “Body of light”; the 2020 lecture warns that sleep and lucid dreams, among other states, can break a person''s memory of who they are ([Assembly Point](assembly:235)).'
+  differ_ru: 'Название курса и «дубль» пришли от Кастанеды. Текст 2024 года называет осознанные сновидения путём к «Телу света»; лекция 2020 года предупреждает, что сон и осознанное сновидение, среди других состояний, могут лишить человека памяти о том, кто он ([«Точка сборки»](assembly:235)).'
+  world:
+  - {support: supported, en: 'A person can know that they are dreaming while they dream.', ru: 'Человек может знать, что видит сон, пока его видит.', refs: [konkoly2021], note_en: 'Sleepers in REM sleep understood an experimenter''s questions and answered them.', note_ru: 'Спящие в фазе быстрого сна понимали вопросы экспериментатора и отвечали на них.'}
+  - {support: no-data, en: 'Lucid dreams form a second body, a “double”.', ru: 'Осознанные сновидения формируют второе тело, «дубль».', note_en: 'The support offered is a passage from Castaneda''s “Tales of Power”.', note_ru: 'Опора — отрывок из «Сказок о силе» Кастанеды.'}
+
+- id: biological-communication
+  en: Biological communication (biological mainframe)
+  ru: Биологическая связь (биологический мейнфрейм)
+  first: 'биологическ\w* связ'
+  quotes:
+  - {text: dreams, line: 9, ru: 'активные правые полушария головного мозга и подкорки всех спящих людей во время “Фазы быстрого сна” объединяются по средствам систем биологической связи в единую сеть, образуя своего рода биологический мэйнфрейм', en_ours: 'the active right hemispheres and subcortex of all people asleep in the “REM phase” unite through systems of biological communication into a single network, forming a kind of biological mainframe'}
+  - {text: dreams, line: 84, by: retelling, ru: 'феномен дистантных межклеточных взаимодействий реализуется посредством электромагнитного канала связи', en_ours: 'the phenomenon of distant interactions between cells works through an electromagnetic communication channel'}
+  - {text: adrenochrome, line: 112, ru: 'вследствие их коллективной работы и взаимодействия по системам биологической связи, о которой подробно рассказано в одной из лекций данного курса, образуют такие макро проявления как погода, землетрясения', en_ours: 'as a result of their collective work and interaction through systems of biological communication, described in detail in one of the lectures of this course, they form such macro phenomena as weather and earthquakes'}
+  differ_en: 'The scale grows from cells exchanging light, through rabbits a few kilometres apart, to all sleeping people and, in another lecture, to weather and earthquakes.'
+  differ_ru: 'Масштаб растёт: от клеток, обменивающихся светом, через кроликов в нескольких километрах друг от друга ко всем спящим людям, а в другой лекции — к погоде и землетрясениям.'
+  world:
+  - {support: unsettled, en: 'Cells act on each other at a distance through very weak light.', ru: 'Клетки действуют друг на друга на расстоянии через очень слабый свет.', refs: [volodyaev2015], note_en: 'The emission is considered real; its biological effects are hard to reproduce.', note_ru: 'Излучение считается реальным, его биологическое действие трудно воспроизвести.'}
+  - {support: unsettled, en: 'Soviet experiments of 1967 showed a link between rabbits at a distance.', ru: 'Советские опыты 1967 года показали связь между кроликами на расстоянии.', note_en: 'The lecture retells the results in detail ([535 periods, over 70 % classified correctly](dreams:114)). The original report was not opened for this page, and the lecture names no independent repetition.', note_ru: 'Лекция подробно пересказывает результат ([535 периодов, более 70 % определены верно](dreams:114)). Исходный отчёт для этой страницы не открывали, а независимого повторения лекция не называет.'}
+  - {support: no-data, en: 'The brains of all sleeping people form one network.', ru: 'Мозги всех спящих людей образуют одну сеть.', note_en: 'The lecture cites no study of sleeping people for this.', note_ru: 'Исследования спящих людей лекция для этого не приводит.'}
+  claims: [c-planet-wide-brain-sync, c-soviet-biocommunication-shared-sources]
+
+- id: charon
+  en: Charon (and Limbo)
+  ru: Харон (и Лимб)
+  first: 'харон|\bлимб'
+  health: true
+  quotes:
+  - {text: artifacts, line: 129, ru: 'Хароном называется энергоинформационный поток, текущий внутри “Системы сознания Геи” по направлению из настоящего времени в ЛИМБ', en_ours: 'Charon is the name of an energy-information flow running inside the “System of Gaia''s consciousness” from the present time into LIMBO'}
+  - {text: artifacts, line: 147, ru: 'это структура осуществляющее хранение сознаний или правильней сказать монад циркулирующих в системе перерождений', en_ours: 'it is a structure that stores consciousnesses, or, more correctly, monads circulating in the system of rebirths'}
+  - {text: society, line: 94, ru: 'он умрёт его “Ментальное тело” и “Сознание” уйдут в “Лимб” (“Сефира Ход”), и тогда “Маг” родится заново в другом теле', en_ours: 'he will die, his “Mental body” and “Consciousness” will go to “Limbo” (“Sephira Hod”), and then the “Mage” will be born again in another body'}
+  differ_en: 'The course itself sets the Greek ferryman against the school''s “flow”. Limbo is the same storage of monads in the 2020 and 2024 texts.'
+  differ_ru: 'Курс сам противопоставляет греческого перевозчика «потоку» школы. Лимб в текстах 2020 и 2024 годов — одно и то же хранилище монад.'
+  world:
+  - {support: no-data, en: 'After death a flow carries the monad to a storage from which it is born again.', ru: 'После смерти поток уносит монаду в хранилище, откуда она рождается снова.', note_en: 'The texts offer no observation.', note_ru: 'Наблюдений тексты не приводят.'}
+  - {support: no-data, en: 'A specially made coin eases the pain of a dying person.', ru: 'Специально изготовленная монета снимает боль у умирающего.', note_en: 'Said in [the course](artifacts:183) without cases or data. It does not replace medical care.', note_ru: 'Сказано в [курсе](artifacts:183) без случаев и данных. Медицинской помощи это не заменяет.'}
+  claims: [c-artifacts-necessary-not-measured]
+
+- id: spell
+  en: Spell
+  ru: Заклинание
+  first: 'заклинан'
+  quotes:
+  - {text: market, line: 97, ru: 'Только Маг способен отличить различные заклинания, какое является более простым и соответственно стоит дешевле, а какое является более сложным и по этому стоит дороже.', en_line: 95, en: 'Only Wizard is able to distinguish between different spells, which one is simpler and therefore cheaper, and which one is more complex and therefore more expensive.'}
+  - {text: spell, line: 3, ru: 'книга, художественный фильм или музыкальное произведение могут являться “Заклинанием” и воздействуя на субъект способны изменять у него положение “Точки сборки”', en_line: 3, en: 'a book, a movie, or a musical piece can be a ''Spell'' and by influencing the subject, capable of changing their ''Assemblage Point'' position'}
+  - {text: spell, line: 19, ru: 'И в зависимости от того, кто именно его произносит, зависит и то, сработает оно или нет, и как именно оно сработает.', en_line: 19, en: 'Depending on who exactly is uttering it, it determines whether it will work or not, and how it will work.'}
+  differ_en: 'In 2020 a spell is an item on a market that differs in complexity. In 2021 it is anything that shifts the Assembly Point, a film or a piece of music included, and also a spoken phrase whose effect depends on the speaker.'
+  differ_ru: 'В 2020 году заклинание — товар рынка, который различается сложностью. В 2021 году это всё, что сдвигает точку сборки, вплоть до фильма или музыки, и вместе с тем фраза, действие которой зависит от говорящего.'
+  world:
+  - {support: no-data, en: 'A spell works, and whether it does depends on who says it.', ru: 'Заклинание действует, и это зависит от того, кто его произносит.', note_en: 'Put this way, a failure can always be explained by the speaker, so the text gives no way to test it.', note_ru: 'В такой форме неудачу всегда можно объяснить говорящим, поэтому способа проверки текст не даёт.'}
+  claims: [c-assembly-point-central, c-mechanisms-deferred-to-own-articles]
+
+- id: electronic-voice
+  en: Electronic voice phenomenon (EVP)
+  ru: Феномен электронного голоса (EVP)
+  first: 'электронн\w* голос|\bEVP\b'
+  quotes:
+  - {text: voice, line: 65, by: retelling, ru: 'записал тысячи голосов с другого плана реальности, принадлежавших умершим людям', en_line: 63, en: 'recorded thousands of voices from another plane of reality, belonging to deceased people'}
+  - {text: voice, line: 385, ru: 'пока полноценная технология связи с тонким миром остается доступной лишь узкому кругу лиц', en_line: 375, en: 'while full-fledged technology for communication with the thin world remains available only to a narrow circle of individuals'}
+  - {text: voice, line: 13, ru: 'позволят построить устойчивый канал связи между Мирами Ход и Малкут', en_line: 11, en: 'allow to build a sustainable channel of communication between the Worlds of Hod and Malkuth'}
+  differ_en: 'One text of the hub is about this. Inside it, communication with the dead is a hope for the future in the dedication and an existing technology of a few in the conclusion.'
+  differ_ru: 'Об этом один текст хаба. Внутри него связь с умершими в посвящении — надежда на будущее, а в заключении — уже существующая технология немногих.'
+  world:
+  - {support: not-supported, en: 'Recordings contain the voices of dead people.', ru: 'На записях есть голоса умерших людей.', refs: [baruss2001, nees2014], note_en: 'An attempt to repeat the effect, 81 sessions and about 60 hours of tape, found nothing that merited being called anomalous. In an experiment, people told they were hearing paranormal recordings heard voices more often and agreed little on the words.', note_ru: 'Попытка повторить эффект, 81 сеанс и около 60 часов записи, не нашла ничего, что стоило бы назвать аномальным. В эксперименте люди, которым говорили о паранормальных записях, чаще слышали голоса и мало сходились в словах.'}
+  claims: [c-closed-elite-markets]
+
+- id: donation
+  en: Donation
+  ru: Donation (пожертвование)
+  first: 'donation'
+  quotes:
+  - {text: donation, line: 3, ru: 'В переводе с английского “Donation”— это пожертвование.', en_ours: 'Translated from English, “Donation” is an offering.'}
+  - {text: donation, line: 9, ru: 'Прежде всего “Donation” это декларация намерений для “Геи” (системы)', en_ours: 'First of all, “Donation” is a declaration of intent for “Gaia” (the system)'}
+  - {text: donation, line: 52, ru: 'важны не деньги, а декларация намерений, путь и приобретённая структура сознания', en_ours: 'what matters is not the money but the declaration of intent, the path and the structure of consciousness acquired'}
+  - {text: donation, line: 34, ru: 'Чем сильнее человеку хочется не платить ничего тем сильнее эта битва и тем ниже его “Каста”, тем хуже его материальное положение.', en_ours: 'The more strongly a person wants to pay nothing, the stronger this battle and the lower their “Caste”, the worse their material situation.'}
+  differ_en: 'Earlier texts use the word in a closing line that asks readers to support the author. The 2021 article turns it into a teaching about intent, caste and growth.'
+  differ_ru: 'В более ранних текстах слово стоит в последней строке, где читателя просят поддержать автора. Статья 2021 года превращает его в учение о намерении, касте и росте.'
+  world:
+  - {support: no-data, en: 'Unwillingness to pay shows a lower caste and goes with a worse financial situation; paying develops consciousness.', ru: 'Нежелание платить говорит о низкой касте и связано с худшим материальным положением, а платёж развивает сознание.', note_en: 'No data in the article, and its author is the one who receives the donation. The page repeats these words as a teaching, not as a request to pay.', note_ru: 'Данных в статье нет, а получатель пожертвования — сам её автор. Страница передаёт эти слова как учение, а не как просьбу платить.'}
+  claims: [c-commercial-frame, c-caste-doctrine-recurs]
