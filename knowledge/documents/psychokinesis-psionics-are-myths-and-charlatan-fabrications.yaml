@@ -74,14 +74,14 @@ document:
     note_ru: Тот же вопрос (существуют ли магия или паранормальные способности) рассматривается в школе; текстовой ссылки
       нет.
   links_research:
-  - target: research-hub:c-percipient-and-psi-style-reports-unestablished
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-pk-stargate-cia
-  - target: research-hub:c-em-schumann-mechanism-is-hypothesis
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-pk-rem-single-network
+    strength: unknown
   links_other_hubs:
   - target: 'course: The Art of Dreaming (first gates)'
     relation: promotes
