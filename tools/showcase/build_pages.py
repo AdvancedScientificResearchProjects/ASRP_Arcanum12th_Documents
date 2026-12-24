@@ -149,9 +149,11 @@ def lower_first(s):
 
 
 # The one wording of what `proven` means wherever the status is shown (README, guide/KNOWLEDGE*, knowledge views).
-# Only the label is glossed; the schema value `proven` is not renamed.
-PROVEN_GLOSS = {"en": '`proven` = checked against the text: the text says this, not that it is true',
-                "ru": '`proven` = сверено с текстом: текст это говорит, а не «это истинно»'}
+# Readers see documented; the schema value `proven` is not renamed (owner decision 2026-12-21).
+STATUS_WORD = {"en": {"proven": "documented", "stated": "stated", "open": "open", "refuted": "refuted"},
+               "ru": {"proven": "задокументировано", "stated": "заявлено", "open": "открыто", "refuted": "опровергнуто"}}
+PROVEN_GLOSS = {"en": '`documented` (stored as `proven`) = checked against the text: the text says this, not that it is true',
+                "ru": '`задокументировано` (в данных `proven`) = сверено с текстом: текст это говорит, а не «это истинно»'}
 
 
 def notices_legend(lang, up, ds):
@@ -363,9 +365,9 @@ def svg_evidence(h, lang):
         clabel = f"{c['claims']} claims about the whole corpus (knowledge/claims.yaml)"
         seg = [(c["claims_stated"], "stated", f"{c['claims_stated']} stated", "record passed a check; not proof"),
                (c["claims_open"], "open", f"{c['claims_open']} open", "failed the check: leads, not findings")]
-        foot = (f"All {num(c['findings'], lang)} findings: proven {num(fs.get('proven', 0), lang)} (the text really "
+        foot = (f"All {num(c['findings'], lang)} findings: documented {num(fs.get('proven', 0), lang)} (the text really "
                 f"says it), stated {num(fs.get('stated', 0), lang)}, open {num(fs.get('open', 0), lang)}. "
-                f"Proven is about the record, not about whether the claim is true.")
+                f"Documented is about the record, not about whether the claim is true.")
     else:
         head = (f"Ни одна основная находка в этих текстах не выше {mx}" if mx in ("E0", "E1")
                 else f"Основные находки этих текстов доходят до {mx}")
@@ -378,9 +380,9 @@ def svg_evidence(h, lang):
         clabel = f"Утверждения о корпусе в целом: {c['claims']} (knowledge/claims.yaml)"
         seg = [(c["claims_stated"], "stated", f"{c['claims_stated']} заявлено", "запись прошла проверку; не доказательство"),
                (c["claims_open"], "open", f"{c['claims_open']} открыто", "не прошли проверку: зацепки, не выводы")]
-        foot = (f"Все находки ({num(c['findings'], lang)}): подтверждено текстом {num(fs.get('proven', 0), lang)} (текст "
+        foot = (f"Все находки ({num(c['findings'], lang)}): задокументировано {num(fs.get('proven', 0), lang)} (текст "
                 f"действительно это говорит), заявлено {num(fs.get('stated', 0), lang)}, открыто "
-                f"{num(fs.get('open', 0), lang)}. «Подтверждено» говорит о записи, а не об истинности утверждения.")
+                f"{num(fs.get('open', 0), lang)}. «Задокументировано» говорит о записи, а не об истинности утверждения.")
     sub_lines = [ln for s in sub for ln in wrap(s, 16, WIDTH - 2 * MARGIN)]
     top = 82 + len(sub_lines) * 22 + 48
     table_bottom = top + rowh * len(rows) + 10
@@ -589,9 +591,9 @@ def svg_evidence_mobile(h, lang):
         clabel = f"{c['claims']} claims about the whole corpus (knowledge/claims.yaml)"
         seg = [(c["claims_stated"], "stated", f"{c['claims_stated']} stated", "record passed a check; not proof"),
                (c["claims_open"], "open", f"{c['claims_open']} open", "failed the check: leads, not findings")]
-        foot = (f"All {num(c['findings'], lang)} findings: proven {num(fs.get('proven', 0), lang)} (the text really "
+        foot = (f"All {num(c['findings'], lang)} findings: documented {num(fs.get('proven', 0), lang)} (the text really "
                 f"says it), stated {num(fs.get('stated', 0), lang)}, open {num(fs.get('open', 0), lang)}. "
-                f"Proven is about the record, not about whether the claim is true.")
+                f"Documented is about the record, not about whether the claim is true.")
     else:
         head = (f"Ни одна основная находка в этих текстах не выше {mx}" if mx in ("E0", "E1")
                 else f"Основные находки этих текстов доходят до {mx}")
@@ -604,9 +606,9 @@ def svg_evidence_mobile(h, lang):
         clabel = f"Утверждения о корпусе в целом: {c['claims']} (knowledge/claims.yaml)"
         seg = [(c["claims_stated"], "stated", f"{c['claims_stated']} заявлено", "запись прошла проверку; не доказательство"),
                (c["claims_open"], "open", f"{c['claims_open']} открыто", "не прошли проверку: зацепки, не выводы")]
-        foot = (f"Все находки ({num(c['findings'], lang)}): подтверждено текстом {num(fs.get('proven', 0), lang)} (текст "
+        foot = (f"Все находки ({num(c['findings'], lang)}): задокументировано {num(fs.get('proven', 0), lang)} (текст "
                 f"действительно это говорит), заявлено {num(fs.get('stated', 0), lang)}, открыто "
-                f"{num(fs.get('open', 0), lang)}. «Подтверждено» говорит о записи, а не об истинности утверждения.")
+                f"{num(fs.get('open', 0), lang)}. «Задокументировано» говорит о записи, а не об истинности утверждения.")
     fg = S.PhoneFigure(head, sub, desc, lang)
     y = fg.top + 6
     for k, lv in enumerate(levels):
@@ -1484,7 +1486,7 @@ def build_knowledge(lang, h):
                    "(the corner's own README keeps the counts typed when it was assembled).\n")
         rows = [("Document records (`knowledge/documents/`)", c["doc_records"]),
                 ("Findings (`knowledge/findings/`)", f"{num(c['findings'], lang)}: core {c['core']}, raw {c['findings'] - c['core']}"),
-                ("Record status", " · ".join(f"{k} {num(fs[k], lang)}" for k in ("proven", "stated", "open", "refuted") if fs.get(k))
+                ("Record status", " · ".join(f"{STATUS_WORD[lang][k]} {num(fs[k], lang)}" for k in ("proven", "stated", "open", "refuted") if fs.get(k))
                  + f" ({PROVEN_GLOSS['en']})"),
                 ("Basis", " · ".join(f"{k} {num(v, lang)}" for k, v in basis.most_common())),
                 ("Sources (`knowledge/sources.yaml`)", f"{c['sources']}: " + " · ".join(f"{k} {v}" for k, v in res.most_common())),
@@ -1500,7 +1502,7 @@ def build_knowledge(lang, h):
                    "самого уголка хранит числа, набранные при его сборке).\n")
         rows = [("Записи о документах (`knowledge/documents/`)", c["doc_records"]),
                 ("Находки (`knowledge/findings/`)", f"{num(c['findings'], lang)}: основных {c['core']}, сырых {c['findings'] - c['core']}"),
-                ("Статус записи", " · ".join(f"{k} {num(fs[k], lang)}" for k in ("proven", "stated", "open", "refuted") if fs.get(k))
+                ("Статус записи", " · ".join(f"{STATUS_WORD[lang][k]} {num(fs[k], lang)}" for k in ("proven", "stated", "open", "refuted") if fs.get(k))
                  + f" ({PROVEN_GLOSS['ru']})"),
                 ("Основание", " · ".join(f"{k} {num(v, lang)}" for k, v in basis.most_common())),
                 ("Источники (`knowledge/sources.yaml`)", f"{c['sources']}: " + " · ".join(f"{k} {v}" for k, v in res.most_common())),

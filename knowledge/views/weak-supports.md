@@ -6,7 +6,7 @@
 
 Theses of texts that rest only on claimed-only (E0) findings or on a rejected record.
 
-A text record names the findings its thesis rests on (`rests_on`). Those supports, by record status and level: proven E0 261 · stated E1 203 · stated E0 136 · proven E1 40 (`proven` = checked against the text: the text says this, not that it is true).
+A text record names the findings its thesis rests on (`rests_on`). Those supports, by record status and level: documented E0 261 · stated E1 203 · stated E0 136 · documented E1 40 (`documented` (stored as `proven`) = checked against the text: the text says this, not that it is true).
 
 - Theses resting on a rejected (`open`) or missing record: 0.
 - Theses whose every support is `E0` (claimed only, no document shows data): 16 of 68. For a teaching or an opinion this is expected; it means the thesis is the text's own word and nothing more. `stated` supports rest on a retelling, not on the text's own words.
