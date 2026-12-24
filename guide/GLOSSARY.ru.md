@@ -6,12 +6,13 @@
 
 Что значат 30 понятий в текстах школы Arcanum12th, словами самой школы. **Цитата показывает, что школа так говорит, а не что это так.** Это учение, а не результаты исследований ASRP, и медицинских рекомендаций здесь нет.
 
-Утверждений о мире ниже 48: данных в текстах нет — 34, подтверждено названной публикацией — 4, подтверждено частично — 2, названная публикация этого не подтверждает — 4, не решено — 4.
+Утверждений о мире ниже 48: данных в текстах нет — 34, подтверждено названной публикацией — 4, подтверждено частично — 2, названная публикация этого не подтверждает — 4, не решено — 3, источник назван, для этой страницы не открыт — 1.
 
 - Цитаты набраны курсивом, с опечатками оригинала; каждая ведёт на свою строку опубликованного текста.
 - Даты — это даты публикации текстов на сайте школы. Лекция или сама мысль могла появиться раньше.
 - «Данных в текстах нет» значит, что их не приводят тексты этого хаба. Это не значит, что утверждение проверили и опровергли.
 - Внешние публикации прочитаны 2026-12-24 по аннотациям, не целиком. Понятия, сравнения и оценки подготовили модели ИИ; эксперт-человек их не проверял.
+- `задокументировано` у записи уголка знаний значит, что текст это говорит, а не что это истинно.
 - Задаётся в [`data/glossary.yaml`](data/glossary.yaml); сборка сверяет каждую цитату с её строкой.
 
 ## Понятия
@@ -154,7 +155,7 @@
 **Словами школы**
 
 - 2020-09-30, [строка 91](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md?plain=1#L91): *В обычном понимании АРТЕФАКТ—это любой искусственно созданный объект, являющийся продуктом человеческой деятельности.* (справочное определение в тексте школы)
-- 2020-09-30, [строка 11](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md?plain=1#L11): *“Сверх высокотехнологичное устройство изготовленное Магом, или человеком по Магической технологии, способное оказывать регистрируемое влияние на сознание человека, его физиологию, или “Ноосферу планеты Земля”*
+- 2020-09-30, [строка 11](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md?plain=1#L11): *Сверх высокотехнологичное устройство изготовленное Магом, или человеком по Магической технологии, способное оказывать регистрируемое влияние на сознание человека, его физиологию, или “Ноосферу планеты Земля”*
 - 2020-10-21, [строка 87](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/market-of-magical-forms-objects-and-technologies/content.ru.md?plain=1#L87): *Необходимым условием развития Магов являются Артефакты или предметы Силы, а так же Магические машины, позволяющие фиксировать Точку Сборки в более высоком положении.*
 
 **Чем тексты различаются.** Курс сам разделяет обычное и магическое значения. Магический артефакт он определяет по «регистрируемому» влиянию, а более поздняя статья о рынке — по назначению: удерживать Точку сборки выше.
@@ -218,7 +219,7 @@
 - 2023-02-20, [строка 127](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/does-magic-exist/content.ru.md?plain=1#L127): *Всё дело в слишком маленьком количестве настоящих Магов, знающих и изучающих Магию, как науку.*
 - 2024-03-03, [строка 9](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md?plain=1#L9): *“Маги” пытаются в совершенстве использовать тот доступный им инструмент, который имеется в их распоряжении, а именно способность совершать работу “Сознанием”.*
 
-**Чем тексты различаются.** Маг — это член отдельной касты (2020), человек, изучающий магию как науку (2023), и тот, кто работает сознанием вместо тела (2024). Первое дано рождением или эволюцией, второму можно научиться.
+**Чем тексты различаются.** Маг — это член отдельной касты (2020), человек, изучающий магию как науку (2023), и тот, кто работает сознанием вместо тела (2024). Как сочетаются каста и наука, которую можно изучить, тексты не говорят.
 
 **Утверждения о мире**
 
@@ -307,7 +308,7 @@
 
 **Утверждения о мире**
 
-- Карта связана с каналом планеты, поэтому расклад даёт надёжный ответ.<br>**Данных в текстах нет.** Ни один текст не приводит точности или проверенного исхода расклада.
+- Карта связана с каналом сознания планеты.<br>**Данных в текстах нет.** Тексты не называют способа обнаружить эту связь и не приводят ни точности, ни проверенного исхода расклада.
 
 Уже есть в уголке знаний: утверждения о хабе ([`claims.yaml`](../knowledge/claims.yaml)): `c-tarot-precise-without-accuracy` (открыто); находки: [`f-caste-method-b-tarot-deck-artifact`](../knowledge/findings/know-your-caste.yaml) (задокументировано), [`f-chosen1-divination-misnamed`](../knowledge/findings/for-the-chosen-ones-or-does-magic-really-exist-part-one.yaml) (задокументировано).
 
@@ -385,7 +386,7 @@
 - 2025-09-29, [строка 7](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md?plain=1#L7): *Что касается чакр, автор отвергает их мистическое представление, как неких энергетических вихрей, предлагая модель нейро-эндокринных центров.* (школа пересказывает другого автора)
 - 2025-09-29, [строка 43](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md?plain=1#L43): *Такое сопоставление рассматривается как гипотеза, основанная на пространственной колокации и на параллелях в функциональных ролях*
 
-**Чем тексты различаются.** В 2020 году чакры — разъёмы между семью телами человека. Статья 2025 года сопоставляет их с нервными сплетениями и железами и называет это гипотезой. Автор, который там «отвергает» мистическое представление, — Federico Emmanuel Miraglia, его работу статья пересказывает; сама школа от учения 2020 года не отказывалась.
+**Чем тексты различаются.** В 2020 году чакры — разъёмы между семью телами человека. Статья 2025 года сопоставляет их с нервными сплетениями и железами и называет это гипотезой. Автор, который там «отвергает» мистическое представление, — Federico Emmanuel Miraglia, его работу статья пересказывает; ни один текст хаба от учения 2020 года не отказывается.
 
 **Утверждения о мире**
 
@@ -565,7 +566,7 @@
 **Утверждения о мире**
 
 - Клетки действуют друг на друга на расстоянии через очень слабый свет.<br>**Не решено.** Излучение считается реальным, его биологическое действие трудно воспроизвести. ([Volodyaev, Beloussov, Frontiers in Physiology, 2015](https://doi.org/10.3389/fphys.2015.00241))
-- Советские опыты 1967 года показали связь между кроликами на расстоянии.<br>**Не решено.** Лекция подробно пересказывает результат ([535 периодов, более 70 % определены верно](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md?plain=1#L114)). Исходный отчёт для этой страницы не открывали, а независимого повторения лекция не называет.
+- Советские опыты 1967 года показали связь между кроликами на расстоянии.<br>**Источник назван, для этой страницы не открыт.** Лекция подробно пересказывает результат ([535 периодов, более 70 % определены верно](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md?plain=1#L114)). Независимого повторения лекция не называет.
 - Мозги всех спящих людей образуют одну сеть.<br>**Данных в текстах нет.** Исследования спящих людей лекция для этого не приводит.
 
 Уже есть в уголке знаний: утверждения о хабе ([`claims.yaml`](../knowledge/claims.yaml)): `c-planet-wide-brain-sync` (заявлено), `c-soviet-biocommunication-shared-sources` (открыто); находки: [`f-dreams-bio-biological-mainframe-analogy`](../knowledge/findings/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi.yaml) (задокументировано), [`f-dreams-bio-psi-particles-are-optical-quanta`](../knowledge/findings/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi.yaml) (заявлено).

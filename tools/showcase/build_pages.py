@@ -805,7 +805,8 @@ def start_here(lang):
                 ("series", "[Series](guide/SERIES.md)", "Texts that are parts of one sequence, in reading order"),
                 ("catalog", "[Texts by year](guide/CATALOG.md)", "Every text by the year it was first published"),
                 ("knowledge", "[Knowledge corner](guide/KNOWLEDGE.md)",
-                 "What the texts claim and what that rests on; then the [knowledge views](knowledge/views/README.md)"),
+                 "What the texts claim and what that rests on; then the [knowledge views](knowledge/views/README.md) and the "
+                 "[glossary of 30 terms](guide/GLOSSARY.md)"),
                 ("read", "[How to read](#how-to-read)", "What these texts are and are not, in three short paragraphs"),
                 ("sitemap", "[Site map](guide/README.md)",
                  "Every generated page: guide, figures, reading notices, phone check"),
@@ -818,7 +819,8 @@ def start_here(lang):
                                                          "в порядке чтения"),
                 ("catalog", "[Тексты по годам](guide/CATALOG.ru.md)", "Все тексты по году первой публикации"),
                 ("knowledge", "[Уголок знаний](guide/KNOWLEDGE.ru.md)",
-                 "Что утверждают тексты и на что это опирается; затем [виды уголка знаний](knowledge/views/README.ru.md)"),
+                 "Что утверждают тексты и на что это опирается; затем [виды уголка знаний](knowledge/views/README.ru.md) и "
+                 "[словарь 30 понятий](guide/GLOSSARY.ru.md)"),
                 ("read", "[Как читать](#how-to-read)", "Что это за тексты и чем они не являются, в трёх коротких абзацах"),
                 ("sitemap", "[Карта сайта](guide/README.ru.md)",
                  "Все сгенерированные страницы: путеводитель, рисунки, предупреждения, проверка на телефоне"),

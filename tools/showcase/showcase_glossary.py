@@ -166,6 +166,7 @@ def intro(lang, cfg, n_terms):
                 f"tested and failed.\n"
                 f"- Outside publications were read as abstracts on {cfg['checked']}, not in full. The terms, comparisons "
                 f"and verdicts were prepared by AI models; no human expert has checked them.\n"
+                f"- `documented` next to a record of the knowledge corner means that the text says this, not that it is true.\n"
                 f"- Set in [`data/glossary.yaml`](data/glossary.yaml); the build checks every quote against its line.\n")
     return (f"Что значат {n_terms} понятий в текстах школы Arcanum12th, словами самой школы. **Цитата показывает, что школа так говорит, "
             f"а не что это так.** Это учение, а не результаты исследований ASRP, и медицинских рекомендаций здесь нет.\n\n"
@@ -176,6 +177,7 @@ def intro(lang, cfg, n_terms):
             f"опровергли.\n"
             f"- Внешние публикации прочитаны {cfg['checked']} по аннотациям, не целиком. Понятия, сравнения и оценки подготовили "
             f"модели ИИ; эксперт-человек их не проверял.\n"
+            f"- `задокументировано` у записи уголка знаний значит, что текст это говорит, а не что это истинно.\n"
             f"- Задаётся в [`data/glossary.yaml`](data/glossary.yaml); сборка сверяет каждую цитату с её строкой.\n")
 
 

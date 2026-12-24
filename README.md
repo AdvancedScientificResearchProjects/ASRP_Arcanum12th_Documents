@@ -45,7 +45,7 @@ the authors' texts are not changed.
 | <img src="guide/icons/shelves.svg" width="44" height="44" alt=""> | **[Shelves](guide/SHELVES.md)**<br>Texts by subject, one page per shelf |
 | <img src="guide/icons/series.svg" width="44" height="44" alt=""> | **[Series](guide/SERIES.md)**<br>Texts that are parts of one sequence, in reading order |
 | <img src="guide/icons/catalog.svg" width="44" height="44" alt=""> | **[Texts by year](guide/CATALOG.md)**<br>Every text by the year it was first published |
-| <img src="guide/icons/knowledge.svg" width="44" height="44" alt=""> | **[Knowledge corner](guide/KNOWLEDGE.md)**<br>What the texts claim and what that rests on; then the [knowledge views](knowledge/views/README.md) |
+| <img src="guide/icons/knowledge.svg" width="44" height="44" alt=""> | **[Knowledge corner](guide/KNOWLEDGE.md)**<br>What the texts claim and what that rests on; then the [knowledge views](knowledge/views/README.md) and the [glossary of 30 terms](guide/GLOSSARY.md) |
 | <img src="guide/icons/read.svg" width="44" height="44" alt=""> | **[How to read](#how-to-read)**<br>What these texts are and are not, in three short paragraphs |
 | <img src="guide/icons/sitemap.svg" width="44" height="44" alt=""> | **[Site map](guide/README.md)**<br>Every generated page: guide, figures, reading notices, phone check |
 | <img src="guide/icons/agents.svg" width="44" height="44" alt=""> | **[For agents and maintainers](AGENTS.md)**<br>How the pages are built and what never changes; people: [CONTRIBUTING.md](CONTRIBUTING.md) |

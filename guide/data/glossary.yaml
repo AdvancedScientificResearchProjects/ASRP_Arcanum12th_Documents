@@ -17,6 +17,7 @@ support:   # the only values `world[].support` may have
   partly: {en: partly supported, ru: подтверждено частично}
   not-supported: {en: not supported by the publication named, ru: названная публикация этого не подтверждает}
   unsettled: {en: unsettled, ru: не решено}
+  unchecked: {en: 'a source is named, not opened for this page', ru: 'источник назван, для этой страницы не открыт'}
 
 speakers:
   school: {en: '', ru: ''}
@@ -159,7 +160,7 @@ terms:
   first: 'артефакт'
   quotes:
   - {text: artifacts, line: 91, by: reference, ru: 'В обычном понимании АРТЕФАКТ—это любой искусственно созданный объект, являющийся продуктом человеческой деятельности.', en_ours: 'In the ordinary sense an ARTIFACT is any artificially made object that is a product of human activity.'}
-  - {text: artifacts, line: 11, ru: '“Сверх высокотехнологичное устройство изготовленное Магом, или человеком по Магической технологии, способное оказывать регистрируемое влияние на сознание человека, его физиологию, или “Ноосферу планеты Земля”', en_ours: '“A super-high-tech device made by a Mage, or by a person using Magical technology, able to exert a registrable influence on a person''s consciousness, their physiology, or the “Noosphere of the planet Earth”'}
+  - {text: artifacts, line: 11, ru: 'Сверх высокотехнологичное устройство изготовленное Магом, или человеком по Магической технологии, способное оказывать регистрируемое влияние на сознание человека, его физиологию, или “Ноосферу планеты Земля”', en_ours: 'A super-high-tech device made by a Mage, or by a person using Magical technology, able to exert a registrable influence on a person''s consciousness, their physiology, or the “Noosphere of the planet Earth”'}
   - {text: market, line: 87, ru: 'Необходимым условием развития Магов являются Артефакты или предметы Силы, а так же Магические машины, позволяющие фиксировать Точку Сборки в более высоком положении.', en_line: 85, en: 'The necessary condition for the development of Wizards are Artifacts or Items of Power, as well as Magical Machines, allowing to fix the Assembly Point at a higher position.'}
   differ_en: 'The course itself separates the ordinary meaning from the magical one. It defines the magical artifact by a “registrable” effect; the later market article defines it by its use, holding the Assembly Point higher.'
   differ_ru: 'Курс сам разделяет обычное и магическое значения. Магический артефакт он определяет по «регистрируемому» влиянию, а более поздняя статья о рынке — по назначению: удерживать Точку сборки выше.'
@@ -203,8 +204,8 @@ terms:
   - {text: success, line: 63, ru: '“Каста Магов” содержит в себе четыре подкасты и эволюционирует отдельно от “Каст” людей по своим специфическим законам.', en_line: 63, en: 'The "Mage Cast" contains four subcasts and evolves separately from the "Casts" of people according to its specific laws.'}
   - {text: society, line: 9, ru: '“Маги” пытаются в совершенстве использовать тот доступный им инструмент, который имеется в их распоряжении, а именно способность совершать работу “Сознанием”.', en_ours: '“Mages” try to use to perfection the instrument available to them, namely the ability to do work with “Consciousness”.'}
   - {text: exist, line: 127, ru: 'Всё дело в слишком маленьком количестве настоящих Магов, знающих и изучающих Магию, как науку.', en_ours: 'It all comes down to the too small number of real Mages who know and study Magic as a science.'}
-  differ_en: 'A Mage is a member of a separate caste (2020), a person who studies Magic as a science (2023), and one who works with consciousness instead of the body (2024). The first is given by birth or evolution, the second can be learned.'
-  differ_ru: 'Маг — это член отдельной касты (2020), человек, изучающий магию как науку (2023), и тот, кто работает сознанием вместо тела (2024). Первое дано рождением или эволюцией, второму можно научиться.'
+  differ_en: 'A Mage is a member of a separate caste (2020), a person who studies Magic as a science (2023), and one who works with consciousness instead of the body (2024). The texts do not say how a caste and a science that can be studied fit together.'
+  differ_ru: 'Маг — это член отдельной касты (2020), человек, изучающий магию как науку (2023), и тот, кто работает сознанием вместо тела (2024). Как сочетаются каста и наука, которую можно изучить, тексты не говорят.'
   world:
   - {support: no-data, en: 'Mages are a separate caste that evolves by its own laws.', ru: 'Маги — отдельная каста, которая развивается по своим законам.', note_en: 'The texts give no sign by which this could be checked from outside the school.', note_ru: 'Тексты не дают признака, по которому это можно проверить вне школы.'}
   - {support: no-data, en: 'A Mage has a “Body of light” and no longer needs an active physical body.', ru: 'У мага есть «Тело света», и активное физическое тело ему больше не нужно.', note_en: 'Said in [The society of Magi](society:55); no observation is given.', note_ru: 'Сказано в тексте [«Социум магов»](society:55); наблюдений нет.'}
@@ -223,7 +224,7 @@ terms:
   differ_en: 'The school separates its castes from the social ones. What makes a caste differs from text to text: birth, stages of evolution tied to the zodiac, brain anatomy, or the chakra where energy gathers.'
   differ_ru: 'Школа отделяет свои касты от социальных. Что делает касту кастой, в текстах различается: рождение, ступени эволюции по знакам зодиака, анатомия мозга или чакра, где собирается энергия.'
   world:
-  - {support: no-data, en: 'People are divided by birth into three castes, and a caste sets the work and values that suit them.', ru: 'Люди от рождения делятся на три касты, и каста задаёт подходящие им дело и ценности.', note_en: 'This is the school''s teaching about people''s worth and place, not a finding; ASRP does not present it as one.', note_ru: 'Это учение школы о месте людей, а не результат исследования; как результат ASRP его не подаёт.'}
+  - {support: no-data, en: 'People are divided by birth into three castes, and a caste sets the work and values that suit them.', ru: 'Люди от рождения делятся на три касты, и каста задаёт подходящие им дело и ценности.', note_en: 'This is the school''s teaching about people''s place, not a finding; ASRP does not present it as one.', note_ru: 'Это учение школы о месте людей, а не результат исследования; как результат ASRP его не подаёт.'}
   - {support: no-data, en: 'The structure of the brain depends on the caste.', ru: 'Строение мозга зависит от касты.', note_en: 'The text retells a neuroscientist on differences between brains; nothing in it ties those differences to castes.', note_ru: 'Текст пересказывает нейробиолога о различиях между мозгами; с кастами эти различия в нём ничем не связаны.'}
   claims: [c-caste-doctrine-recurs, c-caste-basis-axiom-vs-anatomy]
 
@@ -267,7 +268,7 @@ terms:
   differ_en: 'The cards describe channels in one text and are themselves connected to them in another. The school rejects the word “fortune-telling” and prefers “work with Tarot”.'
   differ_ru: 'В одном тексте карты описывают каналы, в другом сами к ним подключены. Слово «гадание» школа отвергает и предлагает «работу с Таро».'
   world:
-  - {support: no-data, en: 'A card is linked to a channel of the planet, so a layout gives reliable answers.', ru: 'Карта связана с каналом планеты, поэтому расклад даёт надёжный ответ.', note_en: 'No text gives an accuracy figure or a checked outcome of a layout.', note_ru: 'Ни один текст не приводит точности или проверенного исхода расклада.'}
+  - {support: no-data, en: 'A card is linked to a channel of the planet''s consciousness.', ru: 'Карта связана с каналом сознания планеты.', note_en: 'The texts name no way to detect the link, and give no accuracy figure or checked outcome of a layout.', note_ru: 'Тексты не называют способа обнаружить эту связь и не приводят ни точности, ни проверенного исхода расклада.'}
   claims: [c-tarot-precise-without-accuracy]
 
 - id: tree-of-sephiroth
@@ -322,8 +323,8 @@ terms:
   - {text: attraction, line: 119, ru: 'Чакры подобны разъёмам компьютера, от разъёмов питания о различных разъёмов данных и виде вывода', en_line: 117, en: 'Chakras are similar to computer ports, from power ports to various data and video output ports'}
   - {text: crystals, line: 7, by: retelling, ru: 'Что касается чакр, автор отвергает их мистическое представление, как неких энергетических вихрей, предлагая модель нейро-эндокринных центров.', en_ours: 'As for chakras, the author rejects their mystical picture as some kind of energy vortices and proposes a model of neuro-endocrine centres.'}
   - {text: crystals, line: 43, ru: 'Такое сопоставление рассматривается как гипотеза, основанная на пространственной колокации и на параллелях в функциональных ролях', en_ours: 'This mapping is regarded as a hypothesis based on spatial co-location and on parallels in functional roles'}
-  differ_en: 'In 2020 chakras are connectors between a person''s seven bodies. The 2025 article sets them beside nerve plexuses and glands and calls that a hypothesis. The author who “rejects” the mystical picture there is Federico Emmanuel Miraglia, whose paper it retells; the school itself has not withdrawn its 2020 teaching.'
-  differ_ru: 'В 2020 году чакры — разъёмы между семью телами человека. Статья 2025 года сопоставляет их с нервными сплетениями и железами и называет это гипотезой. Автор, который там «отвергает» мистическое представление, — Federico Emmanuel Miraglia, его работу статья пересказывает; сама школа от учения 2020 года не отказывалась.'
+  differ_en: 'In 2020 chakras are connectors between a person''s seven bodies. The 2025 article sets them beside nerve plexuses and glands and calls that a hypothesis. The author who “rejects” the mystical picture there is Federico Emmanuel Miraglia, whose paper it retells; no text of the hub withdraws the 2020 teaching.'
+  differ_ru: 'В 2020 году чакры — разъёмы между семью телами человека. Статья 2025 года сопоставляет их с нервными сплетениями и железами и называет это гипотезой. Автор, который там «отвергает» мистическое представление, — Federico Emmanuel Miraglia, его работу статья пересказывает; ни один текст хаба от учения 2020 года не отказывается.'
   world:
   - {support: no-data, en: 'Chakras connect the subtle bodies to the physical one.', ru: 'Чакры соединяют тонкие тела с физическим.', note_en: 'A comparison with a computer, no observation.', note_ru: 'Сравнение с компьютером, наблюдений нет.'}
   - {support: unsettled, en: 'Chakras correspond to nerve plexuses and endocrine glands.', ru: 'Чакры соответствуют нервным сплетениям и эндокринным железам.', note_en: 'The article itself calls it a hypothesis. The plexuses and glands are real; that a tradition placed its points near them does not show that chakras exist.', note_ru: 'Статья сама называет это гипотезой. Сплетения и железы существуют; то, что традиция поместила свои точки рядом с ними, существования чакр не показывает.'}
@@ -449,7 +450,7 @@ terms:
   differ_ru: 'Масштаб растёт: от клеток, обменивающихся светом, через кроликов в нескольких километрах друг от друга ко всем спящим людям, а в другой лекции — к погоде и землетрясениям.'
   world:
   - {support: unsettled, en: 'Cells act on each other at a distance through very weak light.', ru: 'Клетки действуют друг на друга на расстоянии через очень слабый свет.', refs: [volodyaev2015], note_en: 'The emission is considered real; its biological effects are hard to reproduce.', note_ru: 'Излучение считается реальным, его биологическое действие трудно воспроизвести.'}
-  - {support: unsettled, en: 'Soviet experiments of 1967 showed a link between rabbits at a distance.', ru: 'Советские опыты 1967 года показали связь между кроликами на расстоянии.', note_en: 'The lecture retells the results in detail ([535 periods, over 70 % classified correctly](dreams:114)). The original report was not opened for this page, and the lecture names no independent repetition.', note_ru: 'Лекция подробно пересказывает результат ([535 периодов, более 70 % определены верно](dreams:114)). Исходный отчёт для этой страницы не открывали, а независимого повторения лекция не называет.'}
+  - {support: unchecked, en: 'Soviet experiments of 1967 showed a link between rabbits at a distance.', ru: 'Советские опыты 1967 года показали связь между кроликами на расстоянии.', note_en: 'The lecture retells the results in detail ([535 periods, over 70 % classified correctly](dreams:114)). The lecture names no independent repetition.', note_ru: 'Лекция подробно пересказывает результат ([535 периодов, более 70 % определены верно](dreams:114)). Независимого повторения лекция не называет.'}
   - {support: no-data, en: 'The brains of all sleeping people form one network.', ru: 'Мозги всех спящих людей образуют одну сеть.', note_en: 'The lecture cites no study of sleeping people for this.', note_ru: 'Исследования спящих людей лекция для этого не приводит.'}
   claims: [c-planet-wide-brain-sync, c-soviet-biocommunication-shared-sources]
 

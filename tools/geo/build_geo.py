@@ -126,7 +126,8 @@ def llms(docs, shelves, frame, full):
 - [README]({BLOB}README.md): what the hub is ([Russian]({BLOB}README.ru.md))
 - [Shelves]({BLOB}guide/SHELVES.md): subject shelves
 - [Knowledge corner]({BLOB}knowledge/hub.md): what each text says, line by line
-- [Reading notices]({BLOB}guide/NOTICES.md): genre and notices of every text ([Russian]({BLOB}guide/NOTICES.ru.md))"""]
+- [Reading notices]({BLOB}guide/NOTICES.md): genre and notices of every text ([Russian]({BLOB}guide/NOTICES.ru.md))
+- [Glossary]({BLOB}guide/GLOSSARY.md): 30 terms in the school's own words, and what supports each claim ([Russian]({BLOB}guide/GLOSSARY.ru.md))"""]
     o.append("\n## Reading notices")
     for nid, nt in frame["notices"].items():
         o.append(f"- {nid}: {' '.join(nt['en'].split()).replace(' ({orgs})', '')}")

@@ -6,12 +6,13 @@
 
 What 30 words mean in the texts of the Arcanum12th school, in the school's own words. **A quote shows that the school says so, not that it is so.** These are teachings, not results of ASRP research, and nothing here is medical advice.
 
-Of the 48 statements about the world listed below: no data in the texts — 34, supported by the publication named — 4, partly supported — 2, not supported by the publication named — 4, unsettled — 4.
+Of the 48 statements about the world listed below: no data in the texts — 34, supported by the publication named — 4, partly supported — 2, not supported by the publication named — 4, unsettled — 3, a source is named, not opened for this page — 1.
 
 - Quotes are in italics, with their typos; each links to its line in the published text. Where the school has no English text, or it differs from the Russian, the translation is ours and is marked so.
 - Dates are the publication dates of the texts on the school's site. A lecture or an idea may be older.
 - “No data in the texts” means that the texts of this hub give none. It does not mean that the statement was tested and failed.
 - Outside publications were read as abstracts on 2026-12-24, not in full. The terms, comparisons and verdicts were prepared by AI models; no human expert has checked them.
+- `documented` next to a record of the knowledge corner means that the text says this, not that it is true.
 - Set in [`data/glossary.yaml`](data/glossary.yaml); the build checks every quote against its line.
 
 ## Terms
@@ -154,7 +155,7 @@ Earliest dated text: [Artifacts \| Amulets—manufacturing and usage technologie
 **In the school's words**
 
 - 2020-09-30, [line 91](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md?plain=1#L91): *In the ordinary sense an ARTIFACT is any artificially made object that is a product of human activity.* (an encyclopaedia definition given by the school; our translation)
-- 2020-09-30, [line 11](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md?plain=1#L11): *“A super-high-tech device made by a Mage, or by a person using Magical technology, able to exert a registrable influence on a person's consciousness, their physiology, or the “Noosphere of the planet Earth”* (our translation)
+- 2020-09-30, [line 11](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md?plain=1#L11): *A super-high-tech device made by a Mage, or by a person using Magical technology, able to exert a registrable influence on a person's consciousness, their physiology, or the “Noosphere of the planet Earth”* (our translation)
 - 2020-10-21, [line 85](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/market-of-magical-forms-objects-and-technologies/content.en.md?plain=1#L85): *The necessary condition for the development of Wizards are Artifacts or Items of Power, as well as Magical Machines, allowing to fix the Assembly Point at a higher position.* (the school's English)
 
 **How the texts differ.** The course itself separates the ordinary meaning from the magical one. It defines the magical artifact by a “registrable” effect; the later market article defines it by its use, holding the Assembly Point higher.
@@ -218,7 +219,7 @@ Earliest dated text: [The power of attraction or the 6th systemic channel of 'Th
 - 2023-02-20, [line 127](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/does-magic-exist/content.ru.md?plain=1#L127): *It all comes down to the too small number of real Mages who know and study Magic as a science.* (our translation)
 - 2024-03-03, [line 9](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md?plain=1#L9): *“Mages” try to use to perfection the instrument available to them, namely the ability to do work with “Consciousness”.* (our translation)
 
-**How the texts differ.** A Mage is a member of a separate caste (2020), a person who studies Magic as a science (2023), and one who works with consciousness instead of the body (2024). The first is given by birth or evolution, the second can be learned.
+**How the texts differ.** A Mage is a member of a separate caste (2020), a person who studies Magic as a science (2023), and one who works with consciousness instead of the body (2024). The texts do not say how a caste and a science that can be studied fit together.
 
 **Claims about the world**
 
@@ -245,7 +246,7 @@ Earliest dated text: [The power of attraction or the 6th systemic channel of 'Th
 
 **Claims about the world**
 
-- People are divided by birth into three castes, and a caste sets the work and values that suit them.<br>**No data in the texts.** This is the school's teaching about people's worth and place, not a finding; ASRP does not present it as one.
+- People are divided by birth into three castes, and a caste sets the work and values that suit them.<br>**No data in the texts.** This is the school's teaching about people's place, not a finding; ASRP does not present it as one.
 - The structure of the brain depends on the caste.<br>**No data in the texts.** The text retells a neuroscientist on differences between brains; nothing in it ties those differences to castes.
 
 Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowledge/claims.yaml)): `c-caste-doctrine-recurs` (open), `c-caste-basis-axiom-vs-anatomy` (stated); findings: [`f-caste-classical-definition`](../knowledge/findings/know-your-caste.yaml) (open), [`f-caste-unequal-from-birth`](../knowledge/findings/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes.yaml) (documented), [`f-eagle-brain-differs-by-caste`](../knowledge/findings/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird.yaml) (documented), [`f-caste-energy-density-maps-chakra-and-caste`](../knowledge/findings/know-your-caste.yaml) (stated).
@@ -307,7 +308,7 @@ Earliest dated text: [The power of attraction or the 6th systemic channel of 'Th
 
 **Claims about the world**
 
-- A card is linked to a channel of the planet, so a layout gives reliable answers.<br>**No data in the texts.** No text gives an accuracy figure or a checked outcome of a layout.
+- A card is linked to a channel of the planet's consciousness.<br>**No data in the texts.** The texts name no way to detect the link, and give no accuracy figure or checked outcome of a layout.
 
 Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowledge/claims.yaml)): `c-tarot-precise-without-accuracy` (open); findings: [`f-caste-method-b-tarot-deck-artifact`](../knowledge/findings/know-your-caste.yaml) (documented), [`f-chosen1-divination-misnamed`](../knowledge/findings/for-the-chosen-ones-or-does-magic-really-exist-part-one.yaml) (documented).
 
@@ -385,7 +386,7 @@ Earliest dated text: [The power of attraction or the 6th systemic channel of 'Th
 - 2025-09-29, [line 7](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md?plain=1#L7): *As for chakras, the author rejects their mystical picture as some kind of energy vortices and proposes a model of neuro-endocrine centres.* (the school retells another author; our translation)
 - 2025-09-29, [line 43](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md?plain=1#L43): *This mapping is regarded as a hypothesis based on spatial co-location and on parallels in functional roles* (our translation)
 
-**How the texts differ.** In 2020 chakras are connectors between a person's seven bodies. The 2025 article sets them beside nerve plexuses and glands and calls that a hypothesis. The author who “rejects” the mystical picture there is Federico Emmanuel Miraglia, whose paper it retells; the school itself has not withdrawn its 2020 teaching.
+**How the texts differ.** In 2020 chakras are connectors between a person's seven bodies. The 2025 article sets them beside nerve plexuses and glands and calls that a hypothesis. The author who “rejects” the mystical picture there is Federico Emmanuel Miraglia, whose paper it retells; no text of the hub withdraws the 2020 teaching.
 
 **Claims about the world**
 
@@ -565,7 +566,7 @@ Earliest dated text: [Adrenochrome, or how to become a superhuman—fragment of 
 **Claims about the world**
 
 - Cells act on each other at a distance through very weak light.<br>**Unsettled.** The emission is considered real; its biological effects are hard to reproduce. ([Volodyaev, Beloussov, Frontiers in Physiology, 2015](https://doi.org/10.3389/fphys.2015.00241))
-- Soviet experiments of 1967 showed a link between rabbits at a distance.<br>**Unsettled.** The lecture retells the results in detail ([535 periods, over 70 % classified correctly](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md?plain=1#L114)). The original report was not opened for this page, and the lecture names no independent repetition.
+- Soviet experiments of 1967 showed a link between rabbits at a distance.<br>**A source is named, not opened for this page.** The lecture retells the results in detail ([535 periods, over 70 % classified correctly](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md?plain=1#L114)). The lecture names no independent repetition.
 - The brains of all sleeping people form one network.<br>**No data in the texts.** The lecture cites no study of sleeping people for this.
 
 Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowledge/claims.yaml)): `c-planet-wide-brain-sync` (stated), `c-soviet-biocommunication-shared-sources` (open); findings: [`f-dreams-bio-biological-mainframe-analogy`](../knowledge/findings/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi.yaml) (documented), [`f-dreams-bio-psi-particles-are-optical-quanta`](../knowledge/findings/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi.yaml) (stated).
