@@ -1,6 +1,6 @@
 ## **Time as Medicine: Promising ASRP Research in Biomedicine**
 
-At the Department of Biomedical Research of the independent research group Advanced Scientific Research Projects, under the leadership of Valeria Alexandrovna Ovsyannikova, we are developing a revolution in medicine: drugs and physiotherapy, where the main active ingredient is not a molecule, but a local rhythm of time. Imagine: we take cells, blood plasma, or even radioactive agents and "program" them to a different rate of time than the surrounding world. This is not fiction, but our real experiments at the intersection of biophysics and systemic medicine, where we make time work for healing.
+At the Department of Biomedical Research of the independent research group Advanced Scientific Research Projects, under the leadership of Valeria Alexandrovna Ovsyannikova, we are developing a revolution in medicine: drugs and physiotherapy, where the main active ingredient is not a molecule, but a local rhythm of time.<!-- /claim:f-time-med-local-rhythm-of-time-as-active-agent --> <!-- claim:f-time-med-claims-real-experiments -->Imagine: we take cells, blood plasma, or even radioactive agents and "program" them to a different rate of time than the surrounding world. This is not fiction, but our real experiments at the intersection of biophysics and systemic medicine, where we make time work for healing.<!-- /claim:f-time-med-claims-real-experiments -->
 
 [image](images/0watny-zketajji7jmlkj/metadata.yaml)
 ## Our technology: Modulation of biological time as a programmable parameter

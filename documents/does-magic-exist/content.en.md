@@ -37,7 +37,7 @@ Every day, these People encounter phenomena and objects directly related to both
 
 [image](images/0-atwhgon1bvxal9g1/metadata.yaml)
 
-For example, the Schumann resonance is a radio wave that synchronizes the work of the human brain, biological beings worldwide. Or [***GSM***](https://en.wikipedia.org/wiki/GSM) networks of mobile operators that allow people to use mobile phones.
+For example, the Schumann resonance is a radio wave that synchronizes the work of the human brain, biological beings worldwide.<!-- /claim:f-magic-schumann-resonance --> Or [***GSM***](https://en.wikipedia.org/wiki/GSM) networks of mobile operators that allow people to use mobile phones.
 
 [Анимация резонанса Шумана в атмосфере Земли.](images/0-opnjrfhykdszsfy0/metadata.yaml)
 

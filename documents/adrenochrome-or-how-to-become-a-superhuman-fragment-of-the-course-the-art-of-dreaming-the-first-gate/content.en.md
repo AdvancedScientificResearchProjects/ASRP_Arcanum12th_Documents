@@ -6,7 +6,7 @@ From here it turns out ***two*** interesting moments, the first - if a person do
 
 [Согласно “Гипотезе Геи” которая в настоящее время является доказанной, планета “Земля” представляет собой единый “Свехорганизм” .](images/0-2wmobzyqktmav020/metadata.yaml)
 
-*According to the "Gaia Hypothesis" , which is currently proven, the planet "Earth" is a single "Superorganism" .*
+*According to the "Gaia Hypothesis" , which is currently proven, the planet "Earth" is a single "Superorganism" .*<!-- /claim:f-adreno-gaia-proven -->
 
 More details about the ***"Gaia Hypothesis"*** and what is ***"System"*** or ***"Consciousness of planet Earth"*** can be found in one of my articles, the links to which are provided below.
 

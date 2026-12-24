@@ -6,7 +6,7 @@ I graduated **from the Odesa National Academy of Telecommunications named after
 
 In the photo: the building of the Odesa National Academy of Telecommunications
 
-My name is **Mykhailo Kapustin**, I am the Chief Technical Officer (**CTO**) and co-founder **of the transatlantic holding Advanced Scientific Research Projects**. We conduct applied research in the field of artificial intelligence, neurointerfaces (BCI), and cognitive technologies, including dream analysis and modeling human perception.
+My name is **Mykhailo Kapustin**, I am the Chief Technical Officer (**CTO**) and co-founder **of the transatlantic holding Advanced Scientific Research Projects**. We conduct applied research in the field of artificial intelligence, neurointerfaces (BCI), and cognitive technologies, including dream analysis and modeling human perception.<!-- /claim:f-jambonz-author-role-asrp -->
 
 Today we are approaching the era **neurointerfaces (BCI)**, where communication can occur directly — **from mind to mind**.
 I admit that in the future there will be systems of digital telepathy that transmit thoughts directly into the memory of the interlocutor, — either a person will evolve to this ability themselves.
