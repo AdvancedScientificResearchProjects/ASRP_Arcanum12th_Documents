@@ -238,9 +238,10 @@ def v_claims(c: Corner, lang: str) -> list[str]:
 
 
 # The one wording of what `proven` means wherever a view shows the status (same as tools/showcase/build_pages.py
-# PROVEN_GLOSS). Only the label is glossed; the schema value `proven` is not renamed.
-PROVEN_GLOSS = ('`proven` = checked against the text: the text says this, not that it is true',
-                "`proven` = сверено с текстом: текст это говорит, а не «это истинно»")
+# PROVEN_GLOSS). Readers see documented; the schema value `proven` is not renamed (owner decision 2026-12-21).
+WORD = ({"proven": "documented"}, {"proven": "задокументировано", "stated": "заявлено", "open": "открыто", "refuted": "опровергнуто"})
+PROVEN_GLOSS = ('`documented` (stored as `proven`) = checked against the text: the text says this, not that it is true',
+                "`задокументировано` (в данных `proven`) = сверено с текстом: текст это говорит, а не «это истинно»")
 
 
 def v_weak(c: Corner, lang: str) -> list[str]:
@@ -250,7 +251,7 @@ def v_weak(c: Corner, lang: str) -> list[str]:
         rs = [c.fid.get((slug, r["finding"])) for r in d.get("rests_on") or []]
         missing = sum(f is None for f in rs)
         rs = [f for f in rs if f]
-        sup.update(f"{f.get('record_status')} {f.get('evidence_level')}" for f in rs)
+        sup.update(f"{WORD[lang != 'en'].get(f.get('record_status'), f.get('record_status'))} {f.get('evidence_level')}" for f in rs)
         rej = [f["id"] for f in rs if f.get("record_status") == "open"]
         if rej or missing:
             rejected.append((slug, rej, missing))

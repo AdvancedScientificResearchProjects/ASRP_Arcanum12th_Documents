@@ -108,7 +108,7 @@ One square per text in the year the school's site first published it (2020 to 20
 
 These are teachings, opinions, memoirs, course fragments and how-to guides, not studies. The knowledge corner in
 [`knowledge/`](knowledge/README.md) reads each text and keeps two separate answers: whether the record is right
-(`proven` = checked against the text: the text says this, not that it is true) and how strong the claim is (levels `E0` to `E4`; a teaching
+(`documented` (stored as `proven`) = checked against the text: the text says this, not that it is true) and how strong the claim is (levels `E0` to `E4`; a teaching
 or an opinion stays `E0` however it is worded). Details: [guide/KNOWLEDGE.md](guide/KNOWLEDGE.md).
 
 <picture><source media="(max-width: 600px)" srcset="guide/figures/phone/evidence-mobile.en.svg"><img src="guide/figures/evidence.en.svg" alt="What the texts rest on: core findings by evidence level and shelf, and the claims about the whole corpus that are stated or open."></picture>

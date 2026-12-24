@@ -35,7 +35,7 @@ must return PASS on the ASRP Agents Hierarchy instrument `audit_svg` (display wi
   switch line; only the passport line may use `Passport / Паспорт`. The bilingual hub page from before the showcase
   layer was removed on 2026-12-19 (the `removed` entry in `tools/showcase/waivers.json`); its anchors live on as
   `<a id>` stubs (`OLD_ANCHORS` in `tools/showcase/build_pages.py`), so old links still land on the right section.
-- Upgrade a status: a teaching or opinion stays `E0`; `proven` means the text says it, not that it is true; an open
+- Upgrade a status: a teaching or opinion stays `E0`; *documented* (stored as `proven`) means the text says it, not that it is true; an open
   hub claim is a lead, not a finding.
 - Call a patent application a patent, or any filing "the company's patent".
 - Add personal data, e-mail addresses other than `info@asrp.tech`, client names or internal identifiers (removed
