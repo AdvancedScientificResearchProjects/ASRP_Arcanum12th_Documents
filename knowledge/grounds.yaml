@@ -223,9 +223,10 @@ edges:
         en: h1:b3b65d353516c0546206a28f9396e3511cd37cb253c39a0160588f0b52e6c3d5
         ru: null
     checked:
-      by: agent:grounds-media-arc
+      by: agent:pilot
       at: 2026-12-24
-      verdict: proposed
+      verdict: holds
+      accepts: ge-000001
     note_en: The paper proposes mechanisms of self-regulation; it does not show that the planet thinks.
 - id: f-ans-ctrl-course-offer
   grounds:
@@ -251,9 +252,10 @@ edges:
         en: h1:b3b65d353516c0546206a28f9396e3511cd37cb253c39a0160588f0b52e6c3d5
         ru: null
     checked:
-      by: agent:grounds-media-arc
+      by: agent:pilot
       at: 2026-12-24
-      verdict: proposed
+      verdict: holds
+      accepts: ge-000001
     note_en: A teaching; no cited work shows that the planet has a consciousness.
 - id: f-chk-lai-2012-eeg-energy-crystal-3
   grounds:
@@ -479,9 +481,10 @@ edges:
         en: h1:5c5a0fffe7c4b600b9c1a22437d979bee32085df852b45eb8df69e7538b3f838
         ru: null
     checked:
-      by: agent:evidence_reviewer:role-review
+      by: agent:pilot
       at: 2026-12-24
       verdict: holds
+      accepts: ge-000003
     note_en: No stable isotope of element 115 has been observed.
 - id: f-jambonz-author-role-asrp
   grounds:
