@@ -6,9 +6,9 @@
 
 What 30 words mean in the texts of the Arcanum12th school, in the school's own words. **A quote shows that the school says so, not that it is so.** These are teachings, not results of ASRP research, and nothing here is medical advice.
 
-Of the 48 statements about the world listed below: no data in the texts — 34, supported by the publication named — 4, partly supported — 2, not supported by the publication named — 4, unsettled — 3, a source is named, not opened for this page — 1.
+Of the 51 statements about the world listed below: no data in the texts — 32, supported by the publication named — 5, partly supported — 1, not supported by the publication named — 7, unsettled — 3, a source is named, not opened for this page — 3.
 
-- Quotes are in italics, with their typos; each links to its line in the published text. Where the school has no English text, or it differs from the Russian, the translation is ours and is marked so.
+- Quotes are in italics, with their typos; each links to its line in the published text. Where the school has no English text, or it departs from the Russian, the translation is ours and is marked so.
 - Dates are the publication dates of the texts on the school's site. A lecture or an idea may be older.
 - “No data in the texts” means that the texts of this hub give none. It does not mean that the statement was tested and failed.
 - Outside publications were read as abstracts on 2026-12-24, not in full. The terms, comparisons and verdicts were prepared by AI models; no human expert has checked them.
@@ -23,21 +23,21 @@ Of the 48 statements about the world listed below: no data in the texts — 34, 
 
 ## 1. Magic
 
-Earliest dated text: [Why am I so complicated](../guide/texts/why-am-i-so-complicated.md), 2020-09-18; used in 28 of 67 Russian texts.
+Earliest dated text: [Why am I so complicated](../guide/texts/why-am-i-so-complicated.md), 2020-09-18; the word occurs in 28 of 67 Russian texts.
 
 **In the school's words**
 
 - 2020-09-23, [line 75](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md?plain=1#L75): *Magic is a very advanced science of multidimensional spaces or multidimensional reality* (the school's English)
 - 2020-09-30, [line 91](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md?plain=1#L91): *Magic is an advanced science of a higher order that studies the physics of multidimensional spaces and interactions; modern academic science is only a special case of it, about 2000 years of continuous development behind Magic* (our translation)
 - 2020-12-20, [line 11](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md?plain=1#L11): *“Magic” or “Sorcery” are only words; everyone puts a different meaning into them.* (our translation)
-- 2020-12-25, [line 111](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md?plain=1#L111): *Magic is a complex of natural sciences that studies the possibilities and abilities of individual or collective consciousness* (our translation)
+- 2020-12-25, [line 111](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md?plain=1#L111): *Magic is a complex of natural sciences that studies the possibilities and abilities of the individual or collective consciousness of biological, field and other forms of existence to influence the surrounding objective reality* (our translation)
 - 2023-02-20, [line 26](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/does-magic-exist/content.en.md?plain=1#L26): *Magic has nothing to do with matters of faith in principle* (the school's English)
 
-**How the texts differ.** In 2020 alone the texts give three definitions: a science of multidimensional spaces, a higher-order physics, and a group of natural sciences about consciousness. The lead over academic science is “2000 years” in one text and “8000 years” in another ([part one](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md?plain=1#L145)).
+**How the texts differ.** In 2020 alone the texts give three definitions: a science of multidimensional spaces, a higher-order physics, and a group of natural sciences about how consciousness influences reality. The lead over academic science is “2000 years” in one text and “8000 years” in another ([part one](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md?plain=1#L145)).
 
 **Claims about the world**
 
-- Magic is a science, and academic science is a special case of it.<br>**No data in the texts.** The texts name no measurement or experiment that would show this; the word “science” is the school's own.
+- Magic is a science, and academic science is a special case of it.<br>**No data in the texts.** The texts mention daily tests ([Does Magic exist](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/does-magic-exist/content.ru.md?plain=1#L28)) and show a flame said to change under a Mage's consciousness ([motivation](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md?plain=1#L161)), but give no measured values or conditions; the word “science” is the school's own.
 - Magic is thousands of years ahead of science.<br>**No data in the texts.** The two figures contradict each other, and neither text says how it was obtained.
 
 Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowledge/claims.yaml)): `c-magic-is-science-definitions-drift` (open), `c-magic-lead-2000-vs-8000-years` (stated); findings: [`f-amulets-magic-advanced-science-2000-years`](../knowledge/findings/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml) (documented), [`f-chosen1-magic-just-a-word`](../knowledge/findings/for-the-chosen-ones-or-does-magic-really-exist-part-one.yaml) (documented), [`f-chosen2-magic-definition`](../knowledge/findings/for-the-chosen-ones-or-does-magic-really-exist-part-two.yaml) (documented), [`f-magic-not-faith`](../knowledge/findings/does-magic-exist.yaml) (documented).
@@ -46,7 +46,7 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 2. Assembly Point
 
-Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; used in 13 of 67 Russian texts.
+Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; the word occurs in 13 of 67 Russian texts.
 
 **In the school's words**
 
@@ -66,7 +66,7 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 3. Cocoon (energy cocoon)
 
-Earliest dated text: [How to become a successful person or what am I doing wrong](../guide/texts/how-to-become-a-successful-person-or-what-am-i-doing-wrong.md), 2020-11-03; used in 5 of 67 Russian texts.
+Earliest dated text: [How to become a successful person or what am I doing wrong](../guide/texts/how-to-become-a-successful-person-or-what-am-i-doing-wrong.md), 2020-11-03; the word occurs in 5 of 67 Russian texts.
 
 **In the school's words**
 
@@ -74,7 +74,7 @@ Earliest dated text: [How to become a successful person or what am I doing wrong
 - 2021-03-15, [line 23](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md?plain=1#L23): *In reality, an energy cocoon is an egg-shaped energy structure that surrounds all objects, woven from glowing energy lines permeating the entire Universe.* (the school's English)
 - 2021-03-15, [line 31](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.ru.md?plain=1#L31): *The “Cocoon” is woven into this whole common system and is the integral of all 6 subtle bodies + 1 physical body.* (our translation)
 
-**How the texts differ.** In the Castaneda quotation the cocoon belongs to a human being. The same lecture gives one to every object, living or not, and then describes it as the sum of seven bodies, which a stone does not have.
+**How the texts differ.** In the Castaneda quotation the cocoon belongs to a human being. The same lecture gives one to every object, living or not, and then describes it as the integral of seven bodies. It does not explain how that applies to non-living objects, whose cocoons, it says, are static and have no Assembly Point.
 
 **Claims about the world**
 
@@ -86,28 +86,29 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 4. Intent
 
-Earliest dated text: [Assembly Point - a fragment of the course 'The Art of Dreaming' - 'The First Gates' (second lecture, second cycle, part two) - 'The place where perception is assembled'](../guide/texts/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m.md), 2020-11-07; used in 3 of 67 Russian texts.
+Earliest dated text: [Assembly Point - a fragment of the course 'The Art of Dreaming' - 'The First Gates' (second lecture, second cycle, part two) - 'The place where perception is assembled'](../guide/texts/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m.md), 2020-11-07; the word occurs in 4 of 67 Russian texts.
 
 **In the school's words**
 
 - 2020-11-07, [line 229](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md?plain=1#L229): *Throughout the universe there is a mysterious force called intent. This force makes perception possible* (Castaneda, quoted by the school; our translation)
 - 2021-01-08, [line 9](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/philosophy-and-the-secret-meaning-donation/content.ru.md?plain=1#L9): *The declaration of intent is a very important element in the life of every individual.* (our translation)
 - 2021-03-13, [line 43](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/totem-or-magical-animal-of-power/content.ru.md?plain=1#L43): *The consciousness of a large group of people united by a common intent and motive can change the environment very strongly.* (our translation)
+- 2021-05-04, [line 57](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/when-everything-fell-into-place/content.ru.md?plain=1#L57): *I will come upon what Don Juan called a meeting with intent* (our translation)
 
-**How the texts differ.** Three meanings under one word: a force of the universe (Castaneda), a declaration a person makes by an action, and the shared motive of a crowd. No text connects them.
+**How the texts differ.** Several meanings under one word: a force of the universe (Castaneda), a declaration a person makes by an action, the shared motive of a crowd, and something one can “meet”, a phrase the author takes from Castaneda's Don Juan. We found no text that explains how they are connected.
 
 **Claims about the world**
 
 - Intent is a force that makes perception possible.<br>**No data in the texts.** A quotation from “The Power of Silence”; the lecture adds no evidence.
 - A shared intent of many people changes the environment.<br>**No data in the texts.** The example given is stress and lifespan in Nordic countries, without a named study; it is about people's lives, not about intent acting on the environment.
 
-Already in the knowledge corner: findings: [`f-asmpt-castaneda-power-of-silence-ap`](../knowledge/findings/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m.yaml) (stated).
+Already in the knowledge corner: findings: [`f-asmpt-castaneda-power-of-silence-ap`](../knowledge/findings/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m.yaml) (stated), [`f-fellin-encounter-with-intent`](../knowledge/findings/when-everything-fell-into-place.yaml) (open).
 
 <a id="term-attention"></a>
 
 ## 5. Attention (first, second, third)
 
-Earliest dated text: [Assembly Point - a fragment of the course 'The Art of Dreaming' - 'The First Gates' (second lecture, second cycle, part two) - 'The place where perception is assembled'](../guide/texts/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m.md), 2020-11-07; used in 1 of 67 Russian texts.
+Earliest dated text: [Assembly Point - a fragment of the course 'The Art of Dreaming' - 'The First Gates' (second lecture, second cycle, part two) - 'The place where perception is assembled'](../guide/texts/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m.md), 2020-11-07; the word occurs in 1 of 67 Russian texts.
 
 **In the school's words**
 
@@ -116,7 +117,7 @@ Earliest dated text: [Assembly Point - a fragment of the course 'The Art of Drea
 - 2020-11-07, [line 132](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md?plain=1#L132): *The second attention corresponds to attention trained to perceive several different descriptions of the world; the assembly point can take several, up to 600, positions.* (our translation)
 - 2020-11-07, [line 133](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md?plain=1#L133): *The third attention corresponds to the highest state of development of attention, in which full awareness of the energy fields occurs* (our translation)
 
-**How the texts differ.** Only one text of the hub uses “attention” as a term, so there is nothing to compare. For the first and second attention it links to an outside wiki.
+**How the texts differ.** Only one text of the hub uses “attention” as a term, so there is nothing to compare. It links the terms to an outside wiki.
 
 **Claims about the world**
 
@@ -128,13 +129,13 @@ Already in the knowledge corner: findings: [`f-asmpt-three-attentions`](../knowl
 
 ## 6. Awareness
 
-Earliest dated text: [Adrenochrome, or how to become a superhuman—fragment of the course "The Art of Dreaming—The First Gate"](../guide/texts/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.md), 2020-09-25; used in 13 of 67 Russian texts.
+Earliest dated text: [Adrenochrome, or how to become a superhuman—fragment of the course "The Art of Dreaming—The First Gate"](../guide/texts/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.md), 2020-09-25; the word occurs in 13 of 67 Russian texts.
 
-> ⚠ Statements about health here are the school's words, not advice. They do not replace medical care.
+> ⚠ Statements about health here are the school's words, not advice. They do not replace medical care. Do not try the practices described: holding the breath, lowering oxygen and psychoactive substances can cause fainting, seizures and other serious harm. People with psychosis, bipolar disorder, trauma or a sleep disorder should not practise altered states of consciousness. [Full health notice](NOTICES.md).
 
 **In the school's words**
 
-- 2020-09-25, [line 29](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md?plain=1#L29): *the formation of consciousness, as well as the increase in its level of development, is impossible without understanding the fact of the finiteness of one's existence* (the school's English)
+- 2020-09-25, [line 29](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.ru.md?plain=1#L29): *the formation of AWARENESS, like the raising of its level of development, is impossible without understanding the fact that one's existence is finite* (our translation)
 - 2020-09-25, [line 29](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.ru.md?plain=1#L29): *Hence the direct dependence of a person's lifespan, at one level or another, on their awareness* (our translation)
 - 2020-11-07, [line 231](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md?plain=1#L231): *The goal of warriors is to experience all the perceptions available to a human being. This is called Total Awareness* (Castaneda, quoted by the school; our translation)
 
@@ -144,13 +145,15 @@ Earliest dated text: [Adrenochrome, or how to become a superhuman—fragment of 
 
 - A person's lifespan depends directly on their awareness.<br>**No data in the texts.** The lecture gives no figures and names no study.
 
-Already in the knowledge corner: findings: [`f-adreno-consciousness-needs-finiteness`](../knowledge/findings/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.yaml) (documented), [`f-asmpt-castaneda-power-of-silence-ap`](../knowledge/findings/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m.yaml) (stated).
+Already in the knowledge corner: findings: [`f-asmpt-castaneda-power-of-silence-ap`](../knowledge/findings/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m.yaml) (stated).
 
 <a id="term-artifact"></a>
 
 ## 7. Artifact (magical artifact)
 
-Earliest dated text: [Artifacts \| Amulets—manufacturing and usage technologies—course fragment](../guide/texts/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.md), 2020-09-30; used in 26 of 67 Russian texts.
+Earliest dated text: [Artifacts \| Amulets—manufacturing and usage technologies—course fragment](../guide/texts/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.md), 2020-09-30; the word occurs in 26 of 67 Russian texts.
+
+> ⚠ Statements about health here are the school's words, not advice. They do not replace medical care. Do not try the practices described: holding the breath, lowering oxygen and psychoactive substances can cause fainting, seizures and other serious harm. People with psychosis, bipolar disorder, trauma or a sleep disorder should not practise altered states of consciousness. [Full health notice](NOTICES.md).
 
 **In the school's words**
 
@@ -162,7 +165,7 @@ Earliest dated text: [Artifacts \| Amulets—manufacturing and usage technologie
 
 **Claims about the world**
 
-- Such a device has a registrable influence on consciousness and physiology.<br>**No data in the texts.** “Registrable” means it could be measured; no text of the hub reports a measurement.
+- Such a device has a registrable influence on consciousness and physiology.<br>**No data in the texts.** “Registrable” means it could be measured; no text of the hub reports a measurement on a Mage's artifact. The 2025 article retells an EEG study of touching an “energy crystal” ([crystals](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md?plain=1#L121)), not opened for this page. It is not a medical device.
 
 Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowledge/claims.yaml)): `c-artifacts-necessary-not-measured` (open); findings: [`f-amulets-artifact-ordinary-meaning-etymology`](../knowledge/findings/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml) (stated), [`f-amulets-definition-of-artifact`](../knowledge/findings/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml) (documented), [`f-market-artifacts-needed-to-raise-assembly-point`](../knowledge/findings/market-of-magical-forms-objects-and-technologies.yaml) (documented).
 
@@ -170,13 +173,13 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 8. Amulet (and talisman)
 
-Earliest dated text: [Artifacts \| Amulets—manufacturing and usage technologies—course fragment](../guide/texts/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.md), 2020-09-30; used in 16 of 67 Russian texts.
+Earliest dated text: [Artifacts \| Amulets—manufacturing and usage technologies—course fragment](../guide/texts/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.md), 2020-09-30; the word occurs in 16 of 67 Russian texts.
 
 **In the school's words**
 
 - 2020-09-30, [line 13](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md?plain=1#L13): *An “Amulet” is a product of high technology and of a deep understanding of the processes in the biosphere and noosphere of the planet Earth* (our translation)
 - 2020-10-21, [line 99](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/market-of-magical-forms-objects-and-technologies/content.en.md?plain=1#L99): *An ordinary person is unable to distinguish a Talisman from an Amulet , understand the difference , discern the charge of one Talisman from the charge of another Talisman , or determine the lack of charge* (the school's English)
-- 2020-12-20, [line 67](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md?plain=1#L67): *This eye, healed by the god Thoth, became a powerful amulet worn by the pharaohs.* (our translation)
+- 2020-12-20, [line 67](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md?plain=1#L67): *This eye, healed by the god Thoth, became a powerful amulet worn by the pharaohs.* (an encyclopaedia definition given by the school; our translation)
 
 **How the texts differ.** The market article says there is a difference between a talisman and an amulet but does not say what it is, and in another paragraph lists amulets among talismans ([market](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/market-of-magical-forms-objects-and-technologies/content.ru.md?plain=1#L87)).
 
@@ -190,9 +193,9 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 9. DAAT (artificial Sephira)
 
-Earliest dated text: [What Covid-19 taught me or how Magic and creating courses helped me survive at the height of the pandemic](../guide/texts/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic.md), 2020-10-09; used in 2 of 67 Russian texts.
+Earliest dated text: [What Covid-19 taught me or how Magic and creating courses helped me survive at the height of the pandemic](../guide/texts/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic.md), 2020-10-09; the word occurs in 2 of 67 Russian texts.
 
-> ⚠ Statements about health here are the school's words, not advice. They do not replace medical care.
+> ⚠ Statements about health here are the school's words, not advice. They do not replace medical care. Do not try the practices described: holding the breath, lowering oxygen and psychoactive substances can cause fainting, seizures and other serious harm. People with psychosis, bipolar disorder, trauma or a sleep disorder should not practise altered states of consciousness. [Full health notice](NOTICES.md).
 
 **In the school's words**
 
@@ -203,7 +206,7 @@ Earliest dated text: [What Covid-19 taught me or how Magic and creating courses 
 
 **Claims about the world**
 
-- The object contains the frequencies of two channels and sustains life in the body.<br>**No data in the texts.** The support offered is the author's own account that it helped him: one person, no comparison.
+- The object contains the frequencies of two channels and sustains life in the body.<br>**No data in the texts.** The support offered is the author's own account that it helped him: one person, no comparison. No object treats an infection or replaces a doctor; trouble breathing needs emergency care.
 
 Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowledge/claims.yaml)): `c-daat-crystal-sold-before-study` (open), `c-artifacts-necessary-not-measured` (open); findings: [`f-market-daat-ver2-crystal-example`](../knowledge/findings/market-of-magical-forms-objects-and-technologies.yaml) (documented).
 
@@ -211,7 +214,9 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 10. Mage
 
-Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; used in 24 of 67 Russian texts.
+Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; the word occurs in 24 of 67 Russian texts.
+
+> ⚠ Statements about health here are the school's words, not advice. They do not replace medical care. Do not try the practices described: holding the breath, lowering oxygen and psychoactive substances can cause fainting, seizures and other serious harm. People with psychosis, bipolar disorder, trauma or a sleep disorder should not practise altered states of consciousness. [Full health notice](NOTICES.md).
 
 **In the school's words**
 
@@ -219,12 +224,12 @@ Earliest dated text: [The power of attraction or the 6th systemic channel of 'Th
 - 2023-02-20, [line 127](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/does-magic-exist/content.ru.md?plain=1#L127): *It all comes down to the too small number of real Mages who know and study Magic as a science.* (our translation)
 - 2024-03-03, [line 9](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md?plain=1#L9): *“Mages” try to use to perfection the instrument available to them, namely the ability to do work with “Consciousness”.* (our translation)
 
-**How the texts differ.** A Mage is a member of a separate caste (2020), a person who studies Magic as a science (2023), and one who works with consciousness instead of the body (2024). The texts do not say how a caste and a science that can be studied fit together.
+**How the texts differ.** A Mage is a member of a separate caste (2020), a person who studies Magic as a science (2020, repeated in 2023), and one who works with consciousness instead of the body (dated 2024 here, though a text with this title was already linked [in 2020](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md?plain=1#L173)). The article on motivation joins the first two: the fourth caste is a passage to a “Scientific and Magical” consciousness, and nobody enters it without initiation by its members ([motivation](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md?plain=1#L153)).
 
 **Claims about the world**
 
 - Mages are a separate caste that evolves by its own laws.<br>**No data in the texts.** The texts give no sign by which this could be checked from outside the school.
-- A Mage has a “Body of light” and no longer needs an active physical body.<br>**No data in the texts.** Said in [The society of Magi](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md?plain=1#L55); no observation is given.
+- A Mage has a “Body of light” and no longer needs an active physical body.<br>**No data in the texts.** Said in [The society of Magi](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md?plain=1#L55); no observation is given. The text describes a state close to a coma: that is a medical emergency, not a goal.
 
 Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowledge/claims.yaml)): `c-caste-doctrine-recurs` (open); findings: [`f-succ-four-castes-structure`](../knowledge/findings/how-to-become-a-successful-person-or-what-am-i-doing-wrong.yaml) (documented).
 
@@ -232,7 +237,7 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 11. Caste
 
-Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; used in 19 of 67 Russian texts.
+Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; the word occurs in 19 of 67 Russian texts.
 
 **In the school's words**
 
@@ -255,7 +260,7 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 12. Gaia (the System)
 
-Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; used in 14 of 67 Russian texts.
+Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; the word occurs in 14 of 67 Russian texts.
 
 **In the school's words**
 
@@ -268,7 +273,7 @@ Earliest dated text: [The power of attraction or the 6th systemic channel of 'Th
 **Claims about the world**
 
 - The Gaia hypothesis was confirmed by Lenton's team.<br>**Not supported by the publication named.** The article proposes mechanisms that “can help explain” how life regulates the environment. That is a model, not a confirmation, and its summary does not mention consciousness. ([Lenton et al., Trends in Ecology & Evolution, 2018](https://doi.org/10.1016/j.tree.2018.05.006))
-- The planet has a consciousness of its own.<br>**No data in the texts.** The texts call it an axiom, that is, something they do not set out to prove.
+- The planet has a consciousness of its own.<br>**Not supported by the publication named.** One text calls it an axiom. The course presents it as accepted by science and cites two articles ([course](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md?plain=1#L91)). The summary of the first does not mention consciousness; the summary of the second only asks whether humans could add some self-awareness to the Earth's self-regulation. ([Lenton et al., Trends in Ecology & Evolution, 2018](https://doi.org/10.1016/j.tree.2018.05.006); [Lenton, Latour, Science, 2018](https://doi.org/10.1126/science.aau0427))
 
 Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowledge/claims.yaml)): `c-gaia-conscious-planet` (stated), `c-gaia-peer-review-deferred` (stated); findings: [`f-attraction-ch6-gaia-axiom-in-magic`](../knowledge/findings/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.yaml) (stated), [`f-amulets-gaia-pseudoscience-then-confirmed-2017`](../knowledge/findings/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml) (stated), [`f-amulets-gaia-confirm-year-2017-vs-2018`](../knowledge/findings/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml) (open), [`f-chk-lenton-2018-selection-for-gaia-1`](../knowledge/findings/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml) (stated), [`f-chk-lenton-2018-selection-for-gaia-2`](../knowledge/findings/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml) (stated).
 
@@ -276,12 +281,13 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 13. System channels (and the Genius of the planet)
 
-Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; used in 18 of 67 Russian texts.
+Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; the word occurs in 18 of 67 Russian texts.
 
 **In the school's words**
 
 - 2020-09-23, [line 11](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md?plain=1#L11): *the term Genius— describes not a talented person, but consciousness or soul, in other interpretations “Spirit of the planet” or “Solar system”* (the school's English)
 - 2020-09-30, [line 163](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md?plain=1#L163): *the so-called “System Channels”, which the “Major Arcana” describe, are data transmission lines* (our translation)
+- 2021-03-15, [line 39](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.ru.md?plain=1#L39): *it is one of the 22 “System channels” that make up the “Genius” of the planet “Earth”* (our translation)
 - 2021-04-30, [line 47](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md?plain=1#L47): *the Hebrew alphabet consisting of 22 letters—the number of dimensions of our “Genius” planet “Earth” or “Gaia”* (the school's English)
 
 **How the texts differ.** The 22 are channels in one text and dimensions in another. The course calls the comparison with a radio channel “the very first primitive approximation”.
@@ -296,7 +302,7 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 14. Tarot
 
-Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; used in 21 of 67 Russian texts.
+Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; the word occurs in 21 of 67 Russian texts.
 
 **In the school's words**
 
@@ -316,7 +322,7 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 15. Tree of Sephiroth
 
-Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; used in 11 of 67 Russian texts.
+Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; the word occurs in 11 of 67 Russian texts.
 
 **In the school's words**
 
@@ -335,28 +341,29 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 16. Monad
 
-Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; used in 8 of 67 Russian texts.
+Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; the word occurs in 8 of 67 Russian texts.
 
 **In the school's words**
 
 - 2020-09-23, [line 63](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md?plain=1#L63): *the one, as indivisible* (an encyclopaedia definition given by the school; the school's English)
 - 2020-09-23, [line 59](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md?plain=1#L59): *the Monad of a person is included in the Genius of planet Earth* (the school's English)
+- 2020-10-26, [line 23](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md?plain=1#L23): *it is a true 22-dimensional object or entity, that which will later be reborn. A set of subtle bodies is considered the Monad* (our translation)
 - 2020-11-03, [line 85](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.en.md?plain=1#L85): *in the “First Caste”, a person is born with the purpose of perfecting mastery of their body, forming a monad* (the school's English)
 - 2021-03-15, [line 31](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md?plain=1#L31): *“Animal Mental Body”, “Human Mental Body”, “Superhuman Mental Body”, and “Divine Mental Body” form the “Monad”* (the school's English)
 
-**How the texts differ.** The dictionary meaning the school quotes is “indivisible”; in the cocoon lecture the monad is made of four bodies. Every person has one in the first text; in a later one it still has to be formed.
+**How the texts differ.** The dictionary meaning the school quotes is “indivisible”; in the cocoon lecture the monad is made of four bodies, and the article on motivation calls it a 22-dimensional object. Every person has one in the first text; in later ones it still has to be formed.
 
 **Claims about the world**
 
-- Every person has a monad that outlives the body and returns in another one.<br>**No data in the texts.** The course says that scientific publications on reincarnation are in another post of the author ([course](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md?plain=1#L147)); they are not named in the hub's text.
+- Every person has a monad that outlives the body and returns in another one.<br>**A source is named, not opened for this page.** For publications on reincarnation the course refers to another post ([course](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md?plain=1#L147)), which is in this hub. It names one study on rats (Sudakov et al.; [the post](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.ru.md?plain=1#L42)) and says itself that the library lists the paper as withdrawn ([there](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.ru.md?plain=1#L58)).
 
-Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowledge/claims.yaml)): `c-mechanisms-deferred-to-own-articles` (stated); findings: [`f-succ-first-caste-purpose`](../knowledge/findings/how-to-become-a-successful-person-or-what-am-i-doing-wrong.yaml) (documented), [`f-cocoon-cocoon-in-seven-bodies`](../knowledge/findings/what-is-cocoon-the-art-of-dreaming-first-gate.yaml) (documented).
+Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowledge/claims.yaml)): `c-mechanisms-deferred-to-own-articles` (stated); findings: [`f-succ-first-caste-purpose`](../knowledge/findings/how-to-become-a-successful-person-or-what-am-i-doing-wrong.yaml) (documented), [`f-cocoon-cocoon-in-seven-bodies`](../knowledge/findings/what-is-cocoon-the-art-of-dreaming-first-gate.yaml) (documented), [`f-caste-first-caste-monad`](../knowledge/findings/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes.yaml) (stated).
 
 <a id="term-subtle-bodies"></a>
 
 ## 17. Subtle bodies (the seven bodies)
 
-Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; used in 12 of 67 Russian texts.
+Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; the word occurs in 12 of 67 Russian texts.
 
 **In the school's words**
 
@@ -365,12 +372,12 @@ Earliest dated text: [The power of attraction or the 6th systemic channel of 'Th
 - 2021-03-15, [line 85](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md?plain=1#L85): *The “Etheric Body”, “Astral Body”, and “Mental Bodies” represent separate areas of the “Energy Body”* (the school's English)
 - 2021-10-19, [line 19](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.ru.md?plain=1#L19): *the existence in “Magic” of the “Mage's Body of light” or the “Mage's Mental body”, as well as of other subtle bodies, may well have a scientific basis* (our translation)
 
-**How the texts differ.** In 2020 these are seven complete bodies with their own mass and organs; in March 2021 the subtle ones are areas of a single energy body. The October 2021 essay says only that they “may” have a scientific basis.
+**How the texts differ.** In 2020 these are seven complete bodies with their own mass and organs; the lecture of March 2021 repeats the seven bodies with their own senses ([lines 61](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.ru.md?plain=1#L61) and [79](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.ru.md?plain=1#L79)) and adds that the subtle ones are areas of a single energy body. Of the texts quoted, only the one of 2020 speaks of mass. The October 2021 essay says only that they “may” have a scientific basis.
 
 **Claims about the world**
 
 - Subtle bodies have mass and organs of perception.<br>**No data in the texts.** Mass can be measured; the texts report no measurement and refer to the author's book.
-- Mitogenetic radiation gives subtle bodies a scientific basis.<br>**Not supported by the publication named.** The review accepts that living systems emit very weak ultraviolet light and says that its biological effects are hard to reproduce. Its summary says nothing about subtle bodies. ([Volodyaev, Beloussov, Frontiers in Physiology, 2015](https://doi.org/10.3389/fphys.2015.00241))
+- Mitogenetic radiation may give subtle bodies a scientific basis.<br>**Not supported by the publication named.** The review accepts that living systems emit very weak ultraviolet light and says that its biological effects are hard to reproduce. Its summary says nothing about subtle bodies. ([Volodyaev, Beloussov, Frontiers in Physiology, 2015](https://doi.org/10.3389/fphys.2015.00241))
 
 Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowledge/claims.yaml)): `c-seven-bodies` (stated); findings: [`f-attraction-ch6-magic-seven-bodies`](../knowledge/findings/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.yaml) (stated), [`f-attraction-ch6-bodies-have-mass-organs`](../knowledge/findings/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.yaml) (stated).
 
@@ -378,7 +385,7 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 18. Chakras
 
-Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; used in 15 of 67 Russian texts.
+Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; the word occurs in 15 of 67 Russian texts.
 
 **In the school's words**
 
@@ -391,7 +398,7 @@ Earliest dated text: [The power of attraction or the 6th systemic channel of 'Th
 **Claims about the world**
 
 - Chakras connect the subtle bodies to the physical one.<br>**No data in the texts.** A comparison with a computer, no observation.
-- Chakras correspond to nerve plexuses and endocrine glands.<br>**Unsettled.** The article itself calls it a hypothesis. The plexuses and glands are real; that a tradition placed its points near them does not show that chakras exist.
+- Chakras correspond to nerve plexuses and endocrine glands.<br>**Unsettled.** The article itself calls it a hypothesis ([line 43](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md?plain=1#L43)). The plexuses and glands are real; that a tradition placed its points near them does not show that chakras exist.
 
 Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowledge/claims.yaml)): `c-chakra-gland-map` (stated), `c-research-register-hedges` (open); findings: [`f-attraction-ch6-chakras-like-ports`](../knowledge/findings/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.yaml) (documented).
 
@@ -399,7 +406,7 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 19. Totem (magical animal of power)
 
-Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; used in 5 of 67 Russian texts.
+Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; the word occurs in 5 of 67 Russian texts.
 
 **In the school's words**
 
@@ -412,7 +419,8 @@ Earliest dated text: [The power of attraction or the 6th systemic channel of 'Th
 **Claims about the world**
 
 - Animals have no consciousness of their own; the species has one.<br>**No data in the texts.** The article calls it a discovery of ancient civilisations and names no source.
-- Animals sense earthquakes in advance because the Totem withdraws them.<br>**Unsettled.** The review covers 180 publications and over 700 reports of unusual animal behaviour, but only 14 published time series; it suggests that part of the reports relate to foreshocks. Its summary does not mention a totem. ([Woith et al., Bulletin of the Seismological Society of America, 2018](https://doi.org/10.1785/0120170313))
+- Animals sense earthquakes in advance.<br>**Unsettled.** The review covers 180 publications and over 700 reports of unusual animal behaviour, but only 14 published time series; it suggests that part of the reports relate to foreshocks. ([Woith et al., Bulletin of the Seismological Society of America, 2018](https://doi.org/10.1785/0120170313))
+- It is the Totem that leads animals away from an earthquake.<br>**No data in the texts.** The article gives no observation that would tell this cause from any other; the summary of the review does not mention a totem.
 
 Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowledge/claims.yaml)): `c-totem-earthquake-consistent` (stated); findings: [`f-covid-egregor-hierarchy`](../knowledge/findings/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic.yaml) (stated).
 
@@ -420,7 +428,7 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 20. Egregore
 
-Earliest dated text: [What Covid-19 taught me or how Magic and creating courses helped me survive at the height of the pandemic](../guide/texts/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic.md), 2020-10-09; used in 6 of 67 Russian texts.
+Earliest dated text: [What Covid-19 taught me or how Magic and creating courses helped me survive at the height of the pandemic](../guide/texts/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic.md), 2020-10-09; the word occurs in 6 of 67 Russian texts.
 
 **In the school's words**
 
@@ -428,7 +436,7 @@ Earliest dated text: [What Covid-19 taught me or how Magic and creating courses 
 - 2021-03-13, [line 69](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/totem-or-magical-animal-of-power/content.en.md?plain=1#L69): *human consciousness is gathered into a unified "Egregore" of species, races, nationalities, religions, countries, professions, and the like* (the school's English)
 - 2021-03-13, [line 99](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/totem-or-magical-animal-of-power/content.en.md?plain=1#L99): *10 or more men with Yan energy , united by a common intention, let's say in the process of prayer, are able to form their own superorganism - 'Egregore'* (the school's English)
 
-**How the texts differ.** One article uses three sizes: a “large accumulation” of beings, a whole country or profession, and ten men at prayer. The school notes that the writer Vadim Zeland calls the same thing “pendulums”.
+**How the texts differ.** The 2020 memoir already places egregores between the consciousness of the planet and the species ([memoir](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.ru.md?plain=1#L85)). The 2021 article uses three sizes: a “large accumulation” of beings, a whole country or profession, and ten men at prayer. The school notes that the writer Vadim Zeland calls the same thing “pendulums”.
 
 **Claims about the world**
 
@@ -438,9 +446,9 @@ Earliest dated text: [What Covid-19 taught me or how Magic and creating courses 
 
 ## 21. Pineal gland (epiphysis)
 
-Earliest dated text: [Adrenochrome, or how to become a superhuman—fragment of the course "The Art of Dreaming—The First Gate"](../guide/texts/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.md), 2020-09-25; used in 9 of 67 Russian texts.
+Earliest dated text: [Adrenochrome, or how to become a superhuman—fragment of the course "The Art of Dreaming—The First Gate"](../guide/texts/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.md), 2020-09-25; the word occurs in 9 of 67 Russian texts.
 
-> ⚠ Statements about health here are the school's words, not advice. They do not replace medical care.
+> ⚠ Statements about health here are the school's words, not advice. They do not replace medical care. Do not try the practices described: holding the breath, lowering oxygen and psychoactive substances can cause fainting, seizures and other serious harm. People with psychosis, bipolar disorder, trauma or a sleep disorder should not practise altered states of consciousness. [Full health notice](NOTICES.md).
 
 **In the school's words**
 
@@ -453,8 +461,10 @@ Earliest dated text: [Adrenochrome, or how to become a superhuman—fragment of 
 **Claims about the world**
 
 - The pineal gland is a small gland of the brain that produces melatonin.<br>**Supported by the publication named.** The review names making melatonin as its principal function. ([Nichols, Journal of Psychopharmacology, 2018](https://doi.org/10.1177/0269881117736919))
-- Fluoride builds up in the pineal gland and is a heavy poison for it.<br>**Partly supported.** The study found fluoride in the glands of 11 aged people after death, more where there was more calcium. Its summary does not report that fluoride harmed the gland. ([Luke, Caries Research, 2001](https://doi.org/10.1159/000047443))
-- The gland perceives other dimensions; it dies by 25 and can be “resuscitated”.<br>**No data in the texts.** The memoir speaks of a “full-scale scientific study” by the author; the hub has no data or publication of it.
+- Fluoride builds up in the pineal gland.<br>**Supported by the publication named.** The study found fluoride in the glands of 11 aged people after death, more where there was more calcium. ([Luke, Caries Research, 2001](https://doi.org/10.1159/000047443))
+- Fluoride is a heavy poison for the gland, so toothpaste with fluoride should be avoided.<br>**Not supported by the publication named.** Said in [the lecture](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.ru.md?plain=1#L153). The study measured fluoride, not harm. It gives no reason to give up fluoride toothpaste. ([Luke, Caries Research, 2001](https://doi.org/10.1159/000047443))
+- The gland dies by the age of 25 in most people.<br>**Not supported by the publication named.** The review describes the gland of an adult as working: it makes melatonin every day. Prolonged stress is not a way to protect it; [the lecture](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.ru.md?plain=1#L194) gives no data for that. ([Nichols, Journal of Psychopharmacology, 2018](https://doi.org/10.1177/0269881117736919))
+- The gland perceives other dimensions and can be “resuscitated”.<br>**No data in the texts.** The memoir speaks of a “full-scale scientific study” by the author; the hub has no data or publication of it.
 
 Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowledge/claims.yaml)): `c-pineal-organ-of-magic` (open), `c-chakra-gland-map` (stated).
 
@@ -462,9 +472,9 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 22. DMT (dimethyltryptamine)
 
-Earliest dated text: [Adrenochrome, or how to become a superhuman—fragment of the course "The Art of Dreaming—The First Gate"](../guide/texts/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.md), 2020-09-25; used in 3 of 67 Russian texts.
+Earliest dated text: [Adrenochrome, or how to become a superhuman—fragment of the course "The Art of Dreaming—The First Gate"](../guide/texts/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.md), 2020-09-25; the word occurs in 3 of 67 Russian texts.
 
-> ⚠ Statements about health here are the school's words, not advice. They do not replace medical care.
+> ⚠ Statements about health here are the school's words, not advice. They do not replace medical care. Do not try the practices described: holding the breath, lowering oxygen and psychoactive substances can cause fainting, seizures and other serious harm. People with psychosis, bipolar disorder, trauma or a sleep disorder should not practise altered states of consciousness. [Full health notice](NOTICES.md).
 
 **In the school's words**
 
@@ -476,8 +486,8 @@ Earliest dated text: [Adrenochrome, or how to become a superhuman—fragment of 
 
 **Claims about the world**
 
-- The pineal gland produces DMT during REM sleep, and DMT causes dreams.<br>**Not supported by the publication named.** The review concludes that the evidence is not consistent with these ideas and that the traces found in the brain are too small to be psychoactive. In rats, DMT levels in the cortex were similar with and without the pineal gland. ([Nichols, Journal of Psychopharmacology, 2018](https://doi.org/10.1177/0269881117736919); [Dean et al., Scientific Reports, 2019](https://doi.org/10.1038/s41598-019-45812-w))
-- DMT given by injection markedly changes the brain's electrical activity.<br>**Supported by the publication named.** Placebo comparison, 13 volunteers: weaker alpha and beta rhythms, more varied signals. The lecture says the journal was Nature; it was Scientific Reports. The article is about a drug, not about sleep. ([Timmermann et al., Scientific Reports, 2019](https://doi.org/10.1038/s41598-019-51974-4))
+- The pineal gland produces DMT during REM sleep, and may play the main role in dreams.<br>**Not supported by the publication named.** The review concludes that the evidence is not consistent with these ideas and that the traces found in the brain are too small to be psychoactive. In rats, DMT levels in the cortex were similar with and without the pineal gland. The same study found them comparable to serotonin, so the role of DMT in the brain is an open question; it did not study dreams. ([Nichols, Journal of Psychopharmacology, 2018](https://doi.org/10.1177/0269881117736919); [Dean et al., Scientific Reports, 2019](https://doi.org/10.1038/s41598-019-45812-w))
+- DMT given into a vein markedly changes the brain's electrical activity.<br>**Supported by the publication named.** Placebo comparison, 13 volunteers: weaker alpha and beta rhythms, more varied signals. The lecture says the journal was Nature; it was Scientific Reports. The article is about a drug, not about sleep. DMT is a strong psychedelic; this is not a reason to take it. ([Timmermann et al., Scientific Reports, 2019](https://doi.org/10.1038/s41598-019-51974-4))
 
 Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowledge/claims.yaml)): `c-real-papers-used-by-analogy` (open); findings: [`f-lucid-dim-dmt-key-role-dreams`](../knowledge/findings/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir.yaml) (documented), [`f-asmpt-dmt-strong-shift`](../knowledge/findings/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m.yaml) (documented).
 
@@ -485,13 +495,13 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 23. Adrenochrome
 
-Earliest dated text: [Adrenochrome, or how to become a superhuman—fragment of the course "The Art of Dreaming—The First Gate"](../guide/texts/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.md), 2020-09-25; used in 5 of 67 Russian texts.
+Earliest dated text: [Adrenochrome, or how to become a superhuman—fragment of the course "The Art of Dreaming—The First Gate"](../guide/texts/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.md), 2020-09-25; the word occurs in 5 of 67 Russian texts.
 
-> ⚠ Statements about health here are the school's words, not advice. They do not replace medical care.
+> ⚠ Statements about health here are the school's words, not advice. They do not replace medical care. Do not try the practices described: holding the breath, lowering oxygen and psychoactive substances can cause fainting, seizures and other serious harm. People with psychosis, bipolar disorder, trauma or a sleep disorder should not practise altered states of consciousness. [Full health notice](NOTICES.md).
 
 **In the school's words**
 
-- 2020-09-25, [line 165](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md?plain=1#L165): *is one of the oxidation products of adrenaline free radicals* (the school's English)
+- 2020-09-25, [line 170](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.ru.md?plain=1#L170): *is one of the products of the oxidation of adrenaline by free radicals* (an encyclopaedia definition given by the school; our translation)
 - 2020-09-25, [line 107](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md?plain=1#L107): *Adrenochrome formed during the oxidation of adrenaline performs the function of overcoming hematoencephalic barrier and activating brain function.* (the school's English)
 - 2020-09-25, [line 189](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md?plain=1#L189): *It is adrenochrome penetrating through the BLOOD-BRAIN BARRIER, increases the speed of computational processes of the BRAIN* (the school's English)
 
@@ -500,8 +510,8 @@ Earliest dated text: [Adrenochrome, or how to become a superhuman—fragment of 
 **Claims about the world**
 
 - Adrenochrome forms from adrenaline.<br>**Supported by the publication named.** The review also gives evidence that it may occur in the brain. ([Smythies, Neurotoxicity Research, 2002](https://doi.org/10.1080/10298420290015827))
-- Adrenochrome speeds up the brain and opens the “Magical state”.<br>**No data in the texts.** The review speaks of early experiments in which volunteers reported psychosis-like effects, and discusses them in connection with schizophrenia. The lecture gives no data of its own. ([Smythies, Neurotoxicity Research, 2002](https://doi.org/10.1080/10298420290015827))
-- After controlled breathing, lack of oxygen does no harm.<br>**No data in the texts.** The lecture gives no data for this ([adrenochrome](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.ru.md?plain=1#L154)). Lack of oxygen is dangerous; do not try to reproduce it.
+- Adrenochrome speeds up the brain and opens the “Magical state”.<br>**No data in the texts.** The review covers experiments in which adrenochrome was reported to cause psychosis-like effects in healthy volunteers, and discusses schizophrenia. The lecture gives no data of its own. ([Smythies, Neurotoxicity Research, 2002](https://doi.org/10.1080/10298420290015827))
+- The lecture says that after controlled breathing lack of oxygen does no harm.<br>**A source is named, not opened for this page.** Lack of oxygen is dangerous, also after breathing exercises; do not try to reproduce it. The lecture gives no data of its own ([adrenochrome](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.ru.md?plain=1#L154)) and refers to a book, “Neuroprotection and Neuroplasticity” (Belenichev et al.).
 
 Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowledge/claims.yaml)): `c-adrenochrome-article-reused` (open), `c-breath-ph-opens-access` (open), `c-pineal-organ-of-magic` (open); findings: [`f-adreno-adrenochrome-crosses-and-activates`](../knowledge/findings/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.yaml) (documented), [`f-adreno-adrenochrome-speeds-computation`](../knowledge/findings/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.yaml) (documented).
 
@@ -509,9 +519,9 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 24. Magical state (the fourth mode)
 
-Earliest dated text: [Adrenochrome, or how to become a superhuman—fragment of the course "The Art of Dreaming—The First Gate"](../guide/texts/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.md), 2020-09-25; used in 3 of 67 Russian texts.
+Earliest dated text: [Adrenochrome, or how to become a superhuman—fragment of the course "The Art of Dreaming—The First Gate"](../guide/texts/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.md), 2020-09-25; the word occurs in 3 of 67 Russian texts.
 
-> ⚠ Statements about health here are the school's words, not advice. They do not replace medical care.
+> ⚠ Statements about health here are the school's words, not advice. They do not replace medical care. Do not try the practices described: holding the breath, lowering oxygen and psychoactive substances can cause fainting, seizures and other serious harm. People with psychosis, bipolar disorder, trauma or a sleep disorder should not practise altered states of consciousness. [Full health notice](NOTICES.md).
 
 **In the school's words**
 
@@ -523,8 +533,8 @@ Earliest dated text: [Adrenochrome, or how to become a superhuman—fragment of 
 
 **Claims about the world**
 
-- The brain has a fourth mode in which consciousness changes objective reality.<br>**No data in the texts.** The study the lecture leans on records brain rhythms under a drug; the link to the “fourth mode” is made “according to our course”. ([Timmermann et al., Scientific Reports, 2019](https://doi.org/10.1038/s41598-019-51974-4))
-- Consciousness can control the autonomic nervous system.<br>**Partly supported.** The lecture on [access to the subconscious](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.ru.md?plain=1#L65) calls this a “direct indication”. In the first study 12 trained volunteers deliberately raised their adrenaline and had a weaker immune reaction than 12 untrained ones; the second is a case study of one man. That is influence on some responses, not general control. ([Kox et al., PNAS, 2014](https://doi.org/10.1073/pnas.1322174111); [Muzik et al., NeuroImage, 2018](https://doi.org/10.1016/j.neuroimage.2018.01.067))
+- The brain has a fourth mode in which consciousness changes objective reality.<br>**No data in the texts.** The study the lecture leans on records brain rhythms under a drug; the link to the “fourth mode” is made “according to our course”. The article on motivation shows a flame said to change under a Mage's consciousness ([motivation](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md?plain=1#L161)), without measured values or conditions. ([Timmermann et al., Scientific Reports, 2019](https://doi.org/10.1038/s41598-019-51974-4))
+- Consciousness can control the autonomic nervous system.<br>**Partly supported.** The lecture on [access to the subconscious](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.ru.md?plain=1#L65) calls this a “direct indication”. In the first study 12 trained volunteers deliberately raised their adrenaline and had a weaker immune reaction than 12 untrained ones. They used breathing techniques that also caused lack of oxygen: a controlled experiment, not a method to repeat. The second is a case study of one man. That is influence on some responses, not general control. ([Kox et al., PNAS, 2014](https://doi.org/10.1073/pnas.1322174111); [Muzik et al., NeuroImage, 2018](https://doi.org/10.1016/j.neuroimage.2018.01.067))
 
 Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowledge/claims.yaml)): `c-ans-control-stronger-than-sources` (open), `c-real-papers-used-by-analogy` (open); findings: [`f-adreno-adrenochrome-crosses-and-activates`](../knowledge/findings/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.yaml) (documented), [`f-lucid-dim-timmermann-dmt-eeg`](../knowledge/findings/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir.yaml) (stated), [`f-lucid-dim-dmt-fourth-mode-magical`](../knowledge/findings/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir.yaml) (stated).
 
@@ -532,7 +542,9 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 25. Dreaming (the Art of Dreaming, the Double)
 
-Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; used in 16 of 67 Russian texts.
+Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; the word occurs in 16 of 67 Russian texts.
+
+> ⚠ Statements about health here are the school's words, not advice. They do not replace medical care. Do not try the practices described: holding the breath, lowering oxygen and psychoactive substances can cause fainting, seizures and other serious harm. People with psychosis, bipolar disorder, trauma or a sleep disorder should not practise altered states of consciousness. [Full health notice](NOTICES.md).
 
 **In the school's words**
 
@@ -544,7 +556,7 @@ Earliest dated text: [The power of attraction or the 6th systemic channel of 'Th
 
 **Claims about the world**
 
-- A person can know that they are dreaming while they dream.<br>**Supported by the publication named.** Sleepers in REM sleep understood an experimenter's questions and answered them. ([Konkoly et al., Current Biology, 2021](https://doi.org/10.1016/j.cub.2021.01.026))
+- A person can know that they are dreaming while they dream.<br>**Supported by the publication named.** Some sleepers in REM sleep understood an experimenter's questions and answered them. ([Konkoly et al., Current Biology, 2021](https://doi.org/10.1016/j.cub.2021.01.026))
 - Lucid dreams form a second body, a “double”.<br>**No data in the texts.** The support offered is a passage from Castaneda's “Tales of Power”.
 
 Already in the knowledge corner: findings: [`f-magi-society-body-of-light-via-dreaming`](../knowledge/findings/the-society-of-magi-a-fragment-of-the-artifacts-course.yaml) (stated), [`f-magi-society-castaneda-double-quote`](../knowledge/findings/the-society-of-magi-a-fragment-of-the-artifacts-course.yaml) (stated), [`f-asmpt-identity-loss-in-altered-states`](../knowledge/findings/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m.yaml) (documented).
@@ -553,7 +565,7 @@ Already in the knowledge corner: findings: [`f-magi-society-body-of-light-via-dr
 
 ## 26. Biological communication (biological mainframe)
 
-Earliest dated text: [Adrenochrome, or how to become a superhuman—fragment of the course "The Art of Dreaming—The First Gate"](../guide/texts/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.md), 2020-09-25; used in 5 of 67 Russian texts.
+Earliest dated text: [Adrenochrome, or how to become a superhuman—fragment of the course "The Art of Dreaming—The First Gate"](../guide/texts/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.md), 2020-09-25; the word occurs in 5 of 67 Russian texts.
 
 **In the school's words**
 
@@ -575,9 +587,9 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 27. Charon (and Limbo)
 
-Earliest dated text: [Artifacts \| Amulets—manufacturing and usage technologies—course fragment](../guide/texts/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.md), 2020-09-30; used in 3 of 67 Russian texts.
+Earliest dated text: [Artifacts \| Amulets—manufacturing and usage technologies—course fragment](../guide/texts/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.md), 2020-09-30; the word occurs in 3 of 67 Russian texts.
 
-> ⚠ Statements about health here are the school's words, not advice. They do not replace medical care.
+> ⚠ Statements about health here are the school's words, not advice. They do not replace medical care. Do not try the practices described: holding the breath, lowering oxygen and psychoactive substances can cause fainting, seizures and other serious harm. People with psychosis, bipolar disorder, trauma or a sleep disorder should not practise altered states of consciousness. [Full health notice](NOTICES.md).
 
 **In the school's words**
 
@@ -598,15 +610,16 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 28. Spell
 
-Earliest dated text: [Market of Magical forms, objects, and technologies.](../guide/texts/market-of-magical-forms-objects-and-technologies.md), 2020-10-21; used in 6 of 67 Russian texts.
+Earliest dated text: [Market of Magical forms, objects, and technologies.](../guide/texts/market-of-magical-forms-objects-and-technologies.md), 2020-10-21; the word occurs in 6 of 67 Russian texts.
 
 **In the school's words**
 
 - 2020-10-21, [line 95](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/market-of-magical-forms-objects-and-technologies/content.en.md?plain=1#L95): *Only Wizard is able to distinguish between different spells, which one is simpler and therefore cheaper, and which one is more complex and therefore more expensive.* (the school's English)
+- 2020-12-20, [line 97](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md?plain=1#L97): *we replace the words “Spells and rituals” with the phrase “Reproduction by means of speech, special voice or audio commands”* (our translation)
 - 2021-04-30, [line 3](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md?plain=1#L3): *a book, a movie, or a musical piece can be a 'Spell' and by influencing the subject, capable of changing their 'Assemblage Point' position* (the school's English)
 - 2021-04-30, [line 19](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md?plain=1#L19): *Depending on who exactly is uttering it, it determines whether it will work or not, and how it will work.* (the school's English)
 
-**How the texts differ.** In 2020 a spell is an item on a market that differs in complexity. In 2021 it is anything that shifts the Assembly Point, a film or a piece of music included, and also a spoken phrase whose effect depends on the speaker.
+**How the texts differ.** In October 2020 a spell is an item on a market that differs in complexity; in December 2020 it is a voice command, compared with those given to a phone assistant ([part one](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md?plain=1#L103)). In 2021 it is anything that shifts the Assembly Point, a film or a piece of music included, and also a spoken phrase whose effect depends on the speaker.
 
 **Claims about the world**
 
@@ -618,7 +631,7 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 29. Electronic voice phenomenon (EVP)
 
-Earliest dated text: [How to Call the “Other Side”, or About the Phenomenon of Electronic Voice](../guide/texts/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice.md), 2020-11-03; used in 1 of 67 Russian texts.
+Earliest dated text: [How to Call the “Other Side”, or About the Phenomenon of Electronic Voice](../guide/texts/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice.md), 2020-11-03; the word occurs in 1 of 67 Russian texts.
 
 **In the school's words**
 
@@ -630,7 +643,7 @@ Earliest dated text: [How to Call the “Other Side”, or About the Phenomenon 
 
 **Claims about the world**
 
-- Recordings contain the voices of dead people.<br>**Not supported by the publication named.** An attempt to repeat the effect, 81 sessions and about 60 hours of tape, found nothing that merited being called anomalous. In an experiment, people told they were hearing paranormal recordings heard voices more often and agreed little on the words. ([Barušs, Failure to Replicate Electronic Voice Phenomenon, 2001](https://hdl.handle.net/20.500.14721/17062); [Nees, Phillips, Applied Cognitive Psychology, 2014](https://doi.org/10.1002/acp.3068))
+- Recordings contain the voices of dead people.<br>**Not supported by the publication named.** An attempt to repeat the effect, 81 sessions and about 60 hours of tape, found nothing that merited being called anomalous. In an experiment, people told they were hearing paranormal recordings heard voices more often and agreed little on the words. The school's text describes the first of these studies but does not say that it failed ([voice](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.ru.md?plain=1#L255)). ([Barušs, Failure to Replicate Electronic Voice Phenomenon, 2001](https://hdl.handle.net/20.500.14721/17062); [Nees, Phillips, Applied Cognitive Psychology, 2014](https://doi.org/10.1002/acp.3068))
 
 Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowledge/claims.yaml)): `c-closed-elite-markets` (open); findings: [`f-evp-raudive-recordings-count`](../knowledge/findings/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice.yaml) (stated), [`f-evp-hope-magic-tech-return`](../knowledge/findings/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice.yaml) (open).
 
@@ -638,7 +651,7 @@ Already in the knowledge corner: claims about the hub ([`claims.yaml`](../knowle
 
 ## 30. Donation
 
-Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; used in 13 of 67 Russian texts.
+Earliest dated text: [The power of attraction or the 6th systemic channel of 'The Genius of Planet Earth' and the layout in the 'Tarot System' reflecting its work](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.md), 2020-09-23; the word occurs in 13 of 67 Russian texts.
 
 **In the school's words**
 
@@ -647,7 +660,7 @@ Earliest dated text: [The power of attraction or the 6th systemic channel of 'Th
 - 2021-01-08, [line 52](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/philosophy-and-the-secret-meaning-donation/content.ru.md?plain=1#L52): *what matters is not the money but the declaration of intent, the path and the structure of consciousness acquired* (our translation)
 - 2021-01-08, [line 34](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/philosophy-and-the-secret-meaning-donation/content.ru.md?plain=1#L34): *The more strongly a person wants to pay nothing, the stronger this battle and the lower their “Caste”, the worse their material situation.* (our translation)
 
-**How the texts differ.** Earlier texts use the word in a closing line that asks readers to support the author. The 2021 article turns it into a teaching about intent, caste and growth.
+**How the texts differ.** Earlier texts use the word in a closing line that asks readers to support the author, and link to a post on its “philosophy and meaning” ([for example](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.ru.md?plain=1#L287)). The article dated 2021 sets out that teaching, about intent, caste and growth.
 
 **Claims about the world**
 

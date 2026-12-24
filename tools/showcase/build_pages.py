@@ -1152,7 +1152,7 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 | [Series](SERIES.md) | texts that are parts of one sequence, in reading order, with prev/next ([`series/`](series/)) |
 | [Texts by year](CATALOG.md) | every text by the year of first publication, with languages and pictures |
 | [Reading notices](NOTICES.md) | the genre of every text and its ⚠ notices: health, archived offers, named organisations, editor's corrections, no data |
-| [Glossary](GLOSSARY.md) | 30 terms of the school in its own words, how the texts differ, and what supports each claim |
+| [Glossary](GLOSSARY.md) | 30 terms of the school in its own words, how the texts differ, and whether anything supports each claim |
 | [Knowledge corner in numbers](KNOWLEDGE.md) | counts of the corner in `knowledge/` and the generated views |
 | [Figures](FIGURES.md) | the three figures, their phone twins, their data and how they are checked |
 | [Phone check](PHONE_CHECK.md) | what to open on a real phone and what to look at; [phone-width audit](qa/mobile_audit.md) |
@@ -1183,7 +1183,7 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 | [Серии](SERIES.ru.md) | тексты, которые являются частями одной последовательности, в порядке чтения, со ссылками назад и вперёд ([`series/`](series/)) |
 | [Тексты по годам](CATALOG.ru.md) | все тексты по году первой публикации, с языками и изображениями |
 | [Читателю](NOTICES.ru.md) | жанр каждого текста и его ⚠ предупреждения для читателя: здоровье, архивные предложения, названные организации, поправки редактора, без данных |
-| [Словарь](GLOSSARY.ru.md) | 30 понятий школы её словами, чем тексты различаются и чем подкреплено каждое утверждение |
+| [Словарь](GLOSSARY.ru.md) | 30 понятий школы её словами, чем тексты различаются и подкреплено ли чем-нибудь каждое утверждение |
 | [Уголок знаний в цифрах](KNOWLEDGE.ru.md) | числа уголка в `knowledge/` и сгенерированные виды |
 | [Рисунки](FIGURES.ru.md) | три рисунка, их варианты для телефона, их данные и как они проверяются |
 | [Проверка на телефоне](PHONE_CHECK.ru.md) | что открыть на настоящем телефоне и на что смотреть; [отчёт о ширине телефона](qa/mobile_audit.md) |

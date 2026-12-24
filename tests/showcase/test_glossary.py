@@ -33,6 +33,19 @@ class GlossaryTests(unittest.TestCase):
         self.assertIn("English quote", self.broken(lambda t: t["quotes"][0].update(en="Magic is proven")))
         self.assertIn("Russian quote", self.broken(lambda t: t["quotes"][0].update(ru="")))
 
+    def test_misleading_cuts_are_caught(self):
+        for ru in ("М", "агия является очень продвинутой наукой"):   # too short; starts inside a word
+            self.assertIn("Russian quote", self.broken(lambda t: t["quotes"][0].update(ru=ru)))
+        self.assertIn("Russian quote", self.broken(     # the source says "не имеет никакого отношения"
+            lambda t: t["quotes"][4].update(ru="имеет никакого отношения к вопросам веры")))
+
+    def test_links_and_fields_are_checked(self):
+        self.assertIn("link no-such:9", self.broken(
+            lambda t: t.update(differ_en="[x](no-such:9)", differ_ru="[x](no-such:9)")))
+        self.assertIn("notes differ", self.broken(lambda t: t.update(differ_en="[x](exist:28)", differ_ru="[x](exist:26)")))
+        self.assertIn("belongs in the note", self.broken(lambda t: t["world"][0].update(en="[x](exist:28)")))
+        self.assertIn("unknown quote field", self.broken(lambda t: t["quotes"][0].update(speaker="castaneda")))
+
     def test_support_needs_a_publication(self):
         self.assertIn("needs a publication", self.broken(lambda t: t["world"][0].update(support="supported")))
         self.assertIn("support proven", self.broken(lambda t: t["world"][0].update(support="proven")))

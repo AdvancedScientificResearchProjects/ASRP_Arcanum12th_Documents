@@ -7,7 +7,7 @@ All notable changes to this repository. Versions follow `version` in [CITATION.c
 ## Unreleased
 
 - **Glossary.** 30 terms of the school in its own words ([guide/GLOSSARY.md](guide/GLOSSARY.md)): dated quotes linked to
-  their lines, how the texts differ, and what supports each claim about the world. The build fails if a quote is not on
+  their lines, how the texts differ, and whether anything supports each claim about the world. The build fails if a quote is not on
   the line it names.
 - **Visual identity.** The figures and icons use the ASRP family palette (`tools/showcase/theme/arcanum12th-night.json`
   = the hub's `asrp-dark.json` unchanged plus four shelf hues; the build fails on drift). Russian is sky blue and

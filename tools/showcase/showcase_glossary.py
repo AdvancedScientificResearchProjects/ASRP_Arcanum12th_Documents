@@ -15,6 +15,11 @@ import yaml
 ROOT = Path(__file__).resolve().parents[2]
 GLOSSARY = ROOT / "guide" / "data" / "glossary.yaml"
 BLOB = "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/"
+LINK = re.compile(r"\]\(([^)\s]*):(\d+)\)")   # [label](text:line) in our own notes
+NOT = re.compile(r"(?:^|\W)(?:не|ни|нет|без|not|no|never|without)\s+$", re.I)   # a quote may not start right after one of these
+QUOTE_KEYS = {"text", "line", "by", "ru", "en", "en_line", "en_ours"}
+WORLD_KEYS = {"support", "en", "ru", "refs", "note_en", "note_ru"}
+TERM_KEYS = {"id", "en", "ru", "first", "health", "quotes", "differ_en", "differ_ru", "world", "claims"}
 RUN = 5   # words in a row shared by a quote and a finding's evidence quote: the finding records the same passage
 
 
@@ -32,14 +37,17 @@ def lines(slug: str, lang: str) -> tuple[str, ...]:
 
 
 def on_line(quote: str, slug: str, lang: str, n: int) -> bool:
-    """True if every part of the quote (parts are separated by …) stands on line n, in order."""
+    """True if every part of the quote (parts are separated by …) stands on line n, in order, as whole words.
+
+    At least three words, and no part may start right after a negation that the quote leaves out.
+    """
     body, pos = (lines(slug, lang)[n - 1] if 0 < n <= len(lines(slug, lang)) else ""), 0
     for part in (x.strip() for x in quote.split("…")):
-        i = body.find(part, pos) if part else -1
-        if i < 0:
+        m = part and re.compile(r"(?<!\w)" * part[0].isalnum() + re.escape(part) + r"(?!\w)" * part[-1].isalnum()).search(body, pos)
+        if not m or NOT.search(body[:m.start()]):
             return False
-        pos = i + len(part)
-    return True
+        pos = m.end()
+    return len(re.findall(r"\w+", quote)) >= 3
 
 
 @functools.lru_cache(maxsize=1)
@@ -61,6 +69,9 @@ def problems(cfg: dict) -> list[str]:
     bad += [f"text {k}: no folder {v}" for k, v in cfg["texts"].items() if not (ROOT / "documents" / v).is_dir()]
     used = set()
     for t in cfg["terms"]:
+        bad += [f"{t['id']}: unknown field {k}" for k in set(t) - TERM_KEYS]
+        bad += [f"{t['id']}: unknown quote field {k}" for q in t["quotes"] for k in set(q) - QUOTE_KEYS]
+        bad += [f"{t['id']}: unknown claim field {k}" for w in t["world"] for k in set(w) - WORLD_KEYS]
         for n, q in enumerate(t["quotes"], 1):
             at = f"{t['id']} quote {n}"
             slug = cfg["texts"].get(q["text"], "")
@@ -79,13 +90,19 @@ def problems(cfg: dict) -> list[str]:
                 bad.append(f"{t['id']}: {w['support']} needs a publication")
             bad += [f"{t['id']}: {k} missing" for k in ("en", "ru", "note_en", "note_ru") if not w.get(k)]
             used |= set(w.get("refs", []))
+            if w["support"] == "unsettled" and not (w.get("refs") or LINK.search(w.get("note_ru", ""))):
+                bad.append(f"{t['id']}: unsettled needs a publication or a link to the text")
+            bad += [f"{t['id']}: a link belongs in the note, not in the claim" for k in ("en", "ru") if "](" in w.get(k, "")]
         bad += [f"{t['id']}: no hub claim {c}" for c in t.get("claims", []) if c not in hub_claims()]
         bad += [f"{t['id']}: {k} missing" for k in ("differ_en", "differ_ru", "first") if not t.get(k)]
-        for m in re.finditer(r"\]\((\w+):(\d+)\)", " ".join([t["differ_en"], t["differ_ru"]] +
-                                                            [w["note_en"] + w["note_ru"] for w in t["world"]])):
-            slug = cfg["texts"].get(m.group(1), "")
-            if not 0 < int(m.group(2)) <= len(lines(slug, "ru")):
-                bad.append(f"{t['id']}: link {m.group(1)}:{m.group(2)}")
+        for en, ru in [(t.get("differ_en", ""), t.get("differ_ru", ""))] + [(w.get("note_en", ""), w.get("note_ru", "")) for w in t["world"]]:
+            a, b = LINK.findall(en), LINK.findall(ru)
+            if a != b or len(a) != en.count("](") or len(b) != ru.count("]("):
+                bad.append(f"{t['id']}: the links of the English and Russian notes differ, or one is not text:line")
+            for key, n in a + b:
+                body = lines(cfg["texts"].get(key, ""), "ru")
+                if not (0 < int(n) <= len(body) and body[int(n) - 1]):
+                    bad.append(f"{t['id']}: link {key}:{n}")
     bad += [f"ref {r} unknown" for r in used - set(cfg["refs"])] + [f"ref {r} not used" for r in set(cfg["refs"]) - used]
     return bad
 
@@ -140,14 +157,21 @@ def recorded(term: dict, cfg: dict) -> list[tuple[str, str, str]]:
 W = {
     "en": dict(title="Glossary: 30 terms of the school", line="line", words="In the school's words",
                differ="How the texts differ", world="Claims about the world", kc="Already in the knowledge corner",
-               pub="the school's English", ours="our translation", first="Earliest dated text", used="used in {n} of {m} Russian texts",
+               pub="the school's English", ours="our translation", first="Earliest dated text", used="the word occurs in {n} of {m} Russian texts",
                terms="Terms", refs="Outside publications", claims="claims about the hub", finds="findings", hub="Hub", guide="Guide",
-               health="⚠ Statements about health here are the school's words, not advice. They do not replace medical care."),
+               health="⚠ Statements about health here are the school's words, not advice. They do not replace medical care. "
+                      "Do not try the practices described: holding the breath, lowering oxygen and psychoactive substances can "
+                      "cause fainting, seizures and other serious harm. People with psychosis, bipolar disorder, trauma or a "
+                      "sleep disorder should not practise altered states of consciousness. [Full health notice](NOTICES.md)."),
     "ru": dict(title="Словарь: 30 понятий школы", line="строка", words="Словами школы",
                differ="Чем тексты различаются", world="Утверждения о мире", kc="Уже есть в уголке знаний",
-               pub="", ours="", first="Самый ранний датированный текст", used="есть в {n} из {m} русских текстов",
+               pub="", ours="", first="Самый ранний датированный текст", used="слово встречается в {n} из {m} русских текстов",
                terms="Понятия", refs="Внешние публикации", claims="утверждения о хабе", finds="находки", hub="Хаб", guide="Путеводитель",
-               health="⚠ Утверждения о здоровье здесь — слова школы, а не рекомендация. Медицинской помощи они не заменяют."),
+               health="⚠ Утверждения о здоровье здесь — слова школы, а не рекомендация. Медицинской помощи они не заменяют. "
+                      "Не повторяйте описанные практики: задержка дыхания, снижение кислорода и психоактивные вещества могут "
+                      "вызвать обморок, судороги и другой серьёзный вред. Людям с психозом, биполярным расстройством, травмой "
+                      "или расстройством сна не следует практиковать изменённые состояния сознания. "
+                      "[Полное предупреждение](NOTICES.ru.md)."),
 }
 
 
@@ -160,7 +184,7 @@ def intro(lang, cfg, n_terms):
                 f"medical advice.\n\n"
                 f"Of the {sum(c.values())} statements about the world listed below: {tally}.\n\n"
                 f"- Quotes are in italics, with their typos; each links to its line in the published text. Where the school has "
-                f"no English text, or it differs from the Russian, the translation is ours and is marked so.\n"
+                f"no English text, or it departs from the Russian, the translation is ours and is marked so.\n"
                 f"- Dates are the publication dates of the texts on the school's site. A lecture or an idea may be older.\n"
                 f"- “No data in the texts” means that the texts of this hub give none. It does not mean that the statement was "
                 f"tested and failed.\n"
@@ -186,7 +210,7 @@ def build(lang, h, header, card_link, status_word):
     cfg, w, s = load(), W[lang], "" if lang == "en" else ".ru"
     docs = {d.slug: d for d in h.docs}
     n_ru = sum(bool(lines(d.slug, "ru")) for d in h.docs)
-    expand = lambda x: re.sub(r"\]\((\w+):(\d+)\)", lambda m: f"]({line_url(cfg['texts'][m.group(1)], 'ru', int(m.group(2)))})", x)  # noqa: E731
+    expand = lambda x: LINK.sub(lambda m: f"]({line_url(cfg['texts'][m.group(1)], 'ru', int(m.group(2)))})", x)  # noqa: E731
     out = [header(lang, [(w["hub"], f"../README{s}.md"), (w["guide"], f"README{s}.md"), (w["title"], None)],
                   "GLOSSARY.ru.md" if lang == "en" else "GLOSSARY.md")]
     out.append(f"# {w['title']}\n\n{intro(lang, cfg, len(cfg['terms']))}")
