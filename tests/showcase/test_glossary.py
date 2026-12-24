@@ -39,6 +39,11 @@ class GlossaryTests(unittest.TestCase):
         self.assertIn("Russian quote", self.broken(     # the source says "не имеет никакого отношения"
             lambda t: t["quotes"][4].update(ru="имеет никакого отношения к вопросам веры")))
 
+    def test_negation_before_a_quotation_mark(self):
+        for before in ('не ', 'не “', "doesn't ", 'cannot «'):
+            self.assertTrue(G.NOT.search("текст " + before), before)
+        self.assertFalse(G.NOT.search("вне “"))
+
     def test_links_and_fields_are_checked(self):
         self.assertIn("link no-such:9", self.broken(
             lambda t: t.update(differ_en="[x](no-such:9)", differ_ru="[x](no-such:9)")))
