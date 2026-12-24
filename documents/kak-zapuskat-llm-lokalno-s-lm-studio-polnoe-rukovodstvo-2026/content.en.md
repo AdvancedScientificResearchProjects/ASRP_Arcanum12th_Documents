@@ -6,7 +6,7 @@
 
 ------------------------------------------------------------------------
 
-My name is Mykhailo Kapustin, and I am Co-Founder & CTO at Advanced Scientific Research Projects (ASRP). Over the past decade, I've worked across the full technology stack — from frontend and backend to DevOps and AI/ML infrastructure. Recently, I've been on a mission: **build a fully local AI stack that doesn't depend on corporate APIs**.
+My name is Mykhailo Kapustin, and I am Co-Founder & CTO at Advanced Scientific Research Projects (ASRP). Over the past decade, I've worked across the full technology stack — from frontend and backend to DevOps and AI/ML infrastructure.<!-- /claim:f-lms-author-role --> Recently, I've been on a mission: **build a fully local AI stack that doesn't depend on corporate APIs**.
 
 This article is part of my ongoing exploration of local LLM infrastructure. After experimenting with Ollama, Claude Code, and various open-source tools, I turned my attention to **LM Studio** — a desktop application that promises to combine ease-of-use with powerful local inference.
 

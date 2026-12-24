@@ -391,7 +391,9 @@ def v_research(c: Corner, lang: str, cfg: dict) -> list[str]:
                                     "хаб приватный (`hub_public: false`), поэтому у каждой связи видна заметка.") +
                    "\n")
     for corner in sorted(by, key=lambda k: (-len(by[k]), k)):
-        out.append(f"## {corner} · {len(by[corner])}\n")
+        # `closed` (standard 1.4, 15.5): only the fact of the link is public
+        title = corner if corner != "closed" else ("closed ASRP materials" if lang == "en" else "закрытые материалы ASRP")
+        out.append(f"## {title} · {len(by[corner])}\n")
         show = not hidden or corner in cfg["public_corners"]
         cols = ("target", "relation", "strength", "note") if lang == "en" else ("цель", "связь", "сила", "заметка")
         for slug, x in sorted(by[corner], key=lambda t: (t[0], t[1].get("target", ""))):

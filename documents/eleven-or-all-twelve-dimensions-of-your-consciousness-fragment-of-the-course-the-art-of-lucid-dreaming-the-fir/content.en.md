@@ -8,7 +8,7 @@ The history of this lecture begins in ***Switzerland***. Researchers from [***IB
 
 *Federal Polytechnic School of Lausanne , known in French as École polytechnique fédérale de Lausanne — is a higher education institution in Lausanne , Switzerland .*
 
-In ***2015***, they managed to model a small section of the [***somatosensory***](https://en.wikipedia.org/wiki/Primary_somatosensory_cortex) ***cortex measuring only 0.3 cubic millimeters***. Such a section is called a column: [***neurons***](https://en.wikipedia.org/wiki/Neuron) within it are more interconnected with each other than with external neurons. To create a model of a tiny column, ***scientists had to record the activity of 14 thousand neurons*** and ***describe 8 million neural connections***.
+In ***2015***, they managed to model a small section of the [***somatosensory***](https://en.wikipedia.org/wiki/Primary_somatosensory_cortex) ***cortex measuring only 0.3 cubic millimeters***. Such a section is called a column: [***neurons***](https://en.wikipedia.org/wiki/Neuron) within it are more interconnected with each other than with external neurons. <!-- claim:f-lucid-dim-bluebrain-2015-column -->To create a model of a tiny column, ***scientists had to record the activity of 14 thousand neurons*** and ***describe 8 million neural connections***.<!-- /claim:f-lucid-dim-bluebrain-2015-column -->
 
 [Supercomputer](images/1-z9yauotdv6vqehnb0m66ka/metadata.yaml)
 
@@ -130,7 +130,7 @@ The activity of these enzymes is high at night and is regulated by mechanisms th
 
 In fact, such a situation with the calcification of the ***epiphysis*** arises due to several main reasons:
 
-***Mercury and mercury-containing preparations are perhaps the most harmful and dangerous toxin for the pineal gland. Essentially, it is poison. Try to avoid any mercury derivatives entering your body in every possible way. Dental amalgams containing mercury are pineal toxins and constantly poison it. If you want to progress in magic and the art of lucid dreaming, you need to remove them and replace them with safer alternatives, for this, consult a doctor. Medical vaccines generally also contain mercury derivatives.*** [***Thiomersal (vaccine preservative)***](https://en.wikipedia.org/wiki/Thiomersal) ***is*** [***methylmercury***](https://en.wikipedia.org/wiki/Methylmercury)***, and it is very difficult to remove from the brain once it gets there.***
+***Mercury and mercury-containing preparations are perhaps the most harmful and dangerous toxin for the pineal gland. Essentially, it is poison. Try to avoid any mercury derivatives entering your body in every possible way. Dental amalgams containing mercury are pineal toxins and constantly poison it. If you want to progress in magic and the art of lucid dreaming, you need to remove them and replace them with safer alternatives, for this, consult a doctor. <!-- claim:f-lucid-dim-vaccines-thiomersal -->Medical vaccines generally also contain mercury derivatives.<!-- /claim:f-lucid-dim-vaccines-thiomersal -->*** [***Thiomersal (vaccine preservative)***](https://en.wikipedia.org/wiki/Thiomersal) ***is*** [***methylmercury***](https://en.wikipedia.org/wiki/Methylmercury)***, and it is very difficult to remove from the brain once it gets there.***
 
 [Chemical](images/1-kfoly4azp8tz3q65marfcw/metadata.yaml)
 
@@ -150,7 +150,7 @@ In fact, such a situation with the calcification of the ***epiphysis*** arises d
 
 *Most of the most popular and best-selling in the world, as well as the cheapest toothpastes contain either sodium fluoride or fluorides.*
 
-***Fluorine - fluorine contained in toothpaste and tap water is yet another very heavy poison for the PINEAL GLAND. Avoid at all costs toothpastes containing fluoride. Fluoride calcifies the tissues of the pineal gland and essentially encases the gland in a shell, after which it turns into stone.***
+***Fluorine - fluorine contained in toothpaste and tap water is yet another very heavy poison for the PINEAL GLAND. Avoid at all costs toothpastes containing fluoride. <!-- claim:f-lucid-dim-fluoride-toothpaste-calcifies -->Fluoride calcifies the tissues of the pineal gland and essentially encases the gland in a shell, after which it turns into stone.<!-- /claim:f-lucid-dim-fluoride-toothpaste-calcifies -->***
 
 > [Fluorine - Wikipedia](https://en.wikipedia.org/wiki/Fluorine).
 
@@ -184,7 +184,7 @@ In fact, such a situation with the calcification of the ***epiphysis*** arises d
 
 #### Cleansing
 
-***Mercury can be removed from the body within two years******with daily use*** [***chlorella***](https://en.wikipedia.org/wiki/Chlorella), [***wheatgrass sprouts***](https://en.wikipedia.org/wiki/Wheatgrass) and [***spirulina***](https://en.wikipedia.org/wiki/Arthrospira).
+***Mercury can be removed from the body within two years******with daily use*** [***chlorella***](https://en.wikipedia.org/wiki/Chlorella), [***wheatgrass sprouts***](https://en.wikipedia.org/wiki/Wheatgrass) and [***spirulina***](https://en.wikipedia.org/wiki/Arthrospira).<!-- /claim:f-lucid-dim-mercury-removal-algae -->
 
 [image](images/1-trkoen7qdzn7rcayqyad0w/metadata.yaml)
 
@@ -244,7 +244,7 @@ Possible factors include the emergence, after the drying up of the surrounding l
 
 > [Cilantro—Wikipedia](https://en.wikipedia.org/wiki/Cilantro).
 
-***Coriander is used as a*** [***seasoning***](https://en.wikipedia.org/wiki/Seasoning) ***in*** [***cuisine***](https://en.wikipedia.org/wiki/Cuisine) and to give a pleasant aroma in [***perfumery***](https://en.wikipedia.org/wiki/Perfume), [***cosmetics***](https://en.wikipedia.org/wiki/Cosmetics), [***soapmaking***](https://en.wikipedia.org/wiki/Soapmaking). The plant is a good [***nectar source***](https://en.wikipedia.org/wiki/Nectar_source). [***Cilantro consumed daily***](https://en.wikipedia.org/wiki/Coriander), ***can help remove mercury from brain tissue***.
+***Coriander is used as a*** [***seasoning***](https://en.wikipedia.org/wiki/Seasoning) ***in*** [***cuisine***](https://en.wikipedia.org/wiki/Cuisine) and to give a pleasant aroma in [***perfumery***](https://en.wikipedia.org/wiki/Perfume), [***cosmetics***](https://en.wikipedia.org/wiki/Cosmetics), [***soapmaking***](https://en.wikipedia.org/wiki/Soapmaking). The plant is a good [***nectar source***](https://en.wikipedia.org/wiki/Nectar_source). <!-- claim:f-lucid-dim-cilantro-cocoa-detox -->[***Cilantro consumed daily***](https://en.wikipedia.org/wiki/Coriander), ***can help remove mercury from brain tissue***.<!-- /claim:f-lucid-dim-cilantro-cocoa-detox -->
 
 [Image](images/1-rtcjrbneb8cgvzwq88g51q/metadata.yaml)
 
@@ -258,7 +258,7 @@ Possible factors include the emergence, after the drying up of the surrounding l
 
 > [Raw chocolate—wikipedia](https://en.wikipedia.org/wiki/Raw_chocolate).
 
-With the removal of ***calcification*** from the surface and inner part of the ***pineal gland***, things are more complicated. The point is that not only the cyclically changing ***blood pH*** needs to be altered, but also the ***external charge of air ions***, the ***so-called oxygen form***, the point is that the principle of ***epiphysis calcification*** is the principle of interaction of charges of ***fluorine ions and the charge of cells of the pineal gland itself***.
+With the removal of ***calcification*** from the surface and inner part of the ***pineal gland***, things are more complicated. <!-- claim:f-lucid-dim-decalcification-needs-ion-charge -->The point is that not only the cyclically changing ***blood pH*** needs to be altered, but also the ***external charge of air ions***, the ***so-called oxygen form***, the point is that the principle of ***epiphysis calcification*** is the principle of interaction of charges of ***fluorine ions and the charge of cells of the pineal gland itself***.<!-- /claim:f-lucid-dim-decalcification-needs-ion-charge -->
 
 [image](images/1-eoaku6secesvycuev4mnfa/metadata.yaml)
 
@@ -465,7 +465,7 @@ Serotonin, produced by the pineal gland, is responsible for the following proces
 
 *Spatial model of the molecule dimethyltryptamine .*
 
-[***Dimethyltryptamine (DMT)***](https://en.wikipedia.org/wiki/Dimethyltryptamine) or ***N,N*-dimethyltryptamine** is an endogenous psychedelic, ***specifically produced by the*** [***pineal gland***](https://en.wikipedia.org/wiki/Pineal_gland) ***or epiphysis***, which during ***rapid eye movement (REM) sleep*** phase, acts as an agonist of [***5-HT2A serotonin receptors***](https://en.wikipedia.org/wiki/5-HT2A_receptor), also an [alkaloid](https://en.wikipedia.org/wiki/Alkaloid) found in many plants, ***a potent*** [***psychoactive substance***](https://en.wikipedia.org/wiki/Psychoactive_substance) ***from the*** [***tryptamine class***](https://en.wikipedia.org/wiki/Tryptamine#Tryptamine_derivatives). Chemically, ***DMT*** is similar to [***serotonin***](https://en.wikipedia.org/wiki/Serotonin)—one of the important [***neurotransmitters***](https://en.wikipedia.org/wiki/Neurotransmitter) in the mammalian brain. It is also produced in small amounts by the human body as part of normal [***metabolism***](https://en.wikipedia.org/wiki/Metabolism).
+[***Dimethyltryptamine (DMT)***](https://en.wikipedia.org/wiki/Dimethyltryptamine) or ***N,N*-dimethyltryptamine** is an endogenous psychedelic, ***specifically produced by the*** [***pineal gland***](https://en.wikipedia.org/wiki/Pineal_gland) ***or epiphysis***, which during ***rapid eye movement (REM) sleep*** phase, acts as an agonist of [***5-HT2A serotonin receptors***](https://en.wikipedia.org/wiki/5-HT2A_receptor), also an [alkaloid](https://en.wikipedia.org/wiki/Alkaloid) found in many plants, ***a potent*** [***psychoactive substance***](https://en.wikipedia.org/wiki/Psychoactive_substance) ***from the*** [***tryptamine class***](https://en.wikipedia.org/wiki/Tryptamine#Tryptamine_derivatives).<!-- /claim:f-lucid-dim-dmt-pineal-rem --> Chemically, ***DMT*** is similar to [***serotonin***](https://en.wikipedia.org/wiki/Serotonin)—one of the important [***neurotransmitters***](https://en.wikipedia.org/wiki/Neurotransmitter) in the mammalian brain. It is also produced in small amounts by the human body as part of normal [***metabolism***](https://en.wikipedia.org/wiki/Metabolism).
 
 > [Dimethyltryptamine molecule - wikipedia](https://en.wikipedia.org/wiki/Dimethyltryptamine).
 
@@ -529,7 +529,7 @@ In a scientific study published in a peer-reviewed journal ***Nature***, specifi
 
 *σ1 or Sigma-1 receptor.*
 
-Half a century ago, it was discovered that in small amounts ***DMT* *is synthesized by our brain***. Its function remained unclear, although scientists found that the most active synthesis of ***DMT*** occurs in the brain, specifically in the ***pineal gland***  during the phase of ***“paradoxical” or rapid eye movement sleep***, ***thus an assumption was immediately made*** that ***DMT*** ***may play a key role in the occurrence of dreams***. Several years ago, it was [***discovered***](http://science.sciencemag.org/content/323/5916/934) that ***DMT*** binds to ***sigma-1 protein receptors (σ1)*** and has no effect on mice with ***knocked-out*** [***σ1***](https://en.wikipedia.org/wiki/Sigma-1_receptor). These receptors are found not only in the brain, but also on the membranes of the  [***endoplasmic reticulum***](https://ru.wikipedia.org/wiki/%D0%AD%D0%BD%D0%B4%D0%BE%D0%BF%D0%BB%D0%B0%D0%B7%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B5%D1%82%D0%B8%D0%BA%D1%83%D0%BB%D1%83%D0%BC#:~:text=%D0%AD%D0%BD%D0%B4%D0%BE%D0%BF%D0%BB%D0%B0%D0%B7%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B5%D1%82%D0%B8%D0%BA%D1%83%D0%BB%D1%83%D0%BC%20%28%D0%AD%D0%9F%D0%A0%29%20%28%D0%BB%D0%B0%D1%82,%D1%83%D0%BF%D0%BB%D0%BE%D1%89%D1%91%D0%BD%D0%BD%D1%8B%D1%85%20%D0%BF%D0%BE%D0%BB%D0%BE%D1%81%D1%82%D0%B5%D0%B9%2C%20%D0%BF%D1%83%D0%B7%D1%8B%D1%80%D1%8C%D0%BA%D0%BE%D0%B2%20%D0%B8%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D1%8C%D1%86%D0%B5%D0%B2.).
+Half a century ago, it was discovered that in small amounts ***DMT* *is synthesized by our brain***. <!-- claim:f-lucid-dim-dmt-key-role-dreams -->Its function remained unclear, although scientists found that the most active synthesis of ***DMT*** occurs in the brain, specifically in the ***pineal gland***  during the phase of ***“paradoxical” or rapid eye movement sleep***, ***thus an assumption was immediately made*** that ***DMT*** ***may play a key role in the occurrence of dreams***.<!-- /claim:f-lucid-dim-dmt-key-role-dreams --> Several years ago, it was [***discovered***](http://science.sciencemag.org/content/323/5916/934) that ***DMT*** binds to ***sigma-1 protein receptors (σ1)*** and has no effect on mice with ***knocked-out*** [***σ1***](https://en.wikipedia.org/wiki/Sigma-1_receptor). These receptors are found not only in the brain, but also on the membranes of the  [***endoplasmic reticulum***](https://ru.wikipedia.org/wiki/%D0%AD%D0%BD%D0%B4%D0%BE%D0%BF%D0%BB%D0%B0%D0%B7%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B5%D1%82%D0%B8%D0%BA%D1%83%D0%BB%D1%83%D0%BC#:~:text=%D0%AD%D0%BD%D0%B4%D0%BE%D0%BF%D0%BB%D0%B0%D0%B7%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B5%D1%82%D0%B8%D0%BA%D1%83%D0%BB%D1%83%D0%BC%20%28%D0%AD%D0%9F%D0%A0%29%20%28%D0%BB%D0%B0%D1%82,%D1%83%D0%BF%D0%BB%D0%BE%D1%89%D1%91%D0%BD%D0%BD%D1%8B%D1%85%20%D0%BF%D0%BE%D0%BB%D0%BE%D1%81%D1%82%D0%B5%D0%B9%2C%20%D0%BF%D1%83%D0%B7%D1%8B%D1%80%D1%8C%D0%BA%D0%BE%D0%B2%20%D0%B8%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D1%8C%D1%86%D0%B5%D0%B2.).
 
 [Schematic](images/1-zfv5ml4t1z68m9h6xcgqua/metadata.yaml)
 

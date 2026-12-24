@@ -63,10 +63,11 @@ document:
     evidence: thematic
     note_ru: Другой фрагмент того же курса; тема — химия тела и изменённые состояния (общая тема, прямой ссылки нет).
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-489766f9e6ea
     relation: same_topic
-    finding: f-ans-ctrl-kox-pnas-refutes
     strength: unknown
+    finding: f-ans-ctrl-kox-pnas-refutes
   links_other_hubs:
   - target: 'course: The Art of Dreaming - The First Gates'
     relation: promotes

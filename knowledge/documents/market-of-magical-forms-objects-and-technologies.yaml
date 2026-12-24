@@ -90,14 +90,16 @@ document:
     evidence: content.en.md:240
     note_ru: Дана ссылка в строке 240 для формы «Подмена».
   links_research:
-  - target: hyperbolic-daat-crystal:(closed ASRP materials)
+  - target: closed
+    key: g-63a533619c14
     relation: same_topic
+    strength: unknown
     finding: f-market-daat-ver2-crystal-example
-    strength: unknown
-  - target: hyperbolic-daat-crystal:(closed ASRP materials)
+  - target: closed
+    key: g-02ba0640aff2
     relation: same_topic
-    finding: f-market-artifacts-needed-to-raise-assembly-point
     strength: unknown
+    finding: f-market-artifacts-needed-to-raise-assembly-point
   links_other_hubs:
   - target: 'course: seven basic courses of the author (Fundamentals of Extrasensory Perception … Magical Technologies and
       Machines)'

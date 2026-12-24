@@ -76,10 +76,11 @@ document:
     evidence: thematic
     note_ru: Другой фрагмент того же курса с тем же завершающим предложением.
   links_research:
-  - target: hyperbolic-daat-crystal:(closed ASRP materials)
+  - target: closed
+    key: g-534057471c2e
     relation: same_topic
-    finding: f-cocoon-living-vs-inanimate
     strength: unknown
+    finding: f-cocoon-living-vs-inanimate
   links_other_hubs:
   - target: 'course: The Art of Dreaming - The First Gates'
     relation: promotes
