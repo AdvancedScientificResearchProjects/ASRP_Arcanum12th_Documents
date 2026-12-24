@@ -8,7 +8,7 @@ Machine-readable knowledge of this repository under the ASRP knowledge standard 
 |---|---|
 | Document records (`documents/`) | 68 |
 | Findings (`findings/`) | 2513 — core 618, raw 1895 |
-| Record status | documented 919 · stated 1399 · open 195 |
+| Record status | proven 919 · stated 1399 · open 195 |
 | Basis | study-text 1458 · own-text 1040 · own-data 15 |
 | Sources (`sources.yaml`) | 799 (from 842 before merging duplicates) — resolved 212 · probable 330 · unresolved 257 |
 | Runs (`runs/`) | extract 29 · semantic 35 · sources 1 · spot-check 2 |
@@ -23,9 +23,9 @@ Check: `python3 tools/check_knowledge.py <this repo>` from asrp.memory (0 errors
 3. **Identification** runs matched cited works to public records (DOI, PMID, catalogues); unresolved sources carry no guessed identifier.
 4. **Assembly** (deterministic script): merged parts, merged duplicate sources, applied mechanical fixes (closed lists, evidence-level caps, `proven`→`stated` for retellings), wrote runs and the manifest, then a privacy sweep.
 
-## What *documented* (stored as `proven`) means here
+## What `proven` means here
 
-Two axes. `record_status` says whether the **record** is right; `evidence_level` (E0–E4) says how strong the **claim** is. For `basis: own-text` (the document speaking in its own voice) *documented* means only: the document really says this, as confirmed by a verifier who is not the writer. It does not mean the claim is true: such findings stay at E0–E1, and teachings, opinions and hypotheses stay at E0. A retelling (`study-text`) is never *documented*. The data keeps the value `proven`. Findings of type `teaching` carry `external: caveat`: a school teaching may be
+Two axes. `record_status` says whether the **record** is right; `evidence_level` (E0–E4) says how strong the **claim** is. For `basis: own-text` (the document speaking in its own voice) `proven` means only: the document really says this, as confirmed by a verifier who is not the writer. It does not mean the claim is true: such findings stay at E0–E1, and teachings, opinions and hypotheses stay at E0. A retelling (`study-text`) is never `proven`. Findings of type `teaching` carry `external: caveat`: a school teaching may be
 quoted outside only labelled as the school's teaching, never as a research result (ADR-0008, owner decision 1).
 
 ## Known limits
