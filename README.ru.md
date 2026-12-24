@@ -45,7 +45,7 @@
 | <img src="guide/icons/shelves.svg" width="44" height="44" alt=""> | **[Полки](guide/SHELVES.ru.md)**<br>Тексты по темам, страница на каждую полку |
 | <img src="guide/icons/series.svg" width="44" height="44" alt=""> | **[Серии](guide/SERIES.ru.md)**<br>Тексты, которые являются частями одной последовательности, в порядке чтения |
 | <img src="guide/icons/catalog.svg" width="44" height="44" alt=""> | **[Тексты по годам](guide/CATALOG.ru.md)**<br>Все тексты по году первой публикации |
-| <img src="guide/icons/knowledge.svg" width="44" height="44" alt=""> | **[Уголок знаний](guide/KNOWLEDGE.ru.md)**<br>Что утверждают тексты и на что это опирается; затем [виды уголка знаний](knowledge/views/README.ru.md) |
+| <img src="guide/icons/knowledge.svg" width="44" height="44" alt=""> | **[Уголок знаний](guide/KNOWLEDGE.ru.md)**<br>Что утверждают тексты и на что это опирается; затем [виды уголка знаний](knowledge/views/README.ru.md) и [словарь 30 понятий](guide/GLOSSARY.ru.md) |
 | <img src="guide/icons/read.svg" width="44" height="44" alt=""> | **[Как читать](#how-to-read)**<br>Что это за тексты и чем они не являются, в трёх коротких абзацах |
 | <img src="guide/icons/sitemap.svg" width="44" height="44" alt=""> | **[Карта сайта](guide/README.ru.md)**<br>Все сгенерированные страницы: путеводитель, рисунки, предупреждения, проверка на телефоне |
 | <img src="guide/icons/agents.svg" width="44" height="44" alt=""> | **[Агентам и сопровождающим](AGENTS.md)**<br>Как собираются страницы и что не меняется никогда; людям: [CONTRIBUTING.ru.md](CONTRIBUTING.ru.md) |

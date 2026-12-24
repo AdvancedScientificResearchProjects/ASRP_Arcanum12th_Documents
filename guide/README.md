@@ -12,6 +12,7 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 | [Series](SERIES.md) | texts that are parts of one sequence, in reading order, with prev/next ([`series/`](series/)) |
 | [Texts by year](CATALOG.md) | every text by the year of first publication, with languages and pictures |
 | [Reading notices](NOTICES.md) | the genre of every text and its ⚠ notices: health, archived offers, named organisations, editor's corrections, no data |
+| [Glossary](GLOSSARY.md) | 30 terms of the school in its own words, how the texts differ, and whether anything supports each claim |
 | [Knowledge corner in numbers](KNOWLEDGE.md) | counts of the corner in `knowledge/` and the generated views |
 | [Figures](FIGURES.md) | the three figures, their phone twins, their data and how they are checked |
 | [Phone check](PHONE_CHECK.md) | what to open on a real phone and what to look at; [phone-width audit](qa/mobile_audit.md) |

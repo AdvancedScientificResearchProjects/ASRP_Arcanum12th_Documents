@@ -29,6 +29,7 @@ import showcase_svg as S  # noqa: E402
 import mobile_pictures as M  # noqa: E402
 import showcase_hero as HERO  # noqa: E402
 import showcase_notices as N  # noqa: E402
+import showcase_glossary as G  # noqa: E402
 
 ROOT = F.ROOT
 GEN = "tools/showcase/build_pages.py"
@@ -804,7 +805,8 @@ def start_here(lang):
                 ("series", "[Series](guide/SERIES.md)", "Texts that are parts of one sequence, in reading order"),
                 ("catalog", "[Texts by year](guide/CATALOG.md)", "Every text by the year it was first published"),
                 ("knowledge", "[Knowledge corner](guide/KNOWLEDGE.md)",
-                 "What the texts claim and what that rests on; then the [knowledge views](knowledge/views/README.md)"),
+                 "What the texts claim and what that rests on; then the [knowledge views](knowledge/views/README.md) and the "
+                 "[glossary of 30 terms](guide/GLOSSARY.md)"),
                 ("read", "[How to read](#how-to-read)", "What these texts are and are not, in three short paragraphs"),
                 ("sitemap", "[Site map](guide/README.md)",
                  "Every generated page: guide, figures, reading notices, phone check"),
@@ -817,7 +819,8 @@ def start_here(lang):
                                                          "в порядке чтения"),
                 ("catalog", "[Тексты по годам](guide/CATALOG.ru.md)", "Все тексты по году первой публикации"),
                 ("knowledge", "[Уголок знаний](guide/KNOWLEDGE.ru.md)",
-                 "Что утверждают тексты и на что это опирается; затем [виды уголка знаний](knowledge/views/README.ru.md)"),
+                 "Что утверждают тексты и на что это опирается; затем [виды уголка знаний](knowledge/views/README.ru.md) и "
+                 "[словарь 30 понятий](guide/GLOSSARY.ru.md)"),
                 ("read", "[Как читать](#how-to-read)", "Что это за тексты и чем они не являются, в трёх коротких абзацах"),
                 ("sitemap", "[Карта сайта](guide/README.ru.md)",
                  "Все сгенерированные страницы: путеводитель, рисунки, предупреждения, проверка на телефоне"),
@@ -1149,6 +1152,7 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 | [Series](SERIES.md) | texts that are parts of one sequence, in reading order, with prev/next ([`series/`](series/)) |
 | [Texts by year](CATALOG.md) | every text by the year of first publication, with languages and pictures |
 | [Reading notices](NOTICES.md) | the genre of every text and its ⚠ notices: health, archived offers, named organisations, editor's corrections, no data |
+| [Glossary](GLOSSARY.md) | 30 terms of the school in its own words, how the texts differ, and whether anything supports each claim |
 | [Knowledge corner in numbers](KNOWLEDGE.md) | counts of the corner in `knowledge/` and the generated views |
 | [Figures](FIGURES.md) | the three figures, their phone twins, their data and how they are checked |
 | [Phone check](PHONE_CHECK.md) | what to open on a real phone and what to look at; [phone-width audit](qa/mobile_audit.md) |
@@ -1179,6 +1183,7 @@ Pages built from the files of this repository by `tools/showcase/build_pages.py`
 | [Серии](SERIES.ru.md) | тексты, которые являются частями одной последовательности, в порядке чтения, со ссылками назад и вперёд ([`series/`](series/)) |
 | [Тексты по годам](CATALOG.ru.md) | все тексты по году первой публикации, с языками и изображениями |
 | [Читателю](NOTICES.ru.md) | жанр каждого текста и его ⚠ предупреждения для читателя: здоровье, архивные предложения, названные организации, поправки редактора, без данных |
+| [Словарь](GLOSSARY.ru.md) | 30 понятий школы её словами, чем тексты различаются и подкреплено ли чем-нибудь каждое утверждение |
 | [Уголок знаний в цифрах](KNOWLEDGE.ru.md) | числа уголка в `knowledge/` и сгенерированные виды |
 | [Рисунки](FIGURES.ru.md) | три рисунка, их варианты для телефона, их данные и как они проверяются |
 | [Проверка на телефоне](PHONE_CHECK.ru.md) | что открыть на настоящем телефоне и на что смотреть; [отчёт о ширине телефона](qa/mobile_audit.md) |
@@ -2035,6 +2040,7 @@ def outputs():
         out[f"guide/FIGURES{s}.md"] = build_figures(lang, h)
         out[f"guide/SERIES{s}.md"] = build_series_index(lang, h)
         out[f"guide/NOTICES{s}.md"] = build_notices(lang, h)
+        out[f"guide/GLOSSARY{s}.md"] = G.build(lang, h, header, card_link, STATUS_WORD)
         for sr in h.series_list:
             out[f"guide/series/{sr['id']}{s}.md"] = build_series_page(sr, lang, h)
         out[f"guide/PHONE_CHECK{s}.md"] = build_phone_check(lang, h)
