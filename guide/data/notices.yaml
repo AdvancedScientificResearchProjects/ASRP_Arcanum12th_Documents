@@ -139,13 +139,19 @@ documents:
   adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate:
     genre: course-fragment
     flags: [health-claims]
-    notices: [health]
+    notices: [health, editorial-corrections]
+    corrections:
+      - en: 'The text calls the Gaia hypothesis "currently proven"; it is a hypothesis about planetary self-regulation, not an established fact that Earth is a superorganism.'
+        ru: 'Текст говорит, что гипотеза Геи «в настоящее время является доказанной»; это гипотеза о саморегуляции планеты, а не установленный факт, что Земля — сверхорганизм.'
   anatomy-of-a-phone-call:
     genre: technical
   artifacts-amulets-manufacturing-and-usage-technologies-course-fragment:
     genre: course-fragment
     flags: [paid-service]
-    notices: [archived-offer]
+    notices: [archived-offer, editorial-corrections]
+    corrections:
+      - en: 'The text calls the Gaia hypothesis proven. The papers it cites propose mechanisms of planetary self-regulation; they do not show that the planet thinks.'
+        ru: 'Текст называет гипотезу Геи доказанной. Работы, на которые он ссылается, предлагают механизмы саморегуляции планеты; они не показывают, что планета мыслит.'
   biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids:
     genre: technical
     flags: [asrp-authored, no-data]

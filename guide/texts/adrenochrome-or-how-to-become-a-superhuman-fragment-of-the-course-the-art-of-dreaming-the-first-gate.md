@@ -5,6 +5,9 @@
 > **Course fragment, 2020.** A lecture text of the Arcanum12th school's courses: a school teaching in the author's voice. Not an ASRP research result, not peer-reviewed, not medical advice.
 >
 > ⚠ **Health.** Not medical advice. Do not replace or delay treatment, and do not stop prescribed medication, because of this text. Breath-holding, hyperventilation and other ways of lowering oxygen (hypoxia), cold exposure, fasting and psychoactive substances can cause fainting, drowning, seizures, hypothermia and other serious harm. People with psychosis, bipolar disorder, trauma or a sleep disorder should not practise altered states of consciousness. ASRP does not recommend these practices.
+>
+> ⚠ **Editor's note.** The author's text is kept unchanged. A fact-check found these errors:
+> - The text calls the Gaia hypothesis "currently proven"; it is a hypothesis about planetary self-regulation, not an established fact that Earth is a superorganism.
 
 > [Hub](../../README.md) › [Texts by year](../CATALOG.md) › [Dreaming and consciousness](../shelves/dreaming-and-consciousness.md) · English | [Русский](adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.ru.md)
 >
