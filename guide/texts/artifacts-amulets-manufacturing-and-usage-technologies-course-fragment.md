@@ -5,6 +5,9 @@
 > **Course fragment, 2020.** A lecture text of the Arcanum12th school's courses: a school teaching in the author's voice. Not an ASRP research result, not peer-reviewed, not medical advice.
 >
 > ⚠ **Archived offer.** Prices, paid services, course announcements and donation requests in this text are kept as published, as an archive. Advanced Scientific Research Projects LLC does not offer them, and nothing here is an offer to buy.
+>
+> ⚠ **Editor's note.** The author's text is kept unchanged. A fact-check found these errors:
+> - The text calls the Gaia hypothesis proven. The papers it cites propose mechanisms of planetary self-regulation; they do not show that the planet thinks.
 
 > [Hub](../../README.md) › [Texts by year](../CATALOG.md) › [Magic, artifacts and esoteric systems](../shelves/magic-and-artifacts.md) · English | [Русский](artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.ru.md)
 >
