@@ -75,14 +75,14 @@ document:
     evidence: thematic
     note_ru: Другой фрагмент того же курса.
   links_research:
-  - target: research-hub:c-em-schumann-mechanism-is-hypothesis
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-dreams-bio-rem-network-mainframe
-  - target: research-hub:c-percipient-and-psi-style-reports-unestablished
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-dreams-bio-rabbit-results-535-periods
+    strength: unknown
   links_other_hubs:
   - target: 'course: Tarot | Tarot as Science (Udemy)'
     relation: cites

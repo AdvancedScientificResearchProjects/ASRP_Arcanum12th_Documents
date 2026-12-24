@@ -69,34 +69,34 @@ document:
       at: '2026-12-09'
       note: relation is 'related', not contradicts (debate-B §6 item 8)
   links_research:
-  - target: research-hub:c-hfield-shifts-kinetics-across-substrates
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-time-med-hyperbolic-fields-processing
-  - target: research-hub:c-channel19-accelerates-channel21-decelerates
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-time-med-hyperbolic-fields-processing
+    strength: unknown
   - target: hyperbolic-blood-plasma:t-main
     relation: same_topic
     strength: thematic
     finding: f-time-med-carrier-types
-  - target: research-hub:c-all-asrp-results-preliminary-not-confirmatory
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-time-med-pilot-tests-striking
-  - target: research-hub:c-no-direct-primary-endpoint-measured
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-time-med-local-effect-observed
-  - target: research-hub:c-hyperbolic-field-theory-supports-biological-effect
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-time-med-extrapolation-from-gravitational-relativistic
-  - target: research-hub:c-asrp-self-published-work-is-not-independent-validation
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: qualifies
-    strength: thematic
     finding: f-time-med-claims-real-experiments
+    strength: unknown
   links_other_hubs:
   - target: 'person: the Director of the Department of Biomedical Research (named in the text)'
     relation: mentions

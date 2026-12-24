@@ -62,10 +62,10 @@ document:
       LLM как чёрный ящик, этот — детерминированный конвейер.
     evidence: thematic
   links_research:
-  - target: global-forecasting-system:t-main
+  - target: global-forecasting-system:(closed ASRP materials)
     relation: same_topic
-    strength: direct
     finding: f-appstore-nlp-gfs-motivation
+    strength: unknown
   links_other_hubs:
   - target: 'code: github.com/Kapustin2000/appstore-insights'
     relation: cites
