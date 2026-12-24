@@ -40,6 +40,7 @@ Hard checks (exit 1 on any failure):
   H14 (optional) every guide/figures/*.svg returns PASS on audit_svg (display width 830, minimum 9 px)
 """
 import argparse
+import hashlib
 import json
 import re
 import subprocess
@@ -78,6 +79,32 @@ def tree(ref):
         mode, typ, oid = meta.split()
         out[path] = (mode, oid)
     return out
+
+
+# Invisible claim marks (ADR-0018 of ASRP_All_Memory) are the only addition allowed in a published text.
+CLAIM_MARK = re.compile(rb"<!-- /?claim:([a-z0-9-]+(?:,[a-z0-9-]+)*) -->")
+CODE = re.compile(rb"(?ms)^```.*?^```|`[^`\n]+`")
+
+
+def strip_marks(data, grounds):
+    """Text without its claim marks. A mark that knowledge/grounds.yaml does not declare, or one inside code (it would be
+    visible there), stays, so the comparison fails."""
+    declared = set(re.findall(rb"(?m)^- id: (\S+)$", grounds.split(b"\nedges:")[0]))
+    if any(CLAIM_MARK.search(c) for c in CODE.findall(data)):
+        return data
+    return CLAIM_MARK.sub(lambda m: b"" if set(m.group(1).split(b",")) <= declared else m.group(), data)
+
+
+def only_marks_added(base, ref, path):
+    """True if a text body at ref equals the base bytes once its claim marks are removed."""
+    if not re.fullmatch(r"documents/[^/]+/content\.(en|ru)\.md", path):
+        return False
+    try:
+        grounds = git("cat-file", "blob", f"{ref}:knowledge/grounds.yaml", raw=True)
+    except subprocess.CalledProcessError:
+        return False
+    return strip_marks(git("cat-file", "blob", f"{ref}:{path}", raw=True), grounds) == \
+        git("cat-file", "blob", f"{base}:{path}", raw=True)
 
 
 def norm(s):
@@ -131,14 +158,18 @@ def main():
         return 1
 
     waivers = json.loads((HERE / "waivers.json").read_text(encoding="utf-8"))
-    wmod = {w["path"] for w in waivers.get("modified", [])}
+    # an entry with sha256 covers only those bytes; any later change of the file needs a new entry
+    wmod = {w["path"] for w in waivers.get("modified", []) if "sha256" not in w or
+            hashlib.sha256(git("cat-file", "blob", f"{ref}:{w['path']}", raw=True)).hexdigest() == w["sha256"]}
     wadd = [w["path"] for w in waivers.get("added", [])]
     allowed_mod = {OLD} | wmod
     wren = {w["from"]: w["to"] for w in waivers.get("renamed", [])}
 
     t0, t1 = tree(base), tree(ref)
+    marked = {p for p, v in t0.items() if p in t1 and t1[p] != v and p not in allowed_mod and only_marks_added(base, ref, p)}
+    allowed_mod |= marked
     bad = [p for p, v in t0.items() if p not in allowed_mod and t1.get(p) != v and p not in wren]
-    check("H2 all base files unchanged at ref (blob ids)", not bad, f"{len(t0)} files at base; {len(bad)} differ: {bad[:5]}; {len(wmod)} waived link fix")
+    check("H2 all base files unchanged at ref (blob ids)", not bad, f"{len(t0)} files at base; {len(bad)} differ: {bad[:5]}; {len(wmod)} waived link fix; {len(marked)} with claim marks only")
 
     ns = [ln.split("\t") for ln in git("diff", "--name-status", "-M", base, ref).splitlines()]
     mod = sorted(x[1] for x in ns if x[0] == "M")

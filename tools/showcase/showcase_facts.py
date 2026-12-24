@@ -67,7 +67,8 @@ class Doc:
         self.genre = self.kn.get("genre")
         s = self.kn.get("series") or {}
         self.series = (s.get("id"), s.get("part")) if s else (None, None)
-        self.words_by = {lg: len(re.findall(r"\w+", (folder / f"content.{lg}.md").read_text(encoding="utf-8")))
+        self.words_by = {lg: len(re.findall(r"\w+", re.sub(r"<!-- /?claim:[^>]*-->", "",
+                                                     (folder / f"content.{lg}.md").read_text(encoding="utf-8"))))
                          for lg in self.langs}
         self.words = max(self.words_by.values(), default=0)
         self.part = None          # (series id, part label, position) from guide/data/series.yaml, set by Hub
