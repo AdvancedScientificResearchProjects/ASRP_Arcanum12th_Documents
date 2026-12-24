@@ -1,0 +1,720 @@
+# What the statements of this hub rest on, beyond what its records can say themselves (ADR-0018 of ASRP_All_Memory,
+# standard 1.4). A link whose only origin is the same text is circular and is not written (D15).
+standard: asrp-knowledge/1.4
+corner: arcanum12th-documents
+enforce: warn
+marks:
+- id: f-adreno-gaia-proven
+  at: documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md
+  sha:
+    en: h1:527799bf87f2c160cc3d6c80b3ad99cceee20cd1e35f130955b208c97632f1a3
+    ru: h1:59e31b67be9d9c67bfdb3b924345009e9280218fde4ed43fd0e68d2ca9c69a39
+- id: f-ans-ctrl-course-offer
+  at: documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md
+  sha:
+    en: h1:6071b45260eda35baa085b73697d196d7e847856db6990d177ec6035f41b23ef
+    ru: h1:55221b62950a2e7ada8ecdc36df32121ac81e6d5d7cf748ce87ee01f966382a7
+- id: f-docling-paper-as-knowledge-graph
+  at: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md
+  sha:
+    en: h1:04d8547d6a4585157ec2d7211c264ec00b0d6c61e218cc9b9e679841deb9fe2b
+    ru: h1:524b6d4729100b662dab2e6ed43d900ed25aa53cf3b252e6d9fb3e04e7a0ce47
+- id: f-docling-what-docling-is
+  at: documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md
+  sha:
+    en: h1:2ca90935c7ac112d24a37edc11d7d8bec0144456f6eec20969a65b83e44c8466
+    ru: h1:5eb37070cc4c4db7789d010899fb8cbe430cda599078c8f4f8f591ee83e236be
+- id: f-magic-schumann-resonance
+  at: documents/does-magic-exist/content.en.md
+  sha:
+    en: h1:7a844c285b6d968bad0e93ef1da7d339a3bb4422bc7fe52e56a8af9b0c5e1978
+    ru: h1:42417922708c45bbcbdc13797a17ddcfc01a2db671e4eb74f926802f570d246c
+- id: f-lucid-dim-bluebrain-2015-column
+  at: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md
+  sha:
+    en: h1:21c7af31704a76709d675bed207bfa097a60c4a4900e4a7e958a808bf0e21ba8
+    ru: h1:ff23a399535d20aa614c885fee55e274afde652852f22eab477330a86b1c2cdf
+- id: f-lucid-dim-cilantro-cocoa-detox
+  at: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md
+  sha:
+    en: h1:dda155018e01539b879da46fcd30ec907bc426b69fe408f33990998cf5f8f41a
+    ru: h1:fa4dd54e9c98ab8416af6c7cffedc977771a1e85a3dbd886d2d189679716e6dc
+- id: f-lucid-dim-decalcification-needs-ion-charge
+  at: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md
+  sha:
+    en: h1:4bfed781326d9f74a477962690c790ae24269112fe54fe07f8761dc22b6225dc
+    ru: h1:97700a397a6ce46ec81b670275dced4b2a3b077550feb300058634d357dfc6eb
+- id: f-lucid-dim-dmt-key-role-dreams
+  at: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md
+  sha:
+    en: h1:efc7eee972642155ef36a3390c2eb7f7a02059c31ec89e7c3a40f7b46955d038
+    ru: h1:25bb80d7660f1e82d74d7fdb918825d60ae82b76aa9f8a3d88af61d001ac6699
+- id: f-lucid-dim-dmt-pineal-rem
+  at: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md
+  sha:
+    en: h1:2f9d2933c7f7dcab4608c79cbf53947ea88908cb0d9b362305d128253eb38c6a
+    ru: h1:41d30a20cf2f1d346d949a68f21f5f2e60f99e31defe045fa25924033878246f
+- id: f-lucid-dim-fluoride-toothpaste-calcifies
+  at: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md
+  sha:
+    en: h1:bed9b0ef46245d6d470fed5f48ceb7dae9a45cd11cae5768f94b6eb37cb97fa2
+    ru: h1:6892b35f4513a1505729374064f39f18d5cdbeb24061d8cf1c387d97722c6587
+- id: f-lucid-dim-mercury-removal-algae
+  at: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md
+  sha:
+    en: h1:3726c82b3be2538e9595e9a1daf54cf9913b9aeaa26802f39fa3ff1f5b75e007
+    ru: h1:e1c3c907e752040b7abd1acc7743f7e774a21c1d3caaddd75a727b9bd70973d7
+- id: f-lucid-dim-vaccines-thiomersal
+  at: documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md
+  sha:
+    en: h1:be468ea941a8397160ca4b89263e818066644d2536c35c72061b6fd9cf1e66ac
+    ru: h1:e7ecd1c86d3ba7deff94dfdaba3d5aa073779254df4c27f8a2687232902578c6
+- id: f-hm7-element-115-synthesised
+  at: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md
+  sha:
+    en: h1:a8db3ce29c9e315059eef9de247d8ac78364d0b341b62c41d5a58de64d0e71d9
+    ru: h1:14edc7710c7127a209d81f2bd192f141e0aacd986a0b4ab1cf5e3c84e93916f1
+- id: f-hm7-stable-isotope-gap
+  at: documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md
+  sha:
+    en: h1:158768c5a31149f8ab7b83d116228ca5fb20e26386a576f15aa877aa3d7f58e3
+    ru: h1:d4b659de541a2021003b7154e8a61e42f12dc1e135838f02d2870cf0669034a8
+- id: f-lms-author-role
+  at: documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/content.en.md
+  sha:
+    en: h1:32be6acfa67b3d881b80a355c4a115fa6868a4f94b40fc305f9f575574d66ef3
+    ru: h1:82e4e8a7c384d751dfc05dbf2ddc67c2a8d87d8a353865fb6cf284bdd8684f17
+- id: f-pk-dreaming-develops-pk
+  at: documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md
+  sha:
+    en: h1:3e593039704246e2cbe14b6519502bce5d405e9f8d3922bb1e27d55e36008a3b
+    ru: h1:00c7f87f245112da3bbf3a6c0106385e43ec9e1bc547b4c13741a31d640d536f
+- id: f-time-med-claims-real-experiments
+  at: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md
+  sha:
+    en: h1:18fdd8100b60332d1d4894cc39e3085434282e197a5971b0e1a584df6b0bf665
+    ru: h1:b51259175b519904d86dd7fe2977d823e9eb093d2fa94d1b4c3076996ad8db4f
+- id: f-time-med-local-rhythm-of-time-as-active-agent
+  at: documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md
+  sha:
+    en: h1:3e4a9d746f3aacd696a8f21832ebf52ef397d7f23aa28dd63fe788638d579a61
+    ru: h1:5ede2d339f69422c22460f5f82cdd0fbdac1e5aa378f943178f8e709df4835ca
+- id: f-jambonz-author-role-asrp
+  at: documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md
+  sha:
+    en: h1:ae1c2dd2750a97a1b9ca64bf48feb38b72e20ad824af12d2d597dbb0f3f1ba26
+    ru: h1:419a21eb8298c4c75c36926df2bd4161af46d5905b361e0fe0dfa39d441c96d1
+statements: []
+edges:
+- id: c-artifacts-necessary-not-measured
+  grounds:
+  - rel: qualifies
+    target: closed
+    key: g-153a697da7f4
+- id: c-chakra-gland-map
+  grounds:
+  - rel: contradicts
+    target: closed
+    key: g-6cbc4864ed93
+  - rel: qualifies
+    target: closed
+    key: g-604c132ddeb3
+- id: c-daat-crystal-sold-before-study
+  grounds:
+  - rel: qualifies
+    target: closed
+    key: g-510818da97ec
+- id: c-gaia-conscious-planet
+  grounds:
+  - rel: qualifies
+    target: memory:artifacts.gaia-argument
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:b3b65d353516c0546206a28f9396e3511cd37cb253c39a0160588f0b52e6c3d5
+        ru: null
+    checked:
+      by: agent:grounds-media-arc
+      at: 2026-12-24
+      verdict: proposed
+    note_en: The teaching is presented as proven in part of the texts.
+  - rel: qualifies
+    target: closed
+    key: g-b73754b64cb4
+- id: c-planet-wide-brain-sync
+  grounds:
+  - rel: qualifies
+    target: closed
+    key: g-8153c8d2cbf2
+- id: d-artifacts-amulets-manufacturing-and-usage-technologies-co
+  grounds:
+  - rel: qualifies
+    target: memory:artifacts.gaia-argument
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:b3b65d353516c0546206a28f9396e3511cd37cb253c39a0160588f0b52e6c3d5
+        ru: null
+    checked:
+      by: agent:grounds-media-arc
+      at: 2026-12-24
+      verdict: proposed
+    note_en: The lecture builds on this refuted conclusion.
+- id: f-adreno-gaia-proven
+  grounds:
+  - rel: contradicts
+    target: memory:arcanum12th-documents.gaia-proven-vs-cited-page
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:f9c20839c61956635f5d220b1168061c770265b3acdc0a0283bd869faa38c967
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+  - rel: contradicts
+    target: memory:artifacts.gaia-argument
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:b3b65d353516c0546206a28f9396e3511cd37cb253c39a0160588f0b52e6c3d5
+        ru: null
+    checked:
+      by: agent:grounds-media-arc
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'The same point in another text: the cited work does not prove it.'
+- id: f-amulets-course-basic-four-weeks-price
+  grounds:
+  - rel: contradicts
+    target: memory:era-2020-school.course-format-and-price
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:b35eb93a63c216be1cf5a3af9d1d2ed4c25b795b693340ffa528aaee5be46ec5
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: price conflicts 2.00 vs 0.476 XAU; four weeks agrees.'
+- id: f-amulets-gaia-pseudoscience-then-confirmed-2017
+  grounds:
+  - rel: contradicts
+    target: memory:artifacts.gaia-argument
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:b3b65d353516c0546206a28f9396e3511cd37cb253c39a0160588f0b52e6c3d5
+        ru: null
+    checked:
+      by: agent:grounds-media-arc
+      at: 2026-12-24
+      verdict: proposed
+    note_en: Memory refutes that the cited papers prove the hypothesis.
+- id: f-amulets-lenton-latour-gaia-2-conclusion
+  grounds:
+  - rel: qualifies
+    target: memory:artifacts.gaia-argument
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:b3b65d353516c0546206a28f9396e3511cd37cb253c39a0160588f0b52e6c3d5
+        ru: null
+    checked:
+      by: agent:grounds-media-arc
+      at: 2026-12-24
+      verdict: proposed
+    note_en: The paper proposes mechanisms of self-regulation; it does not show that the planet thinks.
+- id: f-ans-ctrl-course-offer
+  grounds:
+  - rel: contradicts
+    target: memory:era-2020-school.course-format-and-price
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:b35eb93a63c216be1cf5a3af9d1d2ed4c25b795b693340ffa528aaee5be46ec5
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: price conflicts 2.00 vs 0.685 XAU; six weeks agrees.'
+- id: f-attraction-ch6-gaia-axiom-in-magic
+  grounds:
+  - rel: qualifies
+    target: memory:artifacts.gaia-argument
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:b3b65d353516c0546206a28f9396e3511cd37cb253c39a0160588f0b52e6c3d5
+        ru: null
+    checked:
+      by: agent:grounds-media-arc
+      at: 2026-12-24
+      verdict: proposed
+    note_en: A teaching; no cited work shows that the planet has a consciousness.
+- id: f-chk-lai-2012-eeg-energy-crystal-3
+  grounds:
+  - rel: contradicts
+    target: memory:crystals-chakras-article-2025.lai-2012-checked-against-primary
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:6ca28bbddbfb8febc17611daf37600744daf18b6959b07a06270a097e2bce2e3
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: holds
+    note_en: The check passes '18 of 20 increased'; the paper gives 11 larger, 7 smaller, 2 unchanged.
+- id: f-chosen1-magic-ahead-8000-years
+  grounds:
+  - rel: contradicts
+    target: memory:artifacts.magic-ahead-of-science
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:682bbbcb351c3413e9969eb226f5615a349f23a21684fc35d98c10ec78a21ccf
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: holds
+    note_en: 8000 years here, about 2000 in the Artifacts lecture.
+- id: f-crystal-chakra-both-works-show-crystal-influence
+  grounds:
+  - rel: contradicts
+    target: memory:crystals-chakras-article-2025.lai-2012-checked-against-primary
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:6ca28bbddbfb8febc17611daf37600744daf18b6959b07a06270a097e2bce2e3
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Paper: 11 larger, 7 smaller, 2 unchanged; no sham or blinding.'
+- id: f-crystal-chakra-lai-2012-design
+  grounds:
+  - rel: qualifies
+    target: memory:crystals-chakras-article-2025.lai-2012-checked-against-primary
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:6ca28bbddbfb8febc17611daf37600744daf18b6959b07a06270a097e2bce2e3
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-crystal-chakra-lai-2012-interpretation
+  grounds:
+  - rel: contradicts
+    target: memory:crystals-chakras-article-2025.lai-2012-checked-against-primary
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:6ca28bbddbfb8febc17611daf37600744daf18b6959b07a06270a097e2bce2e3
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Paper: 11 larger, 7 smaller, 2 unchanged; no sham or blinding.'
+- id: f-crystal-chakra-lai-2012-result
+  grounds:
+  - rel: contradicts
+    target: memory:crystals-chakras-article-2025.lai-2012-checked-against-primary
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:6ca28bbddbfb8febc17611daf37600744daf18b6959b07a06270a097e2bce2e3
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+    note_en: The text repeats a point that memory records as refuted.
+- id: f-crystal-chakra-lai-objective-vukovic-speculative
+  grounds:
+  - rel: contradicts
+    target: memory:crystals-chakras-article-2025.lai-2012-checked-against-primary
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:6ca28bbddbfb8febc17611daf37600744daf18b6959b07a06270a097e2bce2e3
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Paper: 11 larger, 7 smaller, 2 unchanged; no sham or blinding.'
+- id: f-crystal-chakra-touch-or-proximity-influence-eeg
+  grounds:
+  - rel: contradicts
+    target: memory:crystals-chakras-article-2025.lai-2012-checked-against-primary
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:6ca28bbddbfb8febc17611daf37600744daf18b6959b07a06270a097e2bce2e3
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Paper: 11 larger, 7 smaller, 2 unchanged; no sham or blinding.'
+- id: f-docling-paper-as-knowledge-graph
+  grounds:
+  - rel: contradicts
+    target: memory:school-hub-tech-and-research-articles-2025-2026.docling-scope-and-graph
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:53915652121f85016092ae51098e3737967353723162bd351bd1007bc5b44ea8
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-docling-sample-abstract-blackrock
+  grounds:
+  - rel: derived_from
+    target: research-hub:f-p3-forecasting-blackrock-attribution
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:0a7cdefb7c0a148dfdd77f0e27ba72e03acd26de6ab669dbd8837541ae63e07a
+        ru: h1:ef7a94124f99bca6647affc28dbc634b80d5477d4ac8b5c585eba50dd5a57e0b
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-docling-sample-metadata-json
+  grounds:
+  - rel: cites
+    target: memory:pub-forecasting-banchenko-technology.published-2024
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:5f9235e75c1780cb7f6c73be66208e21c767808d17b6a7bc50d141b45f1a9d9f
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+  - rel: cites
+    target: memory:pub-forecasting-banchenko-technology.doi
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:cc73b5c89975a6242423ee63fa08321660077812520b1a725d51b4ab3ec9da3f
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-docling-what-docling-is
+  grounds:
+  - rel: contradicts
+    target: memory:school-hub-tech-and-research-articles-2025-2026.docling-scope-and-graph
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:53915652121f85016092ae51098e3737967353723162bd351bd1007bc5b44ea8
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-hm4-official-recognition-claim
+  grounds:
+  - rel: contradicts
+    target: memory:progressive-aerospace-transport.dod-terms-claim
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:bfc9ed68bc59ec1536f6339031e236205d36f1e8881f5f35c7ed2ef49f077f01
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: introduction of PAT and AVF terms only.'
+- id: f-hm7-element-115-synthesised
+  grounds:
+  - rel: contradicts
+    target: memory:way-home-series.moscovium-naming-year
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:a74c12497d9cf8944431f3df97b0e904cfbac55e1562f9b4fc725b779ac6de75
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: naming year 2015 only.'
+  - rel: contradicts
+    target: memory:public-claims.dubna-115-in-2010
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:abf575274083c5493dc1c92c5b2002a9fea0016ad83fd562e218198211930a14
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: synthesis year 2003 versus claimed 2010. Memory records the 2010 claim as refuted.'
+- id: f-hm7-stable-isotope-gap
+  grounds:
+  - rel: qualifies
+    target: memory:bob-lazar.stable-115-claim
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:5c5a0fffe7c4b600b9c1a22437d979bee32085df852b45eb8df69e7538b3f838
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: holds
+    note_en: No stable isotope of element 115 has been observed.
+- id: f-jambonz-author-role-asrp
+  grounds:
+  - rel: relies_on
+    target: memory:mykhailo-kapustin.role-cto
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:0bf14fa7b3d562d9b1a5e00acc7f3e79f3e85c525eea8dc46f9fdaabde8f3a72
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: co-founder and CTO role only.'
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-analysis-pipeline
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:f9864bb1614d7662ef2e0da3e75570f81d1bf0201d78d3eadbac345e1e70bcfc
+        ru: h1:1a4176902cc9620d4bc0018b6044068d433b876db134ec34dd7341dc0a5dd4e1
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: dream analysis with AI algorithm by Kapustin only.'
+- id: f-lms-author-role
+  grounds:
+  - rel: relies_on
+    target: memory:mykhailo-kapustin.role-cto
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:0bf14fa7b3d562d9b1a5e00acc7f3e79f3e85c525eea8dc46f9fdaabde8f3a72
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: co-founder and CTO role only.'
+- id: f-lms-perf-table
+  grounds:
+  - rel: contradicts
+    target: memory:school-hub-tech-and-research-articles-2025-2026.lm-studio-27b-speed-row
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:f71af724bb8e2cb919cc481d9e3bd56ac58ac97523433ec09af3e789b84ef858
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: 27B RTX 4090 row only.'
+- id: f-lmstudio-author-role-experience
+  grounds:
+  - rel: relies_on
+    target: memory:mykhailo-kapustin.role-cto
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:0bf14fa7b3d562d9b1a5e00acc7f3e79f3e85c525eea8dc46f9fdaabde8f3a72
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: co-founder and CTO role only.'
+- id: f-lmstudio-tokens-per-second-table
+  grounds:
+  - rel: contradicts
+    target: memory:school-hub-tech-and-research-articles-2025-2026.lm-studio-27b-speed-row
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:f71af724bb8e2cb919cc481d9e3bd56ac58ac97523433ec09af3e789b84ef858
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: 27B RTX 4090 row only.'
+- id: f-lucid-dim-bluebrain-2015-column
+  grounds:
+  - rel: contradicts
+    target: memory:arcanum12th-documents.reimann-2017-numbers-misstated
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:b0e4665542f243a04b67ac9185939d848508e08c8b484554dab041ee16375bf8
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-lucid-dim-cilantro-cocoa-detox
+  grounds:
+  - rel: contradicts
+    target: memory:art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:a2c9896a38cd5a62fda392e9afe0f73189cbc686e9407b39f7cd7d368d12c80e
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: cilantro mercury claim only; raw cocoa not listed.'
+- id: f-lucid-dim-decalcification-needs-ion-charge
+  grounds:
+  - rel: contradicts
+    target: memory:art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:a2c9896a38cd5a62fda392e9afe0f73189cbc686e9407b39f7cd7d368d12c80e
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: air-ion ioniser route; not blood pH or charge mechanism.'
+- id: f-lucid-dim-dmt-key-role-dreams
+  grounds:
+  - rel: contradicts
+    target: memory:art-of-dreaming-first-gates-2020.eleven-dimensions-dmt
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:2cbe5a00f93af06cedaaa378487b5d121cfaa1136fb40b41a34e8a90813b55ab
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: pineal REM synthesis premise; not the hedged assumption.'
+- id: f-lucid-dim-dmt-pineal-rem
+  grounds:
+  - rel: contradicts
+    target: memory:art-of-dreaming-first-gates-2020.eleven-dimensions-dmt
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:2cbe5a00f93af06cedaaa378487b5d121cfaa1136fb40b41a34e8a90813b55ab
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-lucid-dim-fluoride-toothpaste-calcifies
+  grounds:
+  - rel: contradicts
+    target: memory:art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:a2c9896a38cd5a62fda392e9afe0f73189cbc686e9407b39f7cd7d368d12c80e
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-lucid-dim-mercury-removal-algae
+  grounds:
+  - rel: contradicts
+    target: memory:art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:a2c9896a38cd5a62fda392e9afe0f73189cbc686e9407b39f7cd7d368d12c80e
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-lucid-dim-vaccines-thiomersal
+  grounds:
+  - rel: contradicts
+    target: memory:art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:a2c9896a38cd5a62fda392e9afe0f73189cbc686e9407b39f7cd7d368d12c80e
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: mercury in vaccines; not thiomersal as methylmercury.'
+- id: f-magic-schumann-resonance
+  grounds:
+  - rel: qualifies
+    target: research-hub:f-p1-dream-sync-nft-schumann-resonance
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:cce2ba577569924f3cb00b85367c404588b5dfb4349c9b0d0d3300dd3e158043
+        ru: h1:0f292fca77a95b34658df2d5503ac9ee0f435ec28ec109eea37f59e5075393bc
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: the paper offers it as an untested suggestion for dream synchronisation.'
+- id: f-time-med-claims-real-experiments
+  grounds:
+  - rel: announces
+    target: science-documents:f-chronob5-three-asrp-experiments
+    pin:
+      commit: 7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3
+      sha:
+        en: h1:44f6f4361177b22507a7af21806637898ed65f5edf56a1d08fa45daf64a36501
+        ru: h1:fdae81827084254df388727c032e0b75cf5d06af292034096fa313a7e06839f3
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: ASRP experiments exist; not cells or radioactive agents programmed. The text states more than
+      the target.'
+- id: f-time-med-local-rhythm-of-time-as-active-agent
+  grounds:
+  - rel: announces
+    target: science-documents:f-chronob5-hypothesis
+    pin:
+      commit: 7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3
+      sha:
+        en: h1:7b14f3fd6e18a082069db1c5d41e5dc6b2941eae3fd1ef6067bb6e240d469cff
+        ru: h1:9f00f4a930387a6bbfb54de4fd6f07b52f2cb4186a77c26c7e078b9fc4ed4f13
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: hyperbolic field shifting biological tempo; not drugs or physiotherapy. The text states more
+      than the target.'
+retired: []

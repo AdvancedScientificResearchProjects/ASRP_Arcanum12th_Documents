@@ -165,37 +165,36 @@ asrp-study, and 13 carry `asrp_ref` (9 of them point to other documents of this 
 ## 4. Bridges to research
 ## 4. Мосты к исследованиям
 
-> Links to closed research claims and findings are shown as `<corner>:(closed ASRP materials)` (owner, 2026-12-24). Their
-> 6 member slots, strength and notes are kept in the closed module; member and strength counts of earlier links are as
-> recorded before that date.
-> Связи с закрытыми утверждениями и находками показаны как `<уголок>:(closed ASRP materials)` (владелец, 2026-12-24).
-> Их места в `members` (6), сила и заметки хранятся в закрытом модуле; счётчики силы — на момент до этой даты.
+> Links to closed research claims and findings are written in the records as `target: closed` with a random key (standard 1.4,
+> 15.5); 6 earlier claim members are now links in `grounds.yaml`. Ids, strength and notes are kept in the closed module.
+> Связи с закрытыми утверждениями и находками записаны как `target: closed` со случайным ключом (стандарт 1.4, 15.5);
+> 6 прежних мест в `members` перешли в `grounds.yaml`. Id, сила и заметки хранятся в закрытом модуле.
 
-The document records hold 47 `links_research` from 23 documents: same_topic 40, qualifies 5, undermines 2; strength
-thematic 42, direct 5. Target corners: research-hub 19, hyperbolic-daat-crystal 12, uap-reverse-engineering 12,
+The document records hold 47 `links_research` from 23 documents: same_topic 39, qualifies 6, undermines 2; the 13
+public ones are thematic. Target corners: research-hub 19, hyperbolic-daat-crystal 12, uap-reverse-engineering 12,
 global-forecasting-system 3, hyperbolic-blood-plasma 1. **No document record has a link of relation `explains`**: no
 school text retells an ASRP study by name. No claim has an `explains` member that points to research.
 
 | Document | Research id | Relation |
 |---|---|---|
-| d-time-as-medicine-… | research-hub:(closed ASRP materials) · research-hub:(closed ASRP materials) | same_topic · same_topic |
-| d-time-as-medicine-… | research-hub:(closed ASRP materials) · hyperbolic-blood-plasma:t-main | same_topic · same_topic |
-| d-crystals-chakras-… | hyperbolic-daat-crystal:(closed ASRP materials) | qualifies |
-| d-crystals-chakras-… | hyperbolic-daat-crystal:(closed ASRP materials) · hyperbolic-daat-crystal:(closed ASRP materials) · hyperbolic-daat-crystal:(closed ASRP materials) | undermines · qualifies · undermines |
-| d-crystals-chakras-… | research-hub:(closed ASRP materials) · research-hub:(closed ASRP materials) | qualifies · qualifies |
-| d-building-an-app-store-… | global-forecasting-system:(closed ASRP materials) | same_topic |
-| d-market-of-magical-forms-… · d-covid-19-taught-me-… | hyperbolic-daat-crystal:(closed ASRP materials) | same_topic · qualifies (claim) |
-| d-tochka-sborki-… · d-i-see-you-… · d-market-of-magical-forms-… | hyperbolic-daat-crystal:(closed ASRP materials) | same_topic |
-| d-what-is-cocoon-… · d-ovsyannikova-banchenko-hypothesis-p2 | hyperbolic-daat-crystal:(closed ASRP materials) | same_topic |
+| d-time-as-medicine-… | closed ASRP materials (research-hub) · closed ASRP materials (research-hub) | same_topic · same_topic |
+| d-time-as-medicine-… | closed ASRP materials (research-hub) · hyperbolic-blood-plasma:t-main | same_topic · same_topic |
+| d-crystals-chakras-… | closed ASRP materials (hyperbolic-daat-crystal) | qualifies |
+| d-crystals-chakras-… | closed ASRP materials (hyperbolic-daat-crystal) · closed ASRP materials (hyperbolic-daat-crystal) · closed ASRP materials (hyperbolic-daat-crystal) | undermines · qualifies · undermines |
+| d-crystals-chakras-… | closed ASRP materials (research-hub) · closed ASRP materials (research-hub) | qualifies · qualifies |
+| d-building-an-app-store-… | closed ASRP materials (global-forecasting-system) | same_topic |
+| d-market-of-magical-forms-… · d-covid-19-taught-me-… | closed ASRP materials (hyperbolic-daat-crystal) | same_topic · qualifies (claim) |
+| d-tochka-sborki-… · d-i-see-you-… · d-market-of-magical-forms-… | closed ASRP materials (hyperbolic-daat-crystal) | same_topic |
+| d-what-is-cocoon-… · d-ovsyannikova-banchenko-hypothesis-p2 | closed ASRP materials (hyperbolic-daat-crystal) | same_topic |
 | d-how-i-found-my-way-home parts 4-9 and ten-II (7 documents) | uap-reverse-engineering:p-archives-record-not-validate / t-main | same_topic |
 | d-how-i-found-my-way-home-part-seven | uap-reverse-engineering:f-dubna-element115-refs-no-antigravity-observed · f-lazar-chernobrov-core-lazar-unfalsifiable-with-public-evidence | same_topic (record) · qualifies (claim) |
-| d-what-are-dreams-… · d-psychokinesis-… · d-does-magic-exist | research-hub:(closed ASRP materials) | same_topic (record) · qualifies (claim) |
-| d-what-are-dreams-… · d-psychokinesis-… | research-hub:(closed ASRP materials) | same_topic (record) |
-| d-adrenochrome-… · d-artifacts-amulets-… | research-hub:(closed ASRP materials) | same_topic (record) · qualifies (claim, Gaia) |
-| d-adrenochrome-… · d-consciousness-access-… | research-hub:(closed ASRP materials) | same_topic |
-| d-artifacts-amulets-… · d-ovsyannikova-banchenko-hypothesis-p2 | research-hub:(closed ASRP materials) | same_topic (record) · qualifies (claim) |
-| d-docling-… | global-forecasting-system:(closed ASRP materials) | same_topic |
-| d-adrenochrome-… | global-forecasting-system:(closed ASRP materials) | same_topic |
+| d-what-are-dreams-… · d-psychokinesis-… · d-does-magic-exist | closed ASRP materials (research-hub) | same_topic (record) · qualifies (claim) |
+| d-what-are-dreams-… · d-psychokinesis-… | closed ASRP materials (research-hub) | same_topic (record) |
+| d-adrenochrome-… · d-artifacts-amulets-… | closed ASRP materials (research-hub) | same_topic (record) · qualifies (claim, Gaia) |
+| d-adrenochrome-… · d-consciousness-access-… | closed ASRP materials (research-hub) | same_topic |
+| d-artifacts-amulets-… · d-ovsyannikova-banchenko-hypothesis-p2 | closed ASRP materials (research-hub) | same_topic (record) · qualifies (claim) |
+| d-docling-… | closed ASRP materials (global-forecasting-system) | same_topic |
+| d-adrenochrome-… | closed ASRP materials (global-forecasting-system) | same_topic |
 
 **Where an article is stronger than its outside source:** `c-ans-control-stronger-than-sources`, `c-ufo-series-reads-sources-stronger`,
 `c-real-papers-used-by-analogy` (all three open; see their verification notes).

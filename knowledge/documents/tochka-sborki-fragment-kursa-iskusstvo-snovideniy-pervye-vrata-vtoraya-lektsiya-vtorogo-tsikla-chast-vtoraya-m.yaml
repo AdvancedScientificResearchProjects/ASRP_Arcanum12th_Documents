@@ -74,10 +74,11 @@ document:
     evidence: thematic
     note_ru: Другой фрагмент курса о химии и изменённых состояниях.
   links_research:
-  - target: hyperbolic-daat-crystal:(closed ASRP materials)
+  - target: closed
+    key: g-b7c349769aed
     relation: same_topic
-    finding: f-asmpt-ap-is-multidimensional-hole
     strength: unknown
+    finding: f-asmpt-ap-is-multidimensional-hole
   links_other_hubs:
   - target: 'course: The Art of Dreaming - The First Gates (fourth cycle, resuscitation of the pineal gland)'
     relation: cites

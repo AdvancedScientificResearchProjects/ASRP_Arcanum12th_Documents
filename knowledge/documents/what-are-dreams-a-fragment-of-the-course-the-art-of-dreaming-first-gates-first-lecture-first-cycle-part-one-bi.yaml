@@ -75,14 +75,16 @@ document:
     evidence: thematic
     note_ru: Другой фрагмент того же курса.
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-c963bbe91533
     relation: same_topic
+    strength: unknown
     finding: f-dreams-bio-rem-network-mainframe
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-455705b5213d
     relation: same_topic
-    finding: f-dreams-bio-rabbit-results-535-periods
     strength: unknown
+    finding: f-dreams-bio-rabbit-results-535-periods
   links_other_hubs:
   - target: 'course: Tarot | Tarot as Science (Udemy)'
     relation: cites

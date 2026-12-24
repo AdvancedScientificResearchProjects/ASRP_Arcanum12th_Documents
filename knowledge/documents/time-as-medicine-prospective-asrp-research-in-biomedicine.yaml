@@ -69,34 +69,41 @@ document:
       at: '2026-12-09'
       note: relation is 'related', not contradicts (debate-B §6 item 8)
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-d7e30a088707
     relation: same_topic
-    finding: f-time-med-hyperbolic-fields-processing
     strength: unknown
-  - target: research-hub:(closed ASRP materials)
+    finding: f-time-med-hyperbolic-fields-processing
+  - target: closed
+    key: g-282ce2aaae76
     relation: same_topic
-    finding: f-time-med-hyperbolic-fields-processing
     strength: unknown
+    finding: f-time-med-hyperbolic-fields-processing
   - target: hyperbolic-blood-plasma:t-main
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:6b8b78638debbfd7270b8de69ca424fe40163d7e7b9c5b8b29b1c85c4df89e13', ru: 'h1:440c782b4f1aaf2d72fa4b9b383896a6d1e9f56cc848ab38a52c0cf4620f3f32'}}
     relation: same_topic
     strength: thematic
     finding: f-time-med-carrier-types
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-542a29149097
     relation: same_topic
+    strength: unknown
     finding: f-time-med-pilot-tests-striking
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-91e8561e9253
     relation: same_topic
+    strength: unknown
     finding: f-time-med-local-effect-observed
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-11287c865422
     relation: same_topic
+    strength: unknown
     finding: f-time-med-extrapolation-from-gravitational-relativistic
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-08c7147c3d04
     relation: qualifies
-    finding: f-time-med-claims-real-experiments
     strength: unknown
+    finding: f-time-med-claims-real-experiments
   links_other_hubs:
   - target: 'person: the Director of the Department of Biomedical Research (named in the text)'
     relation: mentions

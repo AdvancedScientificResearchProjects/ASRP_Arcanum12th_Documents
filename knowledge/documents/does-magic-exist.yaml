@@ -89,10 +89,11 @@ document:
     note_ru: 'Общая тема: Магия и психокинез как реальные явления (тематически; прямой ссылки в тексте нет).'
     evidence: thematic
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-e3607b1cb185
     relation: same_topic
-    finding: f-magic-schumann-resonance
     strength: unknown
+    finding: f-magic-schumann-resonance
   links_other_hubs:
   - target: 'course: Tarot, Udemy'
     relation: promotes

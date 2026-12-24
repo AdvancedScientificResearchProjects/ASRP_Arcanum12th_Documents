@@ -82,14 +82,16 @@ document:
     note_ru: Замыкающая ссылка называет «Закрытый рынок Артефактов — фрагмент курса Артефакты», это заголовок того документа.
     evidence: content.ru.md:231
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-eb9446a05408
     relation: same_topic
+    strength: unknown
     finding: f-amulets-lenton-latour-gaia-2-conclusion
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-ee20ba077312
     relation: same_topic
-    finding: f-amulets-virtual-and-subtle-planes-act-on-physical
     strength: unknown
+    finding: f-amulets-virtual-and-subtle-planes-act-on-physical
   links_other_hubs:
   - target: 'course: Artifacts (full course)'
     relation: promotes

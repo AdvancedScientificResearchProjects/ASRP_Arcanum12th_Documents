@@ -90,18 +90,21 @@ document:
     evidence: documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:137
     note_ru: Мемуарная статья, ссылающаяся на эту (content.en.md:138).
   links_research:
-  - target: global-forecasting-system:(closed ASRP materials)
+  - target: closed
+    key: g-b046852efb40
     relation: same_topic
-    finding: f-adreno-gaia-proven
     strength: unknown
-  - target: research-hub:(closed ASRP materials)
-    relation: same_topic
     finding: f-adreno-gaia-proven
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-d3d40004cd3f
     relation: same_topic
+    strength: unknown
+    finding: f-adreno-gaia-proven
+  - target: closed
+    key: g-59ed0ce6bca9
+    relation: same_topic
+    strength: unknown
     finding: f-adreno-breathing-ph-adrenochrome
-    strength: unknown
   links_other_hubs:
   - target: 'course: The Art of Dreaming — The First Gate (ASRP school)'
     relation: part_of
