@@ -19,7 +19,7 @@ LINK = re.compile(r"\]\(([^)\s]*):(\d+)\)")   # [label](text:line) in our own no
 NOT = re.compile(r"(?:^|\W)(?:не|ни|нет|без|not|no|never|without|cannot|\w+n['’]t)\s+[\x22“”«„'(]*$", re.I)   # a quote may not start right after one of these
 QUOTE_KEYS = {"text", "line", "by", "ru", "en", "en_line", "en_ours"}
 WORLD_KEYS = {"support", "en", "ru", "refs", "note_en", "note_ru"}
-TERM_KEYS = {"id", "en", "ru", "first", "health", "quotes", "differ_en", "differ_ru", "world", "claims"}
+TERM_KEYS = {"id", "en", "ru", "first", "sense", "health", "quotes", "differ_en", "differ_ru", "world", "claims"}
 RUN = 5   # words in a row shared by a quote and a finding's evidence quote: the finding records the same passage
 
 
@@ -158,6 +158,7 @@ W = {
     "en": dict(title="Glossary: 30 terms of the school", line="line", words="In the school's words",
                differ="How the texts differ", world="Claims about the world", kc="Already in the knowledge corner",
                pub="the school's English", ours="our translation", first="Earliest dated text", used="the word occurs in {n} of {m} Russian texts",
+               used_sense="the word is used in this sense in {n} of {m} Russian texts",
                terms="Terms", refs="Outside publications", claims="claims about the hub", finds="findings", hub="Hub", guide="Guide",
                health="⚠ Statements about health here are the school's words, not advice. They do not replace medical care. "
                       "Do not try the practices described: holding the breath, lowering oxygen and psychoactive substances can "
@@ -166,6 +167,7 @@ W = {
     "ru": dict(title="Словарь: 30 понятий школы", line="строка", words="Словами школы",
                differ="Чем тексты различаются", world="Утверждения о мире", kc="Уже есть в уголке знаний",
                pub="", ours="", first="Самый ранний датированный текст", used="слово встречается в {n} из {m} русских текстов",
+               used_sense="в этом смысле слово встречается в {n} из {m} русских текстов",
                terms="Понятия", refs="Внешние публикации", claims="утверждения о хабе", finds="находки", hub="Хаб", guide="Путеводитель",
                health="⚠ Утверждения о здоровье здесь — слова школы, а не рекомендация. Медицинской помощи они не заменяют. "
                       "Не повторяйте описанные практики: задержка дыхания, снижение кислорода и психоактивные вещества могут "
@@ -185,23 +187,27 @@ def intro(lang, cfg, n_terms):
                 f"Of the {sum(c.values())} statements about the world listed below: {tally}.\n\n"
                 f"- Quotes are in italics, with their typos; each links to its line in the published text. Where the school has "
                 f"no English text, or it departs from the Russian, the translation is ours and is marked so.\n"
-                f"- Dates are the publication dates of the texts on the school's site. A lecture or an idea may be older.\n"
+                f"- Dates are the publication dates of the texts on the school's site. A lecture or an idea may be older, and some texts were edited after that date.\n"
                 f"- “No data in the texts” means that the texts of this hub give none. It does not mean that the statement was "
                 f"tested and failed.\n"
-                f"- Outside publications were read as abstracts on {cfg['checked']}, not in full. The terms, comparisons "
+                f"- The scientific papers were read as abstracts on {cfg['checked']}; Lai et al. (2012) was read in full. The Dissernet entry is a register card of a journal, not a paper. The terms, comparisons "
                 f"and verdicts were prepared by AI models; no human expert has checked them.\n"
-                f"- `documented` next to a record of the knowledge corner means that the text says this, not that it is true.\n"
+                f"- The word next to a record of the knowledge corner is the status of the record: `documented` — the text says this, not that it "
+                f"is true; `stated` — the record is checked, but the claim rests on a retelling; `open` — our check did not accept the "
+                f"record, it is kept for audit and nothing on this page rests on it.\n"
                 f"- Set in [`data/glossary.yaml`](data/glossary.yaml); the build checks every quote against its line.\n")
     return (f"Что значат {n_terms} понятий в текстах школы Arcanum12th, словами самой школы. **Цитата показывает, что школа так говорит, "
             f"а не что это так.** Это учение, а не результаты исследований ASRP, и медицинских рекомендаций здесь нет.\n\n"
             f"Утверждений о мире ниже {sum(c.values())}: {tally}.\n\n"
             f"- Цитаты набраны курсивом, с опечатками оригинала; каждая ведёт на свою строку опубликованного текста.\n"
-            f"- Даты — это даты публикации текстов на сайте школы. Лекция или сама мысль могла появиться раньше.\n"
+            f"- Даты — это даты публикации текстов на сайте школы. Лекция или сама мысль могла появиться раньше, а некоторые тексты после этой даты правили.\n"
             f"- «Данных в текстах нет» значит, что их не приводят тексты этого хаба. Это не значит, что утверждение проверили и "
             f"опровергли.\n"
-            f"- Внешние публикации прочитаны {cfg['checked']} по аннотациям, не целиком. Понятия, сравнения и оценки подготовили "
+            f"- Научные статьи прочитаны {cfg['checked']} по аннотациям; Lai et al. (2012) — целиком. Запись «Диссернета» — карточка журнала в реестре, а не статья. Понятия, сравнения и оценки подготовили "
             f"модели ИИ; эксперт-человек их не проверял.\n"
-            f"- `задокументировано` у записи уголка знаний значит, что текст это говорит, а не что это истинно.\n"
+            f"- Слово у записи уголка знаний — это статус записи: `задокументировано` — текст это говорит, а не что это истинно; `заявлено` — "
+            f"запись проверена, но утверждение опирается на пересказ; `открыто` — наша проверка запись не приняла, она хранится для "
+            f"истории, и ничто на этой странице на неё не опирается.\n"
             f"- Задаётся в [`data/glossary.yaml`](data/glossary.yaml); сборка сверяет каждую цитату с её строкой.\n")
 
 
@@ -218,7 +224,7 @@ def build(lang, h, header, card_link, status_word):
     for i, t in enumerate(cfg["terms"], 1):
         n, first = usage(t, h)
         out.append(f'<a id="term-{t["id"]}"></a>\n\n## {i}. {t[lang]}\n')
-        out.append(f"{w['first']}: {card_link(first, lang, '../')}, {first.date}; {w['used'].format(n=n, m=n_ru)}.\n")
+        out.append(f"{w['first']}: {card_link(first, lang, '../')}, {first.date}; {w['used_sense' if t.get('sense') else 'used'].format(n=n, m=n_ru)}.\n")
         if t.get("health"):
             out.append(f"> {w['health']}\n")
         out.append(f"**{w['words']}**\n")

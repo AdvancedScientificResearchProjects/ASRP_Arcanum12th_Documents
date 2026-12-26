@@ -375,20 +375,24 @@ def v_research(c: Corner, lang: str, cfg: dict) -> list[str]:
     for corner, slug, x in links:
         by[corner].append((slug, x))
     hidden = cfg["hub_public"]
+    shut = len(by.get("closed", []))   # links whose corner is not public; how many corners they go to is not said
+    texts, n_open = len({s for _, s, _ in links}), len(by) - bool(shut)
     out = []
     if lang == "en":
-        out.append(f"{len(links)} links from {len({s for _, s, _ in links})} texts to {len(by)} research corners "
+        out.append(f"{len(links)} links from {texts} texts: {len(links) - shut} to {n_open} public research corners and "
+                   f"{shut} to closed ASRP materials "
                    "(`links_research` in the text records). They resolve only against the other corners "
                    "(`check_knowledge.py --corners`).")
-        out.append("Visibility: " + ("the hub is marked public; links to corners not listed as public show only "
-                                     "the corner and the id." if hidden else
+        out.append("Visibility: " + ("the hub is marked public; a link to closed ASRP materials shows only "
+                                     "that the link exists and its relation." if hidden else
                                      "the hub is private (`hub_public: false`), so every link shows its note.") + "\n")
     else:
-        out.append(f"{len(links)} связей от {len({s for _, s, _ in links})} текстов к {len(by)} исследовательским "
-                   "уголкам (`links_research` в записях о текстах). Они разрешаются только вместе с другими уголками "
+        out.append(f"Связей: {len(links)}, текстов: {texts}; {len(links) - shut} — с публичными исследовательскими уголками "
+                   f"(их {n_open}), {shut} — с закрытыми материалами ASRP "
+                   "(`links_research` в записях о текстах). Они разрешаются только вместе с другими уголками "
                    "(`check_knowledge.py --corners`).")
-        out.append("Видимость: " + ("хаб помечен публичным; связи с уголками, не отмеченными как публичные, "
-                                    "показаны только как уголок и идентификатор." if hidden else
+        out.append("Видимость: " + ("хаб помечен публичным; у связи с закрытыми материалами ASRP "
+                                    "показаны только сам факт связи и её вид." if hidden else
                                     "хаб приватный (`hub_public: false`), поэтому у каждой связи видна заметка.") +
                    "\n")
     for corner in sorted(by, key=lambda k: (-len(by[k]), k)):

@@ -9,10 +9,10 @@
 Утверждений о мире ниже 51: данных в текстах нет — 32, подтверждено названной публикацией — 5, подтверждено частично — 1, названная публикация этого не подтверждает — 7, не решено — 3, источник назван, для этой страницы не открыт — 3.
 
 - Цитаты набраны курсивом, с опечатками оригинала; каждая ведёт на свою строку опубликованного текста.
-- Даты — это даты публикации текстов на сайте школы. Лекция или сама мысль могла появиться раньше.
+- Даты — это даты публикации текстов на сайте школы. Лекция или сама мысль могла появиться раньше, а некоторые тексты после этой даты правили.
 - «Данных в текстах нет» значит, что их не приводят тексты этого хаба. Это не значит, что утверждение проверили и опровергли.
-- Внешние публикации прочитаны 2026-12-24 по аннотациям, не целиком. Понятия, сравнения и оценки подготовили модели ИИ; эксперт-человек их не проверял.
-- `задокументировано` у записи уголка знаний значит, что текст это говорит, а не что это истинно.
+- Научные статьи прочитаны 2026-12-24 по аннотациям; Lai et al. (2012) — целиком. Запись «Диссернета» — карточка журнала в реестре, а не статья. Понятия, сравнения и оценки подготовили модели ИИ; эксперт-человек их не проверял.
+- Слово у записи уголка знаний — это статус записи: `задокументировано` — текст это говорит, а не что это истинно; `заявлено` — запись проверена, но утверждение опирается на пересказ; `открыто` — наша проверка запись не приняла, она хранится для истории, и ничто на этой странице на неё не опирается.
 - Задаётся в [`data/glossary.yaml`](data/glossary.yaml); сборка сверяет каждую цитату с её строкой.
 
 ## Понятия
@@ -33,7 +33,7 @@
 - 2020-12-25, [строка 111](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md?plain=1#L111): *Магия—это комплекс наук естествознания изучающий возможности и способности индивидуального или коллективного сознания биологических, полевых и иных форм существования, влиять на окружающаю объективную реальность*
 - 2023-02-20, [строка 26](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/does-magic-exist/content.ru.md?plain=1#L26): *Магия не имеет никакого отношения к вопросам веры в принципе*
 
-**Чем тексты различаются.** Только за 2020 год тексты дают три определения: наука о многомерных пространствах, физика высшего порядка и комплекс естественных наук о том, как сознание влияет на реальность. Опережение академической науки в одном тексте «2000 лет», в другом «8000 лет» ([часть первая](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md?plain=1#L145)).
+**Чем тексты различаются.** Три текста, опубликованные в 2020 году, дают три определения: наука о многомерных пространствах, физика высшего порядка и комплекс естественных наук о том, как сознание влияет на реальность (последний текст позже правили: в нём есть ссылки с датами до [мая 2021 года](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md?plain=1#L107)). Опережение академической науки в одном тексте «2000 лет», в другом «8000 лет» ([часть первая](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md?plain=1#L145)).
 
 **Утверждения о мире**
 
@@ -86,7 +86,7 @@
 
 ## 4. Намерение
 
-Самый ранний датированный текст: [Точка Сборки — фрагмент курса 'Искусство Сновидений' — 'Первые врата' (вторая лекция второго цикла — часть вторая) — 'Место, где собирается восприятие'](../guide/texts/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m.ru.md), 2020-11-07; слово встречается в 4 из 67 русских текстов.
+Самый ранний датированный текст: [Точка Сборки — фрагмент курса 'Искусство Сновидений' — 'Первые врата' (вторая лекция второго цикла — часть вторая) — 'Место, где собирается восприятие'](../guide/texts/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m.ru.md), 2020-11-07; в этом смысле слово встречается в 4 из 67 русских текстов.
 
 **Словами школы**
 
@@ -108,7 +108,7 @@
 
 ## 5. Внимание (первое, второе, третье)
 
-Самый ранний датированный текст: [Точка Сборки — фрагмент курса 'Искусство Сновидений' — 'Первые врата' (вторая лекция второго цикла — часть вторая) — 'Место, где собирается восприятие'](../guide/texts/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m.ru.md), 2020-11-07; слово встречается в 1 из 67 русских текстов.
+Самый ранний датированный текст: [Точка Сборки — фрагмент курса 'Искусство Сновидений' — 'Первые врата' (вторая лекция второго цикла — часть вторая) — 'Место, где собирается восприятие'](../guide/texts/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m.ru.md), 2020-11-07; в этом смысле слово встречается в 1 из 67 русских текстов.
 
 **Словами школы**
 
@@ -129,7 +129,7 @@
 
 ## 6. Осознание
 
-Самый ранний датированный текст: [Адренохром, или как стать сверхчеловеком—фрагмент курса “Искусство сновиденья—первые врата”](../guide/texts/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.ru.md), 2020-09-25; слово встречается в 13 из 67 русских текстов.
+Самый ранний датированный текст: [Адренохром, или как стать сверхчеловеком—фрагмент курса “Искусство сновиденья—первые врата”](../guide/texts/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.ru.md), 2020-09-25; слово встречается в 12 из 67 русских текстов.
 
 > ⚠ Утверждения о здоровье здесь — слова школы, а не рекомендация. Медицинской помощи они не заменяют. Не повторяйте описанные практики: задержка дыхания, снижение кислорода и психоактивные вещества могут вызвать обморок, судороги и другой серьёзный вред. Людям с психозом, биполярным расстройством, травмой или расстройством сна не следует практиковать изменённые состояния сознания. [Полное предупреждение](NOTICES.ru.md).
 
@@ -137,13 +137,13 @@
 
 - 2020-09-25, [строка 29](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.ru.md?plain=1#L29): *формирование ОСОЗНАНИЯ, равно как и повышение его уровня развития, невозможно без понимания факта конечности своего существования*
 - 2020-09-25, [строка 29](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.ru.md?plain=1#L29): *Отсюда прямая зависимость продолжительности жизни человека, на том или ином уровне, в зависимости от его осознанности*
-- 2020-11-07, [строка 231](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md?plain=1#L231): *Цель воинов заключается в переживании всех возможных восприятий, доступных человеку. Это называется Полным Осознанием* (Кастанеда, цитата в тексте школы)
+- 2020-11-07, [строка 231](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md?plain=1#L231): *Цель воинов заключается в переживании всех возможных восприятий, доступных человеку. Это называется Полным Осознанием, и оно приводит к иному способу смерти* (Кастанеда, цитата в тексте школы)
 
-**Чем тексты различаются.** В лекции об адренохроме осознание рождается из понимания собственной смертности; в цитате Кастанеды это сумма всех возможных восприятий.
+**Чем тексты различаются.** В лекции об адренохроме осознание рождается из понимания собственной смертности; в цитате Кастанеды это переживание всех возможных восприятий, и оно ведёт к иному способу смерти.
 
 **Утверждения о мире**
 
-- Продолжительность жизни человека прямо зависит от его осознанности.<br>**Данных в текстах нет.** Лекция не приводит цифр и не называет исследования.
+- Продолжительность жизни человека прямо зависит от его осознанности.<br>**Данных в текстах нет.** Лекция выводит это из предела Хайфлика (клетка делится около 50–70 раз), а он говорит о клетках, не об осознанности человека. Цифр об осознанности и продолжительности жизни она не приводит и исследования о них не называет.
 
 Уже есть в уголке знаний: находки: [`f-asmpt-castaneda-power-of-silence-ap`](../knowledge/findings/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m.yaml) (заявлено).
 
@@ -165,7 +165,7 @@
 
 **Утверждения о мире**
 
-- Такое устройство оказывает регистрируемое влияние на сознание и физиологию.<br>**Данных в текстах нет.** «Регистрируемое» значит, что его можно измерить; измерений на артефакте, сделанном магом, ни один текст хаба не приводит. Статья 2025 года пересказывает исследование ЭЭГ при касании «энергетического кристалла» ([кристаллы](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md?plain=1#L121)), для этой страницы оно не открыто. Магический артефакт — не медицинское изделие.
+- Такое устройство оказывает регистрируемое влияние на сознание и физиологию.<br>**Данных в текстах нет.** «Регистрируемое» значит, что его можно измерить; измерений на артефакте, сделанном магом, ни один текст хаба не приводит. Статья 2025 года пересказывает исследование ЭЭГ при касании «энергетического кристалла» ([кристаллы](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md?plain=1#L121)). Мы прочитали его целиком: 20 мужчин, сначала без касания, потом с касанием, кристалл-пустышка не описан; насколько можно понять текст, энергия сигнала выросла у 11, снизилась у 7 и не изменилась у 2. Авторы сообщают об усилении дельта- и альфа-волн и называют это подтверждением, но без кристалла-пустышки такая схема не показывает, что причина в кристалле, и к артефактам магов работа не относится. Магический артефакт — не медицинское изделие. ([Lai et al., ICSAI, 2012](https://doi.org/10.1109/icsai.2012.6223314))
 
 Уже есть в уголке знаний: утверждения о хабе ([`claims.yaml`](../knowledge/claims.yaml)): `c-artifacts-necessary-not-measured` (открыто); находки: [`f-amulets-artifact-ordinary-meaning-etymology`](../knowledge/findings/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml) (заявлено), [`f-amulets-definition-of-artifact`](../knowledge/findings/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml) (задокументировано), [`f-market-artifacts-needed-to-raise-assembly-point`](../knowledge/findings/market-of-magical-forms-objects-and-technologies.yaml) (задокументировано).
 
@@ -202,7 +202,7 @@
 - 2020-10-09, [строка 137](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.ru.md?plain=1#L137): *искусственная “Сефира Даат” создаваемая мо месту содержит частоты двух каналов “Гения Земли”. Эти каналы семнадцатый и пятнадцатый*
 - 2020-10-21, [строка 143](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/market-of-magical-forms-objects-and-technologies/content.ru.md?plain=1#L143): *Кристалл ДААТ Ver. 2.0 выращенный по специальной Магической технологии*
 
-**Чем тексты различаются.** В воспоминаниях Даат — искусственная Сефира, которую создают на месте и которая несёт два канала; через двенадцать дней статья о рынке показывает под этим именем выращенный кристалл. Само слово пришло из каббалы, ни один из двух текстов его не объясняет.
+**Чем тексты различаются.** Оба текста 2020 года говорят о кристалле-артефакте, выставленном на аукцион под названием «Даат, или искусственная Сефира». Воспоминания говорят, что её создают на месте и что она несёт два канала ([воспоминания](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.ru.md?plain=1#L137)); статья о рынке двенадцатью днями позже показывает ещё и «Ver. 2.0», выращенный по особой технологии ([рынок](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/market-of-magical-forms-objects-and-technologies/content.ru.md?plain=1#L143)). Само слово пришло из каббалы, ни один из двух текстов его не объясняет.
 
 **Утверждения о мире**
 
@@ -214,7 +214,7 @@
 
 ## 10. Маг
 
-Самый ранний датированный текст: [Сила притяжения или 6— й системный канал “Гения планеты земля” и расклад в “Системе Таро” отражающий его работу](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.ru.md), 2020-09-23; слово встречается в 24 из 67 русских текстов.
+Самый ранний датированный текст: [Сила притяжения или 6— й системный канал “Гения планеты земля” и расклад в “Системе Таро” отражающий его работу](../guide/texts/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.ru.md), 2020-09-23; слово встречается в 25 из 67 русских текстов.
 
 > ⚠ Утверждения о здоровье здесь — слова школы, а не рекомендация. Медицинской помощи они не заменяют. Не повторяйте описанные практики: задержка дыхания, снижение кислорода и психоактивные вещества могут вызвать обморок, судороги и другой серьёзный вред. Людям с психозом, биполярным расстройством, травмой или расстройством сна не следует практиковать изменённые состояния сознания. [Полное предупреждение](NOTICES.ru.md).
 
@@ -247,12 +247,12 @@
 - 2020-11-03, [строка 67](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.ru.md?plain=1#L67): *Три “Касты” людей это “Работники”, “Купцы” и “Воины”.*
 - 2020-11-03, [строка 49](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/know-your-caste/content.ru.md?plain=1#L49): *эта область соответствуют, как диапазону конкретной “Чакры” так и “Касты”*
 
-**Чем тексты различаются.** Школа отделяет свои касты от социальных. Что делает касту кастой, в текстах различается: рождение, ступени эволюции по знакам зодиака, анатомия мозга или чакра, где собирается энергия.
+**Чем тексты различаются.** Школа отделяет свои касты от социальных. Оснований она называет несколько: статья о мотивации приводит вместе рождение, строение мозга и энергетическую структуру тонких тел ([мотивация](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md?plain=1#L11)); другие тексты говорят о двенадцати ступенях по знакам зодиака или о чакре, где собирается энергия.
 
 **Утверждения о мире**
 
 - Люди от рождения делятся на три касты, и каста задаёт подходящие им дело и ценности.<br>**Данных в текстах нет.** Это учение школы о месте людей, а не результат исследования; как результат ASRP его не подаёт.
-- Строение мозга зависит от касты.<br>**Данных в текстах нет.** Текст пересказывает нейробиолога о различиях между мозгами; с кастами эти различия в нём ничем не связаны.
+- Строение мозга зависит от касты.<br>**Данных в текстах нет.** Текст пересказывает нейробиолога о различиях между мозгами и добавляет, что они зависят от касты; ничего, что показывало бы эту связь, он не приводит.
 
 Уже есть в уголке знаний: утверждения о хабе ([`claims.yaml`](../knowledge/claims.yaml)): `c-caste-doctrine-recurs` (открыто), `c-caste-basis-axiom-vs-anatomy` (заявлено); находки: [`f-caste-classical-definition`](../knowledge/findings/know-your-caste.yaml) (открыто), [`f-caste-unequal-from-birth`](../knowledge/findings/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes.yaml) (задокументировано), [`f-eagle-brain-differs-by-caste`](../knowledge/findings/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird.yaml) (задокументировано), [`f-caste-energy-density-maps-chakra-and-caste`](../knowledge/findings/know-your-caste.yaml) (заявлено).
 
@@ -272,7 +272,7 @@
 
 **Утверждения о мире**
 
-- Гипотезу Геи подтвердила команда Лентона.<br>**Названная публикация этого не подтверждает.** Статья предлагает механизмы, которые «могут помочь объяснить», как жизнь регулирует среду. Это модель, а не подтверждение, и о сознании в её аннотации речи нет. ([Lenton et al., Trends in Ecology & Evolution, 2018](https://doi.org/10.1016/j.tree.2018.05.006))
+- Гипотезу Геи подтвердила команда Лентона.<br>**Названная публикация этого не подтверждает.** Статья разбирает механизмы и модели, которые «могут помочь объяснить», как жизнь регулирует среду. Это теория, а не подтверждение: сами авторы пишут, что главная нерешённая задача — установить эти механизмы опытом. Наша прежняя сверка с полным текстом ставит «частично», потому что работа и её ведущий автор названы верно; слово «подтвердили» источник не поддерживает. О сознании в аннотации речи нет. ([Lenton et al., Trends in Ecology & Evolution, 2018](https://doi.org/10.1016/j.tree.2018.05.006))
 - У планеты есть собственное сознание.<br>**Названная публикация этого не подтверждает.** Один текст называет это аксиомой. Курс говорит, что наука это приняла, и ссылается на две статьи ([курс](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md?plain=1#L91)). В аннотации первой о сознании речи нет; аннотация второй лишь спрашивает, могут ли люди добавить саморегуляции Земли долю самосознания. ([Lenton et al., Trends in Ecology & Evolution, 2018](https://doi.org/10.1016/j.tree.2018.05.006); [Lenton, Latour, Science, 2018](https://doi.org/10.1126/science.aau0427))
 
 Уже есть в уголке знаний: утверждения о хабе ([`claims.yaml`](../knowledge/claims.yaml)): `c-gaia-conscious-planet` (заявлено), `c-gaia-peer-review-deferred` (заявлено); находки: [`f-attraction-ch6-gaia-axiom-in-magic`](../knowledge/findings/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.yaml) (заявлено), [`f-amulets-gaia-pseudoscience-then-confirmed-2017`](../knowledge/findings/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml) (заявлено), [`f-amulets-gaia-confirm-year-2017-vs-2018`](../knowledge/findings/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml) (открыто), [`f-chk-lenton-2018-selection-for-gaia-1`](../knowledge/findings/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml) (заявлено), [`f-chk-lenton-2018-selection-for-gaia-2`](../knowledge/findings/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml) (заявлено).
@@ -296,7 +296,7 @@
 
 - Сознание планеты передаёт данные по 22 каналам.<br>**Данных в текстах нет.** Число согласовано с Таро и алфавитом; ни сигнал, ни измерение не описаны.
 
-Уже есть в уголке знаний: утверждения о хабе ([`claims.yaml`](../knowledge/claims.yaml)): `c-system-channels-fifteenth-drift` (открыто), `c-gaia-conscious-planet` (заявлено); находки: [`f-attraction-ch6-genius-meaning`](../knowledge/findings/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-.yaml) (заявлено), [`f-amulets-data-centre-analogy-hod`](../knowledge/findings/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml) (задокументировано), [`f-spell-hebrew-22-letters-22-dimensions`](../knowledge/findings/secret-spell-known-to-all-ussr-citizens-from-tv-screens.yaml) (заявлено).
+Уже есть в уголке знаний: утверждения о хабе ([`claims.yaml`](../knowledge/claims.yaml)): `c-system-channels-fifteenth-drift` (открыто), `c-gaia-conscious-planet` (заявлено); находки: [`f-amulets-data-centre-analogy-hod`](../knowledge/findings/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment.yaml) (задокументировано), [`f-spell-hebrew-22-letters-22-dimensions`](../knowledge/findings/secret-spell-known-to-all-ussr-citizens-from-tv-screens.yaml) (заявлено).
 
 <a id="term-tarot"></a>
 
@@ -310,7 +310,7 @@
 - 2020-11-03, [строка 53](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/know-your-caste/content.ru.md?plain=1#L53): *каждая карта которой имеет тонкоматериальную структуру, связанную одной частью диапазона с одним из “Системных каналов Геи”, а другим с самим физическим объектом—картой*
 - 2020-12-20, [строка 5](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md?plain=1#L5): *“Гадание”—этот термин, используемый в народном фольклоре, и являющийся в современном мире общеупотребительным, увы он совершенно не отражает природы, процессов и механизмов, которые реально используются*
 
-**Чем тексты различаются.** В одном тексте карты описывают каналы, в другом сами к ним подключены. Слово «гадание» школа отвергает и предлагает «работу с Таро».
+**Чем тексты различаются.** В одном тексте карты описывают каналы, в другом сами к ним подключены. Один текст отвергает слово «гадание» и предлагает «работу с Таро», а книга самого автора, на которую ссылаются несколько текстов, называется «Краткий курс по гаданию на картах Таро для начинающих» ([кокон](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.ru.md?plain=1#L33)).
 
 **Утверждения о мире**
 
@@ -329,7 +329,7 @@
 - 2020-09-23, [строка 223](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.ru.md?plain=1#L223): *Древо Сефирот изображение которого расположено выше, описывает структуру “Гения планеты Земля” или “Сознание Геи”*
 - 2020-09-30, [строка 163](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md?plain=1#L163): *Сефира Ход описывает Центр Хранения Данный, с ячейками-стойками, в этих ячейках расположены сервера на которых записаны параметры всех когда-либо воплощаемых личностей Монады человека*
 
-**Чем тексты различаются.** Схема взята из каббалы, на которую школа ссылается. Первый текст читает её как три столпа времени (прошлое, настоящее, будущее), курс — как центр хранения данных и сам называет это аналогией.
+**Чем тексты различаются.** Схема взята из каббалы, на которую школа ссылается. Оба текста 2020 года читают Древо как структуру сознания планеты. Первый добавляет три столпа времени (прошлое, настоящее, будущее), курс сравнивает одну Сефиру, Ход, с центром хранения данных и сам называет это аналогией ([курс](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md?plain=1#L141)).
 
 **Утверждения о мире**
 
@@ -351,11 +351,11 @@
 - 2020-11-03, [строка 85](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.ru.md?plain=1#L85): *в “Первой касте” человек рождается с целью в совершенстве овладеть своим телом, сформировать монаду*
 - 2021-03-15, [строка 31](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.ru.md?plain=1#L31): *“Тело животного ментала”, “Тело человеческого ментала”, “Тело сверх человеческого ментала” и “Тело божественного ментала” формируют “Монаду”*
 
-**Чем тексты различаются.** В справке, которую цитирует школа, монада «неделима»; в лекции о коконе она состоит из четырёх тел, а статья о мотивации называет её 22-мерным объектом. В первом тексте монада есть у каждого человека, в более поздних её ещё нужно сформировать.
+**Чем тексты различаются.** В справке, которую цитирует школа, монада «неделима»; в лекции о коконе она состоит из четырёх тел; статья о мотивации называет тот же ряд тел и добавляет, что монада — 22-мерный объект. В первом тексте монада есть у каждого человека, в более поздних её ещё нужно сформировать.
 
 **Утверждения о мире**
 
-- У каждого человека есть монада, которая переживает тело и возвращается в другом.<br>**Источник назван, для этой страницы не открыт.** За публикациями о перерождении курс отсылает к другому посту ([курс](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md?plain=1#L147)), он есть в хабе. Там названо одно исследование на крысах (Судаков и др.; [пост](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.ru.md?plain=1#L42)) и сказано, что в библиотеке статья изъята на ретракцию ([там же](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.ru.md?plain=1#L58)).
+- У каждого человека есть монада, которая переживает тело и возвращается в другом.<br>**Источник назван, для этой страницы не открыт.** За публикациями о перерождении курс отсылает к другому посту ([курс](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md?plain=1#L147)), он есть в хабе. Там названо одно исследование на крысах (Судаков и др.; [пост](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.ru.md?plain=1#L42)). Сама статья для этой страницы не открыта, поэтому её содержание здесь не оценивается. Её статус проверен отдельно: пост говорит, что библиотека изъяла статью лишь на время дополнения данных ([там же](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.ru.md?plain=1#L58)); карточка журнала в реестре «Диссернета» числит её ретрагированной публикацией. Извещение самого журнала не найдено. ([Dissernet, card of the journal](https://biblio.dissernet.org/magasin/120896))
 
 Уже есть в уголке знаний: утверждения о хабе ([`claims.yaml`](../knowledge/claims.yaml)): `c-mechanisms-deferred-to-own-articles` (заявлено); находки: [`f-succ-first-caste-purpose`](../knowledge/findings/how-to-become-a-successful-person-or-what-am-i-doing-wrong.yaml) (задокументировано), [`f-cocoon-cocoon-in-seven-bodies`](../knowledge/findings/what-is-cocoon-the-art-of-dreaming-first-gate.yaml) (задокументировано), [`f-caste-first-caste-monad`](../knowledge/findings/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes.yaml) (заявлено).
 
@@ -486,7 +486,7 @@
 
 **Утверждения о мире**
 
-- Эпифиз вырабатывает ДМТ в фазе быстрого сна, и ДМТ может играть главную роль в возникновении снов.<br>**Названная публикация этого не подтверждает.** Обзор заключает, что данные с этими идеями не согласуются, а найденные в мозге следы слишком малы для психоактивного действия. У крыс и с эпифизом, и без него уровень ДМТ в коре был сравним с уровнем серотонина, поэтому роль ДМТ в мозге — открытый вопрос; само исследование не о снах. ([Nichols, Journal of Psychopharmacology, 2018](https://doi.org/10.1177/0269881117736919); [Dean et al., Scientific Reports, 2019](https://doi.org/10.1038/s41598-019-45812-w))
+- Эпифиз вырабатывает ДМТ в фазе быстрого сна, и ДМТ может играть главную роль в возникновении снов.<br>**Названная публикация этого не подтверждает.** Обзор заключает, что данные с этими идеями не согласуются, а найденные в мозге следы слишком малы для психоактивного действия. Второе исследование нашло в эпифизе крыс и людей транскрипт фермента, который образует ДМТ, поэтому выработка там не исключена; о сне и сновидениях его аннотация ничего не сообщает. У крыс и с эпифизом, и без него уровень ДМТ в коре был сравним с уровнем серотонина, поэтому роль ДМТ в мозге — открытый вопрос. ([Nichols, Journal of Psychopharmacology, 2018](https://doi.org/10.1177/0269881117736919); [Dean et al., Scientific Reports, 2019](https://doi.org/10.1038/s41598-019-45812-w))
 - ДМТ, введённый в вену, заметно меняет электрическую активность мозга.<br>**Подтверждено названной публикацией.** Сравнение с плацебо, 13 добровольцев: слабее альфа- и бета-ритмы, разнообразнее сигнал. Лекция называет журналом Nature; на самом деле это Scientific Reports. Статья о веществе, а не о сне. ДМТ — сильный психоделик; это не повод его принимать. ([Timmermann et al., Scientific Reports, 2019](https://doi.org/10.1038/s41598-019-51974-4))
 
 Уже есть в уголке знаний: утверждения о хабе ([`claims.yaml`](../knowledge/claims.yaml)): `c-real-papers-used-by-analogy` (открыто); находки: [`f-lucid-dim-dmt-key-role-dreams`](../knowledge/findings/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir.yaml) (задокументировано), [`f-asmpt-dmt-strong-shift`](../knowledge/findings/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m.yaml) (задокументировано).
@@ -534,7 +534,7 @@
 **Утверждения о мире**
 
 - У мозга есть четвёртый режим, в котором сознание меняет объективную реальность.<br>**Данных в текстах нет.** Исследование, на которое опирается лекция, записывает ритмы мозга под действием вещества; связь с «четвёртым режимом» сделана «согласно нашему курсу». Статья о мотивации показывает пламя, которое, по её словам, меняется под действием сознания мага ([мотивация](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md?plain=1#L161)), без измеренных значений и условий. ([Timmermann et al., Scientific Reports, 2019](https://doi.org/10.1038/s41598-019-51974-4))
-- Сознание может управлять вегетативной нервной системой.<br>**Подтверждено частично.** Лекция о [доступе к подсознанию](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.ru.md?plain=1#L65) называет это «прямым указанием». В первом исследовании 12 обученных добровольцев намеренно подняли себе адреналин, и иммунная реакция у них была слабее, чем у 12 необученных. Они применяли дыхательные техники, которые вызывали и нехватку кислорода: это контролируемый эксперимент, а не методика для повторения. Второе — случай одного человека. Это влияние на отдельные реакции, а не управление вообще. ([Kox et al., PNAS, 2014](https://doi.org/10.1073/pnas.1322174111); [Muzik et al., NeuroImage, 2018](https://doi.org/10.1016/j.neuroimage.2018.01.067))
+- Сознание может управлять вегетативной нервной системой.<br>**Подтверждено частично.** Лекция о [доступе к подсознанию](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.ru.md?plain=1#L65) называет это «прямым указанием». В первом исследовании 12 обученных добровольцев намеренно подняли себе адреналин, и иммунная реакция у них была слабее, чем у 12 необученных. Их обучение включало медитацию, дыхательные техники, которые вызывали и нехватку кислорода, и погружение в ледяную воду, что тоже опасно: это контролируемый эксперимент, а не методика для повторения. Второе — случай одного человека. Это влияние на отдельные реакции, а не управление вообще. ([Kox et al., PNAS, 2014](https://doi.org/10.1073/pnas.1322174111); [Muzik et al., NeuroImage, 2018](https://doi.org/10.1016/j.neuroimage.2018.01.067))
 
 Уже есть в уголке знаний: утверждения о хабе ([`claims.yaml`](../knowledge/claims.yaml)): `c-ans-control-stronger-than-sources` (открыто), `c-real-papers-used-by-analogy` (открыто); находки: [`f-adreno-adrenochrome-crosses-and-activates`](../knowledge/findings/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.yaml) (задокументировано), [`f-lucid-dim-timmermann-dmt-eeg`](../knowledge/findings/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir.yaml) (заявлено), [`f-lucid-dim-dmt-fourth-mode-magical`](../knowledge/findings/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir.yaml) (заявлено).
 
@@ -578,7 +578,7 @@
 **Утверждения о мире**
 
 - Клетки действуют друг на друга на расстоянии через очень слабый свет.<br>**Не решено.** Излучение считается реальным, его биологическое действие трудно воспроизвести. ([Volodyaev, Beloussov, Frontiers in Physiology, 2015](https://doi.org/10.3389/fphys.2015.00241))
-- Советские опыты 1967 года показали связь между кроликами на расстоянии.<br>**Источник назван, для этой страницы не открыт.** Лекция подробно пересказывает результат ([535 периодов, более 70 % определены верно](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md?plain=1#L114)). Независимого повторения лекция не называет.
+- Советские опыты 1967 года показали связь между кроликами на расстоянии.<br>**Источник назван, для этой страницы не открыт.** Лекция подробно пересказывает результат ([535 периодов; один из шести алгоритмов верно определил более 70 %](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md?plain=1#L114)). По её же цифрам, 35 опытов по 15 периодов, выходит 525. Независимого повторения лекция не называет.
 - Мозги всех спящих людей образуют одну сеть.<br>**Данных в текстах нет.** Исследования спящих людей лекция для этого не приводит.
 
 Уже есть в уголке знаний: утверждения о хабе ([`claims.yaml`](../knowledge/claims.yaml)): `c-planet-wide-brain-sync` (заявлено), `c-soviet-biocommunication-shared-sources` (открыто); находки: [`f-dreams-bio-biological-mainframe-analogy`](../knowledge/findings/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi.yaml) (задокументировано), [`f-dreams-bio-psi-particles-are-optical-quanta`](../knowledge/findings/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi.yaml) (заявлено).
