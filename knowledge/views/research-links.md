@@ -6,8 +6,8 @@
 
 Which texts link to which research corners, and how.
 
-47 links from 23 texts to 3 research corners (`links_research` in the text records). They resolve only against the other corners (`check_knowledge.py --corners`).
-Visibility: the hub is marked public; links to corners not listed as public show only the corner and the id.
+47 links from 23 texts: 13 to 2 public research corners and 34 to closed ASRP materials (`links_research` in the text records). They resolve only against the other corners (`check_knowledge.py --corners`).
+Visibility: the hub is marked public; a link to closed ASRP materials shows only that the link exists and its relation.
 
 ## closed ASRP materials · 34
 
