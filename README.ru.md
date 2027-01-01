@@ -102,7 +102,7 @@
 
 </details>
 
-<a href="guide/texts/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/reading/feature-mobile.ru.svg"><img src="assets/reading/feature.ru.svg" width="100%" alt="TRON. Япония, 1980-е. История операционной системы в архиве инженерных публикаций школы. Читать статью о TRON."></picture></a>
+<a href="guide/texts/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/reading/feature-mobile.ru.svg"><img src="guide/reading/feature.ru.svg" width="100%" alt="TRON. Япония, 1980-е. История операционной системы в архиве инженерных публикаций школы. Читать статью о TRON."></picture></a>
 
 ## На что опираются тексты
 

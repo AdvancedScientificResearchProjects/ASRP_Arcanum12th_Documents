@@ -102,7 +102,7 @@ One square per text in the year the school's site first published it (2020 to 20
 
 </details>
 
-<a href="guide/texts/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.md"><picture><source media="(max-width: 600px)" srcset="assets/reading/feature-mobile.svg"><img src="assets/reading/feature.svg" width="100%" alt="TRON in 1980s Japan. A history of the operating system from the school’s engineering collection. Read the article on TRON."></picture></a>
+<a href="guide/texts/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.md"><picture><source media="(max-width: 600px)" srcset="guide/reading/feature-mobile.svg"><img src="guide/reading/feature.svg" width="100%" alt="TRON in 1980s Japan. A history of the operating system from the school’s engineering collection. Read the article on TRON."></picture></a>
 
 ## What the texts rest on
 

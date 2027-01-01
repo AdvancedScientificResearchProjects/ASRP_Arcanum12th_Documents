@@ -943,7 +943,7 @@ picture are computed from the same dates.
 
 {fig('timeline', 'en')}
 
-<a href="guide/texts/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.md"><picture><source media="(max-width: 600px)" srcset="assets/reading/feature-mobile.svg"><img src="assets/reading/feature.svg" width="100%" alt="TRON in 1980s Japan. A history of the operating system from the school’s engineering collection. Read the article on TRON."></picture></a>
+<a href="guide/texts/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.md"><picture><source media="(max-width: 600px)" srcset="guide/reading/feature-mobile.svg"><img src="guide/reading/feature.svg" width="100%" alt="TRON in 1980s Japan. A history of the operating system from the school’s engineering collection. Read the article on TRON."></picture></a>
 
 ## What the texts rest on
 
@@ -1068,7 +1068,7 @@ independently verified**.
 
 {fig('timeline', 'ru')}
 
-<a href="guide/texts/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/reading/feature-mobile.ru.svg"><img src="assets/reading/feature.ru.svg" width="100%" alt="TRON. Япония, 1980-е. История операционной системы в архиве инженерных публикаций школы. Читать статью о TRON."></picture></a>
+<a href="guide/texts/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/reading/feature-mobile.ru.svg"><img src="guide/reading/feature.ru.svg" width="100%" alt="TRON. Япония, 1980-е. История операционной системы в архиве инженерных публикаций школы. Читать статью о TRON."></picture></a>
 
 ## На что опираются тексты
 
