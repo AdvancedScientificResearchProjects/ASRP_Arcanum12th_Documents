@@ -890,9 +890,9 @@ def build_readme(lang, h):
 
 [Browse by subject](guide/SHELVES.md) · [Read a series](guide/SERIES.md) · [Browse by year](guide/CATALOG.md)
 
-<a href="guide/SHELVES.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="A dial with twelve divisions and interwoven lines rises from the spine of a book."></picture></a>
+These texts present the school’s traditions and the views of individual authors. None of these texts is a research study. They have not undergone peer review. **Nothing here is medical advice**.
 
-These texts present the school’s traditions and the views of individual authors. They are **not ASRP research** and have not undergone peer review. **Nothing here is medical advice**.
+<a href="guide/SHELVES.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="A dial with twelve divisions and interwoven lines rises from the spine of a book."></picture></a>
 
 **Languages and sources.** Each text retains its original language. Most were published in Russian. The [knowledge corner](guide/KNOWLEDGE.md) records, claim by claim, whether a text really says it
 and how strong the claim is (levels `E0` to `E4`; no core finding here is above `{c['max_core_level']}`).
@@ -1021,9 +1021,9 @@ independently verified**.
 
 [По темам](guide/SHELVES.ru.md) · [По сериям](guide/SERIES.ru.md) · [По годам](guide/CATALOG.ru.md)
 
-<a href="guide/SHELVES.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Из переплёта раскрытой книги поднимается циферблат с двенадцатью делениями и переплетающимися линиями."></picture></a>
+Публикации передают традиции школы и взгляды авторов. Ни один из этих текстов не является научным исследованием. Тексты не проходили научного рецензирования. **Эти материалы не содержат медицинских рекомендаций для читателя**.
 
-Публикации передают традиции школы и взгляды авторов. Это **не исследования ASRP**. Тексты не проходили научного рецензирования. **Эти материалы не содержат медицинских рекомендаций для читателя**.
+<a href="guide/SHELVES.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Из переплёта раскрытой книги поднимается циферблат с двенадцатью делениями и переплетающимися линиями."></picture></a>
 
 **Языки и источники.** Тексты сохранены на языке первой публикации. Большинство вышло на русском языке. [Уголок знаний](guide/KNOWLEDGE.ru.md) позволяет проверить, точно ли передано утверждение автора,
 и узнать, насколько оно обосновано (уровни `E0`–`E4`; ни одна основная находка здесь не выше `{c['max_core_level']}`).
