@@ -9,17 +9,7 @@
 
 [Browse by subject](guide/SHELVES.md) · [Read a series](guide/SERIES.md) · [Browse by year](guide/CATALOG.md)
 
-<div align="center">
-
-<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/hero-banner-mobile.en.svg"><img src="guide/figures/hero-banner.en.svg" width="100%" alt="Arcanum12th Documents Hub: 68 texts on 8 shelves, 46 in Russian and English, published 2020–2026; a reading wheel, one pair of rays per text"></picture>
-
-<details><summary>Figure description</summary>
-
-Arcanum12th school, Documents Hub. The school's lectures, essays, memoirs and articles as plain Markdown, in the languages they were published in. 68 texts; 8 shelves; 46 in RU and EN; 2020–2026 years published. AI and software engineering: 9 texts, 7 in Russian and English; Telephony and voice AI: 4 texts, 4 in Russian and English; Electronics and operating systems: 7 texts, 1 in Russian and English; Hypotheses and reviews by ASRP authors (no data): 5 texts, 4 in Russian and English; Dreaming and consciousness: 6 texts, 4 in Russian and English; Magic, artifacts and esoteric systems: 17 texts, 10 in Russian and English; Memoir and reflections: 18 texts, 15 in Russian and English; Reference and other: 2 texts, 1 in Russian and English. The texts are drawn as a wheel, one pair of rays per text, grouped by shelf (violet arcs); the twelve rim marks and beads are ornament, not a time scale: the sky-blue ray is the Russian text, the gold ray the English one, a missing ray means no text in that language; ray length: words.
-
-</details>
-
-</div>
+<a href="guide/SHELVES.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="A dial with twelve divisions and interwoven lines rises from the spine of a book."></picture></a>
 
 These texts present the school’s traditions and the views of individual authors. They are **not ASRP research** and have not undergone peer review. **Nothing here is medical advice**.
 
@@ -85,6 +75,22 @@ Every number here is counted from the files by
 | Picture records / files kept / missing at the source | 874 / 220 / 654 |
 | Knowledge corner: findings / core / sources | 2,513 / 618 / 799 |
 | Claims about the whole corpus: stated / open | 20 / 28 |
+
+<details><summary>Languages by subject</summary>
+
+<div align="center">
+
+<picture><source media="(max-width: 600px)" srcset="guide/figures/phone/hero-banner-mobile.en.svg"><img src="guide/figures/hero-banner.en.svg" width="100%" alt="Arcanum12th Documents Hub: 68 texts on 8 shelves, 46 in Russian and English, published 2020–2026; a reading wheel, one pair of rays per text"></picture>
+
+<details><summary>Figure description</summary>
+
+Arcanum12th school, Documents Hub. The school's lectures, essays, memoirs and articles as plain Markdown, in the languages they were published in. 68 texts; 8 shelves; 46 in RU and EN; 2020–2026 years published. AI and software engineering: 9 texts, 7 in Russian and English; Telephony and voice AI: 4 texts, 4 in Russian and English; Electronics and operating systems: 7 texts, 1 in Russian and English; Hypotheses and reviews by ASRP authors (no data): 5 texts, 4 in Russian and English; Dreaming and consciousness: 6 texts, 4 in Russian and English; Magic, artifacts and esoteric systems: 17 texts, 10 in Russian and English; Memoir and reflections: 18 texts, 15 in Russian and English; Reference and other: 2 texts, 1 in Russian and English. The texts are drawn as a wheel, one pair of rays per text, grouped by shelf (violet arcs); the twelve rim marks and beads are ornament, not a time scale: the sky-blue ray is the Russian text, the gold ray the English one, a missing ray means no text in that language; ray length: words.
+
+</details>
+
+</div>
+
+</details>
 
 ## Two layers in time
 

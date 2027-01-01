@@ -890,7 +890,7 @@ def build_readme(lang, h):
 
 [Browse by subject](guide/SHELVES.md) · [Read a series](guide/SERIES.md) · [Browse by year](guide/CATALOG.md)
 
-{hero}
+<a href="guide/SHELVES.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="A dial with twelve divisions and interwoven lines rises from the spine of a book."></picture></a>
 
 These texts present the school’s traditions and the views of individual authors. They are **not ASRP research** and have not undergone peer review. **Nothing here is medical advice**.
 
@@ -932,6 +932,12 @@ Every number here is counted from the files by
 [`tools/showcase/showcase_facts.py`](tools/showcase/showcase_facts.py).
 
 {glance(c, 'en')}
+
+<details><summary>Languages by subject</summary>
+
+{hero}
+
+</details>
 
 ## Two layers in time
 
@@ -1015,7 +1021,7 @@ independently verified**.
 
 [По темам](guide/SHELVES.ru.md) · [По сериям](guide/SERIES.ru.md) · [По годам](guide/CATALOG.ru.md)
 
-{hero}
+<a href="guide/SHELVES.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Из переплёта раскрытой книги поднимается циферблат с двенадцатью делениями и переплетающимися линиями."></picture></a>
 
 Публикации передают традиции школы и взгляды авторов. Это **не исследования ASRP**. Тексты не проходили научного рецензирования. **Эти материалы не содержат медицинских рекомендаций для читателя**.
 
@@ -1058,6 +1064,12 @@ independently verified**.
 [`tools/showcase/showcase_facts.py`](tools/showcase/showcase_facts.py).
 
 {glance(c, 'ru')}
+
+<details><summary>Языки публикаций по темам</summary>
+
+{hero}
+
+</details>
 
 ## Два слоя во времени
 
