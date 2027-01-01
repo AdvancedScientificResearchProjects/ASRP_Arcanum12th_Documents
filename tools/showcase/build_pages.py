@@ -886,15 +886,15 @@ def build_readme(lang, h):
 <!-- {L['en']['gen']} -->
 
 @@A:top@@<a id="how-to-read"></a>@@A:how@@
-**What this is.** The free public texts of the **Arcanum12th (12thArcanum) school**, as the school published them:
-lectures and course fragments, essays on Magic and the castes, memoirs and how-to guides, plus later engineering
-articles by ASRP authors. They are the school's teachings and its authors' opinions, **not ASRP research**: no text
-here is a study, none is peer-reviewed, and **nothing here is medical advice**.
+**The Arcanum12th (12thArcanum) open library brings together the school’s lectures, course excerpts, essays, memoirs and practical guides.** Earlier texts explore the school’s teachings on Magic and castes. Later contributions include engineering articles by ASRP authors.
 
-{hero}
+[Browse by subject](guide/SHELVES.md) · [Read a series](guide/SERIES.md) · [Browse by year](guide/CATALOG.md)
 
-**How to read it.** Pick a shelf or a series below; each text is kept in the language it was published in (Russian
-is the main one). The [knowledge corner](guide/KNOWLEDGE.md) records, claim by claim, whether a text really says it
+These texts present the school’s traditions and the views of individual authors. None of these texts is a research study. They have not undergone peer review. **Nothing here is medical advice**.
+
+<a href="guide/SHELVES.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="A dial with twelve divisions and interwoven lines rises from the spine of a book."></picture></a>
+
+**Languages and sources.** Each text retains its original language. Most were published in Russian. The [knowledge corner](guide/KNOWLEDGE.md) records, claim by claim, whether a text really says it
 and how strong the claim is (levels `E0` to `E4`; no core finding here is above `{c['max_core_level']}`).
 
 **Reading notices.** Every text carries a genre label; {nn} of the {c['texts']} texts also carry a ⚠ notice (health,
@@ -933,6 +933,12 @@ Every number here is counted from the files by
 
 {glance(c, 'en')}
 
+<details><summary>Languages by subject</summary>
+
+{hero}
+
+</details>
+
 ## Two layers in time
 
 @@A:layers@@
@@ -942,6 +948,8 @@ engineering and research articles come later, and a group of texts has no date a
 picture are computed from the same dates.
 
 {fig('timeline', 'en')}
+
+<a href="guide/texts/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.md"><picture><source media="(max-width: 600px)" srcset="guide/reading/feature-mobile.svg"><img src="guide/reading/feature.svg" width="100%" alt="TRON in 1980s Japan. A history of the operating system from the school’s engineering collection. Read the article on TRON."></picture></a>
 
 ## What the texts rest on
 
@@ -975,6 +983,8 @@ Other public ASRP repositories:
 
 {ecosystem('en')}
 
+[Arcanum12th course catalogue](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog) lists syllabi and prerequisites.
+
 ## Patent applications
 
 @@A:patents@@
@@ -1007,16 +1017,16 @@ independently verified**.
 <!-- {L['ru']['gen']} -->
 
 @@A:top@@<a id="how-to-read"></a>@@A:how@@
-**Что это.** Бесплатные публичные тексты **школы Arcanum12th (12thArcanum)** в том виде, в каком их опубликовала
-школа: лекции и фрагменты курсов, эссе о Магии и кастах, воспоминания и практические руководства, а также более поздние
-инженерные статьи авторов ASRP. Это учения школы и мнения её авторов, **а не исследования ASRP**: ни один текст здесь
-не является исследованием, ни один не прошёл рецензирование, и **ничто здесь не является медицинским советом**.
+**В открытой библиотеке Arcanum12th (12thArcanum) собраны лекции, фрагменты курсов, эссе, воспоминания и практические руководства школы.** Ранние публикации знакомят с представлениями школы о Магии и кастах. В более поздней части архива появились инженерные статьи авторов ASRP.
 
-{hero}
+[По темам](guide/SHELVES.ru.md) · [По сериям](guide/SERIES.ru.md) · [По годам](guide/CATALOG.ru.md)
 
-**Как читать.** Выберите полку или серию ниже; каждый текст хранится на том языке, на котором вышел (основной —
-русский). [Уголок знаний](guide/KNOWLEDGE.ru.md) по каждому утверждению записывает, действительно ли текст это говорит,
-и насколько сильно утверждение (уровни `E0`–`E4`; ни одна основная находка здесь не выше `{c['max_core_level']}`).
+Публикации передают традиции школы и взгляды авторов. Ни один из этих текстов не является научным исследованием. Тексты не проходили научного рецензирования. **Эти материалы не содержат медицинских рекомендаций для читателя**.
+
+<a href="guide/SHELVES.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Из переплёта раскрытой книги поднимается циферблат с двенадцатью делениями и переплетающимися линиями."></picture></a>
+
+**Языки и источники.** Тексты сохранены на языке первой публикации. Большинство вышло на русском языке. [Уголок знаний](guide/KNOWLEDGE.ru.md) позволяет проверить, точно ли передано утверждение автора,
+и узнать, насколько оно обосновано (уровни `E0`–`E4`; ни одна основная находка здесь не выше `{c['max_core_level']}`).
 
 **Предупреждения для читателя.** У каждого текста есть метка жанра; у {nn} из {c['texts']} текстов есть ещё ⚠
 предупреждение (здоровье, архивное предложение, названные организации, личное наблюдение, поправки редактора или
@@ -1055,6 +1065,12 @@ independently verified**.
 
 {glance(c, 'ru')}
 
+<details><summary>Языки публикаций по темам</summary>
+
+{hero}
+
+</details>
+
 ## Два слоя во времени
 
 @@A:layers@@
@@ -1063,6 +1079,8 @@ independently verified**.
 исследовательские статьи, а у части текстов даты нет вовсе. Подписи под рисунком посчитаны по тем же датам.
 
 {fig('timeline', 'ru')}
+
+<a href="guide/texts/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/reading/feature-mobile.ru.svg"><img src="guide/reading/feature.ru.svg" width="100%" alt="TRON. Япония, 1980-е. История операционной системы в архиве инженерных публикаций школы. Читать статью о TRON."></picture></a>
 
 ## На что опираются тексты
 
@@ -1096,6 +1114,8 @@ independently verified**.
 
 {ecosystem('ru')}
 
+[Каталог курсов Arcanum12th](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/README.ru.md) — программы и требования к подготовке слушателей.
+
 ## Патентные заявки
 
 @@A:patents@@
@@ -1118,7 +1138,7 @@ independently verified**.
 
 ---
 
-**Поддержка:** если эта работа ценна для вас — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
+**Поддержка:** [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 """)
 
 
